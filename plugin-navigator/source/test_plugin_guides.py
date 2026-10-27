@@ -5,15 +5,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB['version'] == '3.0.0'
-assert len(plugins) == 365
+assert DB['version'] == '3.1.0'
+curated = [p for p in plugins if not p.get('autoCard')]
+auto = [p for p in plugins if p.get('autoCard')]
+assert len(curated) == 365
+assert len(auto) == DB['coverage']['autoCards'] == 1178
 assert DB['coverage']['pluginGuides'] == 365
 assert DB['coverage']['productSpecificControlMaps'] >= 80
 
 status = Counter()
 settings_status = Counter()
 curated_occurrences = 0
-for plugin in plugins:
+for plugin in curated:
     guide = plugin.get('guide')
     assert guide, plugin['name']
     assert len(guide['fullDescription']) >= 280, plugin['name']
@@ -45,7 +48,7 @@ by_name = {p['name']: p for p in plugins}
 assert 'держит пики у потолка' not in by_name['Busboy']['guide']['simple']
 assert 'sidechain' in by_name['UltraPump']['guide']['simple'].casefold() or 'pump' in by_name['UltraPump']['guide']['simple'].casefold()
 assert 'второй дубль' not in by_name['ExoDelay']['guide']['simple']
-assert all('роль записана' not in p['guide']['simple'] for p in plugins)
+assert all('роль записана' not in p['guide']['simple'] for p in curated)
 assert 'сатурац' in by_name['Soundtoys Decapitator']['guide']['simple'].casefold() or 'характер' in by_name['Soundtoys Decapitator']['guide']['simple']
 assert 'FabFilter Pro-Q 4' in by_name
 assert 'Celemony Melodyne' in by_name
@@ -111,10 +114,10 @@ assert curated_occurrences > 200
 assert status['Product-specific curated map'] == DB['coverage']['productSpecificControlMaps']
 assert status['Product-informed curated map'] == DB['coverage']['productInformedControlMaps']
 assert status['Product-specific curated map'] >= 80
-assert all(p.get('official', {}).get('manualHub') and p['official'].get('verifiedOn') for p in plugins)
-assert sum(bool(p['official']['productPage']) for p in plugins) >= 250
-assert sum(bool(p['official']['productPage']) for p in plugins) == DB['coverage']['officialExactProductPages']
-assert all(p['uses'] or p.get('standalone') for p in plugins)
+assert all(p.get('official', {}).get('manualHub') and p['official'].get('verifiedOn') for p in curated)
+assert sum(bool(p['official']['productPage']) for p in curated) >= 250
+assert sum(bool(p['official']['productPage']) for p in curated) == DB['coverage']['officialExactProductPages']
+assert all(p['uses'] or p.get('standalone') for p in curated)
 html_bytes = (ROOT.parent / 'current' / 'Plugin_Navigator_Full.html').read_bytes()
 assert html_bytes == (ROOT / 'Plugin_Navigator_Windows_Source' / 'resources' / 'index.html').read_bytes()
 assert html_bytes == (ROOT.parent / 'current' / f"Plugin_Navigator_Full_v{DB['version'].split('-',1)[0]}.html").read_bytes()
@@ -127,3 +130,14 @@ print({
     'curated_occurrence_recipes': curated_occurrences,
     'exact_product_pages': DB['coverage']['officialExactProductPages'],
 })
+
+# Авто-карточки (3.1.0): из отчёта Cubase пользователя; честный минимум вместо курированного гайда.
+known_categories = {p['category'] for p in curated}
+for plugin in auto:
+    assert not plugin.get('guide'), plugin['name']
+    assert plugin['description'] and len(plugin['description']) >= 60, plugin['name']
+    assert 'авто' in plugin['note'].lower(), plugin['name']
+    assert plugin['category'] in known_categories, plugin['name']
+    assert plugin['familyKey'] in {f['key'] for f in DB['families']}, plugin['name']
+    assert plugin['kind'] and plugin['search'], plugin['name']
+print('auto cards OK:', len(auto))
