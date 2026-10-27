@@ -20,7 +20,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "2.0.0"
+   "cubaseVersion": "2.0.0",
+   "desc": "Определение тональности и гаммы трека или вокала — отправная точка для Auto-Tune",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-antares-auto-tune-pro",
@@ -42,7 +44,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Pitch Shift",
-   "cubaseVersion": "11.0.0"
+   "cubaseVersion": "11.0.0",
+   "desc": "Легендарная коррекция высоты тона: от незаметной правки до фирменного роботизированного эффекта",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-bus-force",
@@ -64,7 +68,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "1.4.1.6566"
+   "cubaseVersion": "1.4.1.6566",
+   "desc": "Процессор шин Arturia: модульная обработка для финальной окраски барабанных и инструментальных шин",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-filter-m12",
@@ -86,7 +92,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "1.8.1.6566"
+   "cubaseVersion": "1.8.1.6566",
+   "desc": "Мультимодовый фильтр Oberheim Matrix-12: богатый набор типов характеристик",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-filter-mini",
@@ -108,7 +116,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "1.9.1.6566"
+   "cubaseVersion": "1.9.1.6566",
+   "desc": "Лестничный фильтр Minimoog: легендарный тёплый резонанс",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-filter-ms-20",
@@ -130,7 +140,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "1.2.1.6566"
+   "cubaseVersion": "1.2.1.6566",
+   "desc": "Фильтр Korg MS-20: агрессивный резонанс вплоть до самовозбуждения",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-filter-sem",
@@ -152,7 +164,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "1.8.1.6566"
+   "cubaseVersion": "1.8.1.6566",
+   "desc": "Фильтр Oberheim SEM: state-variable характер с плавным переходом типов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-delay-brigade",
@@ -174,7 +188,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Bucket-brigade дилей в духе EHX Deluxe Memory Man: тёмные тёплые повторы и эмбиент",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-delay-eternity",
@@ -196,7 +212,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Оригинальная разработка Arturia: универсальный дилей с богатой модуляцией и текстурированием",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-delay-tape-201",
@@ -218,7 +236,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Эмуляция Roland RE-201 Space Echo: ленточная сатурация плюс металлический пружинный реверб",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-comp-fet-76",
@@ -240,7 +260,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Эмуляция 1176: быстрый FET-компрессор с режимом «все кнопки» — классика для барабанов и вокала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-bus-peak",
@@ -262,7 +284,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.0.1.6566"
+   "cubaseVersion": "1.0.1.6566",
+   "desc": "Лимитер и клиппер для шин (FX Collection 5): чистый подъём громкости или характерный драйв, тональный контроль низа и верха",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-comp-diode-609",
@@ -284,7 +308,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.4.1.6566"
+   "cubaseVersion": "1.4.1.6566",
+   "desc": "Компрессор на диодной мостовой схеме: мягкое «клеевое» сжатие с винтажным британским характером",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-comp-tube-sta",
@@ -306,7 +332,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Эмуляция Gates STA-Level: ламповый leveling-усилитель для мягкого выравнивания сигнала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-comp-vca-65",
@@ -328,7 +356,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Эмуляция dbx 165: VCA-компрессор с панчевым характером и RMS-детектором",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-eq-sitral-295",
@@ -350,7 +380,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.4.1.6566"
+   "cubaseVersion": "1.4.1.6566",
+   "desc": "Эмуляция Siemens Sitral-295: немецкий консольный EQ с характерными музыкальными полосами",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-pre-1973",
@@ -372,7 +404,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.9.1.6566"
+   "cubaseVersion": "1.9.1.6566",
+   "desc": "Преамп Neve 1073: шелковистая окраска и музыкальная полоса для трека",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-pre-trida",
@@ -394,7 +428,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.8.1.6566"
+   "cubaseVersion": "1.8.1.6566",
+   "desc": "Преамп Trident A-Range: редкий британский характер",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-pre-v76",
@@ -416,7 +452,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.8.1.6566"
+   "cubaseVersion": "1.8.1.6566",
+   "desc": "Преамп Telefunken V76: винтажный ламповый подъём",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-bus-transient",
@@ -438,7 +476,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.0.1.6566"
+   "cubaseVersion": "1.0.1.6566",
+   "desc": "Транзиент-процессор для шин: атака и сустейн — панч барабанных и инструментальных шин",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-efx-fragments",
@@ -460,7 +500,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.3.1.6566"
+   "cubaseVersion": "1.3.1.6566",
+   "desc": "Гранулярный процессор Arturia: зерно, глитчи и атмосферные текстуры",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-efx-motions",
@@ -482,7 +524,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.1.1.6566"
+   "cubaseVersion": "1.1.1.6566",
+   "desc": "Многополосный модуляционный мультиэффект: ритмичное движение и динамика сигнала",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-mix-drums",
@@ -504,7 +548,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.0.1.6566"
+   "cubaseVersion": "1.0.1.6566",
+   "desc": "Процессор барабанов (совместно с Emre Ramazanoglu): параллельная цепочка EQ, транзиентов, сатурации и пространства; input ceiling защищает пики",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-pitch-shifter-910",
@@ -526,7 +572,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.0.0.6566"
+   "cubaseVersion": "1.0.0.6566",
+   "desc": "Эмуляция Eventide H910: классический питч-шифтер с характерным «железным» звуком",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-tape-j-37",
@@ -548,7 +596,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.1.0.6566"
+   "cubaseVersion": "1.1.0.6566",
+   "desc": "Эмуляция студийного магнитофона Studer J37 (Abbey Road): ленточная окраска микса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-chorus-dimension-d",
@@ -570,7 +620,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.5.1.6566"
+   "cubaseVersion": "1.5.1.6566",
+   "desc": "Эмуляция Roland Dimension-D: фирменный объёмный хорус, управляемый четырьмя кнопками",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-chorus-jun-6",
@@ -592,7 +644,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.5.1.6566"
+   "cubaseVersion": "1.5.1.6566",
+   "desc": "Хорус Roland Juno: богатое стерео-присутствие и аналоговое тепло классической поликлавиры",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-efx-refract",
@@ -614,7 +668,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.1.1.6566"
+   "cubaseVersion": "1.1.1.6566",
+   "desc": "Super-unison движок до 8 голосов плюс 5 эффектов (фильтры, дисторшн, гармонайзер) — экспериментальное расщепление звука",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-flanger-bl-20",
@@ -636,7 +692,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.5.1.6566"
+   "cubaseVersion": "1.5.1.6566",
+   "desc": "Стерео-фленжер B.E.L. BF-20: широкая стерео-картина и изысканная модуляция",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-phaser-bi-tron",
@@ -658,7 +716,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.5.1.6566"
+   "cubaseVersion": "1.5.1.6566",
+   "desc": "Эмуляция Mu-Tron Bi-Phase: двойной фейзер со сложной маршрутизацией и бутиковым движением",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-rotary-cls-222",
@@ -680,7 +740,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.2.1.6566"
+   "cubaseVersion": "1.2.1.6566",
+   "desc": "Эмуляция Dynacord CLS-222: ротари-эффект для органа и гитары",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-efx-ambient",
@@ -702,7 +764,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.0.0.6577"
+   "cubaseVersion": "1.0.0.6577",
+   "desc": "Оригинальный эмбиент-реверб Arturia на FFT/FDN-матрице — глубокие пространства и текстуры",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-rev-intensity",
@@ -724,7 +788,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.6.1.6566"
+   "cubaseVersion": "1.6.1.6566",
+   "desc": "Оригинальный реверб Arturia: современные пространства с гибким характером",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-rev-lx-24",
@@ -746,7 +812,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.2.1.6567"
+   "cubaseVersion": "1.2.1.6567",
+   "desc": "Эмуляция Lexicon 224: классический цифровой реверб 80-х",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-rev-plate-140",
@@ -768,7 +836,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.7.1.6566"
+   "cubaseVersion": "1.7.1.6566",
+   "desc": "Эмуляция EMT 140: легендарная стальная пластина",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-rev-spring-636",
@@ -790,7 +860,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.6.1.6566"
+   "cubaseVersion": "1.6.1.6566",
+   "desc": "Пружинный реверб Grampian 636: характерное винтажное «бульканье»",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-bus-exciter-104",
@@ -812,7 +884,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.1.6566"
+   "cubaseVersion": "1.0.1.6566",
+   "desc": "Эксайтер для шин (FX Collection 5): гармонический блеск, ясность и читаемость вокала и перкуссии",
+   "descSource": "vendor"
   },
   {
    "id": "auto-arturia-dist-coldfire",
@@ -834,7 +908,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.2.1.6566"
+   "cubaseVersion": "1.2.1.6566",
+   "desc": "Двухдвижковый дисторшн Arturia: два независимых блока с трансисторным и ламповым характером и морфингом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-dist-opamp-21",
@@ -856,7 +932,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.2.1.6566"
+   "cubaseVersion": "1.2.1.6566",
+   "desc": "Эмуляция классического операционного овердрайба (дух MXR Distortion+): сочный грани-драйв",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-dist-tube-culture",
@@ -878,7 +956,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.2.1.6566"
+   "cubaseVersion": "1.2.1.6566",
+   "desc": "Ламповый преамп-дисторшн: культовая студийная лампа для тёплого перегруза",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-arturia-tape-mello-fi",
@@ -900,7 +980,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.4.1.6566"
+   "cubaseVersion": "1.4.1.6566",
+   "desc": "Ленточный характер Mellotron: лоу-фай окраска и старение плёнки",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-atkinson-advanced-modeling-llc-gateway",
@@ -922,7 +1004,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Плеер NAM-моделей от создателя Neural Amp Modeler: загружайте нейросетевые модели усилителей и педалей",
+   "descSource": "vendor"
   },
   {
    "id": "auto-bogren-digital-ampknob-bde-120",
@@ -944,7 +1028,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.246"
+   "cubaseVersion": "1.0.246",
+   "desc": "Однокнопочный гитарный усилитель Bogren Digital: тюнинг Дженса Богрена, подобранный кабинет, гейт и педальный буст",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-bdh-5169",
@@ -966,7 +1052,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.2.134"
+   "cubaseVersion": "1.2.134",
+   "desc": "Однокнопочный усилитель — «block letter» 1992 года: агрессивный панчевый хай-гейн, эталон метала 90-х",
+   "descSource": "vendor"
   },
   {
    "id": "auto-bogren-digital-ampknob-bdh-66o6-plus",
@@ -988,7 +1076,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.2.118"
+   "cubaseVersion": "1.2.118",
+   "desc": "Однокнопочный усилитель — хот-роддированная версия около 2000 года: самый тяжёлый в серии BDH",
+   "descSource": "vendor"
   },
   {
    "id": "auto-bogren-digital-ampknob-bdh-iii",
@@ -1010,7 +1100,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.2.199"
+   "cubaseVersion": "1.2.199",
+   "desc": "Однокнопочный усилитель — современная финальная версия серии: плотный дисторшн для современных риффов и лидов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-bogren-digital-ampknob-bdm-410-jvh",
@@ -1032,7 +1124,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.119"
+   "cubaseVersion": "1.0.119",
+   "desc": "Однокнопочный усилитель в духе британских JVM: четыре режима от clean до high gain",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-bdm-75",
@@ -1054,7 +1148,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.148"
+   "cubaseVersion": "1.0.148",
+   "desc": "Однокнопочный усилитель с винтажным звучанием 70-х: кранч и классический рок",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-bdm-800-badboy",
@@ -1076,7 +1172,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.204"
+   "cubaseVersion": "1.0.204",
+   "desc": "Однокнопочный усилитель в духе классической британской 800-й модели: панчевый хай-гейн",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-bh4",
@@ -1098,7 +1196,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.138"
+   "cubaseVersion": "1.0.138",
+   "desc": "Однокнопочный усилитель Bogren Digital: тюнинг Дженса Богрена, кабинет, гейт и педальный буст",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-mlc-s-zero-100",
@@ -1120,7 +1220,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.415"
+   "cubaseVersion": "1.0.415",
+   "desc": "Однокнопочный усилитель MLC S_Zero: готовый метальный звук без настройки",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-revc",
@@ -1142,7 +1244,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.3.139"
+   "cubaseVersion": "1.3.139",
+   "desc": "Однокнопочный гитарный усилитель Bogren Digital: давящий хай-гейн с простой структурой гейна плюс подобранный кабинет и гейт",
+   "descSource": "vendor"
   },
   {
    "id": "auto-bogren-digital-ampknob-trivium-lead",
@@ -1164,7 +1268,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.327"
+   "cubaseVersion": "1.0.327",
+   "desc": "Однокнопочный усилитель: подписной лид-звук Trivium с подобранным кабинетом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-ampknob-trivium-rhythm",
@@ -1186,7 +1292,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.247"
+   "cubaseVersion": "1.0.247",
+   "desc": "Однокнопочный усилитель: подписной ритм-звук Trivium с подобранным кабинетом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-bassknob-std",
@@ -1208,7 +1316,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.3.143"
+   "cubaseVersion": "1.3.143",
+   "desc": "Однокнопочный бас-усилитель с подобранным кабинетом — стандартный готовый басовый звук",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-bassknob-trivium",
@@ -1230,7 +1340,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.189"
+   "cubaseVersion": "1.0.189",
+   "desc": "Однокнопочный бас-усилитель: подписной бас-звук Trivium",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-irdx-core",
@@ -1252,7 +1364,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.301"
+   "cubaseVersion": "1.0.301",
+   "desc": "Процессор гитарных импульсов (IR): оживляет статичный кабинет динамикой и движением",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-irdx-studio",
@@ -1274,7 +1388,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion",
-   "cubaseVersion": "1.0.1383"
+   "cubaseVersion": "1.0.1383",
+   "desc": "Студийная версия IRDX: динамизация любых импульсов, не только гитарных кабинетов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-mlc-s-zero-100",
@@ -1296,7 +1412,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.1067"
+   "cubaseVersion": "1.0.1067",
+   "desc": "Симуляция гитарного усилителя MLC S_Zero 100 Вт — хай-гейн для плотных риффов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-bogren-digital-mlc-s-zero-93",
@@ -1318,7 +1436,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.0.396"
+   "cubaseVersion": "1.0.396",
+   "desc": "Симуляция гитарного усилителя MLC S_Zero 93 — ещё одна версия характерного хай-гейна",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-cymatics-cymatics-voxity",
@@ -1340,7 +1460,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "0.7.0"
+   "cubaseVersion": "0.7.0",
+   "desc": "Вокальный комбайн Cymatics: компрессия, EQ, деэссер, сатурация, умножение голосов и реверб с дилеем",
+   "descSource": "vendor"
   },
   {
    "id": "auto-korg-durban",
@@ -1362,7 +1484,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "3.1.1"
+   "cubaseVersion": "3.1.1",
+   "desc": "Бас-процессор из KORG Gadget: 8 моделей басовых усилителей, 12 кабинетов и стоум-эффекты — можно грузить свои аудиофайлы",
+   "descSource": "vendor"
   },
   {
    "id": "auto-korg-rosario",
@@ -1384,7 +1508,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "3.1.1"
+   "cubaseVersion": "3.1.1",
+   "desc": "Гитарный процессор из KORG Gadget: 19 усилителей, 12 кабинетов, 24 педали и 30 пресетов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-korg-zurich",
@@ -1406,7 +1532,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "3.1.1"
+   "cubaseVersion": "3.1.1",
+   "desc": "Аудио-гаджет KORG Gadget в стиле винтажного магнитофона: запись и импорт аудио плюс 26 эффектов обработки",
+   "descSource": "vendor"
   },
   {
    "id": "auto-leapwing-audio-dynone3",
@@ -1428,7 +1556,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "3.12.7"
+   "cubaseVersion": "3.12.7",
+   "desc": "Многополосный параллельный лимитер: 5 полос с индивидуальной атакой — прозрачная громкость",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-leapwing-audio-centerone",
@@ -1450,7 +1580,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "2.14.10"
+   "cubaseVersion": "2.14.10",
+   "desc": "Извлечение и обработка центра стерео: вытащить или убрать центральный сигнал без потери качества",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-leapwing-audio-stageone2",
@@ -1472,7 +1604,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "2.0.5"
+   "cubaseVersion": "2.0.5",
+   "desc": "Стерео-размещение: ширина и глубина без фазовых артефактов и потери mono-совместимости",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-mastering-the-mix-fastermaster",
@@ -1494,7 +1628,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "1.0.8"
+   "cubaseVersion": "1.0.8",
+   "desc": "Умный мастеринг: 10 подготовленных отправных точек для быстрого профессионального мастера",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-animate",
@@ -1516,7 +1652,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.1.10"
+   "cubaseVersion": "1.1.10",
+   "desc": "Четыре режима оживления в одном окне: Punch (транзиенты), Expand (апвард-экспансия), Ignite (гармоника), Grow (стерео-ширина)",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-bassroom",
@@ -1538,7 +1676,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.1.2"
+   "cubaseVersion": "1.1.2",
+   "desc": "EQ низа с целевыми подсказками — корректный фундамент микса",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-limiter",
@@ -1560,7 +1700,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.0.6"
+   "cubaseVersion": "1.0.6",
+   "desc": "Мастеринг-лимитер с умными подсказками целевой громкости",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-ref-send",
@@ -1582,7 +1724,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.0.5"
+   "cubaseVersion": "1.0.5",
+   "desc": "Отправка референс-треков в мониторинг-цепь — честное A/B сравнение без перенастройки",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-reference-3",
@@ -1604,7 +1748,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analysis",
-   "cubaseVersion": "1.0.8"
+   "cubaseVersion": "1.0.8",
+   "desc": "Сравнение с референсами: громкость выровнена, разбор по полосам и динамике",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-stereovault",
@@ -1626,7 +1772,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.2.0"
+   "cubaseVersion": "1.2.0",
+   "desc": "Стерео-ширина с анализом: подсказывает целевую ширину, 6 вкладок обработки, mono-совместимость",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-fuser",
@@ -1648,7 +1796,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.0.5"
+   "cubaseVersion": "1.0.5",
+   "desc": "Решает конфликты каналов: умный контроль громкости, динамический EQ и фазовая оптимизация против маскировки",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-mixroom",
@@ -1670,7 +1820,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.1.4"
+   "cubaseVersion": "1.1.4",
+   "desc": "Умный EQ: обучается на вашем материале и предлагает точные настройки",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-reso",
@@ -1692,7 +1844,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.0.9"
+   "cubaseVersion": "1.0.9",
+   "desc": "Динамический подавитель резонансов — хирургия надоедливых пиков",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mastering-the-mix-levels",
@@ -1714,7 +1868,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "2.0.6"
+   "cubaseVersion": "2.0.6",
+   "desc": "Контроль качества микса: громкость, стерео, фаза, LUFS — «готов ли микс к релизу?»",
+   "descSource": "vendor"
   },
   {
    "id": "auto-mercuriall-ampbox",
@@ -1736,7 +1892,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.9.0"
+   "cubaseVersion": "1.9.0",
+   "desc": "Модульная гитарная платформа Mercuriall: слои усилителей и педалей со свободной маршрутизацией",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-soldano-slo-100-x",
@@ -1758,7 +1916,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.0"
+   "cubaseVersion": "1.0.0",
+   "desc": "Эмуляция легендарного Soldano SLO-100: эталонный американский хай-гейн со встроенными кабинетами и эффектами",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-archetype-rabea-x",
@@ -1780,7 +1940,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Полный гитарный риг Archetype X от Rabea Massaad: фирменный набор ампов, кабинетов и эффектов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-parallax-x",
@@ -1802,7 +1964,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.0"
+   "cubaseVersion": "1.0.0",
+   "desc": "Басовый риг Neural DSP: ампы, драйв и кабинет с параллельными слоями для тяжёлого современного баса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-archetype-misha-mansoor-x",
@@ -1824,7 +1988,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Полный гитарный риг Neural DSP (линейка Archetype X): усилители, кабинеты и эффекты, собранные вокруг подхода Misha Mansoor",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-archetype-nolly-x",
@@ -1846,7 +2012,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.2"
+   "cubaseVersion": "1.0.2",
+   "desc": "Полный гитарный риг Archetype X от Nolly (GetGood Drums): ампы, кабинеты и эффекты для современного тяжёлого звука",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-archetype-petrucci-x",
@@ -1868,7 +2036,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.0"
+   "cubaseVersion": "1.0.0",
+   "desc": "Полный гитарный риг Archetype X по подписному сетапу John Petrucci: ампы, кабинеты, эффекты",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-archetype-tim-henson-x",
@@ -1890,7 +2060,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Полный гитарный риг Archetype X по звуку Tim Henson (Polyphia): ампы, кабинеты, креативные эффекты",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-fortin-nameless-suite-x",
@@ -1912,7 +2084,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Гитарный риг Fortin Nameless Suite: модерн-хай-гейн усилители, кабинеты и эффекты в одном плагине",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-neural-dsp-mantra",
@@ -1934,7 +2108,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Fx|Distortion|Dynamics|Reverb",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Вокальный комбайн Neural DSP: тюн, гейт, деэссер, EQ, компрессор, сатурация, гармонии, дилей, реверб — режимы Tracking и Mixing",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-fuse",
@@ -1956,7 +2132,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Эмуляция с фирменной Harmonic Matching Technology: точное воспроизведение гармонической окраски оригинала",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-sculptube",
@@ -1978,7 +2156,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Harmonic",
-   "cubaseVersion": "1.0.5"
+   "cubaseVersion": "1.0.5",
+   "desc": "Ламповый эмулятор: сатурация и дисторшн с тонким контролем гармоник",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-echoson",
@@ -2000,7 +2180,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.0.7"
+   "cubaseVersion": "1.0.7",
+   "desc": "Итальянский магнитный барабанный дилей: тот самый тональный звук Pink Floyd 70-х, управление каждой головкой",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-otd-2",
@@ -2022,7 +2204,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.0.5"
+   "cubaseVersion": "1.0.5",
+   "desc": "Легендарный многотаповый bucket-brigade дилей: 6 тапов на канал, расширение стерео, режимы ревербера",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-comp-g",
@@ -2044,7 +2228,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.0.7"
+   "cubaseVersion": "1.0.7",
+   "desc": "Эмуляция британского VCA-компрессора мастер-шины: классическое «склеивание» микса",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-comp160",
@@ -2066,7 +2252,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.0.0"
+   "cubaseVersion": "1.0.0",
+   "desc": "Эмуляция легендарного FET-компрессора-лимитера (дух dbx 160): ударная динамика",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-eq495",
@@ -2088,7 +2276,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.2.5"
+   "cubaseVersion": "1.2.5",
+   "desc": "Редкий винтажный EQ из консоли винил-трансфера: преамп и 5 полос со «сверхмузыкальными» кривыми",
+   "descSource": "vendor"
   },
   {
    "id": "auto-overloud-gem-eqp",
@@ -2110,7 +2300,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.0.3"
+   "cubaseVersion": "1.0.3",
+   "desc": "Ламповый программный EQ в стиле Pultec EQP-1A: классические широкие полосы",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-overloud-th-u",
@@ -2132,7 +2324,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Guitar",
-   "cubaseVersion": "2.0.17"
+   "cubaseVersion": "2.0.17",
+   "desc": "Монструозный гитарный риг Overloud: сотни усилителей, кабинетов и педалей, захват реальных сетапов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-overloud-gem-modula",
@@ -2154,7 +2348,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.0.3"
+   "cubaseVersion": "1.0.3",
+   "desc": "Три культовых модуляционных юнита в одном (вдохновлено Dimension D, Solina Ensemble, SPX90)",
+   "descSource": "vendor"
   },
   {
    "id": "auto-plugin-alliance-adptr-streamliner",
@@ -5696,7 +5892,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Generator",
-   "cubaseVersion": "3.2.2"
+   "cubaseVersion": "3.2.2",
+   "desc": "Аудио-версия Scaler 3: слушает входной сигнал, определяет аккорды и тональность, помогает с гармонией",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-soundtoys-littlemicroshift",
@@ -5718,7 +5916,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "5.0.1.0"
+   "cubaseVersion": "5.0.1.0",
+   "desc": "Микро-сдвиг питча для ширины (дух Eventide H910) — любимый трюк на бэк-вокале и гитарах",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-soundtoys-littleradiator",
@@ -5740,7 +5940,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "5.0.1.0"
+   "cubaseVersion": "5.0.1.0",
+   "desc": "Ламповый драйв-окрас в духе Radiator: грязь, характер и винтажная компрессия",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-soundshed-soundshed-guitar",
@@ -5762,7 +5964,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.4.0"
+   "cubaseVersion": "1.4.0",
+   "desc": "Гитарный симулятор Soundshed: модели усилителей и кабинетов для быстрой записи гитары",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-lin-dither",
@@ -5784,7 +5988,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Дизер для понижения разрядности при экспорте — минимизирует шум квантования",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vocalchain",
@@ -5806,7 +6012,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Vocals",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Полный вокальный процессор Cubase 13: 16 модулей в секциях Clean/Character/Send — от чистки до эффектов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-autofilter",
@@ -5828,7 +6036,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Фильтр с огибающей и LFO, автоматически реагирующий на сигнал — классический авто-вау и модовые свипы",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-dualfilter",
@@ -5850,7 +6060,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Два зеркальных фильтра одной ручкой частоты — экспрессивные свипы low/high-pass",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-loopmash-fx",
@@ -5872,7 +6084,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.4.0.48"
+   "cubaseVersion": "1.4.0.48",
+   "desc": "Перформанс-эффекты для лайв-манипуляций лупами: стоу-транзиенты, реверсы, фильтры, стоп-лента",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-morphfilter",
@@ -5894,7 +6108,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Плавный морфинг между двумя фильтрами — живые формантные переходы",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-octaver",
@@ -5916,7 +6132,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Pitch Shift",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Октавер: добавляет копии сигнала на октаву выше и ниже",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-pitch-correct",
@@ -5938,7 +6156,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Pitch Shift",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Автокоррекция высоты тона в реальном времени с выбором гаммы — в стиле Auto-Tune",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-pitchshifter",
@@ -5960,7 +6180,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Pitch Shift",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Питч-шифтер Cubase 15: ±24 полутона, сохранение формант, сатурация Tape/Tube, раздельные каналы",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-stepfilter",
@@ -5982,7 +6204,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Степ-секвенсорный фильтр: 16 шагов частоты среза синхронно темпу",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-tonebooster",
@@ -6004,7 +6228,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Фильтровый буст до 24 дБ выбранной полосы — особенно перед AmpSimulator расширяет набор тембров",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-underwater",
@@ -6026,7 +6252,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Фильтр «подводного» звука: low-pass почти бесконечной крутизны с лоу-фай ресемплингом",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-vocoder",
@@ -6048,7 +6276,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Pitch Shift",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Вокодер Cubase 13: до 24 полос и сайдчейн-вход — робо-вокалы и аналоговая окраска",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-vst-connect-cue-mix",
@@ -6070,7 +6300,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Network",
-   "cubaseVersion": "5.6.10.751"
+   "cubaseVersion": "5.6.10.751",
+   "desc": "Микс cue-мониторинга удалённого музыканта в сессии VST Connect",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vst-connect-monitor",
@@ -6092,7 +6324,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Network",
-   "cubaseVersion": "5.6.10.751"
+   "cubaseVersion": "5.6.10.751",
+   "desc": "Мониторинг удалённого исполнителя в сессии VST Connect",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vst-connect-pro",
@@ -6114,7 +6348,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Network",
-   "cubaseVersion": "5.6.10.751"
+   "cubaseVersion": "5.6.10.751",
+   "desc": "Серверная часть VST Connect PRO: студийное качество записи удалённых музыкантов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vst-connect-se",
@@ -6136,7 +6372,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Network",
-   "cubaseVersion": "5.6.10.751"
+   "cubaseVersion": "5.6.10.751",
+   "desc": "Запись удалённого исполнителя через интернет, входит в комплект Cubase Pro",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-wahwah",
@@ -6158,7 +6396,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Filter",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Вау-вау: педальный фильтр с настраиваемыми крайними положениями",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-modmachine",
@@ -6180,7 +6420,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Легаси-модулятор с LFO и формами волны — предшественник FX Modulator",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-monodelay",
@@ -6202,7 +6444,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Моно-дилей с фильтрами и обратной связью",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-multitap-delay",
@@ -6224,7 +6468,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Многотаповый дилей с отдельными уровнями и панорамами тапов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-pingpongdelay",
@@ -6246,7 +6492,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Пинг-понг дилей — эхо скачет между левым и правым каналом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-stereodelay",
@@ -6268,7 +6516,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Стерео-дилей с раздельными каналами, фильтрами и обратной связью",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-studiodelay",
@@ -6290,7 +6540,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Студийный дилей с модуляцией, фильтрами и синхронизацией с темпом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-black-valve",
@@ -6312,7 +6564,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Винтажный ламповый компрессор Cubase 13: тёплое адаптивное сжатие с характером — вокал, бас, акустика",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-brickwall-limiter",
@@ -6334,7 +6588,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Кирпичный лимитер с жёстким потолком — защита и громкость на шинах и мастере",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-envelopeshaper",
@@ -6356,7 +6612,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Транзиент-шейпер: раздельная настройка атаки и сустейна сигнала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-expander",
@@ -6378,7 +6636,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Экспандер с порогом и отношением — ослабляет тихие участки и расширяет динамику",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-gate",
@@ -6400,7 +6660,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Классический гейт с порогом, атакой и удержанием",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-limiter",
@@ -6422,7 +6684,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Лимитер с lookahead и мягким потолком для контроля пиков",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-maximizer",
@@ -6444,7 +6708,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Лимитер-максимайзер с мягким клипом — финальный подъём громкости",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-midigate",
@@ -6466,7 +6732,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Гейт, открываемый MIDI-нотами, — ритмичные прорезки сигнала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-multibandcompressor",
@@ -6488,7 +6756,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Трёхполосный многополосный компрессор с раздельными настройками полос",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-multibandenvelopeshaper",
@@ -6510,7 +6780,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Многополосный транзиент-шейпер: атака и сустейн по трём полосам",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-multibandexpander",
@@ -6532,7 +6804,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Многополосный экспандер — раздельный контроль динамики полос",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-raiser",
@@ -6554,7 +6828,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Сверхбыстрый лимитер-подъёмник: мгновенная атака даёт плотный звук без накачки",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-squasher",
@@ -6576,7 +6852,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Трёхполосный «сквошер»: одновременное сжатие вверх и вниз — плотный современный звук",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-tube-compressor",
@@ -6598,7 +6876,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Ламповый компрессор с мягкой характеристикой и винтажной окраской",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-ultrashaper",
@@ -6620,7 +6900,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Динамический процессор Cubase 15: транзиент-шейпинг + клип-лимитер + EQ с автогейном в одном",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-vintagecompressor",
@@ -6642,7 +6924,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Винтажный компрессор в духе классических ламповых моделей с фиксированной атакой",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-voxcomp",
@@ -6664,7 +6948,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Однокнопочный вокальный компрессор Cubase 13: мягко приручает вокал, сохраняя ясность и транзиенты",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-vstdynamics",
@@ -6686,7 +6972,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Комбо динамики: гейт, компрессор и лимитер в одном корпусе",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-dj-eq",
@@ -6708,7 +6996,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Трёхполосный EQ в стиле диджейского микшера с полными kill-ручками",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-eq-m5",
@@ -6730,7 +7020,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Винтажный EQ в стиле Pultec MEQ-5: средние частоты с музыкальными бустами и характерной окраской",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-eq-p1a",
@@ -6752,7 +7044,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Программный EQ в стиле Pultec EQP-1A: широкие полосы, ламповый характер, классические бас-прибавки",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-frequency",
@@ -6774,7 +7068,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Флагманский 8-полосный EQ Cubase: динамические полосы, M/S, соло полос, анализатор спектра — хирургия и тон",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-geq-10",
@@ -6796,7 +7092,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Графический 10-полосный EQ с октавными полосами",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-geq-30",
@@ -6818,7 +7116,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Графический 30-полосный EQ с третьоктавными полосами",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-studioeq",
@@ -6840,7 +7140,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Классический 4-полосный параметрический EQ с обрезными фильтрами — рабочая лошадка",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-ambiconverter",
@@ -6862,7 +7164,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools|Ambisonics",
-   "cubaseVersion": "1.5.10.152"
+   "cubaseVersion": "1.5.10.152",
+   "desc": "Конвертер амбисоник-форматов Surround/Ambisonics (порядки B-format) для иммерсивных VR/Atmos-проектов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-smptegenerator",
@@ -6884,7 +7188,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Генератор SMPTE-таймкода для синхронизации оборудования",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-supervision",
@@ -6906,7 +7212,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer|NoOfflineProcess",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Комплект измерителей: осциллограф, спектр, фаза, громкость LUFS — настраиваемые слоты",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-testgenerator",
@@ -6928,7 +7236,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Генератор тест-сигналов: синус, шум, свип — проверка тракта",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-tuner",
@@ -6950,7 +7260,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Тюнер: точная настройка высоты тона инструмента в реальном времени",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-volume",
@@ -6972,7 +7284,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Утилита уровня: точная регулировка громкости и фейдов на треке/шине",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-autopan",
@@ -6994,7 +7308,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Автоматическое панорамирование (синус/треугольник) с настройкой скорости и ширины",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-chopper",
@@ -7016,7 +7332,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Ритмическое гейтирование сигнала в темп трека — «нарезка» для гитар, клавиш, эффектов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-chorus",
@@ -7038,7 +7356,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Классический хорус с ручным управлением глубиной и скоростью модуляции",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-cloner",
@@ -7060,7 +7380,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "До четырёх расстроенных и задержанных «клонов» сигнала — плотный хорус и псевдо-даблтрек",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-flanger",
@@ -7082,7 +7404,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Классический фленжер с обратной связью и тональной окраской",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-fx-modulator",
@@ -7104,7 +7428,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Мощный модулятор: до 6 эффектов в цепочке, которыми управляют LFO, огибающие и секвенсоры",
+   "descSource": "vendor"
   },
   {
    "id": "auto-steinberg-media-technologies-imager",
@@ -7126,7 +7452,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Многополосный контроль стерео-ширины: узкий низ, широкий верх, mono-совместимость",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-metalizer",
@@ -7148,7 +7476,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Фленжер-«металлизатор» с резонансным характерным окрасом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-mix6to2",
@@ -7170,7 +7500,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Surround",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Даунмикс 6 каналов в стерео с уровнями каналов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-mix8to2",
@@ -7192,7 +7524,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Surround",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Даунмикс 8 каналов в стерео с уровнями каналов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-mixerdelay",
@@ -7214,7 +7548,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Surround",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Задержка сигнала канала микшера — выравнивание времени и компенсация",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-monotostereo",
@@ -7236,7 +7572,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Конвертер моно в стерео с настройкой псевдо-стерео",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-phaser",
@@ -7258,7 +7596,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Классический фейзер со стадиями и обратной связью",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-renderer-for-dolby-atmos",
@@ -7280,7 +7620,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "2.1.30.709"
+   "cubaseVersion": "2.1.30.709",
+   "desc": "Рендер Dolby Atmos: мониторинг и даунмикс иммерсивного микса в стерео/бинаурал",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-ringmodulator",
@@ -7302,7 +7644,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Кольцевая модуляция — металлические и колокольные тембры, эффект «робота»",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-rotary",
@@ -7324,7 +7668,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Симулятор ротари-спикера (Лесли) с ускорением ротора",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-stereoenhancer",
@@ -7346,7 +7692,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Расширитель стерео с частотной селекцией и mono-совместимостью",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-studiochorus",
@@ -7368,7 +7716,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Студийный хорус: два независимых генератора с входными фильтрами",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-tranceformer",
@@ -7390,7 +7740,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Ритмический транс-гейт: синхронизированная с темпом амплитудная модуляция",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-tremolo",
@@ -7412,7 +7764,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Тремоло: амплитудная модуляция с выбором формы волны",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vibrato",
@@ -7434,7 +7788,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Вибрато: частотная модуляция с контролем глубины и скорости",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-revelation",
@@ -7456,7 +7812,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Винтажный алгоритмический ревербератор в духе 60-х пластин — характер и простые ручки",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-reverence",
@@ -7478,7 +7836,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Конволюционный ревербератор с большой библиотекой импульсов — реалистичные помещения",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-roomworks",
@@ -7500,7 +7860,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Гибкий алгоритмический ревербератор с расширенным набором параметров",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-roomworks-se",
@@ -7522,7 +7884,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Упрощённая версия RoomWorks — быстрый рум-реверб без лишних ручек",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-shimmer",
@@ -7544,7 +7908,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Шиммер-реверб: мерцающий хвост с поднятым питчем — объёмные пады и эмбиент",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-ampsimulator",
@@ -7566,7 +7932,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Компактный симулятор гитарного усилителя с переключаемыми моделями и тональными ручками — быстрый «гитарный» цвет любому треку",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-bitcrusher",
@@ -7588,7 +7956,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Понижение разрядности и частоты дискретизации — лоу-фай ломка сигнала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-datube",
@@ -7610,7 +7980,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Винтажная лампа: мягкая триодная сатурация для окраски сигнала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-distortion",
@@ -7632,7 +8004,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Базовый дисторшн с управлением drive, тоном и миксом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-distroyer",
@@ -7654,7 +8028,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Дисторшн с фокусом по частотам (Lo/Mid/Hi) и характерным агрессивным драйвом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-grungelizer",
@@ -7676,7 +8052,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion|Generator",
-   "cubaseVersion": "1.7.0.241"
+   "cubaseVersion": "1.7.0.241",
+   "desc": "Лоу-фай деградатор: шум, треск, искажение — «старая плёнка и винил»",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-magneto-ii",
@@ -7698,7 +8076,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Ленточная сатурация: тёплая аналоговая окраска и мягкое сжатие пиков — барабаны, мастер",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-quadrafuzz-v2",
@@ -7720,7 +8100,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Четырёхполосный фузз: дисторшн по полосам с индивидуальными уровнями",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-softclipper",
@@ -7742,7 +8124,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Мягкий клиппер: сатурация пиков вместо жёсткого среза",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vst-amp-rack",
@@ -7764,7 +8148,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Полный гитарный стек: усилители, кабинеты, педали и модели микрофонов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-steinberg-media-technologies-vst-bass-amp",
@@ -7786,7 +8172,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "15.0.30.131"
+   "cubaseVersion": "15.0.30.131",
+   "desc": "Бас-гитарный риг: усилители и кабинеты для записи баса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-tbproaudio-finalloud3",
@@ -7808,7 +8196,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "3.0.30"
+   "cubaseVersion": "3.0.30",
+   "desc": "Финализатор громкости: приводит трек к целевым LUFS и True Peak с лимитером",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-cs5501v2",
@@ -7830,7 +8220,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Channel Strip",
-   "cubaseVersion": "2.10.4"
+   "cubaseVersion": "2.10.4",
+   "desc": "Расширенный канальный стрип: EQ, компрессор, сатурация и гейт в одном",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-dynaride2",
@@ -7852,7 +8244,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "2.0.22"
+   "cubaseVersion": "2.0.22",
+   "desc": "Авторегулятор уровня (gain riding): плагин сам ведёт громкость сигнала",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-gainrider3",
@@ -7874,7 +8268,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "3.0.29"
+   "cubaseVersion": "3.0.29",
+   "desc": "Гейн-райдер: автоматическое выравнивание уровня вокала и речи",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-impress3",
@@ -7896,7 +8292,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "3.5.7"
+   "cubaseVersion": "3.5.7",
+   "desc": "Гибкий компрессор с широким набором характеристик и режимов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-laxlimit4",
@@ -7918,7 +8316,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "4.3.2"
+   "cubaseVersion": "4.3.2",
+   "desc": "Лимитер с оверсемплингом и точным контролем потолка",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-slm2v2",
@@ -7940,7 +8340,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "2.1.18"
+   "cubaseVersion": "2.1.18",
+   "desc": "Умный максимайзер громкости: EBU-совместимый подъём уровня",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-deq6v4",
@@ -7962,7 +8364,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "4.4.5"
+   "cubaseVersion": "4.4.5",
+   "desc": "6-полосный динамический EQ и многополосный компрессор в одном",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-dseq3",
@@ -7984,7 +8388,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "3.9.14"
+   "cubaseVersion": "3.9.14",
+   "desc": "Динамический спектральный EQ: каждая FFT-полоса — независимый динамический бэнд",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-euphonia3",
@@ -8006,7 +8412,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "3.0.22"
+   "cubaseVersion": "3.0.22",
+   "desc": "Спектральный матчинг: подгонка тонального баланса под референс",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-geq12v4",
@@ -8028,7 +8436,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "4.4.19"
+   "cubaseVersion": "4.4.19",
+   "desc": "12-полосный параметрический и графический EQ",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-isol8",
@@ -8050,7 +8460,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "2.9.2"
+   "cubaseVersion": "2.9.2",
+   "desc": "Мониторинг-фильтр мастера: соло полос для проверки баланса микса",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-stiltv2",
@@ -8072,7 +8484,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "2.3.13"
+   "cubaseVersion": "2.3.13",
+   "desc": "Тилт-EQ: одна ручка баланса «темнее — ярче»",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-ablm2",
@@ -8094,7 +8508,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "2.2.12"
+   "cubaseVersion": "2.2.12",
+   "desc": "Сравнение цепочек A/B на выровненной громкости — объективная оценка эффектов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-amm2",
@@ -8116,7 +8532,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "2.1.4"
+   "cubaseVersion": "2.1.4",
+   "desc": "Автоматический микрофонный микшер 64→2 канала: авто-гейн для конференций и театра",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-dpmeter5",
@@ -8138,7 +8556,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "5.3.8"
+   "cubaseVersion": "5.3.8",
+   "desc": "Измеритель громкости LUFS и True Peak с логом",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-dpmeterxt3",
@@ -8160,7 +8580,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "3.1.4"
+   "cubaseVersion": "3.1.4",
+   "desc": "Бродкаст-анализатор громкости: измерение и протокол по стандартам",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-mvmeter2",
@@ -8182,7 +8604,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "2.7.1"
+   "cubaseVersion": "2.7.1",
+   "desc": "Многоканальный измеритель: несколько стерео-каналов в одном окне",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-tbpameter",
@@ -8204,7 +8628,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "1.0.1"
+   "cubaseVersion": "1.0.1",
+   "desc": "Измеритель уровня с настраиваемыми шкалами",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-tbpavolume",
@@ -8226,7 +8652,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.1.1"
+   "cubaseVersion": "1.1.1",
+   "desc": "Утилита громкости: точная регулировка гейна трека и шины",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-st1v2",
@@ -8248,7 +8676,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "2.1.8"
+   "cubaseVersion": "2.1.8",
+   "desc": "Стерео-инструмент: ширина и панорама с контролем mono",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-tbpamove",
@@ -8270,7 +8700,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.1.5"
+   "cubaseVersion": "1.1.5",
+   "desc": "Ритмические эффекты фильтра, гейна и панорамы: два фильтра с модуляцией (LFO, секвенсор, MSEG, сайдчейн)",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-gsatplus",
@@ -8292,7 +8724,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.3.11"
+   "cubaseVersion": "1.3.11",
+   "desc": "Сатурация с гибким управлением гармониками",
+   "descSource": "vendor"
   },
   {
    "id": "auto-tbproaudio-tbpaclip",
@@ -8314,7 +8748,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.3.2"
+   "cubaseVersion": "1.3.2",
+   "desc": "Клиппер: мягкий и жёсткий клип для громкости и окраски",
+   "descSource": "vendor"
   },
   {
    "id": "auto-toontrack-toontrack-audio-sender",
@@ -8336,7 +8772,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "1.1.1"
+   "cubaseVersion": "1.1.1",
+   "desc": "Пересылает аудио из дорожки DAW в приложения Toontrack (Superior Drummer и другие)",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallaplate",
@@ -8358,7 +8796,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.6.3"
+   "cubaseVersion": "1.6.3",
+   "desc": "Пластинчатый реверб: от коротких плотных до бесконечных хвостов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallasupermassive",
@@ -8380,7 +8820,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "4.0.0"
+   "cubaseVersion": "4.0.0",
+   "desc": "Бесплатный: сверхмассивные модулированные ревербы и дилеи — космос одним движком",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallaubermod",
@@ -8402,7 +8844,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "1.1.6"
+   "cubaseVersion": "1.1.6",
+   "desc": "Многотаповый модулированный дилей: хорус, фленжер и эхо в одном движке",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhalladelay",
@@ -8424,7 +8868,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "3.0.5"
+   "cubaseVersion": "3.0.5",
+   "desc": "Универсальный дилей: лента, bucket brigade, реверс, цифра и панч — много режимов в фирменном стиле Valhalla",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallafreqecho",
@@ -8446,7 +8892,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.2.0"
+   "cubaseVersion": "1.2.0",
+   "desc": "Frequency shifter плюс аналоговое эхо в духе Bode: фазовые дрейфы и психоделические текстуры",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallaspacemodulator",
@@ -8468,7 +8916,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.1.6"
+   "cubaseVersion": "1.1.6",
+   "desc": "Фленжер с barber-pole режимами и космической модуляцией",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallaroom",
@@ -8490,7 +8940,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "2.0.5"
+   "cubaseVersion": "2.0.5",
+   "desc": "Универсальный алгоритмический реверб: точные помещения и креативные пространства",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallashimmer",
@@ -8512,7 +8964,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.2.2"
+   "cubaseVersion": "1.2.2",
+   "desc": "Шиммер-реверб: питч-сдвинутые мерцающие хвосты для эмбиента и пост-рока",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-valhalla-dsp-llc-valhallavintageverb",
@@ -8534,7 +8988,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "4.0.5"
+   "cubaseVersion": "4.0.5",
+   "desc": "Винтажные алгоритмические ревербы в духе машин 70-х и 80-х: 3 цветовых режима",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-voxengo-elephant",
@@ -8556,7 +9012,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "5.8"
+   "cubaseVersion": "5.8",
+   "desc": "Прозрачный мастеринг-лимитер Voxengo: режимы, оверсемплинг, дизер и статистика — эталон громкости",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-latency-delay",
@@ -8578,7 +9036,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "2.12"
+   "cubaseVersion": "2.12",
+   "desc": "Бесплатная компенсация задержки плагинов, которые не сообщают о латентности хосту",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-sound-delay",
@@ -8600,7 +9060,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "1.15"
+   "cubaseVersion": "1.15",
+   "desc": "Бесплатная точная задержка в миллисекундах и сэмплах с раздельными mid/side-каналами",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-tempo-delay",
@@ -8622,7 +9084,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Delay",
-   "cubaseVersion": "2.9"
+   "cubaseVersion": "2.9",
+   "desc": "Бесплатный темповый дилей с фильтрами и тремоло-секциями на канал — пинг-понг и винтажные эхо",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-crunchessor",
@@ -8644,7 +9108,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "2.20"
+   "cubaseVersion": "2.20",
+   "desc": "Хрустящий канальный компрессор с ламповым теплом и стилями окраски — силён на бочке EDM",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-deft-compressor",
@@ -8666,7 +9132,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.14"
+   "cubaseVersion": "1.14",
+   "desc": "Компрессор трека и шины: тёплый, чистый и панчевый звук плюс винтажный режим",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-drumformer",
@@ -8688,7 +9156,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.12"
+   "cubaseVersion": "1.12",
+   "desc": "Многополосная обработка барабанов: компрессор-экспандер, сатурация, гейт, EQ и клиппер в одном",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-ebuslim",
@@ -8710,7 +9180,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.11"
+   "cubaseVersion": "1.11",
+   "desc": "Простой кирпичный лимитер-максимайзер для барабанной шины, мастера и защиты выхода",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-lf-max-punch",
@@ -8732,7 +9204,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.16"
+   "cubaseVersion": "1.16",
+   "desc": "Пробой баса: сатурация и саб-гармонический синтезатор — вес и «уфф» для барабанов и баса",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-marquis-compressor",
@@ -8754,7 +9228,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "2.9"
+   "cubaseVersion": "2.9",
+   "desc": "Компрессор/гейт с несколькими качественными режимами и богатым ламповым звуком",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-peakbuster",
@@ -8776,7 +9252,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.8"
+   "cubaseVersion": "1.8",
+   "desc": "Продвинутый многополосный бустер атаки и сглаживатель резонансов — «тёплая» динамика почти для любых звуков",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-polysquasher-3",
@@ -8798,7 +9276,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "3.6"
+   "cubaseVersion": "3.6",
+   "desc": "Прозрачный мастеринг-компрессор-«клей»: управляется только threshold и ratio, идеален перед лимитером",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-soniformer",
@@ -8820,7 +9300,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "3.16"
+   "cubaseVersion": "3.16",
+   "desc": "Продвинутый спектральный мастеринг-процессор динамики с полной визуальной обратной связью",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-transgainer",
@@ -8842,7 +9324,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "1.15"
+   "cubaseVersion": "1.15",
+   "desc": "Транзиент-шейпер: драматичная настройка атаки и сустейна — панч, ясность и полировка",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-voxformer",
@@ -8864,7 +9348,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "2.23"
+   "cubaseVersion": "2.23",
+   "desc": "Полный вокальный канал: гейт, EQ, деэссер, компрессия — вокал одним плагином",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-curveeq",
@@ -8886,7 +9372,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "3.16"
+   "cubaseVersion": "3.16",
+   "desc": "Линейно-фазовый сплайн-EQ со спектральным матчингом и оверлеями — мастеринг-инструмент",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-glisseq",
@@ -8908,7 +9396,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "3.19"
+   "cubaseVersion": "3.19",
+   "desc": "Параметрический EQ с динамическими полосами: бусты «дышат» вместе с музыкой, кросс-трековые спектры",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-harmonieq",
@@ -8930,7 +9420,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "2.12"
+   "cubaseVersion": "2.12",
+   "desc": "Гармонический EQ: гладкое премиальное звучание, хорош для баса и воздуха",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-marvel-geq",
@@ -8952,7 +9444,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.17"
+   "cubaseVersion": "1.17",
+   "desc": "Бесплатный линейно-фазовый 16-полосный графический EQ с mid/side и рисованием кривой от руки",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-overtone-geq",
@@ -8974,7 +9468,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.19"
+   "cubaseVersion": "1.19",
+   "desc": "Бесплатный 7-полосный гармонический графический EQ — окраска при эквализации микса",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-primeeq",
@@ -8996,7 +9492,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.9"
+   "cubaseVersion": "1.9",
+   "desc": "Лёгкий в настройке параметрический EQ со встроенным анализатором спектра",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-teote",
@@ -9018,7 +9516,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.16"
+   "cubaseVersion": "1.16",
+   "desc": "Автоматический спектральный балансировщик для сведения и мастеринга — тональный баланс без ручной возни",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-teq-421",
@@ -9040,7 +9540,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "1.4"
+   "cubaseVersion": "1.4",
+   "desc": "Бесплатный тройной EQ: мягкая гармоническая окраска и «присутствие» — хорош на акустике",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-anspec",
@@ -9062,7 +9564,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "1.9"
+   "cubaseVersion": "1.9",
+   "desc": "Бесплатный аналоговый по стилю анализатор спектра — плавная картинка в духе аналоговых приборов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-beeper",
@@ -9084,7 +9588,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "2.14"
+   "cubaseVersion": "2.14",
+   "desc": "Бесплатная утилита: вставляет короткие бипы, шумовые вспышки или тишину — защита материала от несанкционированного использования",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-bms",
@@ -9106,7 +9612,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "2.7"
+   "cubaseVersion": "2.7",
+   "desc": "Система управления басом для surround: оценка низких частот в не-LFE каналах при мастеринге",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-correlometer",
@@ -9128,7 +9636,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "1.9"
+   "cubaseVersion": "1.9",
+   "desc": "Бесплатный многополосный коррелометр: до 64 спектральных полос — мгновенный поиск фазовых проблем",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-pha-979",
@@ -9150,7 +9660,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Tools",
-   "cubaseVersion": "2.13"
+   "cubaseVersion": "2.13",
+   "desc": "Фазовое выравнивание и поворот фазы трека + многополосный коррелометр для связности микса",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-span",
@@ -9172,7 +9684,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "3.24"
+   "cubaseVersion": "3.24",
+   "desc": "Легендарный бесплатный FFT-анализатор спектра: статистика, корреляция, замер EBU R128",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-span-plus",
@@ -9194,7 +9708,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "1.25"
+   "cubaseVersion": "1.25",
+   "desc": "Расширенный SPAN: широкие режимы просмотра, статистика и импорт/экспорт спектров в реальном времени",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-msed",
@@ -9216,7 +9732,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "3.13"
+   "cubaseVersion": "3.13",
+   "desc": "Бесплатный mid-side кодер/декодер с уровнями и индикацией стерео",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-shumovick",
@@ -9238,7 +9756,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "2.4"
+   "cubaseVersion": "2.4",
+   "desc": "Лоу-фай шумовая подложка: интересный спецэффект для битов, синтов, басов и даже миксов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-spatifier",
@@ -9260,7 +9780,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "1.11"
+   "cubaseVersion": "1.11",
+   "desc": "Mono-в-стерео пространственник: 16-полосное формирование, полная mono-совместимость, нулевая латентность",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-stereo-touch",
@@ -9282,7 +9804,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "2.19"
+   "cubaseVersion": "2.19",
+   "desc": "Бесплатное стерео-расширение mono-треков классическим mid/side-методом — без даблтрекинга",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-water-chorus",
@@ -9304,7 +9828,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
-   "cubaseVersion": "1.2"
+   "cubaseVersion": "1.2",
+   "desc": "Стерео-хорус: «водяная» модуляция, расширение стерео и оттенки фленжера — очень плавный",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-oldskoolverb",
@@ -9326,7 +9852,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "2.14"
+   "cubaseVersion": "2.14",
+   "desc": "Бесплатный классический стерео-реверб: от пластины до зала, технически простой и оптимальный",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-oldskoolverb-plus",
@@ -9348,7 +9876,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "1.7"
+   "cubaseVersion": "1.7",
+   "desc": "OldSkoolVerb плюс пространственный модуль: плотные пластины и залы с резонансной кромкой",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-sobor",
@@ -9370,7 +9900,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "3.4"
+   "cubaseVersion": "3.4",
+   "desc": "Стерео-реверб: пышные, естественные и широкие хвосты при минимуме настроек — работает даже на басу",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-boogex",
@@ -9392,7 +9924,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "3.8"
+   "cubaseVersion": "3.8",
+   "desc": "Бесплатный гитарный усилитель с кабинетом на свёртке (IR), гейтом и ревербом",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-crtiv-tape-bus",
@@ -9414,7 +9948,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.8"
+   "cubaseVersion": "1.8",
+   "desc": "Сатурация катушечной ленты: контроль насыщения и клипа, флаттер — сглаживает середину и верх",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-ovc-128",
@@ -9436,7 +9972,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.14"
+   "cubaseVersion": "1.14",
+   "desc": "128-кратно оверсемпленный клиппер: самый чистый мягкий/жёсткий клип — напарник мастеринг-лимитера",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-powershaper",
@@ -9458,7 +9996,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.6"
+   "cubaseVersion": "1.6",
+   "desc": "Многоступенчатая сатурация: десятки ступеней — от тонкого присутствия до экстримального драйва",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-shinechilla",
@@ -9480,7 +10020,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "1.6"
+   "cubaseVersion": "1.6",
+   "desc": "Генератор гармоник (2-я, 3-я, 4-я) с подмешиванием к сухому сигналу — креативный саунд-дизайн",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-tube-amp",
@@ -9502,7 +10044,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "2.16"
+   "cubaseVersion": "2.16",
+   "desc": "Бесплатная ламповое насыщение: от мягкого аналогового свечения до агрессивного овердрайва",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-varisaturator",
@@ -9524,7 +10068,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "2.7"
+   "cubaseVersion": "2.7",
+   "desc": "Двухполосная/широкополосная сатурация и максимайзер громкости: ламповый и цифровой шейперы",
+   "descSource": "vendor"
   },
   {
    "id": "auto-voxengo-warmifier",
@@ -9546,7 +10092,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "2.9"
+   "cubaseVersion": "2.9",
+   "desc": "Ламповое тепло: 7 выбираемых типов ламп для аналоговой окраски треков и миксов",
+   "descSource": "vendor"
   },
   {
    "id": "auto-waves-gw-mixcentric-stereo",
@@ -25078,7 +25626,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx",
-   "cubaseVersion": "2.1.2"
+   "cubaseVersion": "2.1.2",
+   "desc": "FX-версия Serum 2: осцилляторы, фильтры и эффекты Serum как полноценный процессор эффектов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-youlean-youlean-loudness-meter-2",
@@ -25100,7 +25650,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
-   "cubaseVersion": "2.5.12"
+   "cubaseVersion": "2.5.12",
+   "desc": "Измеритель громкости: LUFS и True Peak, короткая, моментальная и интегральная шкалы",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12",
@@ -25122,7 +25674,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Мастеринг-комбайн iZotope: все модули от EQ до Maximizer в одном плагине",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-master-rebalance",
@@ -25144,7 +25698,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Mastering",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль перебалансировки стемов готового микса (вокал, бас, ударные) без исходников",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-clipper",
@@ -25166,7 +25722,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Restoration",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль клиппинга Neutron 5: мягкий и жёсткий клип до лимитера",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-density",
@@ -25188,7 +25746,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Restoration",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль гармонической плотности Neutron 5: сатурация, добавляющая телу и связности",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-phase",
@@ -25210,7 +25770,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Restoration",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль фазовой коррекции Neutron 5: выравнивание многоканальных микрофонов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-compressor",
@@ -25232,7 +25794,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль компрессора Neutron 5: прозрачное и характерное сжатие с сайдчейном",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-gate",
@@ -25254,7 +25818,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль гейта Neutron 5: чистка шумов и утечек",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-transient-shaper",
@@ -25276,7 +25842,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль транзиент-шейпера Neutron 5: раздельные атака и сустейн",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-dynamic-eq",
@@ -25298,7 +25866,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Динамический EQ Ozone: полосы, реагирующие на уровень сигнала",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-dynamics",
@@ -25320,7 +25890,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль динамики Ozone: компрессор, лимитер и гейт с многополосным режимом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-impact",
@@ -25342,7 +25914,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль Impact: транзиент-подчёркивание панча микса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-maximizer",
@@ -25364,7 +25938,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Финальный лимитер-максимайзер Ozone с алгоритмами IRC",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-spectral-shaper",
@@ -25386,7 +25962,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Спектральный шейпер: сглаживание резонансов по полосам",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-unlimiter",
@@ -25408,7 +25986,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль Unlimiter: восстанавливает динамику перелимитированных записей",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-vintage-compressor",
@@ -25430,7 +26010,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Винтажный компрессор Ozone: характерное сжатие в стиле старых моделей",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-vintage-limiter",
@@ -25452,7 +26034,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Винтажный лимитер Ozone: классический характер потолка",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-vintage-tape",
@@ -25474,7 +26058,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Винтажная лента Ozone: плёночная окраска микса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-tonal-balance-control-3",
@@ -25496,7 +26082,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "3.0.0"
+   "cubaseVersion": "3.0.0",
+   "desc": "Контроль тонального баланса: спектр микса против целевых кривых жанров",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5",
@@ -25518,7 +26106,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Микс-комбайн iZotope: полный набор модулей от EQ до Sculptor для трека, шины и мастера",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-equalizer",
@@ -25540,7 +26130,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль EQ Neutron 5: до 12 полос с динамическими режимами",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-sculptor",
@@ -25562,7 +26154,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль Sculptor: спектральное преобразование тембра по пресетам-«фасонам»",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-unmask",
@@ -25584,7 +26178,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль Unmask: автоматически убирает маскировку трека соседним сигналом",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-visual-mixer",
@@ -25606,7 +26202,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль визуального микшера: уровни, панорама и ширина треков в одном окне",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-bass-control",
@@ -25628,7 +26226,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль контроля низа: раздельная обработка саба и баса для плотного фундамента",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-clarity",
@@ -25650,7 +26250,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль Clarity: спектральное подчёркивание ясности и «дороговизны» микса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-equalizer",
@@ -25672,7 +26274,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль EQ Ozone 12: до 16 полос, mid/side, линейная фаза",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-low-end-focus",
@@ -25694,7 +26298,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль фокуса низа: очерчивает бас так, чтобы он читался на любых системах",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-match-eq",
@@ -25716,7 +26322,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль подгонки спектра микса под референс",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-stabilizer",
@@ -25738,7 +26346,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Умный стабилизатор тонального баланса микса",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-stem-eq",
@@ -25760,7 +26370,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "EQ по стемам: раздельные полосы для вокала, баса и ударных в мастер-сигнале",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-vintage-eq",
@@ -25782,7 +26394,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|EQ",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Винтажный EQ Ozone: тёплые полосы в духе старых консолей",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-imager",
@@ -25804,7 +26418,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль стерео-образа Ozone: многополосная ширина с контролем mono",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-neutron-5-exciter",
@@ -25826,7 +26442,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "5.2.0"
+   "cubaseVersion": "5.2.0",
+   "desc": "Модуль эксайтера Neutron 5: гармоническое оживление верхов",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-izotope-ozone-12-exciter",
@@ -25848,7 +26466,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
-   "cubaseVersion": "12.1.0"
+   "cubaseVersion": "12.1.0",
+   "desc": "Модуль эксайтера Ozone: гармоника для блеска и плотности",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-fabfilter-pro-c-3",
@@ -26023,7 +26643,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
-   "cubaseVersion": "3.0.2.0"
+   "cubaseVersion": "3.0.2.0",
+   "desc": "Компрессор FabFilter нового поколения: чистые и характерные стили, развитый сайдчейн и точный детектор",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-fabfilter-pro-r-2",
@@ -26107,7 +26729,9 @@
    "standalone": false,
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
-   "cubaseVersion": "2.0.6.0"
+   "cubaseVersion": "2.0.6.0",
+   "desc": "Алгоритмический реверб FabFilter нового поколения: импульсы, surround и внешний спектр",
+   "descSource": "knowledge"
   },
   {
    "id": "auto-plugin-alliance-unfiltered-audio-dent-2",

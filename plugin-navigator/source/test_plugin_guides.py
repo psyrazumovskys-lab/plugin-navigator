@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB['version'] == '3.1.0'
+assert DB['version'] == '3.2.0'
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
@@ -131,13 +131,31 @@ print({
     'exact_product_pages': DB['coverage']['officialExactProductPages'],
 })
 
-# Авто-карточки (3.1.0): из отчёта Cubase пользователя; честный минимум вместо курированного гайда.
+# Авто-карточки (3.1.0-3.2.0): из отчёта Cubase пользователя; честный минимум вместо курированного гайда.
 known_categories = {p['category'] for p in curated}
 for plugin in auto:
     assert not plugin.get('guide'), plugin['name']
-    assert plugin['description'] and len(plugin['description']) >= 60, plugin['name']
+    assert plugin['description'] and len(plugin['description']) >= (40 if plugin.get('descSource') else 60), plugin['name']
     assert 'авто' in plugin['note'].lower(), plugin['name']
     assert plugin['category'] in known_categories, plugin['name']
     assert plugin['familyKey'] in {f['key'] for f in DB['families']}, plugin['name']
     assert plugin['kind'] and plugin['search'], plugin['name']
 print('auto cards OK:', len(auto))
+# 3.2.0: индивидуальные описания авто-карточек (все вендоры, кроме Waves и Plugin Alliance).
+pending_vendors = {'Waves', 'Plugin Alliance'}
+with_desc = [p for p in auto if p.get('descSource')]
+for p in auto:
+    if p['developer'] not in pending_vendors:
+        assert p.get('descSource') in ('vendor', 'knowledge'), p['name']
+        assert len(p['description']) >= 40, p['name']
+        assert 'desc' not in p, p['name']
+        tokens = p['search'].casefold().split()
+        assert any(len(w) > 6 and w in tokens for w in p['description'].casefold().split()), p['name']
+descs = [p['description'] for p in with_desc]
+assert len(set(descs)) == len(descs), 'описания должны быть уникальными'
+vendor_n = sum(1 for p in auto if p.get('descSource') == 'vendor')
+assert vendor_n >= 130, vendor_n
+assert DB['coverage']['autoDesc'] == len(with_desc)
+assert 'индивидуальными описаниями' in DB['coverage']['mode']
+print('auto descriptions OK:', len(with_desc), '(vendor:', vendor_n, ')')
+
