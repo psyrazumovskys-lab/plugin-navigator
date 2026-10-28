@@ -57,7 +57,7 @@ assert "slice(0,8000)" in HTML and "max_tokens:aiNP(800)" in HTML
 # Ollama connector (2.7.1): второй движок рядом с WebLLM. Использует тот же
 # строгий retrieval-контекст и system prompt; стриминг через локальный /api/chat.
 OLLAMA_REPORT = (
-    ROOT.parent / "reports" / "Plugin_Navigator_v3.2.0_Local_AI_Report.md"
+    ROOT.parent / "reports" / "Plugin_Navigator_v3.2.1_Local_AI_Report.md"
 ).read_text(encoding="utf-8")
 for marker in (
     "aiOllamaPing",
@@ -192,14 +192,22 @@ for marker in (
     "Авто-семейство из отчёта Cubase",
 ):
     assert marker in SOURCE and marker in HTML, marker
+# 3.2.1: фирменный значок приложения (favicon в HTML, иконка окна, иконка EXE).
+assert '<link rel="icon" type="image/svg+xml"' in HTML, "favicon"
+WIN_CFG = json.loads(
+    (ROOT / "Plugin_Navigator_Windows_Source" / "neutralino.config.json").read_text(encoding="utf-8")
+)
+assert WIN_CFG["modes"]["window"]["icon"] == "/resources/icons/appIcon.png", "window icon"
+ICONS = ROOT / "Plugin_Navigator_Windows_Source" / "resources" / "icons"
+assert (ICONS / "appIcon.png").exists() and (ICONS / "appIcon.ico").exists(), "icon files"
 assert "Движок локального ИИ" in HTML
 assert "Ollama на этом компьютере" in HTML
 assert "Строгая защита фактов" in HTML
-assert "Ollama" in OLLAMA_REPORT and "3.2.0" in OLLAMA_REPORT
+assert "Ollama" in OLLAMA_REPORT and "3.2.1" in OLLAMA_REPORT
 
 print(
     json.dumps(
-        {"status": "PASS", "version": "3.2.0", "model": MODEL_ID, "ollama": True},
+        {"status": "PASS", "version": "3.2.1", "model": MODEL_ID, "ollama": True},
         ensure_ascii=False,
     )
 )
