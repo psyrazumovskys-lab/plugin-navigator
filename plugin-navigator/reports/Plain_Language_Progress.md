@@ -29,12 +29,14 @@
 
 ## Прогресс
 
+Сводка: **63/1543 карточек (4,1 %), 402 ручки** — партии 1–3 (все с блоком diff).
+
 - [x] Инфраструктура: схема, слияние, UI, тест, счётчики (28.10.2026)
 - [x] Партия 1 — топ по цепочкам, FabFilter (28.10.2026, стиль 2.0 после ревью пользователя): Pro-Q 3 (9 ручек, 44 цепочки), Pro-C 2 (9 ручек, 16 цепочек), Saturn 2 (8 ручек, 13 цепочек). Источники: мануалы FabFilter + обзоры MusicRadar, MusicManta, SonicScoop, MixOnline, MusicProductionWiki (таблицы типовых настроек).
 - [x] Схема v3: обязательный блок «Чем отличается от похожих» (UI + тест); заполнен для всех 13 готовых карточек (28.10.2026)
 - [x] Партия 2 — топ по цепочкам, не-FabFilter (28.10.2026, 10 карточек / 64 ручки): Newfangled Saturate (16 цепочек), Waves F6 (9), Room Service (9), Pro-DS (8), HG-2 (7), Decapitator (6), SPL HawkEye (6), Pro-G (5), MC77 (5), SuperPlate (5). Источники: мануалы Eventide/Newfangled, Waves, FabFilter, SPL, Soundtoys + обзоры SOS, DJBooth, Barry Rudolph, CDM, MIDI Audio Expert, KVR.
-- [ ] Партия 3 — топ по цепочкам, остаток: Cactus Clipper (5), EchoBoy (5), bx_refinement/V3 (5), Gem Dopamine (5), Pro-L 2 (5), Pro-R (5), Gem Comp LA (5), AMEK EQ 200 (5), Metric AB (5), PanMan (4), MicroShift (4), Maag EQ4 (4) Newfangled Saturate (16), Waves F6 (9), Room Service (9), Pro-DS (8), HG-2 (7), Decapitator (6), HawkEye (6), Pro-G (5), MC77 (5), SuperPlate (5), Cactus Clipper (5), EchoBoy (5), bx_refinement (5), Dopamine (5), Pro-L 2 (5), Pro-R (5), Gem Comp LA (5), AMEK EQ 200 (5), Metric AB (5), PanMan/MicroShift/Maag EQ4 (4)
-- [ ] Партии 3–N — остальные курированные по категориям (Dynamics → EQ → Saturation → Cleanup → Reverb/Delay → Mod → Metering → Channel strips)
+- [x] Партия 3 — топ по цепочкам, 50 карточек / 312 ручек (29.10.2026): Cactus Clipper, EchoBoy, bx_refinement/V3, Gem Dopamine, Pro-L 2, Pro-R, Gem Comp LA, AMEK EQ 200, Metric AB, PanMan, Maag EQ4, MicroShift, FilterFreak 2, Dangerous BAX EQ, InPhase, nvelope, H-Reverb, API 2500, Pro-MB, CINEFELT, Erebos, UltraPump, Abbey Road Chambers, DUEL LT, API 550B, SPL Iron, J37 Tape, dbx 160, Smack Attack, Little Plate, API 550A, Trans-X, PuigChild 670, Devil-Loc Deluxe, RESTRUKT, bx_townhouse, Melodyne, Renaissance Vox, Sibilance, Double Dare, GilderVox, H-Delay, PianoCentric, Timeless 3, SILO, TCL-2, IR-1, SpecOps, Dangerous Compressor, bx_control V2. Источники: мануалы Waves/FabFilter/Soundtoys/API/Plugin Alliance/Celemony + обзоры SOS, MusicRadar, TapeOp, Sweetwater, Gearspace, Logic Fiends, MixOnline, Pluginerds, audioloom, rekkerd, KVR, audiorift, audiiartist, gregkocis.
+- [ ] Партии 4–N — остальные курированные по категориям (Dynamics → EQ → Saturation → Cleanup → Reverb/Delay → Mod → Metering → Channel strips)
 - [ ] Плагины из отчёта Cubase (1178): подробные карточки той же глубины — what/why/hear/diff по официальным страницам и мануалам вендоров, ручки по данным вендора или семейства (с честной пометкой уровня)
 - [ ] Финал: 1543/1543 подробных карточек → сборка релиза 3.4.0, зипы, диск, каталог v45
 

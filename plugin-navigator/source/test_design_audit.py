@@ -83,5 +83,6 @@ assert contrast('#eef4ff','#0c111b')>=7
 assert contrast('#9dadc3','#121a28')>=4.5
 
 # Keep the autonomous program in a practical size range.
-assert len(html.encode())<12_000_000
+# 30 MB: запас под кампанию «Простым языком» (1543 подробные карточки ≈ 21 МБ прогноз), всё ещё ловит runaway-дублирование.
+assert len(html.encode())<30_000_000
 print({'status':'PASS','version':DB['version'],'steps':len(steps),'necessity':dict(necessity),'static_ids':len(ids),'html_bytes':len(html.encode()),'contrast_text':round(contrast('#eef4ff','#0c111b'),2),'contrast_muted':round(contrast('#9dadc3','#121a28'),2)})
