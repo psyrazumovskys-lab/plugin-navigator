@@ -57,7 +57,7 @@ assert "slice(0,8000)" in HTML and "max_tokens:aiNP(800)" in HTML
 # Ollama connector (2.7.1): второй движок рядом с WebLLM. Использует тот же
 # строгий retrieval-контекст и system prompt; стриминг через локальный /api/chat.
 OLLAMA_REPORT = (
-    ROOT.parent / "reports" / "Plugin_Navigator_v3.3.1_Local_AI_Report.md"
+    ROOT.parent / "reports" / "Plugin_Navigator_v3.3.2_Local_AI_Report.md"
 ).read_text(encoding="utf-8")
 for marker in (
     "aiOllamaPing",
@@ -199,6 +199,9 @@ for marker in (
     "Авто · ИИ сам решает",
     "orpheus|allam",
     "qwen/qwen3.8-27b",
+    # 3.3.2: группировка коллекции по категориям + короткие рассуждения gpt-oss.
+    "aiOwnedSummary",
+    "reasoning_effort",
     # 3.1.0-3.2.0: каталог пополнен авто-карточками из отчёта Cubase.
     "autoCard",
     "АВТО-КАРТОЧКА: добавлена из отчёта Cubase",
@@ -216,11 +219,11 @@ assert (ICONS / "appIcon.png").exists() and (ICONS / "appIcon.ico").exists(), "i
 assert "Движок локального ИИ" in HTML
 assert "Ollama на этом компьютере" in HTML
 assert "Строгая защита фактов" in HTML
-assert "Ollama" in OLLAMA_REPORT and "3.3.1" in OLLAMA_REPORT
+assert "Ollama" in OLLAMA_REPORT and "3.3.2" in OLLAMA_REPORT
 
 print(
     json.dumps(
-        {"status": "PASS", "version": "3.3.1", "model": MODEL_ID, "ollama": True},
+        {"status": "PASS", "version": "3.3.2", "model": MODEL_ID, "ollama": True},
         ensure_ascii=False,
     )
 )
