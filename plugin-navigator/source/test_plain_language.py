@@ -23,7 +23,7 @@ n_ctl = 0
 for name, entry in (PLAIN.get("plugins") or {}).items():
     p = plugins.get(name)
     assert p, f"плагина нет в базе: {name}"
-    for field in ("what", "why", "hear"):
+    for field in ("what", "why", "hear", "diff"):
         value = entry.get(field)
         assert isinstance(value, str) and value.strip(), f"{name}: пустое поле {field}"
     assert isinstance(entry.get("sources"), list), f"{name}: sources должен быть списком"
