@@ -1,7 +1,7 @@
 {
   "name": "plugin-navigator-windows-build",
   "private": true,
-  "version": "3.3.0",
+  "version": "3.3.1",
   "type": "module",
   "description": "Reproducible Windows packaging tools for Plugin Navigator",
   "devDependencies": {

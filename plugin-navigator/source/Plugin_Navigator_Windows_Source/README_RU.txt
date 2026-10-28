@@ -1,4 +1,4 @@
-PLUGIN NAVIGATOR 3.3.0 — WINDOWS x64
+PLUGIN NAVIGATOR 3.3.1 — WINDOWS x64
 
 Этот каталог содержит конфигурацию и воспроизводимые инструменты упаковки Plugin Navigator в оболочку Neutralinojs 6.9.0.
 
@@ -6,14 +6,15 @@ PLUGIN NAVIGATOR 3.3.0 — WINDOWS x64
 - resources/index.html
 - resources/ai/worker.js
 - WebLLM 0.2.84 копируется из node_modules внутрь EXE во время сборки
-- версия: 3.3.0
-- HTML совпадает с Plugin_Navigator_Full_v3.3.0.html
+- версия: 3.3.1
+- HTML совпадает с Plugin_Navigator_Full_v3.3.1.html
 
 ЛОКАЛЬНЫЙ ИИ
 - модель: Qwen3.5 2B Q4 (`Qwen3.5-2B-q4f16_1-MLC`)
 - движок WebLLM встроен в Windows-приложение
 - веса модели около 1,1 ГБ загружаются пользователем один раз
 - после загрузки модель хранится в WebView2 cache и работает без облачного сервера
+- опционально: Ollama на этом компьютере и облачный Groq Cloud (бесплатный тариф, API-ключ)
 - без WebGPU весь обычный справочник и Помощник порядка продолжают работать
 
 ЦЕЛЕВАЯ СИСТЕМА
