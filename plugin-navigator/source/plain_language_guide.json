@@ -24329,6 +24329,1167 @@
      "tooFar": "—"
     }
    ]
+  },
+  "ANIMATE": {
+   "what": "Мультиэффект Mastering The Mix из четырёх независимых модулей: Expand (расширение/upward-компрессия), Punch (транзиент-шейпинг), Ignite (сатурация), Grow (стерео-ширина). Фильтр выбирает, какие частоты обрабатываются; M/S и L/R режимы, сайдчейн-вход.",
+   "why": "«Швейцарский нож» для оживления: кик и бас становятся толще и панчевее, хэты — ярче (отзывы). Фильтр зоны воздействия — «секретный соус» креативности.",
+   "hear": "Используйте по чуть-чуть: PTE предупреждает, что эффект легко пережать, но зона со слышимой границей sweet spot понятна. Punch на mid-канале микса «делает его pop» (Gearspace).",
+   "diff": "Waves Vitamin — многополосное возбуждение; ANIMATE — четыре разных машины в одном окне с частотным фокусом. Smack Attack (в слое) — только транзиенты; здесь Punch — один из четырёх модулей.",
+   "sources": [
+    "https://www.masteringthemix.com/products/animate",
+    "https://www.musicradar.com/reviews/mastering-the-mix-animate",
+    "https://gearspace.com/threads/mastering-the-mix-releases-animate-plugin.1229642/"
+   ],
+   "controls": [
+    {
+     "name": "Expand",
+     "plain": "Вверх-расширение: тихое громче без сжатия громкого.",
+     "turn": "Оживляет затухания и хвосты.",
+     "start": "Мало",
+     "tooFar": "Перебор — дыхание шума."
+    },
+    {
+     "name": "Punch",
+     "plain": "Транзиент-шейпер.",
+     "turn": "На mid-канале микса — эффект pop (Gearspace).",
+     "start": "Умеренно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ignite",
+     "plain": "Сатурация/дисторшн.",
+     "turn": "«Фантастическая — стоит всей цены» (Gearspace).",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Grow",
+     "plain": "Стерео-расширение.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Frequency Filter",
+     "plain": "24 дБ/окт фильтр зоны воздействия (какие частоты обрабатываются).",
+     "turn": "Только верх — Grow без размытия низа; только низ — Expand на басе.",
+     "start": "По задаче",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output + Level Match",
+     "plain": "Выход с указателем выравнивания громкости.",
+     "turn": "Сверьте с оригиналом по громкости перед A/B.",
+     "start": "По указателю",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / L/R",
+     "plain": "Режимы обработки: середина/края или левый/правый.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "BASSROOM": {
+   "what": "Финальный микс/мастеринг-EQ для низа: делит низ на 4 полосы и предлагает, куда их двигать — цели основаны на анализе лучших миксов по жанрам (или вашем референсе). 3D-интерфейс: частоты по вертикали, усиление — глубина.",
+   "why": "Низ — главная проблема сведения: BASSROOM даёт проверенные цели и прозрачные фильтры (минимум фазовых и транзиентных искажений — лучше линейно-фазовых на низах). «Починил низ за 2 минуты» (Gearspace).",
+   "hear": "Полосы по ±6 dB максимум — «не безумно»; EQ прозрачный. Анализ хоруса референса → цели → подгонка своей низшей зоны.",
+   "diff": "MIXROOM — то же для середины/верха (320 Гц+). Обычный EQ-матчинг по пикам не работает; здесь алгоритм восприятия баланса человеческим ухом (заявка MTM).",
+   "sources": [
+    "https://www.reddit.com/r/audioengineering/comments/1jcrzkk/master_the_mix_bassroom_its_too_good/",
+    "https://plugindeals.org/2019/06/15/review-bassroom-by-mastering-the-mix/",
+    "https://gearspace.com/threads/mastering-the-mix-releases-bassroom-plugin.1267472/"
+   ],
+   "controls": [
+    {
+     "name": "Band Gains (×4)",
+     "plain": "Четыре полосы низа (до ±6 dB), глубина в 3D-комнате.",
+     "turn": "Двигайте к подсвеченным целям на стенах комнаты.",
+     "start": "По целям",
+     "tooFar": "Всё в предел — сверяйте ушами."
+    },
+    {
+     "name": "Q",
+     "plain": "Ширина полос.",
+     "turn": "Регулирует, насколько локально правка (RJHollins: учиться пользоваться).",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Preset / Genre Targets",
+     "plain": "Цели по жанрам (анализ лучших миксов).",
+     "turn": "Или создайте свою цель из референса.",
+     "start": "Жанр трека",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Analysis",
+     "plain": "Загрузка/захват референса (хорус) для своей цели.",
+     "turn": "Смотрите на хорус — там бас представлен лучше всего.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output + Level Match",
+     "plain": "Выход с указателем громкости.",
+     "turn": "—",
+     "start": "По указателю",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "FUSER": {
+   "what": "Инструмент Mastering The Mix для разрешения конфликтов: умное обнаружение стычек частот, баланс громкости, фазовая оптимизация (авто-поворот фазы на 360°, не только 180° flip) и M/S-сайдчейн-дакинг.",
+   "why": "Кик против баса — классика: FUSER находит конфликт, показывает, что срезать, и фазово выравнивает слои (два кика, 808+кик). «Спасал меня столько раз» (отзывы).",
+   "hear": "Phase Analyze автоматически подбирает оптимальный поворот фазы при слоении похожих звуков; сайдчейн-дакинг режет только конфликтующую зону (видно и слышно, что срезается).",
+   "diff": "Waves C6-сайдчейн — ручной дакинг полосой; FUSER — авто-детект + фаза. X-FDBK (в слое) ищет обратную связь, не конфликт кик/бас.",
+   "sources": [
+    "https://www.masteringthemix.com/products/fuser",
+    "https://equipboard.com/items/mastering-the-mix-fuser",
+    "https://audiodeluxe.com/products/mastering-mix-fuser"
+   ],
+   "controls": [
+    {
+     "name": "Conflict Detection / Resolve",
+     "plain": "Автопоиск конфликтных зон и стартовое решение.",
+     "turn": "Кнопка Resolve — безопасная отправная, дальше руками.",
+     "start": "Scan",
+     "tooFar": "—"
+    },
+    {
+     "name": "Phase Analyze",
+     "plain": "Автоматический фазовый поворот (полный 360°).",
+     "turn": "Для слоёв (кик+кик, кик+808) — любимая функция пользователей.",
+     "start": "Analyze",
+     "tooFar": "—"
+    },
+    {
+     "name": "Nodes (ducking)",
+     "plain": "Ручные узлы среза/дакинга на частотном графе (M/S).",
+     "turn": "Создавайте свои узлы, включая услышанное.",
+     "start": "Авто-узлы",
+     "tooFar": "—"
+    },
+    {
+     "name": "Threshold",
+     "plain": "Порог сайдчейн-дакинга.",
+     "turn": "Минимальная атака может пропускать часть транзиентов (замечание обзора) — для бочки следите.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Input Gain / Level Match",
+     "plain": "Выравнивание относительной громкости источников.",
+     "turn": "Критично для честного сравнения до/после.",
+     "start": "По указателю",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "LEVELS": {
+   "what": "Метринг-плагин Mastering The Mix: секции громкости/хедрума, стерео-поля (вектроскоп), бас-пространства (корреляция низа), динамики (DR/PSR). Всё «светофорное»: зелёное — норм, красное — проблема.",
+   "why": "«Незаменимый» (4.94/5, 292 отзыва): не девять плагинов, а одно окно проверки микса перед отправкой; обучающее — подсвечивает то, что уши пропустили.",
+   "hear": "Не обрабатывает звук — измеряет. Пороги настраиваются (для электроники DR ниже); красный — повод разобраться, не приговор.",
+   "diff": "Youlean Loudness Meter 2 — LUFS/True Peak; LEVELS — панель смеси: громкость+стерео+бас+динамика сразу. Session Inspector — аудит сессии, LEVELS — аудит звука на выходе.",
+   "sources": [
+    "https://www.masteringthemix.com/products/levels",
+    "https://judge.me/reviews/stores/www.masteringthemix.com/products/levels",
+    "https://ra.co/reviews/19570"
+   ],
+   "controls": [
+    {
+     "name": "Headroom / LUFS",
+     "plain": "Пик и громкость; зелёная зона по выбранному стандарту.",
+     "turn": "Для электроники ориентир -12…-8 dB headroom (RA).",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Field",
+     "plain": "Вектроскоп + предупреждения о слишком широкой картине.",
+     "turn": "Красный — картина ушла за безопасную ширину.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bass Space",
+     "plain": "Корреляция и энергия низа: сколько места занимает бас.",
+     "turn": "Проверяйте после вырезов на бочке/басе.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics (DR/PSR)",
+     "plain": "Динамический диапазон; порог настраивается.",
+     "turn": "Для электроники ставьте ниже дефолтных 12 DR.",
+     "start": "12 DR",
+     "tooFar": "—"
+    },
+    {
+     "name": "Settings (thresholds)",
+     "plain": "Настройка порогов срабатывания.",
+     "turn": "Метры должны соответствовать жанру, не только «правилам».",
+     "start": "По умолчанию",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MIXROOM": {
+   "what": "EQ для середины и верха (от 320 Гц) от Mastering The Mix: 3D-интерфейс как у BASSROOM, «умные полосы» (Add Smart Bands) под целевую кривую по жанру/каналу или вашему референсу, M/S на полосу, level-match.",
+   "why": "Быстрый старт в «профессиональный» тон: не полный авт-матчинг, а несколько понятных полос, от которых можно учиться (Gearspace: «фантастический учитель»).",
+   "hear": "Фильтры специальные — «максимальная ясность и прозрачность» (MTM); полосы двигаются вперёд/назад в «комнате» (гейн), вертикаль — частота.",
+   "diff": "BASSROOM — низ; MIXROOM — 320 Гц и выше, вместе закрывают спектр. Pro-Q 3/4 — ручной хирург; MIXROOM — целеполагание по жанру/референсу.",
+   "sources": [
+    "https://audiophiles.co/mastering-the-mix-mixroom/",
+    "https://gearspace.com/threads/mastering-the-mix-releases-mixroom-plugin.1310314/",
+    "https://www.warriorsound.co.uk/blog/mastering-the-mix-mixroom-is-a-new-way-to-eq"
+   ],
+   "controls": [
+    {
+     "name": "Add Smart Bands",
+     "plain": "Автозагрузка EQ-полос под целевую кривую.",
+     "turn": "Стартовая точка за секунду, дальше тонкая подгонка.",
+     "start": "Жанр/канал",
+     "tooFar": "—"
+    },
+    {
+     "name": "Band Gain / Q / M-S",
+     "plain": "Каждая полоса: усиление, ширина, режим mid/side/стерео.",
+     "turn": "M/S на полосу — точная работа с картиной.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Target EQ Curve",
+     "plain": "Цель по жанру, типу канала или из референса.",
+     "turn": "Смотрите хорус/дроп референса для анализа.",
+     "start": "Жанр",
+     "tooFar": "—"
+    },
+    {
+     "name": "3D Room Interface",
+     "plain": "Комната: частоты вертикально, гейн — глубина.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Level Match",
+     "plain": "Выравнивание громкости для честного A/B.",
+     "turn": "—",
+     "start": "On",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "REFERENCE 3": {
+   "what": "A/B-компаратор референсов Mastering The Mix: до 12 треков в библиотеке (60 в анализе), автоподбор 4 самых подходящих под ваш трек, автолооп самого громкого куска, loudness-матчинг (в т.ч. -14 LUFS short-term), Mix Instructor текстом говорит, что делать.",
+   "why": "«Словами объясняет, что нужно сделать» + Master Scope показывает точные EQ/ширину до цели; Match % измеряет прогресс. Camelphat: «must-have с первой версии».",
+   "hear": "Level Line — какие бусты/срезы нужны; Stereo Width Display — где сузить/расширить; Mix Balance предлагает уровни вокал/барабаны/музыка/бас против референса.",
+   "diff": "Metric AB (в слое) — A/B с наложением спектров; REFERENCE 3 — фокус на громкостно-честном сравнении и конкретных указаниях. REF SEND —姊妹-плагин для A/B целых цепочек.",
+   "sources": [
+    "https://www.masteringthemix.com/products/reference",
+    "https://thebeatcommunity.com/2026/04/07/mastering-the-mix-release-reference-3/",
+    "https://pluginerds.com/7-best-reference-plugins-mixing/"
+   ],
+   "controls": [
+    {
+     "name": "Smart Reference Tracks",
+     "plain": "Автоподбор 4 лучших референсов из библиотеки под ваш трек.",
+     "turn": "Нажмите Analyse — само подберётся и залоопится.",
+     "start": "Analyse",
+     "tooFar": "—"
+    },
+    {
+     "name": "Level Match",
+     "plain": "Громкостное выравнивание: оригинал / самый тихий / -14 LUFS short-term.",
+     "turn": "-14 LUFS — услышать стриминговую нормализацию.",
+     "start": "On (-14 LUFS)",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix Instructor",
+     "plain": "Текстовые указания: что сделать, чтобы совпасть с референсом.",
+     "turn": "Читаете и делаете; band solo для ясности.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Master Scope",
+     "plain": "EQ (Level Line) + стереоширина + фазовые проблемы + перекомпрессия.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix Balance",
+     "plain": "Предложения уровней вокал/барабаны/музыка/бас относительно референса.",
+     "turn": "Часто именно баланс, а не EQ, причина «не сидит» (pluginerds).",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Match %",
+     "plain": "Процент совпадения тона/ширины/динамики/громкости.",
+     "turn": "Количественный прогресс-трекер.",
+     "start": "—",
+     "tooFar": "Гнаться только за 100 % — не всегда музыкально."
+    }
+   ]
+  },
+  "RESO": {
+   "what": "Охотник за резонансами Mastering The Mix: Calculate Targets находит резонансные частоты и ставит ноды с шириной (Q) и глубиной реза; Engage Targets включает динамическое подавление. Правит только выбранные частоты — транзиенты не размываются.",
+   "why": "Резонансы — «кошмар каждого»: RESO находит даже те, что уши не слышат (обзор), и предлагает размер реза. Экономит часы на каналах, где материал не меняется.",
+   "hear": "Динамическое подавление: резонанс режется, когда звенит, а не всегда. Mixonline: автопоиск иногда цепляет верхние обертона вместо фундаментальных — сверяйте.",
+   "diff": "DSEQ3 (TBProAudio) — spectral-подавление всей картины; RESO — точечные ноды с ручным контролем. Waves Sibilance — только «эс», RESO — любой частоты.",
+   "sources": [
+    "https://www.mixonline.com/technology/reviews/mastering-the-mixs-reso-plug-in-a-real-world-review",
+    "https://plugindeals.org/2021/11/05/review-reso-by-mastering-the-mix/",
+    "https://equipboard.com/items/mastering-the-mix-reso"
+   ],
+   "controls": [
+    {
+     "name": "Calculate Targets",
+     "plain": "Анализ: находит резонансы, ставит ноды с Q и глубиной.",
+     "turn": "Играете проблемный кусок — жмёте расчёт.",
+     "start": "Calculate",
+     "tooFar": "—"
+    },
+    {
+     "name": "Engage Targets",
+     "plain": "Включение динамического подавления нод.",
+     "turn": "«Whack-a-mole»: фильтры прижимают резонансы динамически.",
+     "start": "Off до проверки",
+     "tooFar": "—"
+    },
+    {
+     "name": "Nodes (freq/Q/depth)",
+     "plain": "Ручные ноды: частота, ширина, глубина реза.",
+     "turn": "Тонкая подгонка после авто-расчёта.",
+     "start": "Авто + правки",
+     "tooFar": "Слишком глубоко — тонкий звук."
+    },
+    {
+     "name": "Speed / Sensitivity",
+     "plain": "Скорость реакции дакинга.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / A/B",
+     "plain": "Сравнение до/после.",
+     "turn": "Проверяйте, что лечите, а не калечите.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "FASTERMASTER": {
+   "what": "AI-мастеринг одним плагином Mastering The Mix: анализирует трек (~20 секунд) и собирает мастер — EQ-баланс, панч, ширину, динамику и лимитер; можно импортировать свои треки, чтобы он выучил ваш стиль. Ручная доводка поверх — EQ, LUFS, лимитинг.",
+   "why": "«80 % пути к хорошему мастеру» (отзывы) за минуты: прозрачный лимитер с транзиент-контролем впечатляет рецензентов; для демо/черновиков и роад-тестов — мгновенно.",
+   "hear": "Лимитер без качки и дисторшна; транзиент-контроль «профессиональный» (weraveyou). EQ-предложения спорны для тех, кто сам сводил (предвзятость автора обзора).",
+   "diff": "Ozone 12 (в слое) — модульный комбайн с помощником; FASTERMASTER — один «старт+финиш». Не заменяет цепочку мастера: контроль меньше (замечание обзора).",
+   "sources": [
+    "https://weraveyou.com/2026/08/mastering-the-mix-faster-master-review-is-a-20-second-ai-master-good-enough/",
+    "https://www.masteringthemix.com/products/fastermaster",
+    "https://24bit.dk/faster-master-is-ai-mastering-finally-worth-your-time/"
+   ],
+   "controls": [
+    {
+     "name": "Analyse / Auto Master",
+     "plain": "Анализ трека и сборка мастера (~20 c).",
+     "turn": "Пара стартовых вариантов — прослушайте и выберите направление.",
+     "start": "Analyse",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Import",
+     "plain": "Импорт своих мастеров — плагин учится вашему стилю.",
+     "turn": "Загрузите пару своих удачных треков.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ Balance",
+     "plain": "Тональный баланс поверх AI-предложения.",
+     "turn": "—",
+     "start": "AI + правки",
+     "tooFar": "—"
+    },
+    {
+     "name": "Punch / Width / Dynamics",
+     "plain": "Ручки панча, ширины и динамики.",
+     "turn": "—",
+     "start": "Умеренно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Loudness (LUFS) / Limiter",
+     "plain": "Целевая громкость и лимитер.",
+     "turn": "Транзиент-контроль лимитера — сильная сторона.",
+     "start": "-14…-9 LUFS по цели",
+     "tooFar": "Громче — следите за качкой."
+    },
+    {
+     "name": "Output Volume",
+     "plain": "Регулировка выходной громкости.",
+     "turn": "Жалоба пользователей: хочется более гибкой настройки — пользуйтесь DAW-гейном.",
+     "start": "По умолчанию",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "ABLM2": {
+   "what": "AB Loudness Matching 2 от TBProAudio: пара sender/receiver вокруг цепочки эффектов — выравнивает громкость до/после обработки, чтобы A/B сравнение было честным («без ошибки громче = лучше»). До 256 пар, 6 протоколов измерения, компенсация задержки, delta-режим.",
+   "why": "Хирургическая честность прослушивания: изменение параметра плагина слышно как изменение, а не как «сделалось громче». Gearspace: «использую каждый день в сведении и тестах».",
+   "hear": "Delta-режим слышит только вклад обработки (без исходника); inverse-режим подгоняет sender под receiver — важно для мастеринга. Gain Stage-режим для калибровки входа плагинов (-18 dBFS).",
+   "diff": "Метры громкости (Youlean Loudness Meter 2) измеряют; ABLM2 — выравнивает и переключает A/B. REF SEND (из REFERENCE 3) делает это для референс-цепочек, ABLM2 — для любых.",
+   "sources": [
+    "https://gearspace.com/board/reviews/1357447-tbproaudio-ablm-2-a.html?s=7f92e9a1d9223f5741f42341d7a0505b",
+    "https://getalink.net/2013-1-tbproaudio-ablm2-full-version.html",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=562145"
+   ],
+   "controls": [
+    {
+     "name": "AB Switch",
+     "plain": "Бесшовное переключение pre/post-FX сигнала.",
+     "turn": "Alt+клик — сразу для всех пар проекта.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Match (manual / auto / gain stage)",
+     "plain": "Три режима выравнивания громкости.",
+     "turn": "Auto — постоянно; Gain Stage — калибрует вход цепочки под -18 dBFS.",
+     "start": "Auto",
+     "tooFar": "—"
+    },
+    {
+     "name": "FX Drive",
+     "plain": "Дополнительный привод входного уровня цепочки.",
+     "turn": "Проверьте плагин на его «родной» громкости входа.",
+     "start": "0 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "Diff Meter + Post-FX Gain",
+     "plain": "Разница громкостей pre/post и корректирующий гейн.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Measurement Mode",
+     "plain": "RMS Sum/Avg, EBU R128 SL/ML, VU, Max Peak.",
+     "turn": "—",
+     "start": "EBU R128 SL",
+     "tooFar": "—"
+    },
+    {
+     "name": "Snapshot Slots (×4)",
+     "plain": "Слоты настроек для теста цепочки на разных уровнях.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "CS5501V2": {
+   "what": "Канальный стрип TBProAudio: 5×2 EQ-полосы без ограничений частот, гейт/экспандер, компрессор, лимитер, деэссер, сатурация — с гибкой маршрутизацией модулей, dual-mono, оверсэмплингом и рандомайзером параметров.",
+   "why": "«Лучший канальный стрип на рынке» (Gearspace-посты): всё в одном окне, модули переставляются местами, сатурация «весьма универсальная» (KVR), CPU щадящий.",
+   "hear": "Клип-режимы Hard/Tanh/Sin/Quintic + аналоговый шум (-87/-115 дБ, 16/24 бит) — от стерильного до винтажного. Dual mono — раздельная обработка каналов.",
+   "diff": "Scheps Omni Channel (в слое) — Waves-подход; CS5501V2 — плотнее по функциям (рандомайзер, шум, clip-режимы). Гибкость маршрутизации модулей — редкость.",
+   "sources": [
+    "https://www.kvraudio.com/product/cs-5501-by-tbproaudio/review",
+    "https://gearspace.com/threads/tbproaudio-updates-cs-5501-to-v2-8-a-channel-strip-for-windows-and-mac-os-x.1423236/",
+    "https://vi-control.net/community/threads/favorite-channel-strip-plugin-2021-edition.116983/page-2"
+   ],
+   "controls": [
+    {
+     "name": "EQ (5×2)",
+     "plain": "10 полос EQ без ограничений диапазонов.",
+     "turn": "Полосы не «зажаты» — каждая где угодно (KVR).",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate/Expander + Compressor + Limiter",
+     "plain": "Динамическая секция с маршрутизацией.",
+     "turn": "Порядок модулей — ваш.",
+     "start": "Компрессор первым",
+     "tooFar": "—"
+    },
+    {
+     "name": "DeEsser",
+     "plain": "Полосный деэссер внутри стрипа.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Saturation / Clip Modes",
+     "plain": "Сатурация + клип Hard/Tanh/Sin/Quintic.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Module Routing",
+     "plain": "Свободная перестановка всех модулей цепочки.",
+     "turn": "Сатурация до или после компрессора — разные звуки.",
+     "start": "Дефолт",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dual Mono / Oversampling / Randomizer",
+     "plain": "Раздельные каналы, оверсэмплинг, рандомайзер параметров.",
+     "turn": "Рандомайзер — генератор идей.",
+     "start": "Stereo/по умолчанию",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "DSEQ3": {
+   "what": "Динамический спектральный эквалайзер TBProAudio: работает в частотной области — более 1000 самонастраивающихся полос, сверхузкие фильтры, которых не бывает во временной области. Деэссинг, резонансы, жёсткость, маскирование — прозрачно.",
+   "why": "«Может даже лучше Soothe» (KVR): нет магических кнопок — точные threshold/tilt/strength; выбор linear/natural phase; delta-прослушивание с бэнд-лимитом; без iLok.",
+   "hear": "Свистящие обертона «притаптываются до исчезновения» регулировкой порога (Gearspace-обзор). На экстримах можно сделать артефакты — но рабочая зона широкая.",
+   "diff": "RESO (MTM) — точечные ноды; DSEQ3 — вся картина сразу. Ozone 12 Spectral Shaper (в слое) — полосный подход; DSEQ3 — тысячеполосный. WAVES Sibilance — узкая задача.",
+   "sources": [
+    "https://gearspace.com/board/reviews/1368429-tbproaudio-dseq-3-a.html",
+    "https://www.kvraudio.com/product/dseq3-by-tbproaudio",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=562297"
+   ],
+   "controls": [
+    {
+     "name": "Threshold",
+     "plain": "Порог срабатывания динамических полос.",
+     "turn": "Главный регулятор глубины подавления.",
+     "start": "Высоко, вниз до нужного",
+     "tooFar": "Низко — артефакты."
+    },
+    {
+     "name": "Tilt / Strength",
+     "plain": "Наклон порога по частотам и сила обработки.",
+     "turn": "Tilt — больше внимания верху (деэссинг) или низу.",
+     "start": "Умеренно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Selectivity",
+     "plain": "Избирательность: насколько узко ловятся проблемные зоны.",
+     "turn": "Выше — хирургичнее.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Phase (linear / natural)",
+     "plain": "Линейная или естественная фаза фильтров.",
+     "turn": "Linear — без фазовых сдвигов; natural — ближе к аналогу.",
+     "start": "Natural",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delta Listen (band-limit)",
+     "plain": "Прослушивание только убираемого, с ограничением зоны.",
+     "turn": "Слышите, что именно режется.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "GR Spectrograph / Quality",
+     "plain": "Спектрограмма подавления; 7 режимов качества (eco…ultra 3).",
+     "turn": "Eco — на треках, ultra — на мастере.",
+     "start": "Normal",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GSatPlus": {
+   "what": "Бесплатная лампово-полупроводниковая сатурация TBProAudio (standalone-версия модуля из CS5501): контроль чётных/нечётных гармоник, оверсэмплинг, VU-метры, клип-протекция, флуктуация.",
+   "why": "«Замена Black Box» (KVR-отзыв): сатурация уровня «как железо», не артистическая; бесплатна и гибка — раздельные гармоники редкость даже в платных.",
+   "hear": "Чётные — тепло/лампа; нечётные — зерно/транзистор. Output добавляет своей сатурации (не чистый гейн — предупреждение пользователей).",
+   "diff": "Gem Sculptube — Culture Vulture-стиль с Bias; GSatPlus — нейтрально-инженерный подход. Little Radiator (в слое) — характерный преамп; GSatPlus — чистая регулировка гармоник.",
+   "sources": [
+    "https://www.kvraudio.com/product/gsat-and-by-tbproaudio/reviews",
+    "https://plugins4free.com/plugin/3457",
+    "https://www.kvraudio.com/product/gsat-and-by-tbproaudio"
+   ],
+   "controls": [
+    {
+     "name": "Saturation / Drive",
+     "plain": "Глубина сатурации.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "CPU: тяжеловат на старых машинах."
+    },
+    {
+     "name": "Harmonics (even / odd)",
+     "plain": "Раздельный контроль чётных и нечётных гармоник.",
+     "turn": "Чётные — теплее, нечётные — злее.",
+     "start": "Чётные чуть",
+     "tooFar": "—"
+    },
+    {
+     "name": "Fluctuation",
+     "plain": "Флуктуация (медленная модуляция характера).",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output + Clip Protection",
+     "plain": "Выход; добавляет сатурацию (не чистый гейн).",
+     "turn": "Для чистого гейна — гейн DAW.",
+     "start": "По метру",
+     "tooFar": "—"
+    },
+    {
+     "name": "Oversampling / VU Meters",
+     "plain": "Оверсэмплинг против алиасинга, VU-метры.",
+     "turn": "—",
+     "start": "On",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "SLM2V2": {
+   "what": "Смарт-стерео максимайзер TBProAudio: прозрачный brick-wall лимитер с анализом каждого сэмпла, входной сатурацией («аналоговая специя»), отдельной drive/clip-ступенью, полным контролем атаки/релиза, look-ahead и оверсэмплингом до 16x.",
+   "why": "Громкость с минимальной деградацией: «низы и нижняя середина чище, чем у Pro-L 2, без потери панча» (Gearspace-сравнение); clip-ступень дожимает громкость.",
+   "hear": "Сатурация входа добавляет «хруст», воспринимаемый как верх (отключаемая). Длинный look-ahead + развязка каналов = прозрачность (наблюдение Gearspace).",
+   "diff": "FabFilter Pro-L 2 (в слое) — эталон UI; SLM2V2 — дешевле и с сатурацией и клипером внутри. Elephant (Voxengo) — другой минималист-максимайзер.",
+   "sources": [
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1223244-slm2-released-smart-stereo-loudness-maximizer-plug.html",
+    "https://www.tbproaudio.de/assets/content/manuals/SLM2V2%20manual.pdf",
+    "https://4download.net/2011-tbproaudio-slm2v2-full-version.html"
+   ],
+   "controls": [
+    {
+     "name": "In Gain / Saturation",
+     "plain": "Входной привод + отключаемая сатурация.",
+     "turn": "Сатурация — «специя»; выключите для чистого сравнения.",
+     "start": "Sat off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Attack / Release",
+     "plain": "Полный контроль времён.",
+     "turn": "Короткая атака ~5 ms может дать клики-дисторшн (наблюдение) — длиннее.",
+     "start": "Attack 10 ms+",
+     "tooFar": "—"
+    },
+    {
+     "name": "Look Ahead",
+     "plain": "Переключаемый упреждающий буфер.",
+     "turn": "Long — прозрачнее (совет Gearspace).",
+     "start": "Long",
+     "tooFar": "—"
+    },
+    {
+     "name": "Drive Clipper",
+     "plain": "Вторая ступень: drive + клипер (0…+24 dB).",
+     "turn": "Дожимает громкость после лимитера.",
+     "start": "0 dB",
+     "tooFar": "Много — клип как эффект."
+    },
+    {
+     "name": "Channel Link",
+     "plain": "Связь каналов лимитера (0–100 %).",
+     "turn": "0 % (развязка) — прозрачнее на стерео-материале.",
+     "start": "100 %",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ceiling / Oversampling",
+     "plain": "Потолок (2 режима) и оверсэмплинг до 16x.",
+     "turn": "—",
+     "start": "-1 dBTP / 4x",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "ST1V2": {
+   "what": "Стерео-инструмент TBProAudio: mono-to-stereo конвертер (задержка канала до 2 ms), стерео-ширина через M/S, панорама со спектральным панорамированием и переменным pan law, bass-focus (HP на side-сигнале), коррелометр.",
+   "why": "Простая «рабочая лошадка» ширины/панорамы: моно-источник становится стерео; ширина управляется M/S; низ остаётся в центре благодаря bass-focus.",
+   "hear": "Ширина ниже 100 % сужает, выше — расширяет; spectral panning не тратит энергию низа в side-канале (лучше слушается в наушниках — мануал).",
+   "diff": "StageOne2 (в слое) — частотно-зависимое расширение; ST1V2 — базовые операции + панорама. bx_stereomaker — только синтез стерео; ST1V2 шире.",
+   "sources": [
+    "https://www.kvraudio.com/product/st1-by-tbproaudio/review",
+    "https://www.tbproaudio.de/assets/content/manuals/ST1V2%20manual.pdf",
+    "https://device.report/manual/9409080"
+   ],
+   "controls": [
+    {
+     "name": "Mono to Stereo",
+     "plain": "Расширение задержкой канала (до 2 ms).",
+     "turn": "Моно-источник → стерео; дозируйте (фаза).",
+     "start": "Мало",
+     "tooFar": "Много — фазовость."
+    },
+    {
+     "name": "Stereo Width",
+     "plain": "Ширина через M/S: <100 % сужает, >100 % расширяет.",
+     "turn": "—",
+     "start": "100 %",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pan Knob (pan law / spectral)",
+     "plain": "Панорама с выбором закона и спектральным режимом.",
+     "turn": "Spectral — без утечки низа в side.",
+     "start": "Центр",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bass Focus / Over",
+     "plain": "HP на side-сигнале: низ в центре.",
+     "turn": "Over задаёт частоту фокуса.",
+     "start": "On, 100–200 Гц",
+     "tooFar": "—"
+    },
+    {
+     "name": "Phase / Correlation Meter",
+     "plain": "Контроль фазы и корреляции.",
+     "turn": "Следите за коррелометром при расширении.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBPAClip": {
+   "what": "Клипер/сатуратор TBProAudio (2025): финальная плотность — клип пиков вместо (или до) лимитера; в линейке TBPA — утилитарные модули «сделать быстро и чисто».",
+   "why": "Клип — современный способ громкости без качки лимитера: пики срезаются, транзиенты остаются плотными. От тех же авторов, что SLM2V2 — стыкуется с их максимайзер-философией.",
+   "hear": "От прозрачного подрезания пиков до осознанной сатурации; формат «маленький модуль» — минимум CPU и настроек.",
+   "diff": "Gem EQP имеет встроенный клипер; TBPAClip — специализированный. Pro-L 2 — лимитер; клипер — другой инструмент громкости.",
+   "sources": [
+    "https://www.kvraudio.com/developer/tbproaudio",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1223244-slm2-released-smart-stereo-loudness-maximizer-plug.html"
+   ],
+   "controls": [
+    {
+     "name": "Drive / Clip Threshold",
+     "plain": "Порог клипа.",
+     "turn": "Выше — меньше срезается; вниз — плотнее.",
+     "start": "Слегка",
+     "tooFar": "Глубоко — явный клип-звук."
+    },
+    {
+     "name": "Mode / Oversampling",
+     "plain": "Режимы клипа и оверсэмплинг (против алиасинга).",
+     "turn": "Оверсэмплинг on на мастере.",
+     "start": "On",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output / Ceiling",
+     "plain": "Выходной потолок.",
+     "turn": "—",
+     "start": "-1 dB",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBPAMeter": {
+   "what": "Бесплатный измерительный модуль TBProAudio из линейки TBPA: уровень/громкость в компактном исполнении — быстрый контроль гейна на треках и шинах.",
+   "why": "Мгновенная проверка уровня без открытия тяжёлых метров; от авторов dpMeter/mvMeter — точность стандартов TBProAudio в минимальном формате.",
+   "hear": "Не обрабатывает — измеряет. Проверяйте гейн-стейджинг на каждом треке.",
+   "diff": "dpMeter5 — полный LUFS-комбайн; TBPAMeter — «глазок» уровня. mvMeter2 — VU-эстетика; TBPAMeter — функциональный минимум.",
+   "sources": [
+    "https://www.kvraudio.com/developer/tbproaudio",
+    "https://www.kvraudio.com/product/dpmeter5-by-tbproaudio"
+   ],
+   "controls": [
+    {
+     "name": "Meter Mode",
+     "plain": "Режим измерения уровня.",
+     "turn": "—",
+     "start": "Peak/RMS",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Level",
+     "plain": "Опорный уровень шкалы.",
+     "turn": "-18 dBFS для аналоговой логики.",
+     "start": "-18 dBFS",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-Gain",
+     "plain": "Предварительный гейн метра.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBPAMove": {
+   "what": "Ритмический эффект TBProAudio (2026): модулирует фильтр, гейн и панораму в ритме — filter/gain/pan-мувы для движения в статичных партиях.",
+   "why": "Оживить пэд/синт/луп: ритмичные «мувы» без ручной автоматизации; из линейки TBPA — быстро, просто, дёшево.",
+   "hear": "Синхронизированные с темпом движения фильтра/громкости/панорамы — от тонкого дыхания до явного дакинга и панорамных качелей.",
+   "diff": "Похожая идея — Waves MondoMod (AM/FM/панорама LFO); TBPAMove — ритмический фокус с тремя осями в одном модуле.",
+   "sources": [
+    "https://www.kvraudio.com/developer/tbproaudio",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1223244-slm2-released-smart-stereo-loudness-maximizer-plug.html"
+   ],
+   "controls": [
+    {
+     "name": "Filter Move",
+     "plain": "Ритмическое движение фильтра.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain Move",
+     "plain": "Ритмическое изменение громкости.",
+     "turn": "Тремоло-стиль движения громкости.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pan Move",
+     "plain": "Ритмическое панорамирование.",
+     "turn": "—",
+     "start": "Off для старта",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sync / Rate",
+     "plain": "Синхронизация с темпом DAW или свободная скорость.",
+     "turn": "Sync 1/4–1/16 по рисунку.",
+     "start": "Sync",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBPAVolume": {
+   "what": "Бесплатный модуль громкости TBProAudio: точная регулировка уровня с комфортом — для гейн-стейджинга и подгонки уровней в цепочках.",
+   "why": "«Просто ручка громкости, сделанная правильно»: минимальный CPU, точная шкала — ставить в цепочки там, где нужен честный гейн.",
+   "hear": "Не окрашивает — только уровень.",
+   "diff": "VoxComp? Нет: сравните с любым гейн-модулем; TBPAVolume — утилитарная точность линейки TBPA. ABLM2 — выравнивание A/B; TBPAVolume — статический гейн.",
+   "sources": [
+    "https://www.kvraudio.com/developer/tbproaudio",
+    "https://4download.net/3052-tbproaudio-bundle-for-windows.html"
+   ],
+   "controls": [
+    {
+     "name": "Volume",
+     "plain": "Регулировка уровня.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering",
+     "plain": "Индикация уровня.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "dpMeter5": {
+   "what": "Бесплатный измеритель TBProAudio: три режима — RMS (многоканальный, интегрированный/моментальный/peak/true peak/Crest), EBU R128 (IL/SL/ML/LRA/TP) и DIAL (диалоговое гейтинг по Dolby). Запись результатов в автоматизацию DAW.",
+   "why": "«Мой go-to мастеринг-метр: бесплатный, точный, все стандарты» (типичный отзыв). Проверен EBU-калибровочными файлами (KVR-обзор).",
+   "hear": "Не обрабатывает. Surround до 5.1, ITU-взвешивание, offset-режим относительно опорного уровня.",
+   "diff": "Youlean Loudness Meter 2 — пресеты платформ и история; dpMeter5 — запись измерений в автоматизацию (уникально) и DIAL-режим. WLM Plus (Waves, в пуле) —.broadcast-фокус.",
+   "sources": [
+    "https://www.kvraudio.com/product/dpmeter5-by-tbproaudio",
+    "https://www.tbproaudio.de/assets/content/manuals/dpMeter5%20manual.pdf",
+    "https://hiphopmakers.com/best-free-metering-vst-plugins"
+   ],
+   "controls": [
+    {
+     "name": "Mode (RMS / EBU R128 / DIAL)",
+     "plain": "Три протокола измерения.",
+     "turn": "EBU R128 для громкости; DIAL для речи/подкастов.",
+     "start": "EBU R128",
+     "tooFar": "—"
+    },
+    {
+     "name": "Readouts (IL/SL/ML/Peak/TP/LRA/Crest)",
+     "plain": "Набор показателей по режиму.",
+     "turn": "IL — громкость трека, TP — межсемпловые пики.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Level / Offset",
+     "plain": "Опорный уровень и отображение относительно него.",
+     "turn": "—",
+     "start": "-18 dBFS",
+     "tooFar": "—"
+    },
+    {
+     "name": "Automation Record",
+     "plain": "Запись результатов измерения как данных автоматизации.",
+     "turn": "Контроль макро-динамики по ходу трека (KVR).",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-Gain / Match",
+     "plain": "Предварительный гейн и подгонка к опорному уровню.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "dpMeterXT3": {
+   "what": "Расширенная версия метра TBProAudio на базе движка dpMeter5 (RMS/EBU R128/true peak): большая визуализация, расширенные индикаторы и запись измерений — для тех, кому нужен «большой экран» громкости.",
+   "why": "Та же измерительная база, что у бесплатного dpMeter5, но в расширенной XT-обвязке: крупная индикация для мастеринга и постоянного контроля шины.",
+   "hear": "Не обрабатывает. Точность стандартов EBU/ITU подтверждена калибровкой семейства (dpMeter5 проверяли по EBU-файлам).",
+   "diff": "dpMeter5 — бесплатный базовый; dpMeterXT3 — расширенная индикация. Youlean Loudness Meter 2 — пресеты платформ; dpMeterXT3 — точность стандартов + запись.",
+   "sources": [
+    "https://www.kvraudio.com/product/dpmeter5-by-tbproaudio",
+    "https://www.tbproaudio.de/assets/content/manuals/dpMeter5%20manual.pdf"
+   ],
+   "controls": [
+    {
+     "name": "Mode (RMS / EBU R128)",
+     "plain": "Протоколы измерения (как в dpMeter5).",
+     "turn": "—",
+     "start": "EBU R128",
+     "tooFar": "—"
+    },
+    {
+     "name": "Large Meters / Display",
+     "plain": "Расширенная индикация XT-версии.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Level",
+     "plain": "Опорный уровень.",
+     "turn": "—",
+     "start": "-18 dBFS",
+     "tooFar": "—"
+    },
+    {
+     "name": "Automation Record",
+     "plain": "Запись измерений в автоматизацию.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "mvMeter2": {
+   "what": "Многорежимный измеритель TBProAudio: Peak, RMS, EBU R128, VU и PPM (BBC/EBU) в одном; single/dual-дисплей, стерео/L/R/M/S, настраиваемый опорный уровень и задержка метра, скины, пресеты. Бесплатный.",
+   "why": "«Лучший VU-метр» (типичные отзывы): классическая стрелочная логика для гейн-стейджинга («нулевая» VU на -18 dBFS) в масштабируемом окне.",
+   "hear": "VU-режим показывает усреднённую громкость (как аналоговая стрелка), RMS/EBU — точные цифры. Приём «кик и бас по стрелкам» — отсюда.",
+   "diff": "TBPAMeter — минимум; mvMeter2 — пять стандартов и скины. dpMeter5 — LUFS-фокус; mvMeter2 — VU/PPM-эстетика с цифрами.",
+   "sources": [
+    "https://www.kvraudio.com/product/mvmeter2-by-tbproaudio/reviews",
+    "https://www.kvraudio.com/product/mvmeter2-by-tbproaudio",
+    "https://plugins4free.com/plugin/2606"
+   ],
+   "controls": [
+    {
+     "name": "Meter Mode (Peak/RMS/EBU/VU/PPM)",
+     "plain": "Пять стандартов измерения.",
+     "turn": "VU — гейн-стейджинг; EBU — громкость; PPM — пики по BBC/EBU.",
+     "start": "VU",
+     "tooFar": "—"
+    },
+    {
+     "name": "Zero Reference",
+     "plain": "Опорный «ноль» шкалы (для VU обычно -18 dBFS).",
+     "turn": "Калибровка под вашу систему.",
+     "start": "-18 dBFS",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channel Mode",
+     "plain": "Stereo / L / R / Mid / Side.",
+     "turn": "M/S-режим — контроль картины.",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Single / Dual Display",
+     "plain": "Один или два метра.",
+     "turn": "Dual — раздельные каналы.",
+     "start": "Dual",
+     "tooFar": "—"
+    },
+    {
+     "name": "Meter Delay / Pre-Gain",
+     "plain": "Задержка показаний и предгейн.",
+     "turn": "—",
+     "start": "0",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBTECH Cenozoix Compressor": {
+   "what": "Компрессор Three-Body Technology (через Plugin Alliance): 12 режимов эмуляции компрессоров, анти-алиасинг ADAA (анти-производная вместо оверсэмплинга — низкий CPU), уникальный параметр de-click для сглаживания транзиентов, M/S-обработка.",
+   "why": "«Лучший компрессор за долгое время» (bmanic, KVR): плотное сжатие 7:1 с гладкими, скруглёнными транзиентами — то, что обычно требует гор оверсэмплинга, здесь одной ручкой.",
+   "hear": "Режимы покрывают от чистого клея до характерных эмуляций; de-click в умеренных дозах даёт «узнаваемый характер», который не воспроизводится другими инструментами (KVR).",
+   "diff": "Pro-C 3 (в слое) — универсал с Character; Cenozoix — другой способ чистоты (ADAA вместо оверсэмплинга). AMEK Mastering Compressor — M/S-фокус; Cenozoix тоже умеет M/S.",
+   "sources": [
+    "https://www.reddit.com/r/AudioProductionDeals/comments/1akkcvu/threebody_technology_cenozoix_compressor/",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=606823&start=30",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=606823"
+   ],
+   "controls": [
+    {
+     "name": "Compressor Modes (×12)",
+     "plain": "12 эмуляций компрессоров.",
+     "turn": "От чистых VCA до характерных режимов.",
+     "start": "По материалу",
+     "tooFar": "—"
+    },
+    {
+     "name": "Threshold / Ratio / Attack / Release",
+     "plain": "Классическая четвёрка.",
+     "turn": "7:1 + короткая атака — зона, где de-click раскрывается (KVR-пример).",
+     "start": "До 3–6 dB GR",
+     "tooFar": "—"
+    },
+    {
+     "name": "De-Click",
+     "plain": "Сглаживание щелчков атаки компрессора.",
+     "turn": "В умеренных дозах — фирменный характер; много — стерильность.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S Processing",
+     "plain": "Раздельная обработка середины и краёв.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Oversampling (optional)",
+     "plain": "Дополнительно к ADAA, если нужно.",
+     "turn": "Dry/Wet при 8x/16x имел фазовый баг в ранних версиях — проверяйте обновления.",
+     "start": "Off (ADAA достаточно)",
+     "tooFar": "—"
+    },
+    {
+     "name": "Makeup / Mix",
+     "plain": "Компенсация и параллель.",
+     "turn": "Makeup влияет и на dry (жалоба KVR) — учитывайте.",
+     "start": "Авто",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBTECH Kirchhoff-EQ": {
+   "what": "32-полосный параметрический EQ Three-Body Technology: каждая полоса — динамическая (порог в обе стороны), 32 винтажные эмуляции кривых, 15 типов фильтров с переменной формой, 2x оверсэмплинг, заявленный 117-битный движок.",
+   "why": "«Гибрид аналоговой окраски и хирургии» (lordreverb 4.4/5): динамические полосы решают деэссинг/резонансы внутри EQ; дешевле Pro-Q 3 при большей динамической глубине.",
+   "hear": "Винтаж-эмуляции добавляют реальные гармоники; dynamic-полоса может реагировать на ДРУГУЮ полосу (низ триггерит верх). CPU выше среднего при включённых эмуляциях.",
+   "diff": "Pro-Q 4 (в слое) — эталон UI/скорости; Kirchhoff-EQ — глубже динамическая часть и винтаж-моды. DSEQ3 — spectral-подавление; Kirchhoff — полноценный EQ с динамикой в каждой полосе.",
+   "sources": [
+    "https://lordreverb.com/plugins/plugin-alliance-three-body-technology-kirchhoff-eq-review/",
+    "https://www.threebodytech.com/en/products/kirchhoffeq",
+    "https://www.reddit.com/r/AudioProductionDeals/comments/13qrcj0/threebody_technology_kirchhoffeq_32band/"
+   ],
+   "controls": [
+    {
+     "name": "Bands (×32)",
+     "plain": "До 32 полос, каждая — полноценный параметрический фильтр.",
+     "turn": "Хватает на любые задачи; тяните точку за край — авто-HP/LP.",
+     "start": "3–6 полос",
+     "tooFar": "Много полос + эмуляции = CPU."
+    },
+    {
+     "name": "Dynamic (per band)",
+     "plain": "Динамика на каждой полосе (буст/кат по порогу).",
+     "turn": "Полоса может триггериться другой полосой — креативные связи.",
+     "start": "Off, включать по нужде",
+     "tooFar": "—"
+    },
+    {
+     "name": "Vintage Models (×32)",
+     "plain": "Эмуляции кривых/окраски 32 винтажных EQ.",
+     "turn": "Включайте точечно на нужных полосах.",
+     "start": "Off (чистый)",
+     "tooFar": "Все полосы в эмуляции — CPU и характер."
+    },
+    {
+     "name": "Filter Types (×15)",
+     "plain": "15 типов фильтров с переменной формой.",
+     "turn": "Bell с переменной асимметрией — прозрачные правки (лорд-ревью).",
+     "start": "Bell/Shelf",
+     "tooFar": "—"
+    },
+    {
+     "name": "Oversampling (2x)",
+     "plain": "Переключаемый 2x оверсэмплинг.",
+     "turn": "On для узких резов на мастере.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "GUI / Snapshots",
+     "plain": "Гибкий интерфейс; кривая и GR-визуализация.",
+     "turn": "Интерфейс плотный — привыкание требуется (3/5 ease of use).",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TBTECH Trinity Shaper": {
+   "what": "Транзиент-шейпер Three-Body Technology с ТРЕМЯ стадиями: Attack (первые 1–10 мс), Body (следующие 20–50 мс — новая ось!) и Sustain (хвост). HP/LP-фокус, настраиваемая длина фаз, встроенный лимитер.",
+   "why": "Body-стадия — то, чего нет у классики (SPL Transient Designer): контроль «веса» звука между атакой и хвостом. Future Music — Platinum Award.",
+   "hear": "Attack вправо — удар, влево — мягкость; Body — плотность середины звука; Sustain — хвост. Лимитер в плагине предотвращает цифровой клип при бустах.",
+   "diff": "SPL Transient Designer / Attacker (в слое) — двухфазные; Trinity Shaper — трёхфазный с фильтрами. ADPTR Sculpt (в слое) — тоже транзиент-фокус; Trinity добавляет Body.",
+   "sources": [
+    "https://midi-audio-expert.com/2024/09/13/tbtech-trinity-shaper-plugin-review/",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1434815-plugin-alliance-releases-trinity-shaper-three-body-technology.html",
+    "https://plugincrack.com/vst/three-body-technology-trinity-shaper/"
+   ],
+   "controls": [
+    {
+     "name": "Attack",
+     "plain": "Громкость транзиентов (первые 1–10 мс).",
+     "turn": "Вправо — удар, влево — мягкость.",
+     "start": "0",
+     "tooFar": "Много — щёлканье."
+    },
+    {
+     "name": "Body",
+     "plain": "«Тело» звука после транзиента (первые 20–50 мс) — уникальная стадия.",
+     "turn": "Регулирует вес/текстуру без атаки и хвоста.",
+     "start": "0",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sustain",
+     "plain": "Громкость хвоста.",
+     "turn": "Вверх — длиннее ощущение, вниз — суше.",
+     "start": "0",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP / LP Focus",
+     "plain": "Фильтры зоны воздействия шейпера.",
+     "turn": "Только верх — хэты; только низ — бочка.",
+     "start": "Широко",
+     "tooFar": "—"
+    },
+    {
+     "name": "Phase Length (Attack/Body)",
+     "plain": "Настройка длительности фаз под инструмент.",
+     "turn": "—",
+     "start": "Авто",
+     "tooFar": "—"
+    },
+    {
+     "name": "Limiter",
+     "plain": "Встроенная защита от клипа при бустах.",
+     "turn": "Аналогоподобное ограничение вместо жёсткого цифрового.",
+     "start": "On",
+     "tooFar": "—"
+    }
+   ]
   }
  },
  "families": {}
