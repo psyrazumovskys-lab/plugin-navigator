@@ -25490,6 +25490,931 @@
      "tooFar": "—"
     }
    ]
+  },
+  "Elephant": {
+   "what": "Мастеринг-лимитер Voxengo: 13 режимов лимитирования с редактором режимов, true-peak/RMS/EBU R128 LUFS-метрия, K-метринг, мультиканальность, оверсэмплинг до 8x. Не эмуляция железа — собственные алгоритмы прозрачности.",
+   "why": "«Самый гладкий, естественный лимитер где-либо» (типичный отзыв); сравнивают с Waves L2/L3 и FabFilter Pro-L не в их пользу. Прозрачность до +3 dB гейна при правильном режиме.",
+   "hear": "Режимы заметно разные — A/B обязателен (EL INS хвалят за панч без резкости в плотных EDM-миксах). Кривые RMS/crest factor/GR на дисплее. Светится на оркестровых записях.",
+   "diff": "Pro-L 2 (в слое) — эталон интерфейса; Elephant — глубже в метрии (K-metering, crest) и дешевле. SLM2V2 — из той же ценовой лиги; Elephant — фокус на прозрачности и режимах.",
+   "sources": [
+    "https://www.itechguides.com/products/voxengo-elephant/",
+    "https://www.voxengo.com/testimonials/elephant/?offset=60",
+    "https://equipboard.com/items/voxengo-elephant"
+   ],
+   "controls": [
+    {
+     "name": "Mode (×13)",
+     "plain": "13 алгоритмов лимитирования + редактор режимов.",
+     "turn": "A/B режимов на своём материале — слышимая разница.",
+     "start": "EL INS / дефолт",
+     "tooFar": "—"
+    },
+    {
+     "name": "Out Ceiling",
+     "plain": "Потолок выходного уровня (true peak).",
+     "turn": "-1 dBTP для кодеков.",
+     "start": "-1 dB",
+     "tooFar": "0 dB — клип в MP3."
+    },
+    {
+     "name": "Threshold / Gain",
+     "plain": "Входной привод для глубины лимитирования.",
+     "turn": "До +3 dB — зона прозрачности (отзывы).",
+     "start": "1–3 dB GR",
+     "tooFar": "Глубоко — качка."
+    },
+    {
+     "name": "Trans Time / Release",
+     "plain": "Характеристики времени срабатывания.",
+     "turn": "—",
+     "start": "Авто",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering (TP/RMS/LUFS/K)",
+     "plain": "Полный набор метрик громкости.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Oversampling",
+     "plain": "До 8x против алиасинга.",
+     "turn": "На мастере — минимум 4x.",
+     "start": "4x",
+     "tooFar": "8x — CPU."
+    }
+   ]
+  },
+  "Crunchessor": {
+   "what": "Трековый компрессор Voxengo с ламповым характером, применяемым ПАРАЛЛЕЛЬНО компрессии; стили окраски (Valve/Crisp/Warm/Snappy/Clean), внешний сайдчейн с фильтрацией, M/S, нулевая задержка.",
+   "why": "Простая настройка с мгновенно хорошим звуком: «одна из пятёрки лучших моих компрессоров» (KVR). Хотите чистоты — отключите окраску полностью (Clean для мастеринга).",
+   "hear": "Стили — по-разному окрашенные характеры: Snappy до +6 dB на 2.2/6 кГц, Warm +4 dB на 1 кГц; Crisp — ярче с иной динамикой атаки/релиза.",
+   "diff": "Deft Compressor (та же фирма) — «тонкий и сустейн-акцент»; Crunchessor — окраска в параллели. По духу — тёплая альтернатива Waves CLA-76 без эмуляционной мишуры.",
+   "sources": [
+    "https://equipboard.com/items/voxengo-crunchessor",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=541343",
+    "https://www.voxengo.com/files/userguides/VoxengoCrunchessor_en.pdf/getbyname/Voxengo%20Crunchessor%20User%20Guide%20en.pdf"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ratio",
+     "plain": "Классика компрессии.",
+     "turn": "Лёгкий порог, среднее отношение.",
+     "start": "3–6 dB GR",
+     "tooFar": "—"
+    },
+    {
+     "name": "Attack / Release",
+     "plain": "Времена срабатывания.",
+     "turn": "—",
+     "start": "Авто/средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Style (Valve/Crisp/Clean…)",
+     "plain": "Стили окраски параллельной лампы.",
+     "turn": "Clean — нейтрально (мастеринг); Snappy — верх/атака; Warm — низ/середина.",
+     "start": "Warm",
+     "tooFar": "Глубокая окраска на мастере."
+    },
+    {
+     "name": "Sidechain (external + filter)",
+     "plain": "Внешний сайдчейн с фильтрацией ключевого сигнала.",
+     "turn": "Прирежьте низ в ключе — компрессор не прыгает от бочки.",
+     "start": "Internal",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / Oversampling",
+     "plain": "Раздельная обработка и оверсэмплинг до 8x.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Voxformer": {
+   "what": "Вокальный канальный стрип Voxengo: фильтр присутствия, два одноручковых вокальных компрессора (двухполосно или последовательно), деэссер, многополосный гейт, сатурация, EQ со спектроанализатором.",
+   "why": "Весь вокал в одном окне за копейки: одноручковые компрессоры Voxformer автоматически подбирают ratio и makeup — «плотный, открытый, профессиональный звук без возни» (KVR).",
+   "hear": "Голос тёплый и ясный (Audiofanzine: после Voxformer Rode NT1a «выходит гениально»). CPU очень низкий. Деэссер — слабое место (KVR-жалоба) — дублируйте внешним.",
+   "diff": "Cymatics Voxity (в слое) — all-in-one поп-вокал с тюном; Voxformer — без питч-коррекции, но с гибкими компрессорами. CS5501V2 — универсальный стрип; Voxformer — вокальная специализация.",
+   "sources": [
+    "https://www.kvraudio.com/product/1004/review",
+    "https://en.audiofanzine.com/software-channel-strip/voxengo/VoxFormer/",
+    "https://www.youtube.com/watch?v=0ghObqrw1PU"
+   ],
+   "controls": [
+    {
+     "name": "Compressor (one-knob ×2)",
+     "plain": "Два компрессора одной ручкой: режимы band-split или serial.",
+     "turn": "Ratio/makeup автоматические; настройка — одна ручка на каждый.",
+     "start": "Комп 1 мягко",
+     "tooFar": "Оба глубоко — качка."
+    },
+    {
+     "name": "De-Esser",
+     "plain": "Деэссер с выбором центральной частоты и порога.",
+     "turn": "Слабоват (KVR) — проверяйте, при необходимости внешний.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate (multiband)",
+     "plain": "Многополосный гейт шума.",
+     "turn": "—",
+     "start": "Минимально",
+     "tooFar": "—"
+    },
+    {
+     "name": "Saturation",
+     "plain": "Гладкая сатурация вокала.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presence Filter / EQ",
+     "plain": "Фильтр присутствия + EQ со спектроанализатором.",
+     "turn": "Presence добавляет «shine и пространство».",
+     "start": "Presence слегка",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Drumformer": {
+   "what": "Многополосный процессор Voxengo для барабанов и мастеринга: broadband/2-/3-полосный режимы, компрессор-экспандер и сатурация на полосу, гейт, параметрический EQ, выходной клипер, внешний сайдчейн.",
+   "why": "«Клей с панчем»: мгновенно плотный склеенный звук с подчёркнутыми транзиентами (описание). Гейт для мультитрековых барабанов с «круглым» звуком. Задержка 16 ms (KVR-замечание).",
+   "hear": "Компрессор полос — «gluey with a ping»; сатурация 6 режимов, на высоких гейнах почти клип; встроенный EQ — lite-версия GlissEQ.",
+   "diff": "Waves C4/C6 (в слое) — многополосная компрессия; Drumformer добавляет гейт+сатурацию+клипер на полосах. DynOne3 — параллельная схема; Drumformer — последовательная классика.",
+   "sources": [
+    "https://www.kvraudio.com/product/drumformer-by-voxengo/reviews",
+    "https://gearspace.com/gear/voxengo/drumformer",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=328039&start=15"
+   ],
+   "controls": [
+    {
+     "name": "Band Mode (broadband/2/3)",
+     "plain": "Широкополосный, двух- или трёхполосный режим.",
+     "turn": "Барабанная шина — 3 полосы; тонкая правка — broadband.",
+     "start": "2-band",
+     "tooFar": "—"
+    },
+    {
+     "name": "Compressor-Expander (per band)",
+     "plain": "Компрессор/экспандер в каждой полосе.",
+     "turn": "«Gluey with a ping» — плотно и с транзиентом.",
+     "start": "Умеренно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Saturation (per band, 6 modes)",
+     "plain": "Шесть режимов сатурации на полосу.",
+     "turn": "На высоких гейнах — почти клип (плагин это допускает сознательно).",
+     "start": "Off/мало",
+     "tooFar": "Клип только верха — «фазово» (наблюдение автора)."
+    },
+    {
+     "name": "Gate",
+     "plain": "Точный гейт с круглым звуком.",
+     "turn": "Для мультитрековых барабанов: отсекать проливы между хитами.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ + Output Clipper",
+     "plain": "Параметрический EQ со спектроанализатором + выходной клипер.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Deft Compressor": {
+   "what": "Компрессор Voxengo с характерным «стройным и сустейн-акцентированным» звуком: режим Punch (S-кривая транзиентов), feedback-режим, сайдчейн с фильтрами, M/S, гибкие маршрутизации.",
+   "why": "«Не судите по виду — верьте ушам» (KVR-обзор 5/5): винтажнее большинства винтаж-эмуляций без ретро-декора; новая любимая акустическая гитара у обозревателя.",
+   "hear": "Punch управляет транзиентами (80 % — тёплое сглаживание, 100 % S-кривая — искристее); Feedback — иной характер атаки. Гитара: Threshold -20, 2:1, Attack 2 ms, Release 50 ms, Punch 80.",
+   "diff": "Crunchessor — та же фирма, окраска; Deft — «стройность» и Punch. Связка Deft → Crunchessor пользователи называют своей «1176 → LA2A».",
+   "sources": [
+    "https://www.kvraudio.com/product/deft-compressor-by-voxengo/reviews",
+    "https://www.voxengo.com/product/deftcompressor/opinions/",
+    "https://www.kvraudio.com/product/deft-compressor-by-voxengo"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ratio",
+     "plain": "Классика.",
+     "turn": "Гитара: -20 / 2:1 (пример KVR-обзора).",
+     "start": "3–6 dB GR",
+     "tooFar": "—"
+    },
+    {
+     "name": "Punch",
+     "plain": "S-кривая транзиентов: управление атакой в такте компрессии.",
+     "turn": "80 % — тепло; ~50 % — искристый винтаж-хруст; 100 % — вокал/скрипка.",
+     "start": "80 %",
+     "tooFar": "—"
+    },
+    {
+     "name": "Attack / Release",
+     "plain": "Времена.",
+     "turn": "2 ms атака — гладко; 4–5 ms — больше медиаторной атаки (пример).",
+     "start": "2 ms / 50 ms",
+     "tooFar": "Быстро+высоко — кранч."
+    },
+    {
+     "name": "Feedback Mode",
+     "plain": "Переключение feed-forward/feedback архитектуры.",
+     "turn": "Feedback — мягче, винтажнее.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sidechain Filters / M/S",
+     "plain": "Фильтры ключа, точные метры in/out/key, M/S.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Polysquasher 3": {
+   "what": "Мастеринг-компрессор Voxengo, спроектированный ради прозрачности: минимум ручек (порог/отношение), продвинутые настройки спрятаны в редакторе режимов; GR- и волновые графики в реальном времени, мультиканальность.",
+   "why": "«Финишный компрессор перед лимитером»: склеивает и уплотняет, не меняя тональный баланс — высокочастотные инструменты не переезжают (KVR: превзошёл SSL-клоны на барабанной шине).",
+   "hear": "Без attack/release вообще — алгоритм сам (by design). M/S + параллель при <2 dB GR — прозрачность (отзывы). Волна на дисплее показывает, что происходит.",
+   "diff": "Crunchessor — окраска; Polysquasher — чистота. Gem Comp G — SSL-шина с характером; Polysquasher — противоположная философия «никаких трюков, только склейка».",
+   "sources": [
+    "https://www.kvraudio.com/product/polysquasher-by-voxengo/reviews",
+    "https://equipboard.com/items/voxengo-polysquasher",
+    "https://gearspace.com/threads/voxengo-polysquasher-3-2-mastering-compressor-plugin-released.1318741/"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ratio",
+     "plain": "Две главные ручки — всё остальное автоматика.",
+     "turn": "Мало GR — так задумано: финишная склейка, не жёсткость.",
+     "start": "1–3 dB GR",
+     "tooFar": "Глубоко — теряется смысл прозрачности."
+    },
+    {
+     "name": "Compressor Mode Editor",
+     "plain": "Скрытая панель создания собственных режимов.",
+     "turn": "Для продвинутых: свои кривые сохраняются.",
+     "start": "Дефолт",
+     "tooFar": "—"
+    },
+    {
+     "name": "GR / Waveform Graphs",
+     "plain": "Реальное время: подавление и волна.",
+     "turn": "Волна — удобный контроль транзиентов.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / Parallel",
+     "plain": "Раздельная обработка и параллель.",
+     "turn": "M/S + параллель + <2 dB GR = прозрачный мастер-режим (отзывы).",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Oversampling",
+     "plain": "До 8x.",
+     "turn": "—",
+     "start": "2–4x",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "CurveEQ": {
+   "what": "Сплайн-EQ Voxengo для мастеринга: рисование плавных кривых точками, спектральный матчинг (перенос формы спектра одной записи на другую), linear/minimum-phase, FFT-анализатор уровня SPAN, M/S и 5.1.",
+   "why": "Матчинг точнее, чем у Pro-Q (заявка автора: точное сравнение спектров без шорткатов — «воссоздаёт набранную EQ-кривую довольно точно»). «Копируйте» баланс проверенных миксов.",
+   "hear": "Сплайн показывает ровно ту АЧХ, которую строите, поверх спектра. Глубоко настраиваемый анализатор; фильтры переключаются linear/minimum phase.",
+   "diff": "Pro-Q 4 (в слое) — рабочая лошадь с матчингом; CurveEQ — специализирован под мастеринг-матчинг и рисование. MIXROOM — целеполагание по жанру; CurveEQ — точный перенос спектра референса.",
+   "sources": [
+    "https://gearspace.com/threads/voxengo-curveeq-3-9-spline-equalizer-plugin-released.1342572/",
+    "https://voxengo-curveeq.updatestar.com/",
+    "https://gearspace.com/gear/voxengo/curveeq-39"
+   ],
+   "controls": [
+    {
+     "name": "Spline Points",
+     "plain": "Кривая EQ из перетаскиваемых точек.",
+     "turn": "Гладкие непрерывные кривые — музыкальные, без ступенек.",
+     "start": "3–5 точек",
+     "tooFar": "—"
+    },
+    {
+     "name": "Spectrum Matching",
+     "plain": "Захват спектра референса и перенос на ваш материал.",
+     "turn": "Сравните трек с эталоном — кривая правок строится сама.",
+     "start": "—",
+     "tooFar": "Полное копирование чужого баланса — не всегда ваша цель."
+    },
+    {
+     "name": "Phase (linear / minimum)",
+     "plain": "Переключение фазового режима фильтров.",
+     "turn": "Linear — прозрачный мастеринг; minimum — характер ниже задержкой.",
+     "start": "Linear",
+     "tooFar": "—"
+    },
+    {
+     "name": "FFT Analyzer",
+     "plain": "Глубоко настраиваемый спектроанализатор (как в SPAN).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / 5.1",
+     "plain": "Раздельная и объёмная обработка.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GlissEQ": {
+   "what": "Динамический параметрический EQ Voxengo: полоса задаёт не жёсткий гейн, а динамически подстраиваемый под материал; 9 уровней динамической реакции, большой FFT-анализатор, клики мышью для полос, колесо для ширины.",
+   "why": "«Указали +6 dB на 100 Гц — получили не обязательно 6 dB»: фильтр дышит по сигналу. Прозрачность и сохранение транзиентов (сравнивают с Kirchhoff/Infinity в плюс).",
+   "hear": "Динамика полос: буст живёт только когда есть материал. Три алгоритма реакции; гармонический тип фильтра добавляет характер.",
+   "diff": "HarmoniEQ — гармонический акцент (другая динамика); GlissEQ — классический динамический EQ. Pro-Q 4 с dynamic-полосами — конкурент; GlissEQ проще и «в каждом миксе» (отзывы).",
+   "sources": [
+    "https://www.kvraudio.com/product/glisseq-by-voxengo",
+    "https://equipboard.com/items/voxengo-gliss-equalizer-plugin",
+    "https://en.audiofanzine.com/dynamic-eq/voxengo/GlissEQ/user_reviews/"
+   ],
+   "controls": [
+    {
+     "name": "EQ Points (click / drag)",
+     "plain": "Полосы ставятся кликом на анализаторе; правая кнопка — тип фильтра; колесо — ширина.",
+     "turn": "Быстрый workflow без виртуальных ручек.",
+     "start": "2–4 полосы",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dyn (per band)",
+     "plain": "9 уровней динамичности каждой полосы.",
+     "turn": "0 — статический EQ; выше — буст подстраивается под сигнал.",
+     "start": "0–2",
+     "tooFar": "Высокий Dyn на всех — непредсказуемо."
+    },
+    {
+     "name": "FFT Analyzer",
+     "plain": "Большой спектроанализатор (общий с SPAN).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Filter Types (×8)",
+     "plain": "Восемь типов фильтров, включая гармонический.",
+     "turn": "Гармонический — окраска в дополнение к бусту.",
+     "start": "Peak",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / Oversampling",
+     "plain": "Раздельная обработка и оверсэмплинг.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "HarmoniEQ": {
+   "what": "Гармонически-улучшенный EQ Voxengo: 7 параметрических полос с единой поверхностью настройки, динамика полос (soft/hard/extra, расширение или сжатие транзиентов), сатурация Lampthruster-алгоритма, 2-я/3-я гармоники.",
+   "why": "«Сверхзвучный EQ, оживляющий звук уникально» (MusicRadar): бусты без роста пиков (компрессия транзиентов), узкополосный свип-аудирование, M/S-матрица.",
+   "hear": "2-я и 3-я гармоники (3-я на низком уровне) — плотный тёплый результат; расширяющая динамика усиливает бусты без «пологости». Задержка 11 ms.",
+   "diff": "GlissEQ — динамика фильтров; HarmoniEQ — гармоника+динамика вместе, звук «мягче стекла» (KVR-обзорщик). Overtone GEQ — графический вариант обертонов.",
+   "sources": [
+    "https://www.musicradar.com/reviews/tech/voxengo-harmonieq-2-0-280422",
+    "https://www.voxengo.com/files/userguides/VoxengoHarmoniEQ_en.pdf/getbyname/Voxengo%20HarmoniEQ%20User%20Guide%20en.pdf",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=73822"
+   ],
+   "controls": [
+    {
+     "name": "EQ Surface (7 bands)",
+     "plain": "Единая поверхность кривой, без анализатора (сознательно — «равняйтесь на вкус»).",
+     "turn": "Лучше для бустов, но и срезы хороши (мануал).",
+     "start": "2–3 полосы",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics (soft/hard/extra; compress/expand)",
+     "plain": "Динамика полос: сжимать или расширять транзиенты буста.",
+     "turn": "Компрессия — буст без роста пиков; расширение — «усиленные» бусты без полости.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Harmonic Strength",
+     "plain": "Сила гармонической окраски (2-я/3-я).",
+     "turn": "Больше полос активно — больше сатурации слышно.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Narrow-band Sweep",
+     "plain": "Прослушивание узкой полосы для поиска проблем.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / Oversampling",
+     "plain": "Внутренняя M/S-матрица и оверсэмплинг до 8x.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Overtone GEQ": {
+   "what": "Бесплатный 7-полосный графический EQ Voxengo с обертонной окраской: в каждой полосе своя «мета-труба» (аппроксимация гармонических модулей Warmifier/Marquis) — сложный гармонический профиль на каждый бэнд.",
+   "why": "«Просто, быстро и очень эффективно» (KVR 5/5): частоты полос перетаскиваются цифрами сверху — редкая гибкость для графического EQ. Гитары (до/после дисторшна) и синты.",
+   "hear": "Bell-кривые: соседние бусты складываются свыше 12 dB. Лёгкая тьюб-окраска и изменение низа — «естественнейший из слышанных графических EQ» (KVR).",
+   "diff": "Графические EQ обычно стерильны; Overtone GEQ добавляет гармоники по полосам. HarmoniEQ — параметрический вариант; здесь — слайдеры.",
+   "sources": [
+    "https://www.kvraudio.com/product/overtone-geq-by-voxengo/reviews",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=150090",
+    "https://www.kvraudio.com/forum/viewtopic.php?f=6&start=60&t=150090"
+   ],
+   "controls": [
+    {
+     "name": "Band Sliders (×7)",
+     "plain": "Семь полос буст/кат.",
+     "turn": "Соседние бусты складываются — планируйте кривую целиком.",
+     "start": "±3 dB",
+     "tooFar": "Сильно — HarmoniEQ-эффект."
+    },
+    {
+     "name": "Band Frequency (drag)",
+     "plain": "Частота каждой полосы перетаскивается за цифру.",
+     "turn": "«Сладкая точка между гибкостью и простотой» (KVR).",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Harmonic (meta tube)",
+     "plain": "Обертонная окраска каждой полосы.",
+     "turn": "7 труб = сложный профиль гармоник.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Level / Bypass",
+     "plain": "Уровень и байпас.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PrimeEQ": {
+   "what": "Параметрический EQ Voxengo «первый, за которым тянешься»: до 32 полос, 13 типов фильтров, «дифференциальное» отображение вклада выбранного фильтра, спектроанализатор уровня SPAN, нулевая задержка.",
+   "why": "«Самый гладкий параметрический EQ, с которым я работал» (Gearspace): убрали всё лишнее (даже ручки громкости), точки на общей кривой, нет зиппер-шума. 49.95 USD.",
+   "hear": "Чистый «прозрачный» звук с «чистым качеством», приносит ясность и жизнь (отзывы). Дифференциальный дисплей показывает вклад фильтра отдельно.",
+   "diff": "Pro-Q 4 — конкурент-тяжеловес; PrimeEQ — минимализм и гладкость. CurveEQ — сплайн+матчинг; PrimeEQ — классические точки.",
+   "sources": [
+    "https://www.voxengo.com/product/primeeq/opinions/",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1055978-voxengo-primeeq.html",
+    "https://www.musicianonamission.com/filtercontent/voxengo-primeeq/"
+   ],
+   "controls": [
+    {
+     "name": "Control Points (до 32)",
+     "plain": "Точки на общей кривой, перетаскивание.",
+     "turn": "Быстрый зум в отдельные частоты без артефактов.",
+     "start": "3–6 полос",
+     "tooFar": "—"
+    },
+    {
+     "name": "Filter Types (×13)",
+     "plain": "Тринадцать типов фильтров.",
+     "turn": "—",
+     "start": "Peak/Shelf",
+     "tooFar": "—"
+    },
+    {
+     "name": "Differential Display",
+     "plain": "Показывает вклад выбранного фильтра в общую кривую.",
+     "turn": "Понятно, что именно делает каждая полоса.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Spectrum Analyzer",
+     "plain": "Анализатор качества SPAN.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Narrow-band Sweep",
+     "plain": "Свип узкой полосы.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TEOTE": {
+   "what": "Автоматический спектральный балансир Voxengo: ведёт материал к целевому спектральному профилю (по умолчанию — современный мастеринг-стандарт), без нейросетей — предсказуемая curve-fitting-функция. Выбираемое число полос, развязанное стерео, нулевая задержка.",
+   "why": "«Изредка появляется по-настоящему блестящий плагин» (отзывы): свежая перебалансировка живых записей и звуковой дизайн без FFT-«свуша». Мастеринг — тонко (FX mix ~60 %).",
+   "hear": "Два уникальных эффекта (пользователи): больше явного пространства за счёт смягчения частотных стычек между инструментами; лёгкое ощущение «движения» через быстрые сдвиги. Используйте тонко.",
+   "diff": "DSEQ3/RESO — подавление резонансов; TEOTE — балансировка к целевому профилю (другая задача). Не Soothe-замена: звучит «мутновато» против DSEQ (критика audiosex) — но это иной инструмент.",
+   "sources": [
+    "https://gearspace.com/threads/voxengo-teote-automatic-spectral-balancer-plugin-released.1329092/page-28",
+    "https://www.voxengo.com/product/teote/opinions/",
+    "https://audiosex.pro/threads/soothe2-nope-again-voxengo-teote-automatic-balancer-plugin.55877/"
+   ],
+   "controls": [
+    {
+     "name": "Band Count",
+     "plain": "Число полос балансировки.",
+     "turn": "Больше — тоньше контроль, выше CPU.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Target Profile",
+     "plain": "Целевой спектральный профиль.",
+     "turn": "Дефолт — современный стандарт; можно менять.",
+     "start": "Дефолт",
+     "tooFar": "—"
+    },
+    {
+     "name": "FX Mix",
+     "plain": "Баланс обработанного и исходного.",
+     "turn": "~60 % — тонкий мастеринг-старт (пользовательский опыт).",
+     "start": "40–60 %",
+     "tooFar": "100 % — явная перебалансировка."
+    },
+    {
+     "name": "Unlinked Stereo",
+     "plain": "Развязанная обработка каналов.",
+     "turn": "—",
+     "start": "Linked",
+     "tooFar": "—"
+    },
+    {
+     "name": "Oversampling / GR Meter",
+     "plain": "Оверсэмплинг до 8x; метр изменений по полосам.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "SPAN": {
+   "what": "Бесплатный FFT-спектроанализатор Voxengo — стандарт де-факто: настраиваемый наклон шкалы (компенсация восприятия уха), размер FFT-блока, M/S-анализ, коррелометр, ноты под курсором, пресеты ситуаций.",
+   "why": "«Лучший анализатор по соотношению цена/качество — или вообще» (KVR): бесплатный, стабильный, информативнее многих платных. На мастер-шине — окно правды о балансе.",
+   "hear": "Ничего не обрабатывает. 4.5 dB/окт наклон выравнивает картину под слух; меньшие FFT-блоки — быстрая реакция на транзиенты, большие — разрешение в суб-басе.",
+   "diff": "SPAN Plus — платная версия с экспортом/статичными спектрами. Анализаторы DAW обычно проще; SPAN глубже настраивается. AnSpec — аналоговая 1/3-октава; SPAN — FFT.",
+   "sources": [
+    "https://audiopluginlist.com/voxengo-span-review/",
+    "https://www.kvraudio.com/product/span-by-voxengo/reviews",
+    "https://medium.com/@producerland.music/the-free-plugin-review-span-by-voxengo-63a46a381109"
+   ],
+   "controls": [
+    {
+     "name": "FFT Block Size",
+     "plain": "Размер блока FFT (2048–16384).",
+     "turn": "Меньше — отзывчивее на транзиентах; больше — чётче суб-бас.",
+     "start": "4096",
+     "tooFar": "—"
+    },
+    {
+     "name": "Spectrum Slope",
+     "plain": "Наклон визуальной шкалы (напр. 4.5 dB/окт).",
+     "turn": "Компенсирует восприятие уха — картинка «ровная» у сбалансированного микса.",
+     "start": "4.5 dB/oct",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S Analysis",
+     "plain": "Раздельный анализ середины и краёв.",
+     "turn": "Видно, где живёт ширина.",
+     "start": "Off для старта",
+     "tooFar": "—"
+    },
+    {
+     "name": "Correlation Meter",
+     "plain": "Фазовая корреляция.",
+     "turn": "Следите за низом при расширении.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Averaging / Smoothing",
+     "plain": "Усреднение спектра для читаемости.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presets",
+     "plain": "Готовые настройки под ситуации.",
+     "turn": "—",
+     "start": "Default",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "SPAN Plus": {
+   "what": "Платная расширенная версия SPAN: импорт/экспорт спектров в реальном времени, статичные эталонные спектры, экспорт PNG, CSV-загрузка, статистика мощности, true peak/клипинг, EBU R128 LUFS, K-метринг, сглаживание.",
+   "why": "Сравнение вашего материала с эталоном прямо на экране: статичный спектр референса поверх живого — мощный инструмент тон-матчинга в мастеринге.",
+   "hear": "Ничего не обрабатывает. Отображение спектров двух каналов/групп одновременно; минимальное время усреднения 5 ms.",
+   "diff": "SPAN (бесплатный) — измерение; SPAN Plus — сравнение и документирование (PNG/CSV). Youlean Loudness Meter 2 — громкость; SPAN Plus — спектр+громкость+корреляция вместе.",
+   "sources": [
+    "https://www.kvraudio.com/forum/viewtopic.php?p=8612487",
+    "https://www.voxengo.com/press/voxengo-span-plus-1-22-spectrum-analyzer-plugin-released-472/",
+    "https://gearspace.com/threads/voxengo-span-plus-fast-fourier-transform-spectrum-analyzer.839023/"
+   ],
+   "controls": [
+    {
+     "name": "Static Spectrums",
+     "plain": "Захваченные эталонные спектры поверх живого.",
+     "turn": "Возьмите спектр референса — сравнивайте на лету.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Import/Export (PNG/CSV)",
+     "plain": "Экспорт PNG, загрузка/сохранение CSV.",
+     "turn": "Документирование и сравнение между проектами.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mode System / Smoothing",
+     "plain": "Гибкая система режимов анализатора, визуальное сглаживание.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering (TP/LUFS/K)",
+     "plain": "True peak, EBU R128 LUFS, K-метринг, статистика.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Correlation / M/S",
+     "plain": "Коррелометр и раздельный анализ.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "AnSpec": {
+   "what": "Бесплатный аналоговый 1/3-октавный анализатор Voxengo: гладкие «ламбы» полос в стиле винтажных железных анализаторов, пик-индикация, стерео/моно, нулевая задержка. Без настраиваемых параметров.",
+   "why": "Для тех, кому гладкость и читаемость аналоговых приборов важнее цифр: мгновенная визуальная обратная связь о балансе без настройки.",
+   "hear": "Ничего не обрабатывает. 1/3-октавные полосы, плавные баллистики (настраивается только баллистика метра), окно масштабируется.",
+   "diff": "SPAN — FFT с глубокими настройками; AnSpec — простой аналоговый взгляд. Overtone GEQ — тоже «аналоговая» эстетика, но это EQ.",
+   "sources": [
+    "https://www.voxengo.com/product/anspec/",
+    "https://rekkerd.org/voxengo-releases-anspec-free-spectrum-analysis-plugin/",
+    "https://plugins.audio/products/voxengo/voxengo-anspec"
+   ],
+   "controls": [
+    {
+     "name": "1/3-Octave Bands",
+     "plain": "Стандартная сетка третьоктавных полос.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak Level Indication",
+     "plain": "Пиковая индикация.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Meter Ballistics",
+     "plain": "Настройка баллистики стрелок.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Correlometer": {
+   "what": "Бесплатный многополосный фазовый коррелометр Voxengo: показывает корреляцию не одной цифрой, а по полосам спектра — видно, ГДЕ именно происходят взаимные вычитания каналов.",
+   "why": "«Позволяет мгновенно локализовать фазовые проблемы» (KVR 5/5): моно-совместимость и стыковка записей (вокал+драм). Число полос настраивается.",
+   "hear": "Ничего не обрабатывает. Красный в конкретной полосе — там вычитание; низ в плюсе — опора не разваливается в моно.",
+   "diff": "SPAN показывает один коррелометр; Correlometer — по полосам. W43/Mono Maker делают моно; Correlometer только показывает.",
+   "sources": [
+    "https://www.kvraudio.com/product/correlometer-by-voxengo/reviews",
+    "https://voxengo-correlometer.updatestar.com/en",
+    "https://forum.reasontalk.com/viewtopic.php?t=7534493"
+   ],
+   "controls": [
+    {
+     "name": "Band Count",
+     "plain": "Число полос коррелометра.",
+     "turn": "Больше полос — детальнее картина фаз.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Correlation Display",
+     "plain": "Полосы корреляции спектра.",
+     "turn": "Ищите отрицательные зоны — кандидаты на исправление фазы.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Meter Behavior",
+     "plain": "Настраиваемое поведение метра.",
+     "turn": "Voxengo позволяет подгонять под вкус (KVR).",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Beeper": {
+   "what": "Бесплатная утилита Voxengo: вставляет в аудио периодические короткие сигналы — бипы (с вариацией тона), белый шум или брейки тишины. Защита черновых сведений/демо от несанкционированного использования.",
+   "why": "Быстрый способ «испортить» трек для превью: бипы каждые N секунд — слушать можно, украсть нельзя. Бесплатно и просто.",
+   "hear": "Чанки до 1.5 секунды по регулярному интервалу; без фейдов (резкие входы/выходы — KVR-замечание). Режим muted breaks — самый приятный.",
+   "diff": "Не звуковой процессор в привычном смысле: против Session Inspector (анализ) это — защита контента. Аналогов в каталоге нет.",
+   "sources": [
+    "https://www.kvraudio.com/product/beeper-by-voxengo",
+    "https://www.softpedia.com/get/Multimedia/Audio/Audio-Plugins/Voxengo-Beeper.shtml",
+    "https://equipboard.com/items/voxengo-beeper"
+   ],
+   "controls": [
+    {
+     "name": "Mode (Beep / Noise / Mute)",
+     "plain": "Тип вставляемого сигнала.",
+     "turn": "Muted breaks — наименее назойливо.",
+     "start": "Mute",
+     "tooFar": "—"
+    },
+    {
+     "name": "Interval",
+     "plain": "Интервал между вставками.",
+     "turn": "—",
+     "start": "30–60 s",
+     "tooFar": "Часто — слушать невозможно (цель и есть)."
+    },
+    {
+     "name": "Variation",
+     "plain": "Вариация тона бипов.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain",
+     "plain": "Громкость вставок.",
+     "turn": "—",
+     "start": "Умеренно",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Sound Delay": {
+   "what": "Бесплатная мультиканальная задержка-утилита Voxengo: точность до сэмпла и до 0.01 мс, раздельная задержка mid/side, до 3 секунд, без фидбека и модуляции — чистая техническая задержка.",
+   "why": "Выравнивание дорожек (сэмпл-точность), пре-дилей, эффект Хааса: «одна из лучших смесей сложности и простоты» (отзывы). Reddit: «бесплатный и очень точный».",
+   "hear": "Ничего не окрашивает. M/S-задержка: side чуть позже mid — псевдо-ширина с сохранением моно (осторожно с фазой).",
+   "diff": "Tempo Delay — творческое эхо; Sound Delay — техническая точность. Степ-функции DAW не всегда точны; Sound Delay — сэмпл-accurate.",
+   "sources": [
+    "https://equipboard.com/items/voxengo-sound-delay",
+    "https://www.reddit.com/r/audioengineering/comments/1ehvu3a/are_there_any_delay_compensation_plugins/",
+    "https://plugins4free.com/plugin/1529"
+   ],
+   "controls": [
+    {
+     "name": "Delay Time (ms / samples)",
+     "plain": "Задержка в миллисекундах или сэмплах, точность 0.01 мс.",
+     "turn": "Сэмпы — для жёсткого выравнивания; мс — для Хааса.",
+     "start": "По задаче",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S Delay",
+     "plain": "Раздельная задержка mid и side.",
+     "turn": "1–15 ms на side — ширина без полного развала моно.",
+     "start": "Off",
+     "tooFar": "Большая M/S-задержка — фаза."
+    },
+    {
+     "name": "Channel Routing",
+     "plain": "Внутренние маршрутизации каналов.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Max 3 s",
+     "plain": "Общий предел задержки — 3 секунды.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Tempo Delay": {
+   "what": "Бесплатный мультимодовый стерео-дилэй Voxengo на основе темпа: две независимые линии задержки (пинг-понг), EQ и тремоло-секции, отдельные регуляторы на канал, нулевая задержка обработки.",
+   "why": "«Лучший стерео-дилэй» (Plugins4free 5/5): «не дайте простому GUI обмануть — первоклассное стерео-эхо с независимыми каналами, отлично на вокале для больших залов».",
+   "hear": "Пинг-понг из двух независимых линий; фильтры и тремоло на повторы. Внимание: Feedback выше -6 — саморазгоняющаяся петля (KVR-предупреждение).",
+   "diff": "Sound Delay — техника; Tempo Delay — музыкальное эхо. Manny Marroquin Delay (в слое) — полный комбайн; Tempo Delay — бесплатная классика пинг-понга.",
+   "sources": [
+    "https://www.kvraudio.com/product/tempo-delay-by-voxengo/reviews",
+    "https://plugins4free.com/plugin/1532",
+    "https://www.voxengo.com/product/tempodelay/opinions/"
+   ],
+   "controls": [
+    {
+     "name": "Delay A / Delay B",
+     "plain": "Две независимые линии задержки (стерео/пинг-понг).",
+     "turn": "Разные длительности L/R — ровный пинг-понг.",
+     "start": "1/8 и 1/8 точка",
+     "tooFar": "Максимум 3/4 — длина ограничена."
+    },
+    {
+     "name": "Feedback",
+     "plain": "Регенерация.",
+     "turn": "Держите ниже -6 dB — выше петля разгоняется (KVR).",
+     "start": "-12 dB",
+     "tooFar": "Экстрим — берегите уши/мониторы."
+    },
+    {
+     "name": "EQ Section",
+     "plain": "Фильтры тона повторов.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tremolo / Pan",
+     "plain": "Тремоло и панорама на канал.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dry / Wet Gain",
+     "plain": "Балансы (полного выключения нет — пределы -12…-40).",
+     "turn": "—",
+     "start": "50/50",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TestGenerator": {
+   "what": "Утилита Steinberg (Cubase/WaveLab): генератор тестовых сигналов — синус/треугольник/меандр/пила, свип, шесть цветов шума (white/pink/brown/blue/gray/violet), частота в Гц или ноте (A3 = 440 Гц), амплитуда, интервальная модуляция 1 кГц.",
+   "why": "Тест железа, калибровка (магнитофоны!), проверка обработки, обучение: сигнал генерируется на дорожке как эффект — дальше записывайте в файл штатной записью DAW.",
+   "hear": "Ничего не обрабатывает — генерирует. Input Gain подмешивает вход к генерируемому сигналу; выходные кнопки раздельно включают каналы.",
+   "diff": "Beeper вставляет бипы в готовый звук; TestGenerator создаёт сигналы с нуля. SLM2V2/Elephant — громкость; TestGenerator — измерительный источник.",
+   "sources": [
+    "https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en/_shared/topics/plug_ref/testgenerator_r.html",
+    "https://forums.steinberg.net/t/how-to-record-tone-generator-to-an-audio-track/807961",
+    "https://forums.steinberg.net/t/generating-stereo-test-tones/678109"
+   ],
+   "controls": [
+    {
+     "name": "Signal Type",
+     "plain": "Волны: Sine/Triangle/Square/Sawtooth, свип; шумы: White/Pink/Brown/Blue/Gray/Violet.",
+     "turn": "Pink — настройка мониторинга; sine — проверка резонансов.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Frequency",
+     "plain": "Частота: пресеты, слайдер или ввод в Гц/нотах (A3 = 440 Гц).",
+     "turn": "—",
+     "start": "1 кГц",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sweep (start/end/duration)",
+     "plain": "Свип: начало, конец, длительность.",
+     "turn": "Для снятия АЧХ трактов.",
+     "start": "20 Гц–20 кГц",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amplitude / Input Gain",
+     "plain": "Амплитуда сигнала; Input Gain добавляет входной сигнал.",
+     "turn": "Минимум -120 dB — только вводом в поле.",
+     "start": "-6 dB",
+     "tooFar": "0 dB — клип тракта."
+    },
+    {
+     "name": "Interval",
+     "plain": "Модуляция сигнала импульсами 1 кГц по 200 мс.",
+     "turn": "Метрономные отметки в измерениях.",
+     "start": "Off",
+     "tooFar": "—"
+    }
+   ]
   }
  },
  "families": {}
