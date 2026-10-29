@@ -26415,6 +26415,745 @@
      "tooFar": "—"
     }
    ]
+  },
+  "OldSkoolVerb": {
+   "what": "Бесплатный алгоритмический реверб Voxengo: «классическая» стерео-схема, технически простая, но оптимальная — очень ясный пространственный образ, 5 режимов, редактор режимов, нулевая задержка.",
+   "why": "«Лучший бесплатный реверб, а кое-где лучше платных» (KVR 4.33/5): пластина/комната/зал в одном, без артефактов при твике параметров в реальном времени (редкость!).",
+   "hear": "Лучше всего на мягко-атакующих звуках: вокал, пианино, пэды (Producer Sphere). Параметры крутятся гладко, без «заиканий».",
+   "diff": "OldSkoolVerb Plus — платная версия с модулем пространственности; базовая — эталон бесплатных. ValhallaRoom (в слое) — больше режимов; OldSkoolVerb проще и честнее по цене (0).",
+   "sources": [
+    "https://www.kvraudio.com/product/oldskoolverb-by-voxengo/reviews",
+    "https://www.kvraudio.com/product/oldskoolverb-by-voxengo",
+    "https://www.producersphere.com/free-products/voxengo-oldskoolverb/"
+   ],
+   "controls": [
+    {
+     "name": "Reverb Mode (×5)",
+     "plain": "Пять режимов реверберации.",
+     "turn": "Редактор режимов для тонкой настройки.",
+     "start": "Room",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room Size / Decay",
+     "plain": "Размер и время затухания.",
+     "turn": "Твик в реальном времени без артефактов (KVR).",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-Delay / Damping",
+     "plain": "Задержка и завал верха хвоста.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Wet/Dry",
+     "plain": "Баланс.",
+     "turn": "Send-подход — 100 % wet.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OldSkoolVerb Plus": {
+   "what": "Платное расширение OldSkoolVerb: тот же классический алгоритм + модуль пространственности (spatialization) — больше контроля над образом и заметно выше плотность хвоста. Пластина/комната/зал, 5 режимов.",
+   "why": "Когда бесплатной версии мало: плотные хвосты и управление пространством за 49.95 USD. Годится для перкуссии и жёстких атак (чего базовая версия делает хуже).",
+   "hear": "Честное предупреждение самого Voxengo: у плотного звука может появиться «резонансный/металлический» край. Все параметры — плавные, без глитчей.",
+   "diff": "OldSkoolVerb (бесплатный) — без модуля пространственности; Plus — плотнее и универсальнее. ValhallaVintageVerb — характерные эры; Plus — нейтральная классика.",
+   "sources": [
+    "https://www.voxengo.com/product/oldskoolverbplus/",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=456865",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=523136"
+   ],
+   "controls": [
+    {
+     "name": "Spatialization Module",
+     "plain": "Модуль управления пространственным образом (только в Plus).",
+     "turn": "Главное отличие от бесплатной версии.",
+     "start": "Умеренно",
+     "tooFar": "Высокая плотность — металлический край (честно предупреждает вендор)."
+    },
+    {
+     "name": "Reverb Modes (×5)",
+     "plain": "Режимы + редактор.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Size / Decay / Pre-Delay",
+     "plain": "Классика реверб-настройки.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Wet/Dry",
+     "plain": "Баланс.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Sobor": {
+   "what": "Стерео-реверб Voxengo на сетях задержек (FDN с матрицей Адамара, самомодуляция): «true-stereo» алгоритм, плотные хвосты, авто-расстановка ранних отражений по Size/Ambience; 3 режима характера.",
+   "why": "«Один из лучших ревербов, которые я слышал» (отзывы): гладкие плотные ранние отражения, сливающиеся с сухим звуком — редкость; малые пространства дают «объёмную 3D-глубину» на 100 % wet.",
+   "hear": "При 100 % wet малые размеры имитируют кабинет гитары и «пере-кабинетируют» бас. Требователен к CPU. Панорамированные звуки корректно размещаются в поле.",
+   "diff": "OldSkoolVerb — простая классика; Sobor — плотный FDN-подход и true-stereo. Pro-R 2 — визуальный контроль хвоста; Sobor хвалят за ER-плавность (KVR-сравнение).",
+   "sources": [
+    "https://www.kvraudio.com/product/sobor-by-voxengo/reviews",
+    "https://www.voxengo.com/product/sobor/opinions/",
+    "https://gearspace.com/gear/voxengo/sobor"
+   ],
+   "controls": [
+    {
+     "name": "Size",
+     "plain": "Размер пространства.",
+     "turn": "Малые размеры — 3D-глубина и «кабинетные» трюки; большие — сияющие залы.",
+     "start": "Малый-средний",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience (×3 режима)",
+     "plain": "Три характера реверберации.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-Delay / Stereo Width",
+     "plain": "Задержка и ширина.",
+     "turn": "Ранние отражения расставляются автоматически по Size/Ambience.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Wet/Dry",
+     "plain": "Баланс.",
+     "turn": "Попробуйте 100 % wet на малых Size (совет отзывов).",
+     "start": "Send-подход",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MSED": {
+   "what": "Бесплатный mid/side-кодер-декодер Voxengo: раздельные гейн и панорама mid и side, мьют на прослушивание, 180°-флип фазы, инлайн-режим, вектор-скоп «плазма», нулевая задержка.",
+   "why": "«Возможно, лучший бесплатный M/S-инструмент на рынке» (KVR 5/5): моно-проверка (мьют side), раздельная обработка через инлайн, спасение центра при мастеринге.",
+   "hear": "Mute side — мгновенная моно-проверка всего микса; мьют mid — услышать только края. Ctrl+drag гейнов двигает оба канала синхронно.",
+   "diff": "Waves MS Matrix (в слое) — матрица без удобств; MSED — гейны/панорамы/скоп в одном. bx_solo (в слое) — прослушивание; MSED — и переработка.",
+   "sources": [
+    "https://www.kvraudio.com/product/msed-by-voxengo/reviews",
+    "https://plugins4free.com/plugin/1531",
+    "https://equipboard.com/items/voxengo-msed"
+   ],
+   "controls": [
+    {
+     "name": "Mid / Side Gain",
+     "plain": "Раздельные уровни середины и краёв.",
+     "turn": "Чуть поднять side — ширина; поднять mid — опора.",
+     "start": "0 dB",
+     "tooFar": "Экстрим — развал баланса."
+    },
+    {
+     "name": "Mid / Side Pan",
+     "plain": "Панорама каждого компонента.",
+     "turn": "Ctrl+drag — синхронно; ПКМ — интерполяция.",
+     "start": "Центр",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mute (mid / side)",
+     "plain": "Мьют компонента для прослушивания.",
+     "turn": "Мьют side = моно-проверка микса.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Phase Flip 180°",
+     "plain": "Переворот фазы компонента.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Inline Mode",
+     "plain": "Режим кодирования для внешней M/S-обработки.",
+     "turn": "Кодируйте, обрабатывайте другими плагинами, декодируйте.",
+     "start": "Off",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Shumovick": {
+   "what": "CRTIV Shumovick Voxengo — креативный генератор динамического шумового пола («панель шума»): шум коррелирован со спектром обрабатываемого звука; мягкие шумовые вспышки на бите, «подушечный» фон у стерильных бас-линий.",
+   "why": "Эффект «плюшевого» шумового сопровождения для EDM/хип-хопа: бочка становится мягче с лёгким стерео-расширением; акустические барабанные шины получают винтаж и агрессию.",
+   "hear": "Спектральный синтез шума по огибающей сигнала — не просто шум с фильтром (сравнение с Denise на Gearspace): скорее «необычный энхансер». CPU тяжёлый — снижайте число полос.",
+   "diff": "Beeper вставляет бипы; Shumovick генерирует спектрально-связанный шум. Аналогов в каталоге нет — это эффект настроения.",
+   "sources": [
+    "https://www.kvraudio.com/forum/viewtopic.php?t=538881",
+    "https://gearspace.com/gear/voxengo/crtiv-shumovick",
+    "https://gearspace.com/threads/voxengo-crtiv-shumovick-creative-noise-padding-plugin-released.1296846/"
+   ],
+   "controls": [
+    {
+     "name": "Noise Envelope",
+     "plain": "Огибающая шумового пола.",
+     "turn": "Быстрее — вспышки на битах; медленнее — постоянная подушка.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Noise EQ",
+     "plain": "Эквализация шумового пола.",
+     "turn": "Окрасьте шум под жанр.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Band Count",
+     "plain": "Число полос обработки (влияет на CPU).",
+     "turn": "Меньше полос — легче.",
+     "start": "Низкое-среднее",
+     "tooFar": "Много — CPU как у тяжёлых синтов (Gearspace)."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс эффекта.",
+     "turn": "—",
+     "start": "30–50 %",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Spatifier": {
+   "what": "«Моно-в-стерео» пространственный расширитель Voxengo: декоррелирует каналы, СОХРАНЯЯ моно-совместимость; импульсный отклик задаётся графическим 16-полосным EQ (свободный режим ПКМ), 6 впечатлений от «в лицо» до «далеко», внутренняя свёртка.",
+   "why": "Замена дабл-трекинга: гитары, синты, пианино, орган, бэк-вокал — максимальная ширина без развала моно. Плюс «тело» тонким звукам и уплотнение реверб-посылов.",
+   "hear": "Ширина + дистанция эффективнее, чем просто реверб (KVR); частотно-зависимое пространство (каждая полоса — своё время) даёт тёплый, обогащённый тембр.",
+   "diff": "JVAL Stereoize (в слое) — дилэй-приём; Spatifier — свёрточная декорреляция с моно-безопасностью. StageOne2 — частотно-зависимое расширение стерео; Spatifier — из моно.",
+   "sources": [
+    "https://soundbridge.io/spatial-enhancement-with-spatifier-by-voxengo/",
+    "https://gearspace.com/gear/voxengo/spatifier",
+    "https://www.kvraudio.com/forum/viewtopic.php?p=6083264"
+   ],
+   "controls": [
+    {
+     "name": "Spatial Impression (×6)",
+     "plain": "Шесть впечатлений от very close до very far.",
+     "turn": "Close — «в лицо», far — комнатная дистанция.",
+     "start": "Средний",
+     "tooFar": "—"
+    },
+    {
+     "name": "16-Band IR EQ",
+     "plain": "Графический EQ импульсного отклика: время пространства по полосам.",
+     "turn": "ПКМ — свободное рисование; каждой полосе — своё время.",
+     "start": "Ровно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dry Mix (16 bands)",
+     "plain": "Нижний ряд — баланс сухого по полосам.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Random Variations",
+     "plain": "Случайные вариации отклика.",
+     "turn": "Живость декорреляции.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Выходная громкость.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Water Chorus": {
+   "what": "Стерео-хорус Voxengo (переработка CRTIV Chorus): 4 оператора на канал — плотный, очень гладкий хорус; стерео-расширение и «водянистые» модуляционные эффекты с фленжер-уклоном; фидбек и LP-фильтр.",
+   "why": "«Второй по звучанию хорус из всех, что я использовал» (комментарий AudioZ): плотность четырёх операторов на канал даёт богатую гладкость вместо тонкого свуша.",
+   "hear": "От тонкой ширины до странных «водянистых» текстур; фидбек переводит в фленжер/дилэй-территории. Нулевая задержка.",
+   "diff": "Waves MetaFlanger — фленжер; Water Chorus — хорус с фленжер-возможностями. Gem Modula — три исторических юнита; Water Chorus — один, но плотный.",
+   "sources": [
+    "https://plugincrack.com/vst/voxengo-water-chorus/",
+    "https://www.noizefield.com/news/voxengo-released-water-chorus",
+    "https://audioz.download/software/win/232801-download_voxengo-water-chorus-v11-tcd.html"
+   ],
+   "controls": [
+    {
+     "name": "Chorus Operators (×4/channel)",
+     "plain": "Четыре оператора модуляции на канал.",
+     "turn": "Плотность — суть звука; уже настроено.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mod Rate / Depth",
+     "plain": "Скорость и глубина модуляции.",
+     "turn": "—",
+     "start": "Rate медленно",
+     "tooFar": "Быстро+глубоко — морская болезнь."
+    },
+    {
+     "name": "Feedback",
+     "plain": "Обратная связь для фленжер/дилэй-эффектов.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "Много — резонанс."
+    },
+    {
+     "name": "Low-Pass Filter",
+     "plain": "Сглаживание верха эффекта.",
+     "turn": "—",
+     "start": "Открыт",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс.",
+     "turn": "—",
+     "start": "50 %",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Boogex": {
+   "what": "Бесплатный гитарный амп-процессор Voxengo с кабинето-свёрткой (встроенные + свои IR), обновлённый движок v3 с DynaCab, тон-стек; задержка почти нулевая — реально играть вживую.",
+   "why": "«Один из лучших бесплатных амп-симов где-либо» (KVR): от джазовой сатурации до тяжёлого дисторшна; каб-секция великолепна и отдельно — для басов/синтов (зверские лиди и бас-линии).",
+   "hear": "Рычит красиво без «шипящей» крошки типичных амп-симов (отзывы); Drive эффективен. Каб-свёртка — лучшая бесплатная (мнение пользователей).",
+   "diff": "Rosario/Durban (KORG) — ампы с педалями; Boogex — фокус на каб-свёртке и нуле-задержке. TH-U — платный комбайн; Boogex — бесплатная рабочая лошадка.",
+   "sources": [
+    "https://www.kvraudio.com/product/boogex-by-voxengo",
+    "https://en.audiofanzine.com/plugin-amp-simulator/voxengo/boogex-freeware/",
+    "https://www.voxengo.com/testimonials/boogex/?offset=20"
+   ],
+   "controls": [
+    {
+     "name": "Drive / Amp",
+     "plain": "Перегруз амп-секции.",
+     "turn": "От лёгкой сатурации до melt-your-face.",
+     "start": "2–4",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tone Stack",
+     "plain": "Тон-стек (обновлён в v3).",
+     "turn": "—",
+     "start": "12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cabinet IR (built-in / user)",
+     "plain": "Свёртка кабинета: встроенные импульсы или свои.",
+     "turn": "DynaCab (v3) — динамическая каб-модель; главное достоинство плагина.",
+     "start": "Built-in",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presets / EQ",
+     "plain": "Пресеты и коррекция.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Tube Amp": {
+   "what": "Бесплатная триодная лампа-эмуляция Voxengo: Drive, Bias, LP-фильтр, режимы; продвинутое M/S — раздельные Drive/Bias/фильтр на середину и края. Нелинейная сатурация от тонкой до агрессивной.",
+   "why": "«Использую почти на всём, включая мастер» (отзывы): минимальные установки дают тонкие гармоники для округлости шины; лёгкий Drive приглушает пики как мягкий компрессор.",
+   "hear": "Всё на минимуме — тонкая окраска мастера; Mode 2 + высокие установки — агрессия на басу. M/S-режим — полноценный процессор центра/краёв (отзыв).",
+   "diff": "Warmifier — консольная окраска (7 ламп); Tube Amp — триодный драйв. Little Radiator — конкретный преамп; Tube Amp — абстрактная лампа.",
+   "sources": [
+    "https://www.kvraudio.com/product/tube-amp-by-voxengo",
+    "https://plugins4free.com/plugin/1528",
+    "https://www.voxengo.com/testimonials/tubeamp/"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Глубина перегрева лампы.",
+     "turn": "Чуть-чуть — «компрессор» пиков без слышимости (отзывы).",
+     "start": "Минимум",
+     "tooFar": "На мастере глубоко — слышимые искажения."
+    },
+    {
+     "name": "Bias",
+     "plain": "Смещение лампы.",
+     "turn": "—",
+     "start": "Низко",
+     "tooFar": "Экстрим — спецэффекты."
+    },
+    {
+     "name": "Mode",
+     "plain": "Режимы характера.",
+     "turn": "Mode 2 — агрессивнее.",
+     "start": "Mode 1",
+     "tooFar": "—"
+    },
+    {
+     "name": "Low-Pass",
+     "plain": "Срез верха после лампы.",
+     "turn": "—",
+     "start": "20 кГц (открыт)",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S (Drive/Bias/LP отдельно)",
+     "plain": "Раздельные установки на mid и side.",
+     "turn": "Мощный M/S-процессор (отзыв).",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "VariSaturator": {
+   "what": "Сатуратор Voxengo с двумя секциями: Valve (чётные гармоники, двухламповая схема) и Digital (нечётные, вэйвшейпер) — последовательные, с раздельным контролем; M/S, гибкие маршрутизации.",
+   "why": "«Прекрасно для битов»: звонкий резонанс бочке, тонкий HF-мусор хэтам, клей стерео-блендам. Две окраски в одном окне за скромные деньги (MusicRadar).",
+   "hear": "Valve даёт и лёгкое ограничение уровня; Digital следом может поднять обратно. Не для полного «перемалывания» — для тонкой и средней окраски.",
+   "diff": "GSatPlus — контроль гармоник; VariSaturator — две машины (лампа+цифра) последовательно. Gem Sculptube — Culture Vulture; VariSaturator — шире по палитре.",
+   "sources": [
+    "https://www.musicradar.com/reviews/tech/voxengo-varisaturator-155150",
+    "https://www.voxengo.com/product/varisaturator/opinions/",
+    "https://www.gearslutz.com/board/product-alerts-older-than-2-months/178641-voxengo-varisaturator.html"
+   ],
+   "controls": [
+    {
+     "name": "Valve Saturation",
+     "plain": "Ламповая секция: чётные гармоники.",
+     "turn": "Тепло и округлость; лёгкое лимитирование в придачу.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Digital Saturation",
+     "plain": "Цифровой вэйвшейпер: нечётные гармоники.",
+     "turn": "Мусор/агрессия; может компенсировать потерю уровня от Valve.",
+     "start": "Off/мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / Routing",
+     "plain": "Раздельная обработка и маршрутизации.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Out Gain",
+     "plain": "Выходная громкость.",
+     "turn": "—",
+     "start": "Компенсация",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Warmifier": {
+   "what": "Ламповая «консольная» окраска Voxengo: 7 типов ламп, 2 режима обработки, до 8x оверсэмплинга; эффект тонкий — «искра, презенс, потепление или уплотнение», как разница между консолями.",
+   "why": "Субтильная аналоговая округа без переборов: на миксы и отдельные треки; MusicRadar — «для опытных станет важным инструментом» (новичкам не хватает wow-эффекта — и это честно).",
+   "hear": "Разные лампы — разная окраска; эффект сравним со сменой консоли, не с дисторшном. Задержка 41 ms (компенсируется DAW).",
+   "diff": "Tube Amp — драйв-лампа; Warmifier — консольный тон. NLS (Waves, в слое) — эмуляции каналов консолей; Warmifier — абстрактная лампа тоньше.",
+   "sources": [
+    "https://equipboard.com/items/voxengo-warmifier",
+    "https://gearspace.com/gear/voxengo/warmifier",
+    "https://en.freedownloadmanager.org/Windows-PC/Voxengo-Warmifier.html"
+   ],
+   "controls": [
+    {
+     "name": "Tube Type (×7)",
+     "plain": "Семь типов ламп.",
+     "turn": "Перебирайте — характеры тонко разные.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Processing Mode (×2)",
+     "plain": "Два режима обработки.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Strength / Color",
+     "plain": "Сила и характер окраски.",
+     "turn": "Минимум — суть плагина.",
+     "start": "Мало",
+     "tooFar": "Глубоко — теряется субтильность."
+    },
+    {
+     "name": "Oversampling",
+     "plain": "До 8x.",
+     "turn": "—",
+     "start": "2x",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Powershaper": {
+   "what": "Многостадийный сатуратор/овердрайв Voxengo: от тонкого подъёма презенса до экстремального овердрайва; Drive, Emphasis Gain, Bias, Boost, Variation. Реагирует на уровень (level-dependent) — «живой» отклик.",
+   "why": "«Не похож ни на один из моих сатураторов» (KVR): на барабанах сохраняет и наращивает панч при сильной приятной окраске; даже экстрим без резкости.",
+   "hear": "Многостадийность даёт плотность без «ваты»; Variation меняет характер стадий. Управления непривычные (типично для Voxengo) — но результат уникальный.",
+   "diff": "VariSaturator — две фиксированные машины; Powershaper — многостадийный спектр одного характера. Saturn 2 (в слое) — многополосный; Powershaper — широкополосный.",
+   "sources": [
+    "https://www.gearnews.com/voxengo-powershaper-saturation-and-overdrive-for-your-audio-tracks/",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=537243",
+    "https://www.gearslutz.com/board/new-product-alert/1263874-voxengo-powershaper.html"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Основной перегрев.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "Экстрим — осознанный овердрайв."
+    },
+    {
+     "name": "Emphasis Gain / Bias",
+     "plain": "Акцент спектра и смещение.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Boost / Variation",
+     "plain": "Усиление и характер стадий.",
+     "turn": "Variation — «вкус» сатурации.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Out Gain",
+     "plain": "Выходная громкость.",
+     "turn": "—",
+     "start": "Компенсация",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Shinechilla": {
+   "what": "Спектральный генератор гармоник Voxengo: добавляет 2-ю/3-ю/4-ю гармоники ПОВЕРХ звука (не искажая весь) — с раздельными порогами на порядок гармоники; M/S, 5.1.",
+   "why": "«Первый и единственный гармонический генератор с THRESHOLD» (Gearspace): как настоящие лампы/трансформаторы — гармоники только когда сигнал громче порога, поэтому звучит естественно, не «синтетично».",
+   "hear": "Хэты — хрустящими; транзиенты барабанов — «чувствуются, а не слышатся»; 808 — толстыми с сохранением целостности. Минимум интермодуляции.",
+   "diff": "Waves Saphira (в пуле) — гармонический EQ; Shinechilla — управление порогами по порядкам. HarmoniEQ — гармонический буст; Shinechilla — синтез гармоник.",
+   "sources": [
+    "https://gearspace.com/board/new-product-alert-2-older-threads/829754-voxengo-shinechilla-harmonics-generator.html",
+    "https://equipboard.com/items/voxengo-shinechilla",
+    "https://www.voxengo.com/product/shinechilla/opinions/"
+   ],
+   "controls": [
+    {
+     "name": "Harmonic Thresholds (2nd/3rd/4th)",
+     "plain": "Порог включения для каждого порядка гармоник.",
+     "turn": "Высокие пороги — гармоники только на пиках (естественно).",
+     "start": "Высокие",
+     "tooFar": "Низкие — вечные гармоники (синтетично)."
+    },
+    {
+     "name": "Harmonic Strength",
+     "plain": "Сила каждой гармоники по частотному диапазону.",
+     "turn": "Настраивайте по спектру.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Full Saturation Mode",
+     "plain": "Режим окраски всего сигнала (опционально).",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S",
+     "plain": "Раздельная обработка.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Peakbuster": {
+   "what": "Многополосный автоматический транзиент-усилитель Voxengo (до 30 полос): алгоритм сам анализирует динамику и добавляет «ровно столько» атаки; попутно — уникальная гармоническая окраска «за пределами лампового тепла».",
+   "why": "«Добавляет к транзиенту, а не делает его громче» (KVR): ясность и полнота вместо разделения. MusicTech: быстрее и дешевле конкурентов, панч без суеты.",
+   "hear": "Число полос = «жёсткость полировки»; гармоника меняет звук даже при минимальном метре усиления. Связка Peakbuster → TEOTE хвалят на мастер-шине.",
+   "diff": "SPL Transient Designer — классика атаки/хвоста; Peakbuster — «полировка» транзиента с гармоникой. Trinity Shaper — три стадии; Peakbuster — автоматический многополосный.",
+   "sources": [
+    "https://musictech.com/reviews/plug-ins/review-voxengo-peakbuster/",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=566522&start=30",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1354290-voxengo-peakbuster-attack-phase-boosting-harmonic-enhancement-plugin-released-2.html"
+   ],
+   "controls": [
+    {
+     "name": "Effect Strength",
+     "plain": "Сила автоматического буста атаки.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "Много — не «в тарелку» (алгоритм мягкий, но следите)."
+    },
+    {
+     "name": "Band Count (до 30)",
+     "plain": "Число полос обработки.",
+     "turn": "Меньше — жёстче полировка; больше — мягче/плавнее (наблюдение KVR).",
+     "start": "Среднее",
+     "tooFar": "—"
+    },
+    {
+     "name": "Snap Time / Body Time",
+     "plain": "Доля начального удара и тела транзиента в бусте.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Trim",
+     "plain": "Входной привод — точка срабатывания и сатурации.",
+     "turn": "Ищите sweet spot детекции и гармоники.",
+     "start": "0 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "Spectral Compressor FX",
+     "plain": "Специальный режим спектрального компрессора.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "TransGainer": {
+   "what": "Транзиент-гейн Voxengo: огибающая реагирует на транзиенты (не на громкость) — attack/sustain регулируются в обе стороны; 4 алгоритма, время между транзиентами, порог, M/S, нулевая задержка.",
+   "why": "«Просто порвать от хорошего до отличного»: панч барабанов без подъёма уровня; замена гейта/экспандера с лучшим звуком (заявка); варио-приёмы для реставрации и хвостов реверба.",
+   "hear": "36 dB диапазон (буст атаки + срез сустейна); «звучит так хорошо, что легко перебрать» (KVR-предупреждение). Фаворит перед Elephant для панча.",
+   "diff": "Peakbuster — автоматический «полировщик»; TransGainer — ручной контроль атаки/сустейна. Smack Attack (в слое) — транзиенты Waves; TransGainer — время-между-транзиентами как уникальная ось.",
+   "sources": [
+    "https://equipboard.com/items/voxengo-transgainer",
+    "https://gearspace.com/gear/voxengo/transgainer",
+    "https://www.kvraudio.com/forum/viewtopic.php?t=262882"
+   ],
+   "controls": [
+    {
+     "name": "Attack Gain (±)",
+     "plain": "Усиление/ослабление стадии атаки.",
+     "turn": "Вверх — панч; вниз — смягчить.",
+     "start": "+2–4 dB",
+     "tooFar": "Легко перебрать — плагин звучит хорошо!"
+    },
+    {
+     "name": "Sustain Gain (±)",
+     "plain": "Усиление/ослабление хвоста.",
+     "turn": "Вниз — суше; вверх — длиннее ощущение.",
+     "start": "0 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "Transient Time / Threshold",
+     "plain": "Ожидаемое время между транзиентами и порог.",
+     "turn": "Точная подстройка под ритм материала.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Algorithms (×4)",
+     "plain": "Четыре алгоритма (5 режимов в legacy).",
+     "turn": "—",
+     "start": "Дефолт",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / Oversampling",
+     "plain": "Раздельная обработка, оверсэмплинг.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Soniformer": {
+   "what": "Спектральный мастеринг-динамик Voxengo: 32 полосы с полным набором параметров (threshold/ratio/attack/release) на каждую — кривые рисуются поверх спектра; многополосная панорама, анализатор, M/S, линейно-фазовый оверсэмплинг.",
+   "why": "«Святой грааль мастеринг-компрессии» (KVR): точечная динамическая правка спектра — три ноты баса высоковаты, хэт звенит в припеве — 2 минуты и играет (Audiofanzine).",
+   "hear": "Без окраски — чистая динамика по полосам; от тонкой до «невероятного раздавливания». Задержка 11 ms. Требует чтения мануала.",
+   "diff": "Waves C6 — 4+1 полосы; Soniformer — 32 с кривыми. DSEQ3 — авто-подавление; Soniformer — полный ручной контроль каждой полосы.",
+   "sources": [
+    "https://www.kvraudio.com/product/soniformer-by-voxengo",
+    "https://en.audiofanzine.com/other-processor/voxengo/soniformer-3/",
+    "https://www.kvraudio.com/forum/viewtopic.php?p=1628916"
+   ],
+   "controls": [
+    {
+     "name": "Band Threshold Curve",
+     "plain": "Кривая порогов, рисуемая поверх спектра.",
+     "turn": "Приподняли порог в зоне 2–3 кГц — только там меньше компрессии.",
+     "start": "Ровно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Band Parameters (ratio/attack/release)",
+     "plain": "Полный набор динамики на полосу.",
+     "turn": "Разные времена в разных зонах — магия Soniformer.",
+     "start": "Мягко",
+     "tooFar": "—"
+    },
+    {
+     "name": "Spectrum Analyzer (32-band)",
+     "plain": "Аналоговый 32-полосный анализатор.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multiband Panning",
+     "plain": "Панорама по полосам.",
+     "turn": "—",
+     "start": "Центр",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S / LP Oversampling",
+     "plain": "Раздельная обработка; линейно-фазовый оверсэмплинг до 8x.",
+     "turn": "—",
+     "start": "Stereo",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EBusLim": {
+   "what": "Шинный brickwall-лимитер Voxengo: один режим EL-4 из Elephant — потому задержка всего 0.5 ms; предельно простой, для шин, барабанных групп, треков и защиты мастера.",
+   "why": "«Серьёзно недооценён» (Gearspace): работает на чём угодно — вокальные цепочки, барабанные шины, басы; на треке/шине эффективнее многих мастеринговых гигантов.",
+   "hear": "Не прозрачный в строгом смысле — привносит приятное качество (характер Elephant-режима); графики читаемые, скорость работы высокая.",
+   "diff": "Elephant (в слое) — 13 режимов и метрия для мастеринга; EBusLim — один режим, 0.5 ms, для шин. SLM2V2 — тоже шинный; EBusLim — минимализм.",
+   "sources": [
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1320909-voxengo-ebuslim-1-4-bus-peak-limiter-plugin-released.html",
+    "https://www.kvraudio.com/product/ebuslim-by-voxengo/reviews",
+    "https://www.kvraudio.com/product/ebuslim-by-voxengo"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ceiling",
+     "plain": "Порог и потолок.",
+     "turn": "—",
+     "start": "Ceiling -1 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "Out / In Gain",
+     "plain": "Уровни входа/выхода.",
+     "turn": "Шина: 1–3 dB GR.",
+     "start": "Мало GR",
+     "tooFar": "—"
+    },
+    {
+     "name": "GR Meter / Graphs",
+     "plain": "Читаемые графики подавления.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
   }
  },
  "families": {}

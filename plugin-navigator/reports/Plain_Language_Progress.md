@@ -29,7 +29,7 @@
 
 ## Прогресс
 
-Сводка: **469/1543 карточек (30,4 %), 2923 ручки** — партии 1–14a. Курированные плагины с ручками (guide.controls) закрыты полностью: 365/365. Решение пользователя (29.10.2026, позднее): все 1178 авто-карточек делаются ПОЛНЫМИ (what/why/hear/diff/sources + ручки по обзорам, где панель известна) со строгим режимом поиска — вопросов больше не задавать.
+Сводка: **486/1543 карточек (31,6 %), 2997 ручек** — партии 1–14. Блок Voxengo закрыт полностью (37 карточек в партиях 14a+14b). Курированные плагины с ручками (guide.controls) закрыты полностью: 365/365. Решение пользователя (29.10.2026, позднее): все 1178 авто-карточек делаются ПОЛНЫМИ (what/why/hear/diff/sources + ручки по обзорам, где панель известна) со строгим режимом поиска — вопросов больше не задавать.
 
 - [x] Инфраструктура: схема, слияние, UI, тест, счётчики (28.10.2026)
 - [x] Партия 1 — топ по цепочкам, FabFilter (28.10.2026, стиль 2.0 после ревью пользователя): Pro-Q 3 (9 ручек, 44 цепочки), Pro-C 2 (9 ручек, 16 цепочек), Saturn 2 (8 ручек, 13 цепочек). Источники: мануалы FabFilter + обзоры MusicRadar, MusicManta, SonicScoop, MixOnline, MusicProductionWiki (таблицы типовых настроек).
@@ -48,7 +48,8 @@
 - [x] Партия 12 — 31 авто-карточка (29.10.2026): Neural DSP X-версии ×8 (Archetype Nolly X, Petrucci X, Tim Henson X, Rabea X, Misha Mansoor X, Fortin Nameless Suite X, Parallax X, Soldano SLO-100 X), Bogren Digital Ampknob ×12 (RevC, BDH 5169/66o6 Plus/III, BDE 120, BDM 410 JVH/75/800 Badboy, BH4, MLC S_Zero 100, Trivium Rhythm/Lead) + Bassknob ×2 (STD, Trivium), Overloud Gem ×9 (Comp G, Comp160, ECHOSON, EQ495, EQP, FUSE, Modula, OTD-2, Sculptube) — 19 живых поисков. Смешения исправлены: «экоcистеме», «иsnap», «тестimonials», «фаvorит», «гdispersion».
 - [x] Партия 13 — 24 авто-карточки (29.10.2026): Mastering the Mix ×8 (ANIMATE, BASSROOM, FUSER, LEVELS, MIXROOM, REFERENCE 3, RESO, FASTERMASTER), TBProAudio ×13 (ABLM2, CS5501V2, DSEQ3, GSatPlus, SLM2V2, ST1V2, TBPAClip, TBPAMeter, TBPAMove, TBPAVolume, dpMeter5, dpMeterXT3, mvMeter2), TBTECH ×3 (Cenozoix Compressor, Kirchhoff-EQ, Trinity Shaper) — 21 живой поиск. Ловились и исправлены смешения: «мультiband», «sатурацией», «Тremolo», «клипper», «стычкек», «Индispensable»; JSON-баг: неэкранированные кавычки в ABLM2.
 - [x] Партия 14a — 20 авто-карточек Voxengo + Steinberg (29.10.2026): динамика (Elephant, Crunchessor, Voxformer, Drumformer, Deft Compressor, Polysquasher 3), EQ (CurveEQ, GlissEQ, HarmoniEQ, Overtone GEQ, PrimeEQ, TEOTE), утилиты (SPAN, SPAN Plus, AnSpec, Correlometer, Beeper, Sound Delay, Tempo Delay, TestGenerator) — 21 живой поиск (TestGenerator — ретрай: оказался утилитой Steinberg). Исправлены смешения «мультiband» ×4, «стычкек».
-- [ ] 1074 авто-карточки без guide.controls — полные карточки той же схемы (what/why/hear/diff/sources, ручки по данным обзоров/вендора), строгий режим поиска (решение №14 от 29.10.2026 — вопросов не задавать)
+- [x] Партия 14b — 17 авто-карточек Voxengo (29.10.2026): ревер/стерео (OldSkoolVerb, OldSkoolVerb Plus, Sobor, MSED, Shumovick, Spatifier, Water Chorus), сатурация (Boogex, Tube Amp, VariSaturator, Warmifier, Powershaper, Shinechilla), динамика (Peakbuster, TransGainer, Soniformer, EBusLim) — 17 живых поисков. Смешения «мультиband» ×3 исправлены.
+- [ ] 1057 авто-карточек без guide.controls — полные карточки той же схемы (what/why/hear/diff/sources, ручки по данным обзоров/вендора), строгий режим поиска (решение №14 от 29.10.2026 — вопросов не задавать)
 - [ ] Финал: 1543/1543 подробных карточек → сборка релиза 3.4.0, зипы, диск, каталог v45
 
 ## Правила кампании
