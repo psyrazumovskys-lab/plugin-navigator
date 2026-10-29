@@ -8169,6 +8169,1228 @@
           "tooFar": ""
         }
       ]
+    },
+    "CLA Drums": {
+      "what": "Барабанный процессор Chris Lord-Alge (Waves): переключатели типа барабана (kick / snare / toms / room / overheads / cowbell), Bass/Treble, Compress, Reverb/Delay/Pitch и Output — его готовые подходы к каждому барабану.",
+      "why": "«Мощные панчевые бочки и трескучие снейры в два клика» (MusicRadar). Быстрый черновик барабанного звука без сборки цепочки.",
+      "hear": "Панч и вес сразу; для тонкой доводки можно добавить свой EQ потом.",
+      "sources": [
+        "MusicRadar: Waves CLA Artist Signature Collection review",
+        "Sweetwater: CLA Signature Series (отзывы)",
+        "Gearspace: Waves Chris Lord-Alge Signature Collection (отзыв 4,5/5)"
+      ],
+      "diff": "Против Maserati DRM: DRM — транзиенты в плотном поп/R&B-миксе, CLA Drums — рок-подход с готовыми типами барабанов. Против Ultimate Snare: Ultimate Snare — только снейр с семью ручками, CLA Drums — весь комплект.",
+      "controls": [
+        {
+          "name": "Bass / Treble",
+          "plain": "Тон: вес низа и яркость верха.",
+          "turn": "Bass вверх — вес бочки.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Compress",
+          "plain": "Готовая CLA-компрессия барабанов.",
+          "turn": "Больше — плотнее и громче.",
+          "start": "Середина.",
+          "tooFar": "Задавлено — снизить."
+        },
+        {
+          "name": "Reverb / Delay / Pitch",
+          "plain": "Встроенные эффекты CLA (гейн-ручки по секции).",
+          "turn": "По вкусу.",
+          "start": "Выключено или чуть-чуть.",
+          "tooFar": "Залитые барабаны."
+        },
+        {
+          "name": "Bass",
+          "plain": "Переключатель/ручка веса низа под тип барабана (kick, snare, toms, room, overheads, cowbell).",
+          "turn": "Выбор типа = другой набор подходов.",
+          "start": "Совпадающий с дорожкой.",
+          "tooFar": ""
+        },
+        {
+          "name": "Treble",
+          "plain": "Верх под выбранный тип.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Compress",
+          "plain": "Глубина компрессии для выбранного типа.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output / Trim",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "CLA Bass": {
+      "what": "Басовый процессор CLA (Waves): Sub / Bass / Treble, Compress, Distortion (три характера Growl / Roar / Rip), три низкочастотные кривые и brickwall-лимитер. Мощный рок-бас в один клик.",
+      "why": "«Вес, прорезание и драйв» баса сразу: от хип-хопа до рока (MusicRadar). Подходит и для синт-баса.",
+      "hear": "Мощный, собранный бас с сабом и характерным дисторшном (Growl/Roar/Rip); лимитер держит потолок.",
+      "sources": [
+        "MusicRadar: Waves CLA Artist Signature Collection review",
+        "Sweetwater: CLA Signature Series (отзывы)"
+      ],
+      "diff": "Против Maserati B72: B72 — «фаттенер» с Synth-режимом, CLA Bass — три готовых характера злости. Против Waves RBass: RBass — психоакустика представления низа, CLA Bass — полный канал с дисторшном и лимитером.",
+      "controls": [
+        {
+          "name": "Sub / Bass / Treble",
+          "plain": "Три зоны: саб-низ, вес и верх.",
+          "turn": "Sub вверх — слышно на маленьких колонках.",
+          "start": "Умеренно.",
+          "tooFar": "Перегруз низа."
+        },
+        {
+          "name": "Compress",
+          "plain": "Готовая компрессия CLA для баса.",
+          "turn": "Больше — ровнее.",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Distortion",
+          "plain": "Три характера: Growl (рычание), Roar (рёв), Rip (разрыв).",
+          "turn": "Выбор характера + количество.",
+          "start": "Выключено или Growl слегка.",
+          "tooFar": "Грязь — не для каждого жанра."
+        },
+        {
+          "name": "Bass",
+          "plain": "Низкочастотная кривая (три варианта).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Treble",
+          "plain": "Верх/щелчок.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Compress",
+          "plain": "Дубль-ручка глубины в цепочке.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output / Trim",
+          "plain": "Итоговый уровень; brickwall-лимитер в комплекте.",
+          "turn": "Потолок держится сам.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "CLA Guitar": {
+      "what": "Гитарный процессор CLA (Waves): Bass/Treble, Compress и встроенные Reverb/Delay/Pitch — быстрые рок-гитарные звуки в одну вставку.",
+      "why": "Ритм- и лид-гитары «под CLA» без цепочки: компрессия, тон, эффекты сразу.",
+      "hear": "Плотные гитары в миксе; эффекты поддерживают, не топят.",
+      "sources": [
+        "MusicRadar: Waves CLA Artist Signature Collection review",
+        "Sweetwater: CLA Signature Series (отзывы)"
+      ],
+      "diff": "Против Eddie Kramer Guitar Channel: Kramer — винтажный upfront-звук 60–70-х, CLA Guitar — современный рок-стандарт. Против bx_greenscreamer: greenscreamer — педаль перегруза, CLA Guitar — процессор канала с эффектами.",
+      "controls": [
+        {
+          "name": "Bass / Treble",
+          "plain": "Тон гитары.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Compress",
+          "plain": "Компрессия CLA.",
+          "turn": "Больше — плотнее риффы.",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Reverb / Delay / Pitch",
+          "plain": "Эффекты внутри (посылки по гейну).",
+          "turn": "Слайд-посылки.",
+          "start": "Почти выключено.",
+          "tooFar": ""
+        },
+        {
+          "name": "Bass",
+          "plain": "Вес низа.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Treble",
+          "plain": "Яркость.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Compress",
+          "plain": "Глубина в цепи.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output / Trim",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "CLA Unplugged": {
+      "what": "Процессор акустики CLA (Waves): EQ, компрессия, reverb и delay, настроенные под акустические инструменты — и «загрязнение» чистых DI-сигналов по надобности.",
+      "why": "Акустическая гитара, скрипки, перкуссия — «собранные» в одну вставку. Черновой готовый звук для демо и аранжировок.",
+      "hear": "Естественная полировка: корпус, ясность, умеренное пространство.",
+      "sources": [
+        "MusicRadar: Waves CLA Artist Signature Collection review (Unplugged)",
+        "Sweetwater: CLA Signature Series (отзывы)"
+      ],
+      "diff": "Против Maserati ACG: ACG — акустическая гитара с режимами ACG1/ACG2 и EXCITE, CLA Unplugged — шире по инструментам (вся акустика). Против Waves CLA-2A: CLA-2A — только компрессия, Unplugged — полный пакет с эффектами.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры чистки.",
+          "turn": "—",
+          "start": "HPF 80–100 Гц.",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тон под акустику.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия CLA для акустики.",
+          "turn": "—",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Лёгкая окраска; reverb/delay в той же секции эффектов.",
+          "turn": "Эффекты по вкусу.",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "CLA Vocals": {
+      "what": "Вокальный процессор CLA (Waves): Bass/Treble, Compress, Reverb, два Delay (slap + long), Pitch и лёгкий Distortion + стерео-расширитель — вся типовая вокальная цепочка CLA в одной вставке.",
+      "why": "«Вся моя цепочка в одном» — вокал от чернового до готового за минуты: EQ, компрессия, эффекты и движение.",
+      "hear": "Вокал впереди, с эффектами CLA-стиля; Pitch — коррекция, Distortion — характер на рычащих партиях.",
+      "sources": [
+        "Sweetwater: CLA Signature Series (отзыв о Vocals)",
+        "MusicRadar: Waves CLA Artist Signature Collection review",
+        "Reddit: CLA signature plugins (CLA Vocals)"
+      ],
+      "diff": "Против JJP Vocals: JJP — инстинктивные слайдеры Puig, CLA Vocals — набор эффектов Lord-Alge. Против Greg Wells VoiceCentric: VoiceCentric — одна ручка полировки, CLA Vocals — больше контроля по секциям.",
+      "controls": [
+        {
+          "name": "Pitch",
+          "plain": "Лёгкая коррекция высоты внутри процессора.",
+          "turn": "—",
+          "start": "Выключено или минимум.",
+          "tooFar": ""
+        },
+        {
+          "name": "Reverb / Delay",
+          "plain": "Reverb + два delay (короткий slap и длинный) с послами.",
+          "turn": "Больше — больше пространства.",
+          "start": "Небольшие посылы.",
+          "tooFar": "Залитый вокал."
+        },
+        {
+          "name": "Distortion",
+          "plain": "Лёгкий дисторшн для агрессивных партий.",
+          "turn": "—",
+          "start": "Обычно выключен.",
+          "tooFar": ""
+        },
+        {
+          "name": "Bass",
+          "plain": "Вес низа.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Treble",
+          "plain": "Яркость/присутствие.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Compress",
+          "plain": "Компрессия CLA для вокала.",
+          "turn": "Больше — ровнее и впереди.",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Output / Trim",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Eddie Kramer Drum Channel": {
+      "what": "Барабанный канал Eddie Kramer (Waves): «приземлённые, в лицо» барабаны с панчем — от Zep- до Stones- и Hendrix-подходов. EQ, компрессия, гейт/экспандер, сатурация в одном.",
+      "why": "Винтажный рок-барабан одним плагином: дух 60–70-х на живых барабанах.",
+      "hear": "Панч и характер классики; не стерильный современный звук, а «записано тогда».",
+      "sources": [
+        "Sweetwater: Eddie Kramer Signature Collection (страница и отзывы)",
+        "RouteNote Blog: The Eddie Kramer Collection"
+      ],
+      "diff": "Против CLA Drums: CLA — современный панч с типами барабанов, Kramer — винтажная классика. Против Butch Vig Drums: Butch Vig Drums — сэмплерный инструмент, Kramer Drum Channel — обработчик дорожек.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры.",
+          "turn": "—",
+          "start": "HPF по барабану.",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тональная сборка барабана.",
+          "turn": "—",
+          "start": "±2–4 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия/гейт под характер.",
+          "turn": "—",
+          "start": "3–6 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Винтажная окраска канала.",
+          "turn": "Больше — «старее».",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули канала.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Eddie Kramer Bass Channel": {
+      "what": "Бас-канал Eddie Kramer (Waves): «жирный звук с большим присутствием, который режет, не навязываясь» — акцент низа-середины, чтобы бас читался на радио-миксах и малых колонках.",
+      "why": "Винтажный жирный бас в духе записей Крамера: два готовых вкуса в одном канале.",
+      "hear": "Жирный детальный низ, читаемый в миксе на любой громкости.",
+      "sources": [
+        "Sweetwater: Eddie Kramer Signature Collection (цитата Kramer о Bass Channel)",
+        "RouteNote Blog: The Eddie Kramer Collection"
+      ],
+      "diff": "Против CLA Bass: CLA — современный вес с дисторшнами Growl/Roar/Rip, Kramer Bass — винтажный low-mid-акцент. Против Ampeg SVT-VR Classic: SVT — эмуляция усилителя, Kramer Bass Channel — канал с EQ/компрессией.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Акцент низа-середины — фирменный ход.",
+          "turn": "Low-mid вверх — читаемость на малых колонках.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия канала.",
+          "turn": "—",
+          "start": "2–5 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Винтажная окраска.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули канала.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Eddie Kramer Guitar Channel": {
+      "what": "Гитарный канал Eddie Kramer (Waves): «излюбленные лид- и ритм-звуки Крамера» — upfront классик-рок гитары из одной вставки.",
+      "why": "Винтажный рок-гитарный звук (эпоха Hendrix/Zeppelin) без ампсимов и цепочек.",
+      "hear": "Гитары впереди и в лицо, классический характер; два режима лид/ритм.",
+      "sources": [
+        "Sweetwater: Eddie Kramer Signature Collection (страница)",
+        "RouteNote Blog: The Eddie Kramer Collection"
+      ],
+      "diff": "Против CLA Guitar: CLA — современный стандарт, Kramer Guitar Channel — винтаж upfront. Против Friedman BE-100: BE-100 — усилитель с кабом, Kramer Channel — канал обработки готового сигнала.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тон под лид/ритм.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия канала.",
+          "turn": "—",
+          "start": "2–4 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Винтажная окраска; лид/ритм режимы.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули канала.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Eddie Kramer Vocal Channel": {
+      "what": "Вокальный канал Eddie Kramer (Waves): «два канала почти на любой вокальный вкус» — винтажный вокал с ясностью и присутствием (эпоха легендарных записей Крамера).",
+      "why": "Быстрый «тот самый» винтажный вокал: от чистого до характерного в двух режимах.",
+      "hear": "Ясный, присутствующий вокал с винтажной опорой; «sold» по отзывам Sweetwater.",
+      "sources": [
+        "Sweetwater: Eddie Kramer Signature Collection (отзыв о Vocal Channel)",
+        "RouteNote Blog: The Eddie Kramer Collection"
+      ],
+      "diff": "Против Waves CLA Vocals: CLA — современная цепочка эффектов, Kramer Vocal Channel — винтажная ясность. Против Butch Vig Vocals: Vig — грязь и напор, Kramer — в первую очередь ясность и присутствие.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры.",
+          "turn": "—",
+          "start": "HPF по вокалу.",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Ясность и присутствие — суть канала.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия вокала.",
+          "turn": "—",
+          "start": "2–5 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Винтажная окраска; два канала-вкуса.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули канала.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Vocals": {
+      "what": "Вокальный процессор Jack Joseph Puig (Waves): пять инстинктивных слайдеров — Magic, Space, Attack, Attitude, Presence — плюс компрессор и де-эссер; режимы 2 male / 1 female. «Я не думаю, какой дилей или как EQ — важно, как это чувствуется» (Puig).",
+      "why": "Вокал «по ощущению», без параметров: Attack подчёркивает согласные (рэп), Attitude — власть, Presence — артикуляцию, Space — slapback-окружение.",
+      "hear": "Готовый «пуиговский» вокал вперёд микса; CPU-требовательнее одиночных плагинов.",
+      "sources": [
+        "Sweetwater: Waves JJP Vocals (страница)",
+        "lootaudio.com: JJP Vocals (описание)",
+        "Thomann: Waves Jack Joseph Puig Signature Series (отзывы)"
+      ],
+      "diff": "Против CLA Vocals: CLA — набор эффектов Lord-Alge, JJP Vocals — пять слайдеров-ощущений Puig. Против Greg Wells VoiceCentric: VoiceCentric — одна ручка, JJP — пять направлений характера.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход; режимы male/male/female — отправная точка.",
+          "turn": "—",
+          "start": "Режим под голос.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Presence — артикуляция и ясность.",
+          "turn": "Больше — понятнее слова.",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессор + де-эссер внутри.",
+          "turn": "—",
+          "start": "Автоматически.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Attitude — власть и мощь; Attack — начальные согласные; Magic — тонкая индивидуальность.",
+          "turn": "Attack вверх — рэп-разборчивость.",
+          "start": "Сдержанно, по жанру.",
+          "tooFar": "Перегруз характера."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Space — slapback-окружение; параллельные процессоры S5.",
+          "turn": "Space выше — больше амбиента.",
+          "start": "Небольшой Space.",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Drums": {
+      "what": "Барабанный процессор Jack Joseph Puig (Waves): канал с EQ, компрессией и характером под подход Puig — «обработка по типу сигнала», слева ручки и фейдер, минимум параметров.",
+      "why": "Быстрый готовый барабанный звук в духе Puig: включил — уже лучше, крутишь — ещё лучше. Хвалится за «удивляющие» базовые настройки.",
+      "hear": "Собранные, громкие барабаны с характером; нюансы правятся парой ручек.",
+      "sources": [
+        "Thomann: Waves Jack Joseph Puig Signature Series (отзывы)",
+        "lootaudio.com: JJP Vocals (описание подхода серии)"
+      ],
+      "diff": "Против CLA Drums: CLA — переключатели типов барабана, JJP Drums — один канал с общим характером. Против Maserati DRM: DRM — транзиенты Maserati, JJP Drums — плотная подача Puig.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тональные ручки под барабаны.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия в цепи.",
+          "turn": "—",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Характер Puig в окраске.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне; фейдер мастера рядом с VU.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Bass": {
+      "what": "Басовый процессор Jack Joseph Puig (Waves): тон в суб-частотах и общий вес — «мой go-to для сведения баса, удивительно вытаскивает тон в сабе» (DJ Dahi, Kendrick Lamar).",
+      "why": "Быстрый мощный бас в подходе Puig: один канал вместо цепочки; подходит и для усиления баса рядом с бочкой.",
+      "hear": "Саб-тон явнее, бас ровнее и читаемее; характер готовый.",
+      "sources": [
+        "Thomann: Waves Jack Joseph Puig Signature Series (отзывы)",
+        "lootaudio.com: JJP Bass (цитата DJ Dahi)"
+      ],
+      "diff": "Против CLA Bass: CLA — три дисторшна Growl/Roar/Rip, JJP Bass — саб-тон и гладкость. Против Waves RBass: RBass — психоакустические гармоники, JJP Bass — полный канал Puig.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тон с упором на низ и суб.",
+          "turn": "Низ вверх — больше веса.",
+          "start": "Умеренно.",
+          "tooFar": "Перегруз низа."
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия баса.",
+          "turn": "—",
+          "start": "3–5 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Характер окраски Puig.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Guitar": {
+      "what": "Гитарный процессор Jack Joseph Puig (Waves): EQ, компрессия и окраска под гитары в подаче Puig — от быстрых тональных правок до готового звука.",
+      "why": "Гитары «сразу в микс» в духе Puig: минимальное время, максимальная музыкальность.",
+      "hear": "Плотные гитары с характером; базовые настройки уже убедительны.",
+      "sources": [
+        "Thomann: Waves Jack Joseph Puig Signature Series (отзывы)"
+      ],
+      "diff": "Против CLA Guitar: CLA — эффект-цепочка Lord-Alge, JJP Guitar — тонально-компрессионная подача Puig. Против Eddie Kramer Guitar Channel: Kramer — винтаж upfront, JJP — современная глаже.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тональные ручки.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия.",
+          "turn": "—",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Окраска Puig.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Percussion": {
+      "what": "Перкуссионный процессор Jack Joseph Puig (Waves): в наборе JJP — «Cymbals & Percussions»; канал под тарелки и перкуссию с EQ, компрессией и характером Puig.",
+      "why": "Быстрый звук тарелок/перкуссии: блеск, контроль и место в миксе без ручной цепочки.",
+      "hear": "Тарелки чище и воздушнее, перкуссия собраннее.",
+      "sources": [
+        "Thomann: Waves Jack Joseph Puig Signature Series (состав серии)"
+      ],
+      "diff": "Против Newfangled Punctuate: Punctuate — транзиенты по полосам, JJP Percussion — готовый канал характера. Против Maserati DRM: DRM — барабаны целиком, JJP Percussion — верхняя перкуссия.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Блеск и тело перкуссии.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия.",
+          "turn": "—",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Окраска Puig.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Piano": {
+      "what": "Фортепианный процессор Jack Joseph Puig (Waves): канал под пианио — корпус, присутствие и место в миксе в подаче Puig.",
+      "why": "Быстрый «дорогой» звук пианино: от тонального веса до компрессии в одном окне.",
+      "hear": "Пианио полнее и собраннее; характерные настройки уже музыкальны.",
+      "sources": [
+        "Thomann: Waves Jack Joseph Puig Signature Series (состав серии)"
+      ],
+      "diff": "Против Scheps 73: Scheps 73 — EQ-характер Neve, JJP Piano — полный канал с компрессией. Против JJP Strings & Keys: тот — струнные/клавиши шире, JJP Piano — специализирован под фортепиано.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Корпус и присутствие пианио.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия.",
+          "turn": "—",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Окраска Puig.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "JJP Strings & Keys": {
+      "what": "Процессор струнных и клавиш Jack Joseph Puig (Waves): канал под струнные секции, пэды и клавишные — EQ, компрессия и окраска Puig в одном.",
+      "why": "Быстрая полировка струнных/клавиш: блеск, глубина и место в аранжировке.",
+      "hear": "Струнные шелковистее и шире, клавиши собраннее.",
+      "sources": [
+        "Thomann: Waves Jack Joseph Puig Signature Series (состав серии)"
+      ],
+      "diff": "Против JJP Piano: JJP Piano — фортепианная специализация, Strings & Keys — секции и пэды. Против Waves CLA-2A: CLA-2A — компрессия любого источника, JJP Strings & Keys — готовый канал под задачу.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Блеск и глубина струнных/клавиш.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия.",
+          "turn": "—",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Окраска Puig.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Maserati DRM": {
+      "what": "Барабанный «слэммер» Tony Maserati (Waves): помогает транзиентам пробиться сквозь плотные миксы с вокалом и инструментами — programmed и live барабаны. EQ+динамика+FX в «чёрном ящике».",
+      "why": "«Thump на бочке», которого не хватает: быстрые ручки, минимум параметров. По мнению Maserati — стартовая точка микса барабанов.",
+      "hear": "Бочка с ударом, барабаны ярче и плотнее; работает как большая кисть цвета (Eric Silver).",
+      "sources": [
+        "Waves: Maserati DRM (страница продукта, цитаты)",
+        "Sweetwater: Maserati DRM Drum Slammer (отзывы)",
+        "Equipboard: Maserati DRM (обзор)"
+      ],
+      "diff": "Против CLA Drums: CLA — рок-типы барабанов, DRM — pop/R&B-транзиенты Maserati. Против Waves Smack Attack: Smack Attack — чистый транзиент-шейпер, DRM — готовый характер с FX.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Sensitivity-подача в цепь.",
+          "turn": "—",
+          "start": "Средняя.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Bass/Treble: вес и яркость барабанов.",
+          "turn": "Bass вверх — thump бочки.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Compress: встроенная компрессия (настройки скрыты).",
+          "turn": "Больше — плотнее.",
+          "start": "Середина.",
+          "tooFar": "Передавлено — снизить."
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Характер Maserati в окраске.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Maserati ACG": {
+      "what": "«Дизайнер акустической гитары» Tony Maserati (Waves): два режима — ACG1 (максимум уровня, скульптура верха/низа) и ACG2 (больше компрессии для нюансов живого исполнения); PUNCH, EXCITE (shimmer/стрям), Mid/Hi EQ и реверб с pre-delay; режимы insert/send.",
+      "why": "Акустика, которая не тонет в плотном миксе: ритм-гитары и соло-пикинги. «Магия» на пианино (Armin van Buuren).",
+      "hear": "Гитара сфокусирована и энергична; EXCITE даёт shimmer и подчёркивает штрихи, PUNCH — прорезание.",
+      "sources": [
+        "lootaudio.com: Maserati ACG (описание Tony Maserati)",
+        "Audiofanzine: Maserati ACG (отзывы)"
+      ],
+      "diff": "Против CLA Unplugged: CLA — вся акустика просто, ACG — гитарная специализация с ACG1/ACG2. Против Slapshot: Slapshot — глубина/ширина слэпом, ACG — полный канал акустики.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход; режим insert или send.",
+          "turn": "—",
+          "start": "Insert на канале.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Mid и Hi, оптимизированные под акустику.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Встроенная компрессия: ACG2 — больше (нюансы), ACG1 — меньше (уровень).",
+          "turn": "Режим выбирает характер.",
+          "start": "ACG1 для ритма.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "EXCITE — shimmer и акцент штрихов; PUNCH — прорезание.",
+          "turn": "EXCITE выше — больше блеска на штрихах.",
+          "start": "PUNCH умеренно.",
+          "tooFar": "Искусственный блеск."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Reverb с pre-delay в той же цепочке; 42 пресета.",
+          "turn": "Комната по уровню.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Maserati B72": {
+      "what": "«Фаттенер баса» Tony Maserati (Waves): режимы Bass Guitar и Synth; Sensitivity, Bass/Treble, встроенная компрессия «за кадром». Synth-режим добавляет buzzy-фильтр, лёгкий chorus/PWM-эффект и delay/reverb.",
+      "why": "Быстрый «жирный» бас: DI-бас сразу сидит в миксе. Synth-режим — характерные верхние гармоники синт-баса. «Beefed-up Renaissance Bass» по отзывам.",
+      "hear": "Бас полнее и глаже, верх не колючий; Synth-режим — buzzy-фильтр и движение гармоник.",
+      "sources": [
+        "Sound On Sound: Waves Maserati Collection (B72)",
+        "mixonline.com: Waves Tony Maserati Collection Review",
+        "Audiofanzine: Maserati B72 (отзывы)"
+      ],
+      "diff": "Против Waves RBass: RBass — психоакустика гармониками, B72 — полный канал с режимами и FX. Против CLA Bass: CLA — дисторшны Growl/Roar/Rip, B72 — гладкий фаттенинг.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Sensitivity — подача баса в обработку.",
+          "turn": "—",
+          "start": "Средняя.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Bass/Treble тон-ручки; в Synth-режиме — FX tone на buzzy-часть спектра.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Пресетная компрессия «за кадром» — выравнивает и добавляет вес нотам.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Характер режима: DI — лёгкий овердрайв и squash; Synth — chorus/PWM и delay/reverb.",
+          "turn": "Synth на «неправильном» источнике иногда работает.",
+          "start": "Bass Guitar для DI.",
+          "tooFar": "Cheesy-эффекты — по вкусу."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Модули в одном окне.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Maserati VX1": {
+      "what": "«Усилитель вокала» Tony Maserati (Waves): EQ, компрессия и «управляемая комната» — delay и reverb с decay/tone внутри. Ручки Sensitivity, Bass, Compress, Treble, Output + FX-секция.",
+      "why": "Финальный штрих вокала Maserati: тон, плотность и пространство одним плагином. Совет пользователей — ставить последним в цепи.",
+      "hear": "Вокал завершённый и объёмный; пресеты «музыкальнее ручных комбинаций EQ+компрессор» (Thomann-отзывы).",
+      "sources": [
+        "Sweetwater: Maserati VX1 (отзывы)",
+        "Thomann: Waves Maserati VX1 (отзывы)",
+        "Audiofanzine: Maserati VX1 (отзыв с полным списком ручек)"
+      ],
+      "diff": "Против CLA Vocals: CLA — рок-набор эффектов, VX1 — R&B/поп-комната Maserati. Против Waves H-Reverb: H-Reverb — реверб сам по себе, VX1 — вокальный канал с ревербом внутри.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Sensitivity — подача вокала.",
+          "turn": "—",
+          "start": "Средняя.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Bass и Treble под вокал.",
+          "turn": "—",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Compress — встроенная компрессия.",
+          "turn": "Больше — ровнее.",
+          "start": "Середина.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Характер Maserati в цепи.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "FX: delay + delay mix, reverb decay и vrb tone — «комната» под контролем.",
+          "turn": "Decay/tone — размер и тон комнаты.",
+          "start": "Небольшая комната.",
+          "tooFar": "Залитый вокал."
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
     }
   },
   "families": {}
