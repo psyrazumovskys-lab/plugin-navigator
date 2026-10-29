@@ -12065,6 +12065,1068 @@
           "tooFar": ""
         }
       ]
+    },
+    "Unfiltered Audio BYOME": {
+      "what": "«Build Your Own Modular Effect» (Unfiltered Audio): 44 эффекта-ячейки строятся в цепь (порядок drag-and-drop), снизу — банк модуляторов (LFO, follower, Spectral Follower, Probability Gate и др.) с виртуальными кабелями на любые параметры. AGC — автоматическое выравнивание wet/dry быстрой компандией.",
+      "why": "Творческий конструктор эффектов: живое эволюционирующее движение. 400+ пресетов (200 артистических от Glitchmachines/Richard Devine). StrongMocha: 5/5.",
+      "hear": "От простых микс-эффектов до органических саморазвивающихся текстур; AGC даёт размеренности, которой нет у простого wet/dry.",
+      "sources": [
+        "AudioNewsRoom: Unfiltered Audio BYOME Review",
+        "StrongMocha: BYOME Review (5/5)",
+        "MusicRadar: Unfiltered Audio BYOME review"
+      ],
+      "diff": "Против Unfiltered Audio TRIAD: TRIAD — три полосы BYOME, BYOME — одна последовательная цепь. Против Waves StudioRack: StudioRack — чейнер готовых плагинов, BYOME — модульный конструктор с модуляцией.",
+      "controls": [
+        {
+          "name": "Amount / Macro",
+          "plain": "Макро-контроль масштаба эффекта; AGC рядом — автогромкость.",
+          "turn": "AGC выше — ровнее wet/dry.",
+          "start": "AGC умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mode / Algorithm",
+          "plain": "Выбор и порядок ячеек-эффектов (44 модуля).",
+          "turn": "Смена порядка — другой характер.",
+          "start": "Пресет как база.",
+          "tooFar": ""
+        },
+        {
+          "name": "Time / Grain / FFT",
+          "plain": "Времена/зерна в соответствующих ячейках (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback / Freeze",
+          "plain": "Зона возвратов (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation / Random",
+          "plain": "Банк модуляторов: кабель от модулятора на любой параметр.",
+          "turn": "Follower на cutoff — «дышащий» фильтр.",
+          "start": "Один LFO для начала.",
+          "tooFar": "Каша модуляций — убрать кабели."
+        },
+        {
+          "name": "Tone / Filters",
+          "plain": "Тональные ячейки цепочки.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Вход/выход/микс — глобальные сверху.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Unfiltered Audio TRIAD": {
+      "what": "TRIAD — «BYOME × 3» (Unfiltered Audio): трёхполосный сплиттер, каждой полосе — своя цепь эффектов BYOME. Режимы тройной обработки: мультитип (полосы), Parallel+Serial, Mid-Side, Left-Right; Pre/Post-ряд меняет позицию. FFT-визуализатор, Auto Cutoff, Unity Gain.",
+      "why": "Полосная магия саунд-дизайна: дисторшн только на низ, реверб только на середину, пит-эффекты на края — с синхронной модуляцией между полосами.",
+      "hear": "Разные эффекты на разных частотах одновременно; «один из самых универсальных плагинов» по отзывам Reddit.",
+      "sources": [
+        "Reddit: Unfiltered Audio Triad ($49.99) (обсуждение)",
+        "Bedroom Producers Blog: TRIAD for $10 (обзор)",
+        "Pluginboutique: Unfiltered Audio TRIAD (описание)"
+      ],
+      "diff": "Против Unfiltered Audio BYOME: BYOME — одна цепь, TRIAD — три полосы с раздельными цепями. Против FabFilter Pro-MB: Pro-MB — полосная компрессия, TRIAD — полосной саунд-дизайн с модуляцией.",
+      "controls": [
+        {
+          "name": "Amount / Macro",
+          "plain": "Масштаб эффекта; амплитуды полос — на FFT-дисплее.",
+          "turn": "Unity Gain держит баланс полос.",
+          "start": "Auto Cutoff + Unity Gain вкл.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mode / Algorithm",
+          "plain": "Режимы: полосы / Parallel+Serial / M-S / L-R; Pre/Post-ряд.",
+          "turn": "M/S — разные эффекты на центр и края.",
+          "start": "Полосный режим.",
+          "tooFar": ""
+        },
+        {
+          "name": "Time / Grain / FFT",
+          "plain": "FFT-визуализатор: точки среза и амплитуды полос.",
+          "turn": "Сдвиг срезов на лету.",
+          "start": "Срезы по материалу.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback / Freeze",
+          "plain": "Зона (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation / Random",
+          "plain": "Модуляторы BYOME с синхронизацией между полосами.",
+          "turn": "Общий LFO на все полосы — связанное движение.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Tone / Filters",
+          "plain": "Фильтры и тональные ячейки в полосах.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Глобальный микс и выход.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "CLA Effects": {
+      "what": "Эффект-процессор Chris Lord-Alge (Waves): шесть эффектов (reverb, delay, pitch, chorus-стерео и др.) в одном окне с фейдерами-посылами — «фишка» набора CLA.",
+      "why": "Быстрые эффекты в духе CLA: вокальные посылы, гитарные пространны. Приём SOS: несколько инстансов на разных aux, в каждом — один эффект.",
+      "hear": "«Вокальный посыл — и вы на 75 % пути без единой крутки»; chorus-стерео музыкальны, реверберы — рок.",
+      "sources": [
+        "Sound On Sound: Waves CLA Artist Signature Collection (CLA Effects)",
+        "Sweetwater: CLA Signature Series (отзывы)",
+        "KVR: Waves CLA Signature Collection (обсуждение)"
+      ],
+      "diff": "Против CLA Vocals: Vocals — вокальная цепочка (EQ/comp/FX), CLA Effects — чисто эффекты для посылов. Против Maserati VX1: VX1 — вокал с комнатой, CLA Effects — набор из шести разных эффектов.",
+      "controls": [
+        {
+          "name": "Amount / Macro",
+          "plain": "Фейдеры эффектов: сколько каждого в посыл.",
+          "turn": "Больше фейдера — больше эффекта.",
+          "start": "Один эффект на инстанс.",
+          "tooFar": "Всё сразу — каша."
+        },
+        {
+          "name": "Mode / Algorithm",
+          "plain": "Выбор активного эффекта из шести.",
+          "turn": "—",
+          "start": "По задаче.",
+          "tooFar": ""
+        },
+        {
+          "name": "Time / Grain / FFT",
+          "plain": "Времена дилеев/пит-параметры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback / Freeze",
+          "plain": "Зона (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation / Random",
+          "plain": "Chorus-стерео эффекты внутри.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Tone / Filters",
+          "plain": "Тональная коррекция эффектов.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Выход уровня.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Soundtoys Effect Rack": {
+      "what": "Чейнер Soundtoys: 14 полнофункциональных эффектов (EchoBoy, PrimalTap, Decapitator, Radiator, Tremolator, FilterFreak и др.) в одном окне drag-and-drop. Глобальные контролы: выход (для эффектов без него), общий фидбек, сохранение мульти-FX пресетов.",
+      "why": "Строить и автоматизировать цепочки Soundtoys одним плагином; пресеты «отличные и вдохновляющие» (SOS). Глобальный фидбек — редкая функция.",
+      "hear": "Эффекты те же, что по отдельности; глобальные контролы связывают цепь в единый инструмент.",
+      "sources": [
+        "Pluginboutique: Soundtoys Effect Rack (описание, 4,8/1089)",
+        "Sound On Sound: Soundtoys 5 (Effect Rack)",
+        "Gearspace: Effects rack of full bundle? (обсуждение)"
+      ],
+      "diff": "Против Waves StudioRack: StudioRack — любой VST3 + мультиполоса, Effect Rack — только Soundtoys, но с глобальным фидбеком. Против Unfiltered Audio BYOME: BYOME — модульная модуляция, Effect Rack — готовые звёзды Soundtoys в цепочке.",
+      "controls": [
+        {
+          "name": "Slot modules",
+          "plain": "Слоты эффектов: перетаскивание мини-версий из браузера.",
+          "turn": "Порядок меняет результат.",
+          "start": "2–3 эффекта для начала.",
+          "tooFar": ""
+        },
+        {
+          "name": "Input / Output / Mix",
+          "plain": "Глобальные вход/выход/микс цепочки.",
+          "turn": "Выход добавлен даже эффектам без своей ручки.",
+          "start": "Выровнять.",
+          "tooFar": ""
+        },
+        {
+          "name": "Rhythm / Tap",
+          "plain": "Глобальный ритм/темп для всех эффектов цепи.",
+          "turn": "Один темп — синхронные пульсации.",
+          "start": "Темп проекта.",
+          "tooFar": ""
+        },
+        {
+          "name": "Hot knobs / Recycle",
+          "plain": "Горячие ручки и глобальный фидбек (Recycle) между эффектами.",
+          "turn": "Recycle — самовозрастающие петли.",
+          "start": "Осторожно с фидбеком.",
+          "tooFar": "Заводится — убавить."
+        }
+      ]
+    },
+    "Unfiltered Audio DENT": {
+      "what": "Модульный дисторшн (Unfiltered Audio, Dent 2): шесть биткрашеров, четыре клиппера, снижение частоты дискретизации, два вэйвшейпера, DC-офсеты ±, полупериодная инверсия фазы, вероятностные/секвенсные вэйвсеты. Шесть модуляторов drag-and-drop, аналоговый LPF с резонансом (pre/post).",
+      "why": "«Разрушить трек уникально и музыкально» (Greg Ward): от тонкого шейпинга до брутальности. Ритмические паттерны дисторшна через модуляцию.",
+      "hear": "«Злой» характер (Matt Lange); wavefolding и краш создают фактуру, недоступную обычным сатураторам.",
+      "sources": [
+        "Plugin Alliance: Industry Reviews of Dent 2",
+        "Equipboard: Unfiltered Audio Dent (описание)",
+        "Gearspace: Plugin Alliance and Unfiltered Audio launch Dent"
+      ],
+      "diff": "Против Waves Berzerk: Berzerk — 10 готовых форм с фидбеком-синтом, DENT — конструктор из атомарных блоков. Против elysia karacter: karacter — характер-канал, DENT — саунд-дизайн-машина.",
+      "controls": [
+        {
+          "name": "Amount / Macro",
+          "plain": "Общий масштаб разрушения.",
+          "turn": "Больше — злее.",
+          "start": "Небольшой.",
+          "tooFar": "Только осознанный экстрим."
+        },
+        {
+          "name": "Mode / Algorithm",
+          "plain": "Блоки: биткрашеры, клипперы, SRR, вэйвшейперы, DC, инверсия.",
+          "turn": "Комбинация блоков = свой рецепт.",
+          "start": "Один шейпер + LPF.",
+          "tooFar": ""
+        },
+        {
+          "name": "Time / Grain / FFT",
+          "plain": "Зона (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback / Freeze",
+          "plain": "Зона (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation / Random",
+          "plain": "Шесть модуляторов: LFO-формы, follower, S&H, макро — кабелями на параметры.",
+          "turn": "Секвенсор на биткраш — ритмический дисторшн.",
+          "start": "Один модулятор.",
+          "tooFar": ""
+        },
+        {
+          "name": "Tone / Filters",
+          "plain": "Аналоговый LPF с резонансом, переключаем pre/post дисторшна.",
+          "turn": "Post-LPF сглаживает брутальность.",
+          "start": "Post, среднее срез.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Параллельное смешивание и громкость.",
+          "turn": "Ниже — деликатнее.",
+          "start": "50–100%.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves Berzerk": {
+      "what": "«Дикий, безумный, творческий» дисторшн Waves: 10 оригинальных форм, Density (сдвиг формы по амплитуде), Feedback-секция как бортовой аналог-синт (настраиваемый синус сквозь сигнал — баслайны/мелодии, или осцилляция «верхом» на входе), Dynamics (гейт/экспандер/райдер), M/S, EQ, Temperature.",
+      "why": "Не «приятный» перегруз, а движ и фактура: барабаны, vocal FX, эксперимент. Кнопка Go Berzerk — рандомизация форм.",
+      "hear": "Fuzz/buzz/артефакты с движением; фидбек-синт порождает мелодии из сигнала; оверсэмплинг опционален (алиасинг как приём).",
+      "sources": [
+        "KVR: Waves Berzerk (обсуждение)",
+        "Synthtopia: Waves Audio Launches Berzerk",
+        "KVR: Waves Berzerk vs MDMX"
+      ],
+      "diff": "Против Unfiltered Audio DENT: DENT — атомарный конструктор, Berzerk — готовые дикие формы с синтезаторным фидбеком. Против Soundtoys Devil-Loc: Devil-Loc — разрушитель-комната, Berzerk — шире: формы, M/S, динамика.",
+      "controls": [
+        {
+          "name": "Amount / Macro",
+          "plain": "Количество дисторшна; Density сдвигает форму по амплитуде.",
+          "turn": "Density — другой характер той же формы.",
+          "start": "Среднее.",
+          "tooFar": "Мгновенный экстрим — фича, но следить."
+        },
+        {
+          "name": "Mode / Algorithm",
+          "plain": "10 форм дисторшна + Go Berzerk (рандомизация).",
+          "turn": "Каждая форма — своя личность.",
+          "start": "Полистать формы.",
+          "tooFar": ""
+        },
+        {
+          "name": "Time / Grain / FFT",
+          "plain": "Зона (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback / Freeze",
+          "plain": "Feedback-синт: синус сквозь сигнал или осцилляция на входе.",
+          "turn": "Тюн синуса = мелодии из сигнала.",
+          "start": "Выкл для начала.",
+          "tooFar": "Заводится — это и есть Berzerk."
+        },
+        {
+          "name": "Modulation / Random",
+          "plain": "Go Berzerk — случайные вариации формы; динамика: гейт/экспанд/райдер перед дисторшном.",
+          "turn": "Райдер готовит сигнал к искажению.",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Tone / Filters",
+          "plain": "EQ-секция + Temperature (общий цвет/тепло) + M/S (искажать только середину или края).",
+          "turn": "M/S — стерео-фактурные трюки.",
+          "start": "Temperature средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Микс и громкость; оверсэмплинг переключаем.",
+          "turn": "Без OS — алиасинг как приём.",
+          "start": "Выровнять.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Soundtoys Little AlterBoy": {
+      "what": "Монофонический манипулятор голоса (Soundtoys): пит ±октава по полутонам, формант («пол»/возраст), драйв, режимы Robot (жёсткий тюн-эффект), Transpose, Vibrato. Простые четыре ручки + кнопки.",
+      "why": "Вокальные трансформации одной вставкой: робот, смена пола, пит-сдвиг, вибрато. На саксофоне формантом вниз — «таже сатурация».",
+      "hear": "От едва заметной трансформации до полного робота; глитчи только при экстремальном пиче.",
+      "sources": [
+        "recordingbase.com: Soundtoys Little AlterBoy Review 2025",
+        "whippedcreamsounds.com: Little Alterboy Review (4,6)",
+        "Equipboard: Soundtoys Little Alterboy"
+      ],
+      "diff": "Против Waves Tune Real-Time: Real-Time — коррекция, AlterBoy — творческие трансформации (коррекции нет). Против Waves OVox: OVox — ресинтез в син, AlterBoy — сдвиг самого голоса.",
+      "controls": [
+        {
+          "name": "Drive",
+          "plain": "Перегон в алгоритм — характер/грязца.",
+          "turn": "Больше — плотнее и злее.",
+          "start": "Небольшой.",
+          "tooFar": ""
+        },
+        {
+          "name": "Pitch",
+          "plain": "Сдвиг высоты по полутонам (±октава).",
+          "turn": "Вверх/вниз — транспон.",
+          "start": "0 или ±1–3.",
+          "tooFar": "Края — глитчи (иногда и цель)."
+        },
+        {
+          "name": "Formant",
+          "plain": "Формант: тембр без смены высоты — «пол»/возраст голоса.",
+          "turn": "Вниз — мужественнее/темнее, вверх — легче.",
+          "start": "Центр, двигать по вкусу.",
+          "tooFar": "Бурундуки на экстриме."
+        },
+        {
+          "name": "Robot / Quantize",
+          "plain": "Robot — жёсткая квантование-пит (автотюн-эффект); Transpose/Vibrato — режимы.",
+          "turn": "Robot — мгновенный эффект.",
+          "start": "Transpose для транспона.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Баланс и громкость.",
+          "turn": "Ниже — тоньше.",
+          "start": "100% или параллельно.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "ExoDelay": {
+      "what": "Модуляционный дилей DSPTone по мотивам цифровых эхо-педалей 80-х: режимы DMOD (темнее, сильнее окраска), DMOD-10 (баланс), DMOD-20 (ярче), Modern Tri (три линии в одной структуре). Модуляция и диффузия — ядро: повторы мутнеют, ширятся и мягчат с ростом фидбека.",
+      "why": "Дилей как активный музыкальный слой: пэды, синт-лиды, гитары, саунд-дизайн — глубина без реверб-хвостов. Flanger/chorus/vibrato/doubling/echo внутри.",
+      "hear": "Повторы дышат и расширяются; характерный ретро-движ. Не для хирургической точности — для фактуры.",
+      "sources": [
+        "Bedroom Producers Blog: DSPTone ExoDelay (обзор и отзывы)",
+        "plugincrack.com: DSPTone ExoDelay (обзор 4,1)",
+        "allpcworld.co: DSPTone ExoDelay 2026 (обзор)"
+      ],
+      "diff": "Против Soundtoys PrimalTap: PrimalTap — Prime Time с Freeze, ExoDelay — 80-е эхо-педали с диффузией. Против Waves H-Delay: H-Delay — универсал, ExoDelay — характерный модуляционный слой.",
+      "controls": [
+        {
+          "name": "Time / Sync",
+          "plain": "Время: мс или темп-синк.",
+          "turn": "Синк — ритмическая точность.",
+          "start": "1/8 или 1/4.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback",
+          "plain": "Возврат; с ростом повторы диффузятся.",
+          "turn": "Больше — гуще и мягче.",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "Low/High Cut",
+          "plain": "Фильтры повторов.",
+          "turn": "Темнее — ретро.",
+          "start": "LP 6–8 кГц.",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation",
+          "plain": "Flanger/chorus/vibrato на повторы.",
+          "turn": "Движение повторов.",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Stereo / Ping-Pong",
+          "plain": "Стерео-ширина повторов.",
+          "turn": "Шире — объёмнее.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        },
+        {
+          "name": "Drive / Character",
+          "plain": "Насыщение + шум для «железного» характера.",
+          "turn": "Больше — теплее.",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Доля эффекта; авто-выравнивание громкости и сглаживание переходов.",
+          "turn": "Ниже — тоньше.",
+          "start": "Посыл или 30–50%.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Threepeat": {
+      "what": "Тройной дилей Audio Issues в классической схеме short/medium/long: Depth (слэп/даблинг/ширина, 1/64–1/16), Delay (ритмические повторы, 1/8–1/16), Throw (длинные броски, 1/2–1/1). У каждого — Time (прямо/точка/триоль), Feedback, Ducking, Character (сатурация), Level, Pan.",
+      "why": "Стандартная тройка дилеев микса в одном плагине (подход Bobby Owsinski): глубина, клей и броски без шаблонной сборки трёх aux.",
+      "hear": "Слои пространства сразу; ducking держит чистоту, character греет повторы.",
+      "sources": [
+        "audioloom.com: Threepeat by Audio Issues",
+        "bobbyowsinskiblog.com: Audioissues Threepeat (обзор)"
+      ],
+      "diff": "Против Soundtoys EchoBoy: EchoBoy — один дилей с 30 стилями, Threepeat — три готовых длины сразу. Против Waves SuperTap: SuperTap — сетка тапов, Threepeat — три двигателя с ducking.",
+      "controls": [
+        {
+          "name": "Time / Sync",
+          "plain": "Доли (1/64–1/1) с точками/триолями — у каждого двигателя свой диапазон.",
+          "turn": "Depth — короткий, Throw — длинный.",
+          "start": "Depth 1/32, Delay 1/8, Throw 1/2.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback",
+          "plain": "Возврат каждого двигателя.",
+          "turn": "Больше — длиннее серия.",
+          "start": "Небольшой на Depth, больше на Throw.",
+          "tooFar": ""
+        },
+        {
+          "name": "Low/High Cut",
+          "plain": "Фильтры повторов (по схеме семейства дилеев).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation",
+          "plain": "Модуляция (по схеме семейства).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Stereo / Ping-Pong",
+          "plain": "Pan каждого двигателя — раздельная панорама.",
+          "turn": "Разнести двигатели по сторонам.",
+          "start": "Depth влево, Throw вправо.",
+          "tooFar": ""
+        },
+        {
+          "name": "Drive / Character",
+          "plain": "Character: сатурация повторов.",
+          "turn": "Больше — «железнее».",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Ducking: повторы приседают под сигнал; Level каждого двигателя.",
+          "turn": "Ducking выше — чище микс.",
+          "start": "Ducking умеренно.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Soundtoys Little PrimalTap": {
+      "what": "Упрощённая однолинейная версия PrimalTap (Soundtoys): ретро-дилей Prime Time с Freeze-лупом, IN-драйвом (особенный break-up) и половинными частотами дискретизации для lo-fi. 80-е мультитап-характер.",
+      "why": "Быстрый винтажный характер без глубины старшего брата: «echo, loop, warp, distort, mangle». Любимец многих вопреки простоте.",
+      "hear": "Плотные «ревербоподобные» мультитапы 80-х; lo-fi зерно на полупроцедурах; Freeze ловит луп.",
+      "sources": [
+        "Equipboard: SoundToys Little PrimalTap (отзывы)",
+        "Soundtoys: PrimalTap (Little PrimalTap в комплекте)",
+        "Gearspace: Little Primal Tap (обсуждение)"
+      ],
+      "diff": "Против Soundtoys PrimalTap: PrimalTap — два тапа + Multiply + расширенная память, Little — одна линия проще. Против ExoDelay: ExoDelay — 80-е педали с диффузией, Little PrimalTap — Prime Time с Freeze.",
+      "controls": [
+        {
+          "name": "Time / Sync",
+          "plain": "Время задержки (в Little нет темп-синка — на слух).",
+          "turn": "Крутить на ходу — пит-варпы в духе железа.",
+          "start": "Короткие времена.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback",
+          "plain": "Возврат.",
+          "turn": "Больше — серия длиннее.",
+          "start": "Умеренно.",
+          "tooFar": "Заводится."
+        },
+        {
+          "name": "Low/High Cut",
+          "plain": "Фильтры повтора.",
+          "turn": "Темнее — старее.",
+          "start": "Средне.",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation",
+          "plain": "Живость повтора.",
+          "turn": "—",
+          "start": "Слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Stereo / Ping-Pong",
+          "plain": "Стерео-варианты.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Drive / Character",
+          "plain": "IN: перегруз входа — фирменный break-up сатурация.",
+          "turn": "Больше — злее и винтажнее.",
+          "start": "Небольшой.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Доля эффекта; Freeze — зацикливание.",
+          "turn": "Freeze — бесконечный луп.",
+          "start": "Посыл/шина.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Unfiltered Audio Fault": {
+      "what": "Стерео-спектральный шифтер (Unfiltered Audio): пит-сдвиг (гармонический, квант по полутонам, ±октава, L/R раздельно) + фрикенс-сдвиг (грязнее, металлический), дилей, фильтры и Feedback-матрица с кросс-фидбеком L/R. Ring Mode — ринг-модулятор/стерео-тремоло.",
+      "why": "Креатив и коррекция: «металлизированное манглинг» или деликатное выдвижение инструмента вперёд и репозиционирование в стерео. M/S + Width на выходе.",
+      "hear": "Октава вверх на одном канале и вниз на другом — «лиды звучат очень круто»; фрикенс-сдвиг −250 Гц — плотность; кросс-фидбек — движение.",
+      "sources": [
+        "MusicRadar: Unfiltered Audio Fault review (4/5)",
+        "Everything Recording: Plugin Alliance Unfiltered Audio Fault",
+        "Boom Box Post: Fault by Unfiltered Audio (саунд-дизайн)"
+      ],
+      "diff": "Против Soundtoys Crystallizer: Crystallizer — реверсивное пит-эхо, Fault — полноценно раздельные L/R сдвиги с фидбек-матрицей. Против Waves UltraPitch: UltraPitch — вокальные гармонии, Fault — спектральный шифтер-экспериментатор.",
+      "controls": [
+        {
+          "name": "Time / Sync",
+          "plain": "Дилей-часть эффекта.",
+          "turn": "Длиннее — пространства больше.",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback",
+          "plain": "Feedback-матрица: раздельные пути для сдвинутого и задержанного сигнала + кросс L/R.",
+          "turn": "Кросс — вращение между каналами.",
+          "start": "Небольшой.",
+          "tooFar": "Самогенерация — осознанно."
+        },
+        {
+          "name": "Low/High Cut",
+          "plain": "Фильтры эффекта.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation",
+          "plain": "Патч-бэй модуляторов на параметры.",
+          "turn": "LFO на сдвиг — вибрато-спектры.",
+          "start": "Один модулятор.",
+          "tooFar": ""
+        },
+        {
+          "name": "Stereo / Ping-Pong",
+          "plain": "Раздельные L/R (Link-кнопка) + M/S и Width.",
+          "turn": "Октава влево, октава вправо.",
+          "start": "Link для простоты.",
+          "tooFar": ""
+        },
+        {
+          "name": "Drive / Character",
+          "plain": "Ring Mode, Soft Clip, Anti-Alias; квант по полутонам.",
+          "turn": "Ring — хаос/тремоло.",
+          "start": "Quantize для музыкальности.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Dry/wet только на мокрый сигнал.",
+          "turn": "Ниже — тоньше.",
+          "start": "30–50% на вставке.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Unfiltered Audio Sandman Pro": {
+      "what": "Творческий дилей-«манглер» (Unfiltered Audio): шесть режимов задержки (Classic Tape с сатурацией и питчем, Pitch Shifter на каждый повтор, мультитап…), Sample Rate на весь плагин, Sleep Buffer — заморозка-лупер с Reverse/Smooth/Sleep Filter и волновым дисплеем. Время 5 мс–1000 с; 6 модуляторов.",
+      "why": "Психоделические пространства, глитч-микролупы, dub-эхо: саунд-дизайн в одном дилее. MusicRadar: «лупер просто изумительный».",
+      "hear": "От дабовых лент до ломающих разум ландшафтов; пит на повторах — мерцание; CPU-тяжеловат.",
+      "sources": [
+        "MusicRadar: Unfiltered Audio Sandman Pro review",
+        "productlondon.com: Sandman Pro Review",
+        "tapetownstudio.com: Sandman Pro — A Delay Mangler"
+      ],
+      "diff": "Против Soundtoys PrimalTap: PrimalTap — один легендарный Prime Time, Sandman Pro — палитра режимов с Sample Rate и модуляцией. Против Unfiltered Audio Fault: Fault — спектральные сдвиги, Sandman Pro — дилей-лупер.",
+      "controls": [
+        {
+          "name": "Time / Sync",
+          "plain": "Время: 5 мс до 1000 с; Sample Rate влияет на время (Lock — зафиксировать).",
+          "turn": "Гигантские времена — эволюции.",
+          "start": "Средние.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback",
+          "plain": "Возврат до самогенерации.",
+          "turn": "Больше — глубже даб.",
+          "start": "Умеренно.",
+          "tooFar": "Завод — контролируемый."
+        },
+        {
+          "name": "Low/High Cut",
+          "plain": "Два фильтра.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation",
+          "plain": "Шесть назначаемых модуляторов (система Unfiltered Audio).",
+          "turn": "Модуляция питча повторов.",
+          "start": "Один LFO.",
+          "tooFar": ""
+        },
+        {
+          "name": "Stereo / Ping-Pong",
+          "plain": "Стерео-поведение.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Drive / Character",
+          "plain": "Sample Rate всего плагина — питч/грязь; режимы ленты с сатурацией.",
+          "turn": "SR ниже — lo-fi глубже.",
+          "start": "Нормальный SR.",
+          "tooFar": "Экстрим SR — каша."
+        },
+        {
+          "name": "Mix",
+          "plain": "Sleep Buffer: заморозка буфера, Reverse, Smooth, Sleep Filter.",
+          "turn": "Автоматизация Sleep — замороженные текстуры.",
+          "start": "—",
+          "tooFar": ""
+        }
+      ]
+    },
+    "EchoBoy Jr": {
+      "what": "Облегчённый EchoBoy (Soundtoys): все контролы на одной панели — Mix, Echo Time (доли/мс), Feedback, Low/High Cut, Input, Output, Saturation; стерео-режимы Normal/Wide/Ping-Pong. Семь стилей: Studio Tape, Plex, Space, Cheap Tape, Memory (BBD), Ambient, Transmitter (CB-radio).",
+      "why": "«Tastes great and less filling» (TapeOp): скорость проще стока при звуке EchoBoy. Новый дилей по умолчанию рецензента.",
+      "hear": "Analog-vibe повторы; Ambient — «зона Daniel Lanois», Transmitter — lo-fi космос, Memory — BBD-грязица.",
+      "sources": [
+        "TapeOp: Soundtoys EchoBoy Jr (обзор)",
+        "Dubspot: EchoBoy Jr (8,0/10)"
+      ],
+      "diff": "Против Soundtoys EchoBoy: EchoBoy — 30 стилей с Tweak-панелью, Jr — 7 стилей одной страницей. Против Threepeat: Threepeat — три длины сразу, EchoBoy Jr — один дилей с характерами.",
+      "controls": [
+        {
+          "name": "Time / Note",
+          "plain": "Время: доли (прямо/точка/триоль) или миллисекунды.",
+          "turn": "Синк в темп DAW.",
+          "start": "1/8 нота.",
+          "tooFar": ""
+        },
+        {
+          "name": "Style",
+          "plain": "Семь стилей повтора.",
+          "turn": "Стиль = характер: лента, BBD, CB, ambient.",
+          "start": "Studio Tape.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback / Mix",
+          "plain": "Возврат и доля эффекта; Saturation и Input — рядом.",
+          "turn": "Saturation — грязь на повторы.",
+          "start": "Небольшой фидбек.",
+          "tooFar": ""
+        },
+        {
+          "name": "Bypass / Compare",
+          "plain": "Сравнение; стерео-режимы Normal/Wide/Ping-Pong, Glide.",
+          "turn": "Wide — шире без ленты.",
+          "start": "Normal.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Manny Marroquin Delay": {
+      "what": "Дилей Manny Marroquin (Waves): стерео-дилей с L/R-раздельными временем и фидбеком + четыре добавленных эффекта — reverb, distortion, phaser и pitch-doubler с detune. Фильтры HP/LP на повторах.",
+      "why": "Современный вокал в одном окне: дилей+реверб лучше реверба одного; фильтры сажают повторы за вокал. Slapback + фазер + дисторшн = «битловские» вокалы.",
+      "hear": "Мечтательные вокальные фактуры (KVR); пит-детюн густит повторы. Известны жалобы на латентность — не для трекинга.",
+      "sources": [
+        "Sound On Sound: Waves Manny Marroquin Collection (Delay)",
+        "KVR: Waves Manny Marroquin Delay any good?",
+        "Thomann: Waves Manny Marroquin Delay (отзывы 5/5)"
+      ],
+      "diff": "Против Waves H-Delay: H-Delay — чистый универсал, MM Delay — вокальная связка с четырьмя эффектами. Против Manny Marroquin Triple D: Triple D — динамический EQ-чистка, MM Delay — вокальные повторы.",
+      "controls": [
+        {
+          "name": "Time / Sync",
+          "plain": "Раздельные времена L/R (разные доли — полиритмы).",
+          "turn": "L/R разные — движение.",
+          "start": "1/8 и 1/8 с точкой.",
+          "tooFar": ""
+        },
+        {
+          "name": "Feedback",
+          "plain": "Раздельный фидбек L/R.",
+          "turn": "—",
+          "start": "Умеренный.",
+          "tooFar": ""
+        },
+        {
+          "name": "Low/High Cut",
+          "plain": "Фильтры повторов — сажать за вокал.",
+          "turn": "Темнее — незаметнее.",
+          "start": "LP 6–8 кГц, HP 250 Гц.",
+          "tooFar": ""
+        },
+        {
+          "name": "Modulation",
+          "plain": "Phaser на повторы.",
+          "turn": "Триповое движение.",
+          "start": "Выкл/слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Stereo / Ping-Pong",
+          "plain": "Стерео-раскладка повтора.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Drive / Character",
+          "plain": "Distortion + reverb + pitch-doubler (detune) — по ручке и слайдеру каждый.",
+          "turn": "Doubler — густота повторов.",
+          "start": "Doubler слегка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Доля эффекта.",
+          "turn": "На посыле — 100%.",
+          "start": "Посыл.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Bettermaker Stereo Limiter": {
+      "what": "Стерео-мастеринг-лимитер Bettermaker (аналоговый путь с цифровым управлением, 399 пресетов): атака 0,1–250 мс, релиз 2 мс–2 с + авто; Colour-секция — два генератора гармоник (чётные/нечётные) в M/S-матрице; soft/hard clip; измерители loudness/RTA/фаза.",
+      "why": "Мастеринг-лимитер, который «не размягчает и не зажимает, как софт»: нечётные гармоники на низу пробивают бочку. Плоский порог — работа входом.",
+      "hear": "Прозрачный, «остаётся impactful»; Colour — от тонкого утолщения до сладости; клипер на +3 dB выше лимитера.",
+      "sources": [
+        "Gemtracks: Bettermaker Mastering Limiter Review",
+        "Thomann: Bettermaker Mastering Limiter V2 (отзывы)",
+        "Gearspace: Bettermaker Mastering Limiter 2.0"
+      ],
+      "diff": "Против Ozone Maximizer: Maximizer — IRC-алгоритмы, Bettermaker — гибридный аналог-путь с Colour-гармониками. Против bx_limiter: bx — стем-лимитер с XL, Bettermaker — мастеринг с M/S-окрасом.",
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Вход: глубина лимитирования (порог фиксирован).",
+          "turn": "Больше входа — больше GR.",
+          "start": "1–3 dB GR на мастере.",
+          "tooFar": ""
+        },
+        {
+          "name": "Threshold / Ceiling",
+          "plain": "Потолок выхода; порог — входом.",
+          "turn": "—",
+          "start": "−1 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Knee / Shape",
+          "plain": "Форма; soft/hard clip отдельно.",
+          "turn": "Клипер чуть выше лимитера (+3 dB).",
+          "start": "Soft clip.",
+          "tooFar": ""
+        },
+        {
+          "name": "Release / Lookahead",
+          "plain": "Атака 0,1–250 мс, релиз 2 мс–2 с, авто-релиз.",
+          "turn": "Авто — безопасный старт.",
+          "start": "Auto.",
+          "tooFar": ""
+        },
+        {
+          "name": "Oversampling",
+          "plain": "Оверсэмплинг (в схеме семейства лимитеров).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "True Peak / ISP",
+          "plain": "Межсемпловые пики (в схеме семейства).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Выход; Colour: чёт/нечёт гармоники в M/S.",
+          "turn": "Нечётные на низ — панч бочки.",
+          "start": "Colour умеренно.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Ozone Vintage Limiter": {
+      "what": "Винтажный модуль лимитера Ozone (Advanced): три режима — Analog, Tube, Modern; потолок, порог (вход), Response (релиз). Прозрачный пик-контроль с винтажным характером.",
+      "why": "Мастеринг-финал с вкусом вместо стерильности: «фантастичен standalone на минусовке, когда есть только MP3 бита» (Reddit).",
+      "hear": "Tube — тёплая окраска, Modern — глаже, Analog — посередине; CPU-затратнее базовых модулей.",
+      "sources": [
+        "Reddit: vintage modules in Ozone (обсуждение)",
+        "blacktidemusic.com: Ozone Advanced Review (Vintage Limiter)",
+        "producerspot.com: Review iZotope Ozone 7 (Vintage модули)"
+      ],
+      "diff": "Против Ozone Maximizer: Maximizer — IRC-громкость, Vintage Limiter — характер с тремя вкусами. Против Waves L2: L2 — чистый brickwall, Vintage Limiter — модуль Ozone с окрасами.",
+      "controls": [
+        {
+          "name": "Mode",
+          "plain": "Analog / Tube / Modern — три характера.",
+          "turn": "Tube — самая выраженная окраска.",
+          "start": "Modern для прозрачности.",
+          "tooFar": ""
+        },
+        {
+          "name": "Threshold / Ceiling",
+          "plain": "Вход (глубина) и потолок.",
+          "turn": "Ниже порог — громче.",
+          "start": "Потолок −1 dB.",
+          "tooFar": "Плоскость на экстриме."
+        },
+        {
+          "name": "Character",
+          "plain": "Response: скорость восстановления.",
+          "turn": "Быстрее — плотнее.",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "Solo / Bypass module",
+          "plain": "Обход модуля для A/B.",
+          "turn": "—",
+          "start": "Проверять на равной громкости.",
+          "tooFar": ""
+        },
+        {
+          "name": "Gain / Makeup",
+          "plain": "Выходная компенсация.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Stealth Limiter": {
+      "what": "Прозрачный мастеринг-лимитер IK Multimedia (T-RackS): четыре режима — Tight, Balanced, Harmonics 1/2 (сатурация); ISPL — межсемпловое пик-лимитирование с оверсэмплингом; дизер на главной панели; level matching для честного A/B.",
+      "why": "«Громче с заметно меньшим дисторшном и пампингом — звучит как мой микс, только громче» (Gearspace). Sweetwater: превосходит планку L2.",
+      "hear": "Незаметность до −0 dBFS; Harmonics-режимы — окрас для сабмиксов; x16 ISPL — серьёзный CPU.",
+      "sources": [
+        "Gearspace: IK Multimedia announces T-RackS Stealth Limiter (обсуждение)",
+        "MusicRadar: IK Multimedia Stealth Limiter review",
+        "Sweetwater: T-RackS Stealth Limiter (отзывы)"
+      ],
+      "diff": "Против FabFilter Pro-L 2: Pro-L 2 — контроль и метры, Stealth — простота + ISPL + level matching. Против Ozone Maximizer: Maximizer — IRC-линейка, Stealth — режимы вкуса и межсемпловая точность.",
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Вход: глубина лимитирования.",
+          "turn": "Больше — громче.",
+          "start": "До −0 dBFS без артефактов.",
+          "tooFar": "Экстрим — всё же слышно."
+        },
+        {
+          "name": "Threshold / Ceiling",
+          "plain": "Потолок (в терминах IK — Output).",
+          "turn": "—",
+          "start": "−1 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Knee / Shape",
+          "plain": "Режимы: Tight / Balanced / Harmonics 1–2.",
+          "turn": "Harmonics — окрас, Tight/Balanced — чистота.",
+          "start": "Balanced.",
+          "tooFar": ""
+        },
+        {
+          "name": "Release / Lookahead",
+          "plain": "Релиз + lookahead; ISPL-оверсэмплинг отдельной секцией.",
+          "turn": "ISPL выше — точнее, CPU тяжелее.",
+          "start": "Умеренный ISPL.",
+          "tooFar": "x16 — мощный удар по CPU."
+        },
+        {
+          "name": "Oversampling",
+          "plain": "Оверсэмплинг ISPL.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "True Peak / ISP",
+          "plain": "Межсемпловые пики — главная фишка.",
+          "turn": "Для стриминга — вкл.",
+          "start": "Вкл.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Выход; дизер и level matching на панели.",
+          "turn": "Level match — честное сравнение.",
+          "start": "Сверить LUFS.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves L1": {
+      "what": "Первый массовый look-ahead лимитер (Waves): два главных слайдера — Threshold (поднимает вход к лимитированию) и Out Ceiling; Release. Лимитирование и нормализация одной операцией; Quantize/Dither для выхода.",
+      "why": "Классика на все времена: «снять верхние пару dB без слышимых последствий». Дешёвый вечный инструмент черновой громкости.",
+      "hear": "Чисто при лёгкой работе; тяжёлое сжатие — не его стихия (по отзывам, звук портится).",
+      "sources": [
+        "Sound On Sound: Waves L2 Ultramaximizer (история L1)",
+        "Audiofanzine: Waves L1 Ultramaximizer (отзывы)"
+      ],
+      "diff": "Против Waves L2: L2 — преемник с IDR-дизером и лучшими метрами, L1 — минимализм первоисточника. Против bx_limiter: bx — стем-лимитер с XL, L1 — простой мастеринг-финал.",
+      "controls": [
+        {
+          "name": "Threshold",
+          "plain": "Опускает порог, поднимая сигнал к нему (громче).",
+          "turn": "Ниже — громче.",
+          "start": "По GR-метру: пара dB.",
+          "tooFar": "Заметное сжатие — вернуть."
+        },
+        {
+          "name": "Out Ceiling",
+          "plain": "Потолок выхода.",
+          "turn": "—",
+          "start": "−0,3…−1 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Release",
+          "plain": "Скорость восстановления.",
+          "turn": "Быстрее — плотнее, медленнее — глаже.",
+          "start": "Средний (1–3 мс типично).",
+          "tooFar": ""
+        },
+        {
+          "name": "Quantize / Dither",
+          "plain": "Дизер для целевой разрядности.",
+          "turn": "Только при 16-бит экспорте.",
+          "start": "Off в 24-бит сессии.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves L2": {
+      "what": "Золотой стандарт цифрового лимитирования (Waves): brickwall look-ahead + IDR (Increased Digital Resolution) — нойз-шейпинг дизер; Threshold (вход) + Out Ceiling + Release/Auto. Легенда мастеринга 90-х–2000-х.",
+      "why": "«Непобедимая связка: отличный звук + простота» (KVR 5/5). Первый лимитер в коллекцию — совет generations.",
+      "hear": "Плотная громкость с минимумом артефактов; при перегибе — классическое «L2-сжатие», которое слышно всем.",
+      "sources": [
+        "Sound On Sound: Waves L2 Ultramaximizer (обзор)",
+        "KVR: L2 Ultramaximizer (отзыв 5/5)"
+      ],
+      "diff": "Против Waves L1: L1 — первоисточник, L2 — IDR-дизер, метры, авто-релиз. Против FabFilter Pro-L 2: Pro-L 2 — современная глубина контроля, L2 — легендарная простота.",
+      "controls": [
+        {
+          "name": "Threshold",
+          "plain": "Вход: сигнал поднимается к порогу.",
+          "turn": "Ниже — громче мастер.",
+          "start": "На 2–4 dB GR на пиках.",
+          "tooFar": "Плоское «L2-звучание»."
+        },
+        {
+          "name": "Out Ceiling",
+          "plain": "Потолок выхода.",
+          "turn": "—",
+          "start": "−0,3…−1 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Release / Auto",
+          "plain": "Релиз вручную или Auto (программно-зависимый).",
+          "turn": "Auto — безопасный выбор.",
+          "start": "Auto.",
+          "tooFar": ""
+        },
+        {
+          "name": "IDR / Quantize / Dither",
+          "plain": "Нойз-шейпинг дизер IDR для целевой разрядности.",
+          "turn": "Тип дизера под формат.",
+          "start": "Off в 24-бит, включать на 16-бит.",
+          "tooFar": ""
+        }
+      ]
     }
   },
   "families": {}
