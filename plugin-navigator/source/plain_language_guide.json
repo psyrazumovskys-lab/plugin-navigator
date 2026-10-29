@@ -15946,6 +15946,1546 @@
           "tooFar": "16x онлайн — CPU."
         }
       ]
+    },
+    "FabFilter Micro": {
+      "what": "Один фильтр FabFilter (тот же, что в синтезаторе One) с LP/HP-формами, резонансом до самоосцилляции, envelope follower для модуляции cutoff и ручками входа/выхода для сатурации.",
+      "why": "Самый дешёвый вход в звук FabFilter: быстрый креативный фильтр, wah-эффекты через envelope follower, лёгкая аналоговая сатурация. Ноль лишнего.",
+      "hear": "Гладкий и маслянистый фильтр; при сильном резонансе — сырая сатурация и самозвон. Envelope follower открывает фильтр от амплитуды сигнала.",
+      "diff": "FabFilter Simplon — два таких фильтра с роутингом, но без модуляции; Micro — один, зато с envelope follower. FabFilter Volcano 3 — полноценный модуляционный фильтр с XLFO.",
+      "sources": [
+        "https://www.toolfarm.com/buy/fabfilter_micro/",
+        "http://www.videotree.ie/ron-moffat-idrc/0e53b0-fabfilter-micro-review"
+      ],
+      "controls": [
+        {
+          "name": "Filter Display / Cutoff",
+          "plain": "Интерактивный экран: точка среза и резонанс тянутся мышью.",
+          "turn": "Резонанс до самоосцилляции — фильтр звенит сам по себе.",
+          "start": "Cutoff по задаче, Peak умеренно",
+          "tooFar": "Самозвон на высокой громкости опасен для динамиков."
+        },
+        {
+          "name": "Low-pass / High-pass",
+          "plain": "Форма фильтра.",
+          "turn": "LP — срез верха, HP — срез низа.",
+          "start": "LP",
+          "tooFar": "—"
+        },
+        {
+          "name": "Peak",
+          "plain": "Резонанс на частоте среза.",
+          "turn": "Больше — выразительнее wah-характер.",
+          "start": "Мало",
+          "tooFar": "Экстрим — самозвон."
+        },
+        {
+          "name": "Envelope Follower",
+          "plain": "Огибающая сигнала управляет частотой среза.",
+          "turn": "Громче вход — фильтр открывается; параметром настраивается глубина.",
+          "start": "Умеренно",
+          "tooFar": "Глубокая модуляция — качание на каждом ударе."
+        },
+        {
+          "name": "Input Gain",
+          "plain": "Входной уровень в фильтр.",
+          "turn": "Перегруз входа — сатурация фильтра (лёгкий кранч).",
+          "start": "0 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output Gain",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "FabFilter One": {
+      "what": "Моносинтезатор-минималист: один осциллятор, один фильтр (12 dB/oct), LFO и огибающая. Всё на экране, ничего лишнего.",
+      "why": "Быстрые басы и лиды одним взглядом; фильтр One — тот самый «классический FabFilter». Прекрасный старт для понимания субтрактивного синтеза.",
+      "hear": "12 dB/oct фильтр — мягче и теплее, чем злые Moog/303-клоны; градации звука тонкие. PWM и шум дают разнообразие при одном осцилляторе.",
+      "diff": "FabFilter Twin 3 — старший полифонический брат с 4 осцилляторами и эффектами. Waves Element 2.0 — VA-полифон шире. One остаётся моно-инструментом с одним из лучших фильтров в цифре.",
+      "sources": [
+        "https://en.audiofanzine.com/virtual-subtractive-synth/fabfilter/One/user_reviews",
+        "https://www.pluginboutique.com/articles/399-FabFilter-One-review-at-Synthtopia"
+      ],
+      "controls": [
+        {
+          "name": "Waveform / Pulse Width",
+          "plain": "Форма волны осциллятора и ширина прямоугольника (PWM).",
+          "turn": "Saw — жирно, square + PWM — классический reed-звук; в Patching выбирается источник PWM.",
+          "start": "Saw",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Cutoff / Peak",
+          "plain": "Частота среза и резонанс фирменного фильтра.",
+          "turn": "Peak высоко — характерный фильтровый акцент 12 dB/oct.",
+          "start": "Cutoff средне, Peak умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Amp Envelope",
+          "plain": "Огибающая громкости ADSR.",
+          "turn": "Быстрый A + короткий D — плак; медленный A — пэд (в моно).",
+          "start": "Классика",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mod / Portamento",
+          "plain": "Уровень LFO и портаменто; секция Patching меняет форму/источник LFO и тип шума.",
+          "turn": "LFO на питч — вибрато; на cutoff — движение.",
+          "start": "LFO мало",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "FabFilter Pro-Q 4": {
+      "what": "Эталонный параметрический EQ, четвёртое поколение: до 24 полос, режимы Zero Latency / Natural Phase / Linear Phase, динамический EQ, спектроанализатор и новые фишки — EQ Sketch (рисование кривой от руки), Spectral Dynamics и Instance List.",
+      "why": "Один EQ на всё: микс, мастеринг, хирургия. Spectral Dynamics прижимает резонансы без отдельного плагина, Instance List управляет всеми Pro-Q 4/Pro-C 3/Pro-DS/Pro-G сессии из одного окна.",
+      "hear": "Нейтрально и прозрачно; Character-режимы добавляют аналоговую тёплую окраску по желанию. Piano Display — частоты в нотах.",
+      "diff": "FabFilter Pro-Q 3 (в каталоге) — прежний стандарт; v4 добавляет EQ Sketch, спектральную динамику, непрерывные крутизны 12–96 dB/oct и All Pass. Ozone Equalizer интегрирован в цепочку Ozone, но без спектральной динамики на полосу.",
+      "sources": [
+        "https://www.fabfilter.com/help/pro-q",
+        "https://store.acoustica.com/third_party_plugins/fabfilter-pro-q-4",
+        "https://www.stockmusicmusician.com/blog/fab-filter-pro-q-3-review-tips"
+      ],
+      "controls": [
+        {
+          "name": "Band / Filter Shape",
+          "plain": "Форма полосы: колокол, полки, срезы, All Pass.",
+          "turn": "Полоса создаётся кликом по спектру; мультивыбор — групповая правка.",
+          "start": "Bell",
+          "tooFar": "—"
+        },
+        {
+          "name": "Frequency",
+          "plain": "Центральная/угловая частота полосы.",
+          "turn": "Piano Display — в музыкальных нотах.",
+          "start": "По спектру сигнала",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Усиление полосы.",
+          "turn": "Gain-Q Interaction: колокол при росте усиления сужается, как на консольных EQ.",
+          "start": "±1…3 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Q / Slope",
+          "plain": "Ширина полосы или крутизна среза — непрерывная (включая дробные, например 3.5 dB/oct).",
+          "turn": "Узкий Q — хирургия; широкий — тон.",
+          "start": "Q ~1",
+          "tooFar": "Узкий + большой гейн — звон."
+        },
+        {
+          "name": "Dynamic Range",
+          "plain": "Динамический EQ: полоса включается только выше порога.",
+          "turn": "Есть Attack/Release и свободный sidechain-фильтр детекции.",
+          "start": "Порог по проблеме",
+          "tooFar": "—"
+        },
+        {
+          "name": "Spectral Dynamics",
+          "plain": "Спектральный режим: прижимает только конкретные резонансы внутри полосы, а не всё подряд.",
+          "turn": "Решает задачи, ранее требовавшие отдельного динамического резонанс-подавителя.",
+          "start": "Умеренная глубина",
+          "tooFar": "Глубоко — «задушенный» верх."
+        },
+        {
+          "name": "EQ Sketch",
+          "plain": "Рисование кривой EQ от руки — плагин сам строит полосы под ваш набросок.",
+          "turn": "Быстрый способ прототипа тональной формы.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Instance List",
+          "plain": "Список всех экземпляров FabFilter в сессии: спектры и управление из одного окна.",
+          "turn": "Проверка спектров всех треков сразу.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Stereo Placement",
+          "plain": "Куда применяется полоса: L/R/M/S.",
+          "turn": "Низ — в моно-середину, воздух — в стороны.",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Processing Mode",
+          "plain": "Zero Latency / Natural Phase / Linear Phase + Character (аналоговая окраска).",
+          "turn": "Linear Phase — мастеринг; Natural Phase — честный звук без задержки.",
+          "start": "Natural Phase",
+          "tooFar": "Linear Phase на низких резких срезах — пре-ринг."
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Выход и автокомпенсация громкости.",
+          "turn": "—",
+          "start": "Автокомпенсация",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "FabFilter Simplon": {
+      "what": "Два простых мультимодовых фильтра в одном плагине: LP/HP/BP, крутизна 12/24/48 dB, выбор характера, последовательный или параллельный роутинг. Без модуляции, минимальная задержка.",
+      "why": "Базовая фильтрация вживую (не в последнюю очередь на сцене): чистить низ, сужать полосу, полосовой «телефон». Просто и мгновенно.",
+      "hear": "Чистые, гладкие цифровые фильтры без сюрпризов. На высоком резонансе верх может показаться резковатым.",
+      "diff": "FabFilter Micro — один фильтр, но с envelope follower; Simplon — два фильтра и роутинг, без модуляции. FabFilter Volcano 3 — то же семейство с полной модуляцией.",
+      "sources": [
+        "https://equipboard.com/items/fabfilter-simplon-filter-plugin",
+        "https://en.audiofanzine.com/plugin-filter/fabfilter/Simplon/"
+      ],
+      "controls": [
+        {
+          "name": "Cutoff / Peak",
+          "plain": "Частота среза и резонанс каждого из двух фильтров.",
+          "turn": "Peak — акцент на срезе.",
+          "start": "По задаче",
+          "tooFar": "Высокий Peak — резкость на верхних частотах."
+        },
+        {
+          "name": "LP / HP / BP modes",
+          "plain": "Форма каждого фильтра: низкопроходной, высокопроходной, полосовой.",
+          "turn": "Полоса BP + резонанс — «телефонный» голос.",
+          "start": "LP",
+          "tooFar": "—"
+        },
+        {
+          "name": "Routing / Slope",
+          "plain": "Роутинг (serial/parallel/per channel) и крутизна 12/24/48 dB.",
+          "turn": "Serial два LP 48 — сверхкрутая стена.",
+          "start": "Serial, 24 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bypass / Compare",
+          "plain": "Сравнение с обходом.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "FabFilter Twin 3": {
+      "what": "Современный виртуально-аналоговый синтезатор: 4 осциллятора (панорамируемые), 4 мультимодовых фильтра с роутингом serial/parallel/per-osc и стилями (Clean/Tube/Metal/Hollow), 6 встроенных эффектов и 64 голоса/унисон.",
+      "why": "Аналоговые басы, толстые лиды, просторные пэды без потери эффективности: по CPU Twin 3 заметно экономнее конкурентов.",
+      "hear": "Чистые осцилляторы (Square Pure — для басовых плаков), фильтры — от стерильных до характерных; эффекты уровня отдельных продуктов FabFilter.",
+      "diff": "FabFilter One — моно-минималист того же дома. Waves Element 2.0 — проще. Unfiltered Audio LION и Newfangled Audio Generate — экспериментальные машины; Twin 3 — классика VA с лучшими фильтрами.",
+      "sources": [
+        "https://routenote.com/blog/fabfilter-twin-3-review/",
+        "https://www.audiopluginguy.com/review-twin-3-by-fabfilter/",
+        "https://www.elektronauts.com/t/fabfilter-twin-3/188244"
+      ],
+      "controls": [
+        {
+          "name": "Oscillators / Unison",
+          "plain": "4 осциллятора (saw/square/triangle/sine + Pure-варианты, шум) и унисон до 64 голосов.",
+          "turn": "Unison — супер-саунд лидов; осцилляторы панорамируются.",
+          "start": "1–2 осциллятора, унисон по вкусу",
+          "tooFar": "Полный унисон — жор CPU и размытие."
+        },
+        {
+          "name": "Filters / Routing",
+          "plain": "4 фильтра: serial, parallel или по одному на осциллятор; стили Clean/Tube/Metal/Hollow.",
+          "turn": "Tube — тепло, Metal — злость, Hollow — полый характер.",
+          "start": "Serial, LP + Clean",
+          "tooFar": "—"
+        },
+        {
+          "name": "Envelopes / XLFO",
+          "plain": "Огибающие и XLFO-модуляторы с матрицей.",
+          "turn": "XLFO — LFO с рисуемой формой.",
+          "start": "Классика ADSR + LFO",
+          "tooFar": "—"
+        },
+        {
+          "name": "FX / Output",
+          "plain": "6 эффектов (reverb, delay, chorus, phaser, drive, compression) и выход.",
+          "turn": "Пресеты часто перегружены эффектами — проверяйте сухой звук.",
+          "start": "Минимум эффектов",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Overloud Breverb 2": {
+      "what": "Алгоритмический ревербератор по мотивам Lexicon 224/480/960 и TC 6000: семь алгоритмов (Hall, Room, Plate, Inverse, Spaces small/large, Source), Motion-модуляция хвоста и расширенная нелинейная секция.",
+      "why": "«Аппаратный» звук с плотным контролем: барабаны, вокал, пэды, пост-продакшн (Source-алгоритм с полным контролем ранних отражений).",
+      "hear": "Гладкие, тёплые, естественные хвосты без цифрового «песка». Motion добавляет хвосту движение и жизнь.",
+      "diff": "Waves TrueVerb / Waves Renaissance Reverb — рабочие алгоритмические без моделирования конвертеров. Manny Marroquin Reverb — конволюционный с пост-цепочкой. Breverb 2 — «железный» характер 80-х–90-х.",
+      "sources": [
+        "https://www.kvraudio.com/product/breverb-2-by-overloud/reviews",
+        "https://www.sweetwater.com/store/detail/BREVERB2-e--overloud-breverb-2-digital-reverb-suite/reviews"
+      ],
+      "controls": [
+        {
+          "name": "Pre-delay",
+          "plain": "Задержка хвоста.",
+          "turn": "Больше — суше источник, легче читаемость.",
+          "start": "20–40 ms",
+          "tooFar": "—"
+        },
+        {
+          "name": "Decay / RT60",
+          "plain": "Время хвоста.",
+          "turn": "Комната 0.4–1 с, зал 1.5–2.5 с.",
+          "start": "По алгоритму",
+          "tooFar": "Длинный decay — каша на плотном материале."
+        },
+        {
+          "name": "Size / Room",
+          "plain": "Размер пространства.",
+          "turn": "Маленький — гуще, большой — свободнее.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Damping / Brightness",
+          "plain": "Затухание верха хвоста (плюс встроенный EQ).",
+          "turn": "Мягкий демпинг — винтажно; открытый — дорого.",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Low / High Cut",
+          "plain": "Срезы краёв хвоста.",
+          "turn": "HP 100–200 Гц — чистота низа.",
+          "start": "HP 120 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Modulation",
+          "plain": "Motion-контролы: движение параметров хвоста (синхронизация с темпом).",
+          "turn": "Живость и размерность хвоста.",
+          "start": "Минимум",
+          "tooFar": "Слишком — «подкисший» хвост."
+        },
+        {
+          "name": "Ducking",
+          "plain": "Встроенный гейт/EQ-подобный контроль хвоста.",
+          "turn": "Хвост не залезает на сигнал.",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс сухой/обработанный.",
+          "turn": "—",
+          "start": "Send-подход",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Overloud Gem Comp 670": {
+      "what": "Модель Fairchild 670 (vari-mu): три переключаемые модели железа, шесть Time Constant, ручка гармоник и современные расширения — M/S, сайдчейн, параллельный микс.",
+      "why": "Тёплая, «ламповая» склейка мастера и шин: поведение Fairchild без обязательной грязи — ручка Harmonics дозирует окраску вплоть до нуля.",
+      "hear": "Нежное, текучее выравнивание с обогащением гармониками. SMASH-режимы и глубокий вход — красивое ламповое разрастание.",
+      "diff": "Waves PuigChild 670 — классическая модель без ручки гармоник и трёх версий. Lindell MU-66 — вари-мю с двухполосным режимом. Gem 670 выделяется контролем чистоты окраски.",
+      "sources": [
+        "https://www.audiopluginguy.com/review-overloud-comp-670-gem-series/",
+        "https://www.productlondon.com/overloud-gem-comp670-vst-plugin-review/"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Входной уровень (глубина сжатия).",
+          "turn": "Больше входа — глубже и грязнее (в хорошем смысле).",
+          "start": "1–3 dB GR",
+          "tooFar": "Вари-мю сложно на глубоком GR — ищите точку колена."
+        },
+        {
+          "name": "Ratio",
+          "plain": "Отношение (в духе вари-мю — плавное).",
+          "turn": "—",
+          "start": "Мягкое",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Шесть Time Constant — готовые комбинации атаки/релиза (наследие Fairchild).",
+          "turn": "Позиция 1 — быстрая атака ~0.2 ms + релиз ~300 ms (агрессивно); старшие — плавнее.",
+          "start": "Средний Time Constant",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Составляющая релиза выбранного Time Constant.",
+          "turn": "Есть авто-релиз.",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Характер излома (очень мягкий от природы вари-мю).",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "Фильтр детектора.",
+          "turn": "HP не даёт кике качать всю работу.",
+          "start": "60–80 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллельное сжатие + ручка Harmonics (уровень гармоник железа, отдельной логикой).",
+          "turn": "Harmonics к нулю — чистое поведение без окраски; реверс — максимум Fairchild-грязи. Также выбор из 3 моделей железа.",
+          "start": "Mix 100 %, Harmonics по вкусу",
+          "tooFar": "Полные гармоники на мастере — накопление окраски."
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По уровню bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Overloud Gem Comp 76": {
+      "what": "Модель 1176 в серии Gem: режимы трёх ревизий (A, D(LN), F), ручка гармоник, M/S, сайдчейн-фильтр, параллельный микс и мгновенная реакция VU. Внимание: нумерация атаки/релиза перевёрнута (1 — самая быстрая).",
+      "why": "Барабаны, вокал, бас — классический FET-панч с возможностью почистить окраску (Harmonics) и работать параллельно без роутинга.",
+      "hear": "Живой, быстрый, агрессивный при желании. Релиз меняет грув бита — классика 1176. CPU-нагрузка минимальна даже с оверсемплингом.",
+      "diff": "Waves CLA-76 Black / Blue и Lindell 7X-500 — прямые 1176-модели без ручки гармоник. Gem Comp 76 добавляет выбор ревизий и чистоту управления окраской.",
+      "sources": [
+        "https://gearspace.com/board/product-alerts-older-than-2-months/1134105-overloud-comp76.html",
+        "https://equipboard.com/items/overloud-comp76"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Входной уровень (порог фиксирован в духе 1176).",
+          "turn": "Больше — глубже. All-buttons-подобные режимы дают характерное разрастание.",
+          "start": "3–6 dB GR на барабанах",
+          "tooFar": "Очень глубокий GR — неестественное swelling на некоторых материалах."
+        },
+        {
+          "name": "Ratio",
+          "plain": "Классические ступени 4/8/12/20 и «все кнопки».",
+          "turn": "20:1 + быстрый релиз — знаменитый смэш.",
+          "start": "4:1–8:1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Скорость атаки. Нумерация инвертирована: 1 — быстрее.",
+          "turn": "Медленная атака пропускает удар, быстрая — давит.",
+          "start": "Средняя",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Восстановление (тоже инвертированная шкала).",
+          "turn": "Разные релизы меняют грув — главный творческий ресурс 1176.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Характер (жёсткий от природы FET).",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "Фильтр детектора (де-эссинг, бас-менеджмент).",
+          "turn": "—",
+          "start": "Выкл / 60 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллельное сжатие внутри плагина.",
+          "turn": "—",
+          "start": "100 % или 60–80 % для параллели",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выход + режимы A/D(LN)/F (разные ревизии) и Harmonics.",
+          "turn": "Режим F чище, A грязнее; Harmonics дозирует трансформаторную окраску.",
+          "start": "Режим D(LN), Harmonics по вкусу",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Overloud Gem Tapedesk": {
+      "what": "Лента плюс консоль в одном: три модели микшерных консолей, лентопротяжка с speeds 30/15/7.5 IPS, bias, wow&flutter, tolerances (разброс допусков железа) и опциональный Mic Pre на трансформаторах.",
+      "why": "«Старая школа в коробке»: клей и плотность консоли плюс ленточная сатурация на каждой дорожке — CPU-нагрузка крошечная.",
+      "hear": "Плотнее, толще, музыкальнее. 30 IPS — чище и собраннее низ, 15 IPS — больше гармоник, характерный ленточный верх мягче. Rec/Playback-уровни управляют сатурацией до и после ленточной головки.",
+      "diff": "Waves Kramer Master Tape — только лента (и конкретная машина), Waves J37 Tape — тоже лента. Tapedesk добавляет консоль и Mic Pre. Monarch Tape Machine (в каталоге) — минимализм одной ленты.",
+      "sources": [
+        "https://www.ilio.com/overloud-gem-tapedesk",
+        "https://www.ageofaudio.com/en/overloud-tapedesk-il-workflow-vecchia-scuola-in-the-box/",
+        "https://www.soundonsound.com/reviews/overloud-gem-studio"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Уровень входа в консоль и ленту (калибровка 0 VU = −14 dBFS).",
+          "turn": "Драйв входа + Rec-уровень = глубина сатурации; максимум даёт тёплую ленту с нечётными гармониками.",
+          "start": "Около 0 VU",
+          "tooFar": "Постоянный перегрев — «тёплая каша»."
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Выбор одной из трёх консолей + Mic Pre (трансформаторная окраска).",
+          "turn": "S4000 — референсная; Mic Pre добавляет характер предусилителя.",
+          "start": "S4000, Mic Pre по вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "Акценты тона ленты.",
+          "turn": "—",
+          "start": "Нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Скорость ленты 30/15/7.5 IPS, bias (normal/over-bias), wow&flutter.",
+          "turn": "30 IPS — чисто, 15 — характернее, 7.5 — винтажно. Over-bias — мягче и цветнее. Wow&flutter — дрейф и движение.",
+          "start": "30 IPS, bias normal, flutter минимум",
+          "tooFar": "Экстрим flutter — сознательный лоу-фай."
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки.",
+          "turn": "—",
+          "start": "100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "Tolerances — разброс допусков железа (живость каналов).",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход (VU/PPM-метры с калибровкой).",
+          "turn": "—",
+          "start": "По уровню bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Gem EQ550": {
+      "what": "Модель американского EQ с пропорциональным Q (API-семейство): 5 полос (2 полки/колокола, 2 колокола, bandpass), непрерывный выбор частот (в отличие от степов железа), симуляция трансформаторов.",
+      "why": "Атакующий, энергичный американский тон: барабаны, гитары, рок. Пропорциональный Q сам подстраивает ширину под глубину правки.",
+      "hear": "Малые усиления — гладко; чем больше гейн, тем уже полоса и злее характер — фирменное поведение. Верх спектра честен вплоть до Найквиста (без оверсемплинга и фазовых искажений).",
+      "diff": "Gem EQ84 — британская противоположность (Neve-стиль, шелковый верх). Waves Q10 / Q2 / Q1 — нейтральный цифровой EQ без пропорционального Q.",
+      "sources": [
+        "https://www.overloud.com/products/eq550",
+        "https://www.musicradar.com/news/overlouds-eq550-plugin-models-a-classic-hardware-eq-and-you-might-be-able-to-get-it-for-free"
+      ],
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Непрерывная настройка частоты полосы (заполняет пробелы между ступенями оригинала).",
+          "turn": "—",
+          "start": "Низ 50–100 Гц, верх 5–10 кГц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Усиление полосы.",
+          "turn": "Рост гейна сужает полосу автоматически (proportional Q).",
+          "start": "±2…4 dB",
+          "tooFar": "Максимум — агрессивные узкие кривые."
+        },
+        {
+          "name": "Q / Bandwidth",
+          "plain": "Ширина (взаимодействует с гейном).",
+          "turn": "—",
+          "start": "Авто-поведение",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Type / Slope",
+          "plain": "Полки, колокола, bandpass.",
+          "turn": "Cue-кнопка солирует полосу.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Dynamic Range / Threshold",
+          "plain": "—",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo",
+          "plain": "Режим обработки.",
+          "turn": "—",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Выход; трансформаторная окраска моделируется всегда.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Gem EQ84": {
+      "what": "«Усиленная» модель Neve 1084: добавлена лишняя средняя полоса (в железе её нет), частоты непрерывные, отдельно моделируется окраска mic- и line-входных трансформаторов — от тепла до песка.",
+      "why": "Британский тёплый EQ с предусилителем-драйвом: вокал, бас, барабаны. Качаешь вход — верх искрится с характерной жёсткой кромкой 1084.",
+      "hear": "Хай-энд sparkle, плотный низ; line/mic-сатурация от деликатной теплоты до заметного песка. По измерениям — близко к железу 1084 при оверсемплинге.",
+      "diff": "V-EQ3 / V-EQ4 — неев-модели Waves с фикс-частотами; EQ84 непрерывнее и с mic/line-драйвом. Scheps 73 — 1073-стиль с преампом, EQ84 — 1084 с расширенной серединой.",
+      "sources": [
+        "https://gearspace.com/board/product-alerts-older-than-2-months/1154866-overloud-eq84.html",
+        "https://www.soundonsound.com/reviews/overloud-gem-studio"
+      ],
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Частоты полос (непрерывные, включая добавленную вторую середину).",
+          "turn": "HP фильтр с классическими точками 45/70/160/360 Гц.",
+          "start": "Низ 80 Гц, верх 10–12 кГц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Усиление полос.",
+          "turn": "—",
+          "start": "±2…3 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Q / Bandwidth",
+          "plain": "Hi-Q переключатель середины — уже и точнее.",
+          "turn": "—",
+          "start": "Обычный Q",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Type / Slope",
+          "plain": "Полки, колокол, LP-фильтр (наследие 1084).",
+          "turn": "LP срезает «плевки» сверху, оставляя ясность.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Dynamic Range / Threshold",
+          "plain": "—",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo",
+          "plain": "Режим обработки.",
+          "turn": "—",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Mic/Line-переключатель входа и его драйв.",
+          "turn": "Line-вход чище, Mic — больше характера и гейна.",
+          "start": "Line, драйв умеренно",
+          "tooFar": "Максимальный mic-драйв — грубый песок."
+        }
+      ]
+    },
+    "Gem EQP-1A": {
+      "what": "Pultec-модель Overloud из серии Gem: пассивный программный EQ с раздельными boost/cut низа и верха, Bandwidth-контролем и непрерывными частотами вместо степов.",
+      "why": "Классические Pultec-приёмы (подъём + срез одной зоны) в деликатной упаковке с низким CPU. Бас, кика, мастеринг-штрихи.",
+      "hear": "Широкие музыкальные кривые: край спектра усиливается без замутнения середины. Приём «boost+cut» даёт плотный, собранный низ.",
+      "diff": "Waves PuigTec EQP-1A — винтажная верность с фикс-частотами; Gem EQP-1A непрерывнее. bx_pultec / bx_pultec Pro — другой Pultec-акцент. SPL Passeq — старший пассивный брат.",
+      "sources": [
+        "https://www.soundonsound.com/reviews/overloud-gem-studio",
+        "https://integraudio.com/10-best-pultec-plugins/"
+      ],
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Частоты низа (20–100 Гц) и верха (3–16 кГц) — непрерывные.",
+          "turn": "—",
+          "start": "Низ 60 Гц, верх 10 кГц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Low Boost / Low Atten раздельно; High Boost и High Atten.",
+          "turn": "Pultec-приём: boost 60 Гц + atten 2–3 деления — низ плотный, не гудящий. Для снейра: boost 100 Гц до ~3 + верх 5 кГц широкой полосой до 10.",
+          "start": "Boost +2, atten 1–2",
+          "tooFar": "Максимумы — кумулятивный перекос."
+        },
+        {
+          "name": "Q / Bandwidth",
+          "plain": "Bandwidth верхнего подъёма: от резкой до широкой.",
+          "turn": "Широкая — плавный шелк, узкая — акцент.",
+          "start": "Широкая",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Type / Slope",
+          "plain": "Формы (пассивные полки/колоколы).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Dynamic Range / Threshold",
+          "plain": "—",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo",
+          "plain": "Режим обработки.",
+          "turn": "—",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Компенсация потерь пассивной схемы.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "TH-U / TH-U Premium": {
+      "what": "Гигантская экосистема гитарного звука Overloud: 89 моделей усилителей, 52 кабинета, 77 эффектов (включая ревербераторы на движке Breverb 2), 18 микрофонов до 4 на кабинет с 3D-позицированием, Amp Tweaks (замена ламп, Variac, класс A/SS) и Rig Player (профили реальных сетапов).",
+      "why": "Практически любой гитарный тон в одном плагине: от классики до культовых редкостей, плюс возможность модифицировать усилители и загружать тысячи готовых ригов.",
+      "hear": "Динамика лампы моделируется убедительно; ReSPiRe-технология даёт ощущение стояния перед реальным кабинетом. Drag-and-drop цепочки, зум, лупер.",
+      "diff": "В отличие от одноусилительных suites (Archetype: Gojira и др. в каталоге — один персонаж на плагин), TH-U — всеядный комбайн с моддингом и профилированием.",
+      "sources": [
+        "https://www.guitarworld.com/reviews/overloud-th-u-review",
+        "https://www.musicradar.com/reviews/overloud-th-u",
+        "https://www.premierguitar.com/articles/28613-overloud-releases-th-u---the-new-frontier-of-guitar-fx-and-amp-modeling"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Входной уровень и гейт для шума датчиков.",
+          "turn": "Гейт закрывает тишину между фразами.",
+          "start": "Гейт минимально",
+          "tooFar": "Глубокий гейт — обрез атак."
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн-каскад выбранного усилителя.",
+          "turn": "Больше — от чистого кранча к хаю.",
+          "start": "По усилителю",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек усилителя.",
+          "turn": "Классическое взаимодействие: средняя позиция — ровно, экстрим — scoop/boost.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс (верхняя середина после мастера) и резонанс (низ).",
+          "turn": "Presence — читаемость, Resonance — плотность низа.",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость каскада (влияет на перегруз в ламповом смысле).",
+          "turn": "Меньше мастера при большом гейне — плотный хай.",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинет или импульс (IR) + Amp Tweaks: лампы, Variac, класс.",
+          "turn": "Замена преамп/пауэр-ламп меняет характер; загрузка своих IR поддерживается.",
+          "start": "Кабинет по усилителю",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "До 4 микрофонов на кабинет, 3D-позиционирование без щелей.",
+          "turn": "Смешение микрофонов = тонкий контроль тона.",
+          "start": "1 микрофон в центр",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Lindell 7X-500": {
+      "what": "500-серийный FET-компрессор в духе 1176: ступени 4:1 / 12:1 / 100:1 («все кнопки»), переключатели Slow/Med/Fast для атаки и релиза, мик параллельного сжатия и HPF в сайдчейне.",
+      "why": "Недорогой, агрессивный характер для барабанов, баса и гитар: от гладкого до рок-н-рольного монстра на 100:1.",
+      "hear": "Панчевый, энергичный. Ручки чувствительные: чуть повернул — звук уже другой. В сустейне вылезают тоны, которых вы не слышали в сухом сигнале.",
+      "diff": "Overloud Gem Comp 76 — 1176 с ручкой гармоник и ревизиями; 7X-500 — прямой характер железа Lindell. Пользователи отмечают: чуть шумнее и злее клона, зато с личностью.",
+      "sources": [
+        "https://gearspace.com/board/reviews/919796-lindell-audio-7x-500-a.html",
+        "https://musictech.com/reviews/lindell-audio-500-series-modules-review/"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Входной уровень (порог внутри схемы).",
+          "turn": "Деликатно! Ручки чувствительные. Проверенные: Input 3.2 / Output 6 / Attack FAST / Release FAST / Ratio 4:1 — барабаны.",
+          "start": "Input до 3–5 dB GR",
+          "tooFar": "Спешка на ручках — «вылетел» из настройки."
+        },
+        {
+          "name": "Ratio",
+          "plain": "4:1, 12:1, 100:1 (все-кнопки эффект).",
+          "turn": "100:1 — рок-монстр, лимитер-режим.",
+          "start": "4:1",
+          "tooFar": "100:1 + быстрая атака — молот."
+        },
+        {
+          "name": "Attack",
+          "plain": "Slow / Medium / Fast.",
+          "turn": "Fast — контроль пиков; Slow — панч.",
+          "start": "Fast для плотности",
+          "tooFar": "Fast + высокий ratio на вокале — душит."
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Slow / Medium / Fast.",
+          "turn": "Fast — качает в ритм; Slow — гладко.",
+          "start": "Fast",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Характер (жёсткий FET).",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "HP-фильтр детектора.",
+          "turn": "Вкл 100 Гц — кика не управляет сжатием (полезно на барабанном микасе).",
+          "start": "Off или 100 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллельное сжатие.",
+          "turn": "50/50 на агрессивных настройках сохраняет удар.",
+          "start": "100 % или 50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По уровню bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Lindell MU-66": {
+      "what": "Ламповый вари-мю на легендарной схеме: Time Constants, SMASH-режим, двухполосная работа с перестраиваемым кроссовером, NIVEAU-фильтр, THD-контроль и 16-кратный оверсемплинг.",
+      "why": "Тёплое, обволакивающее сжатие шин и мастеров с современными удобствами: ручка THD дозирует гармоники, M/S и сайдчейн-HPF встроены.",
+      "hear": "«Тёплый, сливочный, гладкий» (отзывы FOH-инженеров). SMASH + высокий вход — красивое ламповое разрастание; THD позволяет и чистый режим.",
+      "diff": "Overloud Gem Comp 670 — другой Fairchild-подход (3 модели железа); MU-66 двухполосный и с NIVEAU-фильтром. Waves PuigChild 660 — моно-классика без расширений.",
+      "sources": [
+        "https://www.plugin-alliance.com/en/industry-reviews/lindell_mu-66.html",
+        "https://blog.native-instruments.com/fairchild-compressor/",
+        "https://www.thomannmusic.com/plugin_alliance_lindell_mu_66.htm"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Входной уровень с ламповым насыщением.",
+          "turn": "Больше — глубже сжатие и грязнее гармоники.",
+          "start": "1–3 dB GR",
+          "tooFar": "—"
+        },
+        {
+          "name": "Ratio",
+          "plain": "Отношение (плавное, вари-мю).",
+          "turn": "—",
+          "start": "Мягкое",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Time Constant: готовые пары атака/релиз (TC1 ≈ 0.2 ms атака / 300 ms релиз — агрессивно).",
+          "turn": "Старшие TC — плавнее. Есть авто-релиз и DC Threshold (колено+порог одной ручкой).",
+          "start": "Средний TC",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Составляющая релиза TC + авто.",
+          "turn": "—",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "DC Threshold управляет коленом.",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "Перестраиваемый HP детектора.",
+          "turn": "Низ не качает сжатие.",
+          "start": "60–90 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллель + SMASH (экстрим-сжатие) и Level-режим (низ сжимается меньше верха — естественно).",
+          "turn": "Двухполосный режим с кроссовером — раздельное сжатие низа и верха.",
+          "start": "Mix 100 %, SMASH выкл",
+          "tooFar": "SMASH — спецэффект."
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выход + THD-ручка гармоник + оверсемплинг до 16x.",
+          "turn": "THD к нулю — чисто; NIVEAU-фильтр — тональный сдвиг до сжатия.",
+          "start": "THD умеренно, OS 4x",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Lindell SBC": {
+      "what": "Модель шинного компрессора API 2500: ступени ratio вплоть до NUKE (гипер-сжатие), выбор Feed Forward / Feed Back детекции, сайдчейн-фильтр, THD-контроль.",
+      "why": "Рок-н-ролльный клей барабанных шин и мастера: плотный, напористый характер API с современным управлением.",
+      "hear": "Уверенно копает глубоко без тонкого звука (пользователи: «beats the UAD 2500» на глубоком GR). Классические настройки Paul Wolff — хорошая стартовая точка.",
+      "diff": "Waves API 2500 — прямой конкурент с оригинальной логикой; SBC добавляет NUKE и THD. Waves SSL G-Master Buss Compressor — британская альтернатива шине.",
+      "sources": [
+        "https://manuals.plus/plugin-alliance-api-2500-lindell-sbc-stereo-buss-compressor-manual",
+        "https://integraudio.com/12-best-api-plugins/",
+        "https://gearspace.com/threads/plugin-alliance-announces-lindell-audio-mbc.1397294/page-2"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Порог (компрессия начинается при превышении RMS-уровня).",
+          "turn": "Ниже — глубже. Компрессию можно выключить, оставив сигнал через трансформаторы (окраска останется).",
+          "start": "2–4 dB GR на шине",
+          "tooFar": "NUKE — осознанная агрессия."
+        },
+        {
+          "name": "Ratio",
+          "plain": "1.5:1 … Infinity:1 + NUKE.",
+          "turn": "4:1 — рабочая шинная; NUKE — гипер-режим для слоёв и мощи.",
+          "start": "4:1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Время срабатывания.",
+          "turn": "30 ms — классика для панча.",
+          "start": "10–30 ms",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Восстановление.",
+          "turn": "0.1–0.3 с на шине.",
+          "start": "0.2 s",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Форма колена (Tone-переключатель в духе API).",
+          "turn": "—",
+          "start": "Мягкий",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "Фильтр детектора: низ сжимается меньше, верх больше.",
+          "turn": "Сохраняет естественную АЧХ после сжатия.",
+          "start": "60–100 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Стиль детекции: Feed Forward (по входу, современнее и резче) или Feed Back (по выходу, винтажнее и мягче).",
+          "turn": "—",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выход (Manual-режим отключает автокомпенсацию).",
+          "turn": "THD-ручка добавляет гармоник.",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "PuigTec EQP-1A": {
+      "what": "Waves-модель Pultec EQP-1A (коллекция Jack Joseph Puig): раздельные Low Boost / Low Attenuate, High Boost с Bandwidth, High Attenuation; тумблер Mains добавляет сетевой фон 50/60 Гц и лёгкий шум ламп.",
+      "why": "Винтажные широкие кривые и знаменитый Pultec-приём низа (boost + cut одновременно) для кики, баса, мастера.",
+      "hear": "Подъём и срез одной частоты не отменяются: получается резонансная полка — низ плотный и собранный, верх — шёлковый. Resonant-кривые звучат музыкально даже на экстримах.",
+      "diff": "Gem EQP-1A — та же идея с непрерывными частотами; PuigTec — фикс-ступени как в железе и Mains-шум для верности. bx_pultec / bx_pultec Pro — альтернативные Pultec-модели.",
+      "sources": [
+        "https://weraveyou.com/2024/07/eq-tips-tricks-with-waves-puigtec-eq/",
+        "https://audiospectra.net/pultec-eq/",
+        "https://penny.cool/go-ahead-boost-and-attenuate-the-pultec-eqp-1a/"
+      ],
+      "controls": [
+        {
+          "name": "Low Boost / Attenuate",
+          "plain": "Подъём низа (20/30/60/100 Гц) и срез низа — раздельные ручки.",
+          "turn": "Приём: частота 60 Гц, Boost по вкусу, Attenuate 2–3 — низ усиливается и подтягивается. Для 808: 30 Гц boost 3–4 + atten.",
+          "start": "Boost +2…4, atten 2–3",
+          "tooFar": "Перекос низа на мастере — кумулятивно."
+        },
+        {
+          "name": "High Boost / Attenuate / Bandwidth",
+          "plain": "Подъём верха (3–16 кГц) с шириной Bandwidth и отдельный срез верха.",
+          "turn": "Узкая полоса — акцент (5 кГц для снейра), широкая — воздух. 8 кГц — «сладкая» и вперёд, 16 — открыто.",
+          "start": "Boost +1…3, ширина широкая",
+          "tooFar": "—"
+        },
+        {
+          "name": "Frequency selectors",
+          "plain": "Ступенчатые селекторы частот низа/верха.",
+          "turn": "Смена частоты меняет характер даже при том же усилении.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "Выравнивайте уровень после правок.",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "PuigTec MEQ-5": {
+      "what": "Waves-модель Pultec MEQ-5 — среднечастотного спутника EQP-1A: два колокола подъёма (200 Гц–1 кГц и 1.5–5 кГц) и колокол среза между ними (200 Гц–7 кГц).",
+      "why": "Средина в стиле Pultec: убрать мутность, добавить рычание басу или вес гитарам; отличный вокальный EQ, когда нужна окраска, а не хирургия.",
+      "hear": "Peak и Dip на соседних частотах одновременно дают уникальную цветную резонансную кривую — фирменный трюк обоих PuigTec.",
+      "diff": "PuigTec EQP-1A — края спектра, MEQ-5 — середина; классически работают в паре. Gem EQ84 — нейв-подход к середине с драйвом. MEQ-5 фикс-частоты, ширина не регулируется.",
+      "sources": [
+        "https://www.wavespluginreviews.com/waves-eq-audio-plugins/waves-puigtec-eqp-1a-meq-5-analogue-modelled-eq-plugin-review/",
+        "https://www.mixonline.com/technology/review-jack-joseph-puig-collection-waves-370346"
+      ],
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Peak-частоты: 200/300/500/700/1000 Гц и 1.5/2/3/4/5 кГц; Dip: 200 Гц–7 кГц (11 точек).",
+          "turn": "—",
+          "start": "Dip по мутности",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Peak до +10 dB, Dip до −10 dB.",
+          "turn": "Классика: dip 7 кГц убирает fizz гитар + boost 200 Гц добавляет вес; вокал — boost 1.5–5 кГц с dip рядом.",
+          "start": "±2…4 dB",
+          "tooFar": "Максимумы — выраженная окраска."
+        },
+        {
+          "name": "Q / Bandwidth",
+          "plain": "Фиксированная ширина (как в железе, ~5).",
+          "turn": "—",
+          "start": "Фикс",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Type / Slope",
+          "plain": "Колокола по построению.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Dynamic Range / Threshold",
+          "plain": "—",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo",
+          "plain": "Режим обработки.",
+          "turn": "—",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Выход; Mains-тумблер добавляет фон железа.",
+          "turn": "Analog-шум обычно выключают.",
+          "start": "По bypass, Mains off",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Shadow Hills Dual Vandergraph": {
+      "what": "500-серийный компрессор Shadow Hills: рычаг ratio (Off/1.2:1/2.5:1/4:1/8:1), ручка Compression 1–24 (порог), фиксированные атака/релиз под каждый ratio и железные трансформаторы — окраска остаётся даже в Off.",
+      "why": "Клей и вес: микс-шина, барабанные группы, вокал, бас. Рок-материал — родная стихия (4:1, срезая максимум 3 dB).",
+      "hear": "«Крупнее жизни»: полнотелость и толщина от трансформаторов и класса A. Можно драйвить глубоко без истончения — редкость для VCA.",
+      "diff": "Shadow Hills Mastering Compressor — двухступенчатый старший брат (Optical + Discrete); Dual Vandergraph — одна ступень в 500-формате. Lindell SBC — API-стиль против Shadow Hills-характера.",
+      "sources": [
+        "https://www.soundonsound.com/reviews/shadow-hills-dual-vandergraph",
+        "https://gearspace.com/board/high-end/1425135-shadow-hills-dual-vandergraph-500-series-compressor.html"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Ручка Compression 1–24: по часовой порог ниже, сжатия больше.",
+          "turn": "Полностью против часовой — сжатие выключено, но сигнал идёт через трансформаторы (окраска остаётся).",
+          "start": "2–3 dB GR",
+          "tooFar": "8:1 + глубоко — быстро становится хватким."
+        },
+        {
+          "name": "Ratio",
+          "plain": "Off / 1.2 / 2.5 / 4 / 8:1.",
+          "turn": "1.2:1 — деликатное укрощение акустики; 2.5:1 — шина; 4:1 — рок-барабаны; 8:1 — псевдо-лимитер.",
+          "start": "2.5:1 или 4:1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Фиксированная под каждый ratio (без регулировки).",
+          "turn": "Заводские времена подобраны под типичное применение каждого ratio.",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Фиксированный под каждый ratio.",
+          "turn": "—",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Характер (жёстче при высоких ratio).",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "4 переключаемых фильтра детектора.",
+          "turn": "Не даёт кике доминировать в детекции.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "—",
+          "turn": "—",
+          "start": "100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Ручка Output.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Shadow Hills Mastering Compressor": {
+      "what": "Двухступенчатый мастеринг-компрессор: сначала Optical-секция (как LA-2A: порог + гейн, программозависимый двухфазный релиз), затем Discrete VCA (ratio, атака, релиз). На выходе — переключаемые трансформаторы Steel / Nickel / Iron.",
+      "why": "Флагманский клей мастера: тонкие значения обеих ступеней + выбор трансформатора как тональный финал. Можно вообще выключить обе ступени и использовать только трансформаторы.",
+      "hear": "Optical — мягкое обволакивание; Discrete — панч и контроль; трансформаторы: Nickel — полировка верха, Steel — характер и мощь, Iron — плотная середина.",
+      "diff": "Shadow Hills Dual Vandergraph — одноступенчатый 500-вариант. elysia mpressor / elysia alpha compressor — другие мастеринг-гиганты каталога: альфа — прозрачная surgical-мощь, Shadow Hills — винтажная двухступенчатость.",
+      "sources": [
+        "https://midi-audio-expert.com/shadow-hills-mastering-compressor-class-a-quick-start-presets-audio-demos/",
+        "https://bignoiseradio.com/shadow-hills-mastering-compressor-worlds-most-revered-audio-compressor-plug-in-by-uad/",
+        "https://equipboard.com/items/shadow-hills-mastering-compressor"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Headroom-настройка входа + пороги Optical и Discrete (раздельные).",
+          "turn": "Рецепт для рока: Optical ~1 dB GR + Discrete ~1–2 dB GR, SC-HPF ~120 Hz.",
+          "start": "Optical 0.5–1 dB GR",
+          "tooFar": "Суммарно глубоко — теряется воздух."
+        },
+        {
+          "name": "Ratio",
+          "plain": "Только в Discrete: 1.2–2:1 для мастера.",
+          "turn": "1.2:1 — невидимый клей.",
+          "start": "1.2–1.5:1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Discrete: 30 ms — классика для панча.",
+          "turn": "Быстрее — контроль, медленнее — удар.",
+          "start": "30 ms",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Discrete: 0.1–0.2 с для рока; Optical релизит сам (двухфазно).",
+          "turn": "—",
+          "start": "0.1–0.2 s",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Характер секций.",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "90–120 Hz — низ не качает детекцию.",
+          "turn": "—",
+          "start": "90 Hz",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Parallel Mix 80–100 % (почти всё wet) + выбор трансформатора Steel/Nickel/Iron.",
+          "turn": "Трансформаторы работают и при выключенных ступенях — режим «только цвет».",
+          "start": "Nickel, Mix 90–100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Гейны секций и выход; level-match обязателен.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Maserati HMX": {
+      "what": "Генератор гармоник/пространства Tony Maserati: два режима. Modal — ширина и лёгкий хорус для клавиш; Bounce — reverb + ping-pong delay для энергии и движения.",
+      "why": "Финишный штрих для клавишных, синтов и бэк-вокалов: стерео-расширение моно-сигналов без слышимой модуляции, «большая студия» в одном плагине.",
+      "hear": "Modal: пианино шире, Wurlitzer — присутствие и «эфирность». Bounce: ping-pong delay + немного реверба — движение в балладах и live-ощущение.",
+      "diff": "Waves Doubler — удвоение детюном (другой механизм ширины). Manny Marroquin Tone Shaper — полосное сжатие. HMX — именно пространственно-гармонический генератор для клавиш.",
+      "sources": [
+        "https://assets.wavescdn.com/pdf/plugins/maserati-hmx.pdf",
+        "https://www.sweetwater.com/store/detail/TMHarmGenNat--waves-maserati-hmx-harmonics-generator-plug-in-native/reviews"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Sensitivity: входной уровень (LED показывает правильный уровень).",
+          "turn": "Крутите до зелёного/жёлтого индикатора.",
+          "start": "По LED",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Modal (гармоники, ширина, хорус) или Bounce (reverb + delay).",
+          "turn": "Modal для клавиш, Bounce для пространства и движения.",
+          "start": "Modal",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "Presence — тон эффекта (не входа) в Bounce; в Modal — Amount (количество реверба) и Spread (стерео).",
+          "turn": "Spread раздвигает эффект по краям.",
+          "start": "Spread умеренно",
+          "tooFar": "Сильный Spread — уход от моно-совместимости."
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Внутренние тайминги delay/движения.",
+          "turn": "—",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс эффекта.",
+          "turn": "—",
+          "start": "50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "—",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Abbey Road Studio 3": {
+      "what": "Мониторинг студии Abbey Road Studio 3 в наушниках (технология Nx): три комплекта мониторов (near/mid/far + surround), моделирование головы и трекинг движений головы. Sweet spot снят импульсными характеристиками реальной комнаты.",
+      "why": "Сведение в наушниках с «выносом» звука из головы и перспективой комнаты; проверка микса на трёх комплектах мониторов без физической студии.",
+      "hear": "Звук вне головы, в стабильной комнате; near-fields с характерным средним подъёмом, mid-fields — ровные. Обязательно выключайте плагин при экспорте!",
+      "diff": "Waves NS1 — шумоподавитель (не мониторинг). Аналогов Nx-подходу в каталоге нет: это единственный «комната-в-наушниках» инструмент.",
+      "sources": [
+        "https://www.musicradar.com/reviews/waves-abbey-road-studio-3",
+        "https://assets.wavescdn.com/pdf/plugins/abbey-road-studio-3.pdf"
+      ],
+      "controls": [
+        {
+          "name": "Reference Level / Gain Match",
+          "plain": "Опорный уровень прослушивания.",
+          "turn": "Выравнивание громкости критично для суждений о балансе.",
+          "start": "Умеренная громкость",
+          "tooFar": "Громко — ложные решения по низу."
+        },
+        {
+          "name": "Mode / View",
+          "plain": "Выбор комплекта мониторов (near/mid/far) и surround-конфигурации.",
+          "turn": "Переключайтесь, чтобы выявить проблемы в разных зонах спектра.",
+          "start": "Mid-field",
+          "tooFar": "—"
+        },
+        {
+          "name": "Integration / Time",
+          "plain": "Head Tracking: webcam или Waves Head Tracker.",
+          "turn": "Трекинг делает сцену стабильной при поворотах головы.",
+          "start": "Трекинг вкл (или off для экономии CPU)",
+          "tooFar": "—"
+        },
+        {
+          "name": "Target / Range",
+          "plain": "Head Modelling: обхват головы и расстояние ухо-до-уха.",
+          "turn": "Введите свои измерения — сцена точнее. Sweet spot фиксирован (IR-подход), позиции мониторов не двигаются.",
+          "start": "Измерьте себя",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mono / Speaker / Codec",
+          "plain": "Моно-контроль и профили наушников (EQ-коррекция).",
+          "turn": "Кривая EQ под вашу модель наушников.",
+          "start": "Профиль ваших наушников",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bypass",
+          "plain": "Выключение — обязательно перед bounce.",
+          "turn": "Nx может клиппировать выход (особенно после лимитера) — держите output gain с запасом.",
+          "start": "Off при экспорте",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Phils Cascade": {
+      "what": "Сатуратор elysia по реальной схеме Фила (культовой каскадной ламповой машины): комбинации ламп ECC91/EF183/EF86 и трансформаторов, тональный tilt и фильтрация. Изначально спроектирован как плагин, а не перенос железа.",
+      "why": "Дать трекам настоящий лампово-трансформаторный цвет: от лёгкого органического песка до жёсткого характера. Отдельные дорожки — главная площадка (мастер-шина — не его дом).",
+      "hear": "Gritty, органичные, «возрастные» оттенки; при драйве входа мягко поджимает звук (компрессия от перегруза). Фильтры направляют окраску в нужную зону.",
+      "diff": "elysia karacter — краситель-перегруз того же дома, более осознанная злость; Phils Cascade — лампово-каскадная фактура. Vertigo VSM-3 — раздельные генераторы гармоник, Cascade — целостная лампа.",
+      "sources": [
+        "https://gearspace.com/threads/plugin-alliance-elysia-phils-cascade.1238868/",
+        "https://midi-audio-expert.com/2025/04/27/top-8-tube-emulation-plugins-for-warmth-in-digital-mixing/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Вход в ламповый каскад.",
+          "turn": "Больше — глубже насыщение и лёгкая компрессия от перегруза.",
+          "start": "Умеренно",
+          "tooFar": "Перегрев — грубая грязь."
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Комбинации ламп и трансформаторов каскада.",
+          "turn": "Разные пары — разные спектры гармоник.",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "Tilt-баланс и фильтры: зона окраски.",
+          "turn": "Направьте сатурацию в низ или верх.",
+          "start": "Нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Характер каскада.",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки.",
+          "turn": "—",
+          "start": "100 % или параллельно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "Без алиасинга по замерам.",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "После агрессивной середины не помешает лёгкая динамическая коррекция.",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Gyraf Gyratec X": {
+      "what": "Настоящий стерео вари-мю компрессор (Gyratec 10): ламповый тракт от входного трансформатора до выхода, плавные Threshold и Ratio (каждый можно полностью выключить), 7ES8 в вари-мю ступени и 6DJ8 на выходе.",
+      "why": "Ламповое mastering-сжатие и линия-усилитель в одном: при Ratio 1:1 и без порога — чистый ламповый буфер с характером.",
+      "hear": "Драйв входа выше единицы открывает верх и поднимает саб; драйв выхода — более зернистая сатурация середины. Вокруг единицы — гладко и чисто. Снейр всегда «представлен» красиво.",
+      "diff": "Lindell MU-66 и Overloud Gem Comp 670 — Fairchild-модели с расширениями; Gyratec X — собственная датская схема с раздельным характером входа и выхода. Номинал +4 dBu, запас ~10 dB до «усталости».",
+      "sources": [
+        "https://gearspace.com/board/high-end/32116-about-gyraf-x-stereo-vari-mu-compressor.html",
+        "https://www.proaudiola.com/Gyraf-Audio-Gyratec-X-p/gyraf-g10.htm"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Input — сразу после входного трансформатора (драйв); Threshold — порог сжатия.",
+          "turn": "Threshold полностью по часовой — компрессия выключена. Против часовой — ниже порог, больше сжатия.",
+          "start": "1–2 dB GR",
+          "tooFar": "—"
+        },
+        {
+          "name": "Ratio",
+          "plain": "Количество сжатия выше порога.",
+          "turn": "Полностью против часовой — выключено (чистый ламповый буфер).",
+          "start": "Мягкое",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Время реакции на растущий уровень.",
+          "turn": "Вари-мю быстрее оптики — ранние лимитеры строились на этом.",
+          "start": "Средняя",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Возврат усиления.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Плавное ламповое колено.",
+          "turn": "—",
+          "start": "Заводское",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "250 Hz опция детектора.",
+          "turn": "Активация — сжатие меньше слушает низ.",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "—",
+          "turn": "—",
+          "start": "100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выходной драйв-уровень.",
+          "turn": "Выше единицы — зернистая сатурация середины; держите запас до «усталости» (~10 dB над +4 dBu).",
+          "start": "Около единицы",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Monarch Tape Machine": {
+      "what": "Ленточная машина от Canvas Audio: акцент на тон, вес и глубину — без преувеличенного wow/flutter и шума. Две ленты: CA-99 1/2\" мастеринг и CA-56 2\" трековая. Задержка 0 сэмплов (12 с оверсемплингом).",
+      "why": "Финишный ленточный клей для дорожек и микса: деликатная сатурация, мягкое формирование транзиентов, музыкальные гармоники — без лоу-фай антуража.",
+      "hear": "Drive даёт от лёгкого клея до «цветущего» блум-искажения. LF/HF Bias отдельно формируют вес низа и характер сатурации верха.",
+      "diff": "Waves Kramer Master Tape и Waves J37 Tape — исторические машины с полным антуражем; Monarch — современный минимализм: три-четыре ручки, ноль возни. Overloud Gem Tapedesk добавляет консоль.",
+      "sources": [
+        "https://gearspace.com/threads/canvas-audio-releases-the-monarch-tape-machine.1464525/",
+        "https://www.reddit.com/r/mixingmastering/comments/1upx2li/which_tape_plugin_would_you_choose_and_why/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Главная ручка: глубина ленточной сатурации.",
+          "turn": "От немного клея до красивого bloomy-искажения; алгоритм включает сжатие и мягкое транзиент-шейпинг.",
+          "start": "20–30 %",
+          "tooFar": "Глубоко — очевидная ленточная компрессия."
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Tape Type: CA-99 (1/2\" мастер) или CA-56 (2\" трек).",
+          "turn": "CA-99 — чище мастеринг-характер; CA-56 — трековая плотность.",
+          "start": "CA-99 на мастере, CA-56 на дорожках",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "LF Bias и HF Bias: вес низа и сатурация верха.",
+          "turn": "LF Bias — головной бамп и вес; HF Bias — сколько верха сатурируется.",
+          "start": "Нейтрально",
+          "tooFar": "Экстрим LF — гул."
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Калибровка ленты.",
+          "turn": "—",
+          "start": "Заводская",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки.",
+          "turn": "—",
+          "start": "100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "+12 сэмплов задержки при включении.",
+          "turn": "—",
+          "start": "По необходимости",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
     }
   },
   "families": {}
