@@ -20031,6 +20031,1164 @@
           "tooFar": "—"
         }
       ]
+    },
+    "8K": {
+      "what": "Presence-инструмент Canvas Audio: фиксированная верхняя полка 8 кГц плюс консольная сатурация входного каскада (два варианта консоли V1/V2), 4x оверсемплинг.",
+      "why": "Быстро добавить презенс и воздух без возни с EQ: слегка притухшая дорожка, финальный штрих мастера. Одной ручкой, на слух.",
+      "hear": "Верх подаётся вперёд музыкально, без хрупкости; при драйве входа — плотность консоли. 8 кГц — диапазон, на котором построены десятилетия рок/поп-звуков.",
+      "diff": "Waves OneKnob Brighter — тоже «ярость одной ручкой», но без сатурации и вариантов консоли. SPL TwinTube — гармоники+сатурация, но не фиксированная полка.",
+      "sources": [
+        "https://www.audioloom.com/canvas-audio/eightk",
+        "https://bedroomproducersblog.com/2026/01/16/canvas-audio-8k/",
+        "https://audiolatry.com/canvas-audio-8k-free-presence-eq-saturation-plugin-limited-time/"
+      ],
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Фиксирована на 8 кГц (полка).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Центральная ручка: глубина подъёма полки.",
+          "turn": "Больше — презенс и «укус».",
+          "start": "1–3 dB",
+          "tooFar": "Много — хрупкость и сибилянты."
+        },
+        {
+          "name": "Q / Bandwidth",
+          "plain": "Ширина полки (в духе консольного voicing).",
+          "turn": "—",
+          "start": "Заводская",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Type / Slope",
+          "plain": "Полка; V1/V2 — характер консоли (разная сатурация и тон).",
+          "turn": "Сравните оба варианта на материале.",
+          "start": "V1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Dynamic Range / Threshold",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo",
+          "plain": "—",
+          "turn": "—",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Вход/выход (линк для постоянной громкости), Mix для параллельности.",
+          "turn": "Драйв входа — глубина сатурации.",
+          "start": "Input/Output linked, Mix 100 %",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "ADPTR Sculpt": {
+      "what": "Динамический процессор ADPTR: четыре параллельных модуля — Upward Compression (вверх), Downward Compression (вниз), Tone SCULPT (тональный) и Transient SCULPT (транзиентный), каждый с mute/solo/метром.",
+      "why": "Пере-оформление звука там, где многополосник и EQ не справляются: плоский микс оживляет, резкие снейры/клэпы VST лечит, шины и мастера полирует. Любимый модуль инженеров — транзиентный.",
+      "hear": "Прозрачная работа: вверх-компрессия поднимает тихое, вниз прижимает громкое, тон наклоняет, транзиент управляет атакой. 5–10 % микса на барабанной шине — уже заметно.",
+      "diff": "Ozone Stabilizer адаптивно правит баланс; Sculpt — ручной контроль четырёх механизмов. Waves C4 / Waves C6 — классический многополосник без upward и тонального модуля.",
+      "sources": [
+        "https://www.plugin-alliance.com/en/industry-reviews/adptr_sculpt.html",
+        "https://gearspace.com/threads/adptr-audio-sculpt.1374209/"
+      ],
+      "controls": [
+        {
+          "name": "Bands / Crossovers",
+          "plain": "Полосы и частоты раздела многополосных модулей.",
+          "turn": "—",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Threshold / Ratio",
+          "plain": "Пороги и отношения каждого модуля (у вверх-компрессии своя логика).",
+          "turn": "—",
+          "start": "Малые значения",
+          "tooFar": "Глубоко — слышимая накачка."
+        },
+        {
+          "name": "Attack / Release",
+          "plain": "Времена модулей.",
+          "turn": "—",
+          "start": "Авто/средние",
+          "tooFar": "—"
+        },
+        {
+          "name": "Range",
+          "plain": "Предел изменения усиления.",
+          "turn": "Ограничивает глубину вмешательства.",
+          "start": "3–6 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo Link",
+          "plain": "Связка каналов, M/S.",
+          "turn": "—",
+          "start": "Link",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Параллельный микс + Auto-Gain.",
+          "turn": "Auto-Gain держит честное сравнение — главная фишка рабочего процесса.",
+          "start": "Mix 5–30 % на шинах",
+          "tooFar": "100 % с глубокими настройками — жёстко."
+        }
+      ]
+    },
+    "BodyLift": {
+      "what": "Усилитель низа от Styx Audio: широкая нижняя полка + тёплая ленточная сатурация + встроенный мягкий лимитер для удержания пиков.",
+      "why": "Тонким дорожкам — тело и фундамент: инструменты, оторванные от низа микса, снова обретают вес и плотность.",
+      "hear": "Гармонически обогащённый низ и нижняя середина; при умеренной работе лимитер добавляет «склеенности». Индикатор LIM красный постоянно — вход перегружен.",
+      "diff": "Waves MaxxBass / Waves LoAir синтезируют суб; BodyLift поднимает и греет то, что есть. DSPTone SubMass — резонансный фокус; BodyLift — широкая полка с лентой.",
+      "sources": [
+        "https://audioz.download/software/win/297367-download_audioloom-styx-audio-bodylift-v108-incl-patched-and-keygen-r2r.html",
+        "https://www.gfxtra31.com/software/soft-win/2490857-audioloom-styx-audio-bodylift-v108.html"
+      ],
+      "controls": [
+        {
+          "name": "Frequency / Tune",
+          "plain": "Граница подъёма низа.",
+          "turn": "Ниже — вес, выше — тело нижней середины.",
+          "start": "80–120 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Amount / Drive",
+          "plain": "Глубина подъёма и сатурации.",
+          "turn": "Больше — плотнее и жирнее.",
+          "start": "20–40 %",
+          "tooFar": "Красный LIM постоянно — съеден headroom."
+        },
+        {
+          "name": "Sub / Harmonics",
+          "plain": "Гармоническая составляющая подъёма.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Decay / Sustain",
+          "plain": "Характер затухания низа.",
+          "turn": "—",
+          "start": "Нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "Phase / Polarity",
+          "plain": "Фазировка.",
+          "turn": "—",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Баланс и громкость; Input управляет и срабатыванием лимитера.",
+          "turn": "Меньше Input — лимитер тише; больше — сильнее контроль пиков.",
+          "start": "Input умеренно, Output по bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Box Of Color 1": {
+      "what": "Платформа цвета Smart Audio Solution: девять последовательных модулей (вход, цвет, сатурация, EQ, дилэй и др.) без единой цифры на интерфейсе — поиск звука на слух. Два голоса: Boomer (старые записи) и Producer (чище/современнее).",
+      "why": "Когда застрял на дорожке: «начинаешь возиться — и появляется вдохновение». От тонкой аналоговой компрессии до педальной грязи.",
+      "hear": "Взаимодействие модулей музыкально; осознанное отсутствие цифр заставляет слушать. Рабочая зона входа: −18…−12 dB по VU.",
+      "diff": "RoundTrip — тоже «вся цепочка в одном», но с фокусом на commit перед миксом; Box Of Color — исследовательская площадка цвета. Chakra — одна ручка тона; BoC — конструктор.",
+      "sources": [
+        "https://www.goaudio.net/audioloom-smart-audio-solution-box-of-color-1-v1-2-0-incl-patched-and-keygen-r2r/",
+        "https://smartaudioplugins.com/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Входной уровень: держите VU в верхней зелёной зоне (−18…−12 dB; стрелка Stay Here на −16 dB).",
+          "turn": "Драйв входа — глубина цвета цепочки.",
+          "start": "VU верх зелёной зоны",
+          "tooFar": "За жёлтой зоной — цепочка перегружена."
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "5 моделей входа + голоса Boomer/Producer.",
+          "turn": "Boomer — под старые записи, Producer — чище.",
+          "start": "Producer",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "Цветовые акценты модулей (DLY Color и др.) — без цифр, на слух.",
+          "turn": "—",
+          "start": "Нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Внутренние характеры (дилэй-секция и др.).",
+          "turn": "DLY Time при выключенном синке — свободные слэпбэки.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки; Gain Match — автокомпенсация уровня (среднее peak/RMS).",
+          "turn": "Включайте при сомнениях в громкости.",
+          "start": "Gain Match вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "—",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Chakra": {
+      "what": "Аналоговый тон-шейпер Styx Audio: три настроенных гармонических цвета (лампа, консоль, германий) в одном workflow, с внутренним M/S-многополосным распределением гармоник и Pro Tone EQ (наклонный EQ).",
+      "why": "«Дорогой» тон быстро: треки и мастер-шины получают плотность, ширину и поддержку низа без возни. Mike Senior: «делает звук subtly более „вперёд“».",
+      "hear": "Германий — открытый сладкий верх; лампа — тепло; консоль — solidity. При Chakra = 0 работает как тонкий аналоговый EQ; THD вверх — полноценный сатуратор.",
+      "diff": "Greg Wells ToneCentric — один общий характер; Chakra — три двигателя + M/S-логика распределения. Phils Cascade — каскадная лампа; Chakra — многослойный микс цветов.",
+      "sources": [
+        "https://styxaudio.com/chakra/",
+        "https://www.kvraudio.com/product/chakra-by-styx-audio",
+        "https://styxaudio.com/"
+      ],
+      "controls": [
+        {
+          "name": "Chakra",
+          "plain": "Главная ручка: гармоническая насыщенность, плотность и широкий аналоговый тон.",
+          "turn": "Больше — богаче и плотнее. Гармоники распределяются по спектру и M/S по-разному.",
+          "start": "25–40 %",
+          "tooFar": "Экстрим на мастере — накопление грязи."
+        },
+        {
+          "name": "Tone EQ",
+          "plain": "Наклонный аналоговый EQ; при нуле Chakra — самостоятельный тон-инструмент.",
+          "turn": "Наклон влево-вправо меняет баланс низ/верх.",
+          "start": "Нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "THD",
+          "plain": "Отдельная глубина гармоник: от тонкого цвета до сатуратора.",
+          "turn": "—",
+          "start": "Мало",
+          "tooFar": "Много — паразитная грязь."
+        },
+        {
+          "name": "Input",
+          "plain": "Входной уровень.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки.",
+          "turn": "—",
+          "start": "100 % или параллельно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output Link",
+          "plain": "Связка выхода с входом (постоянная громкость).",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Delta",
+          "plain": "Прослушивание только разницы.",
+          "turn": "Слышите, что именно добавляется.",
+          "start": "Проверять периодически",
+          "tooFar": "—"
+        },
+        {
+          "name": "ECO / Bass-Width logic",
+          "plain": "Эко-режим CPU и логика низа/ширины.",
+          "turn": "—",
+          "start": "ECO по необходимости",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Honeycomb Bass OD": {
+      "what": "Басовый овердрайв Canvas Audio по мотивам легендарной педали: Drive + Blend (чистый низ под грязью), 4-полосная EQ (полки + колокола середины/презенса), кабинет-сим, однокнопочный компрессор.",
+      "why": "Быстро оживить DI-бас или скучный синт: от тонкого тепла до агрессивного рыка — с сохранением фундамента низа через Blend.",
+      "hear": "Музыкальный, динамичный овердрайв (реагирует на силу игры); кабинет-сим придаёт реалистичность; компрессор — быстрый фикс торчащих частот.",
+      "diff": "Darkglass Ultra — метал-школа с Grunt/Attack; Honeycomb — педальная простота и тепло. Manny Marroquin Distortion — универсальный параллельный дисторшн без бас-специфики.",
+      "sources": [
+        "https://bedroomproducersblog.com/2025/07/17/honeycom-bass-od/",
+        "https://pluginerds.com/9-best-overdrive-plugins/",
+        "https://www.audioloom.com/canvas-audio/honeycomb-bass-od"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Вход и глубина овердрайва (вместе — гейн-стейджинг).",
+          "turn": "Слишком жёстко? Уберите Input, верните уровень Output-ом.",
+          "start": "Drive 30–50 %",
+          "tooFar": "Глубокий драйв без Blend — рваный низ."
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Cab Sim-тумблер: EQ-кривая кабинетной симуляции.",
+          "turn": "Вкл — «педаль в кабинете», выкл — прямой сигнал.",
+          "start": "Cab Sim вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "4-полосная EQ: Low/High полки (жирность/блеск), Mid/Presence колокола (панч/ясность).",
+          "turn": "Полками — форма, колоколами — точечные панч и чистка грязи.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Однокнопочный компрессор.",
+          "turn": "Быстрый контроль торчащих басовых частот.",
+          "start": "Мало",
+          "tooFar": "Сильно — накачка."
+        },
+        {
+          "name": "Mix",
+          "plain": "Blend: чистый низ под грязью.",
+          "turn": "Главный хранитель фундамента.",
+          "start": "Blend 50 %",
+          "tooFar": "0 % чистого — низ рвётся."
+        },
+        {
+          "name": "Oversampling",
+          "plain": "4x — против алиасинга на высоком драйве.",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Mixing Cheat Sheet": {
+      "what": "Бесплатный обучающий плагин Carve Audio: интерактивная карта частот с солированием диапазонов и страницами инструментов — учит слышать mud, body, bite, fizz, presence, air.",
+      "why": "Тренировка ушей и ориентир прямо в DAW: что слышится в каждом диапазоне, где проблема, что попробовать. Не правило, а понимание.",
+      "hear": "Солируете диапазон «мутность» — слышите её в чистом виде; возвращаетесь в микс с фокусом. Страницы инструментов дают идеи EQ и компрессии.",
+      "diff": "Внешние курсы и PDF-шпаргалки живут вне DAW; Mixing Cheat Sheet встроен в цепь и работает с вашим материалом. Аналогов в каталоге нет — это ear-training, не процессор.",
+      "sources": [
+        "https://www.audioloom.com/carve-audio/mixing-cheat-sheet",
+        "https://bedroomproducersblog.com/2026/08/10/carve-audio-mixing-cheat-sheet/",
+        "https://soundshockaudio.com/mixing-cheat-sheet/"
+      ],
+      "controls": [
+        {
+          "name": "Frequency Map",
+          "plain": "Карта ключевых диапазонов полного микса и инструментов.",
+          "turn": "Клик по диапазону — соло этой зоны.",
+          "start": "Обзор карты",
+          "tooFar": "—"
+        },
+        {
+          "name": "Frequency Solo",
+          "plain": "Солирование выбранного диапазона.",
+          "turn": "Слушайте проблему отдельно, возвращайтесь с фокусом.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Instrument Pages",
+          "plain": "Страницы инструментов с детальным разбором.",
+          "turn": "—",
+          "start": "По инструменту",
+          "tooFar": "—"
+        },
+        {
+          "name": "EQ Guidance",
+          "plain": "Подсказки EQ-решений (не жёсткие правила).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Compression Ideas / Mix Tips",
+          "plain": "Идеи компрессии и приёмы микса под источник.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Oak Dynamic Tone Shaper": {
+      "what": "Тон-шейпер Canvas Audio: компрессия + сатурация + транзиент-шейпинг + воздух в одном музыкальном процессоре. Режимы компрессора от винтажа до Modern (почти цифровой чистоты).",
+      "why": "Быстрый «вайб» на вокале, барабанах и шинах: форма транзиентов, вес, воздух — минимальной вознёй. Пользователи: лучший FET/vintage/XFMR-режим для гроулинг-вокала.",
+      "hear": "Тёплая аналоговая сатурация: низ жирнеет, верх смягчается; Vintage VU показывает динамику. Air + откат LP фильтра на 10.5–11 кГц — фирменный приём.",
+      "diff": "Chakra — гармонический тон; Oak добавляет компрессию и транзиенты. ADPTR Sculpt — четыре раздельных модуля; Oak — единый музыкальный характер.",
+      "sources": [
+        "https://gearspace.com/gear/canvas-audio/oak-dynamic-tone-shaper",
+        "https://audioz.download/software/289910-download_canvas-audio-oak-dynamic-tone-shaper-v1011-senki.html"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Входной уровень в компрессор.",
+          "turn": "—",
+          "start": "По VU",
+          "tooFar": "—"
+        },
+        {
+          "name": "Ratio",
+          "plain": "Отношение; стиль компрессора отдельным выбором (Vintage→Modern).",
+          "turn": "Modern — почти цифровая чистота с лёгким ноком; винтаж — характер.",
+          "start": "Стиль по материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Атака (Punch-ручка — производная релиза по сути).",
+          "turn": "—",
+          "start": "Средняя",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Восстановление (Punch).",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Характер излома.",
+          "turn": "—",
+          "start": "Мягкий",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "Фильтр детектора; Air-ручка добавляет верх, LP-фильтр его ограничивает.",
+          "turn": "Air вверх + LP на 10.5–11 кГц — сладкая зона.",
+          "start": "Air умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллель (для вокала 65–70 % — проверенная зона).",
+          "turn": "Выжмите плагин и откатите микс.",
+          "start": "70–100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "POLYRESONATOR": {
+      "what": "Формантный резонатор DSPTone: три перекрывающихся резонансных полосы создают «гласные» пики и органичные гармонические структуры — между EQ, банком фильтров и энхансером. Три двигателя сатурации (Diode/Tube/Valve).",
+      "why": "Оживить стерильный звук: лиды вперёд без жёсткого EQ, псевдо-вокальность, размерность без очевидных эффектов.",
+      "hear": "Звук «начинает говорить»: Emphasis полосы + медленный свип CF — слышна форманта. Diode — чётные/нечётные с жёстким клипом (артикуляция); Tube — мягко и дорого; Valve — вес и кино.",
+      "diff": "По философии — эволюция винтажных резонаторов. Waves MetaFlanger/модуляция — другое; POLYRESONATOR уникален в каталоге: резонанс как тональный скульптор.",
+      "sources": [
+        "https://gearspace.com/board/new-product-alert/1461336-polyresonator-formant-sculpting-resonator-plug-released-dsptone.html",
+        "https://www.kvraudio.com/forum/viewtopic.php?t=628072"
+      ],
+      "controls": [
+        {
+          "name": "Cutoff / Frequency",
+          "plain": "CF — центральная частота полосы; свипом находите «гласную».",
+          "turn": "Медленный свип — слышно, как звук «заговаривает».",
+          "start": "Средняя область",
+          "tooFar": "—"
+        },
+        {
+          "name": "Resonance / Q",
+          "plain": "Emphasis — острота резонанса полосы.",
+          "turn": "Выше — выраженнее форманта.",
+          "start": "Умеренно",
+          "tooFar": "Экстрим — звоны."
+        },
+        {
+          "name": "Mode / Slope",
+          "plain": "Двигатель: Diode / Tube / Valve.",
+          "turn": "Tube — самый музыкальный (пэды, струнные, EP, вокал); Valve — басы и лиды.",
+          "start": "Tube",
+          "tooFar": "—"
+        },
+        {
+          "name": "Drive",
+          "plain": "Сатурация резонатора.",
+          "turn": "—",
+          "start": "Мало",
+          "tooFar": "—"
+        },
+        {
+          "name": "LFO / Envelope",
+          "plain": "Модуляция параметров.",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Portable Mono Speaker Check": {
+      "what": "Проверка перевода микса от Styx Audio: виртуальный Bluetooth-динамик (характерная АЧХ + встроенная компрессия/лимитинг малых систем) плюс тест розовым шумом. Без моделирования комнаты.",
+      "why": "«Reality check» за секунды: выживают ли вокал, кика, снейр, бас и хук на маленьком моно-динамике. Проблемы баланса видны до того, как вы потратите час на детали.",
+      "hear": "Микс через маленький динамик: главное — слышно, лишнее — исчезает. Розовый шум выявляет баланс и маскировку.",
+      "diff": "Waves Abbey Road Studio 3 — моделирование комнаты мониторинга; Portable Mono Speaker Check — противоположная задача: худший случай воспроизведения. WAVES Abbey Road Vinyl — носитель, не динамик.",
+      "sources": [
+        "https://www.audioloom.com/styx-audio/portable-mono-speaker-check",
+        "https://www.audioloom.com/",
+        "https://www.gfxtra31.com/software/sof-mac/2483525-styx-audio-portable-mono-speaker-check-v114.html"
+      ],
+      "controls": [
+        {
+          "name": "Bluetooth Speaker Mode",
+          "plain": "Виртуальный Bluetooth-динамик: АЧХ + лимитер/компрессия малых систем.",
+          "turn": "Вкл — проверка перевода; выкл — просто маскирующий моно-контроль.",
+          "start": "Вкл на финальной проверке",
+          "tooFar": "—"
+        },
+        {
+          "name": "Pink Noise",
+          "plain": "Тест розовым шумом.",
+          "turn": "Сравнивайте микс с референсом через шум — баланс виден сразу.",
+          "start": "По workflow",
+          "tooFar": "—"
+        },
+        {
+          "name": "Reference Workflow",
+          "plain": "Сверка с референс-треками через ту же цепочку.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bypass / Monitoring Only",
+          "plain": "Плагин только мониторинговый — выключайте при экспорте.",
+          "turn": "—",
+          "start": "Off при bounce",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "RIR": {
+      "what": "IR-плеер/микшер кабинетов Overloud: загрузка и смешение импульсных откликов кабинетов, до 4 микрофонов на кабинет с 3D-позиционированием, ReSPiRe-технология (реальный отклик vs оптимизированный под микс) и Fluid IR (динамика и гармоники динамика, а не только АЧХ).",
+      "why": "Тонкая настройка кабинетного звука: смешивать IR, двигать микрофоны, комбинировать с залом — без ампсима, только кабинетная секция.",
+      "hear": "Смешение IR даёт плотный кастомный кабинет; ReSPiRe 2 переключает между «как в комнате» и «как в миксе»; Fluid IR оживляет статику обычных импульсов.",
+      "diff": "В TH-U / TH-U Premium всё это внутри полного ампсима; RIR — кабинетная часть отдельно. Amp Tweaks не касается (это не усилитель) — только кабинет/микрофоны.",
+      "sources": [
+        "https://www.overloud.com/products/th-u-essentials",
+        "https://www.overloud.com/products/th-u-v1"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Входной уровень IR-цепочки.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Уровень/драйв до свёртки.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тональная коррекция после кабинета.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс кабинетного тона.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Общий уровень смешения IR.",
+          "turn": "Autogain выравнивает громкость при смешении нескольких IR.",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Загрузка IR (двойной лоадер: два IR + микрофоны), ReSPiRe-режимы, Fluid IR.",
+          "turn": "Fluid IR превращает стандартный IR в «живой» (динамика+гармоники).",
+          "start": "Один IR, ReSPiRe по вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "До 4 микрофонов, 3D-позиционирование (включая тыл), 18 моделей.",
+          "turn": "Двигайте в 3D — зазоров в позиции нет.",
+          "start": "1–2 микрофона",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "RoundTrip": {
+      "what": "Полный аналоговый маршрут Tokyo Speirs в одном плагине: преамп → канал → тон-бокс → лента → сумминг, с Drift (медленный дрейф характеристик во времени, как у греющегося железа) и «climiter» (лимитер/клиппер) на выходе.",
+      "why": "Commit перед миксом: единый связанный след на всех долях и софтовых инструментах вместо «цифрового накопления» одинаковых кривых на каждом инсерте.",
+      "hear": "Сквозной аналоговый тон; Drift меняет гармонический баланс со временем — каждый дубль чуть живее. Autogain преампа ставит вход на −20 LUFS.",
+      "diff": "Overloud Gem Tapedesk — лента+консоль; RoundTrip — весь путь до ленточного принта плюс дрейф. Box Of Color 1 — исследовательский цвет; RoundTrip — дисциплина commit.",
+      "sources": [
+        "https://www.audioloom.com/tokyo-speirs/roundtrip",
+        "https://tokyospeirs.com/",
+        "https://audioz.download/software/win/295312-download_audioloom-tokyo-speirs-roundtrip-v0046-incl-patched-and-keygen-r2r.html"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Вход; autogain ставит −20 LUFS — каждый модуль в sweet spot.",
+          "turn": "—",
+          "start": "Autogain вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Выбор моделей модулей маршрута (преамп/канал/тон/лента/сумминг).",
+          "turn": "—",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "Тональные акценты цепочки.",
+          "turn": "—",
+          "start": "Нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "Ленточные параметры + Drift (дрейф допусков во времени).",
+          "turn": "Drift устраняет «одинаковость» инстансов.",
+          "start": "Drift умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки.",
+          "turn": "—",
+          "start": "100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "Панель также содержит компонентную рандомизацию.",
+          "turn": "CPU-тяжёлый даже без оверсемплинга — по отзывам.",
+          "start": "По необходимости",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + climiter (лимитер/клиппер) перед финальным гейном.",
+          "turn": "Играйте Input + climiter — «потусторонние» результаты по словам автора.",
+          "start": "Climiter деликатно",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "SA1057": {
+      "what": "Sage Audio SA1057: NAM-захват винтажного Neve-преампа (нейронная модель каждого положения гейна) + DSP-EQ по кривым оригинала. Тональный характер — кремовый, с мягкими транзиентами.",
+      "why": "Вокал и треки, где нужен винтаж-Neve: преамп даёт мягкость и свечение, EQ — прозрачный инструмент без агрессии.",
+      "hear": "Гармоники богатые, но тонкие: нельзя загнать в жёсткий брейкап — это про мягкость транзиентов и лёгкий glow. EQ очень чистый, сигнал не искажает.",
+      "diff": "Gem EQ84 — модель 1084 с mic/line-драйвом; SA1057 — нейронный захват реального преампа (каждый гейн — отдельная модель). По отзывам характернее между 1057 (вокал) и 1064 (транзиенты).",
+      "sources": [
+        "https://gearspace.com/board/new-product-alert-2-older-threads/1461939-sage-audio-sa1064-amp-sa1057.html",
+        "https://gearspace.com/board/new-product-alert-2-older-threads/1461939-sage-audio-sa1064-amp-sa1057-2.html"
+      ],
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Частоты EQ-секции (по кривым оригинала).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain",
+          "plain": "Усиление полос.",
+          "turn": "—",
+          "start": "±2…3 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Q / Bandwidth",
+          "plain": "Ширина полос.",
+          "turn": "—",
+          "start": "Широко",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Type / Slope",
+          "plain": "Формы полок/колоколов.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Dynamic Range / Threshold",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "M/S / Stereo",
+          "plain": "—",
+          "turn": "—",
+          "start": "Stereo",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output / Auto Gain",
+          "plain": "Выход; drive-функция с гейн-компенсацией.",
+          "turn": "Drive открывает диапазон характера; 2x оверсемплинг держит верх.",
+          "start": "Drive умеренно",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "SA1064": {
+      "what": "Sage Audio SA1064: NAM-рекреация преампа/EQ 1970-х (предшественник 1073, класс-A, трансформаторы) — «Golden Era» с чуть иным EQ. Плотный, слегка тёмный характер.",
+      "why": "Барабаны, бас, гитары и вокал, которым нужны гладкие транзиенты и слегка тёмный звук: знакомый винтаж-тембр с уникальной деталью.",
+      "hear": "Rich, плотные гармоники; та же класс-A схемотехника и трансформаторы, что у 1073, но EQ другой — «familiar but distinct». Mono-режим режет CPU вдвое.",
+      "diff": "SA1057 — светлее и «вокальнее» по отзывам; SA1064 — плотнее и темнее. V-EQ3 / V-EQ4 — алгоритмические неев-модели; SA-серия — нейронный захват реальных преампов.",
+      "sources": [
+        "https://gearspace.com/threads/sage-audio-sa1064-sa1057.1461939/",
+        "https://dl4all.org/software/macosx-apps/983028-sage-audio-sa1064-v102-macos.html"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Line gain — каждое положение отдельной нейронной моделью.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Mono-режим: одна нейромодель вместо двух (−50 % CPU).",
+          "turn": "—",
+          "start": "Stereo / Mono по каналу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "Тон-секция EQ.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "2x — честный верх на агрессивных настройках.",
+          "turn": "—",
+          "start": "Вкл при драйве",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + gain-compensated drive.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Session Inspector": {
+      "what": "Бесплатный Session Reader от Smart Audio Solution: HTML-страница в Safari (macOS), показывающая содержимое сессии без открытия DAW — sample rate, BPM, треки, плагины, аудиопревью. Читает Logic, Pro Tools, Cubase, Ableton.",
+      "why": "Быстрый взгляд в проект перед запуском DAW: что за сессия, какие плагины, что в аудиопуле. Экономит время и ресурсы при работе с десятками проектов.",
+      "hear": "Не звуковой процессор: анализатор. Превью дорожек с волной, воспроизведение/скраб; Ableton-сессии проверяются на рассинхрон sample rate.",
+      "diff": "Единственный в каталоге не-аудио инструмент. Дополняет Mixing Cheat Sheet (обучение) как workflow-утилита: один учит слух, другой экономит время.",
+      "sources": [
+        "https://www.audiopluginguy.com/news-smart-audio-solution-releases-session-inspector-a-free-browser-based-daw-session-inspection-tool-for-mac/",
+        "https://gearspace.com/threads/session-inspector-see-inside-the-session-without-opening-it.1465855/"
+      ],
+      "controls": [
+        {
+          "name": "Open / Drop Session",
+          "plain": "Открытие файла сессии (Logic/Pro Tools/Cubase/Ableton) в Safari.",
+          "turn": "Только чтение; данные не покидают машину.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Session Metadata",
+          "plain": "Sample rate, BPM, число треков.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Track List",
+          "plain": "Имена треков.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Plugin List / Links",
+          "plain": "Список плагинов со ссылками на производителей.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Audio Pool / Preview",
+          "plain": "Аудиопул: каналы, битность, длина; волна с воспроизведением и скрабом.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Stereoize": {
+      "what": "JVAL Audio: моно→стерео на классическом дилэй-приёме — широкая, текстурная стереокартина из одного источника с сохранением моно-совместимости и характера.",
+      "why": "Моно-синт, гитара, перкуссия, Rhodes: быстро дать место и воздух, освободив центр для вокала.",
+      "hear": "Ширина без исчезновений в балансе (по отзывам), стабильная картина; три степени расширения — от мягкой до смелой.",
+      "diff": "Waves Doubler — удвоение детюном (другой характер ширины). Waves S1 Stereo Imager — M/S-ширина существующего стерео; Stereoize создаёт стерео из моно. JVAL дешевле и проще.",
+      "sources": [
+        "https://www.audioloom.com/jvalaudio/stereoize",
+        "https://allpcworld.co/jval-audio-stereoize-for-mac-download/"
+      ],
+      "controls": [
+        {
+          "name": "Rate",
+          "plain": "Скорость модуляции (в зависимости от стиля расширения).",
+          "turn": "—",
+          "start": "Минимально",
+          "tooFar": "Быстро — слышимое качание."
+        },
+        {
+          "name": "Depth",
+          "plain": "Глубина модуляции.",
+          "turn": "—",
+          "start": "Мало",
+          "tooFar": "—"
+        },
+        {
+          "name": "Delay / Detune",
+          "plain": "Дилэй-приём: короткие задержки каналов создают ширины.",
+          "turn": "—",
+          "start": "Небольшие значения",
+          "tooFar": "Большие — эхо вместо ширины."
+        },
+        {
+          "name": "Feedback",
+          "plain": "Обратная связь.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Stereo / Phase",
+          "plain": "Фазовые соотношения каналов (моно-совместимость под контролем).",
+          "turn": "—",
+          "start": "Заводское",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс эффекта.",
+          "turn": "—",
+          "start": "50–100 %",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "SubMass": {
+      "what": "Резонансный инструмент низа DSPTone (эволюция идей Little Labs VOG): резонансный пик на выбранной частоте + агрессивный HP-срез сразу под ней — плотный «thump» вместо размытой полки.",
+      "why": "Кике и 808 — «грудная» плотность; бас-гитаре — стабильный фундамент; тонкому вокалу — эффект близости микрофона. Без синтеза сабов и фейковых гармоник.",
+      "hear": "Гипер-фокусированный тугой удар в выбранной точке; низ под ней срезан — нет грязи. Работает на любых системах, не только на сабвуферах.",
+      "diff": "Waves MaxxBass / Waves LoAir — синтез; SubMass усиливает существующее резонансом. Ozone Low End Focus — «спектральный контраст» всей зоны; SubMass — один резонанс + HP.",
+      "sources": [
+        "https://www.kvraudio.com/forum/viewtopic.php?t=630717",
+        "https://www.kvraudio.com/news/dsptone-releases-submass-plugin-vst3-au-aax-67253"
+      ],
+      "controls": [
+        {
+          "name": "Frequency / Tune",
+          "plain": "Целевая частота резонанса.",
+          "turn": "Кика 50–70 Гц, 808 — по тону, вокал 100–200 Гц.",
+          "start": "60 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Amount / Drive",
+          "plain": "Глубина резонансного пика.",
+          "turn": "Больше — плотнее thump.",
+          "start": "Умеренно",
+          "tooFar": "Экстрим — звенящий низ."
+        },
+        {
+          "name": "Sub / Harmonics",
+          "plain": "Характер усиления (в духе VOG-техники).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Decay / Sustain",
+          "plain": "Хвост резонанса.",
+          "turn": "Дольше — гул сильнее.",
+          "start": "Коротко",
+          "tooFar": "Долгий хвост — мутность."
+        },
+        {
+          "name": "Phase / Polarity",
+          "plain": "Фазировка; Centre-контроль низа.",
+          "turn": "—",
+          "start": "Авто",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Баланс и громкость.",
+          "turn": "—",
+          "start": "Mix 30–60 %",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "The Compressor Code": {
+      "what": "Учебно-рабочий компрессор Cr8ive Audio: осциллограф показывает форму волны и эффект компрессии в реальном времени; термины объяснены «человеческим» языком. Расширенные параметры за пределами винтажных схем.",
+      "why": "Понять и услышать компрессию за минуты: видно, что делает threshold/attack/release с сигналом. И как рабочий компрессор — от хирургии до хаоса.",
+      "hear": "Сжатие слышно и видно одновременно; визуальная обратная связь ускоряет обучение (подход обучил тысячи студентов по заявлению автора).",
+      "diff": "Smashburger Compressor — рабочий FET; The Compressor Code — компрессор-преподаватель с осциллографом. Mixing Cheat Sheet учит частотам — этот учит динамике.",
+      "sources": [
+        "https://www.audioloom.com/cr8ive-audio/the-compressor-code",
+        "https://www.goaudio.net/cr8ive-audio-the-compressor-code-v1-0-0-mac/"
+      ],
+      "controls": [
+        {
+          "name": "Threshold / Input",
+          "plain": "Порог (с визуализацией на осциллографе).",
+          "turn": "Видно, где срезается вершина волны.",
+          "start": "До 3–5 dB GR",
+          "tooFar": "—"
+        },
+        {
+          "name": "Ratio",
+          "plain": "Отношение — наглядно на кривой.",
+          "turn": "—",
+          "start": "2:1–4:1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Attack",
+          "plain": "Атака: видно, как срезается или проходит фронт волны.",
+          "turn": "—",
+          "start": "Средняя",
+          "tooFar": "—"
+        },
+        {
+          "name": "Release / Recovery",
+          "plain": "Релиз: видно восстановление между событиями.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Knee / Curve",
+          "plain": "Колено.",
+          "turn": "—",
+          "start": "Мягкий",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sidechain HPF",
+          "plain": "Фильтр детектора.",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллельное сжатие.",
+          "turn": "—",
+          "start": "100 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Makeup / Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "The Util": {
+      "what": "Утилита Cr8ive Audio: гейн, панорама, ширина, инверсия фазы L/R и bass-mono (ниже порога всё суммируется в моно) в одном окне. Корректирующий инструмент без окраски.",
+      "why": "Структурная гигиена: моно-совместимость низа (клубы, радио, винил), быстрые фазовые проверки, гейн-стейджинг отдельно от фейдера DAW.",
+      "hear": "Тонально ничего не меняет: низ собран в моно — верх остаётся широким. Фазовая инверсия выявляет проблемы при сведении дублей.",
+      "diff": "Waves Center перераспределяет контент M/S; The Util — базовые исправления. bx_solo — M/S-прослушивание; The Util — рабочая правка ширины и фазы.",
+      "sources": [
+        "https://bedroomproducersblog.com/2026/03/14/cr8ive-audio-the-util-free/",
+        "https://plugincrack.com/vst/cr8ive-audio-the-util/",
+        "https://banddatabase.com/cr8ive-audio-offers-the-util-plugin-for-free-addressing-critical-mixdown-challenges-for-producers/"
+      ],
+      "controls": [
+        {
+          "name": "Gain",
+          "plain": "Гейн независимо от фейдера DAW (хирургическая правка громкости).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        },
+        {
+          "name": "Pan",
+          "plain": "Панорама.",
+          "turn": "—",
+          "start": "Центр",
+          "tooFar": "—"
+        },
+        {
+          "name": "Stereo Width",
+          "plain": "Ширина стерео.",
+          "turn": "Меньше 100 % — уже, больше — шире (проверяйте фазу).",
+          "start": "100 %",
+          "tooFar": "Экстрим — моно-провалы."
+        },
+        {
+          "name": "Phase Invert L / R",
+          "plain": "Инверсия полярности каналов (раздельно).",
+          "turn": "Быстрая диагностика фазовых проблем.",
+          "start": "Off",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass Control / Mono Bass",
+          "plain": "Порог: ниже него всё моно.",
+          "turn": "Низ < 100–200 Гц — недирекционален, моно там — сила.",
+          "start": "100–150 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain Compensation / Output",
+          "plain": "Компенсация громкости.",
+          "turn": "—",
+          "start": "Автокомпенсация",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Violet Fuzz": {
+      "what": "Fuzz Canvas Audio с настоящим тональным контролем: два режима (Mode I — открытый классический; Mode II — тугой, гейтовый, почти синтовый), 3-полосная EQ, Contour-ручка (меняет голос схемы, не просто верх) и Blend.",
+      "why": "Грязный фуз с управляемой посадкой: гитары, бас, синты. Contour — «как будто меняешь педали», а не крутишь фильтр.",
+      "hear": "Mode I — винтажная открытая агрессия; Mode II — компрессионно-гейтовая современная злость (низ не мутнеет). 4x оверсемплинг держит верх гладким.",
+      "diff": "Soundtoys Decapitator — пять моделей перегруза; Violet Fuzz — специализированный фуз с EQ и Blend. Manny Marroquin Distortion — параллельный дисторшн с огибающей.",
+      "sources": [
+        "https://integraudio.com/10-best-fuzz-plugins-2/",
+        "https://pluginerds.com/10-best-fuzz-plugins/",
+        "https://plugincrack.com/vst/canvas-audio-violet-fuzz/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Drive",
+          "plain": "Вход и глубина фуза.",
+          "turn": "—",
+          "start": "Drive 40–60 %",
+          "tooFar": "Экстрим — спитт и хаос (иногда то)."
+        },
+        {
+          "name": "Mode / Character",
+          "plain": "Mode I (открытый классический) / Mode II (гейтовый, тугой).",
+          "turn": "Mode II хорош на басу — низ не мутнеет.",
+          "start": "Mode I",
+          "tooFar": "—"
+        },
+        {
+          "name": "Tone / Emphasis",
+          "plain": "3-полосная EQ Low/Mid/High + Contour.",
+          "turn": "Contour меняет гармонический баланс и середину — голос схемы.",
+          "start": "EQ 12 часов, Contour умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bias / Flux / Speed",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mix",
+          "plain": "Blend: чистая атака и определение нот под грязью.",
+          "turn": "На басе и слоях — обязательно.",
+          "start": "Blend 40–60 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Oversampling",
+          "plain": "4x — гладкий верх на экстриме.",
+          "turn": "—",
+          "start": "Вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        }
+      ]
     }
   },
   "families": {}
