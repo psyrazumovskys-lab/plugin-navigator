@@ -7150,6 +7150,1025 @@
           "tooFar": ""
         }
       ]
+    },
+    "Ozone 12 suite": {
+      "what": "Полный мастеринг-комплект iZotope Ozone 12: цепочка модулей (EQ, Dynamics, Imager, Maximizer и другие) в одном окне, Master Assistant (Custom Flow — выбор модулей, жанровых целей, LUFS), IRC 5-лимитер, Stem EQ и Unlimiter в Advanced. Standard $199 / Advanced $499.",
+      "why": "Отраслевой стандарт плагин-мастеринга: вся цепь без роутинга, ИИ-старт за 30 секунд, потом ручная доводка. Оценка MusicProductionWiki: 9/10.",
+      "hear": "Чистая громкость без пампинга (IRC 5), собранный низ (Bass Control), переводимость между системами.",
+      "sources": [
+        "plugindrop.net: iZotope Ozone 12 Review 2026",
+        "pluginoise.com: iZotope Ozone 12 Review",
+        "MusicProductionWiki: Izotope Ozone 12 Review",
+        "sounds-of-revolution.com: Review iZotope Ozone 12"
+      ],
+      "diff": "Против bx_masterdesk: masterdesk — «аналог в 3 шага» без параметрики, Ozone — глубокий модульный контроль с ИИ-ассистентом. Против Abbey Road TG Mastering Chain: TG — винтажная окраска одного чейна, Ozone — современный универсальный набор.",
+      "controls": [
+        {
+          "name": "Module chain / Bypass",
+          "plain": "Порядок модулей цепочки; каждый модуль выключается отдельно.",
+          "turn": "Меньше модулей — чище звук.",
+          "start": "EQ → Dynamics → Imager → Maximizer.",
+          "tooFar": ""
+        },
+        {
+          "name": "Assistant / Targets",
+          "plain": "Master Assistant: слушает трек и предлагает стартовую цепь; Custom Flow — выбор модулей, жанра, LUFS.",
+          "turn": "Результат — черновик, не приговор.",
+          "start": "Прогнать ассистента, потом править.",
+          "tooFar": "Слепая вера ИИ — главный риск (SOS)."
+        },
+        {
+          "name": "I/O / Gain match",
+          "plain": "Вход/выход с выравниванием громкости для честного A/B.",
+          "turn": "Gain match — сравнивать честно.",
+          "start": "Включить match.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dither / Codec preview",
+          "plain": "Дизеринг на выходе и предварительное прослушивание через кодеки (MP3 и т.п.).",
+          "turn": "Codec preview — как мастер зазвучит после конверсии.",
+          "start": "Dither только при 16-бит экспорте.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Ozone Dynamics": {
+      "what": "Модуль мультиполосной динамики Ozone: компрессор с раздельными порогом/ratio/атакой/релизом, детекцией и Mix; полосы солируются и выключаются по одной.",
+      "why": "Полосный контроль динамики мастера: зажать гудящий низ, не трогая верх; плотность без тотального сжатия.",
+      "hear": "Ровнее и плотнее в выбранных полосах; при аккуратной настройке — незаметно.",
+      "sources": [
+        "pluginoise.com: iZotope Ozone 12 Review (модульная архитектура)",
+        "MusicProductionWiki: Izotope Ozone 12 Review"
+      ],
+      "diff": "Против FabFilter Pro-MB: Pro-MB — рабочая лошадь микса, Ozone Dynamics — модуль мастеринг-цепочки Ozone с общим I/O. Против Newfangled Punctuate: Punctuate — транзиенты по полосам, Dynamics — громкость по полосам.",
+      "controls": [
+        {
+          "name": "Threshold / Ratio / Attack / Release",
+          "plain": "Классика компрессии — на выбранную полосу.",
+          "turn": "Порог ниже — глубже в полосе.",
+          "start": "Мало GR на каждой полосе.",
+          "tooFar": "Полосное «дыхание» — снизить."
+        },
+        {
+          "name": "Detection / Knee",
+          "plain": "Характер детекции и колено.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Параллельное смешивание полосы.",
+          "turn": "Ниже — деликатнее.",
+          "start": "100%.",
+          "tooFar": ""
+        },
+        {
+          "name": "Solo / Bypass module",
+          "plain": "Соло полосы и обход модуля.",
+          "turn": "Слушать полосу изолированно.",
+          "start": "Проверять полосы соло.",
+          "tooFar": ""
+        },
+        {
+          "name": "Gain / Makeup",
+          "plain": "Компенсация громкости.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Ozone Imager": {
+      "what": "Модуль стерео-образа Ozone: ширина по частотным полосам (с кроссоверами), вектроскоп и коррелометр, режимы Stereoize I/II (моно→стерео), Recover Sides при сужении, защита от антифазы.",
+      "why": "Контроль ширины мастера: низ моно, середина умеренно, верх чуть шире. Бесплатная standalone-версия Imager — один из самых безопасных расширителей.",
+      "hear": "Шире или уже — именно там, где нужно; Stereoize создаёт стерео из моно (II — тоньше).",
+      "sources": [
+        "michaelmusco.com: Ozone Imager Review",
+        "kernaudio.io: 13 best stereo widening plugins",
+        "audiosorcerer.com: Best Stereo Imaging Plugins"
+      ],
+      "diff": "Против Ozone 12 suite: suite — полный мастеринг, Imager — только ширина (доступен и отдельно). Против bx_masterdesk Stereo Enhance: masterdesk — фиксированный модуль, Imager — полосный контроль с метрами.",
+      "controls": [
+        {
+          "name": "Width / Stereoize",
+          "plain": "Ширина полосы (выше 100 — шире, ниже — уже) и генерация стерео из моно.",
+          "turn": "Stereoize I — цветной эффект, II — тоньше.",
+          "start": "Низ до 120 Гц не расширять.",
+          "tooFar": "Антифаза — смотреть коррелометр."
+        },
+        {
+          "name": "Bands / Crossovers",
+          "plain": "Число полос и их границы.",
+          "turn": "Отдельная ширина для низа/середины/верха.",
+          "start": "2–4 полосы.",
+          "tooFar": ""
+        },
+        {
+          "name": "Vectorscope / Correlation",
+          "plain": "Визуализация стерео-поля и фазовая корреляция.",
+          "turn": "Корреляция не должна уходить глубоко в минус.",
+          "start": "Следить при каждом изменении.",
+          "tooFar": ""
+        },
+        {
+          "name": "Solo / Bypass module",
+          "plain": "Соло полосы и обход.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Gain / Makeup",
+          "plain": "Компенсация громкости.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Ozone Maximizer": {
+      "what": "Лимитер-максимайзер Ozone: режимы IRC (включая IRC 5 в Ozone 12 — первый мультиполосный: 4 полосы со своими атакой/релизом), Character, потолок, True Peak. Главный источник громкости мастера.",
+      "why": "«Громче без пампинга»: IRC 5 даёт +1–2 dB конкурентной громкости с меньшими артефактами. Стандарт индустрии по loudness/clean.",
+      "hear": "Громче без ощутимого сжатия; IRC 5 держит бочку и снейр, не дышит. CPU-интенсивнее других режимов.",
+      "sources": [
+        "soundforgepro.com: Ozone 12 Review (IRC 5)",
+        "sounds-of-revolution.com: Review iZotope Ozone 12",
+        "KVR: iZotope Ozone 7 Maximizer comparison"
+      ],
+      "diff": "Против FabFilter Pro-L 2: Pro-L 2 — контроль и метры, Ozone Maximizer — IRC-алгоритмы и интеграция в цепочку Ozone. Против bx_masterdesk: у masterdesk лимитер — простой финал цепочки, Maximizer — выбор характеров IRC под материал.",
+      "controls": [
+        {
+          "name": "Mode (IRC)",
+          "plain": "Алгоритм лимитирования: IRC 1–4 и IRC 5 (мультиполосный, Ozone 12).",
+          "turn": "IRC 5 — громче без пампинга, но CPU и латентность выше.",
+          "start": "Сравнить IRC 4 и IRC 5 на своём материале.",
+          "tooFar": "IRC 5 может слегка поднимать верхнюю середину (dxt3r)."
+        },
+        {
+          "name": "Threshold / Ceiling",
+          "plain": "Порог (громкость) и потолок выхода.",
+          "turn": "Ниже порог — громче мастер.",
+          "start": "Потолок −1 dBTP.",
+          "tooFar": "Перелимит — плоскость и шипение."
+        },
+        {
+          "name": "Character / Transient Emphasis",
+          "plain": "Характер: сохранение транзиентов против гладкости.",
+          "turn": "Transient вверх — ударные живее.",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "True Peak",
+          "plain": "True Peak-потолок (межсемпловые пики).",
+          "turn": "Обязательно для стриминга.",
+          "start": "Вкл, −1 dBTP.",
+          "tooFar": ""
+        },
+        {
+          "name": "Solo / Bypass module",
+          "plain": "Обход модуля для A/B.",
+          "turn": "—",
+          "start": "Проверять до/после на равной громкости.",
+          "tooFar": ""
+        },
+        {
+          "name": "Gain / Makeup",
+          "plain": "Выходная компенсация.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Ozone Tonal Balance Control": {
+      "what": "Анализатор тонального баланса Ozone: сравнивает спектр трека с целевыми кривыми (Modern/Bass Heavy/Orchestral + жанровые), режимы Broad (4 блока) и Fine, метр Low-End Crest Factor; управляет EQ инстансов Ozone/Neutron/Nectar/Relay.",
+      "why": "Проверка «в балансе ли микс»: белый график внутри зелёной зоны = спектр как у профессиональных релизов. Не обработка — измерение.",
+      "hear": "Не звучит — показывает. Пустой звук трека, «внезапно глухо» — повод посмотреть кривую.",
+      "sources": [
+        "MusicRadar: iZotope Ozone 8 Advanced review (TBC)",
+        "Everything Recording: A Lived In Review of iZotope Ozone 9 (TBC 2)",
+        "note.com (8nm): Ozone и Tonal Balance Control"
+      ],
+      "diff": "Против Ozone 12 suite: TBC — измерительный центр (может стоять и отдельно), suite — обработка. Против bx_masterdesk: masterdesk обрабатывает, TBC только показывает и подсказывает.",
+      "controls": [
+        {
+          "name": "Target curve",
+          "plain": "Выбор цели: Modern / Bass Heavy / Orchestral или жанровые (10 в TBC2); можно проанализировать свои треки.",
+          "turn": "Цель — ориентир, не правило.",
+          "start": "Жанр ближе всего к вашему.",
+          "tooFar": "Гнаться за кривой вместо ушей."
+        },
+        {
+          "name": "Broad / Fine view",
+          "plain": "Broad — 4 крупных блока, Fine — детальный спектр.",
+          "turn": "Соло полос — слушать секции против референса.",
+          "start": "Broad для старта.",
+          "tooFar": ""
+        },
+        {
+          "name": "Gain match / Bypass",
+          "plain": "Сравнение с референсом на равной громкости.",
+          "turn": "Reference-кнопка — A/B с треком-образцом.",
+          "start": "Выровнять перед сравнением.",
+          "tooFar": ""
+        },
+        {
+          "name": "Monitoring only",
+          "plain": "Режим «только мониторинг»: плагин ничего не делает со звуком.",
+          "turn": "—",
+          "start": "Так и использовать.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Ozone Spectral Shaper": {
+      "what": "Спектральный модуль Ozone (Advanced): частотно-зависимая динамика — «вычитание» проблемных зон только когда они громкие. Режимы Light/Medium/Heavy, фокус по частотам, Listen-режим.",
+      "why": "Глажение жёсткости без EQ: сибилянтные хэты, резкий вокал, колючая акустика — точечно, не трогая весь верх.",
+      "hear": "Резкие частоты садятся только в момент появления; остальное время — нетронуто. Слишком сильно — «отполировано до мёртвости».",
+      "sources": [
+        "pluginoise.com: iZotope Ozone 11 Advanced Review (Spectral Shaper)",
+        "samplesoundreview.com: Ozone 8 Advanced Review",
+        "mixandmastermysong.com: Ozone 11 Review"
+      ],
+      "diff": "Против FabFilter Pro-DS: Pro-DS — точечный де-эссер, Spectral Shaper — глажение любых жёстких частот. Против Waves Sibilance: Sibilance — только шипящие, Spectral Shaper — любые жёсткие частоты.",
+      "controls": [
+        {
+          "name": "Threshold / Speed",
+          "plain": "Порог срабатывания и скорость реакции на проблему.",
+          "turn": "Ниже порог — сильнее глажение.",
+          "start": "Лёгкое касание.",
+          "tooFar": "«Под водой» — вернуть."
+        },
+        {
+          "name": "Frequency focus",
+          "plain": "Область спектра, где работает модуль.",
+          "turn": "Фокус на 2–8 кГц для жёсткости.",
+          "start": "По проблеме.",
+          "tooFar": ""
+        },
+        {
+          "name": "Listen",
+          "plain": "Прослушивание того, что убирается (Delta).",
+          "turn": "Слышать вычитаемое — контроль артефактов.",
+          "start": "Периодически проверять.",
+          "tooFar": ""
+        },
+        {
+          "name": "Solo / Bypass module",
+          "plain": "Обход модуля для A/B.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Gain / Makeup",
+          "plain": "Компенсация громкости.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Greg Wells VoiceCentric": {
+      "what": "One-knob вокальный процессор Greg Wells (Waves): EQ, де-эссер, компрессия, delay, reverb и doubler (в духе Real ADT) под одной ручкой Intensity. Время delay/reverb не правится.",
+      "why": "«Produced»-вокал одним движением: черновые миксы, быстрые черновые партии. По SOS — близко к идеалу one-knob решения.",
+      "hear": "Вокал впереди и поддержан эффектами; doubler на максимуме — «полный John Lennon». Середина Intensity — самый вкусный диапазон.",
+      "sources": [
+        "Sound On Sound: Waves Greg Wells Plug-ins (VoiceCentric)",
+        "Sweetwater: Greg Wells VoiceCentric (отзывы)",
+        "Thomann: Waves Greg Wells VoiceCentric (отзывы)"
+      ],
+      "diff": "Против Greg Wells MixCentric: MixCentric — на микс-шину, VoiceCentric — на вокал с эффектами. Против CLA Vocals: CLA — рок-цепочка CLA, VoiceCentric — более «поп»-полировка с дублером.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Входной уровень.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Краевые фильтры (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Внутри Intensity: подъёмы присутствия и воздуха.",
+          "turn": "Больше — яснее и ярче.",
+          "start": "В составе ручки.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия + де-эссер в составе.",
+          "turn": "—",
+          "start": "В составе ручки.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Delay + reverb + doubler: эффекты «за» вокалом.",
+          "turn": "Doubler внизу — густота, наверху — ADT-эффект.",
+          "start": "Intensity в середину.",
+          "tooFar": "Перегруз эффектами — вернуть."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Эффекты включаются отдельно при желании.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Butch Vig Vocals": {
+      "what": "Вокальный канал Butch Vig (Waves, «стимпанк»-интерфейс): 3-полосный EQ, тройка фильтров (HiCut/LoCut/Mid-Dip), «впечатляюще гладкий» компрессор, де-эссер и двойная сатурация (два типа дисторшна с фильтрацией).",
+      "why": "Вокал «в лицо», гранж и плотный рок: дисторшн от лёгкого до тяжёлого в одном канале. Замена связки EQ+комп+сатуратор.",
+      "hear": "Present, в лицо, слегка или сильно грязёный — по вкусу. Чистые звуки тоже возможны, но характер — edgy.",
+      "sources": [
+        "Audiofanzine: Waves Butch Vig Vocals (обзор, 8/10)",
+        "ask.audio: Review — Waves Butch Vig Vocals",
+        "Sweetwater: Butch Vig Vocals (отзывы)"
+      ],
+      "diff": "Против CLA Vocals: CLA — готовые рок-звуки просто, Butch Vig — больше EQ/фильтров и явный акцент на дисторшн. Против SPEAKMIX: SPEAKMIX — речь по стандартам, Butch Vig — рок-вокал с характером.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "LoCut / HiCut / Mid-Dip: три фильтра частотной подготовки.",
+          "turn": "Mid-Dip — вырезать гудение середины.",
+          "start": "LoCut по вокалу.",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Три полосы, хорошо настроенные под вокал.",
+          "turn": "Присутствие и вес.",
+          "start": "±2–4 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Гладкий компрессор + де-эссер; «может выжать всё».",
+          "turn": "Глубже — плотнее.",
+          "start": "3–6 dB.",
+          "tooFar": "Долбление — снизить."
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Два типа сатурации с отдельной фильтрацией: от лёгкой грязи до тяжёлой.",
+          "turn": "Смешение двух типов = свойственный Vig звук.",
+          "start": "Лёгкая грязь.",
+          "tooFar": "Явный хрип — осознанно."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Порядок и включение секций.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень; гибкие метры.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Butch Vig Drums": {
+      "what": "Драм-инструмент Native Instruments (Play Series) от Butch Vig: 21 кит — живые акустические и обработанные звуки, макро-контроль дисторшна и сатурации, паттерны и филлы запускаются клавишами. Лёгкий по памяти.",
+      "why": "Энергичные барабаны «под Vig» без дополнительной обработки: быстро собрать песню, миксуя паттерны клавишами.",
+      "hear": "Витальные киты с грязью и характером; макросы крутят окраску от чистого к перегретому.",
+      "sources": [
+        "Equipboard: Native Instruments Butch Vig Drums",
+        "Equipboard: Native Instruments Play Series Butch Vig Drums (обзор)"
+      ],
+      "diff": "Против Ultimate Snare / Kick Slammer: те — обработчики своих треков, Butch Vig Drums — источник звука (сэмплерный инструмент). Против Maserati DRM: DRM — обработчик барабанных дорожек, BVD — генератор барабанов.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Входная секция инструмента (в схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры внутри инструмента (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Тональные макросы кита.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Внутренняя динамика кита (по схеме каталога).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Макро-контроли дисторшна и сатурации — фирменная часть.",
+          "turn": "Больше — грязнее и злее кит.",
+          "start": "Умеренно.",
+          "tooFar": "Лоу-фай — по вкусу."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Паттерны/филлы клавишами; редактирование паттернов внутри ограничено.",
+          "turn": "Клавиши = куплет/припев/филл.",
+          "start": "Собрать структуру песни.",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Выход инструмента.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Gem Voice": {
+      "what": "Вокальный канал Overloud Gem: полная цепь (EQ, компрессор, де-эссер и др.) + модуль ENHANCER (one-knob, 5 фиксированных частот ~3–4 кГц), DELAY (темп-синхро или свободный, slapback/swell) и SPACE (реверб с пресетами). €99 интро / €169 обычная.",
+      "why": "«Отличные звуки без сложности»: полный вокальный канал, где пресеты — источник мгновенного результата. Упрощён, но не «затуплен».",
+      "hear": "Полированный вокал с глубиной; Enhancer добавляет атакующую середину без искусственности, Space даёт объём.",
+      "sources": [
+        "gearnews.com: Review — Overloud Gem Voice",
+        "Sweetwater: Overloud Gem VOICE (отзывы)",
+        "audiodeluxe.com: Overloud Gem VOICE"
+      ],
+      "diff": "Против CLA Vocals: CLA — авторская рок-цепочка, Gem Voice — модульная «gem»-линейка с гибким Space/Delay. Против Butch Vig Vocals: Vig — грязь и напор, Gem Voice — универсальная чистота с Enhancer.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала.",
+          "turn": "—",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры канала.",
+          "turn": "—",
+          "start": "HPF по вокалу.",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "Эквализация канала.",
+          "turn": "Ясность и баланс.",
+          "start": "±2–4 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессия + де-эссер в цепи.",
+          "turn": "Ровность без глушения.",
+          "start": "2–5 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "ENHANCER: одна ручка, 5 фиксированных частот (~3–4 кГц) — «помочь пробиться».",
+          "turn": "Больше — больше характера и атаки.",
+          "start": "Умеренно.",
+          "tooFar": "Искусственность — снизить."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "DELAY (sync/свободно, slapback, swell) и SPACE (реверб) в одном окне.",
+          "turn": "Delay вместо реверба — ширина без потери ясности.",
+          "start": "Пресеты Space — отправная точка.",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Итоговый уровень.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "FabFilter Volcano 3": {
+      "what": "Модуляционный фильтр FabFilter: до 4 фильтров (LP/HP/BP/notch/all-pass) с маршрутизацией, панорамой и M/S-офсетами; модуляторы XLFO, envelope generator, envelope follower, MIDI, XY-контроллер и слайдеры ведут cutoff, drive, pan, delay и Q. Оценка MusicTech: 10/10.",
+      "why": "Движение и характер: от фанкового envelope-фильтра (почти Mutron III) и BiPhase-свипов до стуттер-паттернов и хаоса. Фильтр-эффекты любой сложности в одном окне.",
+      "hear": "Гладкие винтажные фильтры с сатурацией; модуляция delay даёт chorus/фланжер. Два нотча подряд — «сливочно и божественно» (KVR).",
+      "sources": [
+        "MusicTech: FabFilter Volcano 3 review (10/10)",
+        "KVR: Volcano 3 by FabFilter (отзывы)"
+      ],
+      "diff": "Против Soundtoys FilterFreak 1: FilterFreak — один аналоговый фильтр с ритм-LFO, Volcano 3 — четыре фильтра с полной модуляционной системой. Против Soundtoys PhaseMistress: PhaseMistress — фейзер, Volcano 3 — любые фильтры, включая all-pass (из него получается фейзер-подобное).",
+      "controls": [
+        {
+          "name": "Filter bands / Routing",
+          "plain": "До четырёх фильтров: последовательные/параллельные схемы, панорама каждого, офсеты частоты L/R и M/S.",
+          "turn": "Больше фильтров — сложнее характер.",
+          "start": "Один LP + модуляция.",
+          "tooFar": "Хаос — уменьшить число фильтров."
+        },
+        {
+          "name": "Cutoff / Peak / Drive",
+          "plain": "Частота среза, резонанс (Peak) и перегон (Drive) каждого фильтра.",
+          "turn": "Drive — сатурация фильтра.",
+          "start": "Умеренный Peak, Drive слегка.",
+          "tooFar": "Самозвон — контролировать."
+        },
+        {
+          "name": "Modulation (XLFO / Envelope / XY)",
+          "plain": "Все модуляторы кликаются на любой параметр: cutoff, drive, pan, delay, Q.",
+          "turn": "Envelope follower — авто-wah; XLFO — темп-свипы; MIDI — управление с синт-трека.",
+          "start": "XLFO на cutoff в темп, неглубоко.",
+          "tooFar": "Глубокая модуляция Q/delay — сирены."
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Доля эффекта и громкость.",
+          "turn": "Ниже — тоньше.",
+          "start": "100% на посыле, до 50% на вставке.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves Clarity Vx": {
+      "what": "Нейросетевое удаление шума из вокала/речи (Waves) в реальном времени: одна главная ручка, выбор нейросети (Broad 1 — общий случай, Broad 2 — фоновые голоса и экстрим, Broad ECO — лёгкая для речи), FFT-дисплей, Analysis/Width.",
+      "why": "Быстро и чисто убрать фон: шумные записи, полевые интервью, поствидение. Лучше классических EQ-методов и глушит меньше, чем Voice De-noise (обзор PVC).",
+      "hear": "Голос чистый, тон сохраняется; при сильной чистке — артефакты (меньше, чем у конкурентов). Нейросеть «адаптируется при цикле» по заявлению Waves.",
+      "sources": [
+        "ProVideo Coalition: Review — Waves Clarity Vx (Nick Lear)",
+        "waves-plugins.com: Clarity VX Review & Tips",
+        "Waves: Clarity Vx Pro In Depth (Production Expert)"
+      ],
+      "diff": "Против iZotope RX Spectral De-noise: RX — спектральная реставрация офлайн с профилем шума, Clarity Vx — реальное время одной ручкой. Против Waves Clarity Vx DeReverb: DeReverb убирает эхо, Vx — шум.",
+      "controls": [
+        {
+          "name": "Ambience / Dialogue",
+          "plain": "Главная ручка: сколько фона убрать / сколько окружения оставить.",
+          "turn": "Меньше окружения — суше и ближе голос.",
+          "start": "Небольшое вычитание.",
+          "tooFar": "«Бочка»-артефакты — вернуть."
+        },
+        {
+          "name": "Neural / Sensitivity",
+          "plain": "Выбор нейросети: Broad 1 / Broad 2 / Broad ECO (ECO — лёгкая по CPU, для речи).",
+          "turn": "Broad 2 — фоновые голоса и тяжёлые случаи.",
+          "start": "Broad 1.",
+          "tooFar": "CPU: Broad 1/2 тяжелее."
+        },
+        {
+          "name": "Voice Focus",
+          "plain": "Фокусировка на голосе против всего остального.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Выходной уровень; Analysis/Width для стерео.",
+          "turn": "—",
+          "start": "Выровнять.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves Clarity Vx DeReverb": {
+      "what": "Нейросетевое удаление реверба/эха из голоса (Waves): главная ручка DeReverb, нейросети Dialogue/Singing, Presence (сохранить близость), Analysis Mono/Stereo. Убирает только реверб, не шум.",
+      "why": "«Записано в комнате» → «записано в студии»: домашние записи, сэмплы, ADR-подобная сухость.",
+      "hear": "Голос суше и фокусированнее («полуобработанная студия» по обзору); сильные настройки — до радиосухости. Чудес не делает с тяжёлым эхом.",
+      "sources": [
+        "productsofmusic.com: Review — Waves Clarity Vx DeReverb",
+        "Sound On Sound: Waves Clarity vX DeReverb Pro",
+        "producer.musicradiocreative.com: Remove Echo With Clarity Vx DeReverb"
+      ],
+      "diff": "Против Waves Clarity Vx: Vx — шум, DeReverb — эхо/комната (для шума нужен отдельный де-нойз). Против SPEAKMIX CLEAN: CLEAN — лёгкая чистка речи в сборке, DeReverb — специализированный удалитель реверба.",
+      "controls": [
+        {
+          "name": "Reduction / Clean",
+          "plain": "Главная ручка: количество убираемого реверба.",
+          "turn": "Больше — суше голос.",
+          "start": "Чуть-чуть для внятности, больше для ADR-сухости.",
+          "tooFar": "Артефакты — откатиться."
+        },
+        {
+          "name": "Sensitivity",
+          "plain": "Чувствительность детекции реверба.",
+          "turn": "—",
+          "start": "Средняя.",
+          "tooFar": ""
+        },
+        {
+          "name": "Range",
+          "plain": "Диапазон частот, где работает удаление (анализатор показывает, где реверб).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Learn / Profile",
+          "plain": "Нейросеть: Dialogue для речи, Singing для вокала; Analysis Mono/Stereo.",
+          "turn": "Singing + Stereo для а капелл.",
+          "start": "По материалу.",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс; Presence держит близость после обработки.",
+          "turn": "Presence выше — ближе звук.",
+          "start": "Умеренно.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "iZotope RX Spectral De-noise": {
+      "what": "Флагманский модуль шумоподавления iZotope RX: учит профиль шума по тихому фрагменту (Learn) и вычитает его по всему файлу. Алгоритмы A/B (простой/адаптивный), раздельные Threshold/Reduction для тонального и широкополосного шума, Smoothing для транзиентов.",
+      "why": "Эталонная реставрация: ленточный шип, кондиционер, камера. При 6–12 dB вычитания слушатель не замечает обработки.",
+      "hear": "Шум уходит, звук остаётся; перебор — классические «подводные» артефакты (musical noise). Smoothing их сглаживает.",
+      "sources": [
+        "mixinggpt.com: iZotope RX 12 Review 2026 (Spectral De-noise)",
+        "urtree.weebly.com: iZotope RX Spectral Denoise (алгоритмы)",
+        "taperssection.com: RX Spectral Denoise trick"
+      ],
+      "diff": "Против Waves Clarity Vx: Clarity — реальное время одной ручкой, RX — офлайн с профилем и тонким контролем. Против Waves DeBreath: DeBreath — вдохи, RX De-noise — постоянный шум.",
+      "controls": [
+        {
+          "name": "Learn",
+          "plain": "Снять профиль шума с чистого фрагмента тишины.",
+          "turn": "Нет тишины — трюк: убрать хвосты нот De-hum'ом, снять профиль, отменить.",
+          "start": "Всегда начинать с Learn.",
+          "tooFar": "Плохой профиль = плохой результат."
+        },
+        {
+          "name": "Threshold: Noisy / Tonal",
+          "plain": "Порог отдельно для широкополосного и тонального (гул) шума.",
+          "turn": "—",
+          "start": "По метру и слуху.",
+          "tooFar": ""
+        },
+        {
+          "name": "Reduction: Noisy / Tonal",
+          "plain": "Глубина вычитания по типам шума.",
+          "turn": "6–12 dB — незаметно.",
+          "start": "Меньше — лучше.",
+          "tooFar": "«Под водой» — снизить."
+        },
+        {
+          "name": "Quality / Algorithm",
+          "plain": "A — быстрый для реального времени; B — адаптивное 2D-сглаживание (меньше musical noise); Advanced/Extreme — совместный время-частотный анализ.",
+          "turn": "Выше качество — выше латентность/CPU.",
+          "start": "B для финала.",
+          "tooFar": ""
+        },
+        {
+          "name": "Artifact Control",
+          "plain": "Борьба с артефактами musical noise.",
+          "turn": "Выше — глаже, но мягче транзиенты.",
+          "start": "Средний.",
+          "tooFar": "Мутность — снизить."
+        },
+        {
+          "name": "Smoothing / Multi-Res",
+          "plain": "Сглаживание спектра во времени: сохранение транзиентов.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Reduction Curve",
+          "plain": "Кривая вычитания по частотам — форма остаточного шума.",
+          "turn": "Резать больше там, где шум громче.",
+          "start": "Ровная.",
+          "tooFar": ""
+        },
+        {
+          "name": "Advanced Noise Floor / Dynamics",
+          "plain": "Тонкая настройка порога шума и его динамики.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves DeBreath": {
+      "what": "Автоматическое удаление/ослабление вдохов (Waves): не гейт — шаблонное распознавание дыхания с порогом по «рейтингу вдоха» и слайдером глубины. Опция подмешивания тихого белого шума против «дыр».",
+      "why": "Бэк-вокалы и даблтреки без ручного монтажа: вдохи убираются, основной голос остаётся. По TapeOp — замена ручного редактирования на всех бэках.",
+      "hear": "Вдохи исчезают или садятся по уровню; голос нетронут. Неидеален: иногда пропускает вдохи или подрезает тихие слова.",
+      "sources": [
+        "Sweetwater: Waves DeBreath (отзывы)",
+        "TapeOp: Waves Tune & DeBreath plug-ins",
+        "Equipboard: Waves DeBreath"
+      ],
+      "diff": "Против iZotope RX Spectral De-noise: RX — постоянный шум, DeBreath — события-вдохи. Против Renaissance Vox: R-Vox — гейт+компрессия вокала (вдохи частично глушит гейт), DeBreath — специализированное распознавание.",
+      "controls": [
+        {
+          "name": "Reduction / Clean",
+          "plain": "Сколько убрать вдох: полное удаление или ослабление.",
+          "turn": "Ослабление натуральнее удаления.",
+          "start": "Частичное снижение.",
+          "tooFar": "«Дыры» в дорожке — добавить шума."
+        },
+        {
+          "name": "Sensitivity",
+          "plain": "Порог распознавания вдоха (по графику рейтинга).",
+          "turn": "Выше — больше событий ловится.",
+          "start": "Средняя.",
+          "tooFar": "Подрезает тихие слова — снизить."
+        },
+        {
+          "name": "Range",
+          "plain": "Диапазон затрагиваемых событий.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Learn / Profile",
+          "plain": "Подстройка под конкретное дыхание.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс; режимы «голос минус вдохи» / «вдохи минус голос».",
+          "turn": "Трюк: два трека с одинаковыми настройками, разные выходы — дышать естественно, вокал компрессировать.",
+          "start": "Обычный режим.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Manny Marroquin Triple D": {
+      "what": "Динамический EQ Manny Marroquin (Waves): три «D» — DeBoxy (глухая коробочная середина), DeHarsher (резкий прессенс), DeEsser (шипящие). Каждая зона садится, только когда громче nuisance-уровня.",
+      "why": "Три типовые проблемы в одном: убрать «коробку», жёсткость и шипение без статичного EQ. По MusicTech — самый полезный из набора MM.",
+      "hear": "Микс глубже и ровнее: DeBoxy «округляет» коробочные полосы, DeHarsher снимает колючесть, DeEsser шипящие.",
+      "sources": [
+        "MusicRadar: Waves Manny Marroquin Signature Collection review (Triple D)",
+        "MusicTech: Waves Manny Marroquin Signature Collection Review",
+        "Waves: MM Delay User Guide (описание Triple D)"
+      ],
+      "diff": "Против Ozone Spectral Shaper: Spectral Shaper — непрерывный спектр, Triple D — три фиксированные зоны проблем. Против FabFilter Pro-DS: Pro-DS — один де-эссер, Triple D — де-эссер + де-бокси + де-харшер.",
+      "controls": [
+        {
+          "name": "Frequency / Focus",
+          "plain": "Частота/зона каждой из трёх обработок.",
+          "turn": "Найти свою «коробку» свипом.",
+          "start": "DeBoxy: ~250–500 Гц; DeHarsher: ~2–4 кГц.",
+          "tooFar": ""
+        },
+        {
+          "name": "Amount / Damping",
+          "plain": "Глубина вычитания зоны.",
+          "turn": "Больше — сильнее лечение.",
+          "start": "Умеренно, A/B.",
+          "tooFar": "Мёртвая середина — снизить."
+        },
+        {
+          "name": "Dynamics / Sensitivity",
+          "plain": "Порог срабатывания: зона убирается только когда громче него.",
+          "turn": "Ниже порог — чаще срабатывание.",
+          "start": "Средний.",
+          "tooFar": "Постоянное вычитание = статичный EQ."
+        },
+        {
+          "name": "Range",
+          "plain": "Максимум вычитания.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Mix",
+          "plain": "Баланс обработки.",
+          "turn": "—",
+          "start": "100%.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "SPL De-Esser": {
+      "what": "Эмуляция де-эссера SPL (Brainworx, Analog Code): автоопределение сибилянтных частот и сжатие узкой полосы вокруг них; режимы Male (6,4 кГц) / Female (7,2 кГц) у классической версии; S-Reduction одной ручкой. Dual-Band версия — две зоны (Low/High S).",
+      "why": "«Идиот-proof» де-эссинг: только количество, частоту он находит сам. Музыкален даже при агрессивных значениях — тембр остаётся верным.",
+      "hear": "Шипящие садятся, всё остальное нетронуто; сохраняется «большой» звук близости и воздух для артикуляции.",
+      "sources": [
+        "reviewrevival.ca: SPL De-Esser Collection Review",
+        "producerhive.com: 7 Best De-Esser Plugins (SPL и R-DeEsser)"
+      ],
+      "diff": "Против Waves RDeEsser: R-DeEsser — ручной выбор частоты и режимов, SPL — автоматическое определение с одной ручкой количества. Против Waves Sibilance: Sibilance — широкий контроль с графиком, SPL — минимум ручек и характер железа.",
+      "controls": [
+        {
+          "name": "Frequency / Detection",
+          "plain": "S-Reduction: величина подавления; частота определяется автоматически (Male/Female у классической версии).",
+          "turn": "Больше — сильнее глушатся сибилянты.",
+          "start": "Небольшое S-Reduction.",
+          "tooFar": "Шепелявость — вернуть."
+        },
+        {
+          "name": "Threshold",
+          "plain": "Порог срабатывания (в терминах SPL — часть авто-детекции).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Range / Reduction",
+          "plain": "Предел подавления.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Wide / Split Band",
+          "plain": "Split (узкая полоса) против широкополосного режима; Dual-Band версии — раздельные Low S и High S зоны.",
+          "turn": "Split точнее; Wide глаже.",
+          "start": "Split.",
+          "tooFar": ""
+        },
+        {
+          "name": "Listen / Audition",
+          "plain": "Прослушивание обрабатываемой полосы.",
+          "turn": "Найти точную зону шипения.",
+          "start": "Временно.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves DeEsser": {
+      "what": "Классический де-эссер Waves: выбор частоты, порог, режимы Wide/Split, мониторинг аудио или сайдчейна. Простой и дешёвый.",
+      "why": "Базовый рабочий де-эссер: вокал и речь без лишних ручек. По отзывам — «достаточно гибкости для хорошего результата».",
+      "hear": "Шипящие под контролем; легко переборщить — «шепелявость» (общее предупреждение для всех де-эссеров).",
+      "sources": [
+        "Audiofanzine: Waves DeEsser (отзывы)",
+        "Sweetwater: Waves DeEsser (отзывы)"
+      ],
+      "diff": "Против Waves RDeEsser: R-DeEsser — Renaissance-версия с sidechain-фильтрами и Split HP/BP, DeEsser — базовая модель. Против SPL De-Esser: SPL ищет частоты сам, Waves DeEsser — ручной выбор.",
+      "controls": [
+        {
+          "name": "Frequency",
+          "plain": "Центральная частота зоны шипения.",
+          "turn": "Свип до совпадения с «эс».",
+          "start": "5–7 кГц, искать слухом.",
+          "tooFar": ""
+        },
+        {
+          "name": "Threshold",
+          "plain": "Порог срабатывания.",
+          "turn": "Ниже — глубже.",
+          "start": "Лёгкое срабатывание на громких «эс».",
+          "tooFar": "Лисп — поднять порог."
+        },
+        {
+          "name": "Mode Wide / Split",
+          "plain": "Wide — широкополосное глушение; Split — только узкая полоса.",
+          "turn": "Split безопаснее для тембра.",
+          "start": "Split.",
+          "tooFar": ""
+        },
+        {
+          "name": "Audio / Sidechain listen",
+          "plain": "Слышать сигнал или цепь детекции.",
+          "turn": "Sidechain — точная настройка частоты.",
+          "start": "Временно при настройке.",
+          "tooFar": ""
+        }
+      ]
+    },
+    "Waves RDeEsser": {
+      "what": "Renaissance-де-эссер Waves: режимы Wide и Split (Split с HP/BP-фильтром = 2–3 полосы), специальные sidechain-фильтры, монитор сайдчейна. «Best value» среди де-эссеров по Producer Hive.",
+      "why": "Рабочая лошадь де-эссинга: точный контроль за малые деньги. Стабилен, лёгок, интерфейс Renaissance.",
+      "hear": "Точечное глушение шипящих без порчи тембра; следить за «плоской верхушкой» при переборе.",
+      "sources": [
+        "Thomann: Waves Renaissance DeEsser (отзывы)",
+        "Audiofanzine: Waves Renaissance DeEsser (отзывы)",
+        "producerhive.com: 7 Best De-Esser Plugins"
+      ],
+      "diff": "Против Waves DeEsser: у R-DeEsser больше контроля (sidechain-фильтры, режимы Split). Против Waves Sibilance: Sibilance — энерго-детекция на всём диапазоне, RDeEsser — классическая одна зона.",
+      "controls": [
+        {
+          "name": "Frequency / Detection",
+          "plain": "Частота зоны; sidechain-фильтры точат детекцию.",
+          "turn": "—",
+          "start": "5–7 кГц.",
+          "tooFar": ""
+        },
+        {
+          "name": "Threshold",
+          "plain": "Порог.",
+          "turn": "Ниже — глубже.",
+          "start": "Лёгкое срабатывание.",
+          "tooFar": "Плоский верх — поднять."
+        },
+        {
+          "name": "Range / Reduction",
+          "plain": "Предел глушения.",
+          "turn": "—",
+          "start": "Умеренный.",
+          "tooFar": ""
+        },
+        {
+          "name": "Wide / Split Band",
+          "plain": "Wide (всё) или Split (полоса); Split + HP/BP — до трёх зон.",
+          "turn": "Split точнее.",
+          "start": "Split.",
+          "tooFar": ""
+        },
+        {
+          "name": "Listen / Audition",
+          "plain": "Мониторинг сайдчейна.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        }
+      ]
+    },
+    "bx_console British Class A": {
+      "what": "Канальный стрип British Class A — классическая британская консоль 60–70-х: вход в духе 1073, EQ в духе 1084, компрессор в духе 2254, гейт в духе 2257 и секция Drive (от тёмного к яркому дисторшну). В каталоге числится с префиксом bx_console; у Softube есть версии для Console 1 / Amp Room / Modular.",
+      "why": "Тот самый «вкус» классики Queen/Nirvana: жирный низ, шёлковый верх, сатурация глубины и ширины. Против Lindell 80 (по Gearspace): «beefier, но вежливее», EQ глаже.",
+      "hear": "Тёплый плотный низ, сладкий верх; Drive при горячем канале — от тёмной середины к яркому звону. Полезный гейт 2257.",
+      "sources": [
+        "gearnews.com: Best Neve-inspired Plug-ins (British Class A)",
+        "gearnews.com: Softube releases Overstayer M-A-S and British Class A plug-ins",
+        "Gearspace: Plugin Alliance announces Lindell 80 Series (сравнение British Class A и Lindell 80)"
+      ],
+      "diff": "Против Lindell 80 Series: 80 — «raunchier» и агрессивнее, British Class A — beefier и глаже. Против bx_console N: N — поздняя консоль Neve VXS, British Class A — классика 60–70-х с 2254-компрессором.",
+      "controls": [
+        {
+          "name": "Input / Preamp",
+          "plain": "Вход канала (в духе входного каскада 1073).",
+          "turn": "Больше — характернее.",
+          "start": "Средний.",
+          "tooFar": ""
+        },
+        {
+          "name": "HPF / LPF",
+          "plain": "Фильтры канала.",
+          "turn": "—",
+          "start": "По источнику.",
+          "tooFar": ""
+        },
+        {
+          "name": "EQ",
+          "plain": "EQ в духе 1084: полки и середина классики.",
+          "turn": "Полки — вес и шёлк.",
+          "start": "±2–4 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Dynamics",
+          "plain": "Компрессор в духе 2254 + гейт в духе 2257.",
+          "turn": "Гейт — «незаметный, но мощный».",
+          "start": "Комп 2–4 dB.",
+          "tooFar": ""
+        },
+        {
+          "name": "Saturation / Character",
+          "plain": "Drive: эмуляция горячего канала консоли.",
+          "turn": "Влево — темнее и мягче, вправо — ярче и звонче.",
+          "start": "Середина, двигать по вкусу.",
+          "tooFar": "Явный дисторшн верха — вернуть."
+        },
+        {
+          "name": "Mix / Modules",
+          "plain": "Порядок секций; в версии для Console 1 — то же самое с фейдерами контроллера.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": ""
+        },
+        {
+          "name": "Output",
+          "plain": "Выход канала.",
+          "turn": "Выровнять.",
+          "start": "Всегда.",
+          "tooFar": ""
+        }
+      ]
     }
   },
   "families": {}
