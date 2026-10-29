@@ -17486,6 +17486,2551 @@
           "tooFar": "—"
         }
       ]
+    },
+    "Archetype: Abasi": {
+      "what": "Сюита Neural DSP для Тосина Абаси (Animals as Leaders): современные усилители под мультимасштабные 7–8-струнные гитары, лучший в линейке чистый тон и педали эффектов.",
+      "why": "Прогрессив-метал на расширенном строе, перкуссионные чистые партии, лиды с выраженной атакой. Звук Абаси «из коробки».",
+      "hear": "Чистый усилитель — выдающийся: панчевый, определённый (пресет Platonic Clean). Ритм-канал насыщен низом (пользователи отмечают избыток баса). Хай-гейн — «высокогейновая версия Plini».",
+      "diff": "Archetype: Gojira жёстче и брутальнее, Abasi — своеобразнее: уникальный баланс под 8 струн. TH-U / TH-U Premium — универсальный комбайн без артист-специфики.",
+      "sources": [
+        "https://note.com/knt_eight_6_4/n/n003bfd825187?hl=en",
+        "https://www.reddit.com/r/NeuralDSP/comments/1q40wak/why_do_people_hate_on_archetype_abasi_so_much/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт (в Abasi гейт критикуется — держите порог аккуратно).",
+          "turn": "Для 8 струн: гейт между палм-мьютами, но не режущий атаки.",
+          "start": "Минимальный порог",
+          "tooFar": "Глубокий гейт — обрезание лигов."
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн выбранного канала.",
+          "turn": "На ритм-канале не выкручивать: и так много низа.",
+          "start": "50–60 %",
+          "tooFar": "Экстрим на ритм-канале — бас гудит."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек канала.",
+          "turn": "Ритм-канал: bass ниже 12 часов решает проблему избытка низа.",
+          "start": "Bass 10–11 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Верхняя середина и низ пауэр-амп секции.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость канала.",
+          "turn": "—",
+          "start": "Сбалансировано с другими каналами",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты/IR (лучшие реверб и дилэй линейки Abasi — плюс к кабинетам).",
+          "turn": "Смешение микрофонов = контроль плотности.",
+          "start": "V30-подобный кабинет",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Позиции микрофонов на кабинете.",
+          "turn": "—",
+          "start": "Центр + край",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выходная громкость.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Gojira": {
+      "what": "«Тяжелейший плагин во вселенной»: три усилителя Джо Дюплантье (Clean, Rust-кранч, Hot-хайгейн) плюс питч-эффекты Wow (MIDI-питчер) и Oct (полифонический октавер −1/−2).",
+      "why": "Дэт-метал, дэткор, современный хэви — но и чистые/эмбиент партии: чистый канал «кристальный», кранч — грязный в духе Gojira.",
+      "hear": "Агрессивная середина и плотный гейн (Hot — «лучший хайгейн Neural» по отзывам). 9-полосный графический EQ между усилителем и кабинетом. IR от Nolly.",
+      "diff": "Archetype: Petrucci плотнее режет микс, Gojira массивнее. Fortin NTS Suite злее и суше; Gojira универсальнее по эффектам (октавер, питчер).",
+      "sources": [
+        "https://producelikeapro.com/blog/neural-dsp-archetype-gojira-review/",
+        "https://www.guitarworld.com/news/neural-dsp-unleashes-archetype-gojira-the-heaviest-plugin-in-the-universe",
+        "https://www.reddit.com/r/NeuralDSP/comments/184btsu/gojira_is_underrated/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и плотный гейт.",
+          "turn": "Тугой гейт — ритм Gojira: паузы чистые.",
+          "start": "Средний порог",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн канала Clean/Rust/Hot.",
+          "turn": "Rust — волосатый кранч; Hot — плотный современный хайгейн.",
+          "start": "Hot 60–70 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек канала.",
+          "turn": "Агрессивная середина — фирменно; скупать не надо.",
+          "start": "12 часов, mid выше",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс и резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "IR от Adam «Nolly» Getgood + 9-полосный графический EQ перед кабинетом.",
+          "turn": "Графический EQ — главный инструмент формы.",
+          "start": "Заводской IR",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Mateus Asato": {
+      "what": "Сюита Матеуса Асато: три усилителя (два чистых/кранчовых винтажного характера + маслянистый лид) и педали, включая хорус/вибрато в духе CE-1.",
+      "why": "Выразительная игра на грани перегруза: чистые с характером, edge-of-breakup, тёплые лиды. Не для экстрим-метала.",
+      "hear": "Первый Fender-подобный усилитель в линейке Neural с настоящим брейкапом (не бесконечный клин), VOX-подобный второй, «розовый» — звёздный edge-of-breakup, третий — маслянистый лид. Реверб и дилэй — лучшие по отзывам.",
+      "diff": "Archetype: Tim Henson — современнее и стерильнее, Asato — винтажнее и теплее. Archetype: Plini ближе к прогу, Asato — к соул/госпел-выразительности.",
+      "sources": [
+        "https://www.reddit.com/r/NeuralDSP/comments/170g3ay/thoughts_on_archetype_mateus_asato_after_trying/",
+        "https://www.reddit.com/r/NeuralDSP/comments/1h4cbwh/archetype_mateus_asato_worth_it/",
+        "https://www.intoguitar.com/audio-plugin-reviews/archetype-mateus-asato/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт (на чистых — почти не нужен).",
+          "turn": "—",
+          "start": "Выкл/минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн канала.",
+          "turn": "Edge-of-breakup: гейн на грани — динамика гитарной ручки громкости работает отлично.",
+          "start": "30–50 %",
+          "tooFar": "Максимум — теряется выразительность."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "«Розовый» усилитель режет микс серединой.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты (Geisha-кабинет + розовый усилитель — проверенная пара).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Nolly": {
+      "what": "Студийная коллекция Адама «Nolly» Гетгуда: четыре усилителя из его собственной стойки (слухи: Bogner Shiva, модовый Marshall, Peavey 5150, Victory Kraken) и четыре кабинета, два овердрайва, компрессор, 9-полосный EQ.",
+      "why": "«Четыре классических усилителя в одном плагине» — сбалансированный звук от чистого до суперсатурации. Пользователи называют его самым естественным из Archetype.",
+      "hear": "Взаимодействие гейна и мастера ощущается как настоящее железо. Усилитель 1 — сильный чистый, 4 — характерный для низких строёв и лидов. Тугой низ.",
+      "diff": "Archetype: Gojira/Petrucci — артист-специфика; Nolly — нейтральный стандарт, который советуют как «настоящие усилители, а не персонажи».",
+      "sources": [
+        "https://www.soundonsound.com/reviews/neural-dsp-archetype-nolly",
+        "https://guitarnoodle.com/neural-dsp-archetype-nolly-review-guitarnoodle-com/",
+        "https://www.reddit.com/r/NeuralDSP/comments/15iyekl/what_is_the_best_plugin_for_8_string_guitar/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт + транзиент-шейпер в комплекте сюиты.",
+          "turn": "—",
+          "start": "Гейт средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн одного из 4 усилителей.",
+          "turn": "Amp 1 — чистый; Amp 2 — британский кранч (+ овердрайв = чанки); Amp 4 — низкостройный риффинг и лиды.",
+          "start": "По каналу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер: взаимодействие с гейном очень «ламповое».",
+          "turn": "Мастер ниже + гейн выше — плотнее сатурация.",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "4 кабинета Nolly + 9-полосный EQ между усилителем и кабинетом.",
+          "turn": "—",
+          "start": "Кабинет под усилитель",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Petrucci": {
+      "what": "Сюита Джона Петруччи: четыре усилителя на базе Mesa JP-2C (Clean, Rhythm, Lead) плюс отдельный Piezo-усилитель-симулятор акустики, wah, компрессор, модуляции, детюнеры.",
+      "why": "Прог-метал и шред: плотный ритм, поющие лиды, сжатые чистые. Пьезо-канал делает «акустику» даже с обычными датчиками.",
+      "hear": "«Тугой звук, который режет занятый микс». Ритм-канал плотнее Gojira. Реверб до «органных пэдов», кристальные дилэи. Detuner — фирменный приём.",
+      "diff": "Archetype: Gojira массивнее, Petrucci точнее и артикулированнее. По лидам — лучший в линейке по консенсусу. Fortin NTS Suite — только хэви, Petrucci закрывает весь диапазон.",
+      "sources": [
+        "https://www.reddit.com/r/NeuralDSP/comments/1aq40lc/thoughts_on_archetype_petrucci/",
+        "https://www.reddit.com/r/NeuralDSP/comments/rii32k/john_petrucci_is_the_new_archetype/",
+        "https://sevenstring.org/threads/neural-archetype-john-petrucci.350227/page-7"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "Тугой гейт для ритма.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов JP-2C или Piezo.",
+          "turn": "Rhythm — плотный; Lead — «мгновенный Петруччи из коробки».",
+          "start": "Rhythm 60 %",
+          "tooFar": "Белый (Lead) канал сжат — гейн умеренно."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек + переключатели Tight.",
+          "turn": "Tight-кнопки заменяют громоздкий Mesa pre-EQ.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала (реалистичное поведение).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты + room-микрофоны, встроенные.",
+          "turn": "Room-микрофоны дают воздух.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции + doubler.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Plini": {
+      "what": "Сюита Плини: три усилителя (Clean, Crunch, Lead) от бутик-чистого до современного хайгейна, компрессор, октавер, дилэй и реверб — эталон прог-гитары.",
+      "why": "Прогрессив от эмбиент-чистых до тугого ритма: «тёплый органичный» общий тон. Подводит к звуку Плини без лишних покупок.",
+      "hear": "Clean — стеклянный/джазовый, Crunch — «дорогой бутик» edge-of-breakup, Lead — гладкая современная сатурация. Дилэй перед преампом — фирменный ход.",
+      "diff": "Archetype: Nolly — четыре реальных усилителя, Plini — три авторских. Обзорщики: «Plini — ровно между Petrucci и Henson». Даже блэк-метал держит при правильной настройке.",
+      "sources": [
+        "https://guitarnoodle.com/neural-dsp-archetype-plini-review-guitarnoodle-com/",
+        "https://chernobylaudio.com/blogs/news/neural-dsp-archetype-plini-x-is-actually-an-awesome-black-metal-amp-sim",
+        "https://www.isthisgeargood.com/archetype-plini-x-the-modern-metal-guitarists-ultimate-toolkit/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум на чистых",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн Clean/Crunch/Lead.",
+          "turn": "Crunch — отзывчивый овердрайв; Lead — гладкий современный.",
+          "start": "Crunch 40–60 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты (пресеты часто перегружены эффектами — проверяйте сухим).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Rabea": {
+      "what": "Сюита Рабеа Массада: три усилителя (чистый, кранч, хайгейн) плюс гитарный синтезатор Overlord, фуз, freeze и двойной компрессор — самая «экспериментальная» из Archetype.",
+      "why": "Современный всесторонний тон + звуковой дизайн: синт-слои к гитаре, креативные текстуры. Для прога и djent-тугости.",
+      "hear": "Хайгейн — артикулированный, современный, ясная середина (Gojira брутальнее, Rabea чётче). Чистый — «суховат, полируют педали». Октав+фуз+двойной компресор = толстые тоны.",
+      "diff": "Archetype: Gojira — эталон тяжести; Rabea — ясность и середина + уникальный Overlord-синт. Два V30-кабинета: оригинальный (низ толще) и Nolly (открытее).",
+      "sources": [
+        "https://www.reddit.com/r/NeuralDSP/comments/wggjxk/rabea_first_impressions/",
+        "https://plugincrack.com/vst/neural-dsp-archetype-rabea-x/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн трёх усилителей.",
+          "turn": "Хайгейн-канал — артикулированный ритм и лид.",
+          "start": "50–70 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты: V30 оригинал и V30 Nolly-версия.",
+          "turn": "Nolly-версия — открытее и серединнее.",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход (+ Overlord-синт отдельной секцией).",
+          "turn": "CPU-нагрузка от синт-секции заметна.",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Tim Henson": {
+      "what": "Сюита Тима Хенсона (Polyphia): чистый «белый» усилитель в духе Vox/Matchless, «розовый» Marshall-кранч, акустический симулятор и Multivoicer — полифонический генератор дополнительных голосов.",
+      "why": "Современные чистые тоны (лучшие в линейке по консенсусу), хай-фай артикуляция, эксперименты с гармониями.",
+      "hear": "«Белый» — mid-scooped колокольный чистый; «розовый» — Marshall-кранч от блюза до альт-рока; акустический симулятор — «второй по использованию». Multivoicer — voicer-пэды и верхние голоса.",
+      "diff": "Archetype: Petrucci — лучше по лидам и тяжести; Henson — король чистых. Archetype: Mateus Asato — винтажный подход к чистым, Henson — современный.",
+      "sources": [
+        "https://www.reddit.com/r/NeuralDSP/comments/ouhgqv/archetype_tim_henson/",
+        "https://www.reddit.com/r/NeuralDSP/comments/v7zfms/is_archetype_tim_henson_worth_it_if_i_already_own/",
+        "https://www.reddit.com/r/NeuralDSP/comments/1403tkp/how_would_you_rank_the_plugins/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн белого/розового/акустического каналов.",
+          "turn": "Белый — чистый с головой; розовый — кранч до альт-рока.",
+          "start": "Низкий-средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты + boost-педаль (преимущество перед Petrucci).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход (+ Multivoicer MIDI-управляемый).",
+          "turn": "Голоса Multivoicer расширяются MIDI-аккордами.",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Archetype: Tom Morello": {
+      "what": "Риг Тома Морелло: один усилитель — его Marshall JCM800 конца 80-х, плюс wah, Whammy-подобные питчеры (Wham-1 ±24 полутона и Dive Bomb ±12), дилэй, фазер и EQ.",
+      "why": "Звук Rage Against The Machine: ритм-звук «той самой» яркости и динамики, питч-эффекты как главный инструмент.",
+      "hear": "Пресет Tom Rhythm Sound — мгновенный RATM: агрессивная яркость, быстрая реакция. Больше насыщения, чем «фирменный» звук, не даёт (нет boost-педалей).",
+      "diff": "Единственный Archetype с выраженным pitch-арсеналом: даже Gojira-октавер проще. Усилитель один — противоположность Archetype: Nolly с четырьмя.",
+      "sources": [
+        "https://guitar.com/reviews/effects-pedal/neural-dsp-archetype-tom-morello-review/",
+        "https://finance.yahoo.com/news/tom-morello-guitar-rig-now-135516935.html",
+        "https://note.com/knt_eight_6_4/n/n003bfd825187?hl=en"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн JCM800.",
+          "turn": "Классический кранч: выше 12 часов — хард-рок, но не металл.",
+          "start": "11–13 часов",
+          "tooFar": "Экстрим — не его жанр."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек JCM800.",
+          "turn": "EQ можно как буст (пресетная практика Морелло).",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс JCM800.",
+          "turn": "Яркость — часть фирменного звука.",
+          "start": "Выше среднего",
+          "tooFar": "Резкость."
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинет к JCM800.",
+          "turn": "—",
+          "start": "Заводской",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "Wham-1 и Dive Bomb — с MIDI-педалью выражения раскрываются полностью.",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Diezel VH4": {
+      "what": "Эталонный немецкий хайгейн: 100 Вт на KT77, четыре независимых канала (Clean, Crunch, Mega, Lead), глобальные Presence и Depth, 120 записанных цепей Brainworx через Neve.",
+      "why": "Референс современного рок/метал-гитарного звука с articulate-сатурацией: сложные аккорды читаются даже в плотном гейне.",
+      "hear": "Clean — «Hiwatt/Fender через Plexi» с гейном около 13 часов уходит в кранч; Crunch — блюзовый; Mega — тугой ритм; Lead — больше середины, поющий. Сатурация густая без каши.",
+      "diff": "Diezel Herbert — три канала и больше низа; VH4 — четыре канала и точность. Suhr PT100 — плекси-характер против немецкой точности Diezel.",
+      "sources": [
+        "https://www.brainworx.audio/products/diezel/vh4.html",
+        "https://midi-audio-expert.com/diezel-vh4-plugin-review/",
+        "https://www.reddit.com/r/AmpSims/comments/cfgnrk/brainworx_diezel_vh4_plugin_no_longer_ua_exclusive/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт из FX-стойки Brainworx.",
+          "turn": "Калиброванный вход — половина звука.",
+          "start": "По индикатору",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каждого из 4 каналов (Volume + Gain на канал).",
+          "turn": "Lead: гейн около 13 часов — «рычащий хайгейн» (рекомендация Brainworx).",
+          "start": "По каналу",
+          "tooFar": "На басовитых гитарах низ может «пердеть» на палм-мьютах — фильтруйте."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек канала (свой у каждого).",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Глобальные Presence и Depth (Deep).",
+          "turn": "Deep — управление плотностью низа; подгоняйте после выбора Recording Chain.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер каналов + Volume для матчинга.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "120 Recording Chains: кабинеты + микрофоны + Neve-консоль + аутборд.",
+          "turn": "До 12 микрофонов на кабинет; выбор цепи — главный тембральный шаг.",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны внутри цепей.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + Power Soak (доп. сатурация), фильтры, лоу-фай дилэй.",
+          "turn": "Power Soak — «разгон» без громкости.",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Diezel Herbert": {
+      "what": "Трёхканальный зверь Diezel: 180 Вт, шесть KT77, каналы Clean / Crunch / High Gain, у каждого своя трёхполосная EQ; midcut и Depth. Плагин Brainworx с 120 Recording Chains.",
+      "why": "Огромный низ и современный хэви для настроенных ниже гитар; чистый канал неожиданно роскошен («на грани брейкапа — сладчайший»).",
+      "hear": "Clean — элегантный; Crunch — панчевая атака Diezel; High Gain — плотный, тугой, море дисторшна. Midcut — фирменный скуп середины для риффов.",
+      "diff": "Diezel VH4 — четыре канала и точность; Herbert — три канала, мощнее низ, проще. Пользователи держат оба: VH4 для студии, Herbert для «свит-чистых».",
+      "sources": [
+        "https://www.gearnews.com/brainworx-diezel-herbert-amp-modelling-plugin-goes-native/",
+        "https://www.uaudio.com/uad-plugins/guitar-bass/diezel-herbert-amplifier.html",
+        "https://rekkerd.org/plugin-alliance-launches-diesel-herbert-tube-guitar-amp-plugin/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт FX-стойки.",
+          "turn": "—",
+          "start": "По индикатору",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каждого канала.",
+          "turn": "Clean на грани брейкапа — сладкая зона; High Gain — плотный современный.",
+          "start": "По каналу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Свой трёхполосный EQ на каждый канал.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Presence + Depth + Midcut.",
+          "turn": "Midcut — мгновенный «про-метал» вырез середины.",
+          "start": "Midcut по вкусу",
+          "tooFar": "Сильный midcut — тон теряет тело."
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер каналов.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "120 Recording Chains (включая консоль Neve VXS 72).",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + Power Soak и фильтры.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Diezel Hagen": {
+      "what": "Четырёхканальный Diezel с более открытым современным голосом, чем VH4: Clean, Crunch, Mega, Lead, у каждого своя EQ; два мастера, Deep Function. Плагин Brainworx.",
+      "why": "«Швейцарский нож» рока: лучший чистый среди хайгейн-голов, винтажный кранч от Cream до AC/DC, плотный современный топ. Три эффект-лупы (в железе).",
+      "hear": "Чистый — тёплый и собранный; кранч чистит от ручки громкости гитары; Mega — толстый современный риффинг; Lead — насыщенный без компрессии и каши. Менее сжат, чем VH4, с мощной серединой.",
+      "diff": "Diezel VH4 — стандарт студий; Hagen — открытее и современнее голосом, лучший чистый. Diezel Schmidt — 30-ваттный винтажный вариант; Hagen — полноценный 100 Вт.",
+      "sources": [
+        "https://guitarinteractivemagazine.com/review/diezel-hagen-amp-d54/",
+        "https://equipboard.com/items/diezel-hagen-100w-tube-guitar-head-amp",
+        "https://www.sweetwater.com/store/detail/HagenHead--diezel-hagen-100-watt-4-channel-tube-head/reviews"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "По индикатору",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов.",
+          "turn": "Crunch: от винтажа до насыщенного; Mega — толстый современный риффинг.",
+          "start": "По каналу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Независимая EQ каждого канала (работает по всему диапазону).",
+          "turn": "EQ отзывчива на любой позиции.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Presence + Deep Function (серьёзный бас-отклик).",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Два переключаемых мастера.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains Brainworx.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + FX-стойка.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Diezel Schmidt": {
+      "what": "30-ваттный класс-A Diezel в винтажной одежде: 2,5 канала (независимый чистый, общий dirty + boost), EL34, знаменитый чистый тон и британский кранч.",
+      "why": "Винтажная сторона Diezel: лучший чистый тон марки, «маршаллообразный» кранч, мягкий характер без зажатости.",
+      "hear": "Ощущение «просто правильно»: не саг, не губка, не туго — между. Чистый — огромный с лёгким брейкапом; dirty на максимуме — dimed plexi / ранний JCM800 без потери ясности.",
+      "diff": "Diezel VH4 / Diezel Herbert — мощь и современность; Schmidt — 30 Вт класса A с винтажным британским оттенком. По чистому тону — лучший в семействе.",
+      "sources": [
+        "https://www.rig-talk.com/forum/threads/the-diezel-schmidt-has-landed.60447/",
+        "https://en.audiofanzine.com/tube-guitar-amp-head/diezel/schmidt/",
+        "https://www.rig-talk.com/forum/threads/school-me-on-diezel-amps.85032/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов + boost для соло.",
+          "turn": "Чистый на кранке — стоунер/дум; dirty — от блюза до plexi.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Широко работающая EQ.",
+          "turn": "Отзывчива во всём диапазоне поворота.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains Brainworx.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "ENGL E646 VS": {
+      "what": "Модель ENGL Victor Smolski (Brainworx): четырёхканальный металлический усилитель с кристальным чистым, ретро-кранчем и брутальным хайгейном, Recording Chains и FX-стойка.",
+      "why": "Экстрим-метал и всесторонний гитарный тон: ясность даже на 9 струнах, без цифрового шипения верха.",
+      "hear": "«Этот усилитель КРИЧИТ МЕТАЛЛ»: ясность на высоком гейне, чистый — один из самых чистых. Два мастера A/B. Встроенный дилэй удобен для лидов.",
+      "diff": "Diezel VH4 — немецкая же точность, но характернее по каналам; E646 VS злее и прямолинейнее. ENGL E765 Retro Tube — винтажная противоположность.",
+      "sources": [
+        "https://benonistudio.com/is-this-the-best-guitar-amp-plugin-ever-brainworx-engl-e646-vs/",
+        "http://guitarfiends.com/plugins/brainworx-plugin-alliance-and-uad-engl-e646-plugin-review/",
+        "https://www.gearslutz.com/board/product-alerts-older-than-2-months/1009286-plugin-alliance-releases-engl-amps-native-e765-rt-amp-e646-vs-plugins-bx_tuner.html"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн 4 каналов + Volume на каждый.",
+          "turn": "Хайгейн-каналы держат ясность даже в экстремуме.",
+          "start": "По каналу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек канала.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастера A и B (две громкости пауэр-ампа).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "64–120 Recording Chains (3 кабинета ENGL, до 9 микрофонов, Neve VXS72).",
+          "turn": "Автопрокрутка цепей раз в такт — прослушивание руками свободно.",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + FX-стойка (гейт, фильтры, дилэй, Power Soak).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "ENGL E765 Retro Tube": {
+      "what": "Винтажная сторона ENGL (Brainworx): ретро-ориентированный усилитель 70-х духа — тёплый чистый, органичный кранч, без брутальности. Recording Chains прилагаются.",
+      "why": "Инди, альт-кантри, поп-рок: «великолепное современное звучание классических ретро-усилителей». Для Telecaster и Strat — родная стихия.",
+      "hear": "Тёплая винтажная середина, чистые для стратов, ламповый кранч без зажатости. CPU-требования заметные (по отзывам UAD-версии).",
+      "diff": "ENGL E646 VS — металлический брат; E765 Retro Tube — его полная противоположность по духу. Diezel Schmidt — другой винтаж, немецкий и точнее.",
+      "sources": [
+        "https://www.uaudio.com/pages/engl-e765-rt-reviews",
+        "https://www.uaudio.com/products/engl-e765-rt",
+        "https://www.gearslutz.com/board/product-alerts-older-than-2-months/1009286-plugin-alliance-releases-engl-amps-native-e765-rt-amp-e646-vs-plugins-bx_tuner.html"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "На чистых — выключен.",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов.",
+          "turn": "Кранч органичный, от 12 часов — рок-перегруз.",
+          "start": "30–50 %",
+          "tooFar": "Экстрим — не его жанр."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains (3 кабинета ENGL, Neve).",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Fortin Cali Suite": {
+      "what": "Модифицированный Marshall от Майка Форгина (Neural DSP): три канала (Clean, OD2, OD1), педали Zuul (гейт), Hexdrive и Grind, Violence-переключатель, IR от Nolly.",
+      "why": "«Лучший модифицированный Marshall в цифре»: от чистых винтажных до горячего британского рока и богатого хайгейна.",
+      "hear": "Бесконечные свит-споты: тонкие переключатели Thump и Violence сильно меняют характер. Хорош и как «не совсем металл» — классический рок/хард-рок.",
+      "diff": "Archetype: Gojira — scooped и свободнее гейн; Cali — агрессивная середина и туже. Fortin NTS Suite — старший брат по злобе; Cali — самый универсальный из Fortin.",
+      "sources": [
+        "https://gearspace.com/board/new-product-alert-2-older-threads/1309867-neural-dsp-releases-fortin-cali-suite.html",
+        "https://www.reddit.com/r/NeuralDSP/comments/11j4pcz/is_fortin_cali_suite_an_excellent_plugin_i_just/",
+        "https://www.reddit.com/r/NeuralDSP/comments/161xspj/are_you_happy_with_archetype_morello_mesa_boogie/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт Zuul.",
+          "turn": "Zuul — один из лучших гейтов в ампсимах.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов Clean/OD2/OD1.",
+          "turn": "OD1 — горячий британский; Violence добавляет зла.",
+          "start": "OD1 50–60 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек + Thump-переключатель низа.",
+          "turn": "Thump и Violence — быстрые радикальные изменения тона.",
+          "start": "12 часов, переключатели по вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "IR от Nolly + педали Hexdrive/Grind перед усилителем.",
+          "turn": "Grind на стандартном строе может истончить — он для дропа.",
+          "start": "Стоковый IR",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Fortin NTS Suite": {
+      "what": "Двухканальный Fortin NTS (Neural DSP): свистящий чистый + знаменитый лид-канал с частотно-селективными ручками 6RIND/6IRTH/6AIN, педали Zuul/Hexdrive/Grind.",
+      "why": "Тугой современный хэви: djent, трэш, металкор — «разработанная брутальность» с хирургическим низом.",
+      "hear": "Лид-канал — толстый, насыщенный и гладкий; 6RIND/6IRTH управляют спектром сатурации (стекло-кранч → жирный хайгейн). Моделирование вплоть до подложек выходного трансформатора.",
+      "diff": "Fortin Cali Suite — умереннее и универсальнее; NTS — специализация по злобе. Omega Ampworks Granophyre — сырой и тёмный, NTS — тугой и точный.",
+      "sources": [
+        "https://fortinamps.com/blogs/news/fortin-nameless-vs-fortin-nts-which-neural-dsp-suite-is-right-for-you",
+        "https://neuraldsp.com/plugins/fortin-nts-suite",
+        "https://plugincrack.com/vst/neural-dsp-fortin-nameless-suite-x/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт Zuul.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн чистого и лид-каналов.",
+          "turn": "Лид: 6AIN + 6RIND/6IRTH вместе формируют характер сатурации.",
+          "start": "6AIN 50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек + 6RIND/6IRTH (частотно-селективный гейн).",
+          "turn": "6RIND — низовая сатурация, 6IRTH — верхняя: от стеклянного кранча до жирного хайгейна.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер канала.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты + Zuul/Hexdrive/Grind перед усилителем.",
+          "turn": "—",
+          "start": "Стоковый",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход (Standalone-режим для практики).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Friedman Buxom Betty": {
+      "what": "Модель Friedman Buxom Betty (Brainworx): комбо на двух EL34 с динамичными чистыми и кранчем, pedal-platform характером и встроенным ревербом.",
+      "why": "Чистые/полугрязные тоны с живой динамикой: синглы раскрываются, педали оживают. «Самый юзабельный» чистый/кранч в ряду ампсимов Brainworx.",
+      "hear": "Тугой, немедленный бас; ясность по струнам; с ручки громкости гитары великолепно чистится. Много баса по природе — следите за миксом.",
+      "diff": "Friedman Smallbox 50 — плекси+BE в одном; Buxom Betty — чистая платформа под педали. Suhr Badger 30 — похожая идея класс-А кранча.",
+      "sources": [
+        "https://www.production-expert.com/production-expert-1/2018/2/14/universal-audio-release-v95-with-ada-flanger-buxom-betty-amp-and-helios-type-69-plug-ins",
+        "https://uadforum.com/general-discussion/35620-friedman-buxom-betty-thanks-bx-ua-2.html",
+        "https://www.thegearpage.net/board/index.php?threads/friedman-buxom-betty-owners-thread.1849018/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Выкл на чистых",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов.",
+          "turn": "До 12 часов — чистые, выше — кранч-платформа.",
+          "start": "30–50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек + presence/bright колпачки.",
+          "turn": "Bright — «пару ароматов чистого в одном».",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер (любит громкость — в плагине не проблема).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains + встроенный реверб усилителя.",
+          "turn": "Реверб скромный по глубине.",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + HPF (pre) для жирных гитар.",
+          "turn": "HPF Pre решает проблему избытка низа.",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Friedman Dirty Shirley": {
+      "what": "Модель Friedman Dirty Shirley (Brainworx): винтажный британец с жирным кранчем — JTM45/Plexi-дух в современном исполнении.",
+      "why": "Классик-рок и блюз-рок кранч: «та самая» винтажная троица Marshall-характера от чистого до хард-рока.",
+      "hear": "Жирный, благородный гейн — от JTM в нижней зоне до JCM/Silver Jubilee в верхней; сжатие мягкое, прозрачность сохраняется.",
+      "diff": "Friedman Smallbox 50 — плекси+BE каналы; Dirty Shirley — весь в кранч-зоне винтажа. Fortin Cali Suite — модифицированный Marshall жёстче; Shirley — душевнее.",
+      "sources": [
+        "https://www.sweetwater.com/store/detail/DirtyShirleyOD--friedman-dirty-shirley-overdrive-pedal/reviews",
+        "https://www.mylespaul.com/showcase/friedman-dirty-shirley-overdrive-plus-video-demo.10/reviews/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Выкл/минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн канала.",
+          "turn": "Низ — JTM-винтаж, верх — JCM-энергия; Tight-переключатель убирает губчатый бас.",
+          "start": "40–60 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек (EQ чувствительная).",
+          "turn": "Малые движения слышны сразу.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс + Tight.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains Brainworx.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Friedman JJ-100": {
+      "what": "Сюита Джерри Кантрелла (Alice in Chains): 100 Вт на EL34, грязный канал на базе Brown Eye + JBE-буст, тёмный тугой характер и чистый с большим запасом.",
+      "why": "Гранж/альт-метал гитара 90-х: насыщенный, но разборчивый грязный канал; соло с сустейном без шипения.",
+      "hear": "«Тугой низ, жирный кранч, никаких хриз на верху»: сатурация гладкая, аккорды слышны даже при полном гейне. JBE добавляет сжатия и сатурации грязному каналу.",
+      "diff": "Friedman Pink Taco — 20-ваттная версия того же духа; JJ-100 — полноразмерный signature. По характеру темнее типичного Friedman BE.",
+      "sources": [
+        "https://sevenstring.org/threads/new-rig-friedman-jj100-jerry-cantrell-head-2x12-cab.298709/",
+        "https://www.sweetwater.com/store/detail/JJ-100--friedman-jj-100-jerry-cantrell-signature-100-watt-2-channel-tube-head-with-boost/reviews",
+        "https://www.tone3000.com/tones/aaf-friedman-jj100-custom-jbe-4x12-v30-mesa-os-6635"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн чистого и грязного (BE/JBE) каналов.",
+          "turn": "JBE-буст — больше сатурации и компрессии; 3-позиционный Bright на верх.",
+          "start": "Грязный 50–60 %, JBE по вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс + Bright 3 позиции.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер с плавной конусностью.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains Brainworx.",
+          "turn": "—",
+          "start": "V30-цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Friedman Pink Taco": {
+      "what": "Компактный 20-ваттный Friedman (Brainworx): хот-роддед Plexi/JCM800-характер в миниатюре на EL84 — «та же» энергия при меньшей громкости.",
+      "why": "Студийный винтаж-рок: от Jimmy Page на грани до раннего Van Halen и дальше до grindy-метала на максимуме.",
+      "hear": "«Жевательный плекси» на 12 часах; гейн на 10 — edge-of-breakup; на 14 — хот-роддед плекси; максимум — grindy AIC/Deftones-территория. Тугой, без шипения.",
+      "diff": "Friedman Smallbox 50 — 50 Вт и два канала (Plexi+BE); Pink Taco — одно-канальный компакт. Friedman JJ-100 — темнее и тяжелее.",
+      "sources": [
+        "https://www.thefretboard.co.uk/discussion/5135/friedman-pink-taco-holy-cow-batman",
+        "https://forum.seymourduncan.com/threads/the-big-friedman-pink-taco-review-commentary-audio-photo.269863/",
+        "https://www.mylespaul.com/threads/nad-friedman-pink-taco.309981/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн (одноканальная схема).",
+          "turn": "10 часов — Page/Hendrix; 14 — EVH; максимум — метал без fizz.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер (20 Вт — крути смело).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains (1x12 родной кабинет).",
+          "turn": "—",
+          "start": "1x12-цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + прозрачная петля эффектов.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Friedman Smallbox 50": {
+      "what": "Модель Friedman Smallbox 50 (Brainworx): два переключаемых канала — Plexi и Brown Eye, каждый со своим мастером; 3-позиционный bright на плекси-канале.",
+      "why": "«Один усилитель на всё»: от чистого плекси-хедрума и 70-х кранча (Plexi) до тугой насыщенной современности (BE). Отлично берёт педали.",
+      "hear": "Plexi-канал: чисто → 70-рок кранч; с овердрайвом — 80-е хард-рок. BE — тугая сатурация фирменного Friedman-звука. Ручки очень отзывчивы.",
+      "diff": "Friedman Dirty Shirley — винтаж-кранч без BE-канала; Smallbox — оба мира. Suhr PT100 — трёхканальная альтернатива с плекси-трансформатором.",
+      "sources": [
+        "https://rig-talk.com/forum/viewtopic.php?f=3&t=155059",
+        "https://www.thomannmusic.com/friedman_small_box.htm",
+        "https://www.sweetwater.com/store/detail/SmallBoxC--friedman-smallbox-50-watt-1x12-inch-tube-combo-amp/reviews"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каждого канала.",
+          "turn": "Plexi: гейн вверх + громкость гитары вниз = чистые. BE — тугая сатурация.",
+          "start": "Plexi 40 %, BE 50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек каналов.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс + Bright (3 позиции, только Plexi).",
+          "turn": "Bright: от BE-подобного до звенящего.",
+          "start": "Позиция 1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Свой мастер на канал.",
+          "turn": "—",
+          "start": "Сбалансировано между каналами",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + прозрачная петля.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Suhr Badger 30": {
+      "what": "Модель Suhr Badger 30 (Brainworx): одно-канальный class-A кранч с power scaling, интерактивной EQ и выдающейся чувствительностью к динамике игры.",
+      "why": "Кранч «на грани»: играешь тише — чисто, копаешь — crunch. Ручка громкости гитары работает как второй канал.",
+      "hear": "Плекси-намёк с искрой, «сливовый» чистый на синглах; к половине гейна — AC/DC; выше 7 — быстро становится flubby (басс вниз). Реакция на громкость гитары — лучшая в классе.",
+      "diff": "Friedman Buxom Betty — тоже pedal-platform, но американнее; Badger 30 — британнее и интерактивнее. Suhr PT100 — полный набор каналов против одного.",
+      "sources": [
+        "https://www.thefretboard.co.uk/discussion/95595/suhr-badger-30-should-i",
+        "https://www.thefretboard.co.uk/discussion/12378/suhr-badger-30",
+        "https://www.rig-talk.com/forum/threads/anyone-here-with-suhr-badger-experience.165759/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн (один канал).",
+          "turn": "4 — рабочий кранч + педали; выше 7 — прижать bass.",
+          "start": "3–5",
+          "tooFar": "Flubby низ на высоком гейне."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Интерактивная EQ (работает по всему диапазону).",
+          "turn": "Bass вниз лечит рыхлость на высоком гейне.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс + Power Scaling.",
+          "turn": "Power Scaling — перегруз при малой громкости (в плагине — тембральная опция).",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер (прекрасная конусность).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Suhr PT100": {
+      "what": "Модель Suhr PT100 Pete Thorn (Brainworx): трёхканальный 100-ваттный signature с плекси-трансформатором — американский чистый, британский винтаж, экстремальный хайгейн; 120 Recording Chains.",
+      "why": "Тур-машина Пита Торна в цифре: от искристого чистого до толстого сочного хайгейна с сустейном, плюс FX-стойка Brainworx.",
+      "hear": "Канал 1 — американский чистый с кранч-режимами; 2 — британский винтаж с добавкой гейна; 3 — толстый хайгейн, богатый гармониками. Feedback и Presence — точная подстройка.",
+      "diff": "Friedman Smallbox 50 — два канала; PT100 — три + плекси-трансформатор. Diezel VH4 — немецкая школа; PT100 — американская интерпретация британского.",
+      "sources": [
+        "https://www.guitarworld.com/news/plugin-alliance-pete-thorn-suhr-pt100",
+        "https://www.gearnews.com/new-from-plugin-alliance-the-suhr-pt100-pete-thorns-signature-plug-in/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн трёх каналов.",
+          "turn": "—",
+          "start": "По каналу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Свой трёхполосный EQ на канал.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Presence + Feedback-контроль.",
+          "turn": "Feedback — глубина петли обратной связи (упругость).",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер каналов.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "120 IR: бутик-кабинеты + винтажные микрофоны + консоли.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + FX-стойка (гейт, фильтры, Power Soak).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Suhr Koji Comp": {
+      "what": "Модель педали-компрессора Suhr Koji (Brainworx): компрессор для гитары с Blend, голосовым переключателем (прозрачный → vintage squash) и подсветкой верха.",
+      "why": "Гитарная динамика под контролем: от прозрачного выравнивания до чикен-пикинга squash и сустейна для лидов.",
+      "hear": "Тихий, чистый; voice-свитч добавляет стеклянный верх — мёртвые струны оживают. Прозрачная зона компактна (7–9 часов по отзывам), к полудню — уже squash.",
+      "diff": "В отличие от студийных компрессоров (Waves Renaissance Compressor), это педальная логика: минимум ручек, Blend для параллельности. Smashburger Compressor — FET-компрессор, Koji — оптическая педаль.",
+      "sources": [
+        "https://equipboard.com/items/suhr-koji-comp",
+        "https://www.thegearpage.net/board/index.php?threads/is-suhr-koji-compressor-pedal-the-most-transparent-and-quietest-compare-to-other-comp-pedals.1958489/",
+        "https://www.acousticguitarforum.com/forums/showthread.php?t=375934"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход (чувствительность).",
+          "turn": "Hot-гитары могут перегружать — следите за индикатором.",
+          "start": "По индикатору",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Comp — глубина сжатия.",
+          "turn": "7–9 часов — прозрачно; полдень — squash.",
+          "start": "8–9 часов",
+          "tooFar": "Дальше полудня — плотно зажато."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Voice-переключатель: добавка верха.",
+          "turn": "Стеклянный boost против глушения от компрессии.",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Level — выходная громкость.",
+          "turn": "—",
+          "start": "По bypass",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + Blend (мик сухого и сжатого).",
+          "turn": "Blend — главный секрет естественности.",
+          "start": "Blend 50 %",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Soldano SLO-100": {
+      "what": "Модель Soldano SLO-100 (Neural DSP): классический хот-роддед-американец 80-х — толстые низ-середина, поющие лиды, отличные чистые. Обновление X добавляет эффекты и совместимость с Quad Cortex.",
+      "why": "Хард-рок/метал 80-х и не только: «от Clapton до Contortionist». Квад-трекинг с ним — стена звука.",
+      "hear": "Супер-толстые низ-середина, тяжёлый низ; сатурация плотная, но определённая. Чистый — искристый с синглами (тихий по уровню — компенсируйте). Любимый овердрайв 2 (OCD-клон).",
+      "diff": "Archetype: Petrucci — модерн-прог; SLO — классический американский свинец. Fortin Cali Suite — модифицированный британец; SLO — американская школа хот-роддинга.",
+      "sources": [
+        "https://cmross.substack.com/p/neural-dsp-soldano-slo-100x",
+        "https://www.reddit.com/r/NeuralDSP/comments/1kemzwd/the_slo_100_aahhhhh/",
+        "https://www.reddit.com/r/NeuralDSP/comments/t205is/working_on_a_heavy_one_as_usual_using_the_soldano/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн каналов Clean/Crunch/Overdrive.",
+          "turn": "OD — плотный свинец; низ-средний гейн — хрустящий без грязи.",
+          "start": "OD 50–60 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "Середина — его сила: не скупать.",
+          "start": "12 часов, mid выше",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "Верх-шипение «как у хорошего Marshall» — часть характера.",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер каналов.",
+          "turn": "—",
+          "start": "Сбалансировано (чистый тише — поднять)",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты + OD2 (OCD-стиль) в пре-эффектах.",
+          "turn": "—",
+          "start": "Стоковый",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход (standalone-режим есть).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Tone King Imperial MKII": {
+      "what": "Модель Tone King Imperial MKII (Neural DSP): 20-ваттный бутик-комбо — Rhythm и Lead каналы, встроенные спринг-реверб и bias-модулированное тремоло, BBD-хорус и стерео-дилэй.",
+      "why": "Винтажные чистые и edge-of-breakup American-голоса: «эталонные чистые» с настоящим сагом пауэр-ампа. Аттенюатор — как тембральная опция.",
+      "hear": "Rhythm-канал — американская ясность; перегруз — «шерстяные» низ-середины; тремоло и реверб приклеены к гитаре лучше отдельных плагинов. Тремоло — гипнотическое.",
+      "diff": "Archetype: Tim Henson — современный чистый; Imperial — винтажный с сагом. Friedman Buxom Betty — pedal-platform; Imperial — самодостаточный комбо с эффектами.",
+      "sources": [
+        "https://tonalyst.com/neural-dsp-tone-king-review",
+        "https://www.reddit.com/r/NeuralDSP/comments/tbr3tg/its_the_tone_king_imperial_mkii/",
+        "https://neuraldsp.com/news/tone-king-imperial-mkii"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Выкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн Rhythm/Lead.",
+          "turn": "Rhythm — чистые/грань; Lead — винтажный овердрайв.",
+          "start": "Rhythm 30–40 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Аттенюатор (компенсирован по уровню).",
+          "turn": "Используйте как тембр: взаимодействие с пауэр-ампом смоделировано.",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер каналов.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты + room-микрофоны IR.",
+          "turn": "—",
+          "start": "Стоковый",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + спринг-реверб, тремоло, BBD-хорус, стерео-дилэй.",
+          "turn": "Тремоло bias-модулированное — живее пост-обработки.",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Omega Ampworks Granophyre": {
+      "what": "Модель Omega Ampworks Granophyre (Neural DSP): одноканальный сырой современный хайгейн без компромиссов — тяжёлый, тёмный, «на грани срыва динамиков».",
+      "why": "Дум/пост-метал и всё, где нужен не «тугой дежент», а сырая давящая стена. Минимализм: один канал, один фокус.",
+      "hear": "Отличительная давящая dense-сатурация, темнее Mesa Dual Rec; low-режим с малым гейном даёт неожиданно хорошие чистые/кранчи. Тугой, сухой, артикулированный.",
+      "diff": "Fortin NTS Suite — хирургическая тугость; Granophyre — сырая масса. Archetype: Gojira — эффектный комбайн; Granophyre — один совершенный звук.",
+      "sources": [
+        "https://www.reddit.com/r/NeuralDSP/comments/1cl82fo/loving_the_omega_granophyre_for_crushing/",
+        "https://gearspace.com/board/product-alerts-older-than-2-months/1298755-new-neural-dsp-omega-ampworks-granophyre.html"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн (low/high режимы).",
+          "turn": "Low + маленький гейн + большой level — чистые/кранч сюрпризом.",
+          "start": "High 50–60 %",
+          "tooFar": "Экстрим — сознательная грязь."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Презенс/резонанс.",
+          "turn": "—",
+          "start": "Умеренно",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинеты (тюнер прилагается).",
+          "turn": "—",
+          "start": "Стоковый",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Gas Can Amp": {
+      "what": "Плагин Carve Audio по мотивам редкого батарейного усилителя «The Can» (первая пластинка Foo Fighters): грубый, жужжащий дисторшн с расширенной EQ и гейтом.",
+      "why": "Характерный lo-fi-грайт для гитар, вокала, барабанов и клавиш: след, который выделяет дорожку из толпы.",
+      "hear": "Сырой buzz и агрессия оригинала, но с современным контролем тона. Барретт Джонс (Foo Fighters, Nirvana): «очень близко к оригиналу».",
+      "diff": "Не универсальный ампсим вроде TH-U / TH-U Premium: Gas Can — один специфический характер. Ближе к креативному дисторшну (Soundtoys Decapitator), но с амп-антропологией.",
+      "sources": [
+        "https://www.noizefield.com/news/carve-audio-gas-can-amp-plugin-iconic-gritty-tone",
+        "https://rekkerd.org/carve-audio-releases-gas-can-amp-guitar-amplifier-effect-plugin/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт (грязь требует управления).",
+          "turn": "Гейт держит жужжание между нотами.",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Глубина грубого перегруза.",
+          "turn": "Больше — злее buzz.",
+          "start": "30–50 %",
+          "tooFar": "Максимум — нечитаемая грязь."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Расширенная EQ (главное отличие от оригинала).",
+          "turn": "Выровняйте под микс.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинет/IR секция.",
+          "turn": "—",
+          "start": "Стоковый",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны/позиции.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Ampeg B-15N": {
+      "what": "Модель легендарного flip-top комбика Ampeg B-15N (Brainworx): 30-ваттный ламповый басовый усилитель 60-х с 15\" динамиком, двумя режимами цепи (1964 cathode-bias и 1966 fixed-bias) и Baxandall-EQ.",
+      "why": "Классический студийный бас: Motown/Stax-теплота, полный поддерживающий низ без грязи, естественная ламповая компрессия. R&B, соул, фанк, инди.",
+      "hear": "Мягкая естественная компрессия, «дышащая» нота; 1966-режим + Jazz-бас + драйв — территория Дональда «Дака» Данна. Активные современные басы держит лучше, чем ждёшь.",
+      "diff": "Ampeg V-4B — 100-ваттный ламповый рок-бас; B-15N — компактный студийный классик. Overloud Mark Studio 2 — современный Markbass-характер против винтажа Ampeg.",
+      "sources": [
+        "https://pluginerds.com/brainworx-ampeg-b-15n-review/",
+        "https://www.musicradar.com/reviews/tech/universal-audio-ampeg-b-15n-642954",
+        "https://pluginerds.com/14-best-bass-amp-vst-plugins/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт FX-стойки Brainworx.",
+          "turn": "—",
+          "start": "Выкл/минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн: на грани — винтажный рык.",
+          "turn": "Малый гейн — чистая Motown-зона; выше — controlled growl.",
+          "start": "30–40 %",
+          "tooFar": "Глубокий драйв — вне характера."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Baxandall-EQ (плавные музыкальные кривые).",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Переключатель 1964/1966 цепи.",
+          "turn": "1964 — мягче и круглее; 1966 — туже и собраннее.",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость (Volume).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "42 Recording Chains (4 кабинета, Neve).",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + Power Soak, HPF/LPF, гейт.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Ampeg SGT-DI": {
+      "what": "Модель Ampeg SGT-DI (Brainworx): современный басовый преамп/DI с SVT/B15-гранью, sweepable-серединой, компрессором, ультра-переключателями и IR-кабинетами.",
+      "why": "Рабочая лошадка басиста: DI-тон Ampeg + перегруз SGT в одном, от чистого до рычащего. Студия и живо.",
+      "hear": "Классический преамп Ampeg с шагом выше SCR-DI (благодаря перестраиваемой середине). Ultra Lo/Hi — быстрые характеры; SGT-цепь — от лёгкого буста до полного рыка.",
+      "diff": "Ampeg B-15N — винтажный комбик; SGT-DI — современная педаль-преамп с двумя характерами (SVT/B15 grit). Darkglass Ultra — современный метал-рык против амтеговского тепла.",
+      "sources": [
+        "https://www.talkbass.com/threads/ampeg-sgt-di.1601823/page-38",
+        "https://www.reddit.com/r/Bass/comments/1o5bkxe/thoughts_on_ampeg_sgtdi/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход (−15 dB pad для активных басов).",
+          "turn": "—",
+          "start": "По индикатору",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн преампа + SGT-цепь (объёмная ручка).",
+          "turn": "SGT как лёгкий буст или полный перегруз; три ручки громкости — балансируйте.",
+          "start": "SGT как лёгкий буст",
+          "tooFar": "Три громкости сразу вверх — хаос уровней."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "EQ с перестраиваемой серединой + Ultra Lo/Hi.",
+          "turn": "Ultra Lo — плотный суб-низ; Ultra Hi — читаемость.",
+          "start": "12 часов, Ultra по вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер/DI-уровень.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "IR-кабинеты (1x15 и 1x12 — лучшие по отзывам).",
+          "turn": "8x10-импульсы гудят — проверяйте.",
+          "start": "1x15",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + встроенный компрессор.",
+          "turn": "Компрессор простой — деликатно.",
+          "start": "Компрессор почти выкл",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Ampeg SVT-3PRO": {
+      "what": "Модель гибридного SVT-3PRO (Brainworx): ламповый преамп + MOSFET-пауэр-секция на 450 Вт, 9-полосный графический EQ, перестраиваемая середина, Ultra Lo/Hi.",
+      "why": "Классический Ampeg-звук без ламповых хлопот: тепло преампа + надёжность транзисторов. Студия и сцена, рока и не только.",
+      "hear": "Тёплый 70-е-дух с панчем; гейн на грани (LED peak на громких нотах) — фирменная «кусающаяся» середина. Графический EQ доводит тон.",
+      "diff": "Ampeg SVT-4PRO — 1200 Вт и два усилителя; SVT-3PRO — классика одного канала. Ampeg SVT-7PRO — современный Class D потомок.",
+      "sources": [
+        "https://equipboard.com/items/ampeg-svt-3-pro",
+        "https://www.kvraudio.com/forum/viewtopic.php?t=530029",
+        "https://gearspace.com/board/reviews/704958-svt-3pro-450-watt-tube-preamp-bass-head.html"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход (−15 dB pad, bright).",
+          "turn": "Peak-LED: полный на громких нотах, чуть-чуть на тихих — рабочая точка гейна.",
+          "start": "Гейн чуть выше 12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн лампового преампа.",
+          "turn": "На грани клипа — punch и mid-bite.",
+          "start": "По peak-LED",
+          "tooFar": "Постоянный клип — грязь."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Ротари-EQ + 9-полосный графический + выбор частоты середины.",
+          "turn": "Селектор середины (220 Гц–3 кГц) усиливает нужную зону вместо графика.",
+          "start": "12 часов, график нейтрально",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Ultra Lo (суб-низ) и Ultra Hi.",
+          "turn": "Ultra Lo — плотный подвал.",
+          "start": "Ultra Lo вкл",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains Brainworx.",
+          "turn": "—",
+          "start": "4x10 + 1x15-цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + FX-стойка.",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Ampeg SVT-4PRO": {
+      "what": "Модель SVT-4PRO (Brainworx): 1200-ваттная голова с двумя внутренними усилителями (моно/стерео до 2 Ом), огромным чистым запасом и 9-полосным графическим EQ.",
+      "why": "Когда нужен чистый артикулированный бас-монстр: сцены, фестивали, активные басы. Это не «фирменный рык», а чистая мощь и хедрум.",
+      "hear": "Супер-массивный низ, супер-чисто, супер-динамично. Blend на овердрайв-канале добавляет текстуру фингерстайлу или рык медиатором без потери ясности.",
+      "diff": "Ampeg SVT-3PRO — 450 Вт и «вкуснее» середина; SVT-4PRO — мощнее и стерильнее. Ampeg V-4B — ламповое тепло против транзисторной мощи.",
+      "sources": [
+        "https://www.talkbass.com/reviews/ampeg-svt-4-pro.230/",
+        "https://www.sweetwater.com/store/detail/SVT4Pro--ampeg-svt-4pro-1200-watt-tube-preamp-bass-head/reviews",
+        "https://www.musicngear.com/ampeg-svt-4-pro/reviews"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход (Input 2 на −6 dB для горячих активных).",
+          "turn": "—",
+          "start": "Input 1",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн + овердрайв-канал с Blend.",
+          "turn": "Blend: немного драйва для текстуры, много — рык.",
+          "start": "Blend 20–30 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "EQ + pull-Deep/Bright, 9-полосный график, mid-частота на OD-канале.",
+          "turn": "Deep (pull) — быстрый низовый характер.",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер (pull-to-mute).",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains (8x10-класс).",
+          "turn": "—",
+          "start": "8x10-цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход (+ моно-мост/стерео в оригинале).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Ampeg SVT-7PRO": {
+      "what": "Модель SVT-7PRO (Brainworx): лёгкий Class D наследник серии — ламповый преамп, 1000 Вт, встроенный прозрачный компрессор, mid-селектор на 5 частот.",
+      "why": "Современный Ampeg-гейн без веса железа: рок-бас с фирменным зерном, надёжный компрессор в комплекте.",
+      "hear": "Знакомый SVT-грайн в духе SVT-3/4PRO; гейн в потолок — приятный овердрайв. EQ рабочая, но не хирургическая (по отзывам — «средняя»).",
+      "diff": "Ampeg SVT-3PRO — классический гибрид; SVT-7PRO — та же школа, легче и мощнее. Darkglass Ultra — совсем другой (современно-металлический) характер.",
+      "sources": [
+        "https://www.zzounds.com/productreview--AMPSVT7PRO",
+        "https://en.audiofanzine.com/bass-guitar-amp-head/ampeg/svt-pro-series-svt-7-pro/",
+        "https://onlybass.com/topic/51613-ampeg-svt-7-pro/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход с peak/mute LED и −15 dB.",
+          "turn": "—",
+          "start": "По индикатору",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн преампа (лампа).",
+          "turn": "Выкрутить — приятный овердрайв.",
+          "start": "30–50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "EQ: bass 40 Гц, mid-селектор 220 Гц–3 кГц (5 позиций), treble 4 кГц.",
+          "turn": "Mid-селектор — главный тональный инструмент.",
+          "start": "Mid 800 Гц",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Ultra Hi/Lo.",
+          "turn": "—",
+          "start": "По вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер + FX mix.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Recording Chains.",
+          "turn": "—",
+          "start": "Стоковая цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях.",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + встроенный компрессор (прозрачный).",
+          "turn": "Ручка Compression + threshold-LED.",
+          "start": "Компрессор умеренно",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Ampeg V-4B": {
+      "what": "Модель лампового V-4B 1971 года (Brainworx): 100 Вт на 6L6, тот же преамп, что у SVT, трёхполосная EQ с переключаемой серединой, Ultra Lo/Hi, 65 Recording Chains.",
+      "why": "Ламповый бас для рока: толстый тёплый тон с uncompromising низом, естественная сатурация, «знаковые» переключатели.",
+      "hear": "Густой ламповый тон с честным низом; гейм на кранке — рык с чёткими гармониками. Ultra Hi + SM57/R84 на 4x10 — режущие верхние середины без buzz.",
+      "diff": "Ampeg B-15N — 30-ваттный студийный винтаж; V-4B — 100 Вт рока. Ampeg SVT-3PRO — гибрид; V-4B — полностью ламповый.",
+      "sources": [
+        "https://midi-audio-expert.com/2025/05/01/ampeg-v-4b-plugin-review/",
+        "https://www.pluginboutique.com/products/11342-Ampeg-V-4B"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Выкл/минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн преампа SVT-типа.",
+          "turn": "Малый — чистая теплота; кранка — винтажный рык.",
+          "start": "40–50 %",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "EQ с mid-селектором (220 Гц/800 Гц/3 кГц).",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Ultra Lo (+2 dB @ 40 Гц, −11 dB @ 500 Гц) и Ultra Hi (+7 dB @ 8 кГц).",
+          "turn": "Ultra Lo одновременно поднимает подвал и убирает мутность середины.",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "65 Recording Chains (1x12, 2x12, 8x10 кабинеты).",
+          "turn": "—",
+          "start": "4x10-цепь",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "Микрофоны в цепях (SM57+R84 — проверенная пара).",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + FX-стойка (Power Soak, фильтры, horn on/off).",
+          "turn": "—",
+          "start": "0 dB",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Darkglass Ultra": {
+      "what": "Два преампа Darkglass в одном плагине (Neural DSP × Darkglass): Microtubes B7K Ultra (агрессивный современный метал-рык) и Vintage Ultra (тёплый органичный). 4-полосная EQ, Grunt и Attack переключатели, кабинет-сим.",
+      "why": "Бас для метала/хардкора/панка: кланка-атака, читаемость в плотном миксе, от винтажного тепла до современного зла. Работает и не только на басу.",
+      "hear": "B7K: острый, современный, больше низа и агрессии при тех же настройках. Vintage: мягче, лоуфай-винтаж, середина и верх выше. Attack Boost вытягивает плак атаки натурально.",
+      "diff": "Ampeg SGT-DI — винтажное тепло Ampeg; Darkglass — современная школа. В плагине есть стерео-режим и выбор качества оверсемплинга — удобств больше, чем в железе.",
+      "sources": [
+        "https://pluginerds.com/neural-dsp-darkglass-ultra-review/",
+        "https://djbooth.net/pro-audio/2018-08-28-neural-dsp-darkglass-ultra-review/",
+        "https://pluginoise.com/neural-dsp-parallax-vs-darkglass/"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт.",
+          "turn": "—",
+          "start": "Средний",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Drive (глубина перегруза) + Blend (мик чистого).",
+          "turn": "Blend держит низ чистым, Drive добавляет рык — главная пара ручек.",
+          "start": "Drive 30–40 %, Blend 50 %",
+          "tooFar": "Drive без Blend — рваный низ."
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "4-полосная полупараметрическая EQ.",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Grunt (низ в клиппинг: 3 уровня) и Attack (верх: Boost/Flat/Cut).",
+          "turn": "Grunt — плотность подвала; Attack Boost — плак и читаемость.",
+          "start": "Grunt I, Attack Flat",
+          "tooFar": "Grunt III + Attack Boost — очень злой фронт."
+        },
+        {
+          "name": "Master",
+          "plain": "Level + Master Volume.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "Кабинет-сим (соответствует железу B7K/Vintage).",
+          "turn": "—",
+          "start": "Стоковый",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "—",
+          "turn": "—",
+          "start": "—",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + стерео-режим и качество (low/mid/high оверсемплинг).",
+          "turn": "High-качество — для финала, low — для экономии CPU.",
+          "start": "Mid качество",
+          "tooFar": "—"
+        }
+      ]
+    },
+    "Mark Studio 2": {
+      "what": "Басовая линейка Markbass от Overloud: шесть усилителей (включая трубный Classic 300 и модульный MoMark), девять кабинетов, педальная секция (компрессор, октавер, env-фильтр, дисторшн, хорус) и Ultra-кнопка сабов.",
+      "why": "Современный добротный бас-тон вне Ampeg-школы: быстро, предсказуемо, «сидит в песне». Хорош и для синт-баса.",
+      "hear": "Маркбассовский панч и собранность: от пульсирующих сабов (Ultra) до яркого/жужжащего. В миксе не распускается, но и не DI-безличность.",
+      "diff": "Ampeg B-15N — винтажная противоположность; Mark Studio 2 — современная нейтрально-панчевая школа. Darkglass Ultra — для злых жанров; Mark — для универсальной добротности.",
+      "sources": [
+        "https://note.com/fortune_field_sw/n/nbb2d6ccc2e4e?hl=en",
+        "https://www.musicradar.com/reviews/tech/overloud-mark-studio-2-566409",
+        "https://www.kvraudio.com/product/mark-studio-2-by-overloud"
+      ],
+      "controls": [
+        {
+          "name": "Input / Gate",
+          "plain": "Вход и гейт педальной секции.",
+          "turn": "—",
+          "start": "Минимум",
+          "tooFar": "—"
+        },
+        {
+          "name": "Gain / Drive",
+          "plain": "Гейн выбранной головы (6 моделей).",
+          "turn": "Classic 300 — ламповый тёплый; MoMark — модульная гибкость.",
+          "start": "По усилителю",
+          "tooFar": "—"
+        },
+        {
+          "name": "Bass / Mid / Treble",
+          "plain": "Тон-стек (у Markbass характерные фильтры).",
+          "turn": "—",
+          "start": "12 часов",
+          "tooFar": "—"
+        },
+        {
+          "name": "Presence / Resonance",
+          "plain": "Ultra-кнопка — супер-сабы.",
+          "turn": "Ultra добавляет подвала (фирменная фишка Markbass).",
+          "start": "По вкусу",
+          "tooFar": "Сабы перекрывают микс."
+        },
+        {
+          "name": "Master",
+          "plain": "Мастер-громкость.",
+          "turn": "—",
+          "start": "Сбалансировано",
+          "tooFar": "—"
+        },
+        {
+          "name": "Cab / IR",
+          "plain": "9 кабинетов (1x12–8x10).",
+          "turn": "—",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mic / Position",
+          "plain": "7 микрофонов, позиция, тыл + инверсия фазы.",
+          "turn": "Тыл-микрофон — глубина.",
+          "start": "Спереди по центру",
+          "tooFar": "—"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход + педали: компрессор, октавер, env-фильтр, дисторшн, хорус.",
+          "turn": "Педали встроены — не нужен отдельный стек.",
+          "start": "0 dB, педали по вкусу",
+          "tooFar": "—"
+        }
+      ]
     }
   },
   "families": {}
