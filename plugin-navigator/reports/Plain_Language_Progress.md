@@ -29,7 +29,7 @@
 
 ## Прогресс
 
-Сводка: **365/1543 карточек (23,7 %), 2367 ручек** — партии 1–10 (все с блоком diff, все по строгому режиму источников). Курированные плагины с ручками (guide.controls) ЗАКРЫТЫ ПОЛНОСТЬЮ: 365/365. Остаток — 1178 авто-карточек Cubase без guide.controls (вопрос о них — пользователю).
+Сводка: **394/1543 карточек (25,5 %), 2547 ручек** — партии 1–11. Курированные плагины с ручками (guide.controls) закрыты полностью: 365/365. Решение пользователя (29.10.2026, позднее): все 1178 авто-карточек делаются ПОЛНЫМИ (what/why/hear/diff/sources + ручки по обзорам, где панель известна) со строгим режимом поиска — вопросов больше не задавать.
 
 - [x] Инфраструктура: схема, слияние, UI, тест, счётчики (28.10.2026)
 - [x] Партия 1 — топ по цепочкам, FabFilter (28.10.2026, стиль 2.0 после ревью пользователя): Pro-Q 3 (9 ручек, 44 цепочки), Pro-C 2 (9 ручек, 16 цепочек), Saturn 2 (8 ручек, 13 цепочек). Источники: мануалы FabFilter + обзоры MusicRadar, MusicManta, SonicScoop, MixOnline, MusicProductionWiki (таблицы типовых настроек).
@@ -44,8 +44,8 @@
 - [x] Партия 8 — 25 карточек (29.10.2026): FabFilter (Micro, One, Pro-Q 4, Simplon, Twin 3), Overloud (Breverb 2, Gem Comp 670/76, Gem Tapedesk, Gem EQ550/EQ84/EQP-1A, TH-U), Lindell (7X-500, MU-66, SBC), Waves (PuigTec EQP-1A/MEQ-5, Maserati HMX, Abbey Road Studio 3), Shadow Hills (Dual Vandergraph, Mastering Compressor), Phils Cascade, Gyraf Gyratec X, Monarch — 25 поисков.
 - [x] Партия 9 — 37 карточек (29.10.2026): Archetype ×9, Diezel ×4, ENGL ×2, Fortin ×2, Friedman ×5, Suhr ×3, Soldano SLO-100, Tone King Imperial MKII, Omega Granophyre, Gas Can Amp, Ampeg ×6, Darkglass Ultra, Mark Studio 2 — 39 поисков.
 - [x] Партия 10 — 20 карточек (29.10.2026): 8K, ADPTR Sculpt, BodyLift, Box Of Color 1, Chakra, Honeycomb Bass OD, Mixing Cheat Sheet, Oak, POLYRESONATOR, Portable Mono Speaker Check, RIR, RoundTrip, SA1057, SA1064, Session Inspector, Stereoize, SubMass, The Compressor Code, The Util, Violet Fuzz — 20 поисков. ФИНАЛ: все 365 курированных плагинов с ручками закрыты.
-- [ ] 1178 авто-карточек без guide.controls (Cubase stock и др.) — нужен вопрос пользователю: делать ли для них слой и какой глубины
-- [ ] Плагины из отчёта Cubase (1178): подробные карточки той же глубины — what/why/hear/diff по официальным страницам и мануалам вендоров, ручки по данным вендора или семейства (с честной пометкой уровня)
+- [x] Партия 11 — 29 авто-карточек (29.10.2026, старт блока 1178): малые вендоры + Valhalla ×9: KORG Gadget (Durban, Rosario, Zurich), Leapwing (DynOne3, CenterOne, StageOne2), Antares (Auto-Key 2, Auto-Tune Pro), Soundtoys (LittleMicroShift, LittleRadiator), FabFilter (Pro-C 3, Pro-R 2), Atkinson Gateway (NAM-хост), Cymatics Voxity, Mercuriall Ampbox, Scaler 3 Audio, Soundshed Guitar, Toontrack Audio Sender (утилита маршрутизации аудио в EZbass Audio Tracker), Xfer Serum 2 FX, Youlean Loudness Meter 2, Valhalla (Plate, Supermassive, UberMod, Delay, FreqEcho, SpaceModulator, Room, Shimmer, VintageVerb) — 30 живых поисков. Ручки описаны по обзорам/официальным страницам (в базе guide.controls нет — билдер вшил plain+controls, plainControls выросли 2367→2547).
+- [ ] 1149 авто-карточек без guide.controls — полные карточки той же схемы (what/why/hear/diff/sources, ручки по данным обзоров/вендора), строгий режим поиска (решение №14 от 29.10.2026 — вопросов не задавать)
 - [ ] Финал: 1543/1543 подробных карточек → сборка релиза 3.4.0, зипы, диск, каталог v45
 
 ## Правила кампании
