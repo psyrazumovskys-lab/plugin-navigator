@@ -22821,6 +22821,1514 @@
      "tooFar": "—"
     }
    ]
+  },
+  "Archetype Nolly X": {
+   "what": "Обновление Archetype: Nolly от Neural DSP: четыре амп-хеда Nolly (Clean, Crunch, Rhythm, Lead), пресеты-секция, плюс новые в X — комнатный реверб-модуль, 4 дополнительных динамика (по одному на кабинет), графический EQ «Nolly's Mod» с авторскими Q-значениями, Transpose, Doubler, метроном и Live Tuner.",
+   "why": "Звук Getgood-продакшена одной кнопкой: ампы согласованы между собой, IR-кабинеты записаны самим Нолли, а новый EQ снимает вопрос «какую полосу трогать» — Q уже выставлены за вас.",
+   "hear": "Clean — прозрачный, Crunch — британский кранч, Rhythm — мощный с запасом, Lead — характерный хайгейн. Overdrive-1 получил bright-переключатель; нет модуляций (хорус/фленж/фазер).",
+   "diff": "Archetype: Nolly (в слое) — прежняя версия без Nolly's Mod EQ, комнат и новых динамиков; X ставится отдельным плагином, старые сессии не ломаются. По сравнению с Fortin Nameless Suite X здесь 4 амп-характера вместо одного.",
+   "sources": [
+    "https://musicplayers.com/2024/08/neural-dsp-technologies-introduces-archetype-nolly-x/",
+    "https://rekkerd.org/neural-dsp-releases-archetype-nolly-x-guitar-amp-suite/",
+    "https://plugincrack.com/vst/neural-dsp-archetype-nolly-x/"
+   ],
+   "controls": [
+    {
+     "name": "Amp Heads",
+     "plain": "Четыре усилителя: Clean, Crunch, Rhythm, Lead.",
+     "turn": "Ампы согласованы — переключение не требует перенастройки кабинета.",
+     "start": "Rhythm для ритма",
+     "tooFar": "—"
+    },
+    {
+     "name": "Nolly's Mod EQ",
+     "plain": "9-полосный графический EQ с авторскими Q (шириной полос) по спецификации Нолли.",
+     "turn": "Поднимайте полосы смело — ширина подобрана так, что промахнуться сложно.",
+     "start": "Лёгкий V-образный",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre FX (Comp, OD-1, Delay-1, OD-2)",
+     "plain": "Компрессор, два овердрайва и дилэй до амп-секции.",
+     "turn": "Bright-переключатель на OD-1 добавляет артикуляции.",
+     "start": "OD-1 слегка",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cabsim + Speakers",
+     "plain": "Кабинеты с сотнями IR от Нолли; в X добавлено по одному динамику на кабинет (включая Vintage 30 на Cab 3).",
+     "turn": "Смена динамика сильнее меняет характер, чем ручки ампы.",
+     "start": "Matched cab",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room Reverb",
+     "plain": "Новый в X модуль комнатного ревербератора.",
+     "turn": "Добавляет «комнату» без отдельного реверба.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Transpose / Doubler",
+     "plain": "Транспонирование ±12 полутонов и имитация двойной записи.",
+     "turn": "Doubler мгновенно даёт ширину ритм-гитар.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Live Tuner / Metronome",
+     "plain": "Тюнер в реальном времени и метроном (standalone).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Archetype Petrucci X": {
+   "what": "Обновление Archetype: Petrucci: те же четыре амп-характера Dream Theater (Piezo, Clean, Rhythm, Lead), но с переработанным интерфейсом (окно растягивается), новым движком (быстрее загрузка и отклик), EQ с фильтрами high/low-pass, Live Tuner и redesigned Delay.",
+   "why": "Эталон прог-метал/джент тона: если оригинал подтормаживал на загрузке — X это исправляет; полупараметрические EQ теперь с обрезными фильтрами.",
+   "hear": "Piezo-амп для пьезодатчиков и синглов, Clean/Rhythm/Lead с 4-полосными EQ (теперь с HP/LP). Задержка-модуль переработан, громкость старых пресетов выровнена.",
+   "diff": "Archetype: Petrucci (в слое) — та же звуковая база без HP/LP-фильтров и нового движка; X ставится отдельно, legacy-версия сохраняется. По функциональности X — один из двух самых нафаршированных (вместе с Tim Henson X).",
+   "sources": [
+    "https://www.reddit.com/r/NeuralDSP/comments/1gx63zq/petrucci_x_any_changesfeatures_compared_to_the/",
+    "https://rekkerd.org/neural-dsp-launches-archetype-petrucci-x-plugin-50-off-black-friday-sale/",
+    "https://integraudio.com/7-neural-dsp-plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Amp Heads",
+     "plain": "Четыре усилителя: Piezo, Clean, Rhythm, Lead.",
+     "turn": "Piezo создан под пьезозвукосниматели и синглы.",
+     "start": "Rhythm",
+     "tooFar": "—"
+    },
+    {
+     "name": "4-Band EQ + HP/LP",
+     "plain": "Полупараметрический 4-полосный EQ на Clean/Rhythm/Lead; в X добавлены обрезные фильтры.",
+     "turn": "HP 80–100 Гц убирает грязь снизу.",
+     "start": "HP 80 Гц",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay Rack (redesigned)",
+     "plain": "Переработанный в X дилэй-модуль.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Window Resize",
+     "plain": "Растягивание окна за края.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Live Tuner",
+     "plain": "Тюнер в реальном времени внизу интерфейса.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Resizable UI / Presets",
+     "plain": "Пресеты и переработанный UI.",
+     "turn": "Громкости legacy-пресетов переработаны — сверяйте.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Archetype Tim Henson X": {
+   "what": "Обновление Archetype: Tim Henson: редизайн UI, Multivoicer-синтезатор (полифонический, по нотам гитары) переработан и получил гаммы Harmonic/Melodic Minor, 9-полосный графический EQ с HP/LP на каждый амп, Room Mics в cabsim, Transpose, Doubler, Live Tuner, метроном.",
+   "why": "Самый «инструментальный» Archetype: встроенный полифонический синтезатор превращает гитару в клавишные — теперь с визуальными формами волн и новыми гаммами.",
+   "hear": "Ампы от Marshall-стиля кранча до современного хайгейна; сатурация в дилэе; Room Send добавляет комнату. Compression-тяжёлая философия — следите за динамикой.",
+   "diff": "Archetype: Tim Henson (в слое) — прежний Multivoicer без новых гамм и EQ-фильтров; X ставится отдельно, старые пресеты импортируются автоматически. Multivoicer — то, чего нет в Archetype: Rabea X (там другой синтезатор Overlord).",
+   "sources": [
+    "https://www.reddit.com/r/NeuralDSP/comments/1inrrbs/henson_x_has_landed/",
+    "https://plugincrack.com/vst/neural-dsp-archetype-tim-henson-x/",
+    "https://faderandknob.com/news/neural-dsp-archetype-x-1-1-0-phase-fix-preset-explorer"
+   ],
+   "controls": [
+    {
+     "name": "Amp Heads",
+     "plain": "Несколько амп-характеров от кранча до хайгейна.",
+     "turn": "—",
+     "start": "По материалу",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multivoicer (redesigned)",
+     "plain": "Полифонический синтезатор, триггерящийся нотами гитары; в X — новые гаммы Harmonic/Melodic Minor.",
+     "turn": "Играете аккорд — синт звучит аккордом. Одна ручка Blend между гитарой и синтом.",
+     "start": "Blend мал",
+     "tooFar": "Синт заглушает гитару."
+    },
+    {
+     "name": "9-Band Graphic EQ + HP/LP",
+     "plain": "Графический EQ на каждый амп; в X добавлены фильтры.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room Mics / Room Send",
+     "plain": "Новая в X комнатная составляющая кабинета.",
+     "turn": "Добавляет глубину без реверб-модуля.",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay (redesigned)",
+     "plain": "Дилэй; в X появилась сатурация повтора.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Transpose / Doubler / Tuner",
+     "plain": "Транспонирование, дабл-трек, тюнер.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Archetype Rabea X": {
+   "what": "Обновление Archetype: Rabea: три амп-характера (Clean, Rhythm, Lead), пресеты по категориям, обновлённый синтезатор Overlord (визуальные волны, White/Pink шум, Glide-портаменто), новый динамик V30 в кабинет Lead, Transpose, Doubler, Live Tuner.",
+   "why": "Творческая лаборатория Rabea Massaad: от чистых Cali-звуков до современных чагов плюс гитарный синт с pitch/envelope-трекингом и freeze-нотой для эмбиент-подложек.",
+   "hear": "Clean — классика с современным звоном; Rhythm — от edge-of-breakup до searing gain; Lead — подвижный хайгейн. Dual компрессор, октавер, фузз и овердрайв до ампы с vintage/modern-переключателями.",
+   "diff": "Archetype: Rabea (в слое) — прежний Overlord без Glide/шумов и без V30 в Lead-кабинете. Overlord-синт (осцилляторы, трекинг) — другое решение, чем Multivoicer у Archetype: Tim Henson X.",
+   "sources": [
+    "https://www.premierguitar.com/news/neural-dsp-archetype-rabea-x",
+    "https://equipboard.com/items/neural-dsp-archetype-rabea-x",
+    "https://plugincrack.com/vst/neural-dsp-archetype-rabea-x/"
+   ],
+   "controls": [
+    {
+     "name": "Amp Heads",
+     "plain": "Clean, Rhythm, Lead — три характера.",
+     "turn": "—",
+     "start": "Rhythm",
+     "tooFar": "—"
+    },
+    {
+     "name": "Overlord Synth",
+     "plain": "Гитарный синтезатор с pitch/envelope-трекингом; в X — визуальные волны, White/Pink шум, Glide.",
+     "turn": "Freeze держит ноту — эмбиент-пад под игру. Glide сглаживает переходы между нотами.",
+     "start": "Blend мал, Freeze off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre FX (Dual Comp, Octaver, Fuzz, OD)",
+     "plain": "Двойной компрессор, октавер, фузз, овердрайв с vintage/modern-алгоритмами.",
+     "turn": "Переключатели меняют эпоху характера.",
+     "start": "Octaver vintage",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cabsim + V30",
+     "plain": "Кабинеты; в X Lead-кабинет получил дополнительный динамик V30.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Transpose / Doubler / Tuner",
+     "plain": "Глобальные X-функции.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presets (по категориям)",
+     "plain": "100+ пресетов, переразложенные по папкам.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Archetype Misha Mansoor X": {
+   "what": "Archetype от Миши Мансура (Periphery): ампы для современного прогрессива + уникальные эффекты — гранулярный процессор (в духе Hologram Microcosm), блендимый HM2-дисторшн, Laser и Glitch-педали, стереодилэй с дакером, реверб с shimmer-режимом, модулятор.",
+   "why": "Хирургическая чёткость для дроп-тюнингов и быстрой техничной игры: ампы «агрессивно плотные», без грязи; плюс целый мир гитарного саунд-дизайна (грануляр, глитч) в одном плагине.",
+   "hear": "Ритм-тоны моментально садятся в плотный микс; дилэй «дакится» под сигнал; гранулярный процессор рубит сигнал на зёрна и пересобирает. Ампы не прощают неряшливой техники — слышно всё.",
+   "diff": "Нет прямого предшественника в слое: у Archetype: Tim Henson X — Multivoicer-синт, у Misha Mansoor X — гранулярный саунд-дизайн. Nolly X мягче и «продюсернее», Misha — суше и точнее (по отзывам).",
+   "sources": [
+    "https://www.soundonsound.com/reviews/neural-dsp-archetype-misha-mansoor-x",
+    "https://plugincrack.com/vst/neural-dsp-archetype-misha-mansoor-x/",
+    "https://sevenstring.org/threads/neural-dsp-archetype-misha-mansoor-x.371163/"
+   ],
+   "controls": [
+    {
+     "name": "Amp Heads",
+     "plain": "Ампы под современный прогрессив: плотные, плотнее классики.",
+     "turn": "Стартуйте с дефолта — ампы уже настроены под дроп.",
+     "start": "Ритм-амп",
+     "tooFar": "—"
+    },
+    {
+     "name": "Granular Pedal",
+     "plain": "Гранулярный процессор (в духе Hologram Microcosm): зёрна из входного сигнала.",
+     "turn": "Учитесь «играть» педалью — она музыкальна, но требует практики.",
+     "start": "Off для старта",
+     "tooFar": "CPU: грануляр тяжёл."
+    },
+    {
+     "name": "Laser / Glitch",
+     "plain": "Экспериментальные педали саунд-дизайна.",
+     "turn": "Звуки, которые обычно требуют цепочку внешних VST.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Blendable HM2",
+     "plain": "Дисторшн в духе HM2 с регенеративным блендом.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Delay + Ducker",
+     "plain": "Стереодилэй с дакировкой под сигнал.",
+     "turn": "Повторы уступают дорогу нотам — «блестящий» микс-приём.",
+     "start": "Ducker on",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reverb (shimmer) / Modulator",
+     "plain": "Реверб с shimmer-режимом и модулятор (chorus/flanger).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "9-Band EQ",
+     "plain": "Графический EQ после амп.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Fortin Nameless Suite X": {
+   "what": "Обновление Fortin Nameless Suite: одно-канальный усилитель Fortin (двойные Gain-ручки, Girth/Grind), педали Zuul (гейт), Hexdrive (овердрайв), Grind, плюс новые X-функции — Transpose, Doubler, 9-полосный EQ, Live Tuner, метроном, переработанный UI.",
+   "why": "Специалист по экстремальному металу: «лучшая хайгейн-ритм-ампсимуляция» (по консенсусу обзоров) — плотная, читаемая, без цифрового «песка». Невероятно аутентичное ощущение железа.",
+   "hear": "Один канал = брутальность без компромиссов; Girth/Grind — частотно-селективные ручки характера; двойные Gain дают два стейджа насыщения. В стандартном строе Grind-педаль может тоньшить звук — она заточена под дроп.",
+   "diff": "Fortin Nameless Suite (в слое) — без Transpose/Doubler/EQ. В отличие от Soldano SLO-100 X здесь нет чистого канала — только хайгейн. UI проще новых Archetype-моделей (по отзывам — это плюс).",
+   "sources": [
+    "https://musicplayers.com/2024/07/neural-dsp-fortin-nameless-suite-x/",
+    "https://chernobylaudio.com/blogs/news/why-neural-dsp-fortin-nameless-suite-x-is-underrated",
+    "https://plugincrack.com/vst/neural-dsp-fortin-nameless-suite-x/"
+   ],
+   "controls": [
+    {
+     "name": "Gain 1 / Gain 2",
+     "plain": "Две ступени усиления канала.",
+     "turn": "Стейджинг двух гейнов даёт разные характеры насыщения.",
+     "start": "Gain1 выше Gain2",
+     "tooFar": "Оба в потолок — шум (лечится Zuul)."
+    },
+    {
+     "name": "Girth / Grind",
+     "plain": "Частотно-селективные ручки характера (низ/верх).",
+     "turn": "Girth — плотность низа, Grind — зерно верха.",
+     "start": "12 часов",
+     "tooFar": "Grind в станд. строе — тонко."
+    },
+    {
+     "name": "Zuul (Gate)",
+     "plain": "Нойз-гейт педаль Fortin.",
+     "turn": "Плотный гейт — часть метального тона.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Hexdrive / Grind (pedals)",
+     "plain": "Овердрайв (boost+drive одновременно) и характерная педаль.",
+     "turn": "Hexdrive — больше хедрума, чем у большинства овердрайвов.",
+     "start": "Hexdrive слегка",
+     "tooFar": "—"
+    },
+    {
+     "name": "9-Band EQ",
+     "plain": "Графический EQ (новое в X).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Transpose / Doubler / Tuner",
+     "plain": "Транспонер ±12, дабл-трек, тюнер (новое в X).",
+     "turn": "Transpose работает быстро, с минимальной задержкой — на уровне лучших железных питч-шифтеров.",
+     "start": "Off",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Parallax X": {
+   "what": "Обновление Parallax — параллельный процессор для баса: независимые полосы низ/середина/верх с раздельными уровнями дисторшна на сред/верх и компрессией низа; 6-полосный EQ, гейт, транспонер ±12, тюнер, метроном, новый UI.",
+   "why": "Бас, который читается и в дженте, и в поп-миксе: низ жмётся отдельно (плотность без грязи), верх грязнится отдельно (читаемость). Транспонер спасает, когда нужен нижний D, а бас настроен иначе.",
+   "hear": "Классика параллельной обработки: компрессия только низа добавляет жирности, не трогая середину; лёгкая грязь на середине выталкивает бас из микса. Годится и для бас-синтов, и даже барабанов.",
+   "diff": "Parallax (в слое) — прежняя версия без Transpose и нового UI. Darkglass Ultra — преамп-подход (Grunt/Drive); Parallax X — многополосная архитектура с хирургическим контролем. Mark Studio 2 — классический бас-ампсим.",
+   "sources": [
+    "https://www.soundonsound.com/reviews/neural-dsp-parallax-x",
+    "https://guitarbomb.com/review-neural-dsp-parallax-quantum-leap-bass-tone-shaping/",
+    "https://pluginoise.com/neural-dsp-parallax-vs-darkglass/"
+   ],
+   "controls": [
+    {
+     "name": "Low Band (Compression)",
+     "plain": "Компрессия нижней полосы — отдельно от остального.",
+     "turn": "Плотный низ без влияния на середину.",
+     "start": "Умеренно",
+     "tooFar": "Пережать — качка."
+    },
+    {
+     "name": "Mid / High Distortion",
+     "plain": "Раздельные уровни перегруза сред и верха.",
+     "turn": "Чуть грязи на середине — бас читается в миксе. Минимум для чистых тонов требует терпения (по отзывам — у нижней границы всё равно грязно).",
+     "start": "Mid немного, High мало",
+     "tooFar": "Оба выше трети — явный овердрайв."
+    },
+    {
+     "name": "Gate / Transpose",
+     "plain": "Гейт и транспонер ±12 полутонов наверху окна.",
+     "turn": "Transpose отлично трекает бас — нижний D без перстройки.",
+     "start": "Gate по шуму, Transpose 0",
+     "tooFar": "—"
+    },
+    {
+     "name": "6-Band EQ",
+     "plain": "Тонкая подстройка баланса.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mic / Cab Options",
+     "plain": "Выбор микрофонов и позиций в кабинете.",
+     "turn": "Смена микрофона — большой тональный скачок.",
+     "start": "Дефолт",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner / Metronome",
+     "plain": "Тюнер (с мьютом при настройке) и метроном.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Soldano SLO-100 X": {
+   "what": "Обновление Soldano SLO-100: виртуализация легендарного американского хайгейн-усилителя Майка Сольдано (Clean/Overdrive каналы, CRUNCH/DARK на чистом), пре/пост-эффекты, 9-полосный EQ с фильтрами, IR-кабинеты; X добавил Transpose, Doubler, Live Tuner, метроном.",
+   "why": "«SLO-кусок» — верхнесредний рык, который режет микс без EQ; струнное разделение сохраняется даже при высоком гейне. Бесплатное обновление для владельцев оригинала.",
+   "hear": "Overdrive-канал — плотный, контролируемый хайгейн; Clean — рабочий (но не «воздушный» — для эмбиента лучше Plini). Даблер имитирует дабл-трек, транспонер меняет строй ±12.",
+   "diff": "Soldano SLO-100 (в слое) — без X-функций. По сравнению с Fortin Nameless Suite X — есть чистый канал и более «классический» рок-характер; Fortin суше и злей под дроп.",
+   "sources": [
+    "https://neuraldsp.com/news/introducing-soldano-slo-100-x",
+    "https://guitarbomb.com/review-neural-dsp-soldano-slo-100-fortin-nameless-suite/",
+    "https://plugincrack.com/vst/neural-dsp-soldano-slo-100-x/"
+   ],
+   "controls": [
+    {
+     "name": "Channels (Clean / Overdrive)",
+     "plain": "Два канала усилителя.",
+     "turn": "Clean с CRUNCH/DARK-переключателями — два под-характера.",
+     "start": "Overdrive для рока",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amp Controls",
+     "plain": "Классический тон-стек SLO.",
+     "turn": "—",
+     "start": "12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "9-Band EQ + HP/LP",
+     "plain": "Графический EQ с обрезными фильтрами.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre/Post FX",
+     "plain": "Дилэй и реверб с простыми ручками.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Transpose / Doubler",
+     "plain": "Транспонер ±12 и имитация дабл-трека (новое в X).",
+     "turn": "Doubler — мгновенная ширина слоёв.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Live Tuner / Metronome",
+     "plain": "Тюнер и метроном (standalone).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "AmpKnob - RevC": {
+   "what": "Первая «одноручка» Bogren Digital (Jens Bogren): культовый хайгейн-амп (редкая доревизия Rectifier RevC — плотнее и злее поздних) + кабинет + микрофон + пост-обработка — всё вшито, на панели одна ручка Gain и всё.",
+   "why": "«Самый быстрый путь к продюсерскому гитарному звуку»: воткнули DI, крутили ручку — готовый тяжелый тон, который обычно требует зала, стека и инженера. 2 минуты от открытия до сведения (Tue Madsen).",
+   "hear": "Богатый звук с гармониками, где слышна каждая нота; в цепочке педаль для подтяжки низа. RevC известен более плотным откликом и агрессивным кусом, чем поздние ревизии.",
+   "diff": "Полные комбайны (TH-U / TH-U Premium, Archetype-серия) дают контроль; RevC даёт готовый результат без настройки. Cab-Off позволяет подставить свой IR — тогда это «амп+микрофон» в вашей цепочке.",
+   "sources": [
+    "https://bogrendigital.com/products/ampknob-revc",
+    "https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/9175-AmpKnob-RevC",
+    "https://www.musehub.com/learn/best-guitar-plugins"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка: количество перегруза.",
+     "turn": "У метки — готовый ритм-тон (Esa Holopainen).",
+     "start": "9–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off",
+     "plain": "Отключение встроенного кабинета для своего IR-лоадера.",
+     "turn": "Cab-Off + любимый IR = свой кабинет при готовом ампе.",
+     "start": "On",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate",
+     "plain": "Встроенный гейт.",
+     "turn": "При высоком гейне — обязателен.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner / Metronome",
+     "plain": "Тюнер и метроном (в standalone — запись тоже).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDH 5169": {
+   "what": "Одноручка Bogren Digital на основе Peavey 5150 ревизии 1992 года (блок-схема 5169): амп+кабинет+микрофон+педаль, один Gain. По обзорам — наименее компрессированный из тройки BDH.",
+   "why": "«Хочу просто хороший звук 5150» — без конструктора: гейн выше 12 часов почти не меняет характер (запас), педаль подтягивает перегруз до солидного метала.",
+   "hear": "Классический EVH-наследник: плотный ритм, читаемые аккорды. Наименее сжатый из BDH — самый «дышащий» под риффы (Strattakk: личный фаворит).",
+   "diff": "Ampknob - BDH III и Ampknob - BDH 66o6 Plus — другие ревизии того же семейства 5150: III — плотнее и современнее, 66o6+ — самый мидовый/дикий. RevC — Rectifier-характер вместо 5150.",
+   "sources": [
+    "https://note.com/stratakk/n/n540bde448db5?hl=en",
+    "https://guitarbomb.com/blog/review-bogren-digital-ampknob-bdh-plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная ручка перегруза.",
+     "turn": "До 12 часов — основная зона изменений, выше — плато.",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "PEDAL",
+     "plain": "Переключатель пре-амп овердрайва (буст перед ампом).",
+     "turn": "Для метала обычно ON.",
+     "start": "ON",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Встроенный кабинет или свой IR.",
+     "turn": "Matched cab звучит «как задумано»; сторонние IR — для чистых/кранчей (совет Gearspace).",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome",
+     "plain": "Гейт, тюнер, метроном, запись (standalone).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDH 66o6 Plus": {
+   "what": "Одноручка Bogren Digital на базе «хот-роддед»-версии Peavey 5150 (66o6 Plus): самый мид-ориентированный и дикий из тройки BDH — амп+каб+микрофон в одной ручке Gain.",
+   "why": "Когда нужен агрессивный, мидовый характер, отличимый от «стандартного 5150»: по обзорам сильнее всего меняется при подстановке чужого IR — тональное ядро очень выраженное.",
+   "hear": "Мидовая агрессия; при нижнем гейне — неожиданно пригоден для чистых/кранчей (совет Gearspace: лучший pushed-clean в VST). PEDAL добавляет перегруза.",
+   "diff": "Ampknob - BDH 5169 — мягче и «дышащее», Ampknob - BDH III — современнее и плотнее. 66o6 Plus — самый характерный из тройки.",
+   "sources": [
+    "https://note.com/stratakk/n/n540bde448db5?hl=en",
+    "https://gearspace.com/threads/bogren-digital-ampknob-bdh-bundle.1400997/",
+    "https://guitarbomb.com/blog/review-bogren-digital-ampknob-bdh-plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная ручка перегруза.",
+     "turn": "Мидовый характер проявляется рано.",
+     "start": "9–11 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "PEDAL",
+     "plain": "Буст перед ампом.",
+     "turn": "ON для плотного метала.",
+     "start": "ON",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Matched cabinet или свой IR.",
+     "turn": "Именно у 66o6+ смена IR даёт самое большое изменение (Strattakk).",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome",
+     "plain": "Гейт, тюнер, метроном, запись.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDH III": {
+   "what": "Одноручка Bogren Digital на базе Peavey 5150 III: современная ревизия семейства — мелкозернистый верхний дисторшн, малая грязь в низу, сильное ощущение компрессии (плотный «тайтовый» звук).",
+   "why": "Стандартный выбор мультиструнных дроп-тюнингов по обзорам: «настоящий современный метал-тон», лучший из BDH под низкие строи.",
+   "hear": "Плотный, сжатый, аккуратный в верхе; низ не размывается. Для соло — текучий (NicoMcJ: BDH-III для флюидных соло).",
+   "diff": "Ampknob - BDH 5169 — винтажнее и свободнее; Ampknob - BDH 66o6 Plus — мидовее. III — самый «современный метал» из тройки.",
+   "sources": [
+    "https://note.com/stratakk/n/n540bde448db5?hl=en",
+    "https://guitarbomb.com/blog/review-bogren-digital-ampknob-bdh-plugins/",
+    "https://gearspace.com/threads/bogren-digital-ampknob-bdh-bundle.1400997/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная ручка перегруза.",
+     "turn": "Высокая компрессия — характер ровный по всему ходу.",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "PEDAL",
+     "plain": "Пре-амп буст.",
+     "turn": "ON для метала.",
+     "start": "ON",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Matched cabinet или свой IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome",
+     "plain": "Гейт, тюнер, метроном, запись.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDE 120": {
+   "what": "Одноручка Bogren Digital (2026): 120-ваттный усилитель из арсенала Fascination Street Studios — личный фаворит Jens Bogren для точности, агрессии и микс-готовой ясности. Два канала, matched кабинет, IRDX-технология динамика.",
+   "why": "Второй характер для наслоения рядом с другими Ampknob: тот же мгновенный workflow, другой амп-голос — слоями гитар в плотном метале.",
+   "hear": "Два канала дают от кранча до плотного хайгейна; IRDX делает динамик «живым» (реагирует на атаку, а не статичная IR).",
+   "diff": "Ampknob - BH4 — другой новый (2026) характер: «абсолютная плотность». BDE 120 — голос для слоёв и точности; оба продолжают линейку после Ampknob - RevC.",
+   "sources": [
+    "https://thebeatcommunity.com/2026/02/09/bogren-digital-release-ampknob-bh4-ampknob-bde-120/",
+    "https://musixon.org/posts/bogren-digital-ampknob-bh4-and-bde-120"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channels",
+     "plain": "Два канала усилителя (кранч/хайгейн).",
+     "turn": "Переключение каналов меняет характер без потери «продюсерской» настройки.",
+     "start": "Канал 2",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Отключение кабинета или загрузка своего IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome / Recorder",
+     "plain": "Гейт, тюнер, метроном, запись (standalone).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDM 410 JVH": {
+   "what": "Одноручка Bogren Digital на базе флагманского Marshall JVM410H — усилителя, который Jens Bogren интенсивно использовал при записи Opeth «Watershed». Чистые, кранч и хайгейн в одном интерфейсе с одной ручкой.",
+   "why": "Гибкость JVM без конструктора: от чистых до богатого хайгейна; в плагине есть пре-FX буст-педаль для сустейна соло.",
+   "hear": "«Один звук Watershed» — плотный, но музыкальный; при выключенном гейне и pedals off — на удивление приличные чистые (для одноручки).",
+   "diff": "Ampknob - BDM 800 Badboy — JCM800 (рок-классика), Ampknob - BDM 75 — сырое британское рок-звучание 70-х. 410 JVH — самый универсальный из тройки BDM.",
+   "sources": [
+    "https://www.gear4music.com/us/en/Recording-and-Computers/Bogren-Digital-Ampknob-BDM-Bundle/76V2",
+    "https://plugincrack.com/vst/bogren-digital-ampknob-bdm-bundle/",
+    "https://www.thomannmusic.com/bogren_digital_ampknob_bdm_bundle.htm"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-FX Boost",
+     "plain": "Буст-педаль перед ампом для сустейна и ясности лидов.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR (IRDX)",
+     "plain": "Matched кабинет, IRDX-динамик или свой IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome / Recorder",
+     "plain": "Гейт, тюнер, метроном, запись.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDM 75": {
+   "what": "Одноручка Bogren Digital на базе классического британского усилителя 1975 года: сырое, органичное рок-звучание эпохи — для грязных риффов, фьюжна и классик-метала.",
+   "why": "«Raw and organic» (по обзору): когда нужен не современный чаг, а характер старой Британии — с современным панчем и плотным низом от продюсера.",
+   "hear": "Кранч-ориентированный характер: гейн ниже, чем у хайгейн-одноручек, но «зерно» винтажное.",
+   "diff": "Ampknob - BDM 800 Badboy — следующий за 75-м этап Британии (JCM800, злее); Ampknob - BDM 410 JVH — современный флагман JVM. 75 — самый винтажный из тройки.",
+   "sources": [
+    "https://www.gear4music.com/us/en/Recording-and-Computers/Bogren-Digital-Ampknob-BDM-Bundle/76V2",
+    "https://plugincrack.com/vst/bogren-digital-ampknob-bdm-bundle/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "Органика проявляется на нижней половине хода.",
+     "start": "9–11 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-FX Boost",
+     "plain": "Буст-педаль перед ампом.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR (IRDX)",
+     "plain": "Matched кабинет или свой IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome / Recorder",
+     "plain": "Гейт, тюнер, метроном, запись.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BDM 800 Badboy": {
+   "what": "Одноручка Bogren Digital на базе самого «рок-н-ролльного» усилителя — Marshall JCM 800: рык и сияние классики для режущих ритмов и лидов.",
+   "why": "Классический британский хайгейн (80-е) с современным панчем Bogren: минимальные ручки — сразу в песню.",
+   "hear": "Snarl-and-shimmer классики JCM800 (по обзору plugincrack); характер «рок-н-ролл», не ультра-метал.",
+   "diff": "Ampknob - BDM 75 — винтажнее/сырее, Ampknob - BDM 410 JVH — универсальнее. 800 Badboy — самый узнаваемый британский рок-голос тройки.",
+   "sources": [
+    "https://www.gear4music.com/us/en/Recording-and-Computers/Bogren-Digital-Ampknob-BDM-Bundle/76V2",
+    "https://plugincrack.com/vst/bogren-digital-ampknob-bdm-bundle/",
+    "https://www.thomannmusic.com/bogren_digital_ampknob_bdm_bundle.htm"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre-FX Boost",
+     "plain": "Буст-педаль перед ампом.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR (IRDX)",
+     "plain": "Matched кабинет или свой IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome / Recorder",
+     "plain": "Гейт, тюнер, метроном, запись.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - BH4": {
+   "what": "Одноручка Bogren Digital (2026): один из самых уважаемых современных хайгейн-усилителей (каналы 3/4) — «абсолютная плотность, хирургическая детальность и контроль под экстрим-дисторшном». Два matched-кабинета: Modern и Vintage.",
+   "why": "Современный метал-ритм без меню: сфокусированная середина и твёрдый низ, стабильные даже под самым агрессивным риффингом.",
+   "hear": "Tightness и control: каналы 3–4 оригинала славятся толщиной и ясностью одновременно — здесь это вшито в дефолт.",
+   "diff": "Ampknob - BDE 120 — парный релиз 2026 с другим характером; Ampknob - RevC — Rectifier-классика. BH4 — самый «современно-точный» из линейки.",
+   "sources": [
+    "https://thebeatcommunity.com/2026/02/09/bogren-digital-release-ampknob-bh4-ampknob-bde-120/",
+    "https://musixon.org/posts/bogren-digital-ampknob-bh4-and-bde-120"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab (Modern / Vintage)",
+     "plain": "Два встроенных кабинета.",
+     "turn": "Modern — плотнее, Vintage — характернее.",
+     "start": "Modern",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Отключение кабинета или свой IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate / Tuner / Metronome / Recorder",
+     "plain": "Гейт, тюнер, метроном, запись.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - MLC S_Zero 100": {
+   "what": "Одноручка Bogren Digital на базе MLC S_Zero 100 — усилителя, любимого в дэткор/джент-сообществе: чуть темнее и «грязнее» звучащий характер по сравнению с Rectifier/5150-одноручками.",
+   "why": "Альтернативный голос для тяжёлой музыки: Reddit-дэткор рекомендует как «второй амп» рядом с RevC — темнее, плотнее, с другим зерно-характером.",
+   "hear": "Тёмный, плотный хайгейн; в контексте альбома даёт «сливающийся» тяжёлый фон (совет: соло-гитара и микс требуют разных тонов).",
+   "diff": "Ampknob - RevC — ярче и стандартнее; MLC S_Zero 100 — темнее и специфичнее. Полная версия MLC есть в экосистеме Ampbox (Mercuriall), это — одноручная выжимка Bogren.",
+   "sources": [
+    "https://www.reddit.com/r/Deathcore/comments/1j8ff45/rev3rent_tone/",
+    "https://www.musehub.com/learn/best-guitar-plugins"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Matched кабинет или свой IR.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate",
+     "plain": "Встроенный гейт.",
+     "turn": "—",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner / Metronome / Recorder",
+     "plain": "Тюнер, метроном, запись (standalone).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - Trivium Rhythm": {
+   "what": "Одноручка Bogren Digital в коллаборации с Trivium (Fascination Street Studios): ритм-гитара Core Logic — каналы Clean/Crunch/Distortion, три режима буста (Green/Orange/Red), два кабинета (Modern/Vintage), IRDX.",
+   "why": "Ритм-звук Trivium без суеты: «каналы + буст + кабинет» вместо стека настроек; встроенные тюнер и метроном делают его и практическим комбайном.",
+   "hear": "От искристых чистых до полного дисторшна (три буст-режима покрывают спектр); кабинеты записаны в Fascination Street — «в миксе» звучит сразу.",
+   "diff": "Ampknob - Trivium Lead — парный плагин для лидов (с хорусом/дилэем); Bassknob - Trivium — басовая часть тройки. Вместе — «сведение Trivium» за минуты.",
+   "sources": [
+    "https://equipboard.com/items/bogren-digital-ampknob-trivium-rhythm",
+    "https://www.after11audio.com/articles/whats-it-worth-bogren-digital-trivium-ampknob-bundle",
+    "https://www.reddit.com/r/metalguitar/comments/1pimz8m/affordable_amp_sims_for_modern_metal/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channels (Clean / Crunch / Distortion)",
+     "plain": "Три канала: от чистых до полного перегруза.",
+     "turn": "Канал выбирается переключателем, не ручкой.",
+     "start": "Distortion",
+     "tooFar": "—"
+    },
+    {
+     "name": "Boost (Green / Orange / Red)",
+     "plain": "Три режима буста: от искры до злости.",
+     "turn": "Red — полный дисторшн, Green — прозрачный буст.",
+     "start": "Orange",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab (Modern / Vintage)",
+     "plain": "Два кабинета Fascination Street.",
+     "turn": "—",
+     "start": "Modern",
+     "tooFar": "—"
+    },
+    {
+     "name": "Clean Reverb (settings)",
+     "plain": "Количество реверберации на чистом канале — в настройках.",
+     "turn": "Спрятано в settings — не очевидно (After11Audio).",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner / Metronome",
+     "plain": "Тюнер и метроном; IRDX-динамик.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Ampknob - Trivium Lead": {
+   "what": "Одноручка Bogren Digital × Trivium для лид-гитары: канал с гейном, хорус/даблер-эффект и дилэй, один кабинет — «создан идеально смешиваться с Trivium Rhythm в плотнейших миксах».",
+   "why": "Лид, который не теряется: встроенные дилэй и даблер звучат отлично в стерео; позиционируется как часть тройки (ритм+лид+бас), хотя сам по себе слабее (After11Audio).",
+   "hear": "Соло-голос с эффектами в моно- и стерео-вариантах; в связке с ритмом — цельная стена.",
+   "diff": "Ampknob - Trivium Rhythm — база; Lead самодостаточен меньше (тот же обзор), но в бандле — завершает картину. Схожие эффекты есть в полных комбайнах (TH-U), здесь — без настроек.",
+   "sources": [
+    "https://www.after11audio.com/articles/whats-it-worth-bogren-digital-trivium-ampknob-bundle",
+    "https://equipboard.com/items/bogren-digital-ampknob-trivium-rhythm"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Chorus / Doubler",
+     "plain": "Встроенный хорус/даблер.",
+     "turn": "В стерео — отлично; в моно — тоже работает.",
+     "start": "Слегка",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay",
+     "plain": "Встроенный дилэй.",
+     "turn": "—",
+     "start": "Небольшой",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off / IR",
+     "plain": "Один кабинет; можно отключить и подставить свой IR-лоадер.",
+     "turn": "—",
+     "start": "Matched",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner / Metronome",
+     "plain": "Тюнер и метроном.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "BassKnob - STD": {
+   "what": "Басовая одноручка Bogren Digital: цепочка записи Jens Bogren на его любимом бас-ампе (American Classic) — Clean и Dirt каналы, кабинет, гейт, тюнер, заточенный под бас. Mix-finished-звук одной ручкой.",
+   "why": "«Лучший бас-звук со скоростью света»: тёплый, полный, чистый — или грязный по мере кручения. 4.7/5 на Plugin Boutique (77 оценок); любимец Reddit-басистов рядом с Darkglass.",
+   "hear": "Clean-канал — тёплый американско-классический тон; Dirt — от лёгкого кранча до жёсткого. Стандартная жалоба: нет транспонера.",
+   "diff": "Parallax X — многополосный процессор (хирургия); BassKnob STD — готовая цепочка «амп+каб+микрофон» без хирургии. Darkglass Ultra — преамп-фильтры; STD — продюсерский дефолт.",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/9539-BassKnob-STD",
+    "https://bogrendigital.com/collections/ampknob/products/bassknob-std",
+    "https://www.reddit.com/r/NeuralDSP/comments/17qijhi/clean_bass_plugin/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "Ниже половины — чистая теплота; выше — кранч и грязь.",
+     "start": "9–11 часов",
+     "tooFar": "Прибавление входа — следите за дисторшном."
+    },
+    {
+     "name": "Channels (Clean / Dirt)",
+     "plain": "Два канала амп-модели.",
+     "turn": "—",
+     "start": "Clean",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab On/Off",
+     "plain": "Отключение кабинета для своего IR.",
+     "turn": "Cab-Off + любимый IR — обычная практика.",
+     "start": "On",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gate",
+     "plain": "Встроенный гейт.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner (bass-optimized)",
+     "plain": "Тюнер, настроенный под бас.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Bassknob - Trivium": {
+   "what": "Басовая одноручка Bogren Digital × Trivium (Paolo Gregoletto): минимальный набор — байпас, drive-переключатель и ручка Gain — «впечатляюще мощный» бас, идеально сочетающийся с Ampknob - Trivium Rhythm.",
+   "why": "Треть тройки Trivium: бас, который садится в микс с ритм-гитарами Trivium без дополнительной работы. «Она просто работает» (After11Audio).",
+   "hear": "Яркий басовый тон Gregoletto: шум струн и рычание сквозь стену гитар, при этом монолитная опора.",
+   "diff": "BassKnob - STD — универсальный (2 канала, кабинет, тюнер); Trivium — ещё минималистичнее (bypass + drive + gain) и специфицирован под бандл Trivium.",
+   "sources": [
+    "https://chipmunk-flamingo-bzb4.squarespace.com/articles/whats-it-worth-bogren-digital-trivium-ampknob-bundle",
+    "https://bogrendigital.com/pages/trivium-plugins",
+    "https://shop.app/products/8786233164110/bassknob-trivium"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Единственная главная ручка.",
+     "turn": "—",
+     "start": "10–12 часов",
+     "tooFar": "—"
+    },
+    {
+     "name": "Drive Switch",
+     "plain": "Переключатель количества перегруза.",
+     "turn": "—",
+     "start": "Off/лёгкий",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass",
+     "plain": "Полное отключение цепочки.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem Comp G": {
+   "what": "Gem-эмуляция SSL G-серийного шинного компрессора от Overloud: классическая архитектура + то, чего нет в железе — полностью переменный Ratio, сайдчейн-фильтр, режим Mid/Sides (раздельные установки для M и S), параллельная компрессия, A/B, scribble strips.",
+   "why": "«Склейка» микса в духе SSL-шины с глубиной: раздельная M/S-компрессия (уникально для SSL-клонов) буквально перешивает стерео-динамику микса.",
+   "hear": "Классический шинный ход с грамотным верхом (по A/B-тестам Gearspace верх даже интереснее, но низ немного тоньше конкурентов — компенсируйте входом). M/S-режим: середина плотная, края живые.",
+   "diff": "Waves SSL G-Master Buss Compressor — прямая копия панели; Gem Comp G добавляет M/S и параллель. Overloud Gem Comp 670/76 — другие легенды той же серии.",
+   "sources": [
+    "https://www.soundonsound.com/reviews/overloud-gem-studio",
+    "https://www.machinecityaudio.com/blog/2018/5/10/overloud-gems-comp-g-overview",
+    "https://www.gearslutz.com/board/product-alerts-older-than-2-months/1212311-another-ssl-bus-comp-plugin-overloud-twist.html"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ratio / Attack / Release",
+     "plain": "Классика шинного компрессора SSL (Ratio переменный, не только 2/4/10).",
+     "turn": "Ratio 2:1, Attack 30 ms, Release auto — стартовый «склеивающий» сетап.",
+     "start": "Ratio 2:1",
+     "tooFar": "Ratio 10:1 на мастере."
+    },
+    {
+     "name": "Sidechain HP",
+     "plain": "Обрезной фильтр детектора (в железе нет).",
+     "turn": "HP 60–80 Гц — бас не качает компрессор.",
+     "start": "Off/60 Гц",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S Mode",
+     "plain": "Раздельная компрессия mid и side с полным набором ручек на каждое.",
+     "turn": "Середину жмите, края свободнее — глубина без потери ширины.",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Parallel",
+     "plain": "Встроенная параллельная компрессия.",
+     "turn": "Экономит посыл на aux.",
+     "start": "0 % (off)",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scribble Strips / A/B / Undo",
+     "plain": "Записки на «скотче», сравнение, многоуровневое undo.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem Comp160": {
+   "what": "Gem-эмуляция dbx 160 (VCA-классика) от Overloud: три ревизии железа в одном (VU — классика, XT, A — чище/быстрее), плюс M/S, параллель, контролируемая гармоника, LF-чувствительность, ультра-оверсэмплинг.",
+   "why": "Панч и резкий удар для барабанов и баса: «музыкальная компрессия, усиливающая удар, а не ломающая тон» (arefyevstudio). Три характера — от винтажа до прозрачного баса/мастера.",
+   "hear": "VU-модель в агрессивном режиме — «краш-шина» барабанов (подмешали — получили snap и плотность). Модель A — современная прозрачность.",
+   "diff": "Waves dbx 160 (в слое) — одна модель; Gem Comp160 — три ревизии + M/S/параллель. Overloud Gem Comp 76 / Comp LA — другие винтаж-архетипы той же серии.",
+   "sources": [
+    "https://arefyevstudio.com/en/2026/04/04/overloud-gem-comp160-review-dbx-160-compressor-plugin-for-mixing-and-mastering/",
+    "https://www.ilio.com/blog/overloud-gem-comp160-drum-compression-tips/",
+    "https://equipboard.com/items/overloud-comp-160-compressor-plugin"
+   ],
+   "controls": [
+    {
+     "name": "Model (VU / XT / A)",
+     "plain": "Три ревизии dbx 160: классика / промежуточная / современная.",
+     "turn": "VU — краш-шины и характер; A — басы, шины, мастер.",
+     "start": "VU",
+     "tooFar": "—"
+    },
+    {
+     "name": "Threshold / Ratio",
+     "plain": "Классика dbx: порог и (жёсткое) отношение.",
+     "turn": "Overeasy-характер проявляется на мягких настройках.",
+     "start": "До 4–6 dB GR",
+     "tooFar": "—"
+    },
+    {
+     "name": "Harmonic Control",
+     "plain": "Регулируемая сатурация (от тепла до грязи).",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "LF Sensitivity",
+     "plain": "Чувствительность к низу (аналог Imagewei фильтра).",
+     "turn": "Предотвращает качку от бочки.",
+     "start": "Средне",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S + Parallel",
+     "plain": "Раздельная M/S-обработка и параллельный бленд.",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ultra Oversampling / VU Cal",
+     "plain": "Оверсэмплинг против алиасинга; 4 калибровки VU-метра.",
+     "turn": "—",
+     "start": "По умолчанию",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem ECHOSON": {
+   "what": "Gem-рекреация Binson Echorec — итальянского магнитного барабанного эха (любимца Pink Floyd эпохи Shine On): стальные диски вместо ленты, характерный «гладкий» повтор, 6 голов. Расширенное время (до 1.6 c), BPM-синхронизация, режимы Stereo/Dual-mono/Reverb.",
+   "why": "Винтажное эхо с уникальным характером (не лента, не BBD): «эхо, которое заменит EchoBoy, H-Delay, Reel ADT» (Gearspace). Гибкость subdivision-ов и синхронизации мощнее железа.",
+   "hear": "Мягкие повторы с особым металлическим шармом; режим Reverb из голов — «пружинно-пространственный» эффект. По SOS — темнее/мягче конкурента Pulsar Echorec.",
+   "diff": "ValhallaDelay (Tape-режим) — лента; ECHOSON — магнитный барабан: другой повтор. Overloud Gem OTD-2 — другой итальянский класс (ADA STD-1).",
+   "sources": [
+    "https://www.soundonsound.com/reviews/overloud-gem-studio",
+    "https://www.gearslutz.com/board/product-alerts-older-than-2-months/1231981-overloud-releases-echoson-magnetic-drum-delay-plug.html",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1231981-overloud-releases-echoson-magnetic-drum-delay-plug.html"
+   ],
+   "controls": [
+    {
+     "name": "Taps / Heads",
+     "plain": "Головы барабана — включаются индивидуально, формируя рисунок эха.",
+     "turn": "Комбинации голов = классические узоры Echorec.",
+     "start": "1–2 головы",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay Time / Sync",
+     "plain": "Время (расширено против железа) с BPM-синхронизацией.",
+     "turn": "Sync + короткие длительности (1/16) — «wtf: мелко?!» — не пугайтесь, это особенность subdivision-логики (Gearspace).",
+     "start": "Несинхронно 200–400 ms",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mode (Stereo / Dual-mono / Reverb)",
+     "plain": "Три архитектуры: стерео, раздельный моно, «реверб» из голов.",
+     "turn": "Reverb-режим — уникальная текстура.",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Feedback / Swell",
+     "plain": "Регенерация повторов.",
+     "turn": "—",
+     "start": "30–50 %",
+     "tooFar": "Самоосцилляция."
+    },
+    {
+     "name": "Tone / Coloration",
+     "plain": "Окраска повтора (характер железа).",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс сухого и эха.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem EQ495": {
+   "what": "Gem-эмуляция Neumann W495 — немецкого мастеринг-EQ 70-х: один полупараметрический средний бенд + шелфины высок/низ; Overloud добавил HP/LP-фильтры и вход/выход для контроля трансформаторной сатурации.",
+   "why": "«Супер-музыкальный» мастеринг-EQ с редким характером: по владельцам железа (Gearspace) — можно поднимать 9–15 dB на 10 кГц без резкости, звук «открывается».",
+   "hear": "Прозрачные, гладкие бусты; середина чуть «острая» в хорошем смысле — источники прорезают плотный микс (SOS). Почти не жрёт CPU.",
+   "diff": "Gem EQ550 (в слое) — API-характер; EQ495 — немецкий мастеринг-инструмент. Manley-стиль пассивов — другой почерк; EQ495 ближе к «невидимому» мастеринговому EQ.",
+   "sources": [
+    "https://www.soundonsound.com/reviews/overloud-gem-studio",
+    "https://gearspace.com/board/product-alerts-older-than-2-months/1147495-overloud-eq495-supermusical-eq.html"
+   ],
+   "controls": [
+    {
+     "name": "Mid Band (semi-param)",
+     "plain": "Полупараметрическая середина (ступенчатая, как в железе).",
+     "turn": "Небольшой срез 300–500 Гц — «снимает коробку».",
+     "start": "±2 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "High / Low Shelving",
+     "plain": "Шелфирующие полосы.",
+     "turn": "Буст верха 2–4 dB на 10 кГц — фирменный «открытый» ход.",
+     "start": "+2 dB",
+     "tooFar": "Больше +6 dB — сверяйте с железом."
+    },
+    {
+     "name": "HP / LP Filters",
+     "plain": "Обрезные фильтры (добавлено Overloud).",
+     "turn": "—",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Input / Output Gain",
+     "plain": "Уровни для контроля трансформаторной сатурации.",
+     "turn": "Погромче вход — мягкая плотность.",
+     "start": "0 dB",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scribble Strips / Undo",
+     "plain": "Записки и многоуровневое undo.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem EQP": {
+   "what": "Gem-сборка трёх пассивных Pultec-классов в одном плагине: EQP-1A (низ/верх), MEQ-5 (середина), HLF 3C (фильтры) — с графическим дисплеем АЧХ, встроенным клипером, Harmonic Matching-сатурацией и калибровкой внутреннего уровня.",
+   "why": "Классический Pultec-приём (буст и срез одной частоты = «вырез с воздухом») теперь виден на дисплее; клипер добавляет панч; вся тройка в одном окне.",
+   "hear": "Низ — глубокий и тёплый (ламповый выход), верх — шёлковый; сатурация управляемая. По отзывам — один из лучших Pultec-эмуляторов.",
+   "diff": "Waves PuigTec EQP-1A / MEQ-5 (в слое) — раздельные эмуляции; Gem EQP — тройка в одном с дисплеем и клипером. Overloud Gem EQP-1A (в слое) — ранний сингл серии.",
+   "sources": [
+    "https://www.kvraudio.com/forum/viewtopic.php?t=580587",
+    "https://audiodeluxe.com/products/overloud-gem-eqp",
+    "https://gearspace.com/board/product-alerts-older-than-2-months/1377555-overloud-releases-pultec-gem-eqp-3.html?s=354852f3f18fd108673382af4753f90d"
+   ],
+   "controls": [
+    {
+     "name": "EQP-1A Section",
+     "plain": "Классический low/high буст-аттенюатор (60/100 Гц, 3–16 кГц).",
+     "turn": "Буст 60 Гц + аттенюация 60 Гц одновременно — «магия Pultec» (плотный, но контролируемый низ).",
+     "start": "+2 dB @ 60 Гц",
+     "tooFar": "—"
+    },
+    {
+     "name": "MEQ-5 Section",
+     "plain": "Средние полосы (буст/срез/буст).",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "—"
+    },
+    {
+     "name": "HLF 3C Section",
+     "plain": "Пассивные обрезные фильтры.",
+     "turn": "HP 30–50 Гц на мастере.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ Display",
+     "plain": "График реальной АЧХ каждого модуля и всей цепочки.",
+     "turn": "Видите, что делают BOOST/ATTEN — редкость для Pultec-клонов.",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Clipper",
+     "plain": "Программируемый клипер для панча.",
+     "turn": "Лёгкий клип вместо лимитера — плотность.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "In/Out Level + Harmonics",
+     "plain": "Калибровка внутреннего уровня — глубина сатурации.",
+     "turn": "—",
+     "start": "По умолчанию",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem FUSE": {
+   "what": "Gem-процессор Overloud в духе кодек-эффектов «окраски при кодировании»: creative-инструмент добавляющий характерный sheen и яркость — в традициях эффектов, которые инженеры открыли в процессах кодирования и стали использовать как эффект (бэк-вокал, струнные).",
+   "why": "Необычный окрас: «полировка» и плотность верха, которой нет у классических эксайтеров; в Gem-серии это самый экспериментальный тон-инструмент.",
+   "hear": "Яркость с характером, не просто HF-подъём; на бэк-вокалах и струнных даёт «накладываемую» глянцевость.",
+   "diff": "Overloud Gem Dopamine (в слое) — ленточное оживление; FUSE — кодек-стиль окраски. SPL Vitalizer-семейство — психоакустическая обработка, FUSE — иной принцип.",
+   "sources": [
+    "https://www.overloud.com/products/gem",
+    "https://www.soundonsound.com/reviews/overloud-gem-studio"
+   ],
+   "controls": [
+    {
+     "name": "Amount / Drive",
+     "plain": "Количество обработки-окраски.",
+     "turn": "—",
+     "start": "Мало",
+     "tooFar": "Перебор — артефакты кодека как самоцель только для лоу-фай."
+    },
+    {
+     "name": "Tone / Character",
+     "plain": "Тональный акцент обработки.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix (Parallel)",
+     "plain": "Баланс сухого и обработанного.",
+     "turn": "Параллель — безопасный способ.",
+     "start": "30–50 %",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Выходная громкость.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem Modula": {
+   "what": "Три классических модуляционных юнита в одном Gem-плагине: Dimension D (Roland — мягкое органичное пространство), Solina Ensemble (струнный ансамбль-хорус), SPX90 Symphonic (ямаховский стерео-расширитель). Dual-режим (L/R раздельно), насыщение входа, ширина, кастомные LFO, BPM-синк, параметрический EQ.",
+   "why": "«Dimension D на вокале — идеальный эффект» (по отзывам): тонкая ширина без «свуша» хоруса; плюс энвелоп-управление параметрами — эффект «дышит» по уровню входа.",
+   "hear": "DIMENSION — самый тонкий; SYMPHONIC — расширение от моно до двойной ширины; ENSEMBLE — густой струнный хорус. Виртуальный «мод» цепи меняет LFO/фильтры, сохраняя характер.",
+   "diff": "Waves Doubler — детюн-ширина; Modula — три исторических алгоритма. ValhallaSpaceModulator — фленжер-семейство; Modula закрывает Dimension/Ensemble/Symphonic.",
+   "sources": [
+    "https://www.overloud.com/products/modula",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1361610-overloud-releases-gem-modula.html",
+    "https://equipboard.com/items/overloud-gem-mod"
+   ],
+   "controls": [
+    {
+     "name": "Unit (Dimension / Ensemble / Symphonic)",
+     "plain": "Три эмулированных юнита.",
+     "turn": "Dimension — insert-эффект для Rhodes/падов/вокала (не send!).",
+     "start": "Dimension",
+     "tooFar": "—"
+    },
+    {
+     "name": "Unit Controls (Buttons / Amount)",
+     "plain": "Кнопки Dimension D, плотность Ensemble, ширина Symphonic.",
+     "turn": "—",
+     "start": "Кнопка 2–3",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dual Mode (L/R)",
+     "plain": "Раздельные установки для левого и правого.",
+     "turn": "Разные скорости L/R — широкое стерео без фазы.",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "LFO Shapes (custom)",
+     "plain": "Кастомные формы LFO (виртуальный мод цепи).",
+     "turn": "Резонансные формы превращают хорус во фленжер.",
+     "start": "Стандарт",
+     "tooFar": "—"
+    },
+    {
+     "name": "Envelope Control",
+     "plain": "Параметры управляются огибающей входа.",
+     "turn": "Скорость модуляции растёт на транзиентах — эффект «дышит».",
+     "start": "Off",
+     "tooFar": "—"
+    },
+    {
+     "name": "Input Saturation / Width / EQ",
+     "plain": "Насыщение входа, стерео-ширина, встроенный параметрический EQ.",
+     "turn": "Dimension при перегрузе входа музыкально насыщается.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem OTD-2": {
+   "what": "Gem-рекреация ADA STD-1 Stereo Tapped Delay (любимец Allan Holdsworth): 6 BBD-тапов на канал с индивидуальным включением и панорамой, dual-LFO с Sweep Rate, регенерация до фленжера, режимы Dual-mono/Stereo/Reverb, время до 1600 ms с BPM-синком.",
+   "why": "Стерео-расширяющее мультитап-эхо «в духе Берлинской школы / Tangerine Dream»: тёплые BBD-повторы, вокальные даблинги, характер аналоговой педали 80-х.",
+   "hear": "Тапы, разбросанные по панораме — характерное «широкое» эхо; регенерация + короткое время — резонансные фленжер-эффекты; BBD-окраска тёплая.",
+   "diff": "Overloud Gem ECHOSON — барабан Binson; OTD-2 — BBD-линейка ADA. ValhallaUberMod — 32 тапа универсальные; OTD-2 — историческая точность под STD-1.",
+   "sources": [
+    "https://www.gearnews.com/overloud-otd-2-a-6-tap-delay-plug-in-for-wide-stereo-effects/",
+    "https://gearspace.com/threads/overloud-releases-otd-2-tapped-delay.1266597/",
+    "https://www.gearslutz.com/board/new-product-alert/1266597-overloud-releases-otd-2-tapped-delay.html"
+   ],
+   "controls": [
+    {
+     "name": "Taps ×6 (on/pan)",
+     "plain": "Шесть тапов на канал, каждый включается и панорамируется.",
+     "turn": "Разбросайте тапы по панораме — фирменная ширина STD-1.",
+     "start": "3–4 тапа",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay Time / BPM Sync",
+     "plain": "Время (до 1600 ms — против 55 ms у железа) с синком.",
+     "turn": "—",
+     "start": "По темпу",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mode (Dual-mono / Stereo / Reverb)",
+     "plain": "Три архитектуры каналов.",
+     "turn": "Reverb-режим — из тапов получается реверб-текстура.",
+     "start": "Stereo",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dual LFO / Sweep Rate",
+     "plain": "Двухкаскадная LFO-модуляция — «трёхмерные слои».",
+     "turn": "—",
+     "start": "Нежно",
+     "tooFar": "—"
+    },
+    {
+     "name": "Regeneration",
+     "plain": "Обратная связь — до фленжера и резонансов.",
+     "turn": "Много + короткое время = фленжер.",
+     "start": "30–40 %",
+     "tooFar": "Самоосцилляция."
+    },
+    {
+     "name": "BBD Tone",
+     "plain": "Окраска bucket-brigade цепи.",
+     "turn": "—",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Gem Sculptube": {
+   "what": "Gem-эмуляция Thermionic Culture Vulture — лампового процессора окраски/дисторшна: триод/пентод симуляция, Drive, Bias, Overdrive-режимы (от толщины до фузза), встроенный EQ и параллельный микс. Копеечный CPU (1500+ инстансов на MacBook Pro).",
+   "why": "Ламповая грязь и тепло в контролируемом виде: гитары, клавиши DI, вокал — от лёгкой плотности до явного фузза; Bias на транзиентах даёт «резиновые» эффекты.",
+   "hear": "Триод — мягкое тепло (мастер-пригодно), пентод — злее; Bias «голодает» лампу — гейтинг и яркие тональные сдвиги (по обзору железа). Плотный бас, шёлковый верх при умеренных установках.",
+   "diff": "Black Box HG-2 (в слое) — другой ламповый окрас (пуш-пуллы); Sculptube — Culture Vulture-подход с Bias-контролем. Soundtoys Decapitator — транзисторно-ламповая классика; Sculptube специфичнее.",
+   "sources": [
+    "https://www.soundonsound.com/reviews/overloud-gem-studio",
+    "http://forum.cakewalk.com/Overloud-Sculptube-intro-offer-89-m3703201.aspx",
+    "https://gearspace.com/board/new-product-alert-2-older-threads/1191386-overloud-introduces-sculptube-tube-processor-3.html"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Входной перегрев лампы.",
+     "turn": "Как преамп-гейн усилителя.",
+     "start": "2–4 из 10",
+     "tooFar": "Максимум — осознанный фузз."
+    },
+    {
+     "name": "Bias",
+     "plain": "Смещение лампы: голодание = гейтинг + яркость.",
+     "turn": "Низкий Bias — мягко; высокий — странные «резиновые» эффекты на транзиентах (SOS).",
+     "start": "Низко",
+     "tooFar": "Экстрим — спецэффект."
+    },
+    {
+     "name": "Overdrive / Mode (Triode / Pentode)",
+     "plain": "Режимы лампы и степень перегруза.",
+     "turn": "Triode — тепло; Pentode — открытость и грязь.",
+     "start": "Triode",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ (built-in)",
+     "plain": "Встроенный EQ для тонкой доводки тона.",
+     "turn": "—",
+     "start": "Нейтрально",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dry/Wet (parallel)",
+     "plain": "Параллельный микс.",
+     "turn": "Грязь + сухой = плотность без потери разборчивости.",
+     "start": "50–100 %",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Выходная громкость.",
+     "turn": "—",
+     "start": "0 dB",
+     "tooFar": "—"
+    }
+   ]
   }
  },
  "families": {}
