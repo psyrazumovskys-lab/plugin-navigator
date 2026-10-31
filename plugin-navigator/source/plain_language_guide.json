@@ -47401,6 +47401,4940 @@
      "tooFar": "—"
     }
    ]
+  },
+  "Center Stereo": {
+   "what": "Стерео-процессор Center: вытаскивает фантомный центр стерео-записи в отдельный «трек» и даёт раздельные ручки Low/High/Punch для центра и краёв — не классический M/S.",
+   "why": "Уникальный подход: Reddit — «вокал приклеился к миксу с идеальным присутствием, остальные треки сохранили панч и место»; форум-объяснение: «Center сохраняет крайние лево/право — никакого коллапса, как в M/S».",
+   "hear": "Оверхэды, гитарные шины и мастера: центр оживает или отступает, бас и вокал получают место без развала краёв.",
+   "diff": "Против S1 Stereo Imager: S1 — ширина, Center — баланс центра и краёв. Против MonoToStereo: MonoToStereo делает псевдостерео, Center балансирует готовое. Против F6 Stereo: F6 — динамический EQ, Center — пространственный баланс.",
+   "sources": [
+    "Reddit r/audioengineering: Waves Center plugin — Amazing",
+    "Equipboard: Waves Center (владельческие)",
+    "Sweetwater: Center отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Center / Sides Level",
+     "plain": "Баланс центра и краёв.",
+     "turn": "Кто главный.",
+     "start": "Малые смещения.",
+     "tooFar": "Артефакты при перегибе."
+    },
+    {
+     "name": "Low / High (center vs sides)",
+     "plain": "Раздельный НЧ/ВЧ баланс центра и краёв.",
+     "turn": "Низ в центр, воздух в края.",
+     "start": "НЧ слегка в центр.",
+     "tooFar": "Мутный центр."
+    },
+    {
+     "name": "Punch",
+     "plain": "Плотность центра.",
+     "turn": "Удар середины.",
+     "start": "Умеренно.",
+     "tooFar": "Призвуки."
+    },
+    {
+     "name": "EQ / Side Trim",
+     "plain": "Тонкая правка и баланс каналов.",
+     "turn": "Финальная посадка.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx Mono": {
+   "what": "Моно-версия Clarity Vx: нейросетевое шумоподавление для голоса — движок обучен на миллионах голосов и сразу отличает речь от шума; главный регулятор Amount.",
+   "why": "Быстрое спасение: Gearspace — «убрал помеху на 95 % без серьёзных артефактов — там, где RX Spectral edit и Dialog Isolate не справились»; рецензии предупреждают: CPU-тяжёлый и неповторяем при автоматизации — рендерьте регион.",
+   "hear": "Кондиционер, трафик и гул уходят, голос остаётся натуральным; на перегрузе (>75 %) появляется «призрак» голоса.",
+   "diff": "Против Clarity Vx Stereo: Stereo — пара, Mono — канал. Против Clarity Vx Pro Mono: Pro добавляет мультиполосный контроль и выбор нейросетей. Против RX Spectral De-noise: RX — ручной спектр, Clarity Vx — нейросеть в реальном времени.",
+   "sources": [
+    "Pluginerds: Waves Clarity Vx Pro Review",
+    "Gearspace: Waves Clarity Vx Pro — опыт владельцев",
+    "Waves Plugins Guide: Clarity Vx Pro"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Главный регулятор глубины очистки.",
+     "turn": "Сколько шума убрать.",
+     "start": "30–50 %.",
+     "tooFar": ">75 % — артефакты-«призраки»."
+    },
+    {
+     "name": "Neural Network Choice",
+     "plain": "Выбор нейросети под материал.",
+     "turn": "Характер шума.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience / Reflections",
+     "plain": "Сохранение обстановки вокруг голоса.",
+     "turn": "Живость или стерильность.",
+     "start": "Часть.",
+     "tooFar": "Мёртвый звук."
+    },
+    {
+     "name": "Output / Limiter",
+     "plain": "Уровень и защита от клипа.",
+     "turn": "Ровный выход.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx Stereo": {
+   "what": "Стерео-версия Clarity Vx: ИИ-очистка голосовых записей от фонового шума в реальном времени — одна главная ручка и обученные нейросети.",
+   "why": "Работает как заявлено: Sweetwater-обзорщики применяют и к диалогам, и к инструментальным моментам; «за 30 $ — низкий риск, оказался эффективнее большинства моих опций на документальном проекте» (Gearspace).",
+   "hear": "Шумные интервью и вокал из плохих условий становятся чистыми; следите за CPU и фиксируйте рендером.",
+   "diff": "Против Clarity Vx Mono: Mono — канал, Stereo — стерео-треки. Против Clarity Vx - DeReverb Stereo: DeReverb убирает эхо, а не шум. Против RX Spectral De-noise: RX — спектральный труд, Vx — одна ручка.",
+   "sources": [
+    "Gearspace: Waves Clarity Vx Pro (опыт)",
+    "Sweetwater: Clarity Vx отзывы",
+    "Pluginerds: Clarity Vx Pro Review"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Глубина удаления шума.",
+     "turn": "Доза чистоты.",
+     "start": "Умеренная.",
+     "tooFar": "Фантомные артефакты."
+    },
+    {
+     "name": "Neural Net",
+     "plain": "Сеть под тип шума.",
+     "turn": "Точность.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Width",
+     "plain": "Ширина стерео-картины на выходе.",
+     "turn": "Сохранение образа.",
+     "start": "Как было.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Section",
+     "plain": "Метры, фейдеры, лимитер.",
+     "turn": "Защита выхода.",
+     "start": "Лимитер вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx Pro Mono": {
+   "what": "Моно-версия Clarity Vx Pro: профессиональная ИИ-очистка голоса — мультиполосное управление, выбор нейросетей, раздельные пороги по полосам и сохранение амбиенса.",
+   "why": "Pro-инструмент постпродакшна: Pluginerds — «для профессиональной постобработки и монтажёров с локейшн-аудио реально экономит время; устойчивый гул и вентиляторы убираются чисто, голос сохраняет натуральность».",
+   "hear": "Тяжёлые случаи (дрон, техника, помехи) обрабатываются точнее: полосы позволяют давить только проблемный диапазон.",
+   "diff": "Против Clarity Vx Mono: базовая версия — одна ручка, Pro — полосы и сети. Против Clarity Vx - DeReverb Pro Mono: DeReverb Pro — эхо, не шум. Против RX Spectral De-noise: RX требует обучения профилю, Vx Pro уже обучен.",
+   "sources": [
+    "Pluginerds: Waves Clarity Vx Pro REVIEW",
+    "Gearspace: Clarity Vx Pro — опыт",
+    "Waves Plugins Guide: Clarity Vx Pro"
+   ],
+   "controls": [
+    {
+     "name": "Multiband Amount",
+     "plain": "Раздельная глубина по полосам.",
+     "turn": "Точечная чистка.",
+     "start": "Проблемная полоса сильнее.",
+     "tooFar": "Неравномерный голос."
+    },
+    {
+     "name": "Neural Networks (выбор)",
+     "plain": "Сети под разные шумы.",
+     "turn": "Специализация.",
+     "start": "Под материал.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience Control",
+     "plain": "Сколько обстановки оставить.",
+     "turn": "Естественность.",
+     "start": "Часть.",
+     "tooFar": "«Комната-вакуум»."
+    },
+    {
+     "name": "Output / Width / Limiter",
+     "plain": "Выходная секция.",
+     "turn": "Финальный контроль.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx Pro Stereo": {
+   "what": "Стерео-версия Clarity Vx Pro: топовая нейросетевая очистка голоса — мультиполосность, выбор движков, амбиенс-контроль, выходная секция с лимитером.",
+   "why": "Оправдывает Pro: Pluginerds — «обещания выполняет: убирает шум, сохраняя качество голоса, в реальном времени; для регулярно плохих записей — настоящая экономия времени».",
+   "hear": "Стерео-диалог в шумных сценах: гул исчезает, разборчивость растёт, ширина сохраняется.",
+   "diff": "Против Clarity Vx Pro Mono: Mono — канал, Stereo — стерео. Против Clarity Vx Stereo: базовая — без полос. Против Clarity Vx - DeReverb Pro Stereo: DeReverb — реверб, не шум.",
+   "sources": [
+    "Pluginerds: Clarity Vx Pro REVIEW",
+    "Gearspace: Clarity Vx Pro",
+    "Waves Plugins Guide"
+   ],
+   "controls": [
+    {
+     "name": "Bands + Amount",
+     "plain": "Полосы с раздельной дозой.",
+     "turn": "Хирургия шума.",
+     "start": "Одна-две полосы.",
+     "tooFar": "Полосатый голос."
+    },
+    {
+     "name": "NN Selection",
+     "plain": "Выбор нейросети.",
+     "turn": "Под тип помех.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience / Reflections",
+     "plain": "Остаток обстановки.",
+     "turn": "Живость.",
+     "start": "Умеренно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output (Width/Limiter)",
+     "plain": "Ширина, уровень, защита.",
+     "turn": "Выход.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx - DeReverb Mono": {
+   "what": "Моно-версия Clarity Vx DeReverb: нейросетевое удаление комнатного эха и реверба с голоса — пять основных регуляторов, включая большую ручку DeReverb.",
+   "why": "Полуобработанная студия из дома: Products of Music 4/5 — «за 30 секунд записи, полные эха, стали заметно чище и сфокусированнее — как будто писались в полузаглушённой студии; перебор ручки → мутность».",
+   "hear": "Комнатный гул между словами исчезает, голос фокусируется; шум во время речи этот плагин не трогает.",
+   "diff": "Против Clarity Vx - DeReverb Stereo: Stereo — пара, Mono — канал. Против Clarity Vx Mono: Clarity Vx — шум, DeReverb — эхо. Против RX Spectral De-noise: RX — шум, тут — реверб.",
+   "sources": [
+    "Products of Music: Review Waves Clarity Vx DeReverb (4/5)",
+    "Sweetwater: Clarity Vx DeReverb отзывы"
+   ],
+   "controls": [
+    {
+     "name": "DeReverb Dial",
+     "plain": "Главная ручка удаления эха.",
+     "turn": "Доза сухости.",
+     "start": "Умеренная.",
+     "tooFar": "Мутный приглушённый голос."
+    },
+    {
+     "name": "Neural Network",
+     "plain": "Выбор сети.",
+     "turn": "Характер комнаты.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Imaging",
+     "plain": "Картинка сигнала после чистки.",
+     "turn": "Фокус.",
+     "start": "Средний.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Vocal Presence",
+     "plain": "Возврат присутствия голосу.",
+     "turn": "Разборчивость.",
+     "start": "Слегка.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx - DeReverb Stereo": {
+   "what": "Стерео-версия Clarity Vx DeReverb: ИИ-удаление реверба и эха с голосовых записей — простые пять регуляторов, движок от Clarity Vx Pro.",
+   "why": "Работает как обещано: Sweetwater — «добро пожаловать в эру ИИ: работает как рекламируется; предназначен для диалогов, но использовал и на инструментальных моментах — отличный продукт».",
+   "hear": "Эхо домашней студии с высокими потолками отступает; швейцарский нож и для спецзадач (осушение сэмплов).",
+   "diff": "Против Clarity Vx - DeReverb Mono: Mono — канал, Stereo — пара. Против Clarity Vx Stereo: Clarity Vx — фоновый шум. Против Abbey Road Chambers Stereo: Chambers добавляет комнатность, DeReverb убирает.",
+   "sources": [
+    "Sweetwater: Clarity Vx DeReverb отзывы (5/5)",
+    "Products of Music: Clarity Vx DeReverb review"
+   ],
+   "controls": [
+    {
+     "name": "DeReverb Amount",
+     "plain": "Сколько эха убрать.",
+     "turn": "Сухость.",
+     "start": "До 50 %.",
+     "tooFar": "Мутность и глушение."
+    },
+    {
+     "name": "NN Select",
+     "plain": "Сеть под материал.",
+     "turn": "Точность.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presence",
+     "plain": "Присутствие голоса.",
+     "turn": "Ясность.",
+     "start": "Слегка.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx - DeReverb Pro Mono": {
+   "what": "Моно-версия Clarity Vx DeReverb Pro: профессиональное нейросетевое удаление реверба — расширенный контроль (полосы, раздельные параметры) поверх движка DeReverb.",
+   "why": "Pro-уровень осушения: та же нейросеть, что в Clarity Vx Pro (Products of Music), плюс профессиональные ручки для сложных комнат и монтажа.",
+   "hear": "Плохие локейшны и гулкие интервью становятся пригодными; тонкая настройка вместо одной ручки.",
+   "diff": "Против Clarity Vx - DeReverb Pro Stereo: Stereo — стерео-версия. Против Clarity Vx - DeReverb Mono: базовая — пять ручек, Pro — глубже. Против Clarity Vx Pro Mono: Pro убирает шум, DeReverb Pro — эхо.",
+   "sources": [
+    "Products of Music: Clarity Vx DeReverb review",
+    "Waves: Clarity Vx DeReverb (описание линейки)"
+   ],
+   "controls": [
+    {
+     "name": "DeReverb (pro controls)",
+     "plain": "Расширенное управление осушением.",
+     "turn": "Точность.",
+     "start": "Осторожно.",
+     "tooFar": "Артефакты."
+    },
+    {
+     "name": "Bands / Focus Range",
+     "plain": "Полосная работа.",
+     "turn": "Где осушать.",
+     "start": "Широко.",
+     "tooFar": "—"
+    },
+    {
+     "name": "NN Choice",
+     "plain": "Выбор сети.",
+     "turn": "Под комнату.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень выхода.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Clarity Vx - DeReverb Pro Stereo": {
+   "what": "Стерео-версия Clarity Vx DeReverb Pro: топовое ИИ-удаление реверба с профессиональным управлением — для постпродакшна и сложных стерео-диалогов.",
+   "why": "Спасение плохих условий: обзор Products of Music — «интуитивный и эффективный инструмент для комнатного эха; сила в умеренных настройках — сладкая точка решает».",
+   "hear": "Стерео-сцены и подкасты: эхо между фразами тает, центр фокусируется.",
+   "diff": "Против Clarity Vx - DeReverb Pro Mono: Mono — канал, Stereo — пара. Против Clarity Vx Pro Stereo: Pro — шум. Против Clarity Vx Stereo: базовая Clarity Vx — очистка шума, не эха.",
+   "sources": [
+    "Products of Music: Clarity Vx DeReverb review",
+    "Sweetwater: Clarity Vx DeReverb"
+   ],
+   "controls": [
+    {
+     "name": "DeReverb Depth",
+     "plain": "Глубина осушения.",
+     "turn": "Сухость.",
+     "start": "Умеренная.",
+     "tooFar": "Приглушённость."
+    },
+    {
+     "name": "Pro Controls",
+     "plain": "Полосы и фокус.",
+     "turn": "Точность.",
+     "start": "По задаче.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Neural Engine",
+     "plain": "Сеть.",
+     "turn": "Характер.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output / Metering",
+     "plain": "Выход и контроль.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves AQ Live Mono": {
+   "what": "Моно Live-версия Curves AQ — автономного EQ: слушает материал, строит спектральный профиль и предлагает EQ-кривые; регуляторы силы и динамичности, низкая латентность для сцены.",
+   "why": "Авто-EQ от Waves: форум Gearspace — «Curves AQ — premise как auto EQ: слушает источник и даёт пару предложений; сила, сайдчейн, статика/динамика — отправная точка, не замена EQ».",
+   "hear": "Быстрая коррекция тона вживую: плагин подсказывает профиль, вы выбираете кривую и дозу.",
+   "diff": "Против Curves AQ Mono: обычная — студия, Live — сцена. Против Curves Equator Live Mono: Equator — тон-баланс, AQ — авто-EQ. Против Frequency: Frequency — ручной EQ Cubase, AQ — автономный.",
+   "sources": [
+    "Gearspace: Waves Curves AQ, Equator, Resolve (обсуждение)",
+    "Reddit r/AudioProductionDeals: Curves AQ (опыт)"
+   ],
+   "controls": [
+    {
+     "name": "Learn / Profile",
+     "plain": "Анализ материала и профиль.",
+     "turn": "Отправная точка.",
+     "start": "Прогнать и выбрать кривую.",
+     "tooFar": "Слепое доверие."
+    },
+    {
+     "name": "Strength",
+     "plain": "Сила применения кривой.",
+     "turn": "Доза коррекции.",
+     "start": "Слегка (10/100 по совету).",
+     "tooFar": "Резкий тон."
+    },
+    {
+     "name": "Dynamic Adjustment",
+     "plain": "Статика/динамика отклика.",
+     "turn": "Живость.",
+     "start": "50 % динамики.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sidechain",
+     "plain": "Реакция на другой сигнал.",
+     "turn": "Тонкое управление.",
+     "start": "Выкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves AQ Live Stereo": {
+   "what": "Стерео Live-версия Curves AQ: автономный EQ для сцены — обучается на живом материале и предлагает кривые; сила, динамическая доза, сайдчейн.",
+   "why": "Финальный полиш вживую: KVR-юзер — «использую Curves AQ больше всего как финальный полиш на миксбусе или проблемных треках; доворачиваю совсем чуть-чуть, выбираю кривую ближе к оригиналу».",
+   "hear": "Сценический тон выравнивается по спектру без ручной возни.",
+   "diff": "Против Curves AQ Live Mono: Mono — канал, Stereo — шина. Против Curves AQ Stereo: студийная версия без Live-оптимизаций. Против Pro-Q 4: Pro-Q — ручная работа, AQ — предложения.",
+   "sources": [
+    "KVR: Waves Curves AQ, Equator, Resolve vs originals",
+    "Gearspace: Waves Curves (обсуждение)"
+   ],
+   "controls": [
+    {
+     "name": "Learn",
+     "plain": "Слушает и строит профиль.",
+     "turn": "Анализ.",
+     "start": "Прогнать фрагмент.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Curve Choice (5)",
+     "plain": "Пять предлагаемых кривых.",
+     "turn": "Направление тона.",
+     "start": "Ближайшая к оригиналу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Strength / Dynamics",
+     "plain": "Доза и характер применения.",
+     "turn": "Вкус.",
+     "start": "10/100 силы.",
+     "tooFar": "Деструктивная правка."
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Компенсация уровня.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves AQ Mono": {
+   "what": "Моно-версия Curves AQ — автономного EQ: обучается на вашем аудио и создаёт пять уникальных EQ-профилей на основе естественных качеств материала.",
+   "why": "Стартовая точка, не замена: Reddit — «сначала ненавидел: вокал резкий, гитары тонкие; потом понравился как источник предложений — разные перспективы кривых; осторожно с переиспользованием».",
+   "hear": "Проблемный трек получает спектральную подсказку: пять вариантов — берите ближайший и доворачивайте.",
+   "diff": "Против Curves AQ Stereo: Stereo — стерео. Против Curves Equator Mono: Equator — подавление резонансов. Против Frequency: Frequency — ручной EQ Cubase, AQ — автономный.",
+   "sources": [
+    "Reddit r/AudioProductionDeals: Waves Curves AQ (опыт Jlx302)",
+    "Gearspace: Waves Curves AQ, Equator, Resolve"
+   ],
+   "controls": [
+    {
+     "name": "Analyze",
+     "plain": "Обучение на материале.",
+     "turn": "Профиль.",
+     "start": "Прогнать трек.",
+     "tooFar": "—"
+    },
+    {
+     "name": "5 Profiles",
+     "plain": "Пять EQ-предложений.",
+     "turn": "Выбор направления.",
+     "start": "Компромиссный.",
+     "tooFar": "Слепое принятие."
+    },
+    {
+     "name": "Strength",
+     "plain": "Мера применения.",
+     "turn": "Доза.",
+     "start": "Малая.",
+     "tooFar": "Искажение баланса."
+    },
+    {
+     "name": "Dynamic / Static Mix",
+     "plain": "Смесь статичной и реактивной правки.",
+     "turn": "Живость.",
+     "start": "Полудинамично.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves AQ Stereo": {
+   "what": "Стерео-версия Curves AQ: автономный EQ — анализирует стерео-материал, строит спектральные профили и предлагает кривые с контролем силы и динамики.",
+   "why": "Полиш миксбуса: KVR — «Curves AQ — финальный полиш миксбуса или проблемных треков: слегка, кривая ближе к оригиналу, динамику на 50 % — работает».",
+   "hear": "Микс получает лёгкую спектральную уборку: провалы и горбы сглаживаются без ручной эквализации.",
+   "diff": "Против Curves AQ Mono: Mono — канал, Stereo — шины. Против Curves Resolve Stereo: Resolve — расчистка конфликтов. Против Pro-Q 4: Pro-Q — руки, AQ — предложения ИИ.",
+   "sources": [
+    "KVR: Curves AQ, Equator, Resolve vs originals",
+    "Reddit: Curves AQ (опыт)"
+   ],
+   "controls": [
+    {
+     "name": "Learn + Profiles",
+     "plain": "Анализ и пять кривых.",
+     "turn": "Отправные точки.",
+     "start": "Прогнать микс.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Strength",
+     "plain": "Сила применения.",
+     "turn": "Доза.",
+     "start": "10/100.",
+     "tooFar": "Самодеятельность."
+    },
+    {
+     "name": "Dynamic Ratio",
+     "plain": "Доля динамики.",
+     "turn": "Реактивность.",
+     "start": "50 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sidechain / Trim",
+     "plain": "Внешнее управление и баланс.",
+     "turn": "Тонкость.",
+     "start": "Выкл / 0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Equator Live Mono": {
+   "what": "Моно Live-версия Curves Equator: тональный балансировщик — находит резонансы и провалы, выравнивает спектр по целевой кривой; низкая латентность.",
+   "why": "Живой тон-баланс: Gearspace — «Equator — вот это как Gullfoss: следит за балансом и лечит; Shape позволяет добавить шума и сместить характер лечения».",
+   "hear": "Сценический тон выравнивается автоматически: резонансы поджимаются, дыры заполняются.",
+   "diff": "Против Curves Equator Mono: обычная — студия, Live — сцена. Против Curves AQ Live Mono: AQ — авто-профили, Equator — баланс. Против DSEQ3: DSEQ3 — динамический резонанс-резак, Equator — тон-баланс.",
+   "sources": [
+    "Gearspace: Waves Curves AQ, Equator, Resolve",
+    "KVR: Curves vs originals"
+   ],
+   "controls": [
+    {
+     "name": "Learn / Balance",
+     "plain": "Анализ и выравнивание.",
+     "turn": "Тон-баланс.",
+     "start": "Прогнать сигнал.",
+     "tooFar": "Переглаженный тон."
+    },
+    {
+     "name": "Amount / Strength",
+     "plain": "Доза лечения.",
+     "turn": "Сколько править.",
+     "start": "Слегка.",
+     "tooFar": "Стёртый характер."
+    },
+    {
+     "name": "Shape / Curve",
+     "plain": "Целевая кривая и характер.",
+     "turn": "Направление.",
+     "start": "Ближе к исходному.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sidechain",
+     "plain": "Управление от сигнала.",
+     "turn": "Тонкость.",
+     "start": "Выкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Equator Live Stereo": {
+   "what": "Стерео Live-версия Curves Equator: автоматический тон-балансировщик для сцены — резонансы вниз, провалы вверх, целевая кривая на выбор.",
+   "why": "Лечение на лету: KVR-обсуждение относит Equator к школе Gullfoss — «следит и лечит спектр»; мнения о силе расходятся, дозируйте.",
+   "hear": "Живой микс спектрально ровнеет без ручных полос.",
+   "diff": "Против Curves Equator Live Mono: Mono — канал, Stereo — шина. Против Curves AQ Live Stereo: AQ — авто-профили. Против TEOTE: TEOTE — автоскорректор Voxengo, Equator — волны-школа.",
+   "sources": [
+    "KVR: Curves AQ, Equator, Resolve vs originals",
+    "Gearspace: Waves Curves (обсуждение)"
+   ],
+   "controls": [
+    {
+     "name": "Balance Amount",
+     "plain": "Сила выравнивания.",
+     "turn": "Доза лечения.",
+     "start": "Умеренная.",
+     "tooFar": "Пластиковый тон."
+    },
+    {
+     "name": "Target Curve / Shape",
+     "plain": "Целевая форма спектра.",
+     "turn": "Направление.",
+     "start": "Дефолт-кривая.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Resonance Focus",
+     "plain": "Прицел на резонансы.",
+     "turn": "Хирургия пиков.",
+     "start": "Средний.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс уровня.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Equator Mono": {
+   "what": "Моно-версия Curves Equator: тональный балансировщик — учит аудио и выравнивает спектр, попутно подавляя резонансы; управление силой и характером.",
+   "why": "Двойная работа: Gearspace-обзор — «как Soothe × Gullfoss × EQ: подавление резонансов плюс кликабельные узлы — полноценный инструмент, не только Suppress».",
+   "hear": "Один трек: резонанс уходит, спектр ровнеет — тон становится собраннее.",
+   "diff": "Против Curves Equator Stereo: Stereo — стерео-тракт. Против Curves AQ Mono: AQ — авто-профили, Equator — баланс/резонансы. Против DSEQ3: DSEQ3 — только резонансы, Equator — ещё и баланс.",
+   "sources": [
+    "Gearspace: Waves Curves AQ, Equator, Resolve",
+    "KVR: Curves vs originals"
+   ],
+   "controls": [
+    {
+     "name": "Learn / Analyze",
+     "plain": "Обучение на материале.",
+     "turn": "Профиль проблем.",
+     "start": "Прогнать.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Suppress Amount",
+     "plain": "Сила подавления резонансов.",
+     "turn": "Резак пиков.",
+     "start": "Умеренно.",
+     "tooFar": "Мёртвый верх."
+    },
+    {
+     "name": "Shape / Noise Blend",
+     "plain": "Характер кривой и подмешивание шума.",
+     "turn": "Вкус баланса.",
+     "start": "Линейный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Nodes (клик)",
+     "plain": "Ручные узлы поверх авто.",
+     "turn": "Точная правка.",
+     "start": "Не трогать.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Equator Stereo": {
+   "what": "Стерео-версия Curves Equator: тон-балансировщик + подавитель резонансов — учит материал, выравнивает спектр и позволяет добавлять узлы вручную.",
+   "why": "Сомневающийся хвалят: KVR — «два других Curves-плагина норм, но впечатления как от Resolve не произвели»; Gearspace честно: «не Soothe2, но работает» — дозируйте.",
+   "hear": "Микс-шина: спектр выравнивается, злые горбы поджимаются; шум-бленд задаёт характер лечения.",
+   "diff": "Против Curves Equator Mono: Mono — канал, Stereo — шина. Против Curves Resolve Stereo: Resolve — конфликт-маскировка. Против DSEQ3: DSEQ3 — резонанс-специалист, Equator — шире.",
+   "sources": [
+    "Gearspace: Waves Curves AQ, Equator, Resolve",
+    "KVR: Curves AQ, Equator, Resolve vs originals"
+   ],
+   "controls": [
+    {
+     "name": "Learn + Suppress",
+     "plain": "Обучение и доза резака.",
+     "turn": "Ядро лечения.",
+     "start": "Слегка.",
+     "tooFar": "Тон под нож."
+    },
+    {
+     "name": "Shape",
+     "plain": "Форма целевой кривой.",
+     "turn": "Линейно или наклон 3 дБ/окт.",
+     "start": "Плавный наклон.",
+     "tooFar": "—"
+    },
+    {
+     "name": "White/Pink Noise Blend",
+     "plain": "Подмешивание шума в характер.",
+     "turn": "Смещение лечения.",
+     "start": "0.",
+     "tooFar": "Шум."
+    },
+    {
+     "name": "Manual Nodes",
+     "plain": "Узлы кликом — как в EQ.",
+     "turn": "Ручной контроль.",
+     "start": "При необходимости.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Resolve Live Mono": {
+   "what": "Моно Live-версия Curves Resolve: расчистка маскировки — плагин слушает сайдчейн (например, кик) и вырезает в основном сигнале (бас) конфликтующие частоты; низкая латентность.",
+   "why": "Живое расцепление: KVR — «Resolve отлично работает на kick/bass unclash; CPU почти не ест — лучший из тройки Curves».",
+   "hear": "Кик пробивается сквозь бас вживою: конфликтующие полосы уступают в такт.",
+   "diff": "Против Curves Resolve Mono: обычная — студия, Live — сцена. Против Curves AQ Live Mono: AQ — тон, Resolve — маскировка. Против C6-SideChain Mono: C6 — мультибенд-компрессор, Resolve — EQ-расчистка.",
+   "sources": [
+    "KVR: Curves AQ, Equator, Resolve vs originals (Resolve для kick/bass)",
+    "Gearspace: Waves Curves (обсуждение)"
+   ],
+   "controls": [
+    {
+     "name": "Sidechain Input",
+     "plain": "Источник-приоритет (кик, вокал).",
+     "turn": "Кому уступать.",
+     "start": "Кик → бас.",
+     "tooFar": "Выкачивание."
+    },
+    {
+     "name": "Learn",
+     "plain": "Анализ конфликта.",
+     "turn": "Карта маскировки.",
+     "start": "Прогнать такт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amount",
+     "plain": "Сила расчистки.",
+     "turn": "Доза.",
+     "start": "Умеренная.",
+     "tooFar": "Дырявый спектр."
+    },
+    {
+     "name": "Range / Focus",
+     "plain": "Диапазон работы.",
+     "turn": "Где резать.",
+     "start": "НЧ фокус.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Resolve Live Stereo": {
+   "what": "Стерео Live-версия Curves Resolve: сайдчейн-расчистка маскировки на сцене — приоритетный сигнал получает дорогу, конфликтующие частосы остальных отступают.",
+   "why": "Впечатлил ветеранов: KVR — «Resolve произвёл наибольшее впечатление из тройки;worked beautifully, CPU-хит крошечный».",
+   "hear": "Живая шина дышит чище: вокал не тонет в гитарах, кик слышен в басу.",
+   "diff": "Против Curves Resolve Live Mono: Mono — канал, Stereo — шина. Против Curves Resolve Stereo: студийная версия. Против C6-SideChain Stereo: C6 — компрессия полос, Resolve — EQ-уступки.",
+   "sources": [
+    "KVR: Curves AQ, Equator, Resolve vs originals",
+    "Gearspace: Waves Curves"
+   ],
+   "controls": [
+    {
+     "name": "SC Source + Learn",
+     "plain": "Приоритет и анализ.",
+     "turn": "Основа расчистки.",
+     "start": "Вокал → шина.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amount",
+     "plain": "Сила уступок.",
+     "turn": "Доза.",
+     "start": "Умеренная.",
+     "tooFar": "Пустота."
+    },
+    {
+     "name": "Band Range",
+     "plain": "Где работает плагин.",
+     "turn": "Фокус.",
+     "start": "Середина.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Resolve Mono": {
+   "what": "Моно-версия Curves Resolve: борец с маскировкой — слушает приоритетный сигнал через сайдчейн и автоматически вырезает в обрабатываемом треке конфликтующие частоты.",
+   "why": "Реальный работяга: KVR — «если люди получают те же результаты обычным EQ — респект, у меня не хватает скилла; Resolve делает это красиво и почти бесплатно по CPU».",
+   "hear": "Бас расчищает дорогу кику; синты уступают вокалу — микс читается без ручной хирургии.",
+   "diff": "Против Curves Resolve Stereo: Stereo — стерео. Против Curves Equator Mono: Equator — баланс тона. Против C6-SideChain Mono: C6 — мультибенд-компрессия сайдчейна, Resolve — вырезание.",
+   "sources": [
+    "KVR: Curves AQ, Equator, Resolve vs originals",
+    "Gearspace: Waves Curves (обсуждение)"
+   ],
+   "controls": [
+    {
+     "name": "Sidechain",
+     "plain": "Приоритетный сигнал.",
+     "turn": "Кто важнее.",
+     "start": "Кик.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Learn",
+     "plain": "Обучение конфликту.",
+     "turn": "Карта.",
+     "start": "Прогнать фрагмент.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amount",
+     "plain": "Глубина вырезания.",
+     "turn": "Доза.",
+     "start": "Осторожная.",
+     "tooFar": "Провалы."
+    },
+    {
+     "name": "Focus Range",
+     "plain": "Рабочий диапазон.",
+     "turn": "Прицел.",
+     "start": "По конфликту.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Curves Resolve Stereo": {
+   "what": "Стерео-версия Curves Resolve: сайдчейн-расчистка маскировки — приоритетный источник получает чистую дорогу в спектре обрабатываемой шины.",
+   "why": "Любимец тройки: KVR-ветеран — «Resolve worked beautifully, минимальный CPU; волны сделали это лучше всех в линейке Curves».",
+   "hear": "Занятая шина раздвигается: вокал прорезается, кик-бас конфликт исчезает.",
+   "diff": "Против Curves Resolve Mono: Mono — канал, Stereo — шина. Против Curves AQ Stereo: AQ — авто-профили. Против C6-SideChain Stereo: C6 — динамика полос, Resolve — EQ-уступки.",
+   "sources": [
+    "KVR: Curves AQ, Equator, Resolve vs originals",
+    "Gearspace: Waves Curves"
+   ],
+   "controls": [
+    {
+     "name": "SC + Learn + Amount",
+     "plain": "Приоритет, анализ, доза.",
+     "turn": "Тройка ядра.",
+     "start": "Кик → бас, умеренно.",
+     "tooFar": "Выкачанный тракт."
+    },
+    {
+     "name": "Range",
+     "plain": "Рабочая зона спектра.",
+     "turn": "Фокус.",
+     "start": "НЧ-середина.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс уровня.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / Compare",
+     "plain": "Сравнение до/после.",
+     "turn": "Честная проверка.",
+     "start": "Регулярно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "DPR-402 Mono": {
+   "what": "Моно-версия BSS DPR-402 — двухканального компрессора/лимитера/де-эссера студийной классики: переключаемые атака/релиз (включая Auto), отношение 1:1–∞:1, сайдчейн-опции.",
+   "why": "Музыкальная классика BSS: Audiofanzine — «очень музыкальная компрессия; кривые 3:1 и 4:1 красивы — кормят звук, не вульгаризируя; звук всегда мягкий и натуральный, без пампинга».",
+   "hear": "Радио-голоса и инструменты магнифицируются: мягкий контроль с точной светодиодной индикацией.",
+   "diff": "Против DPR-402 Stereo: Stereo — два канала с линком, Mono — один. Против dbx 160: dbx — RMS-прямолинейность, DPR — округлость и гибкость. Против C1 comp Mono: C1 — нейтральный, DPR-402 — характер BSS.",
+   "sources": [
+    "Audiofanzine: BSS Audio DPR-402 user reviews",
+    "Gearspace: BSS DPR-402 — User review"
+   ],
+   "controls": [
+    {
+     "name": "Threshold + Ratio (1:1–∞:1)",
+     "plain": "Порог и отношение.",
+     "turn": "Глубина.",
+     "start": "3:1–4:1 мягко.",
+     "tooFar": "Жёстко и грязно (Gearspace-предупреждение)."
+    },
+    {
+     "name": "Attack / Release (Auto)",
+     "plain": "Переключаемые времена, авто-релиз.",
+     "turn": "Склейка с темпом.",
+     "start": "Auto.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak Limiter",
+     "plain": "Отдельный пик-лимитер.",
+     "turn": "Потолок.",
+     "start": "По задаче.",
+     "tooFar": "Дикий при перегибе."
+    },
+    {
+     "name": "Sidechain / De-esser",
+     "plain": "Опции детекции и де-эссер.",
+     "turn": "Спецконтроль.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "DPR-402 Stereo": {
+   "what": "Стерео-версия BSS DPR-402: компрессор + лимитер + де-эссер — гибкие атаки/релизы с Auto, отношение до ∞:1, сайдчейн-секция; классика live- и broadcast-трактов.",
+   "why": "Спокойная мощь: Gearspace-обзор — «низкие отношения работают отлично, звук хорош при малой-средней редукции; пик-лимитер хорош для установки уровня; отличная индикация и гибкость за цену среднего нового компрессора».",
+   "hear": "Стерео-шина получает вежливый контроль: темповые атаки/релизы, авто-режим держит дыхание.",
+   "diff": "Против DPR-402 Mono: Mono — канал, Stereo — пара. Против Waves SSL G-Master Buss Compressor: G-Master — SSL-клей, DPR — BSS-универсальность. Против CLA-76 Stereo: CLA-76 — FET-спид, DPR — мягкая классика.",
+   "sources": [
+    "Gearspace: BSS DPR-402 — User review (BN1studio)",
+    "Audiofanzine: DPR-402 user reviews"
+   ],
+   "controls": [
+    {
+     "name": "Comp Threshold/Ratio",
+     "plain": "Основная компрессия.",
+     "turn": "Контроль.",
+     "start": "Малая редукция.",
+     "tooFar": "Немузыкальная жёсткость."
+    },
+    {
+     "name": "Attack/Release + Auto",
+     "plain": "Времена и авто-релиз.",
+     "turn": "Склейка с материалом.",
+     "start": "Auto.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak Limiter (fast/slow)",
+     "plain": "Двухскоростной пиковый.",
+     "turn": "Защита.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Link + Sidechain",
+     "plain": "Связка и детекция.",
+     "turn": "Согласие каналов.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "DeBreath Mono": {
+   "what": "Моно-версия DeBreath: автоматически отделяет вдохи певца от вокала — два порога (уровень + вероятностный график) позволяют убрать или просто ослабить дыхание.",
+   "why": "Спаситель дикторов: Sweetwater — «лучший DeBreath из найденных; может не только убрать, но и ослабить дыхание; на моём повествовании работает отлично»; MusicRadar — «работает на удивление хорошо, реальные saver времени».",
+   "hear": "Вокал без всхлипов между фразами — или дыхание остаётся, но тише; выбор за Mix-ручкой.",
+   "diff": "Против DeEsser Mono: DeEsser — сибилянты, DeBreath — вдохи. Против C1 gate Mono: гейт режет по уровню, DeBreath понимает именно дыхание. Против Clarity Vx Mono: Clarity — шум, DeBreath — вдохи.",
+   "sources": [
+    "Sweetwater: DeBreath отзывы",
+    "MusicRadar: Waves Vocal Bundle review (DeBreath)",
+    "Audiofanzine: DeBreath user reviews"
+   ],
+   "controls": [
+    {
+     "name": "Breath Threshold",
+     "plain": "Порог определения вдоха.",
+     "turn": "Что считать дыханием.",
+     "start": "Средний.",
+     "tooFar": "Пропуск/зажевывание."
+    },
+    {
+     "name": "Level Threshold (gate)",
+     "plain": "Порог уровня для отделения.",
+     "turn": "Граница голос/пауза.",
+     "start": "Ниже вокала.",
+     "tooFar": "Обрезание тихих нот."
+    },
+    {
+     "name": "Breath Mix / Amount",
+     "plain": "Убрать совсем или ослабить.",
+     "turn": "Естественность.",
+     "start": "Частично оставить.",
+     "tooFar": "Неестественный вокал."
+    },
+    {
+     "name": "Monitor (voice/breath)",
+     "plain": "Прослушивание только вдохов.",
+     "turn": "Настройка порогов на слух.",
+     "start": "При настройке.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "DeEsser Mono": {
+   "what": "Моно-версия классического де-эссера Waves: полосный компрессор, прижимающий сибилянты — порог, частота и глубина; предок семейства (RDeEsser — его ренессанс-наследник).",
+   "why": "Старая школа против «свистящих»: MusicRadar о де-эссерах Waves — «полу-интеллектуальный адаптивный порог; делает ровно то, что написано на корпусе».",
+   "hear": "«С» и «ш» перестают резать, остальной вокал не тронут; следите за точной частотой.",
+   "diff": "Против DeEsser Stereo: Stereo — пара, Mono — канал. Против Lindell 902 De-esser: 902 — dbx-школа, Waves DeEsser — классика линейки. Против DeBreath Mono: DeBreath — вдохи, DeEsser — сибилянты.",
+   "sources": [
+    "MusicRadar: Waves Vocal Bundle review",
+    "Sweetwater: Waves DeEsser"
+   ],
+   "controls": [
+    {
+     "name": "Threshold",
+     "plain": "Порог прижатия сибилянтов.",
+     "turn": "Сколько резать.",
+     "start": "До лёгкой редукции.",
+     "tooFar": "Шепелявость."
+    },
+    {
+     "name": "Frequency",
+     "plain": "Центр полосы де-эссинга.",
+     "turn": "Где «с» живут.",
+     "start": "5–8 кГц.",
+     "tooFar": "Мимо цели."
+    },
+    {
+     "name": "Gain Reduction Range",
+     "plain": "Глубина прижатия.",
+     "turn": "Доза.",
+     "start": "2–4 дБ.",
+     "tooFar": "Глухие согласные."
+    },
+    {
+     "name": "Split / Listen",
+     "plain": "Прослушивание полосы.",
+     "turn": "Настройка на слух.",
+     "start": "При настройке.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "DeEsser Stereo": {
+   "what": "Стерео-версия де-эссера Waves: прижатие сибилянтов на паре каналов — классическое решение для вокальных шин и мастеров после ярких EQ.",
+   "why": "Обязательный этап цепи: как в обзоре Waves Vocal Bundle (MusicRadar) — де-эссер закрывает проблему «взрывных верхов после ВЧ-коррекции близких микрофонов».",
+   "hear": "Бэки и дуэты чистятся согласованно: свист уходит с обоих каналов одинаково.",
+   "diff": "Против DeEsser Mono: Mono — канал, Stereo — шина. Против Lindell 902 De-esser: 902 — PA-классика, Waves DeEsser — оригинал линейки. Против C6 Stereo: C6 — мультибенд-универсал, DeEsser — одна задача.",
+   "sources": [
+    "MusicRadar: Waves Vocal Bundle review",
+    "Sweetwater: Waves DeEsser"
+   ],
+   "controls": [
+    {
+     "name": "Threshold + Frequency",
+     "plain": "Порог и центр полосы.",
+     "turn": "Прицел на «с».",
+     "start": "6 кГц, лёгкий порог.",
+     "tooFar": "Пересушенный верх."
+    },
+    {
+     "name": "Amount / Range",
+     "plain": "Глубина.",
+     "turn": "Доза.",
+     "start": "2–5 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Link",
+     "plain": "Связка каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Listen (band)",
+     "plain": "Соло полосы.",
+     "turn": "Настройка.",
+     "start": "При настройке.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doppler Mono/Stereo": {
+   "what": "Переключаемая версия Doppler: физически достоверный эффект Доплера — объект проходит мимо наблюдателя с изменением высоты, панорамы и дистанции; позиции старта/прохождения/финиша задаются графически.",
+   "why": "Единственный в своём роде: Designing Sound — «основан на реальности и физических законах, но позволяет ломать их; слои с чуть разными настройками — секрет спецэффектов»; Charles Deenen: «единственный плагин такого рода, тонкое движение тоже».",
+   "hear": "Мимо проносится всё: крики, вертолёты, призраки — питч, панорама и дистанция правдоподобно съезжают.",
+   "diff": "Против Doppler Stereo: Stereo — только пара, Mono/Stereo — гибко. Против Brauer Motion Mono/Stereo: Brauer — авто-паннер, Doppler — физика пролёта. Против MetaFlanger: фленжер — модуляция, не физика.",
+   "sources": [
+    "Designing Sound: Waves Sound Design Suite Pt 4 (Doppler)",
+    "Boom Box Post: The Doppler Effect (воркфлоу)",
+    "Audiofanzine: Waves Doppler user reviews"
+   ],
+   "controls": [
+    {
+     "name": "Path (start/pass/end)",
+     "plain": "Траектория объекта мимо наблюдателя.",
+     "turn": "Геометрия пролёта.",
+     "start": "Простой проезд слева направо.",
+     "tooFar": "Физически невозможные траектории."
+    },
+    {
+     "name": "Speed / Duration",
+     "plain": "Скорость и длительность прохождения.",
+     "turn": "Характер движения.",
+     "start": "Средняя скорость.",
+     "tooFar": "Расплывшийся звук."
+    },
+    {
+     "name": "Pitch / Distance",
+     "plain": "Глубина питч-сдвига и дистанция.",
+     "turn": "Реализм.",
+     "start": "Умеренные.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат обработки.",
+     "turn": "Под материал.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doppler Stereo": {
+   "what": "Стерео-версия Doppler: полный контроль физического пролёта — кривая пути с наблюдателем в центре, скорость, дистанция и питч-эффект для саунд-дизайна.",
+   "why": "Рабочая лошадь постпродакшна: Boom Box Post — «обычный файл звучал как вертолёт; я хотел новое — и Doppler превратил это в нечто иное; можно взять любой звук — водопад, ветер, синтезированный лазер».",
+   "hear": "Стационарный звук обретает движение: пролёт камеры, падение, ускорение — правдоподобно.",
+   "diff": "Против Doppler Mono/Stereo: переключаемая версия гибче. Против Brauer Motion Stereo: Brauer — орбиты панорамы, Doppler — физика звука в движении. Против PitchShifter: питч-сдвиг без траектории.",
+   "sources": [
+    "Boom Box Post: The Doppler Effect",
+    "Designing Sound: Sound Design Suite Pt 4",
+    "Audiofanzine: Doppler reviews"
+   ],
+   "controls": [
+    {
+     "name": "Observer / Path Editor",
+     "plain": "Графическая кривая с точками.",
+     "turn": "Маршрут объекта.",
+     "start": "Парабола слева направо.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Speed + Gain Envelope",
+     "plain": "Скорость и огибающая громкости.",
+     "turn": "Динамика пролёта.",
+     "start": "Средняя, плавная.",
+     "tooFar": "Щелчки."
+    },
+    {
+     "name": "Pitch Range",
+     "plain": "Степень доплер-сдвига.",
+     "turn": "Реализм или карикатура.",
+     "start": "Физичный.",
+     "tooFar": "Искажение."
+    },
+    {
+     "name": "Output / Mix",
+     "plain": "Уровень и доза эффекта.",
+     "turn": "Посадка.",
+     "start": "Полный эффект.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Dorrough Mono": {
+   "what": "Моно-версия метров Dorrough: эмуляция знаменитых громкостных измерителей — одновременно показывают пик и среднее, быстрые баллистики.",
+   "why": "Стандарт индустрии: Audiofanzine — «один из лучших способов мониторинга громкости в коробке; Surround-версия — для кино»; Scribd-обзор: «сочетает качества VU и PPM — точный пик и громкость».",
+   "hear": "Метр ловит глаз как периферийное железо: выравнивание уровней и диагностика микса.",
+   "diff": "Против Dorrough Stereo: Stereo — пара метров, Mono — один. Против bx_meter: bx — универсальный, Dorrough — конкретная легенда. Против SuperVision: SuperVision — мультимодульный, Dorrough — характер железа.",
+   "sources": [
+    "Audiofanzine: Waves Dorrough Meter Collection reviews",
+    "Scribd: Waves Dorrough Meters Collection review"
+   ],
+   "controls": [
+    {
+     "name": "Meter Scale",
+     "plain": "Шкала Dorrough.",
+     "turn": "Диапазон измерения.",
+     "start": "Под материал.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak / Average Balance",
+     "plain": "Совмещённые показания.",
+     "turn": "Пик+среднее сразу.",
+     "start": "Как в железе.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Level",
+     "plain": "Опорный уровень.",
+     "turn": "Калибровка.",
+     "start": "По вашей шине.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Size / View",
+     "plain": "Размер окна.",
+     "turn": "Читаемость.",
+     "start": "Удобный.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Dorrough Stereo": {
+   "what": "Стерео-версия метров Dorrough: два канала легендарных громкостных измерителей с быстрыми баллистиками и совмещённым пик/средним показом.",
+   "why": "Ловит глаз: обзор — «эффективно цепляет взгляд как периферийные аппаратные метры; помогает с выравниванием уровней и диагностикой микса».",
+   "hear": "Мастер-фейд под контролем: пики и средняя громкость видны в одном движении стрелок/полос.",
+   "diff": "Против Dorrough Mono: Mono — канал, Stereo — пара. Против Dorrough360 5.1: 360 — surround-набор. Против bx_meter: bx — универсальный измеритель, Dorrough — характер легенды.",
+   "sources": [
+    "Scribd: Waves Dorrough Meters Collection",
+    "Audiofanzine: Dorrough Meter Collection"
+   ],
+   "controls": [
+    {
+     "name": "L/R Meters",
+     "plain": "Два канала Dorrough.",
+     "turn": "Баланс каналов.",
+     "start": "Следите за расхождением.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scale / Calibration",
+     "plain": "Шкала и опора.",
+     "turn": "Точность.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak+RMS Display",
+     "plain": "Совмещённый показ.",
+     "turn": "Вся картина сразу.",
+     "start": "Как в железе.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Window Size",
+     "plain": "Масштаб окна.",
+     "turn": "Удобство.",
+     "start": "Крупный на мастере.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Dorrough360 5.0": {
+   "what": "Surround-набор метров Dorrough для 5.0: пять каналов легендарных громкостных измерителей для контроля многоканального микса.",
+   "why": "Для кино и постпродакшна: Audiofanzine — «Surround Edition лучше всего подходит для микширования под фильм»; владелец: «работает на всех наших системах, отличные инструменты мониторинга».",
+   "hear": "Все пять каналов под глазами: согласованность уровней surround-картины.",
+   "diff": "Против Dorrough360 5.1: 5.1 добавляет LFE. Против Dorrough Stereo: Stereo — два канала, 360 — пять. Против SuperVision: SuperVision — гибкий мультитул, Dorrough — характер и скорость.",
+   "sources": [
+    "Audiofanzine: Dorrough Meter Collection (Surround Edition)",
+    "Scribd: Dorrough Meters Collection"
+   ],
+   "controls": [
+    {
+     "name": "5-Channel Meters",
+     "plain": "Пять Dorrough-метров.",
+     "turn": "Обзор каналов.",
+     "start": "Все видны.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scale / Reference",
+     "plain": "Шкала и опора.",
+     "turn": "Калибровка.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ballistics",
+     "plain": "Скорость реакции.",
+     "turn": "Правда о пиках.",
+     "start": "Дефолт (быстрые).",
+     "tooFar": "—"
+    },
+    {
+     "name": "Layout",
+     "plain": "Расположение каналов.",
+     "turn": "Читаемость.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Dorrough360 5.1": {
+   "what": "Surround-набор метров Dorrough для 5.1: шесть каналов (с LFE) громкостных измерителей Dorrough — контроль полного кино-микса.",
+   "why": "Незаменимо в 5.1-посте: как и весь 360-набор Waves (Thomann 5/5 — «для 5.1-постпродакшна») метры Dorrough держат стандарты киностудий.",
+   "hear": "LFE и пять каналов согласованы; быстрые баллистики ловят то, что пропускают VU.",
+   "diff": "Против Dorrough360 5.0: 5.0 — без LFE. Против Dorrough Stereo: Stereo — пара, 360 — комплект. Против C360 5.1: C360 — компрессия, Dorrough360 — измерение.",
+   "sources": [
+    "Audiofanzine: Dorrough Meter Collection",
+    "Thomann: Waves 360 Surround Tools"
+   ],
+   "controls": [
+    {
+     "name": "6 Meters (5.1 + LFE)",
+     "plain": "Полный набор каналов.",
+     "turn": "Весь микс под глазами.",
+     "start": "Все активны.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scale / Calibration",
+     "plain": "Шкала и калибровка.",
+     "turn": "Точность.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channel Link View",
+     "plain": "Сводный вид.",
+     "turn": "Согласованность.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Size",
+     "plain": "Масштаб.",
+     "turn": "Удобство.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doubler2 Mono": {
+   "what": "Моно-версия Doubler2: двухголосный даблер Waves — расстраивает копии сигнала, сохраняя длительность (в отличие от хоруса/фленжера); голоса с панорамой, задержкой и EQ.",
+   "why": "Незаметный усилитель глубины: FOH Online — «дизайнеры emulate звук второго дубля, а не модулированной копии; добавляю двухголосный даблер к лид-вокалу почти незаметно, но глубина и текстура растут».",
+   "hear": "Вокал и синт весят больше: два расстроенных голоса раскладываются по панораме без эффекта «фленжера».",
+   "diff": "Против Doubler2 Stereo: Stereo — стерео-обработка, Mono — канал. Против Doubler4 Mono: Doubler4 — четыре голоса. Против Abbey Road Reel ADT Mono: ADT — ленточная школа, Doubler2 — чистый цифровой даблер.",
+   "sources": [
+    "FOH Online: Waves Plug-ins Part 13 — Doubler",
+    "Pro Audio Files: 5 Great Vocal Doubler Plugins"
+   ],
+   "controls": [
+    {
+     "name": "Voices (2)",
+     "plain": "Два голоса-дубля.",
+     "turn": "Ширина и вес.",
+     "start": "Оба слегка.",
+     "tooFar": "Детюн-каша."
+    },
+    {
+     "name": "Detune + Delay per Voice",
+     "plain": "Расстройка и задержка каждого голоса.",
+     "turn": "Характер дубля.",
+     "start": "±5–10 цент.",
+     "tooFar": "Фальшь."
+    },
+    {
+     "name": "Pan / Gain",
+     "plain": "Панорама и уровень голосов.",
+     "turn": "Раскладка.",
+     "start": "L/R умеренно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ (на голосах)",
+     "plain": "Катание верха дублей.",
+     "turn": "Скрыть след эффекта.",
+     "start": "Лёгкий срез верха.",
+     "tooFar": "Глухость."
+    }
+   ]
+  },
+  "Doubler2 Mono/Stereo": {
+   "what": "Переключаемая версия Doubler2: двухголосный даблер с detune-без-задержки-длительности, раздельными панорамами, задержками и EQ голосов.",
+   "why": "Обман без обмана: Pro Audio Files — «до четырёх копий сигнала; управление на голос: вкл/гейн/пан/дилей/фидбек/октавер/detune/модуляция; нет wet/dry — ставьте на аукс для параллельности».",
+   "hear": "Один трек превращается в двойной дубль: тонко и естественно.",
+   "diff": "Против Doubler2 Stereo: Stereo — только пара, Mono/Stereo — гибко. Против Doubler4 Mono/Stereo: Doubler4 — вдвое больше голосов. Против Chorus: хорус — комбы модуляции, Doubler — расстройка.",
+   "sources": [
+    "Pro Audio Files: 5 Great Vocal Doubler Plugins",
+    "FOH Online: Waves Plug-ins Part 13"
+   ],
+   "controls": [
+    {
+     "name": "2 Voices Setup",
+     "plain": "Пара дублей с настройками.",
+     "turn": "Ядро эффекта.",
+     "start": "Малые detune/delay.",
+     "tooFar": "Разболтка."
+    },
+    {
+     "name": "Stereo Spread",
+     "plain": "Разброс голосов.",
+     "turn": "Ширина.",
+     "start": "Умеренный.",
+     "tooFar": "Пустой центр."
+    },
+    {
+     "name": "EQ per Voice",
+     "plain": "Тон голосов.",
+     "turn": "Маскировка эффекта.",
+     "start": "Слегка темнее.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doubler2 Stereo": {
+   "what": "Стерео-версия Doubler2: два голоса-дубля на стерео-тракте — detune с сохранением длительности, панорама, дилеи и EQ на каждый голос.",
+   "why": "Голосов не слышно, эффект есть: FOH Online — «мягко катаю верх каждого голоса, чтобы спрятать след эффекта; визуальные референсы панорамы и расстройки — для перепроверки».",
+   "hear": "Стерео-синт и вокал получают глубину и текстуру без «zingy»-гармонайзеров прошлого.",
+   "diff": "Против Doubler2 Mono: Mono — канал, Stereo — трактовая пара. Против Doubler4 Stereo: Doubler4 — четыре голоса для бэков. Против Abbey Road Reel ADT Stereo: ADT — лента Эбби-Роуд, Doubler — чистая расстройка.",
+   "sources": [
+    "FOH Online: Waves Plug-ins Part 13 — Doubler",
+    "Pro Audio Files: Vocal Doubler Plugins"
+   ],
+   "controls": [
+    {
+     "name": "Detune / Delay",
+     "plain": "Расстройка и время голосов.",
+     "turn": "Естественность дубля.",
+     "start": "Малые значения.",
+     "tooFar": "Хорус-эффект."
+    },
+    {
+     "name": "Pan L/R",
+     "plain": "Позиции голосов.",
+     "turn": "Картина.",
+     "start": "Симметрично.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Voice EQ",
+     "plain": "Эквализация дублей.",
+     "turn": "Инкогнито.",
+     "start": "Срез верха.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output / Spread",
+     "plain": "Уровень и разброс.",
+     "turn": "Финальная доза.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doubler4 Mono": {
+   "what": "Моно-версия Doubler4: четырёхголосный даблер — четыре расстроенные копии с панорамами, задержками, фидбеком и EQ на каждый голос.",
+   "why": "Бэки и синты в объём: Pro Audio Files — «до четырёх копий, per-voice: гейн, пан, дилей 0–100 мс, фидбек, октавер, detune, модуляция»; Sweetwater — «Doubler4Voices пресет даёт полный толстый звук, который Dimension-расширители не могут».",
+   "hear": "Одна дорожка бэков звучит как толпа: четыре голоса занимают стерео-поле.",
+   "diff": "Против Doubler4 Stereo: Stereo — стерео-версия, Mono — канал. Против Doubler2 Mono: Doubler2 — тоньше (два голоса). Против Chorus: хорус — модуляционная гребёнка, Doubler — честные дубли.",
+   "sources": [
+    "Pro Audio Files: 5 Great Vocal Doubler Plugins",
+    "Sweetwater: Doubler отзывы"
+   ],
+   "controls": [
+    {
+     "name": "4 Voices",
+     "plain": "Четыре независимых дубля.",
+     "turn": "Плотность и ширина.",
+     "start": "Два активных для тонкости.",
+     "tooFar": "Каша."
+    },
+    {
+     "name": "Detune / Delay per Voice",
+     "plain": "Расстройки и задержки.",
+     "turn": "Живость толпы.",
+     "start": "Разные малые.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Feedback / Octaver",
+     "plain": "Фидбек и октавер на голосах.",
+     "turn": "Гармонические добавки.",
+     "start": "Выкл.",
+     "tooFar": "Хаос."
+    },
+    {
+     "name": "EQ / Pan",
+     "plain": "Тон и позиции.",
+     "turn": "Посадка голосов.",
+     "start": "Равномерный разброс.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doubler4 Mono/Stereo": {
+   "what": "Переключаемая версия Doubler4: четыре голоса-дубля с полным per-voice-контролем — от тонкого уплотнения до оркестровых шейкеров.",
+   "why": "Творческий умножитель: Sweetwater-история — «два яйцевых шейкера через Doubler 6 Stereo с правкой питча и тайминга + MetaFlanger = целый оркестр шейкеров».",
+   "hear": "Лиды, пэды и перкуссия умножаются: от лёгкой толщины до оркестровых текстур.",
+   "diff": "Против Doubler4 Stereo: Stereo — только пара, Mono/Stereo — переключаемо. Против Doubler2 Mono/Stereo: два голоса против четырёх. Против Abbey Road Reel ADT2V Mono/Stereo: ADT2V — лента, Doubler4 — цифровые копии.",
+   "sources": [
+    "Sweetwater: Doubler отзывы (оркестр шейкеров)",
+    "Pro Audio Files: Vocal Doubler Plugins"
+   ],
+   "controls": [
+    {
+     "name": "Voice Count / Setup",
+     "plain": "До четырёх голосов.",
+     "turn": "Степень умножения.",
+     "start": "По задаче.",
+     "tooFar": "Мутность."
+    },
+    {
+     "name": "Detune / Modulation",
+     "plain": "Расстройка и её движение.",
+     "turn": "Живость.",
+     "start": "Малые.",
+     "tooFar": "Вибрато-бред."
+    },
+    {
+     "name": "Delay / Feedback",
+     "plain": "Задержки и повторения голосов.",
+     "turn": "Ритмичность.",
+     "start": "0–20 мс.",
+     "tooFar": "Эхо-спагетти."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под материал.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Doubler4 Stereo": {
+   "what": "Стерео-версия Doubler4: четыре голоса-дубля на стерео-тракт — стандарт для бэк-вокальных шин и синтезаторов.",
+   "why": "Классика бэков: FOH Online — «четырёхголосный даблер на бэк-вокалы незаметно, но значительно повышает глубину и текстуру подачи».",
+   "hear": "Бэки расцветают в четыре голоса; пэды Prophet'а обретают объём (Sweetwater: «не представляю Prophet 08 без него»).",
+   "diff": "Против Doubler4 Mono: Mono — канал, Stereo — шина. Против Doubler2 Stereo: два голоса — тоньше. Против Waves MetaFlanger: фленжер — другой эффект entirely.",
+   "sources": [
+    "FOH Online: Waves Plug-ins Part 13 — Doubler",
+    "Sweetwater: Doubler отзывы"
+   ],
+   "controls": [
+    {
+     "name": "4-Voice Detune/Pan",
+     "plain": "Расстройка и позиции голосов.",
+     "turn": "Картина ширины.",
+     "start": "Симметрия с вариациями.",
+     "tooFar": "Развал."
+    },
+    {
+     "name": "Delay / Feedback",
+     "plain": "Времена и повторы.",
+     "turn": "Текстура.",
+     "start": "Малые.",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ on Doubles",
+     "plain": "Тон голосов.",
+     "turn": "Спрятать эффект.",
+     "start": "Слегка темнее.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer BA Mono": {
+   "what": "Моно-версия канала баса от Эдди Крамера (Jimi Hendrix, Led Zeppelin): два варианта Bass 1/Bass 2 (динамика vs плотность), упрощённые бас/требл EQ и однокнопочная компрессия.",
+   "why": "Быстрый бас Крамера: Sound On Sound — «Bass 1 сохраняет динамику, Bass 2 даёт большие, тяжёлые звуки с весом и присутствием, подчёркивая нижнюю середину — слышимость в радио-миксе».",
+   "hear": "Бас встаёт в микс готовым: один переключатель — от живого к плотному.",
+   "diff": "Против EKramer BA Stereo: Stereo — пара, Mono — канал. Против CLA Bass Mono/Stereo: CLA — школа Лорд-Алджа с саб-синтезом, Kramer — эпоха Крамера. Против VintageCompressor: Vintage — комп, EKramer BA — весь канал.",
+   "sources": [
+    "Sound On Sound: Waves Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Bass 1 / Bass 2",
+     "plain": "Два варианта цепи.",
+     "turn": "Динамика или плотность.",
+     "start": "Bass 1.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Compress (одна ручка)",
+     "plain": "Компрессия цепи.",
+     "turn": "Клей.",
+     "start": "Умеренно.",
+     "tooFar": "Сплющено."
+    },
+    {
+     "name": "Bass / Treble EQ",
+     "plain": "Упрощённые тональные ручки.",
+     "turn": "Быстрый тон.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Компенсация.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer BA Stereo": {
+   "what": "Стерео-версия бас-канала Эдди Крамера: цепь компрессии, EQ и характерных эффектов, настроенных на бас; варианты Bass 1/Bass 2.",
+   "why": "Фирменный вес: SOS — «Bass 2 использует больше компрессии для больших, тяжёлых басов с весом и присутствием — акцент на нижнюю середину».",
+   "hear": "Стерео-бас (синт, разложенные партии) получает крамеровскую плотность.",
+   "diff": "Против EKramer BA Mono: Mono — канал, Stereo — пара. Против EKramer DR Stereo: DR — барабаны. Против CLA Bass Stereo: CLA — современная школа, Kramer — винтаж-легенда.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Bass 1/2 + Compress",
+     "plain": "Вариант цепи и компрессия.",
+     "turn": "Характер.",
+     "start": "Bass 1, средне.",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ (Bass/Treble)",
+     "plain": "Тональные ручки.",
+     "turn": "Посадка.",
+     "start": "Малые.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Effects (delay/reverb)",
+     "plain": "Эффекты цепи по вкусу.",
+     "turn": "Пространство.",
+     "start": "Минимум на басе.",
+     "tooFar": "Размыв."
+    },
+    {
+     "name": "Stereo Link / Output",
+     "plain": "Связка и уровень.",
+     "turn": "Ровно.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer DR Mono": {
+   "what": "Моно-версия барабанного канала Эдди Крамера: секции под каждый барабан (кик/снейр/томы/оверхэды) с адаптированными EQ, компрессией и комнатным амбиенсом.",
+   "why": "Заточен под барабаны: SOS — «кажущийся простым бас/требл EQ каждой секции адаптирован под тип барабана — эффективнее, чем кажется; отличный fix-it-quick для барабанных звуков».",
+   "hear": "Кик, снейр и томы получают крамеровский панч и.Rooms-амбиенс; искусственный реверб не входит.",
+   "diff": "Против EKramer DR Stereo: Stereo — пара, Mono — отдельный барабан. Против CLA Drums Mono/Stereo: CLA — слайдеры Лорд-Алджа, Kramer — секции под каждый барабан. Против Butch Vig Drums: Vig — школа Вига.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Drum Section Select",
+     "plain": "Кик / снейр / томы / оверхэды.",
+     "turn": "Адаптация под барабан.",
+     "start": "Выберите свой.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Compress + EQ",
+     "plain": "Компрессия и адаптированный EQ.",
+     "turn": "Панч и тон.",
+     "start": "Умеренно.",
+     "tooFar": "Плоскость."
+    },
+    {
+     "name": "Room / Ambience",
+     "plain": "Комнатность цепи.",
+     "turn": "Живость.",
+     "start": "Слегка.",
+     "tooFar": "Гул."
+    },
+    {
+     "name": "Output",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer DR Stereo": {
+   "what": "Стерео-версия барабанного канала Эдди Крамера: секции под типы барабанов, компрессия, EQ и амбиенс — быстрая барабанная шина в духе Hendrix/Zep.",
+   "why": "Уникальная адаптация: SOS — «EQ адаптирован под тип барабана — эффективнее, чем ожидаете; room ambience вместо искусственного реверба».",
+   "hear": "Оверхэды и барабанные шины получают винтажный камень и присутствие.",
+   "diff": "Против EKramer DR Mono: Mono — отдельный барабан, Stereo — шина. Против CLA Drums Stereo: CLA — слайдерная школа, Kramer — секции. Против Abbey Road REDD.37.51 Stereo: REDD — консоль, DR — готовая цепь.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Drum Sections",
+     "plain": "Набор под кик/снейр/томы/OH.",
+     "turn": "Всё в одном.",
+     "start": "OH или снейр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Comp / EQ",
+     "plain": "Динамика и тон.",
+     "turn": "Панч.",
+     "start": "Средние дозы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience",
+     "plain": "Комнатный след.",
+     "turn": "Живость.",
+     "start": "Умеренно.",
+     "tooFar": "Размыв."
+    },
+    {
+     "name": "Output / Link",
+     "plain": "Уровень и связка.",
+     "turn": "Ровно.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer FX Mono/Stereo": {
+   "what": "Переключаемая версия канала эффектов Эдди Крамера: дилеи, реверб и спецэффекты в фирменных связках — готовые пространства для партий.",
+   "why": "Эффекты под гитары и вокал: SOS — «работают отлично под гитару или вокал, хотя не выходят за пределы отдельных дилей/реверб-плагинов».",
+   "hear": "Партия сразу в пространстве: крамеровские эхо и залы в один клик.",
+   "diff": "Против EKramer FX Stereo: Stereo — только пара, Mono/Stereo — гибко. Против CLA Effects Mono/Stereo: CLA — трюки-цирк, Kramer — винтажные пространства. Против H-Delay Mono/Stereo: H-Delay — чистый дилей.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Effect Chains",
+     "plain": "Связки дилей и ревербов.",
+     "turn": "Готовые пространства.",
+     "start": "Один эффект.",
+     "tooFar": "Суп."
+    },
+    {
+     "name": "Delay Time / Size",
+     "plain": "Времена и размеры.",
+     "turn": "Масштаб.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза эффекта.",
+     "turn": "Посадка.",
+     "start": "На ауксе — больше.",
+     "tooFar": "Размыв."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer FX Stereo": {
+   "what": "Стерео-версия канала эффектов Эдди Крамера: фирменные дилей/реверб-связки для гитар, вокалов и любых партий, требующих пространства.",
+   "why": "Музыкантно-дружелюбно: SOS о всей серии — «хорошо продуманные и крайне музыкантско-дружелюбные; результат звучит профессионально».",
+   "hear": "Стерео-партии одеваются: эхо и залы в духе записей Крамера.",
+   "diff": "Против EKramer FX Mono/Stereo: переключаемая версия гибче. Против EKramer GT Stereo: GT — гитары, FX — эффекты. Против Waves MetaFlanger: один эффект против связки.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "FX Selection",
+     "plain": "Выбор эффекта/связки.",
+     "turn": "Что добавляем.",
+     "start": "Slap+room.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Time / Size / Mix",
+     "plain": "Время, размер, доза.",
+     "turn": "Масштаб и посадка.",
+     "start": "Средние.",
+     "tooFar": "Зал-суп."
+    },
+    {
+     "name": "Tone / Filters",
+     "plain": "Тональность эффекта.",
+     "turn": "Винтаж или чисто.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Balance",
+     "plain": "Баланс каналов эффекта.",
+     "turn": "Картина.",
+     "start": "Симметрия.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer GT Mono/Stereo": {
+   "what": "Переключаемая версия гитарного канала Эдди Крамера: компрессия, EQ-яркость, дилеи и реверб — быстрая гитарная цепь в духе Hendrix.",
+   "why": "Рок-н-ролл в один заход: Equipboard — «Guitar Channel идеально для классического рок-эджа; уникальная палитра, трансформирующая треки».",
+   "hear": "Гитара получает крамеровский след: от тёмного панча до яркого рок-присутствия.",
+   "diff": "Против EKramer GT Stereo: Stereo — только пара, Mono/Stereo — гибко. Против EKramer VC Mono/Stereo: VC — вокал. Против GTR Amp Mono/Stereo: GTR — амп-симуляция, GT — миксовая цепь.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Compress + Brightness",
+     "plain": "Компрессия и яркость EQ.",
+     "turn": "Тело и верх.",
+     "start": "Средние.",
+     "tooFar": "Резкость."
+    },
+    {
+     "name": "Delay / Reverb",
+     "plain": "Эффекты цепи.",
+     "turn": "Пространство.",
+     "start": "Слегка.",
+     "tooFar": "Размыв."
+    },
+    {
+     "name": "Character / Variation",
+     "plain": "Варианты характера.",
+     "turn": "Вкус.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer GT Stereo": {
+   "what": "Стерео-версия гитарного канала Эдди Крамера: компрессия, яркость, дилей и реверб в одной цепи — мгновенный рок-звук.",
+   "why": "Проверено классикой: SOS — «серия Крамера отлично подходит музыкантам с ограниченными инженерными навыками — и опытные получат похожие результаты своими цепями, но быстро».",
+   "hear": "Ритм-гитары встают в микс с характером records-эпохи.",
+   "diff": "Против EKramer GT Mono/Stereo: Mono/Stereo — переключаемо. Против EKramer DR Stereo: DR — барабаны. Против GTR Tool Rack Stereo: Tool Rack — ампы+педали, GT — миксовый канал.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Comp / EQ",
+     "plain": "Основа гитарного звука.",
+     "turn": "Тон и плоть.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay + Reverb (size/mix)",
+     "plain": "Эффекты с контролем.",
+     "turn": "Пространство.",
+     "start": "Малые.",
+     "tooFar": "Ватность."
+    },
+    {
+     "name": "Presets",
+     "plain": "Готовые крамеровские настройки.",
+     "turn": "Быстрый старт.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Balance",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "Симметрия.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer VC Mono/Stereo": {
+   "what": "Переключаемая версия вокального канала Эдди Крамера: компрессия, EQ, дилей и реверб, собранные в фирменную вокальную цепь.",
+   "why": "Вокал Крамера: Equipboard — «Vocal Channel — мерцающая ясность; богатая палитра эффектов, трансформирующая треки»; SOS: «лёгкие в использовании, профессионально звучащие результаты».",
+   "hear": "Вокал получает depth и блеск в один заход: от интимного до рок-стадионного.",
+   "diff": "Против EKramer VC Stereo: Stereo — только пара, Mono/Stereo — гибко. Против EKramer GT Mono/Stereo: GT — гитары. Против Butch Vig Vocals Mono: Vig — гранж-тяжесть, Kramer — классика 70-х.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Compress",
+     "plain": "Компрессия вокала.",
+     "turn": "Плотность.",
+     "start": "Умеренная.",
+     "tooFar": "Зажатость."
+    },
+    {
+     "name": "EQ (Bass/Treble)",
+     "plain": "Тональные ручки.",
+     "turn": "Тон.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay / Reverb",
+     "plain": "Пространства цепи.",
+     "turn": "Воздух.",
+     "start": "Слегка.",
+     "tooFar": "Эхо-суп."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EKramer VC Stereo": {
+   "what": "Стерео-версия вокального канала Эдди Крамера: цепь компрессии, EQ, дилея и реверба — готовый вокальный звук в одном окне.",
+   "why": "Мгновенный результат: SOS о серии — «чрезвычайно музыкантско-дружелюбные плагины; профессионально звучащие результаты, заточенные под гитары, бас, барабаны и вокал».",
+   "hear": "Лид и бэки одеваются в крамеровские пространства и плотность.",
+   "diff": "Против EKramer VC Mono/Stereo: Mono/Stereo — переключаемо. Против CLA Vocals Stereo: CLA — школа Лорд-Алджа, VC — Крамер. Против VocalChain: VocalChain — нейтральная цепь, VC — подпись продюсера.",
+   "sources": [
+    "Sound On Sound: Eddie Kramer Collection",
+    "Equipboard: Eddie Kramer Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Comp + EQ",
+     "plain": "Ядро вокального звука.",
+     "turn": "Тело и тон.",
+     "start": "Средние дозы.",
+     "tooFar": "Перекачка."
+    },
+    {
+     "name": "Delay / Reverb",
+     "plain": "Эффекты пространства.",
+     "turn": "Воздух.",
+     "start": "Умеренно.",
+     "tooFar": "Размыв."
+    },
+    {
+     "name": "Character Variations",
+     "plain": "Варианты цепи.",
+     "turn": "Вкус.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presets / Output",
+     "plain": "Старт и уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-D5 Mono": {
+   "what": "Моно-версия eMo D5: пять динамических процессоров в одном — гейт, де-эссер, уровнемер, лимитер и компрессор; нулевая задержка, технология Parallel Detection.",
+   "why": "Живой комбайн: Gearspace — «лучший гейт на рынке, что я нашёл — плавный релиз; де-эссер лучший из слышанных; всё про LIVE USE: держу 20 стерео-инстанций на 50 % CPU i5».",
+   "hear": "Весь динамический пакет трека в одном окне с интерактивным дисплеем редукций.",
+   "diff": "Против EMO-D5 Stereo: Stereo — пара, Mono — канал. Против C1 comp-gate Mono: C1 — два блока, eMo D5 — пять + параллельная детекция. Против VocalChain: VocalChain — кубазовская цепь, eMo D5 — live-специалист.",
+   "sources": [
+    "MusicRadar: Waves eMo D5 Dynamics review",
+    "Gearspace: Waves eMo D5 (обсуждение)",
+    "Benztown: Waves emo D5"
+   ],
+   "controls": [
+    {
+     "name": "Gate + De-Esser",
+     "plain": "Ворота и сибилянты.",
+     "turn": "Чистота.",
+     "start": "Гейт первым.",
+     "tooFar": "Обрезание."
+    },
+    {
+     "name": "Compressor + Leveler",
+     "plain": "Компрессия и выравнивание.",
+     "turn": "Ровность.",
+     "start": "Лёгкая компрессия.",
+     "tooFar": "Стрельня."
+    },
+    {
+     "name": "Limiter",
+     "plain": "Потолок выхода.",
+     "turn": "Защита.",
+     "start": "−3 дБ на сцене.",
+     "tooFar": "Помойка."
+    },
+    {
+     "name": "Parallel Detection + Display",
+     "plain": "Параллельная детекция и общий дисплей.",
+     "turn": "Согласие модулей.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-D5 Stereo": {
+   "what": "Стерео-версия eMo D5: пять динамических модулей (гейт/де-эссер/уровнемер/лимитер/компрессор) с нулевой латентностью и интерактивным дисплеем — live-стандарт.",
+   "why": "Рабочая лошадь эфира: Benztown — «20 стерео-инстанций — 50 % CPU; дисплей интерактивный: хватайте параметры визуально; лимитер для imaging недостаточно чист — остальное отлично».",
+   "hear": "Эфирные цепи и живые шины: весь контроль динамики за один экран.",
+   "diff": "Против EMO-D5 Mono: Mono — канал, Stereo — шины. Против C4 Stereo: C4 — мультибенд, D5 — пять модулей широкополосно. Против Ozone 12 Dynamics: Ozone — мастеринг, D5 — live-эфир.",
+   "sources": [
+    "Benztown: Waves emo D5 — Dynamic Combination",
+    "MusicRadar: eMo D5 Dynamics review"
+   ],
+   "controls": [
+    {
+     "name": "5 Modules",
+     "plain": "Гейт, де-эссер, уровнемер, лимитер, компрессор.",
+     "turn": "Полный набор.",
+     "start": "Комп+гейт.",
+     "tooFar": "Всё сразу на максимум."
+    },
+    {
+     "name": "Interactive Display",
+     "plain": "Общая картина редукций.",
+     "turn": "Визуальный контроль.",
+     "start": "Следите за кривыми.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sidechain Filters",
+     "plain": "Фильтры детекции компа и гейта.",
+     "turn": "Точность.",
+     "start": "HP при басе.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Zero-Latency Engine",
+     "plain": "Движок без задержки.",
+     "turn": "Сцена без эха.",
+     "start": "Всегда.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-F2 Mono": {
+   "what": "Моно-версия eMo F2 — фильтра живой работы: высоко/низкочастотные срезы с нулевой задержкой и минимальным фазовым сдвигом, лёгкий интерфейс для тёмных сцен.",
+   "why": "Live-фильтр школы eMo: Gearspace — «вся линейка eMo про LIVE USE; F2 и Q4 — solid».",
+   "hear": "Быстрая чистка канала на сцене: срез гула или грязного верха одним движением.",
+   "diff": "Против EMO-F2 Stereo: Stereo — пара, Mono — канал. Против DualFilter: DualFilter — креативный кроссфейд, F2 — хирургия срезов. Против Linear Phase EQ: Linear Phase — полосный EQ, F2 — два среза.",
+   "sources": [
+    "Gearspace: Waves eMo (линейка)",
+    "Waves: eMo F2 (описание линейки eMo)"
+   ],
+   "controls": [
+    {
+     "name": "HP Filter",
+     "plain": "Срез низа.",
+     "turn": "Чистота от гула.",
+     "start": "80–100 Гц.",
+     "tooFar": "Тонкий звук."
+    },
+    {
+     "name": "LP Filter",
+     "plain": "Срез верха.",
+     "turn": "Убрать резкость.",
+     "start": "По необходимости.",
+     "tooFar": "Глухота."
+    },
+    {
+     "name": "Slope / Character",
+     "plain": "Крутизна срезов.",
+     "turn": "Резкость фильтра.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-F2 Stereo": {
+   "what": "Стерео-версия eMo F2: пара фильтров HP/LP с нулевой латентностью — быстрый инструмент зачистки живых стерео-шин.",
+   "why": "Тёмная сцена, светлый интерфейс: Gearspace отмечает GUI eMo, рассчитанный на работу в тёмных помещениях — DJ-софт-стиль для лайва.",
+   "hear": "Шина чистится за секунды: срез проблемного низа или шипящего верха без фазовых сюрпризов.",
+   "diff": "Против EMO-F2 Mono: Mono — канал, Stereo — шина. Против GEQ Modern Stereo: GEQ — графический EQ, F2 — только срезы. Против Frequency: Frequency — полный EQ, F2 — два фильтра.",
+   "sources": [
+    "Gearspace: Waves eMo (линейка)",
+    "Waves: eMo F2"
+   ],
+   "controls": [
+    {
+     "name": "HP / LP",
+     "plain": "Два среза.",
+     "turn": "Окно спектра.",
+     "start": "HP 80 Гц.",
+     "tooFar": "Телефон."
+    },
+    {
+     "name": "Resonance / Slope",
+     "plain": "Крутизна и характер.",
+     "turn": "Форма среза.",
+     "start": "Мягкая.",
+     "tooFar": "Звон."
+    },
+    {
+     "name": "Stereo Link",
+     "plain": "Связка каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-Generator Mono": {
+   "what": "Моно-версия eMo Generator: генератор тест-сигналов для live-звукорежиссёра — розовый/белый шум и синусы для проверки и калибровки систем.",
+   "why": "Инструмент проверки сцены: Gearspace — «розовый на Generator — solid»; линия eMo создана для живой работы.",
+   "hear": "Розовый шум в шину — быстрый тест мониторов и поиски обратной связи.",
+   "diff": "Против EMO-Generator Stereo: Stereo — пара, Mono — канал. Против TestGenerator: TestGenerator — кубазовский генератор, eMo — сценический. Против SuperVision: SuperVision — анализ, Generator — сигнал.",
+   "sources": [
+    "Gearspace: Waves eMo (линейка, Generator)",
+    "Waves: eMo Generator"
+   ],
+   "controls": [
+    {
+     "name": "Signal Type",
+     "plain": "Синус, шум (белый/розовый).",
+     "turn": "Тип теста.",
+     "start": "Розовый шум.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Level",
+     "plain": "Уровень генерации.",
+     "turn": "Громкость теста.",
+     "start": "Умеренный.",
+     "tooFar": "Уши/динамики."
+    },
+    {
+     "name": "Frequency (sine)",
+     "plain": "Частота синуса.",
+     "turn": "Точечный тест.",
+     "start": "1 кГц.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Routing",
+     "plain": "Куда идёт сигнал.",
+     "turn": "Цель теста.",
+     "start": "В шину.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-Generator Stereo": {
+   "what": "Стерео-версия eMo Generator: тест-генератор (шум/синусы) для настройки живых стерео-систем и проверки трактов.",
+   "why": "Калибровка без возни: как часть live-линейки eMo — быстрый розовый шум на обе колонки для баланса и поиска проблем.",
+   "hear": "Система проверяется за минуту: баланс каналов, фаза, проблемные частоты.",
+   "diff": "Против EMO-Generator Mono: Mono — канал, Stereo — пара. Против Feedback Hunter Stereo: Hunter ловит обратную связь, Generator её провоцирует для теста. Против TestGenerator: TestGenerator — лаборатория Cubase.",
+   "sources": [
+    "Gearspace: Waves eMo (линейка)",
+    "Waves: eMo Generator"
+   ],
+   "controls": [
+    {
+     "name": "Noise / Sine",
+     "plain": "Вид сигнала.",
+     "turn": "Тест.",
+     "start": "Розовый.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Level + Mute",
+     "plain": "Уровень и мгновенная тишина.",
+     "turn": "Безопасность.",
+     "start": "Осторожный.",
+     "tooFar": "Клин."
+    },
+    {
+     "name": "L/R Balance",
+     "plain": "Баланс каналов теста.",
+     "turn": "Симметрия системы.",
+     "start": "Центр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Frequency Sweep",
+     "plain": "Прогон частот.",
+     "turn": "Поиск резонансов.",
+     "start": "Вручную.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-Q4 Mono": {
+   "what": "Моно-версия eMo Q4: четырёхполосный EQ с нулевой задержкой и минимальной фазой — быстрые тональные правки на сцене.",
+   "why": "Solid-минимализм: Gearspace-обзорщик линейки eMo — «F2 и Q4 — solid»; GUI для тёмных помещений.",
+   "hear": "Тон канала правится вживую: срезы и полосы без латентности мониторинга.",
+   "diff": "Против EMO-Q4 Stereo: Stereo — пара, Mono — канал. Против EMO-D5 Mono: D5 — динамика, Q4 — EQ. Против Frequency: Frequency — студийный EQ Cubase, Q4 — live-лёгкость.",
+   "sources": [
+    "Gearspace: Waves eMo (линейка, Q4)",
+    "Waves: eMo Q4"
+   ],
+   "controls": [
+    {
+     "name": "4 Bands",
+     "plain": "Четыре полосы EQ.",
+     "turn": "Тональные правки.",
+     "start": "1–2 полосы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP/LP Filters",
+     "plain": "Крайние срезы.",
+     "turn": "Окно спектра.",
+     "start": "HP по каналу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain / Freq / Q",
+     "plain": "Параметры полос.",
+     "turn": "Точность.",
+     "start": "Малые ходы.",
+     "tooFar": "Резкость."
+    },
+    {
+     "name": "Output",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "EMO-Q4 Stereo": {
+   "what": "Стерео-версия eMo Q4: четыре полосы и фильтры с нулевой задержкой — быстрый EQ для живых шин и мониторных миров.",
+   "why": "Для мониторных миров: как весь eMo-набор — скорость и читаемость; Q4 solid по отзывам владельцев линейки.",
+   "hear": "Мониторная шина выравнивается за секунды: обратная связь срезается, тон восстанавливается.",
+   "diff": "Против EMO-Q4 Mono: Mono — канал, Stereo — шина. Против GEQ Classic Stereo: GEQ — 30 полос, Q4 — четыре. Против H-EQ Stereo: H-EQ — гибрид-комбайн, Q4 — live-минимализм.",
+   "sources": [
+    "Gearspace: Waves eMo (линейка)",
+    "Waves: eMo Q4"
+   ],
+   "controls": [
+    {
+     "name": "4 Parametric Bands",
+     "plain": "Полосы с параметрами.",
+     "turn": "Тон.",
+     "start": "Малые правки.",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP/LP",
+     "plain": "Крайние фильтры.",
+     "turn": "Чистота.",
+     "start": "HP 100 Гц.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Link",
+     "plain": "Связка каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Enigma Mono/Stereo": {
+   "what": "Переключаемая версия Enigma: мощный модуляционный лабиринт — нотч-фильтры, модуляторы, фидбек-петли, LFO и реверб-элементы для безумных звуков.",
+   "why": "Сумасшедше-универсальный: Audiofanzine — «LFO, ревербы, фильтры, фидбек-петли — одни из самых уникальных модулированных звуков; от простого модулированного дилея до конца света».",
+   "hear": "Земля кончается: вихри, спирали и потусторонние движения из любого источника.",
+   "diff": "Против Enigma Stereo: Stereo — только пара, Mono/Stereo — гибко. Против MondoMod: MondoMod — амплитуда/питч/панорама, Enigma — нотч+фидбек-джунгли. Против MetaFlanger: фленжер — один приём, Enigma — лаборатория.",
+   "sources": [
+    "Audiofanzine: Waves Enigma user reviews",
+    "Sweetwater: Enigma отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Notch Filters",
+     "plain": "Гребёнка нотчей.",
+     "turn": "Форма спектра.",
+     "start": "Один нотч.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Modulators / LFO",
+     "plain": "Источники движения.",
+     "turn": "Живость.",
+     "start": "Медленный LFO.",
+     "tooFar": "Припадок."
+    },
+    {
+     "name": "Feedback Section",
+     "plain": "Петли обратной связи.",
+     "turn": "Самовозбуждение.",
+     "start": "Малая.",
+     "tooFar": "Вой."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под материал.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Enigma Stereo": {
+   "what": "Стерео-версия Enigma: каскад нотч-фильтров, модуляторов и фидбек-петель — генератор фирменных модулированных текстур.",
+   "why": "Секретное оружие: Sweetwater-обзор — «главная фишечка — стоп/старт фазовой модуляции: низкий нотч, приличная глубина, пауза модуляции и игра диапазоном — жирные LO на шине».",
+   "hear": "Шина оживает психоделией: от тонкого фазового объёма до инопланетных трансформаций.",
+   "diff": "Против Enigma Mono/Stereo: переключаемая версия гибче. Против Flanger BL-20: BL-20 — винтаж-фленжер, Enigma — конструктор безумия. Против FX Modulator: FX Modulator — кубазовская модуляция, Enigma — волны-школа.",
+   "sources": [
+    "Sweetwater: Enigma отзывы (стоп/старт трюк)",
+    "Audiofanzine: Enigma reviews"
+   ],
+   "controls": [
+    {
+     "name": "Notch + Depth",
+     "plain": "Нотчи и глубина их работы.",
+     "turn": "Ядро тембра.",
+     "start": "Низкий нотч.",
+     "tooFar": "Расческа."
+    },
+    {
+     "name": "Mod Start/Stop",
+     "plain": "Пауза модуляции — фирменный приём.",
+     "turn": "Управляемое движение.",
+     "start": "Остановите и крутите range.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Feedback + Reverb Elements",
+     "plain": "Петли и пространства.",
+     "turn": "Глубина безумия.",
+     "start": "Умеренно.",
+     "tooFar": "Хаос."
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Посадка.",
+     "start": "На ауксе.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "F6 Mono": {
+   "what": "Моно-версия F6 — динамического EQ с плавающими полосами: шесть полос, каждая — статический или динамический фильтр с порогом; HP/LP и режимы полос.",
+   "why": "Чудо-работяга: Gearspace — «чудо-мастер по обертонам и стоячим волнам гитар и баса; на барабанах — агрессия без резкости; вокал режет микс без зла».",
+   "hear": "Резонансы уходят только когда звучат: полоса давит по порогу, остальное время сигнал чист.",
+   "diff": "Против F6 Stereo: Stereo — пара и M/S, Mono — канал. Против F6-RTA Mono: RTA — со встроенным анализатором. Против Pro-Q 4: Pro-Q — статический комбайн, F6 — реактивные полосы.",
+   "sources": [
+    "Gearspace: Waves F6 Floating-Band Dynamic EQ (обзоры)",
+    "Gearspace: Waves F6 Dynamic EQ thread"
+   ],
+   "controls": [
+    {
+     "name": "6 Floating Bands",
+     "plain": "Полосы в любом месте спектра.",
+     "turn": "Карта работы.",
+     "start": "1–2 полосы.",
+     "tooFar": "Гребёнка."
+    },
+    {
+     "name": "Threshold per Band",
+     "plain": "Порог реактивности.",
+     "turn": "Когда полоса включается.",
+     "start": "По резонансу.",
+     "tooFar": "Постоянная работа."
+    },
+    {
+     "name": "Band Modes",
+     "plain": "Типы фильтров и полки.",
+     "turn": "Форма.",
+     "start": "Белл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP/LP Filters",
+     "plain": "Крайние срезы.",
+     "turn": "Окно.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "F6 Stereo": {
+   "what": "Стерео-версия F6: шесть плавающих динамических полос, M/S-обработка, внутренний и внешний сайдчейн, полосное соло — хирургический динамический EQ.",
+   "why": "Швейцарский нож EQ: Gearspace — «Swiss army knife: убираю резонансы полосами в динамическом режиме; сайдчейн wideband/filter на int и ext; можно и дикие виглы на синтах».",
+   "hear": "Шины и мастера: точечная динамика без общих артефактов; M/S даёт прицел на середину или края.",
+   "diff": "Против F6 Mono: Mono — канал, Stereo — M/S-режимы. Против F6-RTA Stereo: RTA — с анализатором. Против Ozone 12 Dynamic EQ: Ozone — мастеринг-модуль, F6 — универсал.",
+   "sources": [
+    "Gearspace: F6 Floating-Band Dynamic EQ (johannburkard)",
+    "Gearspace: F6 Dynamic EQ thread"
+   ],
+   "controls": [
+    {
+     "name": "Dynamic Bands (6)",
+     "plain": "Полосы с порогами.",
+     "turn": "Реактивная хирургия.",
+     "start": "Одна проблемная полоса.",
+     "tooFar": "Пересжатие зон."
+    },
+    {
+     "name": "M/S / L/R per Band",
+     "plain": "Каждая полоса — свой режим.",
+     "turn": "Пространственный прицел.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Int/Ext Sidechain",
+     "plain": "Внутренний или внешний триггер.",
+     "turn": "Управление полосами.",
+     "start": "Внутренний.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Band Solo",
+     "plain": "Соло полосы.",
+     "turn": "Точная настройка.",
+     "start": "При поиске.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "F6-RTA Mono": {
+   "what": "Моно-версия F6-RTA: тот же динамический EQ F6 со встроенным анализатором спектра в реальном времени за полосами.",
+   "why": "Видишь — значит правишь: Gearspace — «F6 RTA-вариант — скорее игрушка, если у вас есть Voxengo SPAN», но для быстрой работы в одном окне удобен.",
+   "hear": "Резонанс виден на анализаторе — полоса ставится прямо на него и прижимается порогом.",
+   "diff": "Против F6-RTA Stereo: Stereo — пара, Mono — канал. Против F6 Mono: F6 — без анализатора. Против SPAN Plus: SPAN — только анализ, F6-RTA — анализ + лечение.",
+   "sources": [
+    "Gearspace: F6 Floating-Band Dynamic EQ (RTA-мнение)",
+    "Gearspace: F6 Dynamic EQ thread"
+   ],
+   "controls": [
+    {
+     "name": "RTA Display",
+     "plain": "Анализатор за полосами.",
+     "turn": "Визуальный поиск.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "6 Dynamic Bands",
+     "plain": "Плавающие полосы.",
+     "turn": "Лечение.",
+     "start": "По анализатору.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Threshold / Mode",
+     "plain": "Порог и тип полосы.",
+     "turn": "Реакция.",
+     "start": "Белл с порогом.",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP/LP + Output",
+     "plain": "Срезы и баланс.",
+     "turn": "Финал.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "F6-RTA Stereo": {
+   "what": "Стерео-версия F6-RTA: динамический EQ с шестью плавающими полосами и анализатором спектра в реальном времени — стерео/M/S работа с визуальным контролем.",
+   "why": "Всё в одном окне: вариант F6 для тех, кто хочет видеть спектр прямо за полосами — быстрый цикл «увидел → прижал».",
+   "hear": "Мастер-шина: горбы на анализаторе гасятся динамическими полосами без статических вырезов.",
+   "diff": "Против F6-RTA Mono: Mono — канал, Stereo — шина. Против F6 Stereo: F6 — без RTA. Против Pro-Q 4: Pro-Q — статика без порогов в полосах.",
+   "sources": [
+    "Gearspace: F6 Dynamic EQ (RTA)",
+    "Gearspace: F6 Floating-Band reviews"
+   ],
+   "controls": [
+    {
+     "name": "RTA + Bands",
+     "plain": "Анализатор и полосы вместе.",
+     "turn": "Визуальная хирургия.",
+     "start": "Найти горб.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamic Thresholds",
+     "plain": "Пороги полос.",
+     "turn": "Дозировка.",
+     "start": "Лёгкая редукция.",
+     "tooFar": "Дыры."
+    },
+    {
+     "name": "M/S Modes",
+     "plain": "Режимы полос.",
+     "turn": "Прицел.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output / Link",
+     "plain": "Баланс и связка.",
+     "turn": "Ровно.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Feedback Hunter Mono": {
+   "what": "Моно-версия Feedback Hunter: генерирует белый шум в тракт, анализирует взаимодействие микрофона и системы и строит оптимизированную EQ-кривую — максимум гейна до завывания за 30 секунд.",
+   "why": "Конец «вызванивания» мониторов: Sweetwater — «максимизирует запас до обратной связи, весь процесс — от 30 секунд; обрабатывает весь спектр оптимизированной кривой, а не гасит частоты по одной».",
+   "hear": "Мониторы громче без свиста: кривая Hunter съедает ровно то, что заводится.",
+   "diff": "Против Feedback Hunter Stereo: Stereo — пара, Mono — канал. Против GEQ Classic Mono: GEQ — ручной графический EQ, Hunter — автоматический анализ. Против EMO-Generator Mono: Generator — просто шум, Hunter — анализ и лечение.",
+   "sources": [
+    "Sweetwater: Feedback Hunter (описание)",
+    "ToneTailors: Feedback Hunter, X-FDBK, PSE (воркфлоу)"
+   ],
+   "controls": [
+    {
+     "name": "White Noise Analysis",
+     "plain": "Тест-шум и измерение.",
+     "turn": "Поиск заводящихся частот.",
+     "start": "Запустить на чек-звуке.",
+     "tooFar": "Слишком громкий тест."
+    },
+    {
+     "name": "EQ Curve",
+     "plain": "Автоматическая корректирующая кривая.",
+     "turn": "Лечение спектра.",
+     "start": "Принять + доворот.",
+     "tooFar": "Переглушенный тон."
+    },
+    {
+     "name": "Frequency Range",
+     "plain": "Диапазон работы.",
+     "turn": "Где охотиться.",
+     "start": "По системе.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Target Headroom",
+     "plain": "Запас до завывания.",
+     "turn": "Степень лечения.",
+     "start": "Разумный.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Feedback Hunter Stereo": {
+   "what": "Стерео-версия Feedback Hunter: автоматический анализ белым шумом и оптимизация EQ-кривой для стерео-трактов — максимальный гейн до обратной связи без ручного вызвания.",
+   "why": "30 секунд до тишины: AudioDeluxe 5/5; ToneTailors — «заменяет традиционное ringing-out; работает до саундчека, на отдельных каналах и ауксах».",
+   "hear": "Стерео-система получает кривую защиты: свист не пробивается даже на высоком гейне.",
+   "diff": "Против Feedback Hunter Mono: Mono — канал, Stereo — пара. Против GEQ Modern Stereo: GEQ — ручная правка, Hunter — автомат. Против EMO-F2 Stereo: F2 — срезы, Hunter — анализ+кривая.",
+   "sources": [
+    "ToneTailors: Mastering Feedback Control",
+    "AudioDeluxe: Waves Feedback Hunter (5/5)"
+   ],
+   "controls": [
+    {
+     "name": "Noise + Analyze",
+     "plain": "Шум и анализ системы.",
+     "turn": "Диагностика.",
+     "start": "30-секундный цикл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Auto EQ Curve",
+     "plain": "Кривая максимума гейна.",
+     "turn": "Лечение.",
+     "start": "Принять.",
+     "tooFar": "Мёртвый тон."
+    },
+    {
+     "name": "Range Settings",
+     "plain": "Рабочие диапазоны.",
+     "turn": "Фокус.",
+     "start": "Широкий.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Headroom Target",
+     "plain": "Целевой запас.",
+     "turn": "Страховка.",
+     "start": "Средний.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GEQ Classic Mono": {
+   "what": "Моно-версия GEQ Classic: 30-полосный графический EQ с пропорциональным Q (больше усиление — уже кривая) — музыкальная школа аналоговых графиков; HP/LP + параметрический белл.",
+   "why": "Классика для мониторных миров: Church Production — «Classic — proportional floating: начинаете шире (музыкальнее), при глубокой правке фокус сужается; RTA за полосами; фазовых проблем не обнаружено».",
+   "hear": "Живая коррекция тона: полосы ходят музыкально, фидбек режется быстро.",
+   "diff": "Против GEQ Classic Stereo: Stereo — пара, Mono — канал. Против GEQ Modern Mono: Modern — фикс Q и flat-top. Против API-560 Mono: 560 — десять полос API, GEQ — тридцать ISO.",
+   "sources": [
+    "Church Production: Review Waves GEQ Graphic Equalizer",
+    "KVR: GEQ Graphic Equalizer reviews"
+   ],
+   "controls": [
+    {
+     "name": "30 ISO Bands",
+     "plain": "Тридцать полос с пропорциональным Q.",
+     "turn": "Графическая правка.",
+     "start": "2–3 полосы.",
+     "tooFar": "Гребёнка."
+    },
+    {
+     "name": "HP/LP + Bell",
+     "plain": "Крайние фильтры и параметрический белл.",
+     "turn": "Тонкая доводка.",
+     "start": "По задаче.",
+     "tooFar": "—"
+    },
+    {
+     "name": "RTA",
+     "plain": "Анализатор за полосами.",
+     "turn": "Видно, что правишь.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GEQ Classic Stereo": {
+   "what": "Стерео-версия GEQ Classic: 30 полос с пропорциональным Q, HP/LP, белл и RTA — классический графический EQ для FOH и шин.",
+   "why": "Как знакомый аутборд: Church Production — «GEQ работал так же легко, как привычное железо, на котором он основан; Classic выбрал для мониторного мира».",
+   "hear": "Стерео-шины выравниваются по-аналоговому: широкие ходы музыкальны, глубокие — точны.",
+   "diff": "Против GEQ Classic Mono: Mono — канал, Stereo — шина. Против GEQ Modern Stereo: Modern — фиксированный Q. Против API-560 Stereo: 560 — API-десятка, GEQ — 30 ISO-полос.",
+   "sources": [
+    "Church Production: Waves GEQ review",
+    "KVR: GEQ reviews"
+   ],
+   "controls": [
+    {
+     "name": "30 Bands (proportional Q)",
+     "plain": "Полосы графика.",
+     "turn": "Быстрая скульптура.",
+     "start": "Пара полос.",
+     "tooFar": "Фазовая расчёска."
+    },
+    {
+     "name": "HP/LP + Parametric Bell",
+     "plain": "Край и точка.",
+     "turn": "Доводка.",
+     "start": "HP 40 Гц.",
+     "tooFar": "—"
+    },
+    {
+     "name": "RTA Behind",
+     "plain": "Анализатор за фейдерами.",
+     "turn": "Визуальный контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channel Link",
+     "plain": "Связка каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GEQ Modern Mono": {
+   "what": "Моно-версия GEQ Modern: 30-полосный графический EQ с фиксированным узким Q и flat-top-фильтрами — идеально ровные плато и лестницы без артефактов взаимодействия полос.",
+   "why": "Хирургическая точность: Church Production — «Modern — fixed Q, плоские вершины: perfect plateau и stair-stepped отклики; использовал на стерео-шине FOH для детальной настройки системы».",
+   "hear": "Точная коррекция системы: вырезанные зоны остаются прямоугольными, без выполаживания.",
+   "diff": "Против GEQ Modern Stereo: Stereo — пара, Mono — канал. Против GEQ Classic Mono: Classic — пропорциональный Q (музыкальнее). Против GEQ-10: GEQ-10 — кубазовский 10-полосный, тут 30.",
+   "sources": [
+    "Church Production: Waves GEQ review (Modern)",
+    "KVR: GEQ reviews (Modern убирает фазовые искажения)"
+   ],
+   "controls": [
+    {
+     "name": "30 Bands (fixed Q)",
+     "plain": "Полосы с фиксированной шириной.",
+     "turn": "Точные вырезы.",
+     "start": "Необходимый минимум.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Flat-Top Filters",
+     "plain": "Плоские вершины без артефактов.",
+     "turn": "Ровные плато.",
+     "start": "Автоматически.",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP/LP + Bell",
+     "plain": "Крайние и точечный.",
+     "turn": "Доводка.",
+     "start": "По задаче.",
+     "tooFar": "—"
+    },
+    {
+     "name": "RTA",
+     "plain": "Анализатор сзади.",
+     "turn": "Видимость.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GEQ Modern Stereo": {
+   "what": "Стерео-версия GEQ Modern: 30 ISO-полос с фиксированным Q и flat-top-характеристиками, HP/LP, белл и RTA — точный графический EQ для систем и шин.",
+   "why": "Чисто по-современному: KVR-обзор — «ретро-версия имеет фазовые искажения как аналог, Modern их реально убирает — стоит брать уже за это».",
+   "hear": "Микро-хирургия спектра: лестницы настроек остаются лестницами, тон не размывается.",
+   "diff": "Против GEQ Modern Mono: Mono — канал, Stereo — пара. Против GEQ Classic Stereo: Classic — музыкальный пропорциональный Q. Против GEQ-30: GEQ-30 — кубазовский график, Modern — волны-школа.",
+   "sources": [
+    "KVR: GEQ Graphic Equalizer reviews",
+    "Church Production: Waves GEQ review"
+   ],
+   "controls": [
+    {
+     "name": "Fixed-Q Bands",
+     "plain": "Тридцать точных полос.",
+     "turn": "Хирургия.",
+     "start": "Точечные вырезы.",
+     "tooFar": "Переглушивание."
+    },
+    {
+     "name": "HP/LP + Bell",
+     "plain": "Фильтры и белл.",
+     "turn": "Доводка.",
+     "start": "По системе.",
+     "tooFar": "—"
+    },
+    {
+     "name": "RTA",
+     "plain": "Спектр за полосами.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Link",
+     "plain": "Связка каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Amp 2Cab Mono": {
+   "what": "Моно-версия GTR Amp 2Cab: вариант гитарного амп-симулятора Waves с двумя кабинетами — раздельные кабинеты для широкой стерео-подачи (в моно — один тракт).",
+   "why": "Двойной кабинет: вариант GTR для записи двух разных кабинетов — классический приём продюсеров для ширины и глубины гитары.",
+   "hear": "Гитара через два кабинета: разные характеры динамиков складываются в толстый звук.",
+   "diff": "Против GTR Amp Mono: Amp — один кабинет, 2Cab — два. Против GTR Amp Stereo: Stereo — стерео-версия. Против AmpSimulator: AmpSimulator — кубазовский амп, GTR — волны-школа с PRS.",
+   "sources": [
+    "Sound On Sound: Waves GTR Guitar Tool Rack",
+    "Sweetwater: GTR3 отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Amp Models",
+     "plain": "Набор амп-моделей GTR.",
+     "turn": "Характер усиления.",
+     "start": "Чистый/кранч.",
+     "tooFar": "—"
+    },
+    {
+     "name": "2 Cabinet Selection",
+     "plain": "Два кабинета с динамиками.",
+     "turn": "Толщина и характер.",
+     "start": "Разные динамики.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain / Tone Stack",
+     "plain": "Гейн и тональник ампы.",
+     "turn": "Драйв и тон.",
+     "start": "Умеренный гейн.",
+     "tooFar": "Шум-самогон."
+    },
+    {
+     "name": "Mic Position",
+     "plain": "Позиция микрофона на кабинете.",
+     "turn": "Резкость/глубина.",
+     "start": "Центр динамика.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Amp Mono": {
+   "what": "Моно-версия GTR Amp: гитарный усилитель Waves — модели ампов от тванга до металла без привязки к конкретным железкам, с кабинета-ми и микрофонами.",
+   "why": "Аутентичный диапазон: Sound On Sound — «исключительно хорошо моделирует звучание реальных замикшированных гитарных усилителей; за час-другой легко выжал любой звук от твангового кантри до плотного секущего метала; хорош и в on-the-edge блюзе».",
+   "hear": "Ди-гитара становится ампом: чистые звоны, кранч, хай-гейн — всё с характером.",
+   "diff": "Против GTR Amp Stereo: Stereo — стерео, Mono — канал. Против GTR Amp 2Cab Mono: 2Cab — два кабинета. Против VST Amp Rack: Amp Rack — кубазовский набор, GTR — волны-серия.",
+   "sources": [
+    "Sound On Sound: Waves GTR Guitar Tool Rack",
+    "Sweetwater: GTR3 отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Amp Choice",
+     "plain": "Модели усилителей.",
+     "turn": "Сердце звука.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain + EQ",
+     "plain": "Драйв и тональник.",
+     "turn": "От чистого к злому.",
+     "start": "Средний гейн.",
+     "tooFar": "Фузз-навоз."
+    },
+    {
+     "name": "Cabinet + Mic",
+     "plain": "Кабинет и микрофон.",
+     "turn": "Окраска конвейера.",
+     "start": "Сток.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Master / Output",
+     "plain": "Общая громкость.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Amp Mono/Stereo": {
+   "what": "Переключаемая версия GTR Amp: амп-симулятор Waves с наборами усилителей, кабинетов и микрофонов; формат моно/стерео в одном плагине.",
+   "why": "Стабильность и звук: Sweetwater — «выбивает Guitar Rig 7 из игры: GTR3 полностью стабилен и с отличными звуками».",
+   "hear": "Любая гитара поёт: от тванга до металла, педали — рядом в линейке GTR Stomp.",
+   "diff": "Против GTR Amp Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GTR Tool Rack Mono/Stereo: Tool Rack — вся стойка с педалями и тюнером. Против TH-U: TH-U — Overloud-стол, GTR — волны-стойка.",
+   "sources": [
+    "Sweetwater: GTR3 отзывы (vs Guitar Rig)",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "Amp Models",
+     "plain": "Каталог усилителей.",
+     "turn": "База звука.",
+     "start": "Кранч.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab + Mic",
+     "plain": "Кабинет и микрофон.",
+     "turn": "Финальная окраска.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain / Tone",
+     "plain": "Драйв и тон.",
+     "turn": "Калибровка характера.",
+     "start": "Умеренные.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Amp Stereo": {
+   "what": "Стерео-версия GTR Amp: гитарный усилитель с кабинетами и микрофонами на стерео-тракт — широкий замикшированный звук.",
+   "why": "Реальные ампы в банках: Gearspace о GTR3 — «отвернулся, когда играло видео — „чёрт, звучит как настоящий амп!“; около 2/3 ролика звучат очень близко; стомпы просто фан».",
+   "hear": "Стерео-гитара занимает место: кабинет + микрофон дают живой конвейер.",
+   "diff": "Против GTR Amp Mono: Mono — канал, Stereo — пара. Против GTR Tool Rack Stereo: Tool Rack — стойка целиком. Против AmpSimulator: AmpSimulator — базовый кубазовский.",
+   "sources": [
+    "Gearspace: Waves GTR3 (обсуждение)",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "Amp + Cab",
+     "plain": "Усилитель и кабинет.",
+     "turn": "Ядро тона.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain / Presence / EQ",
+     "plain": "Регулировки ампы.",
+     "turn": "Драйв и резкость.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Width",
+     "plain": "Ширина подачи.",
+     "turn": "Размах.",
+     "start": "Умеренная.",
+     "tooFar": "Пустой центр."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Solo Tool Rack Mono/Stereo": {
+   "what": "Переключаемая версия GTR Solo Tool Rack: упрощённая стойка соло-гитариста — амп, кабинет и базовые эффекты в одном интерфейсе.",
+   "why": "Соло-набор: вариант Tool Rack для быстрых лид-звуков — та же школа GTR (SOS: «исключительно хорош в on-the-edge звуках, любимых блюзовыми и винтажными рокерами»).",
+   "hear": "Лид-гитара готова за минуту: амп + каб + лёгкий эффект.",
+   "diff": "Против GTR Solo Tool Rack Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GTR Tool Rack Mono/Stereo: полный Tool Rack — все педали и тюнер. Против AmpKnob - RevC: RevC — одна ручка, Solo Rack — стойка.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Sweetwater: GTR3 (Tool Rack совет)"
+   ],
+   "controls": [
+    {
+     "name": "Solo Amp Models",
+     "plain": "Ампы под лид-звук.",
+     "turn": "Характер.",
+     "start": "Кранч/лид.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Cab + Effects",
+     "plain": "Кабинет и базовые эффекты.",
+     "turn": "Финал звука.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Gain / Tone",
+     "plain": "Драйв и тон.",
+     "turn": "Настройка.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Solo Tool Rack Stereo": {
+   "what": "Стерео-версия GTR Solo Tool Rack: соло-стойка гитариста — амп, кабинет, эффекты и пресеты в одном окне на стерео-тракт.",
+   "why": "Быстрые соло-звуки: школа GTR по SOS — «просто и музыкально; on-the-edge звуки особенно хороши».",
+   "hear": "Лид-партии встают в микс: стерео-подача с характером амп-конвейера.",
+   "diff": "Против GTR Solo Tool Rack Mono/Stereo: переключаемая версия гибче. Против GTR Tool Rack Stereo: полный набор — с тюнером и всеми стомпами. Против AmpKnob - RevC: RevC — минимализм одной ручки.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Sweetwater: GTR3 отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Amp / Cab",
+     "plain": "Основа звука.",
+     "turn": "Тон.",
+     "start": "По стилю.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Effects Loop",
+     "plain": "Базовые эффекты стойки.",
+     "turn": "Депт соло.",
+     "start": "Слегка.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presets",
+     "plain": "Готовые соло-звуки.",
+     "turn": "Быстрый старт.",
+     "start": "Пара вариантов.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 2 Mono": {
+   "what": "Моно-версия GTR Stomp 2: блок из двух гитарных педалей Waves — дисторшны, модуляции, wah и утилиты; используйте как отдельные стоунбоксы.",
+   "why": "Педали отдельно от ампы: Gearspace — «нравится, что разбили на отдельные плагины: могу взять фейзер из стомпа без амп-сима».",
+   "hear": "Две педали в цепочке: от чистого буста до фузза, всё на одном экране.",
+   "diff": "Против GTR Stomp 2 Stereo: Stereo — пара, Mono — канал. Против GTR Stomp 4 Mono: Stomp 4 — четыре слота. Против Distortion: Distortion — кубазовский, Stomp 2 — гитарные педали.",
+   "sources": [
+    "Gearspace: Waves GTR3 (стомпы отдельно)",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "Stomp Slots (2)",
+     "plain": "Два слота педалей.",
+     "turn": "Цепочка эффектов.",
+     "start": "Драйв + модуляция.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Per-Stomp Controls",
+     "plain": "Ручки каждой педали.",
+     "turn": "Настройка.",
+     "start": "Дефолты.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Order / Bypass",
+     "plain": "Порядок и обход педалей.",
+     "turn": "Маршрут цепи.",
+     "start": "Драйв первым.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 2 Mono/Stereo": {
+   "what": "Переключаемая версия GTR Stomp 2: две гитарные педали Waves в одном плагине — от овердрайва до питч-шифтера; формат моно/стерео.",
+   "why": "Музыкальные педали: Sound On Sound — «простые, но очень музыкально звучащие эмуляции стоунбоксов».",
+   "hear": "Гитарная цепь без амп-сима: педали работают и на синтезаторах.",
+   "diff": "Против GTR Stomp 2 Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GTR Stomp 4 Mono/Stereo: Stomp 4 — вдвое больше слотов. Против WahWah: WahWah — кубазовский вау, Stomp 2 — набор педалей.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Gearspace: Waves GTR3"
+   ],
+   "controls": [
+    {
+     "name": "2 Stomp Slots",
+     "plain": "Пара педалей.",
+     "turn": "Цепь.",
+     "start": "По стилю.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stomp Parameters",
+     "plain": "Ручки педалей.",
+     "turn": "Настройка.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 2 Stereo": {
+   "what": "Стерео-версия GTR Stomp 2: два слота гитарных педалей на стерео-тракт — модуляции раскрываются в ширину.",
+   "why": "Фан-стомпы: Gearspace о GTR3-педалях — «стомпы просто фан, очень приятный фейзер; питчер трекает отлично даже на полифонии».",
+   "hear": "Стерео-модуляции гитарных педалей: фейзер и хорус в ширину, дисторшн — в центр.",
+   "diff": "Против GTR Stomp 2 Mono: Mono — канал, Stereo — пара. Против GTR Stomp 6 Stereo: Stomp 6 — большая стойка. Против ModMachine: ModMachine — кубазовская модуляция, Stomp 2 — педали.",
+   "sources": [
+    "Gearspace: Waves GTR3 (педали)",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "Stomp Pair",
+     "plain": "Две педали.",
+     "turn": "Эффекты.",
+     "start": "Драйв + делей.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Modes",
+     "plain": "Стерео-режимы педалей.",
+     "turn": "Ширина.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Parameters",
+     "plain": "Ручки.",
+     "turn": "Настройка.",
+     "start": "По вкусу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 4 Mono": {
+   "what": "Моно-версия GTR Stomp 4: четыре слота гитарных педалей — полноценная педальная доска перед ампом.",
+   "why": "Доска в одном окне: SOS хвалит музыкальность стомпов GTR — «компрессор-стомп перед ампом помогает вернуть springiness реального усилителя».",
+   "hear": "Классический маршрут: вау → драйв → модуляция → делей, всё в одном плагине.",
+   "diff": "Против GTR Stomp 4 Stereo: Stereo — пара, Mono — канал. Против GTR Stomp 2 Mono: Stomp 2 — два слота. Против Distroyer: Distroyer — кубазовская одиночка, Stomp 4 — доска.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Gearspace: Waves GTR3"
+   ],
+   "controls": [
+    {
+     "name": "4 Slots",
+     "plain": "Четыре педали.",
+     "turn": "Полная доска.",
+     "start": "Драйв + делей.",
+     "tooFar": "Стопка всего."
+    },
+    {
+     "name": "Drag Order",
+     "plain": "Порядок педалей.",
+     "turn": "Маршрут.",
+     "start": "Драйв до модуляции.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Per-Stomp Knobs",
+     "plain": "Ручки каждой.",
+     "turn": "Тонкая настройка.",
+     "start": "Дефолты.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 4 Mono/Stereo": {
+   "what": "Переключаемая версия GTR Stomp 4: четыре слота педалей Waves — дисторшны, модуляции, питч, делеи; формат моно/стерео.",
+   "why": "Гибкая доска: вся линейка GTR Stomp построена на простых, музыкальных стоунбоксах (SOS), слоты — как настоящая педальная доска.",
+   "hear": "Гитара или синт проходит через педали: характеры от тванга до безумия.",
+   "diff": "Против GTR Stomp 4 Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GTR Stomp 6 Mono/Stereo: Stomp 6 — шесть слотов. Против FX Modulator: FX Modulator — кубазовская модуляция, Stomp 4 — педали.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Gearspace: Waves GTR3"
+   ],
+   "controls": [
+    {
+     "name": "4 Stomp Slots",
+     "plain": "Четыре педали.",
+     "turn": "Доска.",
+     "start": "2–3 активных.",
+     "tooFar": "Каша."
+    },
+    {
+     "name": "Order / Bypass",
+     "plain": "Маршрут и обход.",
+     "turn": "Гибкость.",
+     "start": "Классический порядок.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 4 Stereo": {
+   "what": "Стерео-версия GTR Stomp 4: четыре слота гитарных педалей на стерео-тракт — модуляции и дилеи в полную ширину.",
+   "why": "Педали фан: Gearspace — «стомпы просто фан, реально приятный фейзер; использую записанные амп-гитары через стомпы».",
+   "hear": "Стерео-доска: хорус и делей раскладываются по каналам, дисторшн держит центр.",
+   "diff": "Против GTR Stomp 4 Mono: Mono — канал, Stereo — пара. Против GTR Stomp 2 Stereo: Stomp 2 — два слота. Против StudioChorus: StudioChorus — кубазовский хорус, Stomp 4 — педальная доска.",
+   "sources": [
+    "Gearspace: Waves GTR3",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "4 Pedals",
+     "plain": "Слоты педалей.",
+     "turn": "Цепь.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Routing",
+     "plain": "Разводка по каналам.",
+     "turn": "Ширина.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Knobs per Stomp",
+     "plain": "Ручки.",
+     "turn": "Настройка.",
+     "start": "Малые.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 6 Mono": {
+   "what": "Моно-версия GTR Stomp 6: шесть слотов гитарных педалей — большая педальная доска Waves для сложных цепей.",
+   "why": "Максимум слотов: та же музыкальная школа стомпов (SOS), шесть педалей для полного гитарного обвеса.",
+   "hear": "Вся экспериментальная цепь: вау, фузз, фейзер, фленжер, делей, реверб — как большая доска про-гитариста.",
+   "diff": "Против GTR Stomp 6 Stereo: Stereo — пара, Mono — канал. Против GTR Stomp 4 Mono: Stomp 4 — четыре слота. Против Quadrafuzz v2: Quadrafuzz — кубазовский фузз, Stomp 6 — доска.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Gearspace: Waves GTR3"
+   ],
+   "controls": [
+    {
+     "name": "6 Slots",
+     "plain": "Шесть педалей.",
+     "turn": "Большая доска.",
+     "start": "3–4 активных.",
+     "tooFar": "Неразборчивость."
+    },
+    {
+     "name": "Order",
+     "plain": "Порядок цепи.",
+     "turn": "Логика сигнала.",
+     "start": "Драйв до времени.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Per-Stomp Controls",
+     "plain": "Ручки.",
+     "turn": "Настройка.",
+     "start": "Дефолты.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 6 Mono/Stereo": {
+   "what": "Переключаемая версия GTR Stomp 6: шесть слотов гитарных педалей Waves в одном плагине; формат моно/стерео для любых цепей.",
+   "why": "Доска максимум: линейка GTR Stomp — «простые, но очень музыкальные» педали (SOS), слоты дают свободу билда.",
+   "hear": "Педальный конвейер: от тонкой чистки до полного психодел-обвеса.",
+   "diff": "Против GTR Stomp 6 Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GTR Stomp 4 Mono/Stereo: Stomp 4 — четыре слота. Против LoopMash FX: LoopMash — кубазовский глитч, Stomp 6 — педали.",
+   "sources": [
+    "Sound On Sound: Waves GTR",
+    "Gearspace: Waves GTR3"
+   ],
+   "controls": [
+    {
+     "name": "6 Stomp Slots",
+     "plain": "Шесть педалей.",
+     "turn": "Полная доска.",
+     "start": "2–3 педали.",
+     "tooFar": "Затор."
+    },
+    {
+     "name": "Routing / Order",
+     "plain": "Порядок и маршрут.",
+     "turn": "Логика.",
+     "start": "Классика.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Stomp 6 Stereo": {
+   "what": "Стерео-версия GTR Stomp 6: шесть слотов педалей на стерео-тракт — максимум гитарного обвеса с полной шириной.",
+   "why": "Творческий саунд-дизайн: Gearspace — «люблю его для креативного саунд-дизайна; стомпы использую на записанных амп-гитарах».",
+   "hear": "Стерео-цепь из шести педалей: широченные модуляции и пространственные педали.",
+   "diff": "Против GTR Stomp 6 Mono: Mono — канал, Stereo — пара. Против GTR Stomp 4 Stereo: Stomp 4 — меньше слотов. Против Chopper: Chopper — кубазовский гейт-эффект, Stomp 6 — доска.",
+   "sources": [
+    "Gearspace: Waves GTR3",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "6 Pedal Slots",
+     "plain": "Большая доска.",
+     "turn": "Комплексная цепь.",
+     "start": "По частям.",
+     "tooFar": "Суп из эффектов."
+    },
+    {
+     "name": "Stereo Layout",
+     "plain": "Разводка каналов.",
+     "turn": "Ширина.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Per-Stomp Params",
+     "plain": "Ручки педалей.",
+     "turn": "Тонкость.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Tool Rack Mono/Stereo": {
+   "what": "Переключаемая версия GTR Tool Rack: главная стойка GTR — педали, ампы, кабинеты и тюнер в одном интерфейсе с мгновенным доступом к пресетам.",
+   "why": "Совет бывалых: Sweetwater — «настоятельно советую опцию Tool Rack: педали, ампы, кабы И тюнер в одном интерфейсе; мгновенный доступ к пресетам, многие из которых реально хороши».",
+   "hear": "Полная гитарная станция: от входа до готового звука без сборки цепей.",
+   "diff": "Против GTR Tool Rack Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GTR Solo Tool Rack Mono/Stereo: Solo — упрощённый. Против TH-U: TH-U — оверлаудовский комбайн, Tool Rack — волны-стойка.",
+   "sources": [
+    "Sweetwater: GTR3 отзывы (Tool Rack)",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "Rack Chain",
+     "plain": "Педали → амп → кабинет.",
+     "turn": "Полная цепь.",
+     "start": "Пресет + правка.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amp / Cab Browsing",
+     "plain": "Выбор усилителей и кабинетов.",
+     "turn": "Ядро тона.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner",
+     "plain": "Встроенный тюнер.",
+     "turn": "Строй без переключений.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Tool Rack Stereo": {
+   "what": "Стерео-версия GTR Tool Rack: педали + ампы + кабинеты + тюнер в одном окне на стерео-тракт — флагман гитарной линейки Waves.",
+   "why": "Всё-в-одном: Sweetwater-совет — «Tool Rack упрощает всё: педали, ампы, кабы и тюнер в едином интерфейсе, мгновенные пресеты»; Gearspace: «GTR3 получает мой голос среди эмуляций».",
+   "hear": "Стерео-гитарная станция: полный сигнал-путь и мгновенная смена звуков.",
+   "diff": "Против GTR Tool Rack Mono/Stereo: переключаемая версия гибче. Против GTR Amp Stereo: Amp — только усилитель. Против TH-U: TH-U и Tool Rack — один класс, разные школы.",
+   "sources": [
+    "Sweetwater: GTR3 отзывы",
+    "Gearspace: Waves GTR3"
+   ],
+   "controls": [
+    {
+     "name": "Full Chain",
+     "plain": "Стоунбоксы, амп, кабинет.",
+     "turn": "Вся станция.",
+     "start": "Готовый пресет.",
+     "tooFar": "Хаос-цепь."
+    },
+    {
+     "name": "Preset Browser",
+     "plain": "Мгновенный доступ к звукам.",
+     "turn": "Скорость.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Out",
+     "plain": "Стерео-выход цепи.",
+     "turn": "Ширина.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tuner + Mute",
+     "plain": "Тюнер и заглушение.",
+     "turn": "Практичность.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GTR Tuner Mono": {
+   "what": "Моно-версия GTR Tuner: гитарный тюнер Waves — быстрый строй прямо в цепи GTR.",
+   "why": "Тюнер в стойке: Sweetwater отмечает встроенный тюнер Tool Rack как часть удобства; отдельный компонент — для любых цепей.",
+   "hear": "Струна строится по метру: без отдельных приложений и переключений.",
+   "diff": "Против Tuner: Tuner — кубазовский тюнер, GTR Tuner — волны-школа. Против GTR Tool Rack Mono/Stereo: Tool Rack — тюнер внутри стойки. Против Pitch Correct: Pitch Correct — коррекция, не измерение.",
+   "sources": [
+    "Sweetwater: GTR3 (тюнер в Tool Rack)",
+    "Sound On Sound: Waves GTR"
+   ],
+   "controls": [
+    {
+     "name": "Note Display",
+     "plain": "Показ ноты и расстройки.",
+     "turn": "Строй.",
+     "start": "Играйте открытую струну.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reference Pitch",
+     "plain": "Опорная частота (440 Гц и др.).",
+     "turn": "Калибровка.",
+     "start": "440 Гц.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mute Output",
+     "plain": "Тихая настройка.",
+     "turn": "Удобство на сцене.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sensitivity",
+     "plain": "Чувствительность детекции.",
+     "turn": "Стабильность.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW MixCentric Mono": {
+   "what": "Моно-версия Greg Wells MixCentric: однокнопочный процессор миксбуса от Грега Уэллса — EQ, компрессия и гармоническая окраска в одной ручке.",
+   "why": "Одна кнопка на микс: Equipboard — «быстрый фикс для миксбуса с заметным улучшением звука; элегантные звуковые бленды»; Gearspace: «на барабанной/гитарной шине — awesome».",
+   "hear": "Тракт наливается плотностью: лёгкий аналоговый лак за один поворот.",
+   "diff": "Против GW MixCentric Stereo: Stereo — стерео-шина, Mono — канал. Против CLA MixDown Mono: CLA — школа Лорд-Алджа, MixCentric — Уэллс. Против GW ToneCentric Mono: ToneCentric — только окраска.",
+   "sources": [
+    "Mixonline: Waves Greg Wells Signature Series",
+    "Gearspace: MixCentric (обсуждение)",
+    "Equipboard: Greg Wells Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Big Knob",
+     "plain": "Главная ручка обработки.",
+     "turn": "Доза всего сразу.",
+     "start": "10–30 %.",
+     "tooFar": "Крайний резкий звук."
+    },
+    {
+     "name": "Tone Character",
+     "plain": "Тональный наклон.",
+     "turn": "Вкус.",
+     "start": "Нейтральный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / Compare",
+     "plain": "До/после.",
+     "turn": "Честность.",
+     "start": "Регулярно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW MixCentric Stereo": {
+   "what": "Стерео-версия Greg Wells MixCentric: готовая комбинация процессов (EQ+компрессия+окраска) для миксбуса — одна большая ручка и минимальный контроль.",
+   "why": "Двоякая репутация: Mixonline — «готовые комбинации слишком произвольны для надёжных результатов на полных миксах, звук эджи и бас-лин»; владельцы: «на драм- и гитар-шинах — awesome, стоит брать на распродаже».",
+   "hear": "Шина получает лёгкую собранность; на миксбусе — дозируйте очень аккуратно.",
+   "diff": "Против GW MixCentric Mono: Mono — канал, Stereo — миксбус. Против CLA MixDown Stereo: CLA — полный пуш Лорд-Алджа. Против bx_masterdesk: masterdesk — стол с ручками, MixCentric — одна кнопка.",
+   "sources": [
+    "Mixonline: Greg Wells Signature Series review",
+    "Gearspace: MixCentric thread"
+   ],
+   "controls": [
+    {
+     "name": "One-Knob Amount",
+     "plain": "Единственная ручка силы.",
+     "turn": "Доза обработки.",
+     "start": "Чуть-чуть.",
+     "tooFar": "Резкость и бас-перекос."
+    },
+    {
+     "name": "Output",
+     "plain": "Баланс уровня.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / Compare",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B регулярно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Presets",
+     "plain": "Стартовые точки.",
+     "turn": "Быстрый старт.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW PianoCentric Mono": {
+   "what": "Моно-версия Greg Wells PianoCentric: однокнопочный процессор для клавиш — рояли, родесы и пэды; ручка Piano от органики к лоу-фай + даблер.",
+   "why": "Ясная звезда серии: Mixonline — «PianoCentric — явный выдающийся элемент бандла: Piano на 1 час даёт органично богатый и ясный звук; на 8:30 с кранчем даблера — роскошный лоу-фай для поп».",
+   "hear": "Рояль прорезает микс или уходит в подвал винтажа — один ручкой.",
+   "diff": "Против GW PianoCentric Stereo: Stereo — стерео-версия. Против GW VoiceCentric Mono: Voice — вокал. Против Frequency: Frequency — EQ, PianoCentric — характер.",
+   "sources": [
+    "Mixonline: Greg Wells Signature Series (PianoCentric)",
+    "Gearspace: PianoCentric (B3, эп)"
+   ],
+   "controls": [
+    {
+     "name": "Piano Knob",
+     "plain": "От органического к лоу-фай.",
+     "turn": "Характер клавиш.",
+     "start": "1 час.",
+     "tooFar": "Крайний фильтр."
+    },
+    {
+     "name": "Doubler",
+     "plain": "Даблер в комплекте.",
+     "turn": "Ширина/толщина.",
+     "start": "Слегка.",
+     "tooFar": "Разболтка."
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / Compare",
+     "plain": "До/после.",
+     "turn": "Контроль.",
+     "start": "Регулярно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW PianoCentric Mono/Stereo": {
+   "what": "Переключаемая версия Greg Wells PianoCentric: однокнопочный процессор для клавишных — рояли, родесы, синты; ручка характера + даблер.",
+   "why": "Играл и на B3 и эп-пиано: Gearspace — «piano centric играет хорошо и с B3, и с эп; вчера нацепил на бэки — звучит классно».",
+   "hear": "Клавиши получают продюсерский лак: от прозрачности к характеру.",
+   "diff": "Против GW PianoCentric Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GW ToneCentric Mono: Tone — окраска, Piano — клавишный характер. Против Chorus: даблер PianoCentric тоньше хоруса.",
+   "sources": [
+    "Mixonline: Greg Wells Signature Series",
+    "Gearspace: Greg Wells thread (B3, бэки)"
+   ],
+   "controls": [
+    {
+     "name": "Piano Dial",
+     "plain": "Характер от органики к грязи.",
+     "turn": "Направление.",
+     "start": "Первая треть.",
+     "tooFar": "Данж-вайб на максимум."
+    },
+    {
+     "name": "Doubler Amount",
+     "plain": "Доза даблера.",
+     "turn": "Ширина.",
+     "start": "Малая.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW PianoCentric Stereo": {
+   "what": "Стерео-версия Greg Wells PianoCentric: процессор клавишных с большой ручкой характера и даблером — на стемы с родесами и пэдами.",
+   "why": "Фантастичен на клавишах: Mixonline — «звучал фантастично на стеме с родесом и синт-пэдом»; equipboard: «грязню цифровой сэмпл — данж-вайб, очень кстати».",
+   "hear": "Стерео-клавиши одеваются: от органо-богатого к тяжело фильтрованному.",
+   "diff": "Против GW PianoCentric Mono: Mono — канал, Stereo — стерео-стемы. Против GW MixCentric Stereo: Mix — шина, Piano — клавиши. Против CLA Guitars Stereo: другая специализация серии.",
+   "sources": [
+    "Mixonline: Greg Wells review (родес-стем)",
+    "Equipboard: Greg Wells Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Piano (характер)",
+     "plain": "Ручка от органики к лоу-фай.",
+     "turn": "Тон клавиш.",
+     "start": "1 час.",
+     "tooFar": "8:30+ — только для эффекта."
+    },
+    {
+     "name": "Doubler",
+     "plain": "Стерео-даблер.",
+     "turn": "Ширина.",
+     "start": "Слегка.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Balance",
+     "plain": "Баланс каналов.",
+     "turn": "Картина.",
+     "start": "Симметрия.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW ToneCentric Mono": {
+   "what": "Моно-версия Greg Wells ToneCentric: однокнопочный тональный процессор — аналоговая окраска с фокусом на середину и низ.",
+   "why": "Тяжесть и монолитность: Gearspace-владелец — «ToneCentric сияет на мид-лоу вплоть до низа; на мастере делает микс тяжёлым, цельным, апфронт-аналогом».",
+   "hear": "Канал наливается телом: плотная середина, весёлый низ, аналоговый характер.",
+   "diff": "Против GW ToneCentric Stereo: Stereo — шина, Mono — канал. Против GW MixCentric Mono: Mix — EQ+комп, Tone — окраска. Против Abbey Road Saturator Mono: Saturator — компандер-школа, ToneCentric — продюсерская кнопка.",
+   "sources": [
+    "Gearspace: Greg Wells thread (ToneCentric)",
+    "Equipboard: Greg Wells Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Tone Knob",
+     "plain": "Главная ручка окраски.",
+     "turn": "Доза аналога.",
+     "start": "10–25 %.",
+     "tooFar": "Грязь."
+    },
+    {
+     "name": "Character",
+     "plain": "Наклон окраски.",
+     "turn": "Середина/низ.",
+     "start": "Нейтральный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / Compare",
+     "plain": "До/после.",
+     "turn": "Контроль.",
+     "start": "Регулярно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW ToneCentric Stereo": {
+   "what": "Стерео-версия Greg Wells ToneCentric: аналоговая тональная окраска одной ручкой — тяжёлый, цельный, апфронт-звук для шин и мастеров.",
+   "why": "Мастерский любимец: Gearspace — «всегда вешаю на мастер-трек; делает микс полным, толстым, апфронт-аналогом — особенно мид к лоу».",
+   "hear": "Шина становится монолитом: середина плотная, низ весомый, верх культурный.",
+   "diff": "Против GW ToneCentric Mono: Mono — канал, Stereo — мастер. Против GW MixCentric Stereo: Mix — с компрессией, Tone — только тон. Против Waves SSL G-Master Buss Compressor: G-Master — клей, ToneCentric — окраска.",
+   "sources": [
+    "Gearspace: Greg Wells thread (ToneCentric на мастере)",
+    "Equipboard: Greg Wells Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Сила окраски.",
+     "turn": "Аналоговый лак.",
+     "start": "Слегка.",
+     "tooFar": "Мутный монстр."
+    },
+    {
+     "name": "Tone Balance",
+     "plain": "Наклон баланса.",
+     "turn": "Мид/лоу фокус.",
+     "start": "Нейтрально.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Link",
+     "plain": "Связка каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW VoiceCentric Mono": {
+   "what": "Моно-версия Greg Wells VoiceCentric: однокнопочная вокальная цепь — компрессия, EQ, дилей и реверб с автоматической синхронизацией к темпу.",
+   "why": "Прозрачная компрессия и хорусное удвоение: Mixonline — «VoiceCentric даёт прозрачную компрессию и chorus-y doubling, звучит фантастично на тройных бэках; дилеи синхронятся к темпу DAW».",
+   "hear": "Вокал ровный и широкий; для лидов контроля маловато — бэкам самое место.",
+   "diff": "Против GW VoiceCentric Stereo: Stereo — стерео-версия. Против GW PianoCentric Mono: Piano — клавиши. Против CLA Vocals: CLA — слайдеры, VoiceCentric — одна кнопка.",
+   "sources": [
+    "Mixonline: Greg Wells Signature Series review",
+    "Gearspace: Greg Wells (voice centric на басу)"
+   ],
+   "controls": [
+    {
+     "name": "Voice Knob",
+     "plain": "Главная ручка цепи.",
+     "turn": "Доза всего.",
+     "start": "Малая.",
+     "tooFar": "Суп из эффектов."
+    },
+    {
+     "name": "Delay/Reverb (авто-синх)",
+     "plain": "Пространства в темп.",
+     "turn": "Воздух.",
+     "start": "Слегка.",
+     "tooFar": "Размыв."
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass / Compare",
+     "plain": "До/после.",
+     "turn": "Контроль.",
+     "start": "Регулярно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW VoiceCentric Mono/Stereo": {
+   "what": "Переключаемая версия Greg Wells VoiceCentric: однокнопочный вокальный процессор — компрессия, хорус-даблинг, темп-синхронные дилей и реверб.",
+   "why": "Off-label тоже работает: Gearspace — «voice centric звучит классно на басу; все четыре Centric — brilliant, обожаю пробовать их на чужих задачах».",
+   "hear": "Вокал (или бас) собирается в один звук: плотный, широкий, с воздухом.",
+   "diff": "Против GW VoiceCentric Stereo: Stereo — только пара, Mono/Stereo — гибко. Против GW MixCentric Stereo: Mix — шины. Против VocalChain: VocalChain — конструктор, VoiceCentric — одна кнопка.",
+   "sources": [
+    "Gearspace: Greg Wells thread",
+    "Mixonline: Greg Wells review"
+   ],
+   "controls": [
+    {
+     "name": "One-Knob Voice",
+     "plain": "Единая ручка обработки.",
+     "turn": "Всё сразу.",
+     "start": "10–30 %.",
+     "tooFar": "Хорус-перебор."
+    },
+    {
+     "name": "Tempo-Sync FX",
+     "plain": "Дилей/реверб в темп.",
+     "turn": "Воздух в такт.",
+     "start": "Малая доза.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под трек.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "GW VoiceCentric Stereo": {
+   "what": "Стерео-версия Greg Wells VoiceCentric: вокальная цепь в одной ручке — прозрачная компрессия, doubling, темп-дилеи и реверб; для бэков и лидов.",
+   "why": "Бэки-волшебство: Mixonline — «тройные бэки через VoiceCentric: leveled, lush, wide и dimensional звук, идеальный для поп»; минус: раздельных параметров нет.",
+   "hear": "Бэк-стопка становится шелковым одеялом; лид — быстрым стартом.",
+   "diff": "Против GW VoiceCentric Mono: Mono — канал, Stereo — бэки-стопки. Против CLA Vocals Stereo: CLA — три слайдера + кнопки, VoiceCentric — моноручка. Против Butch Vig Vocals Stereo: Vig — тяжёлая школа.",
+   "sources": [
+    "Mixonline: Greg Wells Signature Series",
+    "Equipboard: Greg Wells Signature Series"
+   ],
+   "controls": [
+    {
+     "name": "Voice Amount",
+     "plain": "Сила всей цепи.",
+     "turn": "Доза.",
+     "start": "Умеренная.",
+     "tooFar": "Пластик."
+    },
+    {
+     "name": "Doubling",
+     "plain": "Хорусное удвоение.",
+     "turn": "Ширина бэков.",
+     "start": "Естественная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Delay / Reverb Sync",
+     "plain": "Пространства в темп DAW.",
+     "turn": "Воздух.",
+     "start": "Слегка.",
+     "tooFar": "Затопление."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Comp Mono": {
+   "what": "Моно-версия H-Comp — гибридного компрессора: ручки как на настоящей консоли, BPM-синхронизация релиза, Punch, параллельный Mix и встроенный лимитер.",
+   "why": "Дизайн против лишних раздумий: Sweetwater — «интерфейс как реальный компрессор: просто сжимаете изо всех сил и отворачиваете Mix до нужного — чистый гений; BPM-релиз склеивает с темпом».",
+   "hear": "Кик, бас и барабанные шины: быстрый панч с ручной дозой параллельности.",
+   "diff": "Против H-Comp Stereo: Stereo — пара, Mono — канал. Против CLA-76 Mono: CLA-76 — FET-винтаж, H-Comp — современный гибрид с Mix. Против C1 comp Mono: C1 — нейтраль, H-Comp — характерный с Punch.",
+   "sources": [
+    "Sweetwater: H-Comp Hybrid Compressor отзывы",
+    "Audiofanzine: Waves H-Comp user reviews"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ratio / Attack / Release",
+     "plain": "Классическая четвёрка.",
+     "turn": "Форма сжатия.",
+     "start": "Средние значения.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "BPM Sync (release)",
+     "plain": "Релиз синхронно темпу.",
+     "turn": "Ритмичный клей.",
+     "start": "Вкл для электроники.",
+     "tooFar": "Пульсовая качка."
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллельная компрессия.",
+     "turn": "Доза сухого.",
+     "start": "50 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Punch + Limiter",
+     "plain": "Транзиент-акцент и потолок.",
+     "turn": "Удар и защита.",
+     "start": "Punch мал.",
+     "tooFar": "Неестественный панч."
+    }
+   ]
+  },
+  "H-Comp Stereo": {
+   "what": "Стерео-версия H-Comp: гибридный компрессор с BPM-релизом, Punch, параллельным Mix, аналоговым характером и встроенным лимитером — универсал шин.",
+   "why": "Островной плагин: Sweetwater — «любимый рабочий компрессор: кик, бас, барабанные шины — и вообще всё; tempo sync и analog dial — быстрая настройка гибрида современного и винтажного; desert island plug».",
+   "hear": "Шины всех сортов: сжатие склеивается с темпом, верх остаётся живым.",
+   "diff": "Против H-Comp Mono: Mono — канал, Stereo — шины. Против Waves SSL G-Master Buss Compressor: G-Master — SSL-школа, H-Comp — гибрид с параллелью. Против API-2500 Stereo: 2500 — VCA-панч, H-Comp — универсальная середина.",
+   "sources": [
+    "Sweetwater: H-Comp отзывы (desert island)",
+    "Audiofanzine: H-Comp reviews"
+   ],
+   "controls": [
+    {
+     "name": "Core Compressor",
+     "plain": "Порог/атака/релиз/отношение.",
+     "turn": "Суть сжатия.",
+     "start": "Лёгкая редукция.",
+     "tooFar": "Стена."
+    },
+    {
+     "name": "Release Sync (BPM)",
+     "plain": "Релиз в темп.",
+     "turn": "Музыкальность.",
+     "start": "По треку.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix + Punch",
+     "plain": "Параллель и транзиенты.",
+     "turn": "Плотность без смерти.",
+     "start": "Mix 50 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Analog + Limiter",
+     "plain": "Окраска и потолок.",
+     "turn": "Характер и защита.",
+     "start": "Analog слегка.",
+     "tooFar": "Шум-перебор."
+    }
+   ]
+  },
+  "H-Delay Mono": {
+   "what": "Моно-версия H-Delay — гибридного дилея: 1–3500 мс, синхронизация с темпом, аналоговые характеры (1–4/Off), Lo-Fi, фильтры и модуляция.",
+   "why": "Мастер классики: KVR — «делает основы отлично и не тратит ваше время; питч-сдвиги при изменении времени — самые гладкие из встреченных; фильтры лучше большинства».",
+   "hear": "Слэпбэк на вокал, ленты на гитары: повторы с характером и живой подстройкой.",
+   "diff": "Против H-Delay Stereo: Stereo — пара с пинг-понгом, Mono — канал. Против H-Delay Mono/Stereo: переключаемая версия. Против MonoDelay: MonoDelay — кубазовский, H-Delay — гибрид с характерами.",
+   "sources": [
+    "KVR: H-Delay Hybrid Delay reviews",
+    "wavespluginreviews: H-Delay review",
+    "MusicRadar: H-Delay review"
+   ],
+   "controls": [
+    {
+     "name": "Delay Time (1–3500 ms / sync)",
+     "plain": "Время или нотное значение.",
+     "turn": "Ритм эха.",
+     "start": "1/8 или слэп 80–120 мс.",
+     "tooFar": "Бесконечные повторы."
+    },
+    {
+     "name": "Feedback + Filters",
+     "plain": "Хвост и окраска повторов.",
+     "turn": "Характер эха.",
+     "start": "Умеренный фидбек.",
+     "tooFar": "Самозавод."
+    },
+    {
+     "name": "Analog 1–4 / Lo-Fi",
+     "plain": "Ступени аналоговой деградации.",
+     "turn": "Тёплые или грязные повторы.",
+     "start": "Analog 2.",
+     "tooFar": "Хис."
+    },
+    {
+     "name": "Mod (LFO)",
+     "plain": "Хорус/вибрато на питче дилея.",
+     "turn": "Движение.",
+     "start": "Выкл.",
+     "tooFar": "Морская качка."
+    }
+   ]
+  },
+  "H-Delay Mono/Stereo": {
+   "what": "Переключаемая версия H-Delay: гибридный дилей с аналоговыми характерами, фильтрами, модуляцией и Lo-Fi; формат моно/стерео в одном плагине.",
+   "why": "Тулбокс классических дилей: Waves заявляет «задержки 1–3500 мс с синхронизацией; четыре аналоговых характера или цифровая точность; фильтрация; модуляция; Lo-Fi» — MusicRadar: «аналоговые режимы отлично закругляют края, делая результат менее клиническим».",
+   "hear": "Слэпы, темповые эхо, пинг-понги — всё с плавной подстройкой времени на лету.",
+   "diff": "Против H-Delay Stereo: Stereo — только пара, Mono/Stereo — гибко. Против H-Delay Mono: Mono — один канал. Против StereoDelay: StereoDelay — кубазовский, H-Delay — характерный гибрид.",
+   "sources": [
+    "wavespluginreviews: H-Delay review",
+    "MusicRadar: H-Delay review (аналоговые режимы)"
+   ],
+   "controls": [
+    {
+     "name": "Time + Sync",
+     "plain": "Время и темп-синк.",
+     "turn": "Ритм.",
+     "start": "1/8D.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Feedback / Filters",
+     "plain": "Хвост и тон повторов.",
+     "turn": "Посадка эха.",
+     "start": "Средний фидбек.",
+     "tooFar": "Бесконечность."
+    },
+    {
+     "name": "Analog / Lo-Fi",
+     "plain": "Деградация сигнала.",
+     "turn": "Винтаж.",
+     "start": "Лёгкий analog.",
+     "tooFar": "Грязь-перебор."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Delay Stereo": {
+   "what": "Стерео-версия H-Delay: гибридный дилей с пинг-понгом, аналоговыми характерами, фильтрами, модуляцией и tap-темпо — фаворит на всё.",
+   "why": "Любимец: Sweetwater-юзер — «один из любимых Waves рядом с S1 и J37»; equipboard: «быстрый надёжный выбор для поздних сессий; аналоговый режим заметно меняет звук при переключении, не просто добавляет шум».",
+   "hear": "Широкие темповые эхо и слэпы: повторы садятся за сигнал благодаря фильтрам.",
+   "diff": "Против H-Delay Mono: Mono — канал, Stereo — пинг-понг и ширина. Против CLA EchoSphere Stereo: EchoSphere — слэп+пластина от CLA, H-Delay — полный дилей-тулбокс. Против Instant Delay: Instant Delay — Unfiltered, другой характер.",
+   "sources": [
+    "Sweetwater: Doubler/H-Delay отзывы",
+    "Equipboard: H-Delay (владельческие)",
+    "KVR: H-Delay reviews"
+   ],
+   "controls": [
+    {
+     "name": "Delay + Tap Tempo",
+     "plain": "Время руками или тапом.",
+     "turn": "Ритм.",
+     "start": "Тап к треку.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ping-Pong",
+     "plain": "Эхо между каналами.",
+     "turn": "Ширина.",
+     "start": "Вкл для ширины.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Filters + Feedback",
+     "plain": "Тон повторов и хвост.",
+     "turn": "Посадка.",
+     "start": "Срез низа повтора.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mod + Analog/Lo-Fi",
+     "plain": "Движение и деградация.",
+     "turn": "Характер.",
+     "start": "Умеренно.",
+     "tooFar": "Психоделия сверх меры."
+    }
+   ]
+  },
+  "H-EQ Mono": {
+   "what": "Моно-версия H-EQ — гибридного эквалайзера: пять параметрических полос, каждая из семи характеристик (винтажные US/UK консоли и цифра), HP/LP, аналоговая окраска и анализатор.",
+   "why": "Геймчейнджер кривых: Sweetwater — «выбор кривой на каждую полосу — Pultec, API, Neve 1081, 1073, SSL и две цифровые — переворачивает игру; плавнее и музыкальнее RenEQ».",
+   "hear": "Каждая полоса со своим характером: винтажные колокола для музыки, цифровые лезвия для хирургии.",
+   "diff": "Против H-EQ Stereo: Stereo — пара и M/S, Mono — канал. Против H-EQ-Light Mono: Light — облегчённая. Против Frequency: Frequency — нейтральный EQ, H-EQ — характеры на полосу.",
+   "sources": [
+    "Sweetwater: H-EQ Hybrid Equalizer отзывы",
+    "PluginMax: Waves H-EQ (описание)",
+    "MusicRadar: H-EQ review"
+   ],
+   "controls": [
+    {
+     "name": "7 Curves per Band",
+     "plain": "Семь характеристик полосы.",
+     "turn": "Характер каждой полосы.",
+     "start": "Винтажный белл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "5 Bands + HP/LP",
+     "plain": "Пять полос и крайние фильтры.",
+     "turn": "Карта правок.",
+     "start": "1–2 полосы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Analog Colors (THD)",
+     "plain": "Пять аналоговых окрасок.",
+     "turn": "Гармонический лак.",
+     "start": "Слегка.",
+     "tooFar": "Грязь."
+    },
+    {
+     "name": "Analyzer (freeze)",
+     "plain": "Спектр с заморозкой.",
+     "turn": "Видимость.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-EQ Stereo": {
+   "what": "Стерео-версия H-EQ: гибридный EQ — семь кривых на полосу (консоли US/UK + цифра), M/S-обработка, аналоговые цвета THD, анализатор с фризом и клавиатура нот-частот.",
+   "why": "Мощь и интуиция: MusicRadar — «ярко выделяется на насыщенном рынке: гибкие типы фильтров, интуитивный интерфейс, клавиатура, связывающая ноты и частоты; сильный соперник в sound-shaping».",
+   "hear": "Мастер и шины: винтажная музыкальность полос плюс M/S-прицел на середину или края.",
+   "diff": "Против H-EQ Mono: Mono — канал, Stereo — M/S. Против H-EQ-Light Stereo: Light — экономный. Против Pro-Q 4: Pro-Q — стерильная точность, H-EQ — характеры и окраска.",
+   "sources": [
+    "MusicRadar: H-EQ Hybrid Equalizer review",
+    "PluginMax: H-EQ описание",
+    "Sweetwater: H-EQ отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Curve Types (7)",
+     "plain": "Характеристики от Pultec до цифры.",
+     "turn": "Вкус полосы.",
+     "start": "API-подобная для панча.",
+     "tooFar": "—"
+    },
+    {
+     "name": "L/R или M/S",
+     "plain": "Раздельная обработка каналов или мид/сайд.",
+     "turn": "Пространственный прицел.",
+     "start": "Стерео.",
+     "tooFar": "Перекос."
+    },
+    {
+     "name": "THD / Analog",
+     "plain": "Гармоническая окраска.",
+     "turn": "Лак.",
+     "start": "Малая доза.",
+     "tooFar": "Перегрев."
+    },
+    {
+     "name": "Piano Keyboard Display",
+     "plain": "Ноты ↔ частоты.",
+     "turn": "Музыкальная навигация.",
+     "start": "Для тональных правок.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-EQ-Light Mono": {
+   "what": "Моно-версия H-EQ-Light: экономичная версия гибридного EQ — те же семь характеристик полос, но без тяжёлого анализатора; для массовых инстанций.",
+   "why": "Лёгкий H-EQ: та же полосная палитра кривых, меньше груза — канал за каналом без CPU-боли.",
+   "hear": "Быстрые тональные правки с характером консольных кривых.",
+   "diff": "Против H-EQ-Light Stereo: Stereo — пара, Mono — канал. Против H-EQ Mono: полный — с анализатором и THD. Против EMO-Q4 Mono: eMo — live-минимализм, H-EQ-Light — характеры кривых.",
+   "sources": [
+    "PluginMax: Waves H-EQ (линейка)",
+    "Sweetwater: H-EQ отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Curve per Band",
+     "plain": "Характеристики полос.",
+     "turn": "Вкус.",
+     "start": "Винтажный белл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "5 Bands",
+     "plain": "Пять параметрических полос.",
+     "turn": "Правки.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "HP/LP",
+     "plain": "Крайние фильтры.",
+     "turn": "Окно спектра.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Trim",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "По метрам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-EQ-Light Stereo": {
+   "what": "Стерео-версия H-EQ-Light: облегчённый гибридный EQ — семь кривых на полосу без анализатора; стерео-шины без лишней нагрузки.",
+   "why": "Экономия без потери вкуса: та же школа кривых H-EQ (Sweetwater: «игра-чейнджер — разные кривые на полосу») в лёгком корпусе.",
+   "hear": "Шины ровняются характерными полосами: винтажная музыкальность без анализаторного груза.",
+   "diff": "Против H-EQ-Light Mono: Mono — канал, Stereo — пара. Против H-EQ Stereo: полный — с анализатором, THD и клавиатурой. Против GEQ Modern Stereo: GEQ — графический, Light — параметрический.",
+   "sources": [
+    "Sweetwater: H-EQ отзывы",
+    "PluginMax: H-EQ"
+   ],
+   "controls": [
+    {
+     "name": "Band Curves",
+     "plain": "Выбор кривых.",
+     "turn": "Характер правок.",
+     "start": "По задаче.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Work",
+     "plain": "Обработка пары.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Filters",
+     "plain": "Крайние срезы.",
+     "turn": "Окно.",
+     "start": "HP при гуле.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Баланс.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb 5.0": {
+   "what": "H-Reverb в формате 5.0: гибридный FIR-реверб с контролем алгоритмического типа — время, диффузия, пре-дилей, многотап-эхо и встроенная динамика; surround-баланс центра и фронт/тыл.",
+   "why": "Гибридная революция: RA — «предлагает контроль, привычный по алгоритмическим ревербам, на фундаменте импульсных откликов; surround-версия добавляет модуль баланса центра и фронт/тыл — для кино и музыки».",
+   "hear": "5.0-пространство с точной скульптурой: эхо-узоры и динамический хвост под контролем.",
+   "diff": "Против H-Reverb 5.1: 5.1 — с LFE. Против H-Reverb Stereo/5.0: комбинированный формат. Против REVerence: REVerence — конволюция, H-Reverb — FIR-гибрид с контролем.",
+   "sources": [
+    "RA: Waves H-Reverb Tech Review",
+    "Product London: H-Reverb VST Review"
+   ],
+   "controls": [
+    {
+     "name": "Time / Decay",
+     "plain": "Время хвоста.",
+     "turn": "Масштаб.",
+     "start": "Средний.",
+     "tooFar": "Суп."
+    },
+    {
+     "name": "Multitap Echo",
+     "plain": "Узоры ранних отражений.",
+     "turn": "Пространственная сложность.",
+     "start": "Выкл.",
+     "tooFar": "Пятно."
+    },
+    {
+     "name": "Dynamics Section",
+     "plain": "Компрессия внутри реверба.",
+     "turn": "Плотный хвост.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Surround Balance",
+     "plain": "Центр против фронт/тыл.",
+     "turn": "Кинопространство.",
+     "start": "Равновесие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb 5.1": {
+   "what": "H-Reverb в формате 5.1 (с LFE): FIR-гибридный реверб с алгоритмическим контролем, многотап-эхом, динамикой и surround-модулем — кино и многоканальная музыка.",
+   "why": "Радость скульптуры: RA — «никогда реверб-лепка не была такой интуитивной и персональной; трудно сделать обработку, которая не сработала бы; тон соблазнительно роскошный».",
+   "hear": "Полное 5.1-пространство: хвост дышит, баланс каналов под контролем.",
+   "diff": "Против H-Reverb 5.0: 5.0 — без LFE. Против H-Reverb long 5.1: long — хвосты до 12 с. Против B360 5.1/Quad: B360 — кодирование, H-Reverb — создание пространства.",
+   "sources": [
+    "RA: Waves H-Reverb Tech Review",
+    "Product London: H-Reverb Review"
+   ],
+   "controls": [
+    {
+     "name": "Decay + Predelay",
+     "plain": "Хвост и предзадержка.",
+     "turn": "Масштаб и разделение.",
+     "start": "Predelay 20–40 мс.",
+     "tooFar": "Грязный хвост."
+    },
+    {
+     "name": "Multitap + Filters",
+     "plain": "Ранние отражения и тон.",
+     "turn": "Характер.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Reverb Dynamics",
+     "plain": "Встроенная компрессия реверба.",
+     "turn": "Плотность.",
+     "start": "Осторожно.",
+     "tooFar": "Сплющенный хвост."
+    },
+    {
+     "name": "Center/Rear Balance",
+     "plain": "Распределение по каналам.",
+     "turn": "Киноракурс.",
+     "start": "Естественное.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Mono": {
+   "what": "Моно-версия H-Reverb: гибридный FIR-реверб — алгоритмический контроль (время, диффузия, пре-дилей) на импульсном фундаменте; многотап и динамика.",
+   "why": "Лучшее из двух миров: RA — «уровень контроля, ассоциируемый с алгоритмическими реверями, на фундаменте импульсных откликов конволюции».",
+   "hear": "Канал получает пространство: от короткой комнаты до длинного зала с эхо-узорами.",
+   "diff": "Против H-Reverb Stereo: Stereo — пара, Mono — канал. Против H-Reverb long Mono: long — до 12 с. Против OldSkoolVerb: OldSkool — алгоритм, H-Reverb — FIR-гибрид.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Production Expert: H-Reverb review"
+   ],
+   "controls": [
+    {
+     "name": "Reverb Time",
+     "plain": "Длина хвоста.",
+     "turn": "Масштаб.",
+     "start": "1–2 с.",
+     "tooFar": "Разлив."
+    },
+    {
+     "name": "Diffusion / Density",
+     "plain": "Плотность хвоста.",
+     "turn": "Гладкость.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap Echo",
+     "plain": "Ранние отражения.",
+     "turn": "Узор.",
+     "start": "Выкл.",
+     "tooFar": "Металл."
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Компрессия хвоста.",
+     "turn": "Посадка реверба.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Mono/5.0": {
+   "what": "H-Reverb в комбинированном формате моно/5.0: один реверб для канала или полноценного 5.0-пространства — FIR-гибрид с полным контролем.",
+   "why": "Форматная экономия: один плагин закрывает и моно-вставки, и surround-посылы (RA о семействе: «контроль алгоритмического реверба на импульсном фундаменте»).",
+   "hear": "Моно-источник в 5.0-сцене: реверб честно раскладывается по каналам.",
+   "diff": "Против H-Reverb 5.0: чистый 5.0-формат. Против H-Reverb Mono/Stereo: Stereo-вариант для пары. Против RoomWorks: RoomWorks — кубазовский, H-Reverb — гибрид.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Production Expert: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Time / Diffusion",
+     "plain": "Хвост и его плотность.",
+     "turn": "Пространство.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Format Routing",
+     "plain": "Моно или 5.0-выход.",
+     "turn": "Под задачу.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap + EQ",
+     "plain": "Отражения и тон.",
+     "turn": "Характер.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Компрессия внутри реверба.",
+     "turn": "Плотность.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Mono/5.1": {
+   "what": "H-Reverb в формате моно/5.1: гибридный FIR-реверб с LFE-каналом и surround-модулем баланса — моно-вставка или полное 5.1-пространство.",
+   "why": "Кино-гибкость: surround-версия H-Reverb даёт модуль распределения между центром и фронт/тыл (RA) — в одном переключаемом компоненте.",
+   "hear": "Диалог или эффект в 5.1-комнате: хвост распределяется кинематографично.",
+   "diff": "Против H-Reverb 5.1: чистый surround. Против H-Reverb Mono/5.0: 5.0 — без LFE. Против REVerence: REVerence — IR-библиотека, H-Reverb — скульптура.",
+   "sources": [
+    "RA: H-Reverb Tech Review (surround)",
+    "Product London: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Decay / Predelay",
+     "plain": "Хвост и предзадержка.",
+     "turn": "Масштаб.",
+     "start": "Умеренные.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono или 5.1",
+     "plain": "Формат выхода.",
+     "turn": "Под тракт.",
+     "start": "По проекту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Surround Balance",
+     "plain": "Центр/фронт/тыл.",
+     "turn": "Ракурс.",
+     "start": "Естественный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics + Multitap",
+     "plain": "Плотность и узор.",
+     "turn": "Характер.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Mono/Stereo": {
+   "what": "H-Reverb в переключаемом формате моно/стерео: FIR-гибридный реверб — время до 6 с, диффузия, многотап-эхо, фильтры и динамика.",
+   "why": "Наслаждение скульптора: RA — «абсолютное удовольствие использовать; движения для формирования пространств прежде всего музыкальны; трудно создать обработку, которая не сработает».",
+   "hear": "Канал или шина: комнаты, залы, плиты с богатым роскошным тоном.",
+   "diff": "Против H-Reverb Stereo: Stereo — только пара, Mono/Stereo — гибко. Против H-Reverb Mono: Mono — одиночный. Против TrueVerb: TrueVerb — старая школа Waves, H-Reverb — FIR-новинка.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Production Expert: H-Reverb review"
+   ],
+   "controls": [
+    {
+     "name": "Time + Predelay",
+     "plain": "Длина и предзадержка.",
+     "turn": "Пространственная основа.",
+     "start": "1.5 с / 30 мс.",
+     "tooFar": "Суп."
+    },
+    {
+     "name": "Multitap Echo",
+     "plain": "Ранние отражения.",
+     "turn": "Узоры.",
+     "start": "По вкусу.",
+     "tooFar": "Кашистость."
+    },
+    {
+     "name": "Filters / EQ",
+     "plain": "Тон хвоста.",
+     "turn": "Посадка.",
+     "start": "Срез низа хвоста.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics + Mix",
+     "plain": "Компрессия и доза.",
+     "turn": "Финал.",
+     "start": "Лёгкая динамика.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Stereo": {
+   "what": "Стерео-версия H-Reverb: гибридный FIR-реверб — алгоритмический контроль на импульсном фундаменте, многотап-эхо, встроенная динамика, 240+ пресетов.",
+   "why": "Восторг и универсальность: RA вердикт — «соблазнительно роскошный тон; остаётся мгновенным и понятным»; Product London 4.8/5 — «FIR-технология: контроль времени отклика и чистота даже на длинных хвостах».",
+   "hear": "Стерео-шины: залы, комнаты и плиты с индивидуальным характером — эхо и динамика внутри одного реверба.",
+   "diff": "Против H-Reverb Mono/Stereo: переключаемая версия гибче. Против H-Reverb long Stereo: long — 12-секундные хвосты. Против Pro-R 2: Pro-R — FabFilter-школа, H-Reverb — FIR-гибрид Waves.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Product London: H-Reverb VST Review (4.8)"
+   ],
+   "controls": [
+    {
+     "name": "Decay Time",
+     "plain": "Длина хвоста.",
+     "turn": "Масштаб.",
+     "start": "1–2.5 с.",
+     "tooFar": "Бесконечность."
+    },
+    {
+     "name": "Multitap + Predelay",
+     "plain": "Узор и разделение.",
+     "turn": "Индивидуальность.",
+     "start": "Predelay 20–60 мс.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics (comp)",
+     "plain": "Компрессия хвоста.",
+     "turn": "Плотный реверб.",
+     "start": "Лёгкая.",
+     "tooFar": "Плоскость."
+    },
+    {
+     "name": "Test Button + Presets",
+     "plain": "Тест-транзиент и 240 пресетов.",
+     "turn": "Быстрая навигация.",
+     "start": "Test для проверки.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Stereo/5.0": {
+   "what": "H-Reverb в формате стерео/5.0: гибридный FIR-реверб для стерео-посылов и 5.0-пространств — полный набор контроля с surround-модулем.",
+   "why": "Двойное назначение: surround-версия (RA) добавляет баланс центра и фронт/тыл — компонент для проектов, где стерео и 5.0 живут вместе.",
+   "hear": "Стерео-шина раскрывается в 5.0-зал; кино-эффекты получают глубину.",
+   "diff": "Против H-Reverb Stereo: чистое стерео. Против H-Reverb Stereo/5.1: 5.1 — с LFE. Против RoomWorks: RoomWorks — кубазовский surround, H-Reverb — FIR-гибрид.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Production Expert: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Stereo или 5.0",
+     "plain": "Формат выхода.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Time / Diffusion",
+     "plain": "Хвост и плотность.",
+     "turn": "Пространство.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Surround Balance",
+     "plain": "Центр/фронт/тыл.",
+     "turn": "Ракурс.",
+     "start": "Естественный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics + Multitap",
+     "plain": "Плотность и узор.",
+     "turn": "Характер.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb Stereo/5.1": {
+   "what": "H-Reverb в формате стерео/5.1: FIR-гибридный реверб с LFE и surround-модулем — стерео-посылы или полное 5.1-пространство одним компонентом.",
+   "why": "Кино и музыка вместе: RA — «равно привлекателен для микширования музыки к фильмам и для продюсеров; surround-модуль формирует баланс между центром и фронт/тыл».",
+   "hear": "Музыка в кино-развороте: хвост занимает всю сцену с контролем центра.",
+   "diff": "Против H-Reverb Stereo/5.0: 5.0 — без LFE. Против H-Reverb long Stereo/5.1: long — длиннее хвосты. Против B360 5.1/Quad: B360 кодирует, H-Reverb создаёт.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Product London: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Output Format",
+     "plain": "Стерео или 5.1.",
+     "turn": "Назначение.",
+     "start": "По проекту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Decay / Predelay",
+     "plain": "Хвост.",
+     "turn": "Масштаб.",
+     "start": "Умеренный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Center/Rear Module",
+     "plain": "Распределение каналов.",
+     "turn": "Киноракурс.",
+     "start": "Естественное.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap + Dynamics",
+     "plain": "Узор и плотность.",
+     "turn": "Индивидуальность.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long 5.0": {
+   "what": "H-Reverb long в формате 5.0: версия с хвостами до 12 секунд — для больших кино-пространств; требует до 30 % больше CPU.",
+   "why": "Длинная история: RA — «H-Reverb Long позволяет времена реверба до 12 секунд — вдвое больше основного; отдельная версия, потому что длинные хвосты едят до 30 % больше CPU».",
+   "hear": "Огромные соборы и космические пространства в 5.0: хвост живёт и дышит.",
+   "diff": "Против H-Reverb 5.0: базовый — до ~6 с. Против H-Reverb long 5.1: 5.1 — с LFE. Против Shimmer: Shimmer — Валгалла, H-Reverb long — FIR-гибрид.",
+   "sources": [
+    "RA: H-Reverb Tech Review (Long)",
+    "Product London: H-Reverb (12 сек)"
+   ],
+   "controls": [
+    {
+     "name": "Long Decay (до 12 с)",
+     "plain": "Сверхдлинный хвост.",
+     "turn": "Космос.",
+     "start": "4–6 с.",
+     "tooFar": "Туман."
+    },
+    {
+     "name": "Surround Balance",
+     "plain": "Центр/фронт/тыл.",
+     "turn": "Сцена.",
+     "start": "Естественная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap",
+     "plain": "Узоры отражений.",
+     "turn": "Структура.",
+     "start": "Разряжен.",
+     "tooFar": "Пятна."
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Компрессия хвоста.",
+     "turn": "Посадка.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long 5.1": {
+   "what": "H-Reverb long в формате 5.1: 12-секундные хвосты с LFE-каналом и surround-модулем — гигантские пространства для кино.",
+   "why": "Эпос в 5.1: длинная версия для настоящих соборов и институциональных пространств (RA: «до 12 секунд, +30 % CPU»).",
+   "hear": "Финальные титры, трейлеры: огромное пространство держит форму благодаря FIR-контролю.",
+   "diff": "Против H-Reverb 5.1: базовый — короче. Против H-Reverb long 5.0: 5.0 — без LFE. Против REVerence: конволюция против скульптурного FIR.",
+   "sources": [
+    "RA: H-Reverb (Long)",
+    "Product London: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Extended Decay",
+     "plain": "Хвост до 12 с.",
+     "turn": "Масштаб эпоса.",
+     "start": "6–8 с.",
+     "tooFar": "Неразборчивость."
+    },
+    {
+     "name": "5.1 Balance",
+     "plain": "Распределение с LFE.",
+     "turn": "Кино-сцена.",
+     "start": "Естественное.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Filters + Multitap",
+     "plain": "Тон и узор.",
+     "turn": "Характер.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Плотность хвоста.",
+     "turn": "Посадка.",
+     "start": "Осторожно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Mono": {
+   "what": "Моно-версия H-Reverb long: сверхдлинные хвосты (до 12 с) для одиночного канала — пространство эпического масштаба.",
+   "why": "Длинный моно-реверб: версия Long для каналов, где нужен огромный хвост без стерео-груза.",
+   "hear": "Моно-источник тонет в соборе: хвост до 12 секунд держит FIR-чистоту.",
+   "diff": "Против H-Reverb Mono: базовый — короче. Против H-Reverb long Stereo: Stereo — пара. Против Sobor: Sobor — Валгалла, H-Reverb long — волны-гибрид.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Product London: H-Reverb Review"
+   ],
+   "controls": [
+    {
+     "name": "Decay (до 12 с)",
+     "plain": "Длина хвоста.",
+     "turn": "Пространство.",
+     "start": "5–8 с.",
+     "tooFar": "Мгла."
+    },
+    {
+     "name": "Diffusion",
+     "plain": "Плотность хвоста.",
+     "turn": "Гладкость.",
+     "start": "Средняя-высокая.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap Echo",
+     "plain": "Ранние узоры.",
+     "turn": "Структура.",
+     "start": "Разряжен.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Компрессия реверба.",
+     "turn": "Финал.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Mono/5.0": {
+   "what": "H-Reverb long в формате моно/5.0: длиннейшие хвосты для моно-каналов и 5.0-пространств — переключаемый компонент семейства.",
+   "why": "Форматная гибкость: длинная версия (12 с по RA) в комбинированном исполнении для любых трактов проекта.",
+   "hear": "Моно-вставка или surround-посыл: эпический хвост в обоих случаях.",
+   "diff": "Против H-Reverb Mono/5.0: базовый — короче. Против H-Reverb long Mono/5.1: 5.1 — с LFE. Против RoomWorks: кубазовский surround против FIR-эпоса.",
+   "sources": [
+    "RA: H-Reverb (Long)",
+    "Production Expert: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Long Time",
+     "plain": "Хвост до 12 с.",
+     "turn": "Масштаб.",
+     "start": "5 с.",
+     "tooFar": "Туман."
+    },
+    {
+     "name": "Format Switch",
+     "plain": "Моно или 5.0.",
+     "turn": "Под тракт.",
+     "start": "По проекту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap + Filters",
+     "plain": "Узор и тон.",
+     "turn": "Характер.",
+     "start": "Дефолт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Плотность.",
+     "turn": "Посадка.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Mono/5.1": {
+   "what": "H-Reverb long в формате моно/5.1: сверхдлинные хвосты с LFE — моно-вставка или полное 5.1-эпическое пространство.",
+   "why": "Кино-эпос в двух форматах: длинная версия с surround-модулем (RA) закрывает моно и 5.1 одним плагином.",
+   "hear": "Эффекты и диалоги в огромных пространствах: хвост честно распределяется по 5.1-сцене.",
+   "diff": "Против H-Reverb Mono/5.1: базовый — короче. Против H-Reverb long 5.1: чистый 5.1-формат. Против REVerence: IR-конволюция против FIR-лепки.",
+   "sources": [
+    "RA: H-Reverb (Long, surround)",
+    "Product London: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Decay до 12 с",
+     "plain": "Длина эпоса.",
+     "turn": "Пространство.",
+     "start": "6 с.",
+     "tooFar": "Гул."
+    },
+    {
+     "name": "Mono/5.1 Routing",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "По проекту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Surround Balance",
+     "plain": "Центр/тылы/LFE.",
+     "turn": "Сцена.",
+     "start": "Естественная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap + Dynamics",
+     "plain": "Узор и плотность.",
+     "turn": "Индивидуальность.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Mono/Stereo": {
+   "what": "H-Reverb long в переключаемом формате моно/стерео: хвосты до 12 секунд — большие пространства для каналов и шин.",
+   "why": "Длинная свобода: RA — «Long даёт времена до 12 секунд — вдвое больше основного плагина»; переключаемый формат покрывает все тракты.",
+   "hear": "Эмбиент-пэды и пост-эффекты: хвост-океан с FIR-контролем формы.",
+   "diff": "Против H-Reverb Mono/Stereo: базовый — до ~6 с. Против H-Reverb long Stereo: Stereo — только пара. Против ValhallaVintageVerb: Валгалла — алгоритмная классика, H-Reverb long — FIR-гибрид.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Product London: H-Reverb Review"
+   ],
+   "controls": [
+    {
+     "name": "Extended Decay",
+     "plain": "Хвост до 12 с.",
+     "turn": "Океан.",
+     "start": "4–6 с.",
+     "tooFar": "Мгла."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap Echo",
+     "plain": "Узоры ранних отражений.",
+     "turn": "Структура.",
+     "start": "Разряжен.",
+     "tooFar": "Пятна."
+    },
+    {
+     "name": "Dynamics + Filters",
+     "plain": "Плотность и тон.",
+     "turn": "Посадка.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Stereo": {
+   "what": "Стерео-версия H-Reverb long: гибридный FIR-реверб с 12-секундными хвостами — эмбиент, кино и огромные залы.",
+   "why": "Двойная длина: Product London — «время реверба до 12 секунд, особенно в Long-версии; FIR-технология гарантирует чистоту даже на расширенных временах».",
+   "hear": "Стерео-поле растворяется в космосе: длинный хвост остаётся управляемым и чистым.",
+   "diff": "Против H-Reverb Stereo: базовый — короче. Против H-Reverb long Stereo/5.0: комбинированный формат. Против Shimmer: Shimmer — валгалловский блеск, H-Reverb long — контроль.",
+   "sources": [
+    "Product London: H-Reverb VST Review",
+    "RA: H-Reverb Tech Review"
+   ],
+   "controls": [
+    {
+     "name": "Long Decay Time",
+     "plain": "До 12 секунд хвоста.",
+     "turn": "Масштаб.",
+     "start": "5–8 с.",
+     "tooFar": "Самозатопление."
+    },
+    {
+     "name": "Multitap + Predelay",
+     "plain": "Узор и предзадержка.",
+     "turn": "Индивидуальность.",
+     "start": "Predelay 40+ мс.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics (comp)",
+     "plain": "Компрессия хвоста.",
+     "turn": "Плотность.",
+     "start": "Лёгкая.",
+     "tooFar": "Плоский хвост."
+    },
+    {
+     "name": "Test + Presets",
+     "plain": "Тест-сигнал и пресеты.",
+     "turn": "Навигация.",
+     "start": "Test для проверки.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Stereo/5.0": {
+   "what": "H-Reverb long в формате стерео/5.0: 12-секундные хвосты и surround-модуль баланса — большие пространства для стерео и 5.0-проектов.",
+   "why": "Гибкий эпос: длинная версия (RA: «до 12 с, +30 % CPU») с распределением центра и тылов.",
+   "hear": "Стерео-шина или 5.0-сцена: хвост масштаба собора под контролем.",
+   "diff": "Против H-Reverb Stereo/5.0: базовый — короче. Против H-Reverb long Stereo/5.1: 5.1 — с LFE. Против RoomWorks: другая школа surround.",
+   "sources": [
+    "RA: H-Reverb (Long)",
+    "Product London: H-Reverb"
+   ],
+   "controls": [
+    {
+     "name": "Extended Time",
+     "plain": "Хвост до 12 с.",
+     "turn": "Масштаб.",
+     "start": "6 с.",
+     "tooFar": "Туман."
+    },
+    {
+     "name": "Stereo/5.0 Switch",
+     "plain": "Формат.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Surround Balance",
+     "plain": "Центр/фронт/тыл.",
+     "turn": "Сцена.",
+     "start": "Естественная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Multitap + Dynamics",
+     "plain": "Узор и плотность.",
+     "turn": "Характер.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "H-Reverb long Stereo/5.1": {
+   "what": "H-Reverb long в формате стерео/5.1: максимально длинные (12 с) хвосты с LFE и surround-модулем — флагман семейства для кино-эпоса.",
+   "why": "Финальный масштаб: RA — surround-модуль формирует баланс центра и фронт/тыл; Long-версия удваивает возможное время хвоста.",
+   "hear": "Трейлерный простор: стерео-эффект разворачивается в 5.1-космос с плотным нижним каналом.",
+   "diff": "Против H-Reverb long Stereo/5.0: 5.0 — без LFE. Против H-Reverb Stereo/5.1: базовый — короче. Против B360 7.1/Quad: B360 кодирует, H-Reverb long создаёт.",
+   "sources": [
+    "RA: H-Reverb Tech Review",
+    "Product London: H-Reverb Review"
+   ],
+   "controls": [
+    {
+     "name": "12-Second Decay",
+     "plain": "Максимальный хвост.",
+     "turn": "Эпос.",
+     "start": "6–9 с.",
+     "tooFar": "Неразборчивый туман."
+    },
+    {
+     "name": "Stereo или 5.1",
+     "plain": "Формат выхода.",
+     "turn": "Назначение.",
+     "start": "По проекту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Center/Rear + LFE",
+     "plain": "Распределение с сабом.",
+     "turn": "Кино-сцена.",
+     "start": "Осторожный LFE.",
+     "tooFar": "Гул."
+    },
+    {
+     "name": "Multitap + Dynamics",
+     "plain": "Узор и плотность.",
+     "turn": "Контроль эпоса.",
+     "start": "Разряженный узор.",
+     "tooFar": "—"
+    }
+   ]
   }
  },
  "families": {}
