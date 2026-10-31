@@ -5,12 +5,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB['version'] == '3.3.2'
+assert DB['version'] == '3.4.0'
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
 assert len(auto) == DB['coverage']['autoCards'] == 1178
-assert DB['coverage']['pluginGuides'] == 365
+# 3.4.0: карточки-гайды есть у всех 1543 плагинов (кампания «простым языком» завершена).
+assert DB['coverage']['pluginGuides'] == 1543
 assert DB['coverage']['productSpecificControlMaps'] >= 80
 
 status = Counter()
@@ -131,10 +132,19 @@ print({
     'exact_product_pages': DB['coverage']['officialExactProductPages'],
 })
 
-# Авто-карточки (3.1.0-3.2.0): из отчёта Cubase пользователя; честный минимум вместо курированного гайда.
+# Авто-карточки (3.1.0-3.2.0): из отчёта Cubase пользователя.
+# 3.4.0: каждая получила полный гайд «простым языком» (guide.plain — what/why/hear/diff/
+# sources/controls), но НЕ курированные поля: авто-карточка не выдаёт себя за курированную.
 known_categories = {p['category'] for p in curated}
 for plugin in auto:
-    assert not plugin.get('guide'), plugin['name']
+    assert set(plugin.get('guide', {}).keys()) == {'plain'}, plugin['name']
+    _pl = plugin['guide']['plain']
+    for _k in ('what', 'why', 'hear', 'diff', 'sources', 'controls'):
+        assert _pl.get(_k), (plugin['name'], _k)
+    # минимум 2 ручки: простые утилиты (метры, клипер) честно имеют 2–3;
+    # стандарт кампании — 4+ (среднее по слою 7373/1543 ≈ 4.8)
+    assert len(_pl['controls']) >= 2, plugin['name']
+    assert len(_pl['sources']) >= 1, plugin['name']
     assert plugin['description'] and len(plugin['description']) >= (40 if plugin.get('descSource') else 60), plugin['name']
     assert 'авто' in plugin['note'].lower(), plugin['name']
     assert plugin['category'] in known_categories, plugin['name']
