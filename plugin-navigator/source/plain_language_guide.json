@@ -57539,6 +57539,4568 @@
      "tooFar": "—"
     }
    ]
+  },
+  "M360 Mixdown 5.0": {
+   "what": "M360 Mixdown в формате 5.0: компрессор-миксдаун из набора Waves 360 — сведение многоканальных программ с контролем баланса и плотности.",
+   "why": "Кино-финал: Thomann о 360 Surround Tools 5/5 — модули набора закрывают весь surround-пост; Mixdown держит 5.0-программу собранной.",
+   "hear": "5.0-микс уплотняется: каналы в согласии, сцена не разваливается.",
+   "diff": "Против M360 Mixdown 5.1: 5.1 — с LFE. Против M360 Manager 5.0: Manager — менеджер цепи. Против C360 5.1: C360 — компрессор каналов.",
+   "sources": [
+    "Thomann: Waves 360 Surround Tools",
+    "Waves: M360 Mixdown (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Compression",
+     "plain": "Сжатие программы.",
+     "turn": "Плотность.",
+     "start": "Лёгкая.",
+     "tooFar": "Плоское кино."
+    },
+    {
+     "name": "Channel Link",
+     "plain": "Сведение каналов.",
+     "turn": "Баланс сцены.",
+     "start": "Linked.",
+     "tooFar": "Перекос."
+    },
+    {
+     "name": "Makeup",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "Авто.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "M360 Mixdown 5.1": {
+   "what": "M360 Mixdown в формате 5.1: компрессор-миксдаун полного кино-тракта (с LFE) — финальное уплотнение surround-программы.",
+   "why": "Завершающий слой 360-цепи: вместе с L360/IDR360/LFE360 закрывает мастеринг кино-микса (Thomann: набор — must для 5.1-поста).",
+   "hear": "Кино-микс: связная сцена, контролируемый саб, никакой рыхлости.",
+   "diff": "Против M360 Mixdown 5.0: 5.0 — без LFE. Против L360 5.1: L360 — лимитер. Против MV360 5.1: MV360 — компрессор, Mixdown — сведение программ.",
+   "sources": [
+    "Thomann: 360 Surround Tools",
+    "Waves: M360"
+   ],
+   "controls": [
+    {
+     "name": "Program Compression",
+     "plain": "Сжатие всей программы.",
+     "turn": "Связность.",
+     "start": "Деликатная.",
+     "tooFar": "Давка кино."
+    },
+    {
+     "name": "LFE Handling",
+     "plain": "Работа с сабом.",
+     "turn": "Низ сцены.",
+     "start": "По стандарту.",
+     "tooFar": "Гул."
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение шести каналов.",
+     "turn": "Баланс.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MDMX Fuzz Mono": {
+   "what": "Моно-версия MDMX Fuzz: агрессивная фузз-педаль — два типа фузза на разных формах волны, октавер вверх/вниз, встроенные компрессор, 4-полосный EQ, Temperature и 8x oversampling.",
+   "why": "Серьёзная грязь: Beat Lab — «даже на минимуме гейна сигнал хрустит как йога-преподаватель с эфирными маслами; два дисторшн-моделя A/B — B чуть чище; HD-кнопка (оверсэмплинг) — очень полезно».",
+   "hear": "Синт и гитара обрастают фузз-мохом: от ретро-жёсткости до октавных завываний.",
+   "diff": "Против MDMX Fuzz Stereo: Stereo — пара. Против MDMX OverDrive Mono: OverDrive — мягче. Против Berzerk Distortion Mono: Berzerk — лаборатория дисторшна, Fuzz — педаль.",
+   "sources": [
+    "Beat Lab: Waves MDMX Distortion Bundle review",
+    "Produce Like A Pro: Waves MDMX Demo"
+   ],
+   "controls": [
+    {
+     "name": "Gain + Fuzz Type A/B",
+     "plain": "Гейн и тип фузза.",
+     "turn": "Характер грязи.",
+     "start": "B (чище).",
+     "tooFar": "Неразборчивость."
+    },
+    {
+     "name": "Octave Up/Down",
+     "plain": "Октавер.",
+     "turn": "Толщина.",
+     "start": "Выкл.",
+     "tooFar": "Каша."
+    },
+    {
+     "name": "Compressor + 4-Band EQ",
+     "plain": "Динамика и тон.",
+     "turn": "Посадка грязи.",
+     "start": "Нейтрально.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Temperature + HD",
+     "plain": "Цвет/тепло и оверсэмплинг.",
+     "turn": "Лак и чистота.",
+     "start": "HD вкл.",
+     "tooFar": "Алиасинг при выкл."
+    }
+   ]
+  },
+  "MDMX Fuzz Stereo": {
+   "what": "Стерео-версия MDMX Fuzz: фузз-машина с октавером, компрессором, EQ, Temperature — на шинах и синт-партиях, M/S-обработка.",
+   "why": "Фузз на всё: Produce Like A Pro — «даёт случайность консоли, будучи полностью в боксе; офигенная твикабельность: динамика, EQ, тон, temperature, mix».",
+   "hear": "Синт-шины рычат: стерео-фузз с октавной подкладкой.",
+   "diff": "Против MDMX Fuzz Mono: Mono — канал. Против MDMX Screamer Stereo: Screamer — плотный овердрайв. Против Retro Fi Stereo: Retro Fi — лоу-фай-грязь, Fuzz — педаль.",
+   "sources": [
+    "Produce Like A Pro: MDMX Demo & FAQ",
+    "Beat Lab: MDMX review"
+   ],
+   "controls": [
+    {
+     "name": "Fuzz Gain",
+     "plain": "Количество грязи.",
+     "turn": "Ядро.",
+     "start": "Умеренное.",
+     "tooFar": "Стена шума."
+    },
+    {
+     "name": "Octave + Temperature",
+     "plain": "Октава и тепло.",
+     "turn": "Характер.",
+     "start": "Слегка.",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ + Dynamics",
+     "plain": "Посадка.",
+     "turn": "Миксуемость.",
+     "start": "Срез низа грязи.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix + HD",
+     "plain": "Параллель и качество.",
+     "turn": "Контроль.",
+     "start": "Mix 50–100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MDMX OverDrive Mono": {
+   "what": "Моно-версия MDMX OverDrive: мягкий овердрайв с soft-clipping — от тонкого подчёркивания инструмента до агрессивной пересатурации; встроенные динамика, EQ, Temperature.",
+   "why": "Любимец рецензентов: Beat Lab — «наш фаворит из тройки: приятный баланс между Fuzz и Screamer по грязи и теплу; отличное дополнение в мастер-цепь или параллельную компрессию с естественным теплом».",
+   "hear": "Инструмент греется: тёплый овердрайв, не теряющий тела.",
+   "diff": "Против MDMX OverDrive Stereo: Stereo — пара. Против MDMX Fuzz Mono: Fuzz — злее. Против AmpSimulator: AmpSimulator — кубазовский амп, OverDrive — педаль.",
+   "sources": [
+    "Beat Lab: MDMX Distortion Bundle review",
+    "B&H: Waves MDMX Distortion Modules"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Драйв.",
+     "turn": "Тепло.",
+     "start": "Небольшой.",
+     "tooFar": "Жёсткость."
+    },
+    {
+     "name": "Soft Clip",
+     "plain": "Мягкое ограничение.",
+     "turn": "Музыкальность.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "EQ + Comp",
+     "plain": "Тон и динамика.",
+     "turn": "Посадка.",
+     "start": "Нейтрально.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Temperature + Mix",
+     "plain": "Цвет и доза.",
+     "turn": "Лак.",
+     "start": "Слегка / параллель.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MDMX OverDrive Stereo": {
+   "what": "Стерео-версия MDMX OverDrive: универсальный овердрайв — soft-clipping, встроенная динамика/EQ, Temperature, M/S; шины и синтезаторы.",
+   "why": "Рабочая лошадь грязи: тот же баланс grit/тепло (Beat Lab: «фаворит для общего использования») на стерео-материале.",
+   "hear": "Шина получает дорогое тепло: лёгкая сатурация консольного типа.",
+   "diff": "Против MDMX OverDrive Mono: Mono — канал. Против MDMX Screamer Stereo: Screamer — проще и грязнее. Против Kramer Tape Stereo: Kramer — лента, OverDrive — педаль.",
+   "sources": [
+    "Beat Lab: MDMX review",
+    "Produce Like A Pro: MDMX"
+   ],
+   "controls": [
+    {
+     "name": "Drive + Tone",
+     "plain": "Драйв и тон.",
+     "turn": "Ядро.",
+     "start": "Умеренный.",
+     "tooFar": "Перегрев."
+    },
+    {
+     "name": "Dynamics + EQ",
+     "plain": "Встроенная обработка.",
+     "turn": "Посадка.",
+     "start": "По необходимости.",
+     "tooFar": "—"
+    },
+    {
+     "name": "M/S Mode",
+     "plain": "Мид/сайд-обработка.",
+     "turn": "Точный прицел.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix + HD",
+     "plain": "Доза и качество.",
+     "turn": "Контроль.",
+     "start": "Параллель.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MDMX Screamer Mono": {
+   "what": "Моно-версия MDMX Screamer: овердрайв в духе классической Tube Screamer — жирные округлые сатурированные тона; самый простой интерфейс тройки.",
+   "why": "Крик по-дружески: Beat Lab — «проще и эстетически дичаче остальных; ваш go-to, если нужен ГРЯЗНЫЙ звук — даёт новое значение кричащей терапии»; PLAP: «жирные округлые сатурированные тона классического овердрайва».",
+   "hear": "Гитара кричит по-блюзовому: жирный, округлый, насыщенный тон.",
+   "diff": "Против MDMX Screamer Stereo: Stereo — пара. Против MDMX OverDrive Mono: OverDrive — тоньше. Против GTR Stomp 2 Mono: Stomp — набор педалей, Screamer — одна.",
+   "sources": [
+    "Beat Lab: MDMX review (Screamer)",
+    "Produce Like A Pro: MDMX Demo"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Драйв.",
+     "turn": "Жирность.",
+     "start": "Средний.",
+     "tooFar": "Крик-перебор."
+    },
+    {
+     "name": "Tone",
+     "plain": "Тон.",
+     "turn": "Округлость.",
+     "start": "Центр.",
+     "tooFar": "Резкость."
+    },
+    {
+     "name": "Level + Mix",
+     "plain": "Уровень и доза.",
+     "turn": "Баланс.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Выход.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MDMX Screamer Stereo": {
+   "what": "Стерео-версия MDMX Screamer: классический овердрайв-скример на паре — жирная сатурация, простой интерфейс.",
+   "why": "Простота решает: «самый лёгкий в использовании из трёх» (Beat Lab) — на стерео-гитарных шинах.",
+   "hear": "Двойные гитары: жирный скрим в стерео-развале.",
+   "diff": "Против MDMX Screamer Mono: Mono — канал. Против MDMX Fuzz Stereo: Fuzz — экстремальнее. Против AmpSimulator: AmpSimulator — кубазовский амп, Screamer — педаль.",
+   "sources": [
+    "Beat Lab: MDMX review",
+    "B&H: MDMX Distortion Modules"
+   ],
+   "controls": [
+    {
+     "name": "Drive + Tone",
+     "plain": "Драйв и тон.",
+     "turn": "Ядро.",
+     "start": "Умеренные.",
+     "tooFar": "Грязь-стена."
+    },
+    {
+     "name": "Level",
+     "plain": "Уровень.",
+     "turn": "Баланс.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллель.",
+     "turn": "Контроль.",
+     "start": "100 % или параллель.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MV2 Mono": {
+   "what": "Моно-версия MV2: двухуровневый компрессор — один фейдер поднимает тихое, другой прижимает громкое; авточный дизер, минимум ручек.",
+   "why": "Чистое волшебство: Sweetwater 5/5 — «не буду мастерить без него: каждый элемент песни замечается, а общая динамика сохраняется; мало контролов — и в этом сила»; PluginMax: «двойной high/low-level компрессор: самый простой путь максимизировать громкость».",
+   "hear": "Шёпотный вокал слышен, пики не прыгают — без «звука компрессии».",
+   "diff": "Против MV2 Stereo: Stereo — пара. Против Vocal Rider Mono: Rider — уровни, MV2 — динамика. Против C1 comp Mono: C1 — классический комп, MV2 — два уровня сразу.",
+   "sources": [
+    "Sweetwater: MV2 отзывы (5/5)",
+    "PluginMax: Waves MV2",
+    "Equipboard: Waves MV2"
+   ],
+   "controls": [
+    {
+     "name": "Low Level (up)",
+     "plain": "Подъём тихого.",
+     "turn": "Тело и деталь.",
+     "start": "Небольшой.",
+     "tooFar": "Шум пола вверх."
+    },
+    {
+     "name": "High Level (down)",
+     "plain": "Прижим громкого.",
+     "turn": "Контроль пиков.",
+     "start": "Небольшой.",
+     "tooFar": "Сплющивание."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Auto Dither",
+     "plain": "Автодизер.",
+     "turn": "Чистота.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MV2 Stereo": {
+   "what": "Стерео-версия MV2: двухфидерный компрессор — тихое вверх, громкое вниз; выравнивание речи и плотность мастеров одним движением.",
+   "why": "Гуманизация вокала и речи: Equipboard — «эффективен на шёпотном вокале и балансировке вокала против плотно сжатых гитар; поднимает нижние точки и опускает верхние — без звука компрессии»; Sweetwater: «go-to для оптимизации устной речи».",
+   "hear": "Ровный, живой мастер или подкаст: динамика сохраняется, всё слышно.",
+   "diff": "Против MV2 Mono: Mono — канал. Против PlaylistRider Stereo: Rider — плейлисты, MV2 — сигнал. Против L2 Stereo: L2 — только вниз, MV2 — вверх и вниз.",
+   "sources": [
+    "Sweetwater: MV2 отзывы",
+    "Equipboard: Waves MV2",
+    "PluginMax: MV2"
+   ],
+   "controls": [
+    {
+     "name": "Low/High Faders",
+     "plain": "Два фейдера уровней.",
+     "turn": "Ядро.",
+     "start": "Симметрично-малые.",
+     "tooFar": "Перекачка."
+    },
+    {
+     "name": "Output + Dither",
+     "plain": "Выход и дизер.",
+     "turn": "Финал.",
+     "start": "0 дБ / вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MV360 5.0": {
+   "what": "MV360 в формате 5.0: многоканальный компрессор набора Waves 360 — сурраунд-динамика с согласованными каналами.",
+   "why": "Динамика кино-сцены: 360-набор (Thomann 5/5) в части компрессии surround-программ.",
+   "hear": "5.0-микс дышит ровно: громкие сцены не выпрыгивают.",
+   "diff": "Против MV360 5.1: 5.1 — с LFE. Против M360 Mixdown 5.0: Mixdown — сведение программ. Против C360 5.1: C360 — комп шин, MV360 — программа.",
+   "sources": [
+    "Thomann: Waves 360 Surround Tools",
+    "Waves: MV360 (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Threshold / Ratio",
+     "plain": "Порог и отношение.",
+     "turn": "Сила.",
+     "start": "Мягкие.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "Attack / Release",
+     "plain": "Реакция.",
+     "turn": "Характер.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channel Link",
+     "plain": "Сведение каналов.",
+     "turn": "Баланс сцены.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Makeup / Output",
+     "plain": "Компенсация.",
+     "turn": "Ровно.",
+     "start": "Авто.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MV360 5.1": {
+   "what": "MV360 в формате 5.1: surround-компрессор с LFE — динамическая обработка полного кино-тракта.",
+   "why": "Ровность кино: модуль 360-набора для динамической консолидации 5.1-программ (Thomann: весь набор 5/5).",
+   "hear": "Взрывы и шёпот в одном балансе: сцена ровная, саб в узде.",
+   "diff": "Против MV360 5.0: 5.0 — без LFE. Против L360 5.1: L360 — лимитер. Против MV2 Stereo: MV2 — стерео.",
+   "sources": [
+    "Thomann: 360 Surround Tools",
+    "Waves: MV360"
+   ],
+   "controls": [
+    {
+     "name": "Compression Core",
+     "plain": "Ядро сжатия.",
+     "turn": "Ровность.",
+     "start": "Деликатная.",
+     "tooFar": "Плоское кино."
+    },
+    {
+     "name": "LFE Path",
+     "plain": "Маршрут саба.",
+     "turn": "Низ.",
+     "start": "По стандарту.",
+     "tooFar": "Гул."
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение шести.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma BB Tubes Mono": {
+   "what": "Моно-версия Magma BB Tubes: ламповый сатуратор «Beauty and the Beast» — от деликатного блеска до агрессии; Bass Relief, pre/post Tone, чувствительность, mix, 8x oversampling.",
+   "why": "Восторг пользователей: Waves 4.7/5 (989 отзывов) — «невероятно затягивает: барабаны, вокал, гитары, бас, синты, шина и вообще всё; части просто звучат законченными быстрее»; Gearspace: «Beauty тёплая и гладкая, льстит середине; Beast добавляет рычание; Transformer добавляет ещё».",
+   "hear": "Канал звучит дорого: ламповый лак, от шёлка до рыка.",
+   "diff": "Против Magma BB Tubes Stereo: Stereo — пара. Против Magma Lil Tube Mono: Lil Tube — бесплатный мини. Против Kramer Tape Mono: Kramer — лента, BB — лампы.",
+   "sources": [
+    "Waves: Magma BB Tubes (4.7/5, 989 отзывов)",
+    "Gearspace: Magma BB-Tubes thread"
+   ],
+   "controls": [
+    {
+     "name": "Beauty / Beast / Transformer",
+     "plain": "Три ступени лампы.",
+     "turn": "От шёлка до рыка.",
+     "start": "Beauty слегка.",
+     "tooFar": "Beast на максимум — осознанно."
+    },
+    {
+     "name": "Bass Relief",
+     "plain": "Освобождение низа от обработки.",
+     "turn": "Чистый низ.",
+     "start": "Вкл для баса.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pre/Post Tone",
+     "plain": "Тон до/после сатурации.",
+     "turn": "Прицел окраски.",
+     "start": "Нейтрально.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sensitivity + Mix",
+     "plain": "Чувствительность и доза.",
+     "turn": "Контроль.",
+     "start": "Параллель при жаре.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma BB Tubes Stereo": {
+   "what": "Стерео-версия Magma BB Tubes: ламповый сатуратор на шинах и мастере — Beauty/Beast/Transformer, Bass Relief, 8x oversampling.",
+   "why": "Шинный фаворит: Gearspace — «тонкие дозы творят чудеса на микс-шине, улучшая звук без артефактов; bypass — и трек звучит плоско и менее приятно»; Juno Reactor: «BB Tubes & Lil Tube — от тонкой до варварской ламповой дисторшн».",
+   "hear": "Мастер звучит дорого: тёплая середина, приятный верх, связность.",
+   "diff": "Против Magma BB Tubes Mono: Mono — канал. Против Magma Channel Strip Stereo: Strip — целый канал. Против NLS Buss Stereo: NLS — сумматор консолей, BB — лампы.",
+   "sources": [
+    "Gearspace: Magma BB-Tubes (отзывы)",
+    "Waves: BB Tubes (4.7/5)"
+   ],
+   "controls": [
+    {
+     "name": "Beauty → Beast → Transformer",
+     "plain": "Ступени прогрева.",
+     "turn": "Доза лампы.",
+     "start": "Beauty.",
+     "tooFar": "Перегрев шины."
+    },
+    {
+     "name": "Bass Relief + Tone",
+     "plain": "Низ и тон.",
+     "turn": "Прицел.",
+     "start": "Умеренно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sensitivity",
+     "plain": "Входная чувствительность.",
+     "turn": "Как сильно грейся.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix + Output",
+     "plain": "Параллель и уровень.",
+     "turn": "Контроль.",
+     "start": "Mix по вкусу.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Channel Strip Mono": {
+   "what": "Моно-версия Magma Tube Channel Strip: ламповый канал — сатурация Magma + эквализация + динамический контроль в одной полосе.",
+   "why": "Канал в духе Magma: Production Expert — «ламповая приправа в форм-факторе канала; убирает промедление: замешиваешь быстрее, чем коллекционер опций».",
+   "hear": "Канал получает характер сразу: сатурация, EQ и динамика лампами.",
+   "diff": "Против Magma Channel Strip Stereo: Stereo — пара. Против SSLChannel Mono: SSL — консоль, Magma — ламповая. Против RChannel Mono: RChannel — ренессанс, Magma — лампа.",
+   "sources": [
+    "Production Expert: Magma Tube Channel Strip review",
+    "Waves: Magma Channel Strip"
+   ],
+   "controls": [
+    {
+     "name": "Tube Saturation",
+     "plain": "Ламповая сатурация.",
+     "turn": "Характер Magma.",
+     "start": "Лёгкая.",
+     "tooFar": "Перегрев."
+    },
+    {
+     "name": "EQ Section",
+     "plain": "Эквалайзер.",
+     "turn": "Тон.",
+     "start": "Малые правки.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Динамический контроль.",
+     "turn": "Плотность.",
+     "start": "Деликатно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Channel Strip Stereo": {
+   "what": "Стерео-версия Magma Tube Channel Strip: ламповый стрип на шины — сатурация, EQ и динамика семейства Magma.",
+   "why": "Приём консоли: Production Expert (William Wittman) — «уже фанат BB Tubes, купил почти сразу после демо и использую по всему миксу, особенно на стерео-шине» — Strip расширяет это на полный канал.",
+   "hear": "Шина: ламповый характер + тональная и динамическая доводка одним плагином.",
+   "diff": "Против Magma Channel Strip Mono: Mono — канал. Против Magma BB Tubes Stereo: BB — только сатурация. Против Scheps Omni Channel 2 Stereo: Scheps — гибкий конструктор, Magma — ламповый винтаж.",
+   "sources": [
+    "Production Expert: Magma Tube Channel Strip Expert Review",
+    "Waves: Magma Channel Strip"
+   ],
+   "controls": [
+    {
+     "name": "Magma Saturator",
+     "plain": "Лампа Magma.",
+     "turn": "Характер.",
+     "start": "Умеренная.",
+     "tooFar": "Рык-перебор."
+    },
+    {
+     "name": "EQ / Filters",
+     "plain": "Тон.",
+     "turn": "Форма.",
+     "start": "Осторожные ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Dynamics / Gate",
+     "plain": "Динамика.",
+     "turn": "Плотность.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link / Output",
+     "plain": "Сведение и уровень.",
+     "turn": "Ровно.",
+     "start": "Linked / 0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Lil Tube Mono": {
+   "what": "Моно-версия Magma Lil Tube: миниатюрная ламповка — одна ручка, характер Magma; бесплатный представитель семейства.",
+   "why": "Маленький подарок: Juno Reactor — «BB Tubes & Lil Tube звучат великолепно: от тонкой до варварской ламповой дисторшн».",
+   "hear": "Канал слегка подогрет: ламповый шарм без возни.",
+   "diff": "Против Magma Lil Tube Stereo: Stereo — пара. Против Magma BB Tubes Mono: BB — полный контроль. Против GSatPlus: GSatPlus — другой сатуратор.",
+   "sources": [
+    "Waves: Magma Lil Tube (описание, цитата Juno Reactor)",
+    "Gearspace: BB-Tubes thread (Lil Tube)"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Единая ручка нагрева.",
+     "turn": "Доза лампы.",
+     "start": "Малая.",
+     "tooFar": "Грязь."
+    },
+    {
+     "name": "Tone",
+     "plain": "Тон (если есть).",
+     "turn": "Прицел.",
+     "start": "Центр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Контроль.",
+     "start": "100 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Lil Tube Stereo": {
+   "what": "Стерео-версия Magma Lil Tube: одно-ручковая ламповка на паре — быстрый винтажный лак.",
+   "why": "Быстро и мило: та же лампа Magma в минималистичном корпусе для шин.",
+   "hear": "Шина мягко греется: лёгкая лампа без лаборатории.",
+   "diff": "Против Magma Lil Tube Mono: Mono — канал. Против Magma BB Tubes Stereo: BB — серьёзный. Против OneKnob Phatter Stereo: Phatter — низ, Lil Tube — лампа.",
+   "sources": [
+    "Waves: Magma Lil Tube",
+    "Gearspace: Magma BB-Tubes (семейство)"
+   ],
+   "controls": [
+    {
+     "name": "Tube Drive",
+     "plain": "Нагрев.",
+     "turn": "Характер.",
+     "start": "Слегка.",
+     "tooFar": "Перегрев."
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Springs Mono": {
+   "what": "Моно-версия Magma Springs: коллекция семи типов пружинных ревербераторов — винтажные спринги в современном исполнении.",
+   "why": "Семь пружин: Waves — «коллекция наших семи любимых типов пружин»: характеры от деликатного boing до грязной garage-пружины.",
+   "hear": "Гитара и вокал в ретро-комнате: характерное пружинное дрожание.",
+   "diff": "Против Magma Springs Mono/Stereo: переключаемая. Против Magma Springs Stereo: Stereo — пара. Против Lofi Space Mono: Lofi — эхо+реверб с грязью, Springs — чистые пружины.",
+   "sources": [
+    "Waves: Magma Springs (описание)",
+    "Waves: Magma-серия"
+   ],
+   "controls": [
+    {
+     "name": "Spring Types (7)",
+     "plain": "Семь пружин.",
+     "turn": "Характер.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Damping / Tone",
+     "plain": "Демпфирование.",
+     "turn": "Тон пружины.",
+     "start": "Средний.",
+     "tooFar": "Бубнёж."
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "Сенд-режим.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Springs Mono/Stereo": {
+   "what": "Переключаемая версия Magma Springs: семь пружинных ревербераторов — формат моно/стерео для любых трактов.",
+   "why": "Пружины по бюджету: характерный винтажный реверб семейства Magma в гибком формате.",
+   "hear": "От моно-гитары до стерео-шин: пружинное пространство Magma.",
+   "diff": "Против Magma Springs Mono: Mono — канал. Против Magma Springs Stereo: Stereo — пара. Против TrueVerb Mono/Stereo: TrueVerb — алгоритм, Springs — пружины.",
+   "sources": [
+    "Waves: Magma Springs",
+    "Waves: Magma серия"
+   ],
+   "controls": [
+    {
+     "name": "Spring Selection",
+     "plain": "Выбор пружины.",
+     "turn": "Характер.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tone / Damp",
+     "plain": "Тон.",
+     "turn": "Винтаж.",
+     "start": "Средний.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "Сенд.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma Springs Stereo": {
+   "what": "Стерео-версия Magma Springs: семь пружинных ревербов на паре — винтажное пространство с шириной.",
+   "why": "Стерео-boing: те же семь пружин (Waves: «наши семь любимых типов») с стерео-развалом.",
+   "hear": "Широкая пружина на гитарных шинах и вокальных сендах.",
+   "diff": "Против Magma Springs Mono: Mono — канал. Против Magma Springs Mono/Stereo: переключаемая. Против Abbey Road Chambers Stereo: Chambers — комнаты, Springs — пружины.",
+   "sources": [
+    "Waves: Magma Springs",
+    "Waves: Magma"
+   ],
+   "controls": [
+    {
+     "name": "7 Springs",
+     "plain": "Типы пружин.",
+     "turn": "Характер.",
+     "start": "По вкусу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Width",
+     "plain": "Ширина пружины.",
+     "turn": "Развал.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Damping",
+     "plain": "Демпф.",
+     "turn": "Тон.",
+     "start": "Средний.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Ровно.",
+     "start": "Сенд.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma StressBox Mono": {
+   "what": "Моно-версия Magma StressBox: «стресс-бокс» — агрессивная лампово-транзисторная обработка, давящая сигнал в характер.",
+   "why": "Доведение до предела: модуль Magma для звука «на грани» — перегрев и плотность как приём.",
+   "hear": "Канал под стрессом: максимальная плотность, лампово-транзисторная агрессия.",
+   "diff": "Против Magma StressBox Stereo: Stereo — пара. Против Magma BB Tubes Mono: BB — от шёлка, StressBox — сразу жара. Против MDMX Screamer Mono: Screamer — педаль, StressBox — студийный стресс.",
+   "sources": [
+    "Waves: Magma StressBox (описание)",
+    "Waves: Magma серия"
+   ],
+   "controls": [
+    {
+     "name": "Stress Amount",
+     "plain": "Доза стресса.",
+     "turn": "Плотность.",
+     "start": "Умеренная.",
+     "tooFar": "Разрушение."
+    },
+    {
+     "name": "Character",
+     "plain": "Характер окраски.",
+     "turn": "Лампа/транзистор.",
+     "start": "По вкусу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tone",
+     "plain": "Тон.",
+     "turn": "Прицел.",
+     "start": "Центр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "Параллель.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Magma StressBox Stereo": {
+   "what": "Стерео-версия Magma StressBox: стресс-обработка шин — доведение материала до характерной плотности.",
+   "why": "Смелый ход: из того же Magma-семейства (BB Tubes 4.7/5 у Waves) — для любителей жары.",
+   "hear": "Шина рычит:controlled агрессия, максимальное присутствие.",
+   "diff": "Против Magma StressBox Mono: Mono — канал. Против Magma BB Tubes Stereo: BB — деликатнее. Против Berzerk Distortion Stereo: Berzerk — графический дисторшн.",
+   "sources": [
+    "Waves: Magma StressBox",
+    "Waves: Magma"
+   ],
+   "controls": [
+    {
+     "name": "Stress",
+     "plain": "Главный стресс-регулятор.",
+     "turn": "Ядро.",
+     "start": "Осторожно.",
+     "tooFar": "Каша."
+    },
+    {
+     "name": "Tone / Character",
+     "plain": "Тон и характер.",
+     "turn": "Вкус грязи.",
+     "start": "Центр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллель.",
+     "turn": "Спасение.",
+     "start": "50 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Delay Mono/Stereo": {
+   "what": "Переключаемая версия Manny Marroquin Delay: дилей с 5 слотами эффектов (EQ, питч, фидбек-фильтр, реверс, wow&flutter) вокруг временной линии.",
+   "why": "Дилей Мэнни: Gearspace — «Manny Delay — мой go-to сейчас; иметь опции в одном плагине — приятно».",
+   "hear": "Эхо с характером: слэпы, пинг-понги и винтажное дрожание в одном.",
+   "diff": "Против MannyM Delay Stereo: Stereo — только пара. Против H-Delay Mono/Stereo: H-Delay — классический гибрид, MannyM — сигнатура. Против SuperTap 2-Taps Mono/Stereo: SuperTap — мультитап-школа.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature thread",
+    "MusicTech: Manny Marroquin Signature Collection review (8/10)"
+   ],
+   "controls": [
+    {
+     "name": "Delay Time + Sync",
+     "plain": "Время и синк.",
+     "turn": "Ритм эха.",
+     "start": "1/8.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Effect Slots (5)",
+     "plain": "EQ/питч/фильтр/реверс/wow.",
+     "turn": "Характер эха.",
+     "start": "Срез низа повтора.",
+     "tooFar": "Перегруз слотами."
+    },
+    {
+     "name": "Feedback",
+     "plain": "Хвост.",
+     "turn": "Длина.",
+     "start": "Умеренный.",
+     "tooFar": "Самозавод."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Delay Stereo": {
+   "what": "Стерео-версия MannyM Delay: сигнатурный дилей Маррохина — временная линия с эффект-слотами, реверс и wow&flutter.",
+   "why": "Сигнатура на сендах: MusicTech 8/10 о всей серии — «яркая, мощная, захватывающая»; дилей — рабочий инструмент Мэнни.",
+   "hear": "Вокальные и гитарные сенды: богатое эхо с опциями.",
+   "diff": "Против MannyM Delay Mono/Stereo: переключаемая. Против CLA EchoSphere Stereo: EchoSphere — слэп+пластина, MannyM — слоты. Против H-Delay Stereo: H-Delay — аналоговый гибрид.",
+   "sources": [
+    "MusicTech: Manny Marroquin Collection (8/10)",
+    "Gearspace: Manny Marroquin thread"
+   ],
+   "controls": [
+    {
+     "name": "Time / Feedback",
+     "plain": "Время и хвост.",
+     "turn": "Ядро эха.",
+     "start": "1/8, умеренный фидбек.",
+     "tooFar": "Бесконечность."
+    },
+    {
+     "name": "5 Slots (EQ, pitch, filter, reverse, wow)",
+     "plain": "Слоты эффектов на повторах.",
+     "turn": "Характер.",
+     "start": "1–2 активных.",
+     "tooFar": "Каша."
+    },
+    {
+     "name": "Ping-Pong / Width",
+     "plain": "Движение.",
+     "turn": "Стерео.",
+     "start": "По вкусу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Ровно.",
+     "start": "Сенд.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Distortion Mono": {
+   "what": "Моно-версия MannyM Distortion: сигнатурная дисторшн от Мэнни Маррохина — от супер-тонкой грязи до бушующей, со сладким тёплым характером.",
+   "why": "Сладкая грязь: Gearspace — «дисторшн интересный: умеет супер-тонко и бушующую мерзость, звучит сладко и тепло».",
+   "hear": "Вокал и синт получают гранж без потери сладости.",
+   "diff": "Против MannyM Distortion Stereo: Stereo — пара. Против MDMX OverDrive Mono: OverDrive — педаль-модель, MannyM — микс-дисторшн. Против Berzerk Distortion Mono: Berzerk — лаборатория.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature thread",
+    "MusicTech: MannyM review"
+   ],
+   "controls": [
+    {
+     "name": "Drive / Amount",
+     "plain": "Доза грязи.",
+     "turn": "Ядро.",
+     "start": "Тонкая.",
+     "tooFar": "Фильм-грязь перебор."
+    },
+    {
+     "name": "Tone",
+     "plain": "Тон грязи.",
+     "turn": "Сладость.",
+     "start": "Тёплый.",
+     "tooFar": "Резкость."
+    },
+    {
+     "name": "Character",
+     "plain": "Характер.",
+     "turn": "Вкус.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "Параллель.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Distortion Stereo": {
+   "what": "Стерео-версия MannyM Distortion: дисторшн Маррохина на паре — тонкая сатурация или бушующий жар, сладкий характер.",
+   "why": "Грязь поп-микса: инструмент инженера Бруно Марс/Рианна для остроты без дешевизны.",
+   "hear": "Шина получает лёгкий гранж или полный жар — сладко и плотно.",
+   "diff": "Против MannyM Distortion Mono: Mono — канал. Против MDMX Fuzz Stereo: Fuzz — педаль. Против MannyM Tone Shaper Stereo: Tone Shaper — параллельный тон.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature",
+    "MusicTech: Manny Marroquin Collection"
+   ],
+   "controls": [
+    {
+     "name": "Distortion Amount",
+     "plain": "Количество.",
+     "turn": "Ядро.",
+     "start": "Умеренное.",
+     "tooFar": "Разрушение."
+    },
+    {
+     "name": "Tone / Character",
+     "plain": "Тон.",
+     "turn": "Сладость.",
+     "start": "Тёплый.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллель.",
+     "turn": "Доза.",
+     "start": "50 %.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM EQ Mono": {
+   "what": "Моно-версия MannyM EQ: сигнатурный эквалайзер Маррохина — гладкие кривые, зверский верх.",
+   "why": "Зверь сверху: MusicTech — «EQ — зверь»; Gearspace: «серьёзно гладкий сверху: можно поднять верх +10 без жёсткости».",
+   "hear": "Верх поднимается высоко и остаётся сладким — фирменный поп-лак.",
+   "diff": "Против MannyM EQ Stereo: Stereo — пара. Против REQ 4 Mono: REQ — ренессанс-нейтральность, MannyM — сигнатура. Против Q10 Mono: Q10 — хирург, MannyM — глаж.",
+   "sources": [
+    "MusicTech: Manny Marroquin Collection review",
+    "Gearspace: Manny Marroquin thread"
+   ],
+   "controls": [
+    {
+     "name": "Bands",
+     "plain": "Полосы EQ.",
+     "turn": "Карта правок.",
+     "start": "Верх +2 дБ.",
+     "tooFar": "Экстрим без вкуса."
+    },
+    {
+     "name": "High Shelf",
+     "plain": "Верхняя полка.",
+     "turn": "Поп-воздух.",
+     "start": "Осторожный подъём.",
+     "tooFar": "Песок."
+    },
+    {
+     "name": "Character / Glide",
+     "plain": "Гладкость кривых.",
+     "turn": "Сладость.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM EQ Stereo": {
+   "what": "Стерео-версия MannyM EQ: сигнатурный EQ Маррохина — гладкий верх без жёсткости, поп-школа сведения.",
+   "why": "Гладкий верх: Gearspace — «+10 верха без резкости» — то, что нужно поп/ R&B-шинам.",
+   "hear": "Шина сияет: воздушный верх, нет утомляющей резкости.",
+   "diff": "Против MannyM EQ Mono: Mono — канал. Против H-EQ Stereo: H-EQ — характеры кривых, MannyM — глаж и верх. Против Saphira Stereo: Saphira — гармонический EQ.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature thread",
+    "MusicTech: MannyM (8/10)"
+   ],
+   "controls": [
+    {
+     "name": "EQ Bands + Shelf",
+     "plain": "Полосы и полка.",
+     "turn": "Тон.",
+     "start": "Верх аккуратно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Smoothness",
+     "plain": "Гладкость.",
+     "turn": "Поп-лак.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Reverb Mono": {
+   "what": "Моно-версия MannyM Reverb: сигнатурный реверб Маррохина — характерные пространства поп-микса с быстрым контролем.",
+   "why": "Автоматизированные всплески: Gearspace — «реверб действительно хорош, хотя параметров немного; использую для автоматизированных всплесков и больших пространств».",
+   "hear": "Вокальная фраза окутывается всплеском пространства и уходит.",
+   "diff": "Против MannyM Reverb Mono/Stereo: переключаемая. Против MannyM Reverb Stereo: Stereo — пара. Против RVerb Mono/Stereo: RVerb — ренессанс, MannyM — поп-сигнатура.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature thread",
+    "MusicTech: MannyM review"
+   ],
+   "controls": [
+    {
+     "name": "Reverb Type",
+     "plain": "Тип пространства.",
+     "turn": "Характер.",
+     "start": "Плита/зал.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Size / Decay",
+     "plain": "Размер и длина.",
+     "turn": "Масштаб.",
+     "start": "Средний.",
+     "tooFar": "Разлив."
+    },
+    {
+     "name": "Predelay",
+     "plain": "Предзадержка.",
+     "turn": "Отделение.",
+     "start": "20–40 мс.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза.",
+     "turn": "Ровно.",
+     "start": "Автоматизация по фразам.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Reverb Mono/Stereo": {
+   "what": "Переключаемая версия MannyM Reverb: сигнатурные пространства Маррохина — формат моно/стерео.",
+   "why": "Гибкий поп-реверб: большие пространства и всплески (Gearspace) в любом формате.",
+   "hear": "От канала до шины: характерные пространства сигнатуры Мэнни.",
+   "diff": "Против MannyM Reverb Mono: Mono — канал. Против MannyM Reverb Stereo: Stereo — пара. Против H-Reverb Mono/Stereo: H-Reverb — FIR-гибрид, MannyM — сигнатура.",
+   "sources": [
+    "Gearspace: Manny Marroquin thread",
+    "MusicTech: Manny Marroquin Collection"
+   ],
+   "controls": [
+    {
+     "name": "Space Select",
+     "plain": "Выбор пространства.",
+     "turn": "Характер.",
+     "start": "Плита.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Decay / Predelay",
+     "plain": "Длина и отделение.",
+     "turn": "Форма.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "Сенд.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Reverb Stereo": {
+   "what": "Стерео-версия MannyM Reverb: реверб Маррохина — характерные поп-пространства с шириной, автоматизируемые.",
+   "why": "Всплеск и уход: Gearspace — «для автоматизированных всплесков и больших пространств»; MusicTech: серия «впрыскивает характер в миксы».",
+   "hear": "Стерео-шине достаётся дорогое пространство: плиты и залы поп-микса.",
+   "diff": "Против MannyM Reverb Mono: Mono — канал. Против MannyM Reverb Mono/Stereo: переключаемая. Против TrueVerb Stereo: TrueVerb — старая школа Waves.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature",
+    "MusicTech: MannyM review (8/10)"
+   ],
+   "controls": [
+    {
+     "name": "Type / Size",
+     "plain": "Тип и размер.",
+     "turn": "Пространство.",
+     "start": "Средний зал.",
+     "tooFar": "Банно."
+    },
+    {
+     "name": "Predelay + Tone",
+     "plain": "Отделение и тон.",
+     "turn": "Посадка.",
+     "start": "30 мс.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Width",
+     "plain": "Ширина.",
+     "turn": "Развал.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Ровно.",
+     "start": "Сенд.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Tone Shaper Mono": {
+   "what": "Моно-версия MannyM Tone Shaper: мультибендный параллельный компрессор с гладким интерфейсом — формирует тон канала.",
+   "why": "Параллельный тон: MusicTech — «Tone Shaper — мультибендный параллельный компрессор с ловким интерфейсом; хорошие результаты, особенно на верхах»; Gearspace: «хорош для барабанных и других шин».",
+   "hear": "Канал получает плотный тон: полосы параллельно, верх звенит.",
+   "diff": "Против MannyM Tone Shaper Stereo: Stereo — шины. Против MannyM TripleD Mono: TripleD — чистка. Против C4 Mono: C4 — последовательный мультибенд.",
+   "sources": [
+    "MusicTech: Manny Marroquin Collection review",
+    "Gearspace: Manny Marroquin thread"
+   ],
+   "controls": [
+    {
+     "name": "Multiband Parallel",
+     "plain": "Полосы параллельно.",
+     "turn": "Плотность тона.",
+     "start": "Лёгкая доза.",
+     "tooFar": "Задавленность."
+    },
+    {
+     "name": "Band Gains",
+     "plain": "Гейны полос.",
+     "turn": "Баланс.",
+     "start": "Равные.",
+     "tooFar": "Карикатура."
+    },
+    {
+     "name": "Amount",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "Умеренная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM Tone Shaper Stereo": {
+   "what": "Стерео-версия MannyM Tone Shaper: параллельный мультибенд-компрессор — формует тон шин, звёздный верх.",
+   "why": "Шинный формователь: Gearspace — «Tone Shaper хорош для барабанных и других басов, когда нужен»; параллельная компрессия без возни.",
+   "hear": "Барабанная шина: плотно и дорого, верх не умирает.",
+   "diff": "Против MannyM Tone Shaper Mono: Mono — канал. Против LinMB Stereo: LinMB — мастеринг-точность, Tone Shaper — сигнатура. Против CLA MixDown Stereo: CLA — лак, MannyM — параллель.",
+   "sources": [
+    "Gearspace: Manny Marroquin Signature thread",
+    "MusicTech: MannyM review"
+   ],
+   "controls": [
+    {
+     "name": "Parallel Bands",
+     "plain": "Параллельные полосы.",
+     "turn": "Ядро.",
+     "start": "Сбалансированно.",
+     "tooFar": "Муть."
+    },
+    {
+     "name": "Tone Balance",
+     "plain": "Баланс тона.",
+     "turn": "Вкус.",
+     "start": "Чуть верха.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Amount / Mix",
+     "plain": "Доза.",
+     "turn": "Контроль.",
+     "start": "Умеренная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM TripleD Mono": {
+   "what": "Моно-версия MannyM TripleD: три чистки одним плагином — DeBoxy (коробочность), DeHarsher (жёсткость) и DeEsser (сибилянты).",
+   "why": "Просто превосходен: Gearspace — «Triple D — просто superb; не видел много написанного об этом по-настоящему полезном инструменте»; MusicTech: «DeBoxy качает: берёт коробочные миксы без глубины и округляет их, добавляя жизни — одна мать пакета».",
+   "hear": "Коробочный канал раскрывается: середина дышит, жёсткость тает.",
+   "diff": "Против MannyM TripleD Stereo: Stereo — пара. Против RDeEsser Mono: RDeEsser — только сибилянты, TripleD — три беды. Против Sibilance Mono: Sibilance — ИИ-сибилянты.",
+   "sources": [
+    "Gearspace: Triple-D by Waves. Simply superb.",
+    "MusicTech: Manny Marroquin Collection review"
+   ],
+   "controls": [
+    {
+     "name": "DeBoxy",
+     "plain": "Снятие коробочности.",
+     "turn": "Глубина.",
+     "start": "Умеренно.",
+     "tooFar": "Пустая середина."
+    },
+    {
+     "name": "DeHarsher",
+     "plain": "Снятие жёсткости.",
+     "turn": "Мягкость верха.",
+     "start": "Умеренно.",
+     "tooFar": "Тусклость."
+    },
+    {
+     "name": "DeEsser",
+     "plain": "Сибилянты.",
+     "turn": "Чистота.",
+     "start": "Лёгкий.",
+     "tooFar": "Шепелявость."
+    },
+    {
+     "name": "Amount / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MannyM TripleD Stereo": {
+   "what": "Стерео-версия MannyM TripleD: тройная чистка шин — DeBoxy, DeHarsher, DeEsser от Мэнни Маррохина.",
+   "why": "Сюрприз обзоров: MusicTech — «Triple D застал нас врасплох: DeBoxy rocks — медленно округляет коробочные миксы, добавляя жизни».",
+   "hear": "Шина выходит из коробки: глубина и жизнь без потери характера.",
+   "diff": "Против MannyM TripleD Mono: Mono — канал. Против Curves Resolve Stereo: Resolve — анмаскинг, TripleD — три фикса. Против Curves Resolve Stereo: Resolve — анмаскинг, TripleD — сигнатура.",
+   "sources": [
+    "MusicTech: Manny Marroquin Collection (8/10)",
+    "Gearspace: Triple-D thread"
+   ],
+   "controls": [
+    {
+     "name": "DeBoxy / DeHarsher / DeEsser",
+     "plain": "Три чистки.",
+     "turn": "Ядро.",
+     "start": "Де-бокси первым.",
+     "tooFar": "Перечистка."
+    },
+    {
+     "name": "Amount",
+     "plain": "Доза каждой.",
+     "turn": "Баланс.",
+     "start": "Умеренный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati ACG Mono/Stereo": {
+   "what": "Переключаемая версия Maserati ACG Acoustic Guitar Designer: обработка акустической гитары от Тони Мазерати — тело, блеск, готовые режимы.",
+   "why": "Дизайнер акустики: Mixonline — «ACG Acoustic Guitar Designer входит в шестёрку; ни один не выходит плоским или плавающим в эффектах — ревербы выключены, но готовы».",
+   "hear": "Акустика садится в микс: тело и воздух без возни.",
+   "diff": "Против Maserati ACG Stereo: Stereo — пара. Против Maserati GTi Mono/Stereo: GTi — электрогитары. Против GTR Tool Rack Mono/Stereo: GTR — ампы/педали, ACG — микс-обработка.",
+   "sources": [
+    "Mixonline: Waves Tony Maserati Collection review",
+    "Audiofanzine: Tony Maserati Collection reviews"
+   ],
+   "controls": [
+    {
+     "name": "ACG Modes",
+     "plain": "Режимы под гитару.",
+     "turn": "Быстрый старт.",
+     "start": "По типу гитары.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Body / Shine",
+     "plain": "Тело и блеск.",
+     "turn": "Форма.",
+     "start": "Умеренно.",
+     "tooFar": "Стекло-перебор."
+    },
+    {
+     "name": "Delay / Reverb (готовые)",
+     "plain": "Пространство.",
+     "turn": "Глубина.",
+     "start": "Выкл, потом по вкусу.",
+     "tooFar": "Банно."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati ACG Stereo": {
+   "what": "Стерео-версия Maserati ACG: обработка акустических гитар по рецептам Мазерати — тон, пространство, посадка.",
+   "why": "Лёгкость серии: Sweetwater — «поразительно легко получить великолепный звук без долгих твиков» (о коллекции Мазерати).",
+   "hear": "Стерео-акустика: дорогой тон, правильная посадка.",
+   "diff": "Против Maserati ACG Mono/Stereo: переключаемая. Против Maserati HMX Stereo: HMX — гармоники. Против JJP-Guitars Stereo: JJP — Пьюиг, ACG — Мазерати.",
+   "sources": [
+    "Sweetwater: Tony Maserati Signature Series отзывы",
+    "Mixonline: Tony Maserati review"
+   ],
+   "controls": [
+    {
+     "name": "Guitar Presets",
+     "plain": "Режимы.",
+     "turn": "Старт.",
+     "start": "По гитаре.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tone Controls",
+     "plain": "Тон.",
+     "turn": "Форма.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience",
+     "plain": "Пространство.",
+     "turn": "Глубина.",
+     "start": "Лёгкое.",
+     "tooFar": "Суп."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati B72 Mono": {
+   "what": "Моно-версия Maserati B72 Bass Phattener: утолщитель баса от Мазерати — жирный низ и характер одним движением.",
+   "why": "Фаворит фанатов: Audiofanzine — «мои фавориты в наборе — B72 Bass Phattener, HMX и VX1; все на высоком уровне»; Sweetwater: «B72 даёт тот тон баса, который вы ищете».",
+   "hear": "Бас жирнеет и занимает место: хип-хоп/R&B-фундамент.",
+   "diff": "Против Maserati B72 Mono/Stereo: переключаемая. Против Maserati B72 Stereo: Stereo — пара. Против RBass Mono: RBass — психоакустика, B72 — сигнатура-жир.",
+   "sources": [
+    "Audiofanzine: Tony Maserati Collection reviews",
+    "Sweetwater: Tony Maserati отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Phatten",
+     "plain": "Главный утолщитель.",
+     "turn": "Жирность.",
+     "start": "Умеренно.",
+     "tooFar": "Болото."
+    },
+    {
+     "name": "Tone / Character",
+     "plain": "Тон.",
+     "turn": "Вкус.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Compression",
+     "plain": "Плотность.",
+     "turn": "Посадка.",
+     "start": "Лёгкая.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati B72 Mono/Stereo": {
+   "what": "Переключаемая версия Maserati B72: утолщение баса по Мазерати — формат моно/стерео для каналов и синт-басов.",
+   "why": "Басовый рабочий инструмент: B72 — фаворит коллекции (Audiofanzine), форматно гибкий.",
+   "hear": "От моно-баса до стерео-синт-басовой шины: жирный фундамент.",
+   "diff": "Против Maserati B72 Mono: Mono — канал. Против Maserati B72 Stereo: Stereo — пара. Против LoAir Mono: LoAir — субгармоники, B72 — тон.",
+   "sources": [
+    "Audiofanzine: Tony Maserati Collection",
+    "Sweetwater: Tony Maserati"
+   ],
+   "controls": [
+    {
+     "name": "Phattener",
+     "plain": "Утолщение.",
+     "turn": "Жир.",
+     "start": "Умеренное.",
+     "tooFar": "Мутный низ."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tone / Comp",
+     "plain": "Тон и плотность.",
+     "turn": "Посадка.",
+     "start": "Лёгкие.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati B72 Stereo": {
+   "what": "Стерео-версия Maserati B72: фаттенер баса на паре — жирный R&B/хип-хоп низ с сигнатурой Мазерати.",
+   "why": "Тон баса, который ищете: Sweetwater — «DRM даст thump на кике, B72 позаботится о тоне баса — весело начинается именно тут».",
+   "hear": "Синт-басовые шины: жирно, плотно, дорого.",
+   "diff": "Против Maserati B72 Mono: Mono — канал. Против Maserati B72 Mono/Stereo: переключаемая. Против MaxxBass Stereo: MaxxBass — гармоники для маленьких колонок.",
+   "sources": [
+    "Sweetwater: Tony Maserati отзывы",
+    "Audiofanzine: Tony Maserati"
+   ],
+   "controls": [
+    {
+     "name": "Phat Amount",
+     "plain": "Доза жира.",
+     "turn": "Ядро.",
+     "start": "Умеренная.",
+     "tooFar": "Ил."
+    },
+    {
+     "name": "Tone",
+     "plain": "Тон.",
+     "turn": "Вкус.",
+     "start": "Тёплый.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Comp",
+     "plain": "Плотность.",
+     "turn": "Посадка.",
+     "start": "Лёгкая.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati DRM Mono": {
+   "what": "Моно-версия Maserati DRM Drum Slammer: слэммер барабанов — режимы под каждый барабан (Kick, Snare, Hat, Toms, OH, Room) + Snap.",
+   "why": "Замена цепей: Mixonline — «DRM великолепен в превращении скучных мёртвых барабанов в панчевые и яркие; я заменил все плагины на всех дорожках барабанов — и всё совпало с тем, что получал кучей времени и плагинов»; Snap работает по транзиентам — жёстче без просто ярче.",
+   "hear": "Мёртвый кик оживает: панч и яркость сигнатурной цепи Мазерати.",
+   "diff": "Против Maserati DRM Stereo: Stereo — пара. Против JJP-Drums Mono: JJP — Пьюиг, DRM — Мазерати. Против CLA Drums: CLA — Лорд-Алдж, DRM — режимы по барабанам.",
+   "sources": [
+    "Mixonline: Tony Maserati Collection review",
+    "Sweetwater: Tony Maserati отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Drum Modes",
+     "plain": "Режим по типу барабана.",
+     "turn": "Точный прицел.",
+     "start": "Соответствующий.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Snap",
+     "plain": "Транзиентный акцент.",
+     "turn": "Жёстче без ярче.",
+     "start": "Умеренно.",
+     "tooFar": "Щелчок-перебор."
+    },
+    {
+     "name": "Thump / Tone",
+     "plain": "Низ и тон.",
+     "turn": "Форма.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati DRM Stereo": {
+   "what": "Стерео-версия Maserati DRM: слэммер барабанных шин — режимы установки, Snap, панч и яркость.",
+   "why": "Thump на кике: Sweetwater — «DRM даст тот thump на кике, который нужен; результат — так просто, что просто смешно».",
+   "hear": "Барабанная шина: панчевая, яркая, современная.",
+   "diff": "Против Maserati DRM Mono: Mono — канал. Против JJP-Drums Stereo: JJP — Пьюиг. Против CLA Drums Stereo: CLA — слайдеры, DRM — режимы.",
+   "sources": [
+    "Sweetwater: Tony Maserati отзывы",
+    "Mixonline: Tony Maserati review"
+   ],
+   "controls": [
+    {
+     "name": "Kit Modes",
+     "plain": "Режимы установки.",
+     "turn": "Прицел.",
+     "start": "Overheads/Room.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Snap + Punch",
+     "plain": "Транзиенты и панч.",
+     "turn": "Ядро.",
+     "start": "Умеренно.",
+     "tooFar": "Жёсткость."
+    },
+    {
+     "name": "Brightness",
+     "plain": "Яркость.",
+     "turn": "Витрина.",
+     "start": "Аккуратно.",
+     "tooFar": "Песок."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati GRP Mono": {
+   "what": "Моно-версия Maserati GRP Group Processor: групповой процессор — тон и плотность групп каналов по рецептам Мазерати.",
+   "why": "Седьмой модуль: Audiofanzine — «недавно добавили Group Processor в набор» — обработка групп одним характером.",
+   "hear": "Группа каналов получает единый лак Мазерати.",
+   "diff": "Против Maserati GRP Stereo: Stereo — пара. Против MannyM Tone Shaper Mono: Tone Shaper — Маррохин. Против SSLChannel Mono: SSL — консоль.",
+   "sources": [
+    "Audiofanzine: Tony Maserati Collection reviews",
+    "Waves: Maserati GRP (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Group Tone",
+     "plain": "Тон группы.",
+     "turn": "Единый характер.",
+     "start": "Лёгкий.",
+     "tooFar": "Один цвет на всё."
+    },
+    {
+     "name": "Compression",
+     "plain": "Плотность.",
+     "turn": "Связность.",
+     "start": "Деликатная.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "Character",
+     "plain": "Сигнатура.",
+     "turn": "Вкус.",
+     "start": "По жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati GRP Stereo": {
+   "what": "Стерео-версия Maserati GRP: групповой процессор на шинах — сигнатурная обработка подгрупп Мазерати.",
+   "why": "Групповой зверь: тот же GRP-модуль (Audiofanzine: «мощная связка nonetheless») на стерео-шинах.",
+   "hear": "Шина подгруппы: тонко и связно, одним движением.",
+   "diff": "Против Maserati GRP Mono: Mono — канал. Против MannyM Tone Shaper Stereo: Tone Shaper — Маррохин. Против CLA MixDown Stereo: CLA — финальный лак, GRP — группы.",
+   "sources": [
+    "Audiofanzine: Tony Maserati Collection",
+    "Waves: Maserati GRP"
+   ],
+   "controls": [
+    {
+     "name": "Group Processing",
+     "plain": "Обработка группы.",
+     "turn": "Ядро.",
+     "start": "Лёгкая.",
+     "tooFar": "Муть."
+    },
+    {
+     "name": "Tone / Comp",
+     "plain": "Тон и плотность.",
+     "turn": "Форма.",
+     "start": "Умеренные.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati GTi Mono/Stereo": {
+   "what": "Переключаемая версия Maserati GTi Guitar Toner: тонер гитар — характер и посадка электрогитар по Мазерати.",
+   "why": "Гитарный тон: Mixonline о коллекции — «интерфейсы как бакелитовые радиоприёмники 30-х с огромными ручками; изменение звука мгновенно приятно».",
+   "hear": "Гитара получает правильный тон: от чистки до рычания.",
+   "diff": "Против Maserati GTi Stereo: Stereo — пара. Против Maserati ACG Mono/Stereo: ACG — акустика. Против GTR Tool Rack Mono/Stereo: GTR — ампы, GTi — тон в миксе.",
+   "sources": [
+    "Mixonline: Tony Maserati Collection review",
+    "Audiofanzine: Tony Maserati"
+   ],
+   "controls": [
+    {
+     "name": "Tone Modes",
+     "plain": "Режимы тона.",
+     "turn": "Быстрый старт.",
+     "start": "По гитаре.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Character",
+     "plain": "Характер.",
+     "turn": "Вкус.",
+     "start": "Умеренно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati GTi Stereo": {
+   "what": "Стерео-версия Maserati GTi: гитарный тонер на паре — сигнатурный тон электрогитар.",
+   "why": "Тон от маэстро: GTi Guitar Toner — один из шести модулей коллекции (Mixonline), гитары Мазерати знает близко.",
+   "hear": "Гитарные шины: характер и посадка поп/рок-микса.",
+   "diff": "Против Maserati GTi Mono/Stereo: переключаемая. Против Maserati GRP Stereo: GRP — группы. Против JJP-Guitars Stereo: JJP — Пьюиг, GTi — Мазерати.",
+   "sources": [
+    "Mixonline: Tony Maserati review",
+    "Audiofanzine: Tony Maserati"
+   ],
+   "controls": [
+    {
+     "name": "Guitar Tone",
+     "plain": "Тон.",
+     "turn": "Ядро.",
+     "start": "Умеренный.",
+     "tooFar": "Карикатура."
+    },
+    {
+     "name": "Drive / Air",
+     "plain": "Драйв и воздух.",
+     "turn": "Характер.",
+     "start": "Слегка.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ambience",
+     "plain": "Пространство.",
+     "turn": "Глубина.",
+     "start": "Лёгкое.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati HMX Mono/Stereo": {
+   "what": "Переключаемая версия Maserati HMX Harmonics Generator: генератор гармоник — обогащение сигнала верхними гармониками по Мазерати.",
+   "why": "Фаворит коллекции: Audiofanzine — «мои фавориты — B72, HMX и VX1»; Mixonline: «под Contour компрессия становится Air-контролем, добавляющим приятные верхние частоты».",
+   "hear": "Сигнал наливается сиянием: гармоники делают его дороже.",
+   "diff": "Против Maserati HMX Stereo: Stereo — пара. Против Aphex Vintage Exciter Mono: Exciter — винтаж-эксайтер, HMX — сигнатура. Против RBass Mono: RBass — низ, HMX — верх.",
+   "sources": [
+    "Audiofanzine: Tony Maserati Collection reviews",
+    "Mixonline: Tony Maserati review"
+   ],
+   "controls": [
+    {
+     "name": "Harmonics",
+     "plain": "Генерация гармоник.",
+     "turn": "Сияние.",
+     "start": "Умеренно.",
+     "tooFar": "Звон."
+    },
+    {
+     "name": "Contour / Air",
+     "plain": "Форма и воздух.",
+     "turn": "Прицел гармоник.",
+     "start": "Верх.",
+     "tooFar": "Песок."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati HMX Stereo": {
+   "what": "Стерео-версия Maserati HMX: генератор гармоник на шинах — сияние и плотность сигнатуры Мазерати.",
+   "why": "Гармоники в шину: HMX — фаворит пользователей коллекции (Audiofanzine), верх приятный без резкости.",
+   "hear": "Шина сияет: дорого и современно.",
+   "diff": "Против Maserati HMX Mono/Stereo: переключаемая. Против Vitamin Stereo: Vitamin — мультибенд-энхансер. Против MannyM EQ Stereo: MannyM EQ — EQ, HMX — гармоники.",
+   "sources": [
+    "Audiofanzine: Tony Maserati Collection",
+    "Mixonline: Tony Maserati review"
+   ],
+   "controls": [
+    {
+     "name": "Harmonic Drive",
+     "plain": "Драйв гармоник.",
+     "turn": "Ядро.",
+     "start": "Умеренный.",
+     "tooFar": "Искажения."
+    },
+    {
+     "name": "Air / Contour",
+     "plain": "Верх и форма.",
+     "turn": "Прицел.",
+     "start": "Верх.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Контроль.",
+     "start": "Параллель.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati VX1 Mono/Stereo": {
+   "what": "Переключаемая версия Maserati VX1 Vocal Enhancer: усилитель вокала — тон, компрессия и пространство вокала одним плагином.",
+   "why": "Вокал с лёгкостью: Sweetwater — «для хип-хопа/R&B или госпела VX1 (даёт великолепный вокал без усилий) один стоит цены»; Audiofanzine: VX1 — фаворит.",
+   "hear": "Вокал мгновенно звучит дорого: тон, посадка, пространство.",
+   "diff": "Против Maserati VX1 Stereo: Stereo — пара. Против GW VoiceCentric Mono/Stereo: VoiceCentric — одна кнопка. Против CLA Vocals: CLA — слайдеры, VX1 — энхансер.",
+   "sources": [
+    "Sweetwater: Tony Maserati отзывы",
+    "Audiofanzine: Tony Maserati Collection"
+   ],
+   "controls": [
+    {
+     "name": "Vocal Chain",
+     "plain": "Вокальная цепь.",
+     "turn": "Всё сразу.",
+     "start": "Дефолт + подстройка.",
+     "tooFar": "Выдавленный вокал."
+    },
+    {
+     "name": "Bass / Treble",
+     "plain": "Тон.",
+     "turn": "Форма.",
+     "start": "Центр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Compress / Air",
+     "plain": "Плотность и воздух.",
+     "turn": "Посадка.",
+     "start": "Умеренно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Maserati VX1 Stereo": {
+   "what": "Стерео-версия Maserati VX1: вокальный энхансер — полный тракт вокала (тон, комп, дилей, реверб) по Мазерати.",
+   "why": "Мгновенно приятно: Mixonline — «изменение звука мгновенно gratifying; ни один не выходит плоским — дилеи и ревербы выключены, но готовы».",
+   "hear": "Широкий вокал: сияющий, посаженный, дорогой.",
+   "diff": "Против Maserati VX1 Mono/Stereo: переключаемая. Против JJP-Vocals Stereo: JJP — Пьюиг. Против Silk Vocal Stereo: Silk — ИИ-чистка, VX1 — сигнатура.",
+   "sources": [
+    "Mixonline: Tony Maserati Collection review",
+    "Sweetwater: Tony Maserati отзывы"
+   ],
+   "controls": [
+    {
+     "name": "Enhancer Core",
+     "plain": "Ядро усиления.",
+     "turn": "Вокал вперёд.",
+     "start": "Умеренно.",
+     "tooFar": "Кричащий вокал."
+    },
+    {
+     "name": "Delay / Reverb",
+     "plain": "Готовое пространство.",
+     "turn": "Воздух.",
+     "start": "Деликатно.",
+     "tooFar": "Банно."
+    },
+    {
+     "name": "Tone Controls",
+     "plain": "Тон.",
+     "turn": "Форма.",
+     "start": "Малые ходы.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MaxxBass Mono": {
+   "what": "Моно-версия MaxxBass: психоакустический усилитель баса — генерирует верхние гармоники низа, чтобы маленькие колонки «слышали» бас.",
+   "why": "Наука о басе: Gearspace — «Ren Bass и MaxxBass создают верхние гармоники, чтобы улучшить восприятие баса» (в отличие от LoAir, который делает субгармоники).",
+   "hear": "Бас слышен на ноутбуке: психоакустика дорисовывает низ.",
+   "diff": "Против MaxxBass Stereo: Stereo — пара. Против LoAir Mono: LoAir — субгармоники (ниже), MaxxBass — гармоники (выше). Против RBass Mono: RBass — ренессанс-версия той же идеи.",
+   "sources": [
+    "Gearspace: LoAir thread (MaxxBass)",
+    "Waves: MaxxBass (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Frequency",
+     "plain": "Точка расщепления.",
+     "turn": "Где начинается магия.",
+     "start": "80–100 Гц.",
+     "tooFar": "Мутность."
+    },
+    {
+     "name": "Harmonics Amount",
+     "plain": "Количество гармоник.",
+     "turn": "Слышимость баса.",
+     "start": "Умеренное.",
+     "tooFar": "Синтетика."
+    },
+    {
+     "name": "Original / MaxxBass Mix",
+     "plain": "Баланс.",
+     "turn": "Доза.",
+     "start": "Смешанно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MaxxBass Stereo": {
+   "what": "Стерео-версия MaxxBass: психоакустический бас-энхансер — гармоники низа для трансляции на маленькие системы.",
+   "why": "Проверенная психоакустика: технология MaxxBass (Waves) — стандарт индустрии для телефонов, ноутбуков и ТВ.",
+   "hear": "Мастер переводится на телефон: бас остаётся ощутимым.",
+   "diff": "Против MaxxBass Mono: Mono — канал. Против LoAir Stereo: LoAir — саб-генерация. Против Vitamin Stereo: Vitamin — весь спектр, MaxxBass — низ.",
+   "sources": [
+    "Gearspace: LoAir/MaxxBass thread",
+    "Waves: MaxxBass"
+   ],
+   "controls": [
+    {
+     "name": "Cutoff",
+     "plain": "Частота расщепления.",
+     "turn": "Прицел.",
+     "start": "90 Гц.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Harmonics",
+     "plain": "Гармоники.",
+     "turn": "Слышимость.",
+     "start": "Умеренно.",
+     "tooFar": "Грязный низ."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс оригинала.",
+     "turn": "Вкус.",
+     "start": "50/50.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MaxxVolume Mono": {
+   "what": "Моно-версия MaxxVolume: четырёхстадийный контроль громкости — гейт, высокий и низкий уровни компрессии, лимитер в одном тракте.",
+   "why": "Полный контроль уровня: Waves 4.75/5 (168 отзывов) — громкость вещательного класса: тихое вверх, громкое вниз, шум за гейт, пики за лимитером.",
+   "hear": "Ровный уровень без артефактов: разговорный формат и подкасты.",
+   "diff": "Против MaxxVolume Stereo: Stereo — пара. Против MV2 Mono: MV2 — два уровня, MaxxVolume — четыре стадии. Против Vocal Rider Mono: Rider — автоматика уровня.",
+   "sources": [
+    "Waves: MaxxVolume (4.75/5)",
+    "Waves: Maxx-серия"
+   ],
+   "controls": [
+    {
+     "name": "Gate",
+     "plain": "Гейт шума.",
+     "turn": "Тишина между словами.",
+     "start": "Деликатный.",
+     "tooFar": "Обгрызание."
+    },
+    {
+     "name": "Low / High Level Comp",
+     "plain": "Двухуровневая компрессия.",
+     "turn": "Ровность.",
+     "start": "Малые.",
+     "tooFar": "Плоскость."
+    },
+    {
+     "name": "Limiter",
+     "plain": "Потолок.",
+     "turn": "Защита.",
+     "start": "−1 дБ.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MaxxVolume Stereo": {
+   "what": "Стерео-версия MaxxVolume: 4-стадийный громкостной процессор — гейт, два уровня компрессии, лимитер; радио- и подкаст-стандарт.",
+   "why": "Вещательная классика: Maxx-технология Waves (4.75/5) — эфирная ровность без ручной автоматики.",
+   "hear": "Эфирная шина: идеально ровно, живо, без шума.",
+   "diff": "Против MaxxVolume Mono: Mono — канал. Против MV2 Stereo: MV2 — проще. Против L2 Stereo: L2 — только лимитер.",
+   "sources": [
+    "Waves: MaxxVolume (4.75/5, 168 отзывов)",
+    "Waves: Maxx-серия"
+   ],
+   "controls": [
+    {
+     "name": "Gate / Comp Stages",
+     "plain": "Стадии тракта.",
+     "turn": "Ядро.",
+     "start": "Все деликатно.",
+     "tooFar": "Роботизация."
+    },
+    {
+     "name": "Low Level",
+     "plain": "Подъём тихого.",
+     "turn": "Слышимость.",
+     "start": "Небольшой.",
+     "tooFar": "Шум вверх."
+    },
+    {
+     "name": "High Level + Limiter",
+     "plain": "Прижим и потолок.",
+     "turn": "Контроль.",
+     "start": "Умеренно.",
+     "tooFar": "Сплющивание."
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MetaFilter Mono": {
+   "what": "Моно-версия MetaFilter: фильтр с тремя отдельными модуляторами (LFO, энвелоп-фолловер, MIDI) — винтажное тепло и жирность аналоговых фильтров.",
+   "why": "Больше чем фильтр: Waves — «три отдельных модулятора: эффекты с теплом, глубиной и жирностью классических аналоговых каналов; форма панча и тона миксов с абсолютной точностью».",
+   "hear": "Сигнал оживает: фильтр-свипы, wobble и ритмические завывания.",
+   "diff": "Против MetaFilter Mono/Stereo: переключаемая. Против MetaFilter Stereo: Stereo — пара. Против AutoFilter: AutoFilter — кубазовский, MetaFilter — волны-модуляция.",
+   "sources": [
+    "Waves: MetaFilter (описание)",
+    "Designing Sound: Waves Sound Design Suite (modulation)"
+   ],
+   "controls": [
+    {
+     "name": "Filter Type + Cutoff",
+     "plain": "Тип и частота среза.",
+     "turn": "Окно спектра.",
+     "start": "LP.",
+     "tooFar": "Само-срез."
+    },
+    {
+     "name": "Modulator 1–3",
+     "plain": "LFO / энвелоп / MIDI.",
+     "turn": "Движение фильтра.",
+     "start": "LFO медленный.",
+     "tooFar": "Хаос."
+    },
+    {
+     "name": "Resonance",
+     "plain": "Резонанс.",
+     "turn": "Жирность.",
+     "start": "Умеренный.",
+     "tooFar": "Самосвист."
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MetaFilter Mono/Stereo": {
+   "what": "Переключаемая версия MetaFilter: модуляционный фильтр с тремя источниками модуляции — формат моно/стерео.",
+   "why": "Точный панч: модуляторы и аналоговый характер (Waves) в гибком формате тракта.",
+   "hear": "От канального wobble до стерео-свипов: фильтр как инструмент.",
+   "diff": "Против MetaFilter Mono: Mono — канал. Против MetaFilter Stereo: Stereo — пара. Против Lofi Space Mono/Stereo: Lofi — эхо+реверб, MetaFilter — фильтр.",
+   "sources": [
+    "Waves: MetaFilter",
+    "Designing Sound: Sound Design Suite"
+   ],
+   "controls": [
+    {
+     "name": "Cutoff / Res",
+     "plain": "Срез и резонанс.",
+     "turn": "Ядро.",
+     "start": "Средние.",
+     "tooFar": "Свист."
+    },
+    {
+     "name": "3 Modulators",
+     "plain": "Три модулятора.",
+     "turn": "Движение.",
+     "start": "Один активный.",
+     "tooFar": "Кашистость."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MetaFilter Stereo": {
+   "what": "Стерео-версия MetaFilter: модуляционный фильтр на паре — три модулятора, аналоговая жирность, стерео-движение.",
+   "why": "Wobble на шинах: Reddit — «Waves быстры в workflow, легко диал-ин» — MetaFilter типичный пример.",
+   "hear": "Широкие фильтр-свипы на сендах и синт-шинах.",
+   "diff": "Против MetaFilter Mono: Mono — канал. Против MetaFilter Mono/Stereo: переключаемая. Против C6 Stereo: C6 — мультибенд-комп, MetaFilter — фильтр.",
+   "sources": [
+    "Waves: MetaFilter",
+    "Reddit r/edmproduction: favorite Waves plugin"
+   ],
+   "controls": [
+    {
+     "name": "Filter + Resonance",
+     "plain": "Фильтр.",
+     "turn": "Ядро.",
+     "start": "LP 40 %.",
+     "tooFar": "Резонанс-завод."
+    },
+    {
+     "name": "Modulators",
+     "plain": "Модуляция.",
+     "turn": "Движение.",
+     "start": "LFO синк.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Offset",
+     "plain": "Разнос каналов.",
+     "turn": "Ширина.",
+     "start": "Лёгкий.",
+     "tooFar": "Фазовые края."
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MetaFlanger Mono": {
+   "what": "Моно-версия MetaFlanger: фленжер/фэйзер/хорус из одного движка — tape-эмуляция задержки, depth, sync, rate.",
+   "why": "Звуковой дизайн-швейцар: Designing Sound — «фантастический плагин для классических фленжеров, фэйзеров и хорусов; плюс крутые фичи для дизайна: заклинания, транспорт, вжухи и подсластители — добавь щепотку к любому звуку».",
+   "hear": "Канал получает металлический гребень или мягкое движение.",
+   "diff": "Против MetaFlanger Mono/Stereo: переключаемая. Против MetaFlanger Stereo: Stereo — пара. Против Chorus: Chorus — кубазовский, MetaFlanger — три эффекта.",
+   "sources": [
+    "Designing Sound: Waves Sound Design Suite Pt 3",
+    "Reddit r/edmproduction: Waves thread"
+   ],
+   "controls": [
+    {
+     "name": "Delay + Tape Emulation",
+     "plain": "Задержка с лентой.",
+     "turn": "Характер гребня.",
+     "start": "Короткая.",
+     "tooFar": "Эхо-разрыв."
+    },
+    {
+     "name": "Depth + Rate",
+     "plain": "Глубина и скорость.",
+     "turn": "Интенсивность.",
+     "start": "Малые.",
+     "tooFar": "Морская качка."
+    },
+    {
+     "name": "Feedback",
+     "plain": "Самовозбуждение.",
+     "turn": "Металл.",
+     "start": "Низкий.",
+     "tooFar": "Завывание."
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "50 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MetaFlanger Mono/Stereo": {
+   "what": "Переключаемая версия MetaFlanger: фленжер/фэйзер/хорус — tape-delay движок с sync, формат моно/стерео.",
+   "why": "Легко диал-ин: Reddit — «очень нравится Metaflanger: легко настроить; если синт не пробивается, очень низкий mix на Metaflanger даёт ему пространство».",
+   "hear": "Синтам и гитарам — пространство и движение малой дозой.",
+   "diff": "Против MetaFlanger Mono: Mono — канал. Против MetaFlanger Stereo: Stereo — пара. Против Kaleidoscopes Mono/Stereo: Kaleidoscopes — комбинированный, MetaFlanger — классика.",
+   "sources": [
+    "Reddit r/edmproduction: favorite Waves plugin",
+    "Designing Sound: Modulation Effects"
+   ],
+   "controls": [
+    {
+     "name": "Mode (flange/phase/chorus)",
+     "plain": "Тип эффекта.",
+     "turn": "Краска.",
+     "start": "Chorus лёгкий.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Rate + Depth + Sync",
+     "plain": "Движение.",
+     "turn": "Характер.",
+     "start": "Медленно/мало.",
+     "tooFar": "Качка."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза (низкий — пространство).",
+     "turn": "Вкус.",
+     "start": "10–30 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MetaFlanger Stereo": {
+   "what": "Стерео-версия MetaFlanger: фленжер/фэйзер/хорус на паре — tape-эмуляция, feedback, стерео-ширина.",
+   "why": "Пространство для синтов: Reddit — «низкий mix ratio на MetaFlanger даёт синту пространство» — классический приём с S1 на FX-шине.",
+   "hear": "Стерео-синтам достаётся дыхание без потери читаемости.",
+   "diff": "Против MetaFlanger Mono: Mono — канал. Против MetaFlanger Mono/Stereo: переключаемая. Против MondoMod Stereo: MondoMod — AM/FM/пан, MetaFlanger — гребень.",
+   "sources": [
+    "Reddit r/edmproduction: Waves",
+    "Designing Sound: Sound Design Suite"
+   ],
+   "controls": [
+    {
+     "name": "Effect + Delay",
+     "plain": "Тип и задержка.",
+     "turn": "Ядро.",
+     "start": "Лёгкий фленж.",
+     "tooFar": "Металл-перебор."
+    },
+    {
+     "name": "Rate/Depth",
+     "plain": "Движение.",
+     "turn": "Характер.",
+     "start": "Умеренные.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Width",
+     "plain": "Ширина.",
+     "turn": "Развал.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "Низкий.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MondoMod Mono": {
+   "what": "Моно-версия MondoMod: три модуляции — амплитуда (тремоло), частота (вибрато) и панорамирование (ротация) с полным LFO.",
+   "why": "Маленькая, но невероятно весёлая: Designing Sound (Charles Deenen) — «отличный плаг для быстрого создания звука с модуляцией громкости, который прорезает микс».",
+   "hear": "Ритм и движение: тремоло, вибрато, авто-пан в любых пропорциях.",
+   "diff": "Против MondoMod Mono/Stereo: переключаемая. Против MondoMod Stereo: Stereo — пара. Против AutoPan: AutoPan — кубазовский, MondoMod — тройной.",
+   "sources": [
+    "Designing Sound: Waves Sound Design Suite Pt 3 (MondoMod)",
+    "Waves: MondoMod (4.8/5)"
+   ],
+   "controls": [
+    {
+     "name": "AM (тремоло)",
+     "plain": "Громкостная модуляция.",
+     "turn": "Ритм.",
+     "start": "Лёгкая.",
+     "tooFar": "Прерывистость."
+    },
+    {
+     "name": "FM (вибрато)",
+     "plain": "Частотная модуляция.",
+     "turn": "Дрожание.",
+     "start": "Лёгкое.",
+     "tooFar": "Пьяный питч."
+    },
+    {
+     "name": "Rotation (пан)",
+     "plain": "Панорамная модуляция.",
+     "turn": "Движение.",
+     "start": "Умеренная.",
+     "tooFar": "Головокружение."
+    },
+    {
+     "name": "LFO Rate + Mix",
+     "plain": "Скорость и доза.",
+     "turn": "Контроль.",
+     "start": "Медленно.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MondoMod Mono/Stereo": {
+   "what": "Переключаемая версия MondoMod: AM/FM/ротация с полным LFO и мастером — формат моно/стерео.",
+   "why": "Тотальный контроль: Designing Sound — «индивидуальные глубины AM и FM + общий mix: можно добавить щепотку или радикально изменить звук».",
+   "hear": "От лёгкой жизни до полной трансформации — доза решает.",
+   "diff": "Против MondoMod Mono: Mono — канал. Против MondoMod Stereo: Stereo — пара. Против MetaFilter Mono/Stereo: MetaFilter — фильтр, MondoMod — громкость/питч/пан.",
+   "sources": [
+    "Designing Sound: Modulation Effects (MondoMod)",
+    "Waves: MondoMod"
+   ],
+   "controls": [
+    {
+     "name": "AM / FM / Rotation",
+     "plain": "Три модуляции.",
+     "turn": "Ядро.",
+     "start": "Одна активна.",
+     "tooFar": "Суп."
+    },
+    {
+     "name": "LFO (форма + rate)",
+     "plain": "Движок.",
+     "turn": "Характер движения.",
+     "start": "Синус медленный.",
+     "tooFar": "Нервозность."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Master Mix + Gain",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MondoMod Stereo": {
+   "what": "Стерео-версия MondoMod: тремоло/вибрато/авто-пан на паре — оживление скучных моно-треков и высоких частот.",
+   "why": "Расширитель стерео: Waves-артисты — «всегда использую MondoMod, чтобы расширить стереополе скучного моно-трека; отличное чувство движения»; Reddit: «бросает высокие звуки вокруг — с арпеджио работает отменно; полусвип-трюк меняет направление неожиданно».",
+   "hear": "Верха летают по панораме: жизнь и ширина.",
+   "diff": "Против MondoMod Mono: Mono — канал. Против MondoMod Mono/Stereo: переключаемая. Против S1 Imager Stereo: S1 — ширина без движения, MondoMod — движение.",
+   "sources": [
+    "Waves: MondoMod (4.8/5, цитаты артистов)",
+    "Reddit r/edmproduction: Waves favorites"
+   ],
+   "controls": [
+    {
+     "name": "Rotation (авто-пан)",
+     "plain": "Панорамное движение.",
+     "turn": "Полёт.",
+     "start": "Умеренное.",
+     "tooFar": "Укачивание."
+    },
+    {
+     "name": "AM / FM Depth",
+     "plain": "Тремоло и вибрато.",
+     "turn": "Характер.",
+     "start": "Малые.",
+     "tooFar": "Дрожь."
+    },
+    {
+     "name": "LFO Rate",
+     "plain": "Скорость.",
+     "turn": "Ритм.",
+     "start": "0.5–2 Гц.",
+     "tooFar": "Моторность."
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "50 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Morphoder Mono": {
+   "what": "Моно-версия Morphoder: вокодер Waves — формантный сдвиг, питч-контроль, встроенный синт-несущая и 8-голосный хор.",
+   "why": "Классика робо-вокала: вокодер Waves с формант-морфингом — голос становится инструментом.",
+   "hear": "Робот-хор из одного голоса: классический вокодер-звук.",
+   "diff": "Против Morphoder Mono/Stereo: переключаемая. Против Morphoder Stereo: Stereo — пара. Против OVox Mono/Stereo: OVox — ресинтез, Morphoder — вокодер.",
+   "sources": [
+    "Waves: Morphoder (описание)",
+    "Designing Sound: Sound Design Suite"
+   ],
+   "controls": [
+    {
+     "name": "Formant Shift",
+     "plain": "Сдвиг формант.",
+     "turn": "Характер голоса.",
+     "start": "Центр.",
+     "tooFar": "Нечленораздельность."
+    },
+    {
+     "name": "Carrier (синт)",
+     "plain": "Несущая.",
+     "turn": "Материал голоса.",
+     "start": "Встроенный.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Pitch",
+     "plain": "Питч-контроль.",
+     "turn": "Тон.",
+     "start": "По треку.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Morphoder Mono/Stereo": {
+   "what": "Переключаемая версия Morphoder: вокодер с формантами и питч-контролем — формат моно/стерео.",
+   "why": "Гибкий робот: классический вокодер-звук (Waves) в удобном формате.",
+   "hear": "Робо-партии в любом тракте: от тонкой подкладки до лид-вокала.",
+   "diff": "Против Morphoder Mono: Mono — канал. Против Morphoder Stereo: Stereo — пара. Против Vocal Bender Mono: Bender — питч/формант-эффекты, Morphoder — вокодер.",
+   "sources": [
+    "Waves: Morphoder",
+    "Designing Sound: Sound Design"
+   ],
+   "controls": [
+    {
+     "name": "Vocoder Bands",
+     "plain": "Полосы вокодера.",
+     "turn": "Разборчивость.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Formant + Pitch",
+     "plain": "Форма голоса.",
+     "turn": "Характер.",
+     "start": "Центр.",
+     "tooFar": "Инопланетность."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Morphoder Stereo": {
+   "what": "Стерео-версия Morphoder: вокодер с шириной — робо-хоры, формантный морфинг, питч-сдвиг.",
+   "why": "Широкий робот: стерео-вокодерные партии — бэк-роботы, трансформации, подкладки.",
+   "hear": "Робо-хор во всю ширину: эффектные моменты микса.",
+   "diff": "Против Morphoder Mono: Mono — канал. Против Morphoder Mono/Stereo: переключаемая. Против OVox Stereo: OVox — вокал-ресинтез с арпеджиатором.",
+   "sources": [
+    "Waves: Morphoder",
+    "Designing Sound: Waves Suite"
+   ],
+   "controls": [
+    {
+     "name": "Formant / Pitch",
+     "plain": "Формы голоса.",
+     "turn": "Ядро.",
+     "start": "Умеренные.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Chorus (8 голосов)",
+     "plain": "Хор вокодера.",
+     "turn": "Богатство.",
+     "start": "Умеренный.",
+     "tooFar": "Размытие."
+    },
+    {
+     "name": "Stereo Width",
+     "plain": "Ширина.",
+     "turn": "Развал.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix",
+     "plain": "Доза.",
+     "turn": "Вкус.",
+     "start": "100 %.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MultiMod Rack Mono": {
+   "what": "Моно-версия MultiMod Rack: стойка модуляционных эффектов — хорус/фленжер/фэйзер/тремоло и др. в одном корпусе с маршрутизацией.",
+   "why": "Модуляционная витрина: несколько модуляций подряд без зоопарка плагинов.",
+   "hear": "Канал проходит цепь модуляций: сложное движение одним плагином.",
+   "diff": "Против MultiMod Rack Mono/Stereo: переключаемая. Против MultiMod Rack Stereo: Stereo — пара. Против Kaleidoscopes Mono: Kaleidoscopes — один эффект, MultiMod — стойка.",
+   "sources": [
+    "Waves: MultiMod Rack (описание)",
+    "Waves: модуляционная линейка"
+   ],
+   "controls": [
+    {
+     "name": "Effect Slots",
+     "plain": "Слоты эффектов.",
+     "turn": "Рецепт.",
+     "start": "1–2 слота.",
+     "tooFar": "Каша."
+    },
+    {
+     "name": "Routing",
+     "plain": "Маршрутизация.",
+     "turn": "Порядок.",
+     "start": "Последовательно.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sync / Rate",
+     "plain": "Скорости.",
+     "turn": "Ритм.",
+     "start": "Синк к темпу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MultiMod Rack Mono/Stereo": {
+   "what": "Переключаемая версия MultiMod Rack: стойка модуляций — формат моно/стерео, несколько эффектов с маршрутизацией.",
+   "why": "Комбайн модуляции: собери свою цепь хорусов-фленжеров-тремоло в одном корпусе.",
+   "hear": "Сложные модуляционные текстуры одним движением.",
+   "diff": "Против MultiMod Rack Mono: Mono — канал. Против MultiMod Rack Stereo: Stereo — пара. Против MetaFlanger Mono/Stereo: MetaFlanger — один эффект.",
+   "sources": [
+    "Waves: MultiMod Rack",
+    "Waves: линейка модуляции"
+   ],
+   "controls": [
+    {
+     "name": "Slots + Order",
+     "plain": "Слоты и порядок.",
+     "turn": "Рецепт.",
+     "start": "Хорус → тремоло.",
+     "tooFar": "Зоопарк."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Rate / Sync",
+     "plain": "Движение.",
+     "turn": "Ритм.",
+     "start": "Синк.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "MultiMod Rack Stereo": {
+   "what": "Стерео-версия MultiMod Rack: стойка модуляций на паре — многослойное движение в стерео.",
+   "why": "Слои движения: несколько модуляций с шириной — текстурные сенды и шины.",
+   "hear": "Пэды и гитары получают многомерное движение.",
+   "diff": "Против MultiMod Rack Mono: Mono — канал. Против MultiMod Rack Mono/Stereo: переключаемая. Против MondoMod Stereo: MondoMod — AM/FM/пан, MultiMod — стойка.",
+   "sources": [
+    "Waves: MultiMod Rack",
+    "Waves: модуляции"
+   ],
+   "controls": [
+    {
+     "name": "Effects Chain",
+     "plain": "Цепь эффектов.",
+     "turn": "Ядро.",
+     "start": "2 звена.",
+     "tooFar": "Неразборчивость."
+    },
+    {
+     "name": "Stereo Options",
+     "plain": "Стерео-настройки.",
+     "turn": "Ширина.",
+     "start": "Средние.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sync",
+     "plain": "Синхронизация.",
+     "turn": "Ритм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NLS Buss Mono": {
+   "what": "Моно-версия NLS Buss: шинный модуль Non-Linear Summer — аналоговое суммирование трёх легендарных консолей (Spike/Heart/Magic) с шумом и драйвом.",
+   "why": "Шокирующе хорошо: KVR 5/5 — «шок для моих ушей в хорошем смысле; лучший sum-плагин, который я слышал; DSP-прожорлив, но того стоит — бьёт внешний sum-бокс и полностью выдаёт классический консольный звук».",
+   "hear": "Сумма каналов наливается консольным клеем: глубина и связность.",
+   "diff": "Против NLS Buss Stereo: Stereo — пара. Против NLS Channel Mono: Channel — на каналы. Против Magma BB Tubes Mono: BB — лампы, NLS — консоли.",
+   "sources": [
+    "KVR: NLS Non-Linear Summer review (5/5)",
+    "Gearspace: Waves NLS review (4.75/5)"
+   ],
+   "controls": [
+    {
+     "name": "Console Choice (3)",
+     "plain": "Три консоли.",
+     "turn": "Характер суммы.",
+     "start": "По вкусу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Drive",
+     "plain": "Драйв консоли.",
+     "turn": "Насыщение.",
+     "start": "Умеренный.",
+     "tooFar": "Грязь."
+    },
+    {
+     "name": "Noise (on/off)",
+     "plain": "Шум консоли.",
+     "turn": "Винтаж-шарм.",
+     "start": "Выкл при плотном миксе.",
+     "tooFar": "Шипение."
+    },
+    {
+     "name": "Output / Meter",
+     "plain": "Уровень и индикация.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NLS Buss Stereo": {
+   "what": "Стерео-версия NLS Buss: аналоговое суммирование мастер-шины — три консоли (от Spike Stent, Chris Lord-Alge, George Martin), drive, шум, метры.",
+   "why": "Приправа для мяса: Gearspace 4.75/5 — «самый весёлый и юзабельный плагин за годы: как приправа для копчения — эффект тонкий, но решающий; метринг не даст обосраться на шине».",
+   "hear": "Мастер получает консольный клей: дорого, плотно, аналогово.",
+   "diff": "Против NLS Buss Mono: Mono — канал. Против NLS Channel Stereo: Channel — канальный. Против Magma BB Tubes Stereo: BB — лампово, NLS — консольно.",
+   "sources": [
+    "Gearspace: Waves NLS review (4.75)",
+    "KVR: NLS review"
+   ],
+   "controls": [
+    {
+     "name": "Console Select",
+     "plain": "Выбор консоли.",
+     "turn": "Характер мастера.",
+     "start": "Spike/Cla/Magic — по жанру.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Drive / Trim",
+     "plain": "Драйв и подгонка.",
+     "turn": "Доза аналога.",
+     "start": "Умеренная.",
+     "tooFar": "Перегрев шины."
+    },
+    {
+     "name": "Noise Switch",
+     "plain": "Шум.",
+     "turn": "Винтаж.",
+     "start": "Выкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering",
+     "plain": "Метры.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NLS Channel Mono": {
+   "what": "Моно-версия NLS Channel: канальный модуль Non-Linear Summer — 32 разных «канала» каждой консоли, назначение на трек, уникальная вариативность.",
+   "why": "Огромное разнообразие: Gearspace — «каждый канал консоли имеет способность назначения, и каждый звучит чуть иначе — ОГРОМНЫЙ выбор слегка разных каналов, как на настоящей консоли».",
+   "hear": "Каждый трек получает свой канал консоли: тонкая вариативность аналога.",
+   "diff": "Против NLS Channel Stereo: Stereo — пара. Против NLS Buss Mono: Buss — шина. Против SSLChannel Mono: SSL — одна консоль, NLS — три.",
+   "sources": [
+    "Gearspace: Waves NLS review",
+    "KVR: NLS review (5/5)"
+   ],
+   "controls": [
+    {
+     "name": "Channel Assign",
+     "plain": "Номер канала консоли.",
+     "turn": "Индивидуальность.",
+     "start": "Разные на треки.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Console Choice",
+     "plain": "Три консоли.",
+     "turn": "Характер.",
+     "start": "По материалу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Drive",
+     "plain": "Драйв канала.",
+     "turn": "Насыщение.",
+     "start": "Лёгкий.",
+     "tooFar": "Грязь."
+    },
+    {
+     "name": "Noise / Output",
+     "plain": "Шум и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NLS Channel Stereo": {
+   "what": "Стерео-версия NLS Channel: канальный модуль суммирования на паре — консольный характер с назначением каналов.",
+   "why": "Консоль на шинах: стерео-треки получают тот же аналоговый клей NLS (Gearspace 4.75/5).",
+   "hear": "Стерео-треки греются консольно: связность и глубина.",
+   "diff": "Против NLS Channel Mono: Mono — канал. Против NLS Buss Stereo: Buss — мастер. Против Scheps Omni Channel 2 Stereo: Scheps — конструктор, NLS — сумматор.",
+   "sources": [
+    "Gearspace: Waves NLS",
+    "KVR: NLS"
+   ],
+   "controls": [
+    {
+     "name": "Channel / Console",
+     "plain": "Канал и консоль.",
+     "turn": "Характер.",
+     "start": "По вкусу.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Drive",
+     "plain": "Драйв.",
+     "turn": "Аналог.",
+     "start": "Умеренный.",
+     "tooFar": "Перегрев."
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение пары.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Noise / Output",
+     "plain": "Шум и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NS1 Mono": {
+   "what": "Моно-версия NS1 Noise Suppressor: шумоподавитель одним фейдером — алгоритм мгновенно убирает шипение и фоновый гул.",
+   "why": "Просто уничтожает шум: Sweetwater — «уничтожает шумовой пол, не влияя на тон; иногда даже не поднимаю фейдер — одного прохождения через алгоритм достаточно, чтобы убрать шипение лампового гира».",
+   "hear": "Шипение исчезает, голос остаётся живым.",
+   "diff": "Против NS1 Stereo: Stereo — пара. Против WNS Mono: WNS — широкополосный с контролем. Против X-Noise Mono: X-Noise — классический спектральный.",
+   "sources": [
+    "Sweetwater: NS1 Noise Suppressor отзывы",
+    "Waves: NS1 (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Noise Suppression Fader",
+     "plain": "Единственный фейдер.",
+     "turn": "Сколько тишины.",
+     "start": "Минимальный.",
+     "tooFar": "Артефакты/«подводный» звук."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B часто.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Latency Mode",
+     "plain": "Задержка/качество.",
+     "turn": "Компромисс.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NS1 Stereo": {
+   "what": "Стерео-версия NS1: шумоподавитель одной ручкой — мгновенная чистка стерео-трактов от шипения и гула.",
+   "why": "Безголовная боль: Sweetwater — «самое простое и эффективное решение проблемы шумового пола: портативная вокальная будка, поездки — фейдер по ситуации; даже второй проход понижает пол ещё дальше».",
+   "hear": "Живые записи и ламповое гиро: чисто без «цифровой» мертвечины.",
+   "diff": "Против NS1 Mono: Mono — канал. Против Z-Noise Stereo: Z-Noise — с профилем. Против WNS Stereo: WNS — параметрический.",
+   "sources": [
+    "Sweetwater: NS1 отзывы",
+    "Waves: NS1"
+   ],
+   "controls": [
+    {
+     "name": "Suppression",
+     "plain": "Фейдер подавления.",
+     "turn": "Ядро.",
+     "start": "Лёгкий.",
+     "tooFar": "Хлопки артефактов."
+    },
+    {
+     "name": "Bypass A/B",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "Частый.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX 5.0": {
+   "what": "NX в формате 5.0: виртуальная комната сведения для наушников — психоакустическая модель идеального контрольрума для 5.0-миксов, с трекингом головы.",
+   "why": "Комната в наушниках: MacProVideo — «очень впечатляет: технология NX воспроизводит звучание реальной комнаты в наушниках»; RA: «моделирует одно оптимальное пространство сведения — после пятиминутного ролика вы уже работаете».",
+   "hear": "5.0-микс в наушниках ощущается комнатей: глубина вместо «в голове».",
+   "diff": "Против NX 5.1: 5.1 — с LFE. Против NX Stereo: Stereo — стерео. Против CLA Nx Stereo: CLA Nx — конкретная комната Криса.",
+   "sources": [
+    "MacProVideo: Waves NX review",
+    "RA: Waves NX Virtual Mix Room (Tech Review)"
+   ],
+   "controls": [
+    {
+     "name": "Room Model",
+     "plain": "Модель комнаты.",
+     "turn": "Пространство.",
+     "start": "Стандартная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Отслеживание головы.",
+     "turn": "Реализм.",
+     "start": "Вкл (при свете).",
+     "tooFar": "Фазовые странности."
+    },
+    {
+     "name": "Surround Format",
+     "plain": "Формат 5.0.",
+     "turn": "Под проект.",
+     "start": "5.0.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX 5.0/Stereo": {
+   "what": "NX в комбинированном формате 5.0/стерео: виртуальный миксрум наушников с трекингом головы — стерео и 5.0 одним компонентом.",
+   "why": "Гибкий комнатный мост: RA — «психоакустически имитирует трёхмерное физическое пространство в наушниках; каждый канал получает информацию обоих и их взаимодействие с комнатой».",
+   "hear": "Переключение стерео ↔ 5.0 без смены плагина.",
+   "diff": "Против NX 5.0: только surround. Против NX Stereo: только стерео. Против Nx Germano Studios 5.1/Stereo: Germano — конкретная студия.",
+   "sources": [
+    "RA: Waves NX Tech Review",
+    "MacProVideo: NX review"
+   ],
+   "controls": [
+    {
+     "name": "Format Switch",
+     "plain": "Стерео или 5.0.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "Срывы при слабом свете."
+    },
+    {
+     "name": "Room / Ambience",
+     "plain": "Комната.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX 5.1": {
+   "what": "NX в формате 5.1: виртуальная комната наушников для 5.1-миксов — с LFE, психоакустика RA-модели.",
+   "why": "Кино в наушниках: RA — «NX предлагает 5.0 и 5.1 surround-опции для тех, кто сводит в многоканал».",
+   "hear": "5.1-сцена в наушниках: каналы раскладываются по виртуальной комнате.",
+   "diff": "Против NX 5.0: 5.0 — без LFE. Против NX 7.1: 7.1 — шире. Против Nx Germano Studios 5.1/Stereo: Germano — студийная модель.",
+   "sources": [
+    "RA: NX Tech Review",
+    "MacProVideo: NX"
+   ],
+   "controls": [
+    {
+     "name": "5.1 Room",
+     "plain": "Комната 5.1.",
+     "turn": "Кино-пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг головы.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Channel Layout",
+     "plain": "Раскладка каналов.",
+     "turn": "Совместимость.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX 5.1/Stereo": {
+   "what": "NX в комбинированном формате 5.1/стерео: виртуальный миксрум — стерео и 5.1 (с LFE) одним плагином.",
+   "why": "Два мира в одном: психоакустическая комната (MacProVideo: «очень впечатляет») для обоих форматов.",
+   "hear": "Стерео-работа днём, 5.1-проверка вечером — без пересборки.",
+   "diff": "Против NX 5.1: только surround. Против NX Mono/Stereo: без surround. Против Nx Ocean Way Nashville Stereo: Ocean Way — другая комната.",
+   "sources": [
+    "MacProVideo: Waves NX review",
+    "RA: NX Tech Review"
+   ],
+   "controls": [
+    {
+     "name": "Format (Stereo/5.1)",
+     "plain": "Формат.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room Character",
+     "plain": "Характер комнаты.",
+     "turn": "Вкус.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX 7.1": {
+   "what": "NX в формате 7.1: виртуальная комната наушников для широких surround-миксов — семь каналов + LFE.",
+   "why": "Широкая сцена в банках: та же NX-технология (RA) для 7.1-проектов.",
+   "hear": "7.1-микс проверяется в наушниках: боксы и тылы на местах.",
+   "diff": "Против NX 5.1: 5.1 — уже. Против NX 7.1/Stereo: комбинированный. Против NX Ambisonics Quad: Ambisonics — другая математика.",
+   "sources": [
+    "RA: NX Virtual Mix Room",
+    "MacProVideo: NX"
+   ],
+   "controls": [
+    {
+     "name": "7.1 Layout",
+     "plain": "Раскладка семи.",
+     "turn": "Сцена.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room Model",
+     "plain": "Комната.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX 7.1/Stereo": {
+   "what": "NX в комбинированном формате 7.1/стерео: виртуальный миксрум — стерео и 7.1 одним компонентом.",
+   "why": "Универсальная комната: гибкий формат (стерео ↔ 7.1) для любых проектов.",
+   "hear": "Проверка и стерео, и широкого surround без смены плагина.",
+   "diff": "Против NX 7.1: только surround. Против NX 5.1/Stereo: 5.1 — уже. Против Nx Germano Studios Stereo: Germano — стерео-студия.",
+   "sources": [
+    "RA: NX Tech Review",
+    "MacProVideo: NX review"
+   ],
+   "controls": [
+    {
+     "name": "Format Switch",
+     "plain": "Стерео или 7.1.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room",
+     "plain": "Комната.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX Ambisonics Quad": {
+   "what": "NX в формате Ambisonics Quad: виртуальная комната наушников для амбисоник-работы — 360-пространство в банках.",
+   "why": "360 в наушниках: NX-модель (RA: «психоакустическая имитация трёхмерного пространства») для амбисоник-миксов.",
+   "hear": "Амбисоник-сфера проверяется в наушниках без VR-шлема.",
+   "diff": "Против Nx Ambisonics Quad/Stereo: комбинированный. Против NX 5.0: 5.0 — канальный. Против B360 Stereo/Quad: B360 — конвертер.",
+   "sources": [
+    "RA: NX Tech Review",
+    "Waves: Nx Ambisonics (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Ambisonics Order",
+     "plain": "Порядок амбисоник.",
+     "turn": "Разрешение сферы.",
+     "start": "1-й.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room Model",
+     "plain": "Комната.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX Mono/Stereo": {
+   "what": "NX в формате моно/стерео: виртуальная комната наушников для обычных миксов — психоакустика + трекинг головы.",
+   "why": "Базовая комната: MacProVideo — «даёт ту комнатную среду, которой не хватает при сведении в наушники; можно делать surround-подобные миксы для наушников».",
+   "hear": "Миксы в наушниках перестают быть «в лоб»: появляется перспектива комнаты.",
+   "diff": "Против NX Stereo: Stereo — только пара. Против NX 5.0/Stereo: 5.0 — surround. Против Nx Ocean Way Nashville Stereo: Ocean Way — модель студии.",
+   "sources": [
+    "MacProVideo: Waves NX review",
+    "RA: NX Tech Review"
+   ],
+   "controls": [
+    {
+     "name": "Room On/Off",
+     "plain": "Комната.",
+     "turn": "Сравнение.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг головы.",
+     "turn": "Реализм.",
+     "start": "Попробовать.",
+     "tooFar": "Фазовые фокусы."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "NX Stereo": {
+   "what": "Стерео-версия NX: виртуальная комната сведения наушников — модель идеального контрольрума, head tracking через камеру.",
+   "why": "Приятно естественно: RA — «head-tracking даёт гораздо более естественное ощущение; спустя время без него становится непривычно»; MacProVideo: «впечатляет: поворачиваешь голову — слышишь смещение».",
+   "hear": "Стерео-микс в наушниках звучит как на мониторах комнаты.",
+   "diff": "Против NX Mono/Stereo: переключаемая. Против Nx Germano Studios Stereo: Germano — конкретная комната. Против CLA Nx Stereo: CLA Nx — комната Лорд-Алджа, NX — универсальная.",
+   "sources": [
+    "RA: NX Virtual Mix Room Tech Review",
+    "MacProVideo: NX review"
+   ],
+   "controls": [
+    {
+     "name": "Room Model + Ambience",
+     "plain": "Комната.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "Гул-перебор."
+    },
+    {
+     "name": "Head Tracking (camera)",
+     "plain": "Трекинг через камеру.",
+     "turn": "Реализм.",
+     "start": "Вкл при свете.",
+     "tooFar": "Срывы в темноте."
+    },
+    {
+     "name": "Sweet Spot Reset",
+     "plain": "Сброс точки.",
+     "turn": "Точность.",
+     "start": "По необходимости.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Nx Ambisonics Quad/Stereo": {
+   "what": "Nx в комбинированном формате Ambisonics Quad/стерео: виртуальная комната — амбисоник-сфера и стерео одним компонентом.",
+   "why": "Из 360 в стерео: проверка амбисоник-микса и его стерео-версии в одной комнате (RA: «моделирует оптимальное пространство сведения»).",
+   "hear": "Сфера и её стерео-даунмик слышны в одном виртуальном пространстве.",
+   "diff": "Против NX Ambisonics Quad: чистый амбисоник. Против NX Stereo: стерео. Против B360 Stereo/Quad: B360 — кодирование.",
+   "sources": [
+    "RA: NX Tech Review",
+    "Waves: Nx Ambisonics"
+   ],
+   "controls": [
+    {
+     "name": "Format Switch",
+     "plain": "Ambisonics или стерео.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Room",
+     "plain": "Комната.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Nx Germano Studios 5.1/Stereo": {
+   "what": "Nx Germano Studios в формате 5.1/стерео: виртуальная модель нью-йоркской Germano Studios (Тройально-контрольная комната) для наушников.",
+   "why": "Знаменитая комната: Nx-модели реальных студий — Germano (One East Broadway) с её характером, в 5.1 и стерео.",
+   "hear": "Ваши миксы слышны сквозь атмосферу легендарной нью-йоркской комнаты.",
+   "diff": "Против Nx Germano Studios Stereo: стерео-версия. Против NX 5.1/Stereo: NX —универсальная комната, Germano — конкретная. Против Nx Ocean Way Nashville Stereo: Ocean Way — Нэшвилл.",
+   "sources": [
+    "Waves: Nx Germano Studios (описание)",
+    "RA: NX Tech Review (модели комнат)"
+   ],
+   "controls": [
+    {
+     "name": "Germano Room Model",
+     "plain": "Модель студии.",
+     "turn": "Характер комнаты.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Format (5.1/Stereo)",
+     "plain": "Формат.",
+     "turn": "Под проект.",
+     "start": "По тракту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Nx Germano Studios Stereo": {
+   "what": "Nx Germano Studios в стерео: наушниковая модель Germano Studios — контрольная комрана нью-йоркской легенды.",
+   "why": "Комната со славой: Nx-технология (RA: «после пятиминутного ролика вы уже работаете») + конкретный характер Germano.",
+   "hear": "Стерео-сведение в наушниках обретает перспективу реальной студии.",
+   "diff": "Против Nx Germano Studios 5.1/Stereo: комбинированная. Против NX Stereo:универсальная. Против Nx Ocean Way Nashville Stereo: Ocean Way — другая.",
+   "sources": [
+    "Waves: Nx Germano Studios",
+    "RA: NX Review"
+   ],
+   "controls": [
+    {
+     "name": "Room Character",
+     "plain": "Характер Germano.",
+     "turn": "Пространство.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Sweet Spot",
+     "plain": "Точка прослушивания.",
+     "turn": "Точность.",
+     "start": "Центр.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "Nx Ocean Way Nashville Stereo": {
+   "what": "Nx Ocean Way Nashville в стерео: виртуальная модель комнаты Ocean Way Nashville (легендарная студия) для наушников.",
+   "why": "Нэшвиллская классика: Nx-модели реальных комнат — Ocean Way Nashville с её знаменитой акустикой.",
+   "hear": "Микс в наушниках звучит так, будто вы в контрольной Ocean Way.",
+   "diff": "Против Nx Germano Studios Stereo: Germano — Нью-Йорк. Против NX Stereo:универсальная комната. Против CLA Nx Stereo: CLA Nx — комната Криса Лорд-Алджа.",
+   "sources": [
+    "Waves: Nx Ocean Way Nashville (описание)",
+    "RA: NX Tech Review"
+   ],
+   "controls": [
+    {
+     "name": "Ocean Way Model",
+     "plain": "Модель комнаты.",
+     "turn": "Характер.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Head Tracking",
+     "plain": "Трекинг.",
+     "turn": "Реализм.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Perspective",
+     "plain": "Позиция в комнате.",
+     "turn": "Ракурс.",
+     "start": "Sweet spot.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OVox Mono/Stereo": {
+   "what": "Переключаемая версия OVox: вокальный ресинтез — питч-трекинг, 8-голосный встроенный синт, арпеджиатор, note mapper, drag-n-drop модуляция.",
+   "why": "Больше вокодера: SOS — «синт, вокодер, спецэффект или процессор голоса — со встроенным питч-трекающим 8-голосным синтом OVox претендует на всё сразу; некоторые результаты на удивление органичны».",
+   "hear": "Голос превращается в инструмент: от классики до органических гибридов.",
+   "diff": "Против OVox Stereo: Stereo — пара. Против Morphoder Mono/Stereo: Morphoder — классический вокодер. Против Vocal Bender Mono: Bender — простые эффекты.",
+   "sources": [
+    "Sound On Sound: Waves OVox review",
+    "Reasontalk: Waves Ovox thread"
+   ],
+   "controls": [
+    {
+     "name": "Internal Synth (8 голосов)",
+     "plain": "Встроенный синт.",
+     "turn": "Несущая.",
+     "start": "Богатые волны.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Arpeggiator + Note Mapper",
+     "plain": "Арпеджио и ноты.",
+     "turn": "Ритм и гармония.",
+     "start": "Выкл для классики.",
+     "tooFar": "Хаос."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Modulation Routing",
+     "plain": "Drag-n-drop модуляция.",
+     "turn": "Глубина.",
+     "start": "Простые связи.",
+     "tooFar": "Лабиринт."
+    }
+   ]
+  },
+  "OVox Stereo": {
+   "what": "Стерео-версия OVox: вокальный ресинтезатор — форманты как модулятор, хордовые пресеты, питч-эффекты; ширина и богатство.",
+   "why": "Феноменально при правильном использовании: Sweetwater — «потрясающе на вокале: агрессивные вокалы в параллель с правильными настройками; феноменальный вокодер с бесконечными возможностями»; Reasontalk: «модуляция формантами голоса — нового в мире плагинов ничего подобного».",
+   "hear": "Хоровые вокал-синты, робо-лиды, гибриды — во всю ширину.",
+   "diff": "Против OVox Mono/Stereo: переключаемая. Против Waves Harmony Mono/Stereo: Harmony — гармонайзер. Против Morphoder Stereo: Morphoder — вокодер-классика.",
+   "sources": [
+    "Sweetwater: OVox отзывы",
+    "Reasontalk: Waves Ovox (Vocal Synth)"
+   ],
+   "controls": [
+    {
+     "name": "Resynthesis Core",
+     "plain": "Ядро ресинтеза.",
+     "turn": "Голос-инструмент.",
+     "start": "Пресеты!",
+     "tooFar": "Дикие звуки без цели."
+    },
+    {
+     "name": "Chord Presets",
+     "plain": "Гармонии.",
+     "turn": "Аккорды одним кликом.",
+     "start": "Триада.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Formant Modulation",
+     "plain": "Форманты голоса.",
+     "turn": "Уникальность.",
+     "start": "Умеренная.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Mix / Output",
+     "plain": "Доза и уровень.",
+     "turn": "Контроль.",
+     "start": "Параллель.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Brighter Mono": {
+   "what": "Моно-версия OneKnob Brighter: одна ручка — и сигнал сияет; интеллектуальный эквалайзер/эксайтер, поднимающий верх без резкости.",
+   "why": "Философия серии: Audiofanzine — «простота, стабильность и превосходное качество звука; буквально один способ повлиять на сигнал».",
+   "hear": "Тусклый канал оживает: воздух и деталь одним поворотом.",
+   "diff": "Против OneKnob Brighter Stereo: Stereo — пара. Против OneKnob Phatter Mono: Phatter — низ. Против Q10 Mono: Q10 — 10 полос ручной работы.",
+   "sources": [
+    "Audiofanzine: OneKnob series reviews",
+    "Waves: OneKnob серия (описание)"
+   ],
+   "controls": [
+    {
+     "name": "Brighter (ручка)",
+     "plain": "Единственная ручка.",
+     "turn": "Сколько блеска.",
+     "start": "Слегка.",
+     "tooFar": "Песок/резкость."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering",
+     "plain": "Индикация.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Brighter Stereo": {
+   "what": "Стерео-версия OneKnob Brighter: одна ручка верхнего сияния — шины и мастера получают воздух.",
+   "why": "Серия-классика: «их простота, стабильность и превосходное качество звука» (Audiofanzine об OneKnob).",
+   "hear": "Микс сияет: дорогой верх без эквалайзерной возни.",
+   "diff": "Против OneKnob Brighter Mono: Mono — канал. Против MannyM EQ Stereo: MannyM — ручной EQ. Против Aphex Vintage Exciter Stereo: Exciter — винтаж-модуль.",
+   "sources": [
+    "Audiofanzine: OneKnob reviews",
+    "Waves: OneKnob"
+   ],
+   "controls": [
+    {
+     "name": "Brighter",
+     "plain": "Ручка блеска.",
+     "turn": "Ядро.",
+     "start": "Малая доза.",
+     "tooFar": "Утомляющий верх."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение каналов.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Driver Mono": {
+   "what": "Моно-версия OneKnob Driver: одна ручка сатурации/дисторшна — от лёгкого жара до полного драйва.",
+   "why": "Драйв без размышлений: серия OneKnob (Audiofanzine: «один и только один способ повлиять на сигнал») — здесь это сатурация.",
+   "hear": "Канал греется: гармоника и плотность одним движением.",
+   "diff": "Против OneKnob Driver Stereo: Stereo — пара. Против OneKnob Pressure Mono: Pressure — компрессия. Против MDMX OverDrive Mono: OverDrive — педаль с полным контролем.",
+   "sources": [
+    "Audiofanzine: OneKnob series",
+    "Waves: OneKnob Driver"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Ручка драйва.",
+     "turn": "Сколько жара.",
+     "start": "Слегка.",
+     "tooFar": "Грязь-стена."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Tone (фикс. кривая)",
+     "plain": "Зашитый тон.",
+     "turn": "Характер.",
+     "start": "Авто.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Driver Stereo": {
+   "what": "Стерео-версия OneKnob Driver: одна ручка сатурации на паре — шины получают характер.",
+   "why": "Быстрый жар: OneKnob-сатурация для шин без лаборатории (серия — про скорость).",
+   "hear": "Шина плотнеет и теплеет: драйв одним движением.",
+   "diff": "Против OneKnob Driver Mono: Mono — канал. Против Magma BB Tubes Stereo: BB — ламповая глубина. Против NLS Buss Stereo: NLS — консоли.",
+   "sources": [
+    "Audiofanzine: OneKnob reviews",
+    "Waves: OneKnob Driver"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Драйв.",
+     "turn": "Ядро.",
+     "start": "Умеренный.",
+     "tooFar": "Перегрев."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Filter Mono": {
+   "what": "Моно-версия OneKnob Filter: одна ручка — фильтр-свип от полного спектра до телефонной трубки.",
+   "why": "Эффект под рукой: драматургия фильтра одним поворотом — интро, брейки, данж-эффекты.",
+   "hear": "Сигнал ныряет под воду или в телефон — и возвращается.",
+   "diff": "Против OneKnob Filter Stereo: Stereo — пара. Против MetaFilter Mono: MetaFilter — модуляционный комбайн. Против Frequency: Frequency — рабочий EQ.",
+   "sources": [
+    "Audiofanzine: OneKnob series",
+    "Waves: OneKnob Filter"
+   ],
+   "controls": [
+    {
+     "name": "Filter (ручка)",
+     "plain": "Единственная ручка свипа.",
+     "turn": "Глубина эффекта.",
+     "start": "Крайний — для интро.",
+     "tooFar": "Неслышимость."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Automation",
+     "plain": "Автоматизация ручки.",
+     "turn": "Драматургия.",
+     "start": "Свип по такту.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Filter Stereo": {
+   "what": "Стерео-версия OneKnob Filter: одна ручка фильтра на паре — широкие свипы для шин.",
+   "why": "Данж-моменты: фильтр-драматургия на мастер-шине в один поворот.",
+   "hear": "Весь микс ныряет и всплывает: классика брейков.",
+   "diff": "Против OneKnob Filter Mono: Mono — канал. Против MetaFilter Stereo: MetaFilter — модуляции. Против C6 Stereo: C6 — мультибенд.",
+   "sources": [
+    "Audiofanzine: OneKnob reviews",
+    "Waves: OneKnob Filter"
+   ],
+   "controls": [
+    {
+     "name": "Filter Sweep",
+     "plain": "Свип.",
+     "turn": "Ядро.",
+     "start": "Автоматизация.",
+     "tooFar": "Потеря микса."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Louder Mono": {
+   "what": "Моно-версия OneKnob Louder: одна ручка громкости — комбинация лимитера, компрессора и эквалайзерной кривой.",
+   "why": "Громкость по-простому: Audiofanzine 3.5/5 — «лёгкий плагин, стабилен даже при куче эффектов; их простота — сила».",
+   "hear": "Канал громче и плотнее без возни с порогами.",
+   "diff": "Против OneKnob Louder Stereo: Stereo — пара. Против L2 Mono: L2 — чистый лимитер. Против MV2 Mono: MV2 — два фейдера уровней.",
+   "sources": [
+    "Audiofanzine: OneKnob Louder review (3.5)",
+    "Waves: OneKnob Louder"
+   ],
+   "controls": [
+    {
+     "name": "Louder (ручка)",
+     "plain": "Единственная ручка.",
+     "turn": "Громкость+плотность.",
+     "start": "Слегка.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output Ceiling",
+     "plain": "Потолок.",
+     "turn": "Защита.",
+     "start": "−0.3 дБ.",
+     "tooFar": "Клип."
+    },
+    {
+     "name": "Metering",
+     "plain": "Индикация.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Louder Stereo": {
+   "what": "Стерео-версия OneKnob Louder: одна ручка громкости для шин — лимитер+комп+EQ в одном повороте.",
+   "why": "Быстро громко: OneKnob-подход к максимизации (Audiofanzine: «стабилен, качественен») без изучения лимитеров.",
+   "hear": "Микс громче прямо сейчас: черновики и демо за секунды.",
+   "diff": "Против OneKnob Louder Mono: Mono — канал. Против L2 Stereo: L2 — прозрачный контроль. Против IMPusher Stereo: Pusher — энхансер.",
+   "sources": [
+    "Audiofanzine: OneKnob Louder",
+    "Waves: OneKnob"
+   ],
+   "controls": [
+    {
+     "name": "Louder",
+     "plain": "Ручка громкости.",
+     "turn": "Ядро.",
+     "start": "Умеренная.",
+     "tooFar": "Сплющенный микс."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Ceiling / Meter",
+     "plain": "Потолок и индикация.",
+     "turn": "Защита.",
+     "start": "−0.3 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Phatter Mono": {
+   "what": "Моно-версия OneKnob Phatter: одна ручка низа — бас и полнота без мутности.",
+   "why": "Жир по запросу: OneKnob-философия (Audiofanzine) нацелена в низ спектра.",
+   "hear": "Тонкий канал обретает тело: низ наливается.",
+   "diff": "Против OneKnob Phatter Stereo: Stereo — пара. Против OneKnob Brighter Mono: Brighter — верх. Против RBass Mono: RBass — психоакустика с контролем.",
+   "sources": [
+    "Audiofanzine: OneKnob series",
+    "Waves: OneKnob Phatter"
+   ],
+   "controls": [
+    {
+     "name": "Phatter (ручка)",
+     "plain": "Единственная ручка низа.",
+     "turn": "Сколько жира.",
+     "start": "Слегка.",
+     "tooFar": "Болото."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering",
+     "plain": "Индикация.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Phatter Stereo": {
+   "what": "Стерео-версия OneKnob Phatter: одна ручка низовой полноты на паре — шины жирнеют.",
+   "why": "Низ шине: простота серии на целую область спектра.",
+   "hear": "Микс обретает фундамент: тепло и вес.",
+   "diff": "Против OneKnob Phatter Mono: Mono — канал. Против MaxxBass Stereo: MaxxBass — психоакустика. Против Maserati B72 Stereo: B72 — сигнатура.",
+   "sources": [
+    "Audiofanzine: OneKnob",
+    "Waves: OneKnob Phatter"
+   ],
+   "controls": [
+    {
+     "name": "Phatter",
+     "plain": "Ручка низа.",
+     "turn": "Ядро.",
+     "start": "Умеренная.",
+     "tooFar": "Мутный мастер."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Pressure Mono": {
+   "what": "Моно-версия OneKnob Pressure: одна ручка компрессии — ровность и плотность сразу.",
+   "why": "Сжатие без математики: OneKnob берёт порог-атаку-релиз на себя (Audiofanzine: «простота, стабильность, качество»).",
+   "hear": "Канал выравнивается: динамика под контролем.",
+   "diff": "Против OneKnob Pressure Stereo: Stereo — пара. Против OneKnob Pumper Mono: Pumper — ритмичный панч. Против RCompressor Mono: RCompressor — ручной комп.",
+   "sources": [
+    "Audiofanzine: OneKnob series",
+    "Waves: OneKnob Pressure"
+   ],
+   "controls": [
+    {
+     "name": "Pressure (ручка)",
+     "plain": "Единственная ручка сжатия.",
+     "turn": "Сколько ровности.",
+     "start": "Слегка.",
+     "tooFar": "Давка."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "GR Meter",
+     "plain": "Индикация редукции.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Pressure Stereo": {
+   "what": "Стерео-версия OneKnob Pressure: одна ручка компрессии для шин — плотность микса в один поворот.",
+   "why": "Шинное давление: та же простота (Audiofanzine) на стерео-материале.",
+   "hear": "Шина собирается: связность и плотность.",
+   "diff": "Против OneKnob Pressure Mono: Mono — канал. Против Waves SSL G-Master Buss Compressor: G-Master — ручной SSL. Против H-Comp Stereo: H-Comp — гибрид.",
+   "sources": [
+    "Audiofanzine: OneKnob",
+    "Waves: OneKnob Pressure"
+   ],
+   "controls": [
+    {
+     "name": "Pressure",
+     "plain": "Ручка сжатия.",
+     "turn": "Ядро.",
+     "start": "Умеренная.",
+     "tooFar": "Плоский микс."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "GR / Output",
+     "plain": "Индикация и уровень.",
+     "turn": "Контроль.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Pumper Mono": {
+   "what": "Моно-версия OneKnob Pumper: одна ручка ритмичной компрессии — эффект «качалки» sidechain-стиля.",
+   "why": "Качка по-быстрому: тот же приём, что сайдчейн-компрессия под кик, но одним поворотом.",
+   "hear": "Канал дышит в ритм: EDM-качалка без сайдчейна.",
+   "diff": "Против OneKnob Pumper Stereo: Stereo — пара. Против OneKnob Pressure Mono: Pressure — ровность. Против C1 comp Mono: C1 — ручной комп.",
+   "sources": [
+    "Audiofanzine: OneKnob series",
+    "Waves: OneKnob Pumper"
+   ],
+   "controls": [
+    {
+     "name": "Pumper (ручка)",
+     "plain": "Единственная ручка качалки.",
+     "turn": "Глубина качания.",
+     "start": "Слегка.",
+     "tooFar": "Морская болезнь."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "GR Meter",
+     "plain": "Индикация.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Pumper Stereo": {
+   "what": "Стерео-версия OneKnob Pumper: одна ручка ритм-компрессии на шинах — качка всего микса.",
+   "why": "Танцпол в один поворот: sidechain-эффект без маршрутизации.",
+   "hear": "Микс качает в такт: пространство для кика создаётся само.",
+   "diff": "Против OneKnob Pumper Mono: Mono — канал. Против OneKnob Pressure Stereo: Pressure — ровность. Против L2-SC Stereo: L2-SC — дакинг по внешнему сигналу.",
+   "sources": [
+    "Audiofanzine: OneKnob",
+    "Waves: OneKnob Pumper"
+   ],
+   "controls": [
+    {
+     "name": "Pumper",
+     "plain": "Ручка качки.",
+     "turn": "Ядро.",
+     "start": "Умеренная.",
+     "tooFar": "Пульсация-перебор."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Wetter Mono": {
+   "what": "Моно-версия OneKnob Wetter: одна ручка реверба — от лёгкой комнаты до большого зала.",
+   "why": "Мокрее по запросу: реверб без изучения параметров — только доза.",
+   "hear": "Сухой канал окутывается пространством.",
+   "diff": "Против OneKnob Wetter Mono/Stereo: переключаемая. Против OneKnob Wetter Stereo: Stereo — пара. Против RVerb Mono/Stereo: RVerb — ручной реверб.",
+   "sources": [
+    "Audiofanzine: OneKnob series",
+    "Waves: OneKnob Wetter"
+   ],
+   "controls": [
+    {
+     "name": "Wetter (ручка)",
+     "plain": "Единственная ручка реверба.",
+     "turn": "Сколько пространства.",
+     "start": "Слегка.",
+     "tooFar": "Банно."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Metering",
+     "plain": "Индикация.",
+     "turn": "Контроль.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Wetter Mono/Stereo": {
+   "what": "Переключаемая версия OneKnob Wetter: одна ручка реверба — формат моно/стерео.",
+   "why": "Универсальная влажность: тот же простор одним поворотом в любом тракте.",
+   "hear": "Канал или шина — пространство в один поворот.",
+   "diff": "Против OneKnob Wetter Mono: Mono — канал. Против OneKnob Wetter Stereo: Stereo — пара. Против TrueVerb Mono/Stereo: TrueVerb — с параметрами.",
+   "sources": [
+    "Audiofanzine: OneKnob",
+    "Waves: OneKnob Wetter"
+   ],
+   "controls": [
+    {
+     "name": "Wetter",
+     "plain": "Ручка реверба.",
+     "turn": "Ядро.",
+     "start": "Малая доза.",
+     "tooFar": "Суп."
+    },
+    {
+     "name": "Mono/Stereo Switch",
+     "plain": "Формат.",
+     "turn": "Под тракт.",
+     "start": "Стерео.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "OneKnob Wetter Stereo": {
+   "what": "Стерео-версия OneKnob Wetter: одна ручка реверба на паре — широкое пространство шинам.",
+   "why": "Влажность шинам: OneKnob-простота для сендов и мастеров.",
+   "hear": "Стерео-шина получает зал одним поворотом.",
+   "diff": "Против OneKnob Wetter Mono: Mono — канал. Против OneKnob Wetter Mono/Stereo: переключаемая. Против MannyM Reverb Stereo: MannyM — сигнатура.",
+   "sources": [
+    "Audiofanzine: OneKnob",
+    "Waves: OneKnob Wetter"
+   ],
+   "controls": [
+    {
+     "name": "Wetter",
+     "plain": "Ручка реверба.",
+     "turn": "Ядро.",
+     "start": "Умеренная.",
+     "tooFar": "Разлив."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение.",
+     "turn": "Контроль.",
+     "start": "A/B.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Link",
+     "plain": "Сведение.",
+     "turn": "Согласие.",
+     "start": "Linked.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Output",
+     "plain": "Уровень.",
+     "turn": "Ровно.",
+     "start": "0 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PAZ- Analyzer Stereo": {
+   "what": "PAZ-Analyzer в стерео: классический анализатор Waves — спектр в реальном времени, стерео-позиционирование, фаза, RMS/пик.",
+   "why": "Ветеран анализа: Audiofanzine 4.5/5 — «экран показывает частоты трека; можно фриз анализатора; помогает чинить перекрывающиеся частоты и видеть незанятые области».",
+   "hear": "Микс виден насквозь: спектр, ширина, фазовые отношения.",
+   "diff": "Против PAZ- Frequency Stereo: Frequency — только спектр. Против PAZ- Meters Stereo: Meters — только метры. Против SuperVision: SuperVision — кубазовский мультитул.",
+   "sources": [
+    "Audiofanzine: Waves PAZ Analyzer reviews (4.5)",
+    "Equipboard: PAZ Analyzer"
+   ],
+   "controls": [
+    {
+     "name": "FFT Display",
+     "plain": "Спектр в реальном времени.",
+     "turn": "Видимость частот.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Freeze",
+     "plain": "Заморозка спектра.",
+     "turn": "Изучение пиков.",
+     "start": "По необходимости.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Position",
+     "plain": "Позиционирование источников.",
+     "turn": "Ширина и пан.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak/RMS Scale",
+     "plain": "Шкалы уровня.",
+     "turn": "Контроль громкости.",
+     "start": "RMS + Peak.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PAZ- Frequency Mono": {
+   "what": "PAZ-Frequency в моно: спектроанализатор — FFT-дисплей частот канала в реальном времени.",
+   "why": "Частотная правда: моно-версия классического PAZ (Audiofanzine 4.5) для точечной диагностики каналов.",
+   "hear": "Видно, где гуляет канал: пики и провалы спектра.",
+   "diff": "Против PAZ- Frequency Stereo: Stereo — пара. Против PAZ- Analyzer Stereo: Analyzer — всё вместе. Против SuperVision: SuperVision — кубазовский.",
+   "sources": [
+    "Audiofanzine: PAZ Analyzer reviews",
+    "Waves: PAZ серия"
+   ],
+   "controls": [
+    {
+     "name": "Frequency Display",
+     "plain": "Спектр.",
+     "turn": "Видимость.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Resolution / Smoothing",
+     "plain": "Разрешение/сглаживание.",
+     "turn": "Детальность.",
+     "start": "Среднее.",
+     "tooFar": "Дёргание."
+    },
+    {
+     "name": "Scale (dB)",
+     "plain": "Шкала.",
+     "turn": "Диапазон.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Freeze",
+     "plain": "Фриз.",
+     "turn": "Изучение.",
+     "start": "—",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PAZ- Frequency Stereo": {
+   "what": "PAZ-Frequency в стерео: спектроанализатор пары — частотная картина шин и мастеров.",
+   "why": "Диагностика спектра: Equipboard — «отличен для наблюдения за миксом; помогает в балансировке».",
+   "hear": "Шина видна: где густо, где пусто.",
+   "diff": "Против PAZ- Frequency Mono: Mono — канал. Против PAZ- Analyzer Stereo: Analyzer — с позишеном. Против SuperVision: SuperVision — кубазовский мультитул.",
+   "sources": [
+    "Equipboard: PAZ Analyzer",
+    "Audiofanzine: PAZ reviews"
+   ],
+   "controls": [
+    {
+     "name": "FFT Graph",
+     "plain": "График спектра.",
+     "turn": "Ядро.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Avg / Realtime",
+     "plain": "Усреднение.",
+     "turn": "Стабильность картинки.",
+     "start": "Средняя.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Stereo Overlay",
+     "plain": "Наложение каналов.",
+     "turn": "Сравнение L/R.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scale",
+     "plain": "Шкала.",
+     "turn": "Диапазон.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PAZ- Meters Mono": {
+   "what": "PAZ-Meters в моно: измерители уровня — пик/RMS/VU в классическом исполнении PAZ.",
+   "why": "Уровневая честность: серия PAZ — стандарт мониторинга громкости в Waves-мире.",
+   "hear": "Канал виден по уровню: пики и средняя под контролем.",
+   "diff": "Против PAZ- Meters Stereo: Stereo — пара. Против PAZ- Analyzer Stereo: Analyzer — со спектром. Против VU Meter Mono: VU Meter — кубазовский.",
+   "sources": [
+    "Audiofanzine: PAZ Analyzer reviews",
+    "Waves: PAZ серия"
+   ],
+   "controls": [
+    {
+     "name": "Peak / RMS",
+     "plain": "Пик и средний.",
+     "turn": "Контроль уровня.",
+     "start": "Оба.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scale",
+     "plain": "Шкала.",
+     "turn": "Диапазон.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Hold",
+     "plain": "Удержание пика.",
+     "turn": "Точность.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Calibration",
+     "plain": "Калибровка.",
+     "turn": "Стандарт студии.",
+     "start": "0 ВУ = −18 дБ.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PAZ- Meters Stereo": {
+   "what": "PAZ-Meters в стерео: парные измерители уровня — пик/RMS по обоим каналам.",
+   "why": "Классика метрологии: PAZ — проверенные метры (Audiofanzine 4.5) для шин и мастеров.",
+   "hear": "Мастер под контролем: каналы ровные, пики пойманы.",
+   "diff": "Против PAZ- Meters Mono: Mono — канал. Против WLM Plus Stereo: WLM — громкость по стандартам. Против Dorrough Stereo: Dorrough — VU+PPM.",
+   "sources": [
+    "Audiofanzine: PAZ reviews",
+    "Waves: PAZ"
+   ],
+   "controls": [
+    {
+     "name": "Dual Meters",
+     "plain": "Пара измерителей.",
+     "turn": "Контроль L/R.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Peak/RMS Switch",
+     "plain": "Режим.",
+     "turn": "Что мерить.",
+     "start": "RMS.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Hold / Reset",
+     "plain": "Удержание.",
+     "turn": "Точность.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Scale",
+     "plain": "Шкала.",
+     "turn": "Диапазон.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    }
+   ]
+  },
+  "PAZ- Position Stereo": {
+   "what": "PAZ-Position в стерео: стерео-позиционер — визуализация распределения сигнала по панораме и фазовая корреляция.",
+   "why": "Видимая ширина: Equipboard — «стерео-анализатор помогает в сведении и балансировке» — Position показывает, кто где стоит.",
+   "hear": "Панорама под контролем: ширина и фазовые провалы видны заранее.",
+   "diff": "Против PAZ- Analyzer Stereo: Analyzer — весь набор. Против PAZ- Meters Stereo: Meters — уровни. Против S1 Imager Stereo: S1 — управление шириной.",
+   "sources": [
+    "Equipboard: PAZ Analyzer (стерео-анализатор)",
+    "Audiofanzine: PAZ reviews"
+   ],
+   "controls": [
+    {
+     "name": "Position Display",
+     "plain": "Дисплей позиционирования.",
+     "turn": "Видимая панорама.",
+     "start": "Вкл.",
+     "tooFar": "—"
+    },
+    {
+     "name": "Correlation Meter",
+     "plain": "Коррелометр.",
+     "turn": "Фазовый контроль.",
+     "start": "Следить за +.",
+     "tooFar": "Моно-коллапс."
+    },
+    {
+     "name": "Balance Check",
+     "plain": "Баланс каналов.",
+     "turn": "Центр.",
+     "start": "Ровный.",
+     "tooFar": "Перекос."
+    },
+    {
+     "name": "Scale",
+     "plain": "Шкала.",
+     "turn": "Диапазон.",
+     "start": "Стандарт.",
+     "tooFar": "—"
+    }
+   ]
   }
  },
  "families": {}
