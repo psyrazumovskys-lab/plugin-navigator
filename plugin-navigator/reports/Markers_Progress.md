@@ -23,3 +23,15 @@
   3. ValhallaSupermassive — gem или golden? (бесплатный + культ + списки «недооценённых»)
 
 Калибровочные поиски партии: Plugin Alliance/PluginBoutique (SILO), Sweetwater/Gearspace/Dubspot (BAX EQ), Tape Op/SOS/Equipboard (Scheps Omni Channel), KVR/Sweetwater (Kramer Master Tape).
+
+## Партия 2 (77) — 31.10.2026
+
+Abbey Road (Chambers/Plates/REDD.37.51/RS56/TG12345/J37-варианты), API (550B/560 + все Mono/Stereo), Soundtoys (весь каталог, 20), Valhalla (7), FabFilter (остаток, 10), Ozone 12 (главный + 13 модулей). Поиск-калибровка: Reddit/MusicProductionWiki/Sinesquares (Soundtoys), PluginDrop/GhostNote (Valhalla), mixinggpt/HomeStudioToday (Timeless 3), RA/Sweetwater (Plates/Chambers). Ключевые решения: Little AlterBoy → golden («industry standard» хит-парадов), ValhallaRoom/Plate → golden, Timeless 3 → gem (стандарт дилэя остаётся за EchoBoy), модули Ozone наследуют golden комплекта. Коммит 4054b16.
+
+## Партия 3 (128) — 31.10.2026
+
+Весь iZotope (13 старых модулей Ozone + 7 недостающих Ozone 12 + 12 Neutron 5 + 4 Abbey Road Vinyl) и весь Steinberg (92 стоковых Cubase/Nuendo). Решения: Neutron 5 → gem (хвалим, но не стандарт), модули Ozone (оба поколения) → golden, Steinberg EQ-P1A/EQ-M5 → legend (нелицензированные оммажи Pultec EQP-1A/MEQ-5), Frequency → gem (лучший стоковый EQ), остальной Steinberg → workhorse (сток: вездесущ в DAW, вне её не цитируется). Коммит 9a809b1.
+
+## ИТОГО на конец захода: 265/1543 (17.2%)
+
+Сложность: simple 154 / medium 88 / complex 23. Статус: legend 52 / golden 57 / gem 38 / workhorse 118. Характеры: color 89 / unusual 29 / swiss 17 / pro 19. Пропорции пока искажены пересэмплированием знаменитых; работа продолжается партиями по 50–130.
