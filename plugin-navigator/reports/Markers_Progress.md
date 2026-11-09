@@ -35,3 +35,21 @@ Abbey Road (Chambers/Plates/REDD.37.51/RS56/TG12345/J37-варианты), API (
 ## ИТОГО на конец захода: 265/1543 (17.2%)
 
 Сложность: simple 154 / medium 88 / complex 23. Статус: legend 52 / golden 57 / gem 38 / workhorse 118. Характеры: color 89 / unusual 29 / swiss 17 / pro 19. Пропорции пока искажены пересэмплированием знаменитых; работа продолжается партиями по 50–130.
+
+## ПРОХОД ВЕРИФИКАЦИИ 1 (все 265 размеченных) — 31.10.2026
+
+По команде пользователя: проверка точности деления по сети. 14 живых поиск-волн по кластерам + источники, собранные в карточках кампании «Простым языком» (у каждого плагина они есть с тех пор).
+
+**Подтверждены (без изменений):** Pultec-происхождение EQ-P1A/EQ-M5 (MusicTech/AudioTechnology: «Pultec-style… не слышу разницы с UA»); модули Ozone 12 (MusicProductionWiki: Unlimiter/Stem EQ — standout; mixandmastermysong: Stem EQ «game changer»); Neutron 5 = gem (mixinggpt: «стоит своих денег», стандарт — не он); PrimalTap = legend (MusicRadar: «смоделирован на Lexicon Prime Time, game-changer»); MicroShift = legend (мануал Soundtoys: H910/H3000, основатели — выходцы из Eventide); Crystallizer = gem+unusual (MusicRadar: наследие H3000, оммаж, не эмуляция); Sie-Q/PhaseMistress/PanMan/Tremolator/FilterFreak = gem (Reddit/vi-control: «most underrated», «best analog-modeled phaser»); ValhallaPlate = golden (Computer Music 5/5), Shimmer = gem (икона эмбиента), UberMod = gem medium (KVR: «лучший продукт Valhalla» + «много неочевидных ручек»); Pro-DS = gem (Computer Music 10/10 — лучший в классе, но не устоявшийся стандарт), Volcano 3 = gem (MusicTech 10/10); TrueVerb/S1/OneKnob/NS1/PAZ/Dorrough = workhorse (подтверждено страницами Waves и обзорами: «simple», «doesn't get talked about much»); RVerb = workhorse (язык источников «классическая рабочая лошадка, never fails» — не «стандарт»); утилиты TBProAudio/Voxengo — по определению (страницы вендоров, живые источники в карточках).
+
+**Исправлено (5 повышений + снят 1 флаг):**
+1. SuperVision: workhorse → gem («заменил все мои плагины измерения»)
+2. Quadrafuzz v2: workhorse → gem («всё ещё невероятен»)
+3. Waves C4: workhorse → golden (Gearspace 2024: «степл, классика не зря»; топ-10 Waves-компрессоров)
+4. Waves H-Delay: workhorse → golden («classic» во всех сводках, EDMProd/Hyperbits)
+5. Abbey Road Vinyl (×4): workhorse → gem («лучшая винил-эмуляция из сделанных», 9/10)
+6. RCompressor Stereo: флаг снят — «gold standard for years» (The Innovator)
+
+**Остались флаги (решение за пользователем):** FabFilter Pro-R (golden/gem), ValhallaSupermassive (gem/golden).
+
+Итог после верификации: legend 52 / golden 59 / gem 44 / workhorse 110. QA-батарея чисто.

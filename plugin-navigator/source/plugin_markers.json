@@ -303,8 +303,7 @@
       "level": "simple",
       "status": "golden",
       "chars": [],
-      "basis": "Renaissance Compressor: ручек мало, в бандлах Waves десятилетиями — вездесущность через бандлы?",
-      "flag": true
+      "basis": "Renaissance Compressor: «gold standard плавной компрессии годами» (The Innovator), в бандлах Waves с девяностых — вездесущ + проверен временем"
     },
     "Waves Kramer Master Tape": {
       "level": "medium",
@@ -362,11 +361,11 @@
     },
     "Waves C4": {
       "level": "complex",
-      "status": "workhorse",
+      "status": "golden",
       "chars": [
         "swiss"
       ],
-      "basis": "Классический мультибенд Waves: четыре полосы comp/EQ/gate — концепций много, статус «был везде в нулевые» выцвел"
+      "basis": "Мультибенд-классика Waves (происходит от C1/RComp): Gearspace-обзор 2024 «степл, остаётся классикой не зря», топ-10 компрессоров Waves, альбомы Kylie Minogue (Equipboard)"
     },
     "Waves F6 Dynamic EQ": {
       "level": "complex",
@@ -402,11 +401,11 @@
     },
     "Waves H-Delay": {
       "level": "medium",
-      "status": "workhorse",
+      "status": "golden",
       "chars": [
         "color"
       ],
-      "basis": "Гибрид аналог/диджитал: модуляция, ping-pong, фильтры обратной связи; любим за характер, без статуса стандарта"
+      "basis": "Гибридный дилэй: «классика, без неё обзор Waves неполон» (EDMProd), «наш любимый вокальный дилэй» (Hyperbits) — вездесущ через бандлы, проверен с нулевых"
     },
     "PAZ- Analyzer Stereo": {
       "level": "simple",
@@ -702,7 +701,7 @@
       "chars": [
         "color"
       ],
-      "basis": "Винтажный немецкий вещательный EQ Siemens Sitral: тёплые полки, простой; предок — не легенда уровня Pultec"
+      "basis": "Винтажный вещательный EQ Siemens Sitral: «самый недооценённый EQ Soundtoys, лучше всех в верхах» (Reddit/vi-control) — упорная похвала"
     },
     "Soundtoys Crystallizer": {
       "level": "medium",
@@ -710,7 +709,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Питч-шифт/обратное эхо в духе машин Eventide: «шимер и творческий саунд-дизайн» (MusicProductionWiki)"
+      "basis": "Инспектирован наследием Eventide H3000 (MusicRadar: «основатели Soundtoys её и создали»): питч-слайсинг, реверс-эхо — характерная нишевая фишка"
     },
     "Soundtoys Devil-Loc": {
       "level": "simple",
@@ -774,7 +773,7 @@
       "chars": [
         "color"
       ],
-      "basis": "Lexicon Prime Time — культовая delay-машина 80-х (Prince): питч, LFO, ленточные артефакты"
+      "basis": "Урезанный PrimalTap (Lexicon Prime Time, «game-changer» — MusicRadar); маркеры наследуются"
     },
     "Soundtoys MicroShift": {
       "level": "simple",
@@ -782,7 +781,7 @@
       "chars": [
         "color"
       ],
-      "basis": "Трюк Eventide H910/H3000 (рок-вокал 80-х): «секретное оружие» уплотнения (MusicProductionWiki)"
+      "basis": "Классический трюк уширения H910/H3000 (мануал Soundtoys: основатели делали гармонайзеры в Eventide; H910 и AMS DMX 15-80 «в цене до сих пор») — рок-вокал 80-х"
     },
     "Soundtoys PanMan": {
       "level": "simple",
@@ -798,7 +797,7 @@
       "chars": [
         "color"
       ],
-      "basis": "Мульти-фазер со стилями (в духе Phase 90 и др.): цвет и движение"
+      "basis": "Мульти-фазер в стилях классики: «вероятно, лучший аналогово-моделированный фейзер» (Reddit), «borderline magic» (vi-control)"
     },
     "Soundtoys PrimalTap": {
       "level": "medium",
@@ -806,7 +805,7 @@
       "chars": [
         "color"
       ],
-      "basis": "Lexicon Prime Time — культовая delay-машина 80-х (Prince): полноэкранная эмуляция"
+      "basis": "Lexicon Prime Time — «game-changer» конца 70-х (MusicRadar: «смоделирован на Prime Time»); Multiply, VCO, Freeze — ленточно-цифровая классика Prince/Daniel Lanois"
     },
     "Soundtoys Radiator": {
       "level": "simple",
@@ -900,7 +899,7 @@
       "chars": [
         "swiss"
       ],
-      "basis": "Мультитап-модулируемый дилэй: глубокая маршрутизация тапов и модуляции"
+      "basis": "Мультитап-модулируемый дилэй: «один из самых используемых, лучший продукт Valhalla» + «слишком много неочевидных ручек» (KVR) — гибкость против простоты"
     },
     "FabFilter Micro": {
       "level": "simple",
@@ -918,7 +917,7 @@
       "level": "simple",
       "status": "gem",
       "chars": [],
-      "basis": "Де-эссер: «лучше waves-вариантов» (Reddit r/mixingmastering), устойчивая любовь"
+      "basis": "Де-эссер: Computer Music 10/10 «лучший де-эссер, которым я пользовался» — лучший в классе, но разговор о «стандартном де-эссере» менее устоялся, чем о Pro-Q"
     },
     "FabFilter Pro-G": {
       "level": "simple",
@@ -954,7 +953,7 @@
       "chars": [
         "swiss"
       ],
-      "basis": "Фильтровая батарея с LFO: уважаемый инструмент саунд-дизайна"
+      "basis": "Фильтровая батарея: MusicTech 10/10 «больше, чем фильтр — установившийся класс-акт»"
     },
     "Pro-C 3": {
       "level": "medium",
@@ -1291,35 +1290,35 @@
     },
     "Abbey Road Vinyl Mono": {
       "level": "medium",
-      "status": "workhorse",
+      "status": "gem",
       "chars": [
         "unusual"
       ],
-      "basis": "Виниловая машина Waves (год, шум, RPM, воу): нишевая фишка, предок — формат, а не прибор-легенда"
+      "basis": "Виниловая машина Waves/Abbey Road: «лучшая эмуляция винила из сделанных» (Gearspace), 9/10 dopetrackz, культ у хип-хоп/lofi-продюсеров"
     },
     "Abbey Road Vinyl Stereo": {
       "level": "medium",
-      "status": "workhorse",
+      "status": "gem",
       "chars": [
         "unusual"
       ],
-      "basis": "Стерео-вариант Abbey Road Vinyl; маркеры наследуются"
+      "basis": "Виниловая машина Waves/Abbey Road: «лучшая эмуляция винила из сделанных» (Gearspace), 9/10 dopetrackz, культ у хип-хоп/lofi-продюсеров"
     },
     "Abbey Road Vinyl Light Mono": {
       "level": "simple",
-      "status": "workhorse",
+      "status": "gem",
       "chars": [
         "unusual"
       ],
-      "basis": "Облегчённая виниловая машина: ручек меньше"
+      "basis": "Виниловая машина Waves/Abbey Road: «лучшая эмуляция винила из сделанных» (Gearspace), 9/10 dopetrackz, культ у хип-хоп/lofi-продюсеров"
     },
     "Abbey Road Vinyl Light Stereo": {
       "level": "simple",
-      "status": "workhorse",
+      "status": "gem",
       "chars": [
         "unusual"
       ],
-      "basis": "Облегчённая виниловая машина, стерео"
+      "basis": "Виниловая машина Waves/Abbey Road: «лучшая эмуляция винила из сделанных» (Gearspace), 9/10 dopetrackz, культ у хип-хоп/lofi-продюсеров"
     },
     "AmbiConverter": {
       "level": "medium",
@@ -1635,11 +1634,11 @@
     },
     "Quadrafuzz v2": {
       "level": "medium",
-      "status": "workhorse",
+      "status": "gem",
       "chars": [
         "color"
       ],
-      "basis": "Четырёхполосный дисторшн-комбайн Cubase: типы грязи на полосу, наследие схемы Craig Anderton"
+      "basis": "Мультибенд-дисторшн Cubase (наследие схемы Craig Anderton): «всё ещё невероятен», «the jam» — многолетняя упорная похвала в тредах Reddit/Gearspace"
     },
     "REVelation": {
       "level": "medium",
@@ -1757,9 +1756,9 @@
     },
     "SuperVision": {
       "level": "medium",
-      "status": "workhorse",
+      "status": "gem",
       "chars": [],
-      "basis": "Измерительный комплекс Cubase: спектры, фаза, громкость"
+      "basis": "Стоковый метр-комплекс Cubase: «заменил все мои плагины измерения» (Reddit r/cubase), «outstanding stock plugin» (vi-control) — упорная похвала, вне Cubase не известен"
     },
     "TestGenerator": {
       "level": "simple",
