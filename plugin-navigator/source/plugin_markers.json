@@ -1062,6 +1062,854 @@
         "unusual"
       ],
       "basis": "Модуль Ozone 12: спектральная маска резкостей (в духе soothe) — необычный механизм"
+    },
+    "Ozone Spectral Shaper": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль золотого семейства Ozone (прошлое поколение): спектральная маска резкостей"
+    },
+    "Ozone Maximizer": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: финальный лимитер, сердце громкости"
+    },
+    "Ozone Vintage Limiter": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль золотого семейства Ozone: винтажный лимитер с характером"
+    },
+    "Ozone Vintage Compressor": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль золотого семейства Ozone: винтажная компрессия"
+    },
+    "Ozone Dynamics": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: мультибенд-динамика с кроссоверами"
+    },
+    "Ozone Match EQ": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: снятие спектра с референса"
+    },
+    "Ozone Vintage EQ": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль золотого семейства Ozone: винтажные полки"
+    },
+    "Ozone Equalizer": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: полноценный EQ с M/S"
+    },
+    "Ozone Stabilizer": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: динамический стабилизатор резкостей"
+    },
+    "Ozone Low End Focus": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: фокус низа парой ручек"
+    },
+    "Ozone Tonal Balance Control": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: контроль тонального баланса против референсов"
+    },
+    "Ozone Imager": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого семейства Ozone: ширина по полосам"
+    },
+    "Ozone Exciter": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль золотого семейства Ozone: мультибенд-гармоники"
+    },
+    "Ozone 12 Unlimiter": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль Ozone 12: восстановление динамики после лимитирования — новая необычная технология"
+    },
+    "Ozone 12 Vintage Compressor": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Ozone 12: винтажная компрессия с характером"
+    },
+    "Ozone 12 Vintage Limiter": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Ozone 12: винтажный лимитер"
+    },
+    "Ozone 12 Vintage Tape": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Ozone 12: ленточный окрас"
+    },
+    "Ozone 12 Stabilizer": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: динамический стабилизатор"
+    },
+    "Ozone 12 Stem EQ": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль Ozone 12: EQ по стемам готового микса — ИИ-разделение, необычная технология"
+    },
+    "Ozone 12 Vintage EQ": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Ozone 12: винтажные полки в духе классики"
+    },
+    "Neutron 5": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Модульный микс-комплект iZotope с ассистентом: устойчиво хвалим, но стандарт микса — не он (Plugindrop: ИИ-инструменты «настоящая польза»)"
+    },
+    "Neutron 5 Clipper": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Модуль Neutron 5: клиппер, ручек мало; статус семейства"
+    },
+    "Neutron 5 Density": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Neutron 5: мультибенд-сатурация — окрас по полосам"
+    },
+    "Neutron 5 Phase": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Модуль Neutron 5: фазовое выравнивание"
+    },
+    "Neutron 5 Compressor": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [],
+      "basis": "Модуль Neutron 5: компрессор с полосами и характерами; панель умеренная"
+    },
+    "Neutron 5 Gate": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Модуль Neutron 5: гейт"
+    },
+    "Neutron 5 Transient Shaper": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Модуль Neutron 5: транзиент-шейпер"
+    },
+    "Neutron 5 Equalizer": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [],
+      "basis": "Модуль Neutron 5: 8 бендов, динамические полосы, M/S"
+    },
+    "Neutron 5 Sculptor": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Neutron 5: спектральные тембры — окрас одним движком"
+    },
+    "Neutron 5 Unmask": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль Neutron 5: авто-расчистка коллизий с другим треком — необычная технология"
+    },
+    "Neutron 5 Visual Mixer": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль Neutron 5: визуальный микшер — необычный интерфейс уровня"
+    },
+    "Neutron 5 Exciter": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Neutron 5: мультибенд-эксайтер"
+    },
+    "Abbey Road Vinyl Mono": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Виниловая машина Waves (год, шум, RPM, воу): нишевая фишка, предок — формат, а не прибор-легенда"
+    },
+    "Abbey Road Vinyl Stereo": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Стерео-вариант Abbey Road Vinyl; маркеры наследуются"
+    },
+    "Abbey Road Vinyl Light Mono": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Облегчённая виниловая машина: ручек меньше"
+    },
+    "Abbey Road Vinyl Light Stereo": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Облегчённая виниловая машина, стерео"
+    },
+    "AmbiConverter": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Амбисонический конвертер Cubase: форматы окружения, нишевая утилита"
+    },
+    "AmpSimulator": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Простой гитарный ампсим старой школы Cubase"
+    },
+    "AutoFilter": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Авто-фильтр с огибающей Cubase"
+    },
+    "AutoPan": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Автопанорама Cubase"
+    },
+    "Bitcrusher": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Биткрушер Cubase: лоу-фай деструкция"
+    },
+    "Black Valve": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Ламповый оптический компрессор Cubase 13 в LA-2A-школе: leveling; школа, не прямая эмуляция"
+    },
+    "Brickwall Limiter": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Кирпичный лимитер Cubase"
+    },
+    "Chopper": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Ритмические гейт-эффекты Cubase"
+    },
+    "Chorus": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Базовый хорус Cubase"
+    },
+    "Cloner": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Клонер-дублер сигнала Cubase"
+    },
+    "DJ-Eq": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Трёхполочный DJ-эквалайзер Cubase"
+    },
+    "DaTube": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Ламповый сатуратор Cubase: теплота в один движок"
+    },
+    "Distortion": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Базовый дисторшн Cubase"
+    },
+    "Distroyer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Жёсткий дисторшн Cubase"
+    },
+    "DualFilter": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Парные фильтры Cubase"
+    },
+    "EQ-M5": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Пассивный midrange-EQ Cubase 13 в традиции легендарного Pultec MEQ-5: три полосы середины"
+    },
+    "EQ-P1A": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Пассивный EQ Cubase 13 в традиции легендарного Pultec EQP-1A: трюк «буст и срез одной области»"
+    },
+    "EnvelopeShaper": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Транзиент-шейпер Cubase"
+    },
+    "Expander": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Экспандер Cubase"
+    },
+    "FX Modulator": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Модулятор эффектов Cubase 12: рисуемые огибающие модуляции"
+    },
+    "Flanger": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Базовый фленжер Cubase"
+    },
+    "Frequency": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [],
+      "basis": "Флагманский EQ Cubase (Frequency 2): 8 бендов, динамика, M/S, линейная фаза — лучший стоковый EQ, устойчиво хвалим"
+    },
+    "GEQ-10": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Графический 10-полочный EQ Cubase"
+    },
+    "GEQ-30": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Графический 30-полочный EQ Cubase"
+    },
+    "Gate": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Гейт Cubase"
+    },
+    "Grungelizer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Виниловая грязь Cubase: шум, треск, вой"
+    },
+    "Imager": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Стерео-имаджер Cubase"
+    },
+    "Limiter": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Лимитер Cubase"
+    },
+    "Lin Dither": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Дизеринг Cubase: мастеринг-утилита"
+    },
+    "LoopMash FX": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Ритмические глитч-эффекты Cubase: наследие LoopMash"
+    },
+    "Magneto II": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Ленточный сатуратор Steinberg: Drive и полосы"
+    },
+    "Maximizer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Максимайзер Cubase: громкость с антиклипом"
+    },
+    "Metalizer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Металлизм-фленжер Cubase"
+    },
+    "MidiGate": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "MIDI-управляемый гейт Cubase"
+    },
+    "Mix6To2": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Даунмикс 6→2 Cubase: утилита"
+    },
+    "Mix8To2": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Даунмикс 8→2 Cubase: утилита"
+    },
+    "MixerDelay": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Дилэй-задержка каналов Cubase: утилита сведения"
+    },
+    "ModMachine": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Машина модуляции Cubase: LFO на всё"
+    },
+    "MonoDelay": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Моно-дилэй Cubase"
+    },
+    "MonoToStereo": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Моно→стерео Cubase: утилита"
+    },
+    "MorphFilter": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Морфинг двух фильтров Cubase"
+    },
+    "MultiTap Delay": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мультитап-дилэй Cubase"
+    },
+    "MultibandCompressor": {
+      "level": "complex",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мультибенд-компрессор Cubase: полосы и кроссоверы"
+    },
+    "MultibandEnvelopeShaper": {
+      "level": "complex",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мультибенд-транзиент-шейпер Cubase"
+    },
+    "MultibandExpander": {
+      "level": "complex",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мультибенд-экспандер Cubase"
+    },
+    "Octaver": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Октавер Cubase"
+    },
+    "Phaser": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Базовый фейзер Cubase"
+    },
+    "PingPongDelay": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Пинг-понг дилэй Cubase"
+    },
+    "Pitch Correct": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Автотюн Cubase: простой, работает"
+    },
+    "PitchShifter": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Питч-шифтер Cubase с формантами"
+    },
+    "Quadrafuzz v2": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Четырёхполосный дисторшн-комбайн Cubase: типы грязи на полосу, наследие схемы Craig Anderton"
+    },
+    "REVelation": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Алгоритмический реверб Cubase"
+    },
+    "REVerence": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Конволюционный реверб Cubase с библиотекой IR: рабочая лошадка пространства"
+    },
+    "Raiser": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Быстрый лимитер-подъёмник Cubase"
+    },
+    "Renderer for Dolby Atmos": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Рендерер Dolby Atmos Cubase/Nuendo: утилита окружения"
+    },
+    "RingModulator": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Кольцевая модуляция Cubase: металлические звоны"
+    },
+    "RoomWorks": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Алгоритмический реверб Cubase: классика"
+    },
+    "RoomWorks SE": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Урезанный RoomWorks"
+    },
+    "Rotary": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Ротари-эффект Cubase в духе кабинетов Лесли: школа, не прямая эмуляция"
+    },
+    "SMPTEGenerator": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Генератор таймкода SMPTE Cubase: утилита"
+    },
+    "Shimmer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Шимер-дилэй Cubase: воздух и блеск"
+    },
+    "SoftClipper": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мягкий клиппер Cubase"
+    },
+    "Squasher": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мультибенд-сквошер Cubase: панч и плотность"
+    },
+    "StepFilter": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Степ-фильтр Cubase: паттерны среза"
+    },
+    "StereoDelay": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Стерео-дилэй Cubase"
+    },
+    "StereoEnhancer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Расширитель стерео Cubase"
+    },
+    "StudioChorus": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Студийный двойной хорус Cubase"
+    },
+    "StudioDelay": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Полный студийный дилэй Cubase: фильтры и модуляция"
+    },
+    "StudioEQ": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Студийный 4-полочный EQ Cubase"
+    },
+    "SuperVision": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Измерительный комплекс Cubase: спектры, фаза, громкость"
+    },
+    "TestGenerator": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Тест-генератор сигналов Cubase: утилита"
+    },
+    "ToneBooster": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Тон-бустер Cubase: псевдо-эксайтер"
+    },
+    "Tranceformer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Транс-гейт Cubase: ритмические ворота"
+    },
+    "Tremolo": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Тремоло Cubase"
+    },
+    "Tube Compressor": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Ламповый компрессор Cubase: мягкое ведение"
+    },
+    "Tuner": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Тюнер Cubase: утилита"
+    },
+    "UltraShaper": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Продвинутый транзиент-шейпер Cubase"
+    },
+    "Underwater": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Эффект «под водой» Cubase: нишевый"
+    },
+    "VST Amp Rack": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Полная гитарная стойка Cubase: шесть страниц цепочки — ампы, кабинеты, микрофоны"
+    },
+    "VST Bass Amp": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Басовая стойка Cubase: ампы и кабинеты"
+    },
+    "VST Connect CUE Mix": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Микс cue удалённой записи VST Connect: утилита"
+    },
+    "VST Connect Monitor": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мониторинг удалённой записи VST Connect: утилита"
+    },
+    "VST Connect PRO": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Клиент PRO удалённой записи Cubase"
+    },
+    "VST Connect SE": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Клиент SE удалённой записи Cubase"
+    },
+    "VSTDynamics": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Тройка Cubase: компрессор, гейт, лимитер"
+    },
+    "Vibrato": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Вибрато Cubase"
+    },
+    "VintageCompressor": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Винтажный компрессор Cubase: FET-школа, быстрая атака"
+    },
+    "VocalChain": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Вокальная цепочка Cubase 13: EQ, компрессор, деэссер, гейт в одном окне"
+    },
+    "Vocoder": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Вокодер Cubase: классический робо-вокал"
+    },
+    "Volume": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Регулятор громкости Cubase: утилита"
+    },
+    "VoxComp": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Вокальный компрессор Cubase"
+    },
+    "WahWah": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Вау-вау Cubase: педальный цвет"
     }
   }
 }
