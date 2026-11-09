@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "campaign": "markers",
+  "labels": {
+    "level": {
+      "simple": "Простой",
+      "medium": "Средний",
+      "complex": "Сложный"
+    },
+    "status": {
+      "legend": "Легенда железа",
+      "golden": "Золотой стандарт",
+      "gem": "Скрытая жемчужина",
+      "workhorse": "Рабочая лошадка"
+    },
+    "chars": {
+      "pro": "Выбор профи",
+      "unusual": "Необычное",
+      "color": "Окрашивающий",
+      "swiss": "Швейцарский нож"
+    }
+  },
+  "rules": {
+    "level": "ровно один из [simple, medium, complex]",
+    "status": "ровно один из [legend, golden, gem, workhorse]",
+    "chars": "0-2 из [pro, unusual, color, swiss], без повторов",
+    "inheritance": "Mono/Stereo-варианты наследуют маркеры базового продукта",
+    "evidence": "каждый неочевидный маркер — с фактом в basis (источник карточки или живой поиск)"
+  },
+  "plugins": {
+    "Waves CLA-2A": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "Оптический Teletronix LA-2A: две главные ручки (Peak Reduction, Gain), прощает ошибки; вокальная классика поколений и подпись Криса Лорда-Элджа"
+    },
+    "CLA-2A Mono": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "Моно-вариант той же машины; маркеры наследуются от базовой карточки CLA-2A"
+    },
+    "CLA-2A Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "Стерео-вариант той же машины; маркеры наследуются от базовой карточки CLA-2A"
+    },
+    "Waves CLA-76 Black / Blue": {
+      "level": "medium",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "UREI 1176 Black/Blue: кнопочные соотношения + режим all-buttons, атака/восстановление вручную; мощно, но требует понимания"
+    },
+    "CLA-76 Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "Стерео-вариант 1176; маркеры наследуются от базовой карточки CLA-76"
+    },
+    "Abbey Road RS124 Mono": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "EMI RS124 — вари-му Abbey Road (Битлз): три-четыре ручки, работает сам, дёшево в освоении"
+    },
+    "Abbey Road RS124 Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "Стерео-вариант RS124; маркеры наследуются"
+    },
+    "API 550A": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color"],
+      "basis": "Трёхполочный ступенчатый EQ консолей API: ручек мало, всё делает характер — дискретный транзисторный окрас"
+    },
+    "Waves API 2500": {
+      "level": "medium",
+      "status": "legend",
+      "chars": ["color"],
+      "basis": "Bus-компрессор API: Thrust, типы old/new, link — концепций больше, чем у 550A, но панель умеренная"
+    },
+    "Waves PuigChild 670": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color"],
+      "basis": "Ламповый Fairchild 670 (Jack Joseph Puig): вход/выход и шесть временных констант; ручек мало, поведение мягкое"
+    },
+    "dbx 160": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "dbx 160 VU — классика бочки и баса: Threshold, Ratio, Output плюс OverEasy; минимум ручек, узнаваемый характер"
+    },
+    "Waves J37 Tape": {
+      "level": "medium",
+      "status": "legend",
+      "chars": ["color"],
+      "basis": "Studer J37 — магнитофон Abbey Road (Sgt. Pepper): скорость ленты, bias, wow/flutter — нужны объяснения, но панели простые"
+    },
+    "Abbey Road REDD.17 Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": ["color"],
+      "basis": "Ламповый канал консоли EMI REDD.17: ручек немного, но винтажные консольные концепции требуют контекста"
+    },
+    "Abbey Road REDD.17 Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": ["color"],
+      "basis": "Стерео-вариант REDD.17; маркеры наследуются"
+    },
+    "Waves SSL G-Master Buss Compressor": {
+      "level": "simple",
+      "status": "legend",
+      "chars": ["color", "pro"],
+      "basis": "Тот самый «клей» SSL 4000 G: четыре ручки; вездесущий приём сведения на тысячах записей"
+    },
+    "SSL E-Channel": {
+      "level": "complex",
+      "status": "legend",
+      "chars": ["swiss", "color"],
+      "basis": "Полный канал SSL 4000 E: фильтры + четырёхполосный EQ + гейт/компрессор + фейдер; модулей много, порядок сигнала важен"
+    },
+    "FabFilter Pro-Q 3": {
+      "level": "complex",
+      "status": "golden",
+      "chars": ["swiss", "pro"],
+      "basis": "Эталонный EQ, бенчмарк индустрии: динамические бенды, M/S, linear phase, match — весь взрослый арсенал в одном окне"
+    },
+    "FabFilter Pro-Q 4": {
+      "level": "complex",
+      "status": "golden",
+      "chars": ["swiss", "pro"],
+      "basis": "Наследник Pro-Q 3 с фазовыми инструментами; та же глубина: динамические бенды, M/S, linear phase"
+    },
+    "FabFilter Pro-C 2": {
+      "level": "medium",
+      "status": "golden",
+      "chars": ["pro"],
+      "basis": "Компрессор с восемью стилями, сайдчейн-фильтром и M/S; начать легко, глубина под капотом"
+    },
+    "FabFilter Pro-L 2": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Лимитер: lookahead, стили, true-peak, обвес LUFS — ручек средне, концепций достаточно"
+    },
+    "FabFilter Pro-R": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Реверб FabFilter: decay, distance, decay-rate EQ; очень популярен, но не тот самый стандарт ревербов — граница статуса",
+      "flag": true
+    },
+    "FabFilter Pro-MB": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [],
+      "basis": "Мультибенд-динамика: полосы, пороги, M/S, сайдчейн — концептуально нагружено"
+    },
+    "FabFilter Saturn 2": {
+      "level": "complex",
+      "status": "golden",
+      "chars": ["color", "swiss"],
+      "basis": "Платформа сатурации: мультибенд + модуляция + стили; и окрас, и ширина возможностей"
+    },
+    "Ozone 12 suite": {
+      "level": "complex",
+      "status": "golden",
+      "chars": ["swiss", "pro"],
+      "basis": "Мастеринг-комплект iZotope: EQ, динамика, имаджер, лимитер, ассистент — модулей много, отдельная дисциплина"
+    },
+    "iZotope RX Spectral De-noise": {
+      "level": "complex",
+      "status": "golden",
+      "chars": ["swiss"],
+      "basis": "Спектральное подавление шума из набора RX — стандарта реставрации: обучение шуму, пороги, спектр"
+    },
+    "Auto-Tune Pro": {
+      "level": "simple",
+      "status": "golden",
+      "chars": ["pro"],
+      "basis": "Тот самый Auto-Tune: Retune Speed — главная ручка; графический режим сложнее, но классический режим прост"
+    },
+    "Celemony Melodyne": {
+      "level": "complex",
+      "status": "golden",
+      "chars": ["pro"],
+      "basis": "Нотное редактирование: pitch, форманты, тайминг, drift — другой концептуальный мир, требует практики"
+    },
+    "Soundtoys EchoBoy": {
+      "level": "medium",
+      "status": "golden",
+      "chars": ["color", "swiss"],
+      "basis": "Характерный дилэй-эталон: тридцать стилей эха плюс сатурация; панель дружелюбная, глубина под капотом"
+    },
+    "Soundtoys Decapitator": {
+      "level": "simple",
+      "status": "golden",
+      "chars": ["color", "pro"],
+      "basis": "Сатурация «на всём»: пять ручек и пять стилей; прощает и звучит сразу"
+    },
+    "ValhallaVintageVerb": {
+      "level": "simple",
+      "status": "golden",
+      "chars": ["color"],
+      "basis": "Самый цитируемый платный реверб сообщества: режимы и эры окраса; ручек мало"
+    },
+    "L1 limiter Stereo": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Исторический стандарт максимайзера: Threshold, Ceiling, Release; проще некуда"
+    },
+    "L2 Stereo": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "L1 с lookahead и ARC: те же три сущности; золотая классика громкости девяностых-нулевых"
+    },
+    "Waves Vocal Rider": {
+      "level": "simple",
+      "status": "golden",
+      "chars": ["unusual"],
+      "basis": "Автоматический райдер вокала: ведёт фейдер за певцом; идея простая и в массовом применении уникальная"
+    },
+    "RCompressor Stereo": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Renaissance Compressor: ручек мало, в бандлах Waves десятилетиями — вездесущность через бандлы?",
+      "flag": true
+    },
+    "Waves Kramer Master Tape": {
+      "level": "medium",
+      "status": "gem",
+      "chars": ["color"],
+      "basis": "Лента Eddie Kramer: скорость, bias, flux, wow/flutter — ленточные концепции; отзывы тёплые, статуса стандарта нет (KVR: «обучение лёгкое, но не лучший tape-эмулятор»)"
+    },
+    "Unfiltered Audio SILO": {
+      "level": "complex",
+      "status": "gem",
+      "chars": ["unusual"],
+      "basis": "Гранулярный реверб: зёрна, движение (Comets, Moons), отзывы 5/5 «глубокий, но интуитивный, нужно время»"
+    },
+    "Dangerous BAX EQ": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Baxandall-шелвы Dangerous: простая панель, широкие музыкальные кривые; любим мастеринговыми инженерами, без вездесущности"
+    },
+    "Greg Wells PianoCentric": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Одна ручка под фортепиано от Greg Wells; точечная устойчивая любовь пользователей"
+    },
+    "Newfangled Punctuate": {
+      "level": "medium",
+      "status": "gem",
+      "chars": ["unusual"],
+      "basis": "Частотно-зависимый транзиент-шейпер Newfangled: идея — фишка, аудит устойчивый"
+    },
+    "Scheps Omni Channel": {
+      "level": "complex",
+      "status": "gem",
+      "chars": ["pro", "swiss"],
+      "basis": "Канал Andrew Scheps: пять модулей в любом порядке, M/S, пресеты Visconti и King; Tape Op: «число ручек пугающе даже для опытного»"
+    },
+    "ValhallaSupermassive": {
+      "level": "simple",
+      "status": "gem",
+      "chars": ["unusual"],
+      "basis": "Бесплатный «бесконечный» реверб-эффект Valhalla: культ в сообществе, попадает и в списки недооценённых — граница gem/golden",
+      "flag": true
+    },
+    "Waves C4": {
+      "level": "complex",
+      "status": "workhorse",
+      "chars": ["swiss"],
+      "basis": "Классический мультибенд Waves: четыре полосы comp/EQ/gate — концепций много, статус «был везде в нулевые» выцвел"
+    },
+    "Waves F6 Dynamic EQ": {
+      "level": "complex",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Динамический EQ: шесть бендов, типы, сайдчейн на полосу — новичку тяжело; бесплатный, без статуса"
+    },
+    "Waves S1 Stereo Imager": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Классический имаджер: ширина и шаффл-балансы; панель простая, легенды за спиной нет"
+    },
+    "Waves Vitamin": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": ["color"],
+      "basis": "Мультибенд-энхансер: окрас по полосам; обычный рабочий статус"
+    },
+    "RVerb Stereo": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Рабочий реверб Renaissance: панель ранних отражений и хвоста, преддилей, эквализация"
+    },
+    "Waves TrueVerb": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Классика комнаты и зала: параметры ранних отражений и хвоста; рабочая лошадка"
+    },
+    "Waves H-Delay": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": ["color"],
+      "basis": "Гибрид аналог/диджитал: модуляция, ping-pong, фильтры обратной связи; любим за характер, без статуса стандарта"
+    },
+    "PAZ- Analyzer Stereo": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Ветеран анализаторов Waves: спектр, позиция, метры; утилита без амбиций"
+    },
+    "Dorrough Stereo": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Индикаторы громкости Dorrough: узкая честная утилита"
+    },
+    "TBPAMeter": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Счётчик истинных пиков TBProAudio: одна задача, одна панель"
+    },
+    "TBPAVolume": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Точный регулятор громкости; чистая утилита"
+    },
+    "TBPAClip": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Клиппер-утилита; честная простая штука"
+    },
+    "AnSpec": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Спектроанализатор Voxengo: свободная простая утилита"
+    },
+    "Correlometer": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Коррелометр фазы Voxengo; утилита"
+    },
+    "EBusLim": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Простой шинный лимитер; утилита без истории"
+    },
+    "Bassknob - Trivium": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Одна ручка баса, сигнатурная Trivium; честная простота"
+    },
+    "Waves OneKnob Louder": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Серия OneKnob: одна ручка — компрессия и предел громкости; проще некуда"
+    },
+    "Waves OneKnob Pressure": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Одна ручка компрессии; проще некуда"
+    },
+    "NS1 Mono": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Шумодав одной ручкой; утилита"
+    }
+  }
+}
