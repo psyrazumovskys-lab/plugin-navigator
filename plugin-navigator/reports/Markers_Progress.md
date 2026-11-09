@@ -53,3 +53,18 @@ Abbey Road (Chambers/Plates/REDD.37.51/RS56/TG12345/J37-варианты), API (
 **Остались флаги (решение за пользователем):** FabFilter Pro-R (golden/gem), ValhallaSupermassive (gem/golden).
 
 Итог после верификации: legend 52 / golden 59 / gem 44 / workhorse 110. QA-батарея чисто.
+
+## МЕГА-ЗАХОД: ПАРТИИ 4–6 (1278) — СЛОЙ ЗАВЕРШЁН 31.10.2026
+
+Партия 4 (748): весь Waves семейственными правилами (Abbey Road Reel ADT/Plates/TG/King's Mics; сигнатуры CLA/JJP/Manny/Maserati/Greg Wells/Eddie Kramer/Butch Vig/Brauer; Renaissance; Q/C/L/H-семейства; SSL; NLS; V-серия; X-серия; иммерсивные утилиты; новые технологии Clarity/Curves/Space Rider).
+Партия 5 (496): весь Plugin Alliance + Brainworx (консоли AMEK/Neve/SSL/Focusrite, bx-линейка), Voxengo (SPAN→golden, Elephant→gem), Arturia FX (легенды-оммажи + современная серия), Neural DSP (ядро Archetype→golden: «клиенты сами просят»; Darkglass→legend), Overloud (TH-U→golden, Gem-серия), TBProAudio, Bogren, MtM (REFERENCE→golden), SPL, Unfiltered, Ampeg, Lindell, малые бренды и синглы (Youlean→golden, Serum 2 FX→golden).
+Партия 6 (34): точечное закрытие остатка (Canvas, Leapwing, Lindell-формы, bx-утилиты).
+
+Калибровочные поиски мега-захода: PluginReviewLab/Reddit/Equipboard (Neural), KVR/Voxengo-отзывы (SPAN/Elephant), MusicRadar/Reddit (Arturia), Gearspace/KVR/Sweetwater (TH-U).
+
+**СЛОЙ ПОЛОН: 1543/1543.**
+Сложность: simple 786 / medium 631 / complex 126.
+Статус: legend 196 / golden 193 / gem 568 / workhorse 586.
+Характеры: color 408 / unusual 368 / pro 250 / swiss 53.
+QA-батарея: 0 ошибок (пойманы и исправлены 3 дефекта «caracterой»).
+45 спорных помечены flag=true — кандидаты на проход верификации по сети (следующий шаг по команде пользователя).
