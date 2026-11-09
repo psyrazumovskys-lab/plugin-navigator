@@ -31,115 +31,165 @@
     "Waves CLA-2A": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Оптический Teletronix LA-2A: две главные ручки (Peak Reduction, Gain), прощает ошибки; вокальная классика поколений и подпись Криса Лорда-Элджа"
     },
     "CLA-2A Mono": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Моно-вариант той же машины; маркеры наследуются от базовой карточки CLA-2A"
     },
     "CLA-2A Stereo": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Стерео-вариант той же машины; маркеры наследуются от базовой карточки CLA-2A"
     },
     "Waves CLA-76 Black / Blue": {
       "level": "medium",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "UREI 1176 Black/Blue: кнопочные соотношения + режим all-buttons, атака/восстановление вручную; мощно, но требует понимания"
     },
     "CLA-76 Stereo": {
       "level": "medium",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Стерео-вариант 1176; маркеры наследуются от базовой карточки CLA-76"
     },
     "Abbey Road RS124 Mono": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "EMI RS124 — вари-му Abbey Road (Битлз): три-четыре ручки, работает сам, дёшево в освоении"
     },
     "Abbey Road RS124 Stereo": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Стерео-вариант RS124; маркеры наследуются"
     },
     "API 550A": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Трёхполочный ступенчатый EQ консолей API: ручек мало, всё делает характер — дискретный транзисторный окрас"
     },
     "Waves API 2500": {
       "level": "medium",
       "status": "legend",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Bus-компрессор API: Thrust, типы old/new, link — концепций больше, чем у 550A, но панель умеренная"
     },
     "Waves PuigChild 670": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Ламповый Fairchild 670 (Jack Joseph Puig): вход/выход и шесть временных констант; ручек мало, поведение мягкое"
     },
     "dbx 160": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "dbx 160 VU — классика бочки и баса: Threshold, Ratio, Output плюс OverEasy; минимум ручек, узнаваемый характер"
     },
     "Waves J37 Tape": {
       "level": "medium",
       "status": "legend",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Studer J37 — магнитофон Abbey Road (Sgt. Pepper): скорость ленты, bias, wow/flutter — нужны объяснения, но панели простые"
     },
     "Abbey Road REDD.17 Mono": {
       "level": "medium",
       "status": "legend",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Ламповый канал консоли EMI REDD.17: ручек немного, но винтажные консольные концепции требуют контекста"
     },
     "Abbey Road REDD.17 Stereo": {
       "level": "medium",
       "status": "legend",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Стерео-вариант REDD.17; маркеры наследуются"
     },
     "Waves SSL G-Master Buss Compressor": {
       "level": "simple",
       "status": "legend",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Тот самый «клей» SSL 4000 G: четыре ручки; вездесущий приём сведения на тысячах записей"
     },
     "SSL E-Channel": {
       "level": "complex",
       "status": "legend",
-      "chars": ["swiss", "color"],
+      "chars": [
+        "swiss",
+        "color"
+      ],
       "basis": "Полный канал SSL 4000 E: фильтры + четырёхполосный EQ + гейт/компрессор + фейдер; модулей много, порядок сигнала важен"
     },
     "FabFilter Pro-Q 3": {
       "level": "complex",
       "status": "golden",
-      "chars": ["swiss", "pro"],
+      "chars": [
+        "swiss",
+        "pro"
+      ],
       "basis": "Эталонный EQ, бенчмарк индустрии: динамические бенды, M/S, linear phase, match — весь взрослый арсенал в одном окне"
     },
     "FabFilter Pro-Q 4": {
       "level": "complex",
       "status": "golden",
-      "chars": ["swiss", "pro"],
+      "chars": [
+        "swiss",
+        "pro"
+      ],
       "basis": "Наследник Pro-Q 3 с фазовыми инструментами; та же глубина: динамические бенды, M/S, linear phase"
     },
     "FabFilter Pro-C 2": {
       "level": "medium",
       "status": "golden",
-      "chars": ["pro"],
+      "chars": [
+        "pro"
+      ],
       "basis": "Компрессор с восемью стилями, сайдчейн-фильтром и M/S; начать легко, глубина под капотом"
     },
     "FabFilter Pro-L 2": {
@@ -164,49 +214,69 @@
     "FabFilter Saturn 2": {
       "level": "complex",
       "status": "golden",
-      "chars": ["color", "swiss"],
+      "chars": [
+        "color",
+        "swiss"
+      ],
       "basis": "Платформа сатурации: мультибенд + модуляция + стили; и окрас, и ширина возможностей"
     },
     "Ozone 12 suite": {
       "level": "complex",
       "status": "golden",
-      "chars": ["swiss", "pro"],
+      "chars": [
+        "swiss",
+        "pro"
+      ],
       "basis": "Мастеринг-комплект iZotope: EQ, динамика, имаджер, лимитер, ассистент — модулей много, отдельная дисциплина"
     },
     "iZotope RX Spectral De-noise": {
       "level": "complex",
       "status": "golden",
-      "chars": ["swiss"],
+      "chars": [
+        "swiss"
+      ],
       "basis": "Спектральное подавление шума из набора RX — стандарта реставрации: обучение шуму, пороги, спектр"
     },
     "Auto-Tune Pro": {
       "level": "simple",
       "status": "golden",
-      "chars": ["pro"],
+      "chars": [
+        "pro"
+      ],
       "basis": "Тот самый Auto-Tune: Retune Speed — главная ручка; графический режим сложнее, но классический режим прост"
     },
     "Celemony Melodyne": {
       "level": "complex",
       "status": "golden",
-      "chars": ["pro"],
+      "chars": [
+        "pro"
+      ],
       "basis": "Нотное редактирование: pitch, форманты, тайминг, drift — другой концептуальный мир, требует практики"
     },
     "Soundtoys EchoBoy": {
       "level": "medium",
       "status": "golden",
-      "chars": ["color", "swiss"],
+      "chars": [
+        "color",
+        "swiss"
+      ],
       "basis": "Характерный дилэй-эталон: тридцать стилей эха плюс сатурация; панель дружелюбная, глубина под капотом"
     },
     "Soundtoys Decapitator": {
       "level": "simple",
       "status": "golden",
-      "chars": ["color", "pro"],
+      "chars": [
+        "color",
+        "pro"
+      ],
       "basis": "Сатурация «на всём»: пять ручек и пять стилей; прощает и звучит сразу"
     },
     "ValhallaVintageVerb": {
       "level": "simple",
       "status": "golden",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Самый цитируемый платный реверб сообщества: режимы и эры окраса; ручек мало"
     },
     "L1 limiter Stereo": {
@@ -224,7 +294,9 @@
     "Waves Vocal Rider": {
       "level": "simple",
       "status": "golden",
-      "chars": ["unusual"],
+      "chars": [
+        "unusual"
+      ],
       "basis": "Автоматический райдер вокала: ведёт фейдер за певцом; идея простая и в массовом применении уникальная"
     },
     "RCompressor Stereo": {
@@ -237,13 +309,17 @@
     "Waves Kramer Master Tape": {
       "level": "medium",
       "status": "gem",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Лента Eddie Kramer: скорость, bias, flux, wow/flutter — ленточные концепции; отзывы тёплые, статуса стандарта нет (KVR: «обучение лёгкое, но не лучший tape-эмулятор»)"
     },
     "Unfiltered Audio SILO": {
       "level": "complex",
       "status": "gem",
-      "chars": ["unusual"],
+      "chars": [
+        "unusual"
+      ],
       "basis": "Гранулярный реверб: зёрна, движение (Comets, Moons), отзывы 5/5 «глубокий, но интуитивный, нужно время»"
     },
     "Dangerous BAX EQ": {
@@ -261,26 +337,35 @@
     "Newfangled Punctuate": {
       "level": "medium",
       "status": "gem",
-      "chars": ["unusual"],
+      "chars": [
+        "unusual"
+      ],
       "basis": "Частотно-зависимый транзиент-шейпер Newfangled: идея — фишка, аудит устойчивый"
     },
     "Scheps Omni Channel": {
       "level": "complex",
       "status": "gem",
-      "chars": ["pro", "swiss"],
+      "chars": [
+        "pro",
+        "swiss"
+      ],
       "basis": "Канал Andrew Scheps: пять модулей в любом порядке, M/S, пресеты Visconti и King; Tape Op: «число ручек пугающе даже для опытного»"
     },
     "ValhallaSupermassive": {
       "level": "simple",
       "status": "gem",
-      "chars": ["unusual"],
+      "chars": [
+        "unusual"
+      ],
       "basis": "Бесплатный «бесконечный» реверб-эффект Valhalla: культ в сообществе, попадает и в списки недооценённых — граница gem/golden",
       "flag": true
     },
     "Waves C4": {
       "level": "complex",
       "status": "workhorse",
-      "chars": ["swiss"],
+      "chars": [
+        "swiss"
+      ],
       "basis": "Классический мультибенд Waves: четыре полосы comp/EQ/gate — концепций много, статус «был везде в нулевые» выцвел"
     },
     "Waves F6 Dynamic EQ": {
@@ -298,7 +383,9 @@
     "Waves Vitamin": {
       "level": "medium",
       "status": "workhorse",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Мультибенд-энхансер: окрас по полосам; обычный рабочий статус"
     },
     "RVerb Stereo": {
@@ -316,7 +403,9 @@
     "Waves H-Delay": {
       "level": "medium",
       "status": "workhorse",
-      "chars": ["color"],
+      "chars": [
+        "color"
+      ],
       "basis": "Гибрид аналог/диджитал: модуляция, ping-pong, фильтры обратной связи; любим за характер, без статуса стандарта"
     },
     "PAZ- Analyzer Stereo": {
@@ -390,6 +479,589 @@
       "status": "workhorse",
       "chars": [],
       "basis": "Шумодав одной ручкой; утилита"
+    },
+    "Abbey Road Chambers": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Эхо-камеры Abbey Road — физические пространства-легенда (Beatles): фильтры, панорама, каменный режим; отзывы: «много ручек, но быстро разбираешься», CPU-тяжёлый"
+    },
+    "Abbey Road Chambers Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант Chambers; маркеры наследуются"
+    },
+    "Abbey Road Chambers Mono/Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант Chambers; маркеры наследуются"
+    },
+    "Abbey Road Chambers Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант Chambers; маркеры наследуются"
+    },
+    "Abbey Road Plates Mono": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "EMT 140 студии Abbey Road (плиты A–D): RA «звуковое одеяло с минимумом настроек», Sweetwater 5/5 «чистейший реверб»"
+    },
+    "Abbey Road Plates Mono/Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "EMT 140 студии Abbey Road (плиты A–D): RA «звуковое одеяло с минимумом настроек», Sweetwater 5/5 «чистейший реверб»"
+    },
+    "Abbey Road Plates Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "EMT 140 студии Abbey Road (плиты A–D): RA «звуковое одеяло с минимумом настроек», Sweetwater 5/5 «чистейший реверб»"
+    },
+    "Abbey Road REDD.37.51 Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Канал ламповой консоли EMI REDD.37.51 (1963, ранние Beatles): винтажные концепции требуют контекста"
+    },
+    "Abbey Road REDD.37.51 Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Канал ламповой консоли EMI REDD.37.51 (1963, ранние Beatles): винтажные концепции требуют контекста"
+    },
+    "Abbey Road RS56": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "EMI RS56 «curve bender» — пассивный EQ эпохи Revolver: ступенчатые кривые, музыкален, но концепция винтажная"
+    },
+    "Abbey Road RS56 Passive EQ Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант RS56; маркеры наследуются"
+    },
+    "Abbey Road RS56 Passive EQ Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант RS56; маркеры наследуются"
+    },
+    "Abbey Road EMI TG12345 Ch Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Канал транзисторной EMI TG12345 (1968 — Abbey Road, Dark Side of the Moon): консольные модули"
+    },
+    "Abbey Road EMI TG12345 Ch Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Канал транзисторной EMI TG12345 (1968 — Abbey Road, Dark Side of the Moon): консольные модули"
+    },
+    "Abbey Road J37 Tape Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Наследует J37 Tape (Studer J37, Sgt. Pepper): ленточные концепции"
+    },
+    "Abbey Road J37 Tape Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Наследует J37 Tape (Studer J37, Sgt. Pepper): ленточные концепции"
+    },
+    "API 550B": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Четырёхполочный ступенчатый EQ консолей API: дискретный транзисторный окрас, ручек мало"
+    },
+    "API 560": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Графический 10-полочный EQ API: ползунки-движки, характер узнаваемый"
+    },
+    "API-2500 Mono": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 2500; маркеры наследуются"
+    },
+    "API-2500 Stereo": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 2500; маркеры наследуются"
+    },
+    "API-550A Mono": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 550A; маркеры наследуются"
+    },
+    "API-550A Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 550A; маркеры наследуются"
+    },
+    "API-550B Mono": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 550B; маркеры наследуются"
+    },
+    "API-550B Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 550B; маркеры наследуются"
+    },
+    "API-560 Mono": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 560; маркеры наследуются"
+    },
+    "API-560 Stereo": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Моно/стерео-вариант API 560; маркеры наследуются"
+    },
+    "EchoBoy Jr": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Урезанный EchoBoy ($99): фирменный характер семейства без глубины старшего брата"
+    },
+    "Sie-Q": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Винтажный немецкий вещательный EQ Siemens Sitral: тёплые полки, простой; предок — не легенда уровня Pultec"
+    },
+    "Soundtoys Crystallizer": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Питч-шифт/обратное эхо в духе машин Eventide: «шимер и творческий саунд-дизайн» (MusicProductionWiki)"
+    },
+    "Soundtoys Devil-Loc": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Экстремальный дробитель барабанов (стиль Shining): одна идея, культ у фанатов"
+    },
+    "Soundtoys Devil-Loc Deluxe": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Devil-Loc с расширенным контролем: та же идея, чуть больше ручек"
+    },
+    "Soundtoys Effect Rack": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Стойка Soundtoys 5: хост эффектов с макросами и маршрутизацией — оболочка, не самостоятельная легенда"
+    },
+    "Soundtoys FilterFreak 1": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Аналоговый фильтр с секвенсором: жирный цвет; ритм-паттерны — фишка семейства"
+    },
+    "Soundtoys FilterFreak 2": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "FilterFreak с расширенной модуляцией: тот же цвет, глубже паттерны"
+    },
+    "Soundtoys Little AlterBoy": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Питч/формант-эффект: «THE pitch/formant plug» вокалов хит-парадов (Reddit), «industry standard» (Sinesquares)"
+    },
+    "Soundtoys Little Plate": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Урезанная эмуляция EMT 140: плита-легенда; «мой основной реверб долгое время» (Reddit)"
+    },
+    "Soundtoys Little PrimalTap": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Lexicon Prime Time — культовая delay-машина 80-х (Prince): питч, LFO, ленточные артефакты"
+    },
+    "Soundtoys MicroShift": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Трюк Eventide H910/H3000 (рок-вокал 80-х): «секретное оружие» уплотнения (MusicProductionWiki)"
+    },
+    "Soundtoys PanMan": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Автопанорама со стилями классики: нишевый, но любимый инструмент движения"
+    },
+    "Soundtoys PhaseMistress": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Мульти-фазер со стилями (в духе Phase 90 и др.): цвет и движение"
+    },
+    "Soundtoys PrimalTap": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Lexicon Prime Time — культовая delay-машина 80-х (Prince): полноэкранная эмуляция"
+    },
+    "Soundtoys Radiator": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Altec 1567A — ламповый микшер Motown: «использую чаще всего вместе с EchoBoy» (Reddit)"
+    },
+    "Soundtoys SuperPlate": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Пять железных плит (в т.ч. EMT 140, ECHOplate): глубокая эмуляция с расширенным контролем"
+    },
+    "Soundtoys Tremolator": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Тремоло в стилях классических усилителей: простой, тёплый"
+    },
+    "LittleMicroShift": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Урезанный MicroShift (трюк Eventide H910/H3000); маркеры наследуются"
+    },
+    "LittleRadiator": {
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Урезанный Radiator (Altec 1567A); маркеры наследуются"
+    },
+    "ValhallaDelay": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Мульти-алгоритм (лента, BBD, диджитал): «лучшая первая покупка дилэя до $50» (mixinggpt)"
+    },
+    "ValhallaFreqEcho": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Бесплатный freq-shifter-эхо: дроны и психо-артефакты, нишевый культ"
+    },
+    "ValhallaPlate": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Плита Valhalla: рекомендуемый первый платный реверб для новичков (Ghost Note Supply), $50-народный стандарт"
+    },
+    "ValhallaRoom": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "«Industry-standard natural reverb» (PluginDrop): прозрачные комнаты, дефолт инженеров — Костелло пишет алгоритмы сам"
+    },
+    "ValhallaShimmer": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Shimmer-реверб — икона эмбиента и пост-рока: жанрообразующий инструмент"
+    },
+    "ValhallaSpaceModulator": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Sci-fi питч-модуляция: нишевый инструмент Валгаллы в духе классики Korg"
+    },
+    "ValhallaUberMod": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Мультитап-модулируемый дилэй: глубокая маршрутизация тапов и модуляции"
+    },
+    "FabFilter Micro": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Мини-фильтр FabFilter: утилита-въезд в семейство"
+    },
+    "FabFilter One": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Монофонический синтезатор: простой саунд-инструмент, не стандарт синт-мира"
+    },
+    "FabFilter Pro-DS": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "Де-эссер: «лучше waves-вариантов» (Reddit r/mixingmastering), устойчивая любовь"
+    },
+    "FabFilter Pro-G": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Гейт/экспандер: сервисный инструмент семейства без громкой славы"
+    },
+    "FabFilter Simplon": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Пара простых фильтров: честная утилита"
+    },
+    "FabFilter Timeless 3": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Модульный ленточный дилэй: «глубочайшая модуляция и маршрутизация — ничего равного» (mixinggpt), 5/5 HomeStudioToday; стандарт характера остаётся за EchoBoy"
+    },
+    "FabFilter Twin 3": {
+      "level": "complex",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Синтезатор с глубокой модуляцией: уважаем, но стандарты синт-мира — Serum и Omnisphere"
+    },
+    "FabFilter Volcano 3": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Фильтровая батарея с LFO: уважаемый инструмент саунд-дизайна"
+    },
+    "Pro-C 3": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Наследник Pro-C 2 (2025): та же вездесущность семейства"
+    },
+    "Pro-R 2": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Наследник Pro-R (2024): новый интерфейс, статус семейства сохраняется"
+    },
+    "Ozone 12": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "swiss",
+        "pro"
+      ],
+      "basis": "Мастеринг-комплект iZotope — стандарт all-in-one мастеринга: ассистент + модули, отдельная дисциплина; наследует статус suite"
+    },
+    "Ozone 12 Bass Control": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль золотого мастеринг-комплекта Ozone 12: контроль низа, минимум ручек"
+    },
+    "Ozone 12 Clarity": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: спектральная ясность одной-двумя ручками"
+    },
+    "Ozone 12 Dynamic EQ": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: динамические бенды — концептуально нагружено"
+    },
+    "Ozone 12 Dynamics": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: мультибенд-динамика с кроссоверами"
+    },
+    "Ozone 12 Equalizer": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: полноценный EQ с M/S и режимами кривых"
+    },
+    "Ozone 12 Exciter": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Модуль Ozone 12: мультибенд-гармоники — окрас по полосам"
+    },
+    "Ozone 12 Imager": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: ширина по полосам, панель простая"
+    },
+    "Ozone 12 Impact": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: транзиент-панч грува — ручек мало"
+    },
+    "Ozone 12 Low End Focus": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: фокус низа парой ручек"
+    },
+    "Ozone 12 Master Rebalance": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль Ozone 12: ИИ-разделение стемов готового микса — необычная технология"
+    },
+    "Ozone 12 Match EQ": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: снятие спектра с референса"
+    },
+    "Ozone 12 Maximizer": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [],
+      "basis": "Модуль Ozone 12: финальный лимитер — сердце громкости"
+    },
+    "Ozone 12 Spectral Shaper": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Модуль Ozone 12: спектральная маска резкостей (в духе soothe) — необычный механизм"
     }
   }
 }
