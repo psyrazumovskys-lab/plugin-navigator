@@ -372202,7 +372202,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ozone 12 — мастер-хост: собирает до 20 модулей в цепь, запускает Master Assistant и сравнивает трек с референсом. Custom flow задаёт интенсивность (от Subtle до Transformative) и цель LUFS, не трогая громкость. Есть Delta, Codec Preview и дизеринг.",
+        "whyChoose": "Вся мастер-цепь в одном окне: помощник, модули и референс.",
+        "bestFor": [
+          "Мастеринг",
+          "Сборка цепи модулей",
+          "Сравнение с референсом"
+        ],
+        "notFor": [
+          "Отдельная обработка трека",
+          "Живая запись"
+        ],
+        "placement": "Insert на мастере.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Ozone 12 по официальной документации: цепь модулей, Master Assistant, Custom flow (Intensity, LUFS-цель), Delta, Referencing, Codec Preview, Dither.",
+        "settings": [
+          {
+            "title": "Старт с ассистента",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Мастер-цепь",
+            "goal": "Быстрый рабочий старт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Master Assistant на громком фрагменте и Intensity Balanced: основа цепи готова.",
+            "values": [
+              {
+                "control": "Assistant",
+                "value": "вкл"
+              },
+              {
+                "control": "Intensity",
+                "value": "Balanced"
+              },
+              {
+                "control": "Фрагмент",
+                "value": "громкий"
+              }
+            ]
+          },
+          {
+            "title": "Своя цепь",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Мастер-цепь",
+            "goal": "Полный контроль.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Соберите модули вручную и сравните с референсом через Referencing.",
+            "values": [
+              {
+                "control": "Цепь",
+                "value": "вручную"
+              },
+              {
+                "control": "Referencing",
+                "value": "вкл"
+              },
+              {
+                "control": "Сравнение",
+                "value": "честное"
+              }
+            ]
+          },
+          {
+            "title": "Громкость",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Мастер-цепь",
+            "goal": "Цель LUFS достигнута.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Custom flow задаёт LUFS, Intensity меняет характер, а не громкость.",
+            "values": [
+              {
+                "control": "LUFS",
+                "value": "цель"
+              },
+              {
+                "control": "Intensity",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Громкость",
+                "value": "отдельно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -372211,7 +372297,17 @@
           "swiss",
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Ozone 12 — мастер-шина и хост модулей. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-master-rebalance",
@@ -372276,7 +372372,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Master Rebalance меняет уровень вокала, баса и барабанов прямо в стерео-миксе. Learn анализирует материал, три регулятора поднимают или опускают элементы без возврата к сессии.",
+        "whyChoose": "Правка баланса в стерео-миксе: вокал, бас и барабаны отдельно.",
+        "bestFor": [
+          "Готовый микс без стемов",
+          "Быстрая правка баланса",
+          "Демо и мастеринг"
+        ],
+        "notFor": [
+          "Точное разделение источников",
+          "Мультитрек-сведение"
+        ],
+        "placement": "Insert на мастере.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Master Rebalance по официальной документации: Learn, уровни Vocal, Bass, Drums, общий выход.",
+        "settings": [
+          {
+            "title": "Вокал вперёд",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Баланс микса",
+            "goal": "Голос слышнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Learn, затем Vocal на +1–2 дБ: проверьте, не поплыли ли инструменты.",
+            "values": [
+              {
+                "control": "Learn",
+                "value": "вкл"
+              },
+              {
+                "control": "Vocal",
+                "value": "+1…2 дБ"
+              },
+              {
+                "control": "Инструменты",
+                "value": "проверка"
+              }
+            ]
+          },
+          {
+            "title": "Больше низа",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Баланс микса",
+            "goal": "Бас весомее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Bass на +1 дБ и контроль на малых системах.",
+            "values": [
+              {
+                "control": "Bass",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Малые системы",
+                "value": "проверка"
+              },
+              {
+                "control": "Вес",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны назад",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Баланс микса",
+            "goal": "Вокал главнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Drums на −1 дБ: баланс смещается к голосу.",
+            "values": [
+              {
+                "control": "Drums",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Вокал",
+                "value": "главнее"
+              },
+              {
+                "control": "Баланс",
+                "value": "осознанный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -372284,7 +372466,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Master Rebalance — баланс вокала, баса и барабанов в готовом миксе. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-clipper",
@@ -372349,13 +372541,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Clipper мягко ограничивает пики и добавляет сатурацию до лимитера. До трёх полос с авто-кроссоверами, режимы Mid/Side и Transient/Sustain, 4x оверсэмплинг. Soft Clip поднимает кажущуюся громкость до точки клиппинга.",
+        "whyChoose": "Больше запаса и плотности: мягкий клиппинг по полосам.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Синты",
+          "Мастер-подготовка"
+        ],
+        "notFor": [
+          "Прозрачная динамика",
+          "Акустика без окраски"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Clipper по официальной документации: до 3 полос, авто-кроссовер, Ceiling, Soft Clip, M/S и T/S, 4x oversampling, Mix.",
+        "settings": [
+          {
+            "title": "Запас громкости",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Клиппинг",
+            "goal": "Пики срезаны мягко.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Одна полоса, Soft Clip умеренно: пики под контролем.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "1"
+              },
+              {
+                "control": "Soft Clip",
+                "value": "умеренно"
+              },
+              {
+                "control": "Пики",
+                "value": "срезаны"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Клиппинг",
+            "goal": "Удар плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Многополосно: низ и верх клиппуются отдельно.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "2–3"
+              },
+              {
+                "control": "Режим",
+                "value": "M/S"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Прозрачно",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Клиппинг",
+            "goal": "Только защита.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Малый Soft Clip и Mix 100%: клиппинг почти не слышен.",
+            "values": [
+              {
+                "control": "Soft Clip",
+                "value": "малый"
+              },
+              {
+                "control": "Mix",
+                "value": "100%"
+              },
+              {
+                "control": "Прозрачность",
+                "value": "высокая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Clipper — многополосный клиппер. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-density",
@@ -372427,7 +372715,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Density поднимает тихие части, не трогая громкие: это upward compression. Range задаёт глубину, Ratio — силу, Speed объединяет атаку и релиз, Threshold — точку включения. До трёх полос, без эффекта «пампинга» обычной компрессии.",
+        "whyChoose": "Плотность без подавления пиков: тихое подтягивается вверх.",
+        "bestFor": [
+          "Вокал и бас",
+          "Группы",
+          "Динамичные партии"
+        ],
+        "notFor": [
+          "Контроль пиков",
+          "Прозрачная динамика"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Density по официальной документации: до 3 полос, Range, Ratio, Speed, Threshold, Mix.",
+        "settings": [
+          {
+            "title": "Плотный вокал",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Восходящая компрессия",
+            "goal": "Тихие слова слышны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Threshold выше среднего и Range умеренно: тихое подтягивается.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "выше среднего"
+              },
+              {
+                "control": "Range",
+                "value": "умеренно"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Ровный бас",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Восходящая компрессия",
+            "goal": "Ноты не проваливаются.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Speed средний и Ratio 2:1: бас ровнее без потери атаки.",
+            "values": [
+              {
+                "control": "Speed",
+                "value": "средний"
+              },
+              {
+                "control": "Ratio",
+                "value": "2:1"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              }
+            ]
+          },
+          {
+            "title": "Мягко",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Восходящая компрессия",
+            "goal": "Только помощь.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Range малый и Mix 50%: эффект почти незаметен.",
+            "values": [
+              {
+                "control": "Range",
+                "value": "малый"
+              },
+              {
+                "control": "Mix",
+                "value": "50%"
+              },
+              {
+                "control": "Эффект",
+                "value": "мягкий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -372435,7 +372809,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Density — восходящая компрессия. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-phase",
@@ -372500,13 +372884,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Phase находит и исправляет фазовые проблемы внутри одного сигнала или между двумя дорожками. Можно вращать фазу, менять соотношение и смотреть корреляцию. Особенно полезен для барабанов с несколькими микрофонами и для баса с DI.",
+        "whyChoose": "Точная фаза вместо переключателя на 180°: многомикрофонные записи.",
+        "bestFor": [
+          "Барабаны",
+          "Бас DI и микрофон",
+          "Гитарные кабинеты"
+        ],
+        "notFor": [
+          "Творческая модуляция",
+          "Стерео-эффекты"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Phase по официальной документации: обнаружение проблем, вращение фазы, коррекция между дорожками, корреляция.",
+        "settings": [
+          {
+            "title": "Бочка и микрофон",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Фаза",
+            "goal": "Сумма плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Вращайте фазу и следите за корреляцией: низ должен усиливаться.",
+            "values": [
+              {
+                "control": "Коррекция",
+                "value": "вращение"
+              },
+              {
+                "control": "Корреляция",
+                "value": "рост"
+              },
+              {
+                "control": "Низ",
+                "value": "плотнее"
+              }
+            ]
+          },
+          {
+            "title": "DI и микрофон",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Фаза",
+            "goal": "Бас не теряет тело.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Сдвиньте фазу до максимальной корреляции в низах.",
+            "values": [
+              {
+                "control": "Диапазон",
+                "value": "низ"
+              },
+              {
+                "control": "Корреляция",
+                "value": "максимум"
+              },
+              {
+                "control": "Тело",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Без эффекта",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Фаза",
+            "goal": "Проверка исходного.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Сравните с байпасом: коррекция должна давать плюс, а не минус.",
+            "values": [
+              {
+                "control": "Сравнение",
+                "value": "bypass"
+              },
+              {
+                "control": "Сумма",
+                "value": "плотнее"
+              },
+              {
+                "control": "Решение",
+                "value": "осознанное"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Phase — коррекция фазовых проблем. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-compressor",
@@ -372585,13 +373065,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Compressor работает в режимах Punch, Modern и Vintage: первый подчёркивает атаку, второй современно ровный, третий добавляет аналоговое тепло. Детектор Peak, RMS или True Envelope, внутренняя или внешняя боковая цепь.",
+        "whyChoose": "Компрессор с характером: punch, modern и vintage в одном.",
+        "bestFor": [
+          "Вокал и барабаны",
+          "Группы",
+          "Бас"
+        ],
+        "notFor": [
+          "Полосная компрессия",
+          "Лимитирование"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Compressor по официальной документации: Threshold, Ratio, Attack, Release, Knee, режим (Punch/Modern/Vintage), детектор (Peak/RMS/True Envelope), sidechain.",
+        "settings": [
+          {
+            "title": "Панч барабанов",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Компрессия",
+            "goal": "Удар заметнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Режим Punch и Attack средний: атака сохраняется.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Punch"
+              },
+              {
+                "control": "Attack",
+                "value": "средний"
+              },
+              {
+                "control": "Удар",
+                "value": "заметнее"
+              }
+            ]
+          },
+          {
+            "title": "Современный вокал",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Компрессия",
+            "goal": "Ровная громкость.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Режим Modern и Ratio 3:1: плотно и чисто.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Modern"
+              },
+              {
+                "control": "Ratio",
+                "value": "3:1"
+              },
+              {
+                "control": "Громкость",
+                "value": "ровная"
+              }
+            ]
+          },
+          {
+            "title": "Аналоговый характер",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Компрессия",
+            "goal": "Тёплый окрас.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Режим Vintage и умеренная компрессия.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Vintage"
+              },
+              {
+                "control": "Компрессия",
+                "value": "умеренная"
+              },
+              {
+                "control": "Окрас",
+                "value": "тёплый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Compressor — компрессор с тремя характерами. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-gate",
@@ -372656,13 +373232,109 @@
               "tooFar": "Щелчки на открытии — увеличьте атаку."
             }
           ]
-        }
+        },
+        "fullDescription": "Gate закрывает сигнал ниже порога и работает по трём полосам. Open и Close — раздельные точки открытия и закрытия, Hold держит состояние. Разные настройки по полосам позволяют убрать шум только там, где он есть.",
+        "whyChoose": "Чистый гейт по полосам: шум уходит, атака остаётся.",
+        "bestFor": [
+          "Барабаны",
+          "Гитарные шумы",
+          "Вокал в паузах"
+        ],
+        "notFor": [
+          "Мягкая компрессия",
+          "Реверберация"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gate по официальной документации: Open, Close, Hold, Attack, Release, диапазон, полосы.",
+        "settings": [
+          {
+            "title": "Шум гитары",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Гейт",
+            "goal": "В паузах тихо.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Close чуть выше шума и Hold малый: шум убран.",
+            "values": [
+              {
+                "control": "Close",
+                "value": "выше шума"
+              },
+              {
+                "control": "Hold",
+                "value": "малый"
+              },
+              {
+                "control": "Паузы",
+                "value": "тихие"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Гейт",
+            "goal": "Хвосты подрезаны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Open и Close по уровню удара: лишние хвосты уходят.",
+            "values": [
+              {
+                "control": "Open",
+                "value": "по удару"
+              },
+              {
+                "control": "Close",
+                "value": "ниже"
+              },
+              {
+                "control": "Хвосты",
+                "value": "короче"
+              }
+            ]
+          },
+          {
+            "title": "Только верх",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Гейт",
+            "goal": "Низ не тронут.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Полоса верха с гейтом, низ открыт: бас не пропадает.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "верх"
+              },
+              {
+                "control": "Низ",
+                "value": "открыт"
+              },
+              {
+                "control": "Бас",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Gate — трёхполосный гейт. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-transient-shaper",
@@ -372727,13 +373399,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Transient Shaper управляет атакой и сустейном: Attack и Sustain задают силу, режим (Precise, Balanced, Loose) — характер, контур (Sharp, Medium, Smooth) — форму. Работает на барабанах, гитарах и целых группах.",
+        "whyChoose": "Атака и тело по отдельности: контроль удара и плотности.",
+        "bestFor": [
+          "Барабаны и перкуссия",
+          "Гитарные шины",
+          "Группы"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Прозрачная динамика"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Transient Shaper по официальной документации: Attack, Sustain, режим Precise/Balanced/Loose, контур Sharp/Medium/Smooth, Mix.",
+        "settings": [
+          {
+            "title": "Плотная бочка",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Транзиенты",
+            "goal": "Удар суше.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Attack вверх и Sustain вниз: атака есть, хвост короче.",
+            "values": [
+              {
+                "control": "Attack",
+                "value": "+"
+              },
+              {
+                "control": "Sustain",
+                "value": "−"
+              },
+              {
+                "control": "Хвост",
+                "value": "короче"
+              }
+            ]
+          },
+          {
+            "title": "Снейр",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Транзиенты",
+            "goal": "Больше щелчка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Режим Precise и контур Sharp: короткие транзиенты ловятся точнее.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Precise"
+              },
+              {
+                "control": "Контур",
+                "value": "Sharp"
+              },
+              {
+                "control": "Щелчок",
+                "value": "заметнее"
+              }
+            ]
+          },
+          {
+            "title": "Группа",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Транзиенты",
+            "goal": "Ритм живее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Режим Balanced и Attack +1 дБ: естественная полировка.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Balanced"
+              },
+              {
+                "control": "Attack",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Ритм",
+                "value": "живее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Transient Shaper — шейпер атаки и тела. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-dynamic-eq",
@@ -372805,13 +373573,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Dynamic EQ двигает полосы в зависимости от сигнала: срез или подъём включается только тогда, когда частота проявляется. Полосы настраиваются по Frequency, Gain, Q, Threshold, Ratio, Attack и Release. Фильтры аналоговые или цифровые, режимы Stereo, M/S и L/R.",
+        "whyChoose": "Правка проблемных частот только на пиках: динамическая эквализация.",
+        "bestFor": [
+          "Пронзительные частоты в припеве",
+          "Гул баса на отдельных нотах",
+          "Мастеринг"
+        ],
+        "notFor": [
+          "Статичная тональная правка",
+          "Простая эквализация"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Dynamic EQ по официальной документации: Frequency, Gain, Q, Threshold, Ratio, Attack, Release, Analog/Digital, Stereo/M-S/L-R, внешний sidechain.",
+        "settings": [
+          {
+            "title": "Только на пиках",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Динамический EQ",
+            "goal": "Частота не режет постоянно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Срез −3 дБ с Threshold по пикам: в тихих местах полоса не тронута.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "−3 дБ"
+              },
+              {
+                "control": "Threshold",
+                "value": "по пикам"
+              },
+              {
+                "control": "Тихие места",
+                "value": "чисто"
+              }
+            ]
+          },
+          {
+            "title": "Гул баса",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Динамический EQ",
+            "goal": "Отдельные ноты не гудят.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Срез на 60–120 Гц с быстрым Attack: гул гасится точечно.",
+            "values": [
+              {
+                "control": "Частота",
+                "value": "60–120 Гц"
+              },
+              {
+                "control": "Attack",
+                "value": "быстрый"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "M/S-режим",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Динамический EQ",
+            "goal": "Центр и бока отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "M/S вкл: правьте только стороны или только центр.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "M/S"
+              },
+              {
+                "control": "Стороны",
+                "value": "отдельно"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Dynamic EQ — эквалайзер, реагирующий на уровень. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-dynamics",
@@ -372883,13 +373747,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Dynamics делит сигнал на полосы и сжимает каждую отдельно: Threshold, Ratio, Attack, Release и Knee. Режимы Mid/Side и Transient/Sustain позволяют обрабатывать центр и бока или атаку и тело по-разному. Классический инструмент контроля мастера.",
+        "whyChoose": "Полосная компрессия мастера: контроль без потери деталей.",
+        "bestFor": [
+          "Мастеринг",
+          "Сабмиксы",
+          "Контроль низа и верха"
+        ],
+        "notFor": [
+          "Однополосная склейка",
+          "Творческая окраска"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Dynamics по официальной документации: полосы, Threshold, Ratio, Attack, Release, Knee, M/S и Transient/Sustain.",
+        "settings": [
+          {
+            "title": "Контроль низа",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Многополосная компрессия",
+            "goal": "Низ стабилен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Полоса низа сжата сильнее верха: бас не качает.",
+            "values": [
+              {
+                "control": "Низ",
+                "value": "сжатие"
+              },
+              {
+                "control": "Верх",
+                "value": "мягче"
+              },
+              {
+                "control": "Стабильность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Прозрачный мастер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Многополосная компрессия",
+            "goal": "Микс ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Ratio 1.5:1 и медленный Attack по всем полосам.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "1.5:1"
+              },
+              {
+                "control": "Attack",
+                "value": "медленный"
+              },
+              {
+                "control": "Прозрачность",
+                "value": "высокая"
+              }
+            ]
+          },
+          {
+            "title": "Transient/Sustain",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Многополосная компрессия",
+            "goal": "Атака и тело отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Режим T/S: атаки не тронуты, тело поджато.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "T/S"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              },
+              {
+                "control": "Тело",
+                "value": "поджато"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Dynamics — многополосный компрессор. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-impact",
@@ -372954,13 +373914,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Impact управляет микродинамикой: усиливает или ослабляет атаки, не меняя общий уровень. Amount задаёт силу, Attack и Release — музыкальные времена огибающей. Есть Gain Match и режимы Mid/Side.",
+        "whyChoose": "Ритм и удар без компрессии: микродинамика мастера.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Мастер-полировка",
+          "Грув"
+        ],
+        "notFor": [
+          "Сильная компрессия",
+          "Полосная обработка"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Impact по официальной документации: Amount, Attack, Release, Gain Match, M/S.",
+        "settings": [
+          {
+            "title": "Больше удара",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Микродинамика",
+            "goal": "Ритм заметнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount вверх и Attack короткий: атаки выходят вперёд.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "+"
+              },
+              {
+                "control": "Attack",
+                "value": "короткий"
+              },
+              {
+                "control": "Удар",
+                "value": "заметнее"
+              }
+            ]
+          },
+          {
+            "title": "Мягче транзиенты",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Микродинамика",
+            "goal": "Звук ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount вниз: резкие атаки сглаживаются.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "−"
+              },
+              {
+                "control": "Транзиенты",
+                "value": "мягче"
+              },
+              {
+                "control": "Ровность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Gain Match",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Микродинамика",
+            "goal": "Сравнение честное.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Gain Match вкл: при обходе громкость выравнивается.",
+            "values": [
+              {
+                "control": "Gain Match",
+                "value": "вкл"
+              },
+              {
+                "control": "A/B",
+                "value": "честный"
+              },
+              {
+                "control": "Слух",
+                "value": "надёжный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Impact — микродинамика и ритм. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-maximizer",
@@ -373025,13 +374081,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Maximizer поднимает громкость и удерживает потолок. В Ozone 12 добавлен IRC 5 — многополосный режим с Gain, Output Level, True Peak и Character от Clipping до Very Slow. Soft Clip работает до лимитера, Transient Emphasis сохраняет атаки.",
+        "whyChoose": "Финальная громкость: IRC 5 и мягкий клиппинг без перегруза.",
+        "bestFor": [
+          "Мастеринг",
+          "Стриминговая громкость",
+          "Плотные жанры"
+        ],
+        "notFor": [
+          "Творческое искажение",
+          "Обработка трека"
+        ],
+        "placement": "Модуль Ozone (последний в цепи).",
+        "routing": "Insert (master, last).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Maximizer по официальной документации: Gain, Output Level, True Peak, Character 0.0–10.0, Soft Clip Light/Moderate/Heavy, Transient Emphasis, IRC 5.",
+        "settings": [
+          {
+            "title": "Стриминг",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Лимитирование",
+            "goal": "Громкость и потолок в норме.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Output Level −1 дБ и Character средний: чистая громкость.",
+            "values": [
+              {
+                "control": "Output Level",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Character",
+                "value": "средний"
+              },
+              {
+                "control": "True Peak",
+                "value": "контроль"
+              }
+            ]
+          },
+          {
+            "title": "Плотный мастер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Лимитирование",
+            "goal": "Громче без грязи.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "IRC 5 и Soft Clip Moderate: лимитер работает меньше.",
+            "values": [
+              {
+                "control": "IRC",
+                "value": "5"
+              },
+              {
+                "control": "Soft Clip",
+                "value": "Moderate"
+              },
+              {
+                "control": "Грязь",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Атаки",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Лимитирование",
+            "goal": "Удар сохраняется.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Transient Emphasis вверх: барабаны не теряют атаку.",
+            "values": [
+              {
+                "control": "Transient Emphasis",
+                "value": "+"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              },
+              {
+                "control": "Громкость",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Maximizer — лимитер и максимизатор громкости. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-spectral-shaper",
@@ -373096,7 +374248,93 @@
               "tooFar": "Удаляется музыкальный материал — поднимите порог."
             }
           ]
-        }
+        },
+        "fullDescription": "Spectral Shaper управляет спектральными пиками: полосы обрабатываются по порогу, а не статично. Amount задаёт силу, диапазон — область, Threshold — момент включения. Хорош для тарелок, шипящих и резких частот.",
+        "whyChoose": "Спектральная правка пиков: мягче верх без потери воздуха.",
+        "bestFor": [
+          "Тарелки и шипящие",
+          "Резкий верх",
+          "Мастеринг"
+        ],
+        "notFor": [
+          "Общая компрессия",
+          "Тональная правка"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Spectral Shaper по официальной документации: полосы, Amount, диапазон частот, Threshold, Mix.",
+        "settings": [
+          {
+            "title": "Смягчить верх",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Спектральная динамика",
+            "goal": "Резкость уходит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount умеренно в области 6–10 кГц: верх мягче, воздух остаётся.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Диапазон",
+                "value": "6–10 кГц"
+              },
+              {
+                "control": "Воздух",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Шипящие",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Спектральная динамика",
+            "goal": "Свист приглушён.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Threshold ниже и Amount выше на 5–8 кГц.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "ниже"
+              },
+              {
+                "control": "Область",
+                "value": "5–8 кГц"
+              },
+              {
+                "control": "Свист",
+                "value": "тише"
+              }
+            ]
+          },
+          {
+            "title": "Точечно",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Спектральная динамика",
+            "goal": "Только проблемная полоса.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Узкий диапазон и малый Amount: остальное не тронуто.",
+            "values": [
+              {
+                "control": "Диапазон",
+                "value": "узкий"
+              },
+              {
+                "control": "Amount",
+                "value": "малый"
+              },
+              {
+                "control": "Остальное",
+                "value": "цело"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -373104,7 +374342,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Spectral Shaper — спектральная динамика по полосам. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-unlimiter",
@@ -373169,7 +374417,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Unlimiter возвращает динамику излишне сжатому материалу: машинное обучение находит потерянные пики и восстанавливает их. Threshold или Learn задают точку работы, Amount — сколько динамики вернуть. Это не реверс-лимитер, а аккуратное восстановление.",
+        "whyChoose": "Возврат динамики в «убитый» микс: пики и жизнь обратно.",
+        "bestFor": [
+          "Пережатые миксы",
+          "Мастеринг старого материала",
+          "Реставрация"
+        ],
+        "notFor": [
+          "Свежий несжатый микс",
+          "Творческая компрессия"
+        ],
+        "placement": "Модуль Ozone (до Maximizer).",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Unlimiter по официальной документации: Threshold/Learn, Amount, выход.",
+        "settings": [
+          {
+            "title": "Лёгкое восстановление",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Восстановление динамики",
+            "goal": "Дыхание возвращается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Learn и Amount 20–30%: пики мягко возвращаются.",
+            "values": [
+              {
+                "control": "Learn",
+                "value": "вкл"
+              },
+              {
+                "control": "Amount",
+                "value": "20–30%"
+              },
+              {
+                "control": "Пики",
+                "value": "мягко"
+              }
+            ]
+          },
+          {
+            "title": "Сильная пережатость",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Восстановление динамики",
+            "goal": "Материал оживает.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount выше и Threshold настроен: возвращается больше динамики.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "выше"
+              },
+              {
+                "control": "Threshold",
+                "value": "настроен"
+              },
+              {
+                "control": "Динамика",
+                "value": "больше"
+              }
+            ]
+          },
+          {
+            "title": "Проверка",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Восстановление динамики",
+            "goal": "Не переборщить.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Сравнивайте A/B на равной громкости: слишком много Amount звучит рыхло.",
+            "values": [
+              {
+                "control": "A/B",
+                "value": "равная громкость"
+              },
+              {
+                "control": "Рыхлость",
+                "value": "контроль"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -373177,7 +374511,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Unlimiter — восстановление пересжатой динамики. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-vintage-compressor",
@@ -373242,7 +374586,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Vintage Compressor — компрессор с мягкой кривой и аналоговой окраской. Threshold и Ratio задают сжатие, Attack и Release — музыкальные времена, Mix оставляет сухой сигнал. Характер плотнее и теплее цифрового Dynamics.",
+        "whyChoose": "Тёплая компрессия: плотность и характер на мастере.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Группы",
+          "Ретро-мастеринг"
+        ],
+        "notFor": [
+          "Прозрачная многополосная динамика",
+          "Точный контроль пиков"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Vintage Compressor по официальной документации: Threshold, Ratio, Attack, Release, Mix, Output.",
+        "settings": [
+          {
+            "title": "Плотный мастер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Компрессия",
+            "goal": "Микс собран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Ratio 2:1 и медленный Attack: склейка без потери атаки.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "2:1"
+              },
+              {
+                "control": "Attack",
+                "value": "медленный"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Компрессия",
+            "goal": "Голос ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Threshold ниже и Mix 70%: параллельная компрессия.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "ниже"
+              },
+              {
+                "control": "Mix",
+                "value": "70%"
+              },
+              {
+                "control": "Динамика",
+                "value": "живая"
+              }
+            ]
+          },
+          {
+            "title": "Характер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Компрессия",
+            "goal": "Тёплая окраска.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Ratio выше и Attack быстрее: плотнее и теплее.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "выше"
+              },
+              {
+                "control": "Attack",
+                "value": "быстрее"
+              },
+              {
+                "control": "Тепло",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -373250,7 +374680,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Vintage Compressor — компрессор с аналоговым характером. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-vintage-limiter",
@@ -373315,7 +374755,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Vintage Limiter ограничивает пики мягко, с аналоговым характером: Threshold и Release задают работу, Character — жёсткость, Link связывает каналы. Уступает Maximizer в громкости, но выигрывает в музыкальности.",
+        "whyChoose": "Мягкий лимитер: музыкальность вместо максимальной громкости.",
+        "bestFor": [
+          "Акустика и джаз",
+          "Мастеринг с динамикой",
+          "Винтажный характер"
+        ],
+        "notFor": [
+          "Максимальная громкость",
+          "EDM-мастер"
+        ],
+        "placement": "Модуль Ozone (последний в цепи).",
+        "routing": "Insert (master, last).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Vintage Limiter по официальной документации: Threshold, Release, Character, Link, Output.",
+        "settings": [
+          {
+            "title": "Музыкальный мастер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Лимитирование",
+            "goal": "Динамика сохранена.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Threshold умеренно и Release медленнее: лимитер дышит.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "умеренно"
+              },
+              {
+                "control": "Release",
+                "value": "медленнее"
+              },
+              {
+                "control": "Динамика",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Мягкий характер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Лимитирование",
+            "goal": "Без жёсткости.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Character ниже: ограничение мягче.",
+            "values": [
+              {
+                "control": "Character",
+                "value": "ниже"
+              },
+              {
+                "control": "Жёсткость",
+                "value": "меньше"
+              },
+              {
+                "control": "Слух",
+                "value": "комфорт"
+              }
+            ]
+          },
+          {
+            "title": "Стерео",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Лимитирование",
+            "goal": "Каналы вместе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Link вкл: центр не разъезжается.",
+            "values": [
+              {
+                "control": "Link",
+                "value": "вкл"
+              },
+              {
+                "control": "Центр",
+                "value": "стабилен"
+              },
+              {
+                "control": "Образ",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -373323,7 +374849,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Vintage Limiter — мягкий лимитер. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-vintage-tape",
@@ -373395,7 +374931,93 @@
               "tooFar": "Шипение — верните к 4.0."
             }
           ]
-        }
+        },
+        "fullDescription": "Vintage Tape добавляет ленточный характер: Drive и Tone создают насыщение и окрас, Wow и Flutter — нестабильность движения, Bias меняет кривую. Mix оставляет сухой сигнал. Плотность и склейка без цифровой стерильности.",
+        "whyChoose": "Лента на мастере: тепло, склейка и лёгкая нестабильность.",
+        "bestFor": [
+          "Мастер-лак",
+          "Барабаны и бас",
+          "Ретро-характер"
+        ],
+        "notFor": [
+          "Стериальная цифровая работа",
+          "Точные измерения"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Vintage Tape по официальной документации: Drive, Tone, Wow, Flutter, Bias, Mix, Output.",
+        "settings": [
+          {
+            "title": "Лёгкая склейка",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Ленточная сатурация",
+            "goal": "Микс плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Drive малый и Wow/Flutter низко: лента почти незаметна.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "малый"
+              },
+              {
+                "control": "Wow/Flutter",
+                "value": "низко"
+              },
+              {
+                "control": "Склейка",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Заметный характер",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Ленточная сатурация",
+            "goal": "Тепло слышно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Drive выше и Tone ниже: насыщение и мягкий верх.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "выше"
+              },
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Верх",
+                "value": "мягкий"
+              }
+            ]
+          },
+          {
+            "title": "Старая плёнка",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Ленточная сатурация",
+            "goal": "Деградация как приём.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Wow/Flutter выше: движение слышно на длинных нотах.",
+            "values": [
+              {
+                "control": "Wow/Flutter",
+                "value": "выше"
+              },
+              {
+                "control": "Ноты",
+                "value": "длинные"
+              },
+              {
+                "control": "Эффект",
+                "value": "старая плёнка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -373403,7 +375025,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Vintage Tape — ленточная сатурация. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-tonal-balance-control-3",
@@ -373482,13 +375114,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Tonal Balance Control 3 показывает спектр микса относительно целевых кривых по жанрам и референсам. Полосы можно править прямо из окна, а Ozone и Neutron связаны с ним через IPC. Помогает держать баланс без догадок.",
+        "whyChoose": "Тональный баланс по цели: видно, где микс уходит от нормы.",
+        "bestFor": [
+          "Мастеринг и сведение",
+          "Проверка баланса",
+          "Работа с референсом"
+        ],
+        "notFor": [
+          "Творческая окраска",
+          "Технические измерения"
+        ],
+        "placement": "Insert на мастере (анализ).",
+        "routing": "Insert (analysis, master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Tonal Balance Control 3 по официальной документации: жанровые цели, референс, полосы, Learn, связь с Ozone/Neutron.",
+        "settings": [
+          {
+            "title": "Жанровая цель",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Контроль баланса",
+            "goal": "Микс в норме для жанра.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Выберите цель по жанру и проверьте низ, середину и верх.",
+            "values": [
+              {
+                "control": "Цель",
+                "value": "жанр"
+              },
+              {
+                "control": "Низ",
+                "value": "в норме"
+              },
+              {
+                "control": "Верх",
+                "value": "в норме"
+              }
+            ]
+          },
+          {
+            "title": "Референс",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Контроль баланса",
+            "goal": "Баланс как у трека-образца.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Загрузите референс и сравните спектр на равной громкости.",
+            "values": [
+              {
+                "control": "Референс",
+                "value": "загружен"
+              },
+              {
+                "control": "Громкость",
+                "value": "равная"
+              },
+              {
+                "control": "Сравнение",
+                "value": "честное"
+              }
+            ]
+          },
+          {
+            "title": "Правка из окна",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Контроль баланса",
+            "goal": "Быстрая коррекция.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Полосы можно двигать прямо в окне: Ozone и Neutron получают правку.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "в окне"
+              },
+              {
+                "control": "Связь",
+                "value": "IPC"
+              },
+              {
+                "control": "Правка",
+                "value": "быстрая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Tonal Balance Control 3 — контроль тонального баланса. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5",
@@ -373560,7 +375288,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Neutron 5 — хост из десяти модулей: EQ, компрессор, гейт, эксайтер, транзиенты, Sculptor, Unmask, Density, Clipper и Phase. Mix Assistant предлагает баланс по интенту Tone, Dynamics, Saturation и Width. Модули можно ставить в любом порядке, компрессор — дважды.",
+        "whyChoose": "Канал-стрип целиком: умный ассистент и десять модулей.",
+        "bestFor": [
+          "Сведение",
+          "Группы и шины",
+          "Быстрый старт"
+        ],
+        "notFor": [
+          "Мастеринг-цепь (для Ozone)",
+          "Живая запись"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Neutron 5 по официальной документации: цепь из 10 модулей, Mix Assistant, Intent (Tone, Dynamics, Saturation, Width), Delta.",
+        "settings": [
+          {
+            "title": "Ассистент",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Канал-стрип",
+            "goal": "Быстрый баланс.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Mix Assistant по интенту Balanced: основа цепи готова.",
+            "values": [
+              {
+                "control": "Assistant",
+                "value": "вкл"
+              },
+              {
+                "control": "Intent",
+                "value": "Balanced"
+              },
+              {
+                "control": "Цепь",
+                "value": "готова"
+              }
+            ]
+          },
+          {
+            "title": "Ручная цепь",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Канал-стрип",
+            "goal": "Полный контроль.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Соберите модули вручную: EQ, компрессор, сатурация по вкусу.",
+            "values": [
+              {
+                "control": "Цепь",
+                "value": "вручную"
+              },
+              {
+                "control": "Порядок",
+                "value": "свой"
+              },
+              {
+                "control": "Контроль",
+                "value": "полный"
+              }
+            ]
+          },
+          {
+            "title": "Только один модуль",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Канал-стрип",
+            "goal": "Точечная задача.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Оставьте в цепи только нужный модуль: остальные выключены.",
+            "values": [
+              {
+                "control": "Модули",
+                "value": "один"
+              },
+              {
+                "control": "Задача",
+                "value": "точечная"
+              },
+              {
+                "control": "CPU",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -373568,7 +375382,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 — канал-стрип и хост модулей. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-equalizer",
@@ -373640,13 +375464,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Equalizer — параметрический EQ до 12 полос с 12 типами фильтров. Полосы статические или динамические, есть Masking Meter и режим боковой цепи. Динамические полосы реагируют на уровень и убирают проблему только при её появлении.",
+        "whyChoose": "Основной EQ канала: статика и динамика в одном окне.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Группы",
+          "Поиск резонансов"
+        ],
+        "notFor": [
+          "Мастер-лимитирование",
+          "Полосная компрессия"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Equalizer по официальной документации: до 12 полос, 12 типов фильтров, Static/Dynamic, Masking Meter, sidechain.",
+        "settings": [
+          {
+            "title": "Резонанс",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Эквалайзер",
+            "goal": "Пик убран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Узкая динамическая полоса: срез включается только на пике.",
+            "values": [
+              {
+                "control": "Тип",
+                "value": "динамическая"
+              },
+              {
+                "control": "Q",
+                "value": "высокий"
+              },
+              {
+                "control": "Срез",
+                "value": "точечный"
+              }
+            ]
+          },
+          {
+            "title": "Срез низа",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Эквалайзер",
+            "goal": "Мусор убран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Hi-pass 24 дБ/окт по источнику: низ чистый.",
+            "values": [
+              {
+                "control": "Hi-pass",
+                "value": "24 дБ/окт"
+              },
+              {
+                "control": "Частота",
+                "value": "по источнику"
+              },
+              {
+                "control": "Низ",
+                "value": "чистый"
+              }
+            ]
+          },
+          {
+            "title": "Маскинг",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Эквалайзер",
+            "goal": "Конфликт частот виден.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Masking Meter и sidechain от другой дорожки: видно, где инструменты мешают.",
+            "values": [
+              {
+                "control": "Masking Meter",
+                "value": "вкл"
+              },
+              {
+                "control": "Sidechain",
+                "value": "другая дорожка"
+              },
+              {
+                "control": "Конфликт",
+                "value": "виден"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Equalizer — EQ до 12 полос. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-sculptor",
@@ -373711,7 +375631,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Sculptor подгоняет тембр под целевую кривую инструмента: гитара, бас, бочка, пиано, снейр или речь. Amount задаёт силу, цель выбирается по типу источника. Кривые построены по тысячам профессиональных миксов.",
+        "whyChoose": "Тембр под целевой профиль инструмента: быстрая музыкальная подгонка.",
+        "bestFor": [
+          "Вокал и гитары",
+          "Барабаны",
+          "Бас"
+        ],
+        "notFor": [
+          "Точная ручная эквализация",
+          "Творческая окраска"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Sculptor по официальной документации: выбор цели (Guitar, Bass, Kick, Piano, Snare, Speech), Amount, Mix.",
+        "settings": [
+          {
+            "title": "Бочка",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Тональная подгонка",
+            "goal": "Низ и удар в балансе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Цель Kick и Amount 40–60%: профиль бочки.",
+            "values": [
+              {
+                "control": "Цель",
+                "value": "Kick"
+              },
+              {
+                "control": "Amount",
+                "value": "40–60%"
+              },
+              {
+                "control": "Баланс",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Тональная подгонка",
+            "goal": "Голос ближе к миксу.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Цель Speech и малый Amount: естественность сохраняется.",
+            "values": [
+              {
+                "control": "Цель",
+                "value": "Speech"
+              },
+              {
+                "control": "Amount",
+                "value": "малый"
+              },
+              {
+                "control": "Естественность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Тональная подгонка",
+            "goal": "Низ ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Цель Bass и Amount умеренно: тело и читаемость.",
+            "values": [
+              {
+                "control": "Цель",
+                "value": "Bass"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -373719,7 +375725,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Sculptor — адаптивная тональная подгонка. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-unmask",
@@ -373784,7 +375800,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Unmask анализирует опорную дорожку и вырезает конфликтующие частоты в текущей: 32 полосы, динамическая реакция. Amount задаёт силу, порог — момент включения. Голос остаётся слышным, а инструмент уступает только там, где мешает.",
+        "whyChoose": "Разгрузка частот: инструмент уступает вокалу только на конфликте.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Бас и бочка",
+          "Плотные миксы"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Одиночный трек без конфликта"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Unmask по официальной документации: 32 полосы, опорный sidechain, Amount, Threshold, Mix.",
+        "settings": [
+          {
+            "title": "Вокал главнее",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Разгрузка частот",
+            "goal": "Голос слышен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Sidechain — вокал, Amount 40–60%: инструмент уступает.",
+            "values": [
+              {
+                "control": "Sidechain",
+                "value": "вокал"
+              },
+              {
+                "control": "Amount",
+                "value": "40–60%"
+              },
+              {
+                "control": "Голос",
+                "value": "слышен"
+              }
+            ]
+          },
+          {
+            "title": "Бас и бочка",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Разгрузка частот",
+            "goal": "Низ не конфликтует.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Опорная дорожка — бочка, Amount умеренно: бас уступает точечно.",
+            "values": [
+              {
+                "control": "Sidechain",
+                "value": "бочка"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Низ",
+                "value": "чище"
+              }
+            ]
+          },
+          {
+            "title": "Порог",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Разгрузка частот",
+            "goal": "Уступает только на громком.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Threshold выше: обработка включается на конфликте.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "выше"
+              },
+              {
+                "control": "Включение",
+                "value": "на конфликте"
+              },
+              {
+                "control": "Тихие места",
+                "value": "целы"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -373792,7 +375894,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Unmask — освобождение места для другого трека. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-visual-mixer",
@@ -373857,7 +375969,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Visual Mixer показывает дорожки в пространстве и позволяет менять уровень, панораму и ширину мышью. Assistant выставляет статические уровни по подключённым Neutron и Relay. Быстрый способ увидеть баланс и поправить его.",
+        "whyChoose": "Баланс дорожек глазами: уровень, панорама и ширина в одном окне.",
+        "bestFor": [
+          "Сведение",
+          "Быстрый баланс",
+          "Проверка панорамы"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Запись"
+        ],
+        "placement": "Вставка на шине проекта.",
+        "routing": "Utility (mixer).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Visual Mixer по официальной документации: уровень, панорама, ширина по дорожкам, Assistant, связь через IPC.",
+        "settings": [
+          {
+            "title": "Быстрый баланс",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Микшер",
+            "goal": "Дорожки выровнены.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Assistant слушает стемы и ставит уровни: дальше правьте вручную.",
+            "values": [
+              {
+                "control": "Assistant",
+                "value": "вкл"
+              },
+              {
+                "control": "Уровни",
+                "value": "статические"
+              },
+              {
+                "control": "Правка",
+                "value": "вручную"
+              }
+            ]
+          },
+          {
+            "title": "Панорама",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Микшер",
+            "goal": "Сцена читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Разведите дорожки по панораме, центр оставьте вокалу и басу.",
+            "values": [
+              {
+                "control": "Панорама",
+                "value": "по дорожкам"
+              },
+              {
+                "control": "Центр",
+                "value": "вокал/бас"
+              },
+              {
+                "control": "Сцена",
+                "value": "читается"
+              }
+            ]
+          },
+          {
+            "title": "Ширина",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Микшер",
+            "goal": "Слой шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Ширину добавляйте не всем дорожкам: только фонам и гитарам.",
+            "values": [
+              {
+                "control": "Ширина",
+                "value": "фоны"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              },
+              {
+                "control": "Слой",
+                "value": "шире"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -373865,7 +376063,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Visual Mixer — визуальный микшер. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-bass-control",
@@ -373937,13 +376145,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Bass Control управляет низом как целым: Balance (Light/Heavy), Punch и Sustain меняют энергию, удар и длину баса. Это не EQ и не компрессия, а отдельный алгоритм, который помогает низу переводиться на разных системах.",
+        "whyChoose": "Низ под контролем: punch, sustain и баланс без EQ-догадок.",
+        "bestFor": [
+          "Hip-hop, trap, EDM",
+          "Мастеринг бас-музыки",
+          "Проверка перевода низа"
+        ],
+        "notFor": [
+          "Акустическая музыка без низа",
+          "Точная эквализация"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Bass Control по официальной документации: Balance (Light/Heavy), Punch, Sustain, выход.",
+        "settings": [
+          {
+            "title": "Клубный низ",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Низ",
+            "goal": "Бас мощный и ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Balance Heavy и Punch выше: низ плотнее на больших системах.",
+            "values": [
+              {
+                "control": "Balance",
+                "value": "Heavy"
+              },
+              {
+                "control": "Punch",
+                "value": "+"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Чистый перевод",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Низ",
+            "goal": "Бас слышен везде.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Balance Light и Sustain умеренно: низ не раздувается на малых системах.",
+            "values": [
+              {
+                "control": "Balance",
+                "value": "Light"
+              },
+              {
+                "control": "Sustain",
+                "value": "умеренно"
+              },
+              {
+                "control": "Перевод",
+                "value": "чистый"
+              }
+            ]
+          },
+          {
+            "title": "Длина баса",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Низ",
+            "goal": "Ноты не обрываются.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Sustain выше: низ тянется, но следите за гулкостью.",
+            "values": [
+              {
+                "control": "Sustain",
+                "value": "+"
+              },
+              {
+                "control": "Гулкость",
+                "value": "контроль"
+              },
+              {
+                "control": "Длина",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Bass Control — баланс низких частот. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-clarity",
@@ -374015,13 +376319,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Clarity поднимает разборчивость микса психоакустическими методами, не добавляя резкости. Amount задаёт силу, режим — характер. Работает на мастере и группах, вытаскивая детали из «закрытого» микса.",
+        "whyChoose": "Больше ясности без яркости: мягкое раскрытие материала.",
+        "bestFor": [
+          "Мастеринг",
+          "Тусклые миксы",
+          "Вокал и инструменты"
+        ],
+        "notFor": [
+          "Сильная окраска",
+          "Творческое искажение"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Clarity по официальной документации: Amount, режим, Mix.",
+        "settings": [
+          {
+            "title": "Лёгкая ясность",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Психоакустика",
+            "goal": "Детали слышны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount 20–30%: микс открывается без яркости.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "20–30%"
+              },
+              {
+                "control": "Яркость",
+                "value": "без изменений"
+              },
+              {
+                "control": "Детали",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Тусклый микс",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Психоакустика",
+            "goal": "Материал оживает.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount выше: разборчивость растёт заметнее.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "выше"
+              },
+              {
+                "control": "Разборчивость",
+                "value": "растёт"
+              },
+              {
+                "control": "Резкость",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Проверка",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Психоакустика",
+            "goal": "Не переборщить.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Сравнивайте A/B: избыток Clarity звучит искусственно.",
+            "values": [
+              {
+                "control": "A/B",
+                "value": "сравнение"
+              },
+              {
+                "control": "Избыток",
+                "value": "искусственно"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Clarity — психоакустическая ясность. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-equalizer",
@@ -374086,13 +376486,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Equalizer — параметрический EQ с восемью полосами и разными типами фильтров. Есть аналоговый и цифровой режимы, Mid/Side и Left/Right, а также режим сопоставления с референсом. Спектр и курсор помогают точно находить частоты.",
+        "whyChoose": "Основной EQ мастера: восемь полос и аналоговый или цифровой характер.",
+        "bestFor": [
+          "Мастеринг и сведение",
+          "Тональная правка",
+          "M/S-эквализация"
+        ],
+        "notFor": [
+          "Динамическая эквализация",
+          "Графический EQ"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Equalizer по официальной документации: 8 полос, типы фильтров, Analog/Digital, Stereo/M-S/L-R, Match, Output.",
+        "settings": [
+          {
+            "title": "Мягкая правка",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Эквалайзер",
+            "goal": "Баланс выровнен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Две-три широкие полосы с малыми Gain: музыкально и безопасно.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "2–3"
+              },
+              {
+                "control": "Gain",
+                "value": "малый"
+              },
+              {
+                "control": "Форма",
+                "value": "широкая"
+              }
+            ]
+          },
+          {
+            "title": "Аналоговый режим",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Эквалайзер",
+            "goal": "Характер мягче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Analog вкл: минимальная фаза и естественный звук.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Analog"
+              },
+              {
+                "control": "Фаза",
+                "value": "минимальная"
+              },
+              {
+                "control": "Характер",
+                "value": "мягкий"
+              }
+            ]
+          },
+          {
+            "title": "M/S",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Эквалайзер",
+            "goal": "Центр и бока отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "M/S вкл: низ оставьте в центре, верх расширьте по сторонам.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "M/S"
+              },
+              {
+                "control": "Низ",
+                "value": "центр"
+              },
+              {
+                "control": "Верх",
+                "value": "стороны"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Ozone 12 Equalizer — восьмиполосный эквалайзер. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-low-end-focus",
@@ -374157,13 +376653,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Low End Focus меняет характер низа: Amount усиливает эффект, Frequency задаёт границу, Contrast отделяет бас от остального. Mix оставляет сухой сигнал. Помогает низу быть плотным и читаемым.",
+        "whyChoose": "Низ плотнее и читаемее: контроль без обычного EQ.",
+        "bestFor": [
+          "Бас и бочка",
+          "EDM и hip-hop",
+          "Мастеринг"
+        ],
+        "notFor": [
+          "Акустика без низа",
+          "Точная эквализация"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Low End Focus по официальной документации: Amount, Frequency, Contrast, Mix.",
+        "settings": [
+          {
+            "title": "Плотный низ",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Низ",
+            "goal": "Бас и бочка вместе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Frequency около 100 Гц и Amount умеренно: низ собран.",
+            "values": [
+              {
+                "control": "Frequency",
+                "value": "100 Гц"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Сбор",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Разделение",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Низ",
+            "goal": "Бас читается отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Contrast выше: бас отделяется от бочки.",
+            "values": [
+              {
+                "control": "Contrast",
+                "value": "выше"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              },
+              {
+                "control": "Бочка",
+                "value": "цела"
+              }
+            ]
+          },
+          {
+            "title": "Прозрачно",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Низ",
+            "goal": "Только лёгкая помощь.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Mix 30–40%: эффект мягкий, низ почти не изменён.",
+            "values": [
+              {
+                "control": "Mix",
+                "value": "30–40%"
+              },
+              {
+                "control": "Эффект",
+                "value": "мягкий"
+              },
+              {
+                "control": "Низ",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Low End Focus — контроль низа. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-match-eq",
@@ -374228,13 +376820,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Match EQ снимает спектр референса и переносит его на трек. Amount управляет силой совпадения, Smoothing сглаживает кривую. Это быстрый способ приблизить тональный баланс к образцу.",
+        "whyChoose": "Баланс по референсу: кривая совпадения под контролем.",
+        "bestFor": [
+          "Мастеринг по референсу",
+          "Быстрая тональная подгонка",
+          "Демо"
+        ],
+        "notFor": [
+          "Точная ручная правка",
+          "Творческая окраска"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Match EQ по официальной документации: Learn Reference, Amount, Smoothing, режим.",
+        "settings": [
+          {
+            "title": "Мягкое совпадение",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Матчинг",
+            "goal": "Баланс ближе к образцу.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount 50–70% и Smoothing выше: кривая без крайностей.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "50–70%"
+              },
+              {
+                "control": "Smoothing",
+                "value": "выше"
+              },
+              {
+                "control": "Кривая",
+                "value": "плавная"
+              }
+            ]
+          },
+          {
+            "title": "Сильное совпадение",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Матчинг",
+            "goal": "Почти как референс.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount 100%: полное совпадение, проверьте естественность.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "100%"
+              },
+              {
+                "control": "Естественность",
+                "value": "проверка"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Только верх",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Матчинг",
+            "goal": "Подгонка воздуха.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Сглаживание и малый Amount: правка только в верхней области.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "малый"
+              },
+              {
+                "control": "Область",
+                "value": "верх"
+              },
+              {
+                "control": "Правка",
+                "value": "мягкая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Match EQ — эквализация по референсу. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-stabilizer",
@@ -374299,13 +376987,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Stabilizer выравнивает тональный баланс по выбранной цели: 25 новых жанровых профилей в Ozone 12. Amount задаёт силу, Speed — скорость реакции, Target — профиль. Работает мягко и держит баланс в течение трека.",
+        "whyChoose": "Адаптивный баланс: микс сам держится в целевом профиле.",
+        "bestFor": [
+          "Мастеринг по жанру",
+          "Долгие треки",
+          "Быстрый старт"
+        ],
+        "notFor": [
+          "Точная ручная эквализация",
+          "Творческая окраска"
+        ],
+        "placement": "Модуль Ozone.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Stabilizer по официальной документации: Amount, Speed, Target (жанровые профили), Mix.",
+        "settings": [
+          {
+            "title": "Жанровая цель",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Баланс",
+            "goal": "Трек в профиле.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Target по жанру и Amount 40–60%: баланс держится сам.",
+            "values": [
+              {
+                "control": "Target",
+                "value": "жанр"
+              },
+              {
+                "control": "Amount",
+                "value": "40–60%"
+              },
+              {
+                "control": "Баланс",
+                "value": "стабилен"
+              }
+            ]
+          },
+          {
+            "title": "Медленная реакция",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Баланс",
+            "goal": "Без резких движений.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Speed ниже: Stabilizer реагирует плавно.",
+            "values": [
+              {
+                "control": "Speed",
+                "value": "ниже"
+              },
+              {
+                "control": "Реакция",
+                "value": "плавная"
+              },
+              {
+                "control": "Слух",
+                "value": "не замечает"
+              }
+            ]
+          },
+          {
+            "title": "Лёгкая помощь",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Баланс",
+            "goal": "Только подсказка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Amount 20%: эффект почти незаметен.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "20%"
+              },
+              {
+                "control": "Эффект",
+                "value": "мягкий"
+              },
+              {
+                "control": "Баланс",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Stabilizer — адаптивный эквалайзер по цели. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-stem-eq",
@@ -374370,7 +377154,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Stem EQ разделяет готовый микс на вокал, бас, барабаны и инструменты и даёт эквалайзер для каждого стема. Можно поправить голос, не трогая тарелки, или убрать гул баса отдельно. Разделение нейросетевое, поэтому возможны небольшие протечки.",
+        "whyChoose": "Правка элементов в готовом миксе: EQ по стемам без сессии.",
+        "bestFor": [
+          "Готовый микс без стемов",
+          "Правка вокала",
+          "Баланс барабанов"
+        ],
+        "notFor": [
+          "Точное разделение источников",
+          "Мультитрек-сведение"
+        ],
+        "placement": "Модуль Ozone.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Stem EQ по официальной документации: Stem (Vocals/Bass/Drums/Instruments), EQ на стем, Amount, выход.",
+        "settings": [
+          {
+            "title": "Вокал ярче",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Стем-эквалайзер",
+            "goal": "Голос слышнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Стем Vocals и подъём 3–5 кГц: тарелки не тронуты.",
+            "values": [
+              {
+                "control": "Stem",
+                "value": "Vocals"
+              },
+              {
+                "control": "Подъём",
+                "value": "3–5 кГц"
+              },
+              {
+                "control": "Тарелки",
+                "value": "целы"
+              }
+            ]
+          },
+          {
+            "title": "Бас суше",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Стем-эквалайзер",
+            "goal": "Гул уходит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Стем Bass и срез 60–100 Гц: низ чистый.",
+            "values": [
+              {
+                "control": "Stem",
+                "value": "Bass"
+              },
+              {
+                "control": "Срез",
+                "value": "60–100 Гц"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны назад",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Стем-эквалайзер",
+            "goal": "Вокал главнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Стем Drums с малым срезом середины: барабаны уступают.",
+            "values": [
+              {
+                "control": "Stem",
+                "value": "Drums"
+              },
+              {
+                "control": "Срез",
+                "value": "середина"
+              },
+              {
+                "control": "Баланс",
+                "value": "к вокалу"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -374378,7 +377248,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Stem EQ — эквализация стемов внутри стерео-микса. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-vintage-eq",
@@ -374443,7 +377323,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Vintage EQ — простой аналоговый эквалайзер с тремя полосами: низ, середина и верх. Boost и Atten работают как на железе, Frequency выбирает область. Mix добавляет параллельную обработку, сохраняя детали.",
+        "whyChoose": "Аналоговая трёхполосная правка: быстро и музыкально.",
+        "bestFor": [
+          "Мастер-лак",
+          "Вокал и инструменты",
+          "Ретро-характер"
+        ],
+        "notFor": [
+          "Точная параметрика",
+          "Хирургические срезы"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Vintage EQ по официальной документации: три полосы (Low, Mid, High), Boost/Atten, Frequency, Mix, Output.",
+        "settings": [
+          {
+            "title": "Музыкальный баланс",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Эквалайзер",
+            "goal": "Тон приятнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Low +0.5 дБ и High +0.5 дБ, середина ровно.",
+            "values": [
+              {
+                "control": "Low",
+                "value": "+0.5 дБ"
+              },
+              {
+                "control": "High",
+                "value": "+0.5 дБ"
+              },
+              {
+                "control": "Mid",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "title": "Убрать жёсткость",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Эквалайзер",
+            "goal": "Середина мягче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Mid Atten на 1–2 кГц слегка вниз.",
+            "values": [
+              {
+                "control": "Mid",
+                "value": "−"
+              },
+              {
+                "control": "Частота",
+                "value": "1–2 кГц"
+              },
+              {
+                "control": "Жёсткость",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Параллельно",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Эквалайзер",
+            "goal": "Детали сохранены.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Mix 50%: EQ добавляется к сухому сигналу.",
+            "values": [
+              {
+                "control": "Mix",
+                "value": "50%"
+              },
+              {
+                "control": "Детали",
+                "value": "целы"
+              },
+              {
+                "control": "Окраска",
+                "value": "умеренная"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -374451,7 +377417,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Vintage EQ — трёхполосный аналоговый эквалайзер. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-imager",
@@ -374516,13 +377492,109 @@
               "tooFar": "Фазовые артефакты — убавьте."
             }
           ]
-        }
+        },
+        "fullDescription": "Imager управляет шириной в четырёх полосах: низ можно оставить моно, верх расширить. Stereoize добавляет стороне сигнала, Width меняет соотношение mid/side. Режимы помогают сохранить центр и моно-совместимость.",
+        "whyChoose": "Стерео по полосам: шире верх, центр и низ под контролем.",
+        "bestFor": [
+          "Мастеринг",
+          "Синты и гитары",
+          "Ширина микса"
+        ],
+        "notFor": [
+          "Моно-материал",
+          "Точная M/S-работа"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Imager по официальной документации: 4 полосы, Width, Stereoize, режимы, Output.",
+        "settings": [
+          {
+            "title": "Низ в моно",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Стерео",
+            "goal": "Низ собран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Полоса низа в моно, верх расширен: центр крепкий.",
+            "values": [
+              {
+                "control": "Низ",
+                "value": "моно"
+              },
+              {
+                "control": "Верх",
+                "value": "шире"
+              },
+              {
+                "control": "Центр",
+                "value": "крепкий"
+              }
+            ]
+          },
+          {
+            "title": "Шире верх",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Стерео",
+            "goal": "Воздух шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Width выше только на верхней полосе.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "верх"
+              },
+              {
+                "control": "Width",
+                "value": "+"
+              },
+              {
+                "control": "Воздух",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Моно-проверка",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Стерео",
+            "goal": "Сумма не проваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Проверяйте в моно: слишком широкий верх теряется.",
+            "values": [
+              {
+                "control": "Моно",
+                "value": "проверка"
+              },
+              {
+                "control": "Провал",
+                "value": "контроль"
+              },
+              {
+                "control": "Ширина",
+                "value": "умеренно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Imager — стерео-образ по полосам. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-neutron-5-exciter",
@@ -374587,7 +377659,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Exciter добавляет гармоники в четыре полосы: четыре типа сатурации и четыре типа дисторшн смешиваются между собой. 4x оверсэмплинг, Amount по полосам, Mix на выходе. Воздух и плотность с разным характером.",
+        "whyChoose": "Гармоники по полосам: от воздуха до плотного драйва.",
+        "bestFor": [
+          "Вокал и гитары",
+          "Барабаны и бас",
+          "Синты"
+        ],
+        "notFor": [
+          "Прозрачная динамика",
+          "Мастер-лимитирование"
+        ],
+        "placement": "Модуль Neutron или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Exciter по официальной документации: 4 полосы, 4 типа сатурации и 4 типа дисторшн, Amount, Blend, 4x oversampling, Mix.",
+        "settings": [
+          {
+            "title": "Воздух",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Сатурация",
+            "goal": "Верх открыт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Верхняя полоса, тип Tube и малый Amount.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "верх"
+              },
+              {
+                "control": "Тип",
+                "value": "Tube"
+              },
+              {
+                "control": "Amount",
+                "value": "малый"
+              }
+            ]
+          },
+          {
+            "title": "Плотность",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Сатурация",
+            "goal": "Звук весомее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Средняя полоса, тип Tape и Amount умеренно.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "середина"
+              },
+              {
+                "control": "Тип",
+                "value": "Tape"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Драйв",
+            "source": "Официальная документация iZotope Neutron 5",
+            "task": "Сатурация",
+            "goal": "Агрессивный характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Neutron или отдельный плагин.",
+            "settingsText": "Тип дисторшн и Blend выше: грязь контролируется Mix.",
+            "values": [
+              {
+                "control": "Тип",
+                "value": "дисторшн"
+              },
+              {
+                "control": "Blend",
+                "value": "выше"
+              },
+              {
+                "control": "Грязь",
+                "value": "контроль"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -374595,7 +377753,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/neutron",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/neutron5",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Neutron 5 Exciter — многополосная сатурация. Параметры сверены с официальной документацией Neutron 5."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12-exciter",
@@ -374660,7 +377828,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Exciter добавляет гармоники в четыре полосы: Amount задаёт силу, Blend смешивает типы, Mode выбирает характер — Tube, Tape или Micro. Mix оставляет сухой сигнал. Воздух и присутствие без обычного подъёма EQ.",
+        "whyChoose": "Гармоники по полосам: воздух и присутствие с характером.",
+        "bestFor": [
+          "Вокал и гитары",
+          "Мастер-лак",
+          "Синты"
+        ],
+        "notFor": [
+          "Прозрачная тональная правка",
+          "Сильная дисторшн"
+        ],
+        "placement": "Модуль Ozone или отдельный плагин.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Exciter по официальной документации: 4 полосы, Amount, Blend, Mode (Tube/Tape/Micro), Mix, Output.",
+        "settings": [
+          {
+            "title": "Воздух",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Гармоники",
+            "goal": "Верх открыт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Верхняя полоса с Amount малым и Mode Tube: мягкий воздух.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "верх"
+              },
+              {
+                "control": "Amount",
+                "value": "малый"
+              },
+              {
+                "control": "Mode",
+                "value": "Tube"
+              }
+            ]
+          },
+          {
+            "title": "Присутствие",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Гармоники",
+            "goal": "Инструмент вперёд.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Средне-верхняя полоса с Mode Tape: плотное присутствие.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "средне-верх"
+              },
+              {
+                "control": "Mode",
+                "value": "Tape"
+              },
+              {
+                "control": "Присутствие",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Микродрайв",
+            "source": "Официальная документация iZotope Ozone 12",
+            "task": "Гармоники",
+            "goal": "Плотность без яркости.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Модуль Ozone или отдельный плагин.",
+            "settingsText": "Mode Micro и Blend ниже: тонкая окраска.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Micro"
+              },
+              {
+                "control": "Blend",
+                "value": "ниже"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -374668,7 +377922,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "iZotope",
+        "productPage": "https://www.izotope.com/products/ozone-advanced",
+        "vendorSite": "https://www.izotope.com",
+        "manualHub": "https://help.izotope.com/docs/ozone12",
+        "referenceType": "Official product page and help documentation",
+        "verifiedOn": "2026-11-10",
+        "note": "Ozone 12 Exciter — многополосное возбуждение гармоник. Параметры сверены с официальной документацией Ozone 12."
+      },
+      "unified": true
     },
     {
       "id": "auto-fabfilter-pro-c-3",
@@ -407089,7 +410353,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 1043,
+    "unifiedDepth": 1077,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -407110,6 +410374,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1043/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1077/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
