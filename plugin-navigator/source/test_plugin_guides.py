@@ -5,14 +5,30 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB['version'] == '3.4.0'
+assert DB['version'] == '3.5.0'
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
 assert len(auto) == DB['coverage']['autoCards'] == 1178
-# 3.4.0: карточки-гайды есть у всех 1543 плагинов (кампания «простым языком» завершена).
+# 3.5.0: карточки-гайды есть у всех 1543 плагинов (кампания «простым языком» завершена).
 assert DB['coverage']['pluginGuides'] == 1543
 assert DB['coverage']['productSpecificControlMaps'] >= 80
+# 3.5.0: маркеры (сложность/статус/характеры) есть у всех 1543 плагинов.
+MARKERS = json.loads((ROOT / 'plugin_markers.json').read_text(encoding='utf-8'))
+mp = MARKERS['plugins']
+assert len(mp) == 1543
+assert set(mp) == {p['name'] for p in plugins}
+assert DB['coverage']['markers'] == 1543
+LEVELS = {'simple', 'medium', 'complex'}
+STATUS = {'legend', 'golden', 'gem', 'workhorse'}
+CHARS = {'pro', 'unusual', 'color', 'swiss'}
+for p in plugins:
+    m = p.get('markers')
+    assert m, p['name']
+    assert m['level'] in LEVELS, p['name']
+    assert m['status'] in STATUS, p['name']
+    assert isinstance(m['chars'], list) and len(m['chars']) <= 2 and set(m['chars']) <= CHARS, p['name']
+    assert set(m) == {'level', 'status', 'chars'}, p['name']
 
 status = Counter()
 settings_status = Counter()
@@ -133,7 +149,7 @@ print({
 })
 
 # Авто-карточки (3.1.0-3.2.0): из отчёта Cubase пользователя.
-# 3.4.0: каждая получила полный гайд «простым языком» (guide.plain — what/why/hear/diff/
+# 3.5.0: каждая получила полный гайд «простым языком» (guide.plain — what/why/hear/diff/
 # sources/controls), но НЕ курированные поля: авто-карточка не выдаёт себя за курированную.
 known_categories = {p['category'] for p in curated}
 for plugin in auto:

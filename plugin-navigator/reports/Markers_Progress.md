@@ -79,3 +79,13 @@ QA-батарея: 0 ошибок (пойманы и исправлены 3 де
 - **HEARS Perfection: gem → workhorse** (нет следов репутации — честная лошадка).
 - Подтверждены: Curves (gem: «лучше Soothe» — слишком молодые для golden), Gem FUSE/OTD-2 (восторги), Knif Soma (SOS купил железо), TOMO LISA («не копия копии»), Natalus («рядом с SOMA»), OptoMax, KORG Gadget (нишевые), бутики.
 Все 45 флагов сняты. Финал: legend 197 / golden 194 / gem 566 / workhorse 586. QA: 0 ошибок.
+
+## РЕЛИЗ 3.5.0 — 31.10.2026
+
+Интеграция и выпуск:
+- build_plugin_navigator.py: инъекция маркеров (плагин → markers{level,status,chars}), markerLabels в DATA, coverage.markers/Levels/Status, mode-строка; бейджи на карточках каталога (сложность+статус) и в детальной карточке (все три оси + подсказка LEVEL_HINT); фильтр сложности (levelFilter) в обеих ветках filters() + сбросы (clearBtn, ИИ-каталог, set_filter); CSS 8 новых классов бейджей; поиск понимает ключи legend/golden/gem/workhorse/simple и др.
+- Тесты: test_plugin_guides (версия 3.5.0 + маркерные инварианты: 1543, словари, ровно один level/status, chars ≤2), ui-test-v2.js (маркеры в app data), test_user_guide (2 новых токена), версии во всех файлах побампаны.
+- User Guide: подразделы «Фильтр по сложности (3.5.0)» (секция 8) и «Маркеры: сложность, статус, характеры (3.5.0)» (секция 9).
+- README.md: версия, файлы, раздел «Новое в 3.5.0». README_RU.txt: версия + блок «НОВОЕ В 3.5.0». Отчёт Plugin_Navigator_v3.5.0_Local_AI_Report.md создан.
+- Сборка: build_and_test.py ПОЛНОСТЬЮ PASS (html 16 581 658 б, sha256 aa8128b0…; markers 1543); build_windows.py: Windows x64 zip + Download.zip (7 358 350 б) + CHECKSUMS (все суммы сверены по трём корням).
+- 3.4.0 архивирована git mv в versions/.
