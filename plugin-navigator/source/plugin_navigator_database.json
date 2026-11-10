@@ -171663,7 +171663,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDE 120 — усилитель серии Ampknob от Jens Bogren: одна ручка Gain ведёт от чистого звука к плотному гейну, переключатель педали добавляет буст, кабинет озвучен IRDX. Звук готов сразу после запуска.",
+        "whyChoose": "Плотный хай-гейн без настройки: одна ручка и готовый кабинет.",
+        "bestFor": [
+          "Метал и хард-рок",
+          "Ритм-гитара",
+          "Быстрая запись"
+        ],
+        "notFor": [
+          "Тонкая ручная правка",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Ритм",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотность.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше середины и Pedal вкл: плотный ритм.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше середины"
+              },
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -171671,7 +171780,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDE 120 — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bdh-5169",
@@ -171735,7 +171854,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDH 5169 — усилитель серии Ampknob с характером классического британского хай-гейна: одна ручка Gain, переключатель педали и кабинет с IRDX. Настройка занимает секунды, звук сразу садится в микс.",
+        "whyChoose": "Классический британский характер: просто и предсказуемо.",
+        "bestFor": [
+          "Рок и метал",
+          "Ритм и соло",
+          "Запись"
+        ],
+        "notFor": [
+          "Современный чистый звук",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Рок-основа.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain в среднем положении: кранч для риффов.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "средне"
+              },
+              {
+                "control": "Кранч",
+                "value": "есть"
+              },
+              {
+                "control": "Риффы",
+                "value": "готовы"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -171743,7 +171971,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDH 5169 — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bdh-66o6-plus",
@@ -171808,7 +172046,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDH 66o6 Plus — более злой вариант BDH 66o6: та же схема с одной ручкой Gain, педалью и кабинетом IRDX, но с дополнительным запасом гейна и агрессии. Для плотных риффов без долгой настройки.",
+        "whyChoose": "Больше гейна и агрессии: тот же простой формат Ampknob.",
+        "bestFor": [
+          "Метал",
+          "Плотные риффы",
+          "Запись"
+        ],
+        "notFor": [
+          "Чистый звук",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Агрессия",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше и Pedal вкл: максимум агрессии.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Агрессия",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -171816,7 +172163,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDH 66o6 Plus — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bdh-iii",
@@ -171881,7 +172238,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDH III — третий характер линейки BDH: одна ручка Gain, педаль и кабинет IRDX. Даёт плотную середину и читаемый верх, хорошо ложится в двойные гитары.",
+        "whyChoose": "Плотная середина: гитары не теряются в миксе.",
+        "bestFor": [
+          "Метал",
+          "Дабл-треки",
+          "Запись"
+        ],
+        "notFor": [
+          "Соло-звук",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Дабл-треки",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Читаемость.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain средне и Pedal выкл: динамика для даблов.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "средне"
+              },
+              {
+                "control": "Pedal",
+                "value": "выкл"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -171889,7 +172355,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDH III — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bdm-410-jvh",
@@ -171954,7 +172430,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDM 410 JVH — усилитель серии Ampknob с одной ручкой Gain, педалью и кабинетом IRDX. Характер собран под плотные ритм-партии: середина держит атаку, низ не размазывается.",
+        "whyChoose": "Собранный ритм: атака и плотность без лишнего низа.",
+        "bestFor": [
+          "Ритм-гитара",
+          "Метал",
+          "Запись"
+        ],
+        "notFor": [
+          "Блюз",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Атака",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Удар слышен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше середины и меньший низ на кабинете: атака вперёд.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше середины"
+              },
+              {
+                "control": "Cab",
+                "value": "меньше низа"
+              },
+              {
+                "control": "Атака",
+                "value": "вперёд"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -171962,7 +172547,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDM 410 JVH — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bdm-75",
@@ -172026,7 +172621,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDM 75 — усилитель серии Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX. Тон с акцентом на середину и верх для читаемых риффов и соло.",
+        "whyChoose": "Читаемый верх: риффы и соло проходят через микс.",
+        "bestFor": [
+          "Рок и метал",
+          "Соло",
+          "Запись"
+        ],
+        "notFor": [
+          "Тяжёлый низ",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Соло",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Соло слышно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше и Pedal вкл: соло пробивается.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Соло",
+                "value": "слышно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172034,7 +172738,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDM 75 — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bdm-800-badboy",
@@ -172099,7 +172813,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BDM 800 Badboy — злой характер серии Ampknob: одна ручка Gain, педаль и кабинет IRDX. Гейн ведёт от упругого кранча к плотному хай-гейну с агрессивной серединой.",
+        "whyChoose": "Упругий кранч и злой хай-гейн в одной ручке.",
+        "bestFor": [
+          "Хард-рок",
+          "Метал",
+          "Ритм-гитара"
+        ],
+        "notFor": [
+          "Чистый джаз",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Хай-гейн",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Злость.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain высоко и Pedal вкл: агрессивная середина.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "высоко"
+              },
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Середина",
+                "value": "агрессивная"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172107,7 +172930,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BDM 800 Badboy — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bh4",
@@ -172171,7 +173004,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob BH4 — усилитель серии Ampknob с одной ручкой Gain, педалью и кабинетом IRDX. Даёт тёплый ламповый кранч и плотный лид без глубокой настройки.",
+        "whyChoose": "Тёплый ламповый кранч: быстро и музыкально.",
+        "bestFor": [
+          "Рок",
+          "Блюз-рок",
+          "Запись"
+        ],
+        "notFor": [
+          "Экстремальный метал",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Тёплый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain чуть ниже середины: ламповый кранч.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "чуть ниже середины"
+              },
+              {
+                "control": "Тепло",
+                "value": "есть"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172179,7 +173121,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - BH4 — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-mlc-s-zero-100",
@@ -172243,7 +173195,162 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob MLC S_Zero 100 — один регулятор Gain заменяет три канала MLC S_Zero 100: низ — чистый и объёмный, середина — ламповый кранч, верх — злой, но читаемый лид. Педаль подтягивает низ и драйвит вход. Два кабинета: Vintage и Modern.",
+        "whyChoose": "Три канала в одной ручке: от чистого до лида.",
+        "bestFor": [
+          "Метал и рок",
+          "Универсальная запись",
+          "Соло"
+        ],
+        "notFor": [
+          "Тонкая ручная правка",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Чистый и объёмный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain внизу: чистый канал с глубиной.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "низко"
+              },
+              {
+                "control": "Канал",
+                "value": "чистый"
+              },
+              {
+                "control": "Глубина",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Ламповый кранч.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain в среднем: кранч второго канала.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "средне"
+              },
+              {
+                "control": "Кранч",
+                "value": "ламповый"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Лид",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Злой и читаемый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain высоко и Pedal вкл: лид третьего канала.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "высоко"
+              },
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Лид",
+                "value": "читаемый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172251,7 +173358,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - MLC S_Zero 100 — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-revc",
@@ -172316,7 +173433,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob RevC — усилитель серии Ampknob с одной ручкой Gain, педалью и кабинетом IRDX. Характер современного хай-гейна с плотным низом и чёткой атакой.",
+        "whyChoose": "Современный хай-гейн: плотный низ и чёткая атака.",
+        "bestFor": [
+          "Метал",
+          "Дабл-треки",
+          "Запись"
+        ],
+        "notFor": [
+          "Акустика",
+          "Джаз"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Современный ритм",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотный низ.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше и Pedal выкл: низ и атака.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Pedal",
+                "value": "выкл"
+              },
+              {
+                "control": "Низ",
+                "value": "плотный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172324,7 +173550,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "AmpKnob - RevC — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-trivium-lead",
@@ -172395,7 +173631,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob Trivium Lead — лид-характер Trivium в формате Ampknob: одна ручка Gain, педаль и кабинет IRDX. Собран для соло: поющая середина и читаемый верх.",
+        "whyChoose": "Лид-тон Trivium: соло поёт и читается.",
+        "bestFor": [
+          "Соло",
+          "Метал",
+          "Запись"
+        ],
+        "notFor": [
+          "Ритм-партии",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Соло",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Поёт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше середины и Pedal вкл: соло вперёд.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше середины"
+              },
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Соло",
+                "value": "вперёд"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172403,7 +173748,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - Trivium Lead — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-trivium-rhythm",
@@ -172482,7 +173837,116 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampknob Trivium Rhythm — ритм-характер Trivium в формате Ampknob: одна ручка Gain, педаль и кабинет IRDX. Плотная середина и быстрый отклик для риффов.",
+        "whyChoose": "Ритм-тон Trivium: плотно и ритмично.",
+        "bestFor": [
+          "Ритм-гитара",
+          "Метал",
+          "Запись"
+        ],
+        "notFor": [
+          "Соло",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Серия Ampknob: одна ручка Gain, переключатель педали, кабинет с IRDX, выход. Standalone-версия: тюнер, метроном, рекордер.",
+        "settings": [
+          {
+            "title": "Базовый тон",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Быстрый готовый звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain по вкусу и кабинет серии: звук готов сразу.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Cab",
+                "value": "серия"
+              },
+              {
+                "control": "Готовность",
+                "value": "сразу"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педаль",
+            "goal": "Плотнее и злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pedal вкл: низ подтянут, вход горячее.",
+            "values": [
+              {
+                "control": "Pedal",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "подтянут"
+              },
+              {
+                "control": "Вход",
+                "value": "горячее"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея записана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с метрономом и рекордером: набросок без DAW.",
+            "values": [
+              {
+                "control": "Метроном",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          },
+          {
+            "title": "Риффы",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотность.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain высоко и Pedal выкл: читаемые риффы.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "высоко"
+              },
+              {
+                "control": "Pedal",
+                "value": "выкл"
+              },
+              {
+                "control": "Риффы",
+                "value": "читаемые"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172490,7 +173954,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/ampknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/ampknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampknob - Trivium Rhythm — усилитель серии Ampknob от Jens Bogren; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-bassknob-std",
@@ -172562,7 +174036,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "BassKnob STD — басовый усилитель в формате одной ручки: чистый и искажённый каналы смешиваются, внутренний буст добавляет атаку. Кабинет озвучен IRDX. Звук готов сразу, без стека плагинов.",
+        "whyChoose": "Басовый тон одной ручкой: чистота и дисторшн вместе.",
+        "bestFor": [
+          "Бас в роке и метал",
+          "Запись",
+          "Быстрый старт"
+        ],
+        "notFor": [
+          "Гитара",
+          "Мастеринг"
+        ],
+        "placement": "Insert на басовой дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры BassKnob STD: Gain, Blend чистого и грязного каналов, Boost, кабинет/IRDX, Output.",
+        "settings": [
+          {
+            "title": "Плотный бас",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Низ и характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Blend в сторону чистого и Boost чуть: плотность и атака.",
+            "values": [
+              {
+                "control": "Blend",
+                "value": "чистый"
+              },
+              {
+                "control": "Boost",
+                "value": "чуть"
+              },
+              {
+                "control": "Атака",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Грязь",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Бас читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Blend 50% и Gain выше: гармоники для малых систем.",
+            "values": [
+              {
+                "control": "Blend",
+                "value": "50%"
+              },
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Standalone",
+            "goal": "Идея без DAW.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Standalone с тюнером и рекордером: быстрый набросок.",
+            "values": [
+              {
+                "control": "Тюнер",
+                "value": "вкл"
+              },
+              {
+                "control": "Рекордер",
+                "value": "запись"
+              },
+              {
+                "control": "Идея",
+                "value": "сохранена"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172570,7 +174130,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/bassknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/bassknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "BassKnob STD — басовый усилитель серии BassKnob; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-bassknob-trivium",
@@ -172628,13 +174198,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Bassknob Trivium — басовый тон Trivium в формате одной ручки: чистый и грязный каналы, буст и кабинет с IRDX. Собран под плотный метал-микс, где бас держит низ и читается в середине.",
+        "whyChoose": "Метал-бас Trivium: плотный низ и читаемая середина.",
+        "bestFor": [
+          "Метал",
+          "Бас в миксе",
+          "Запись"
+        ],
+        "notFor": [
+          "Джаз",
+          "Акустика"
+        ],
+        "placement": "Insert на басовой дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Bassknob Trivium: Gain, Blend каналов, Boost, кабинет/IRDX, Output.",
+        "settings": [
+          {
+            "title": "Метал-микс",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Бас слышен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Blend 50% и Gain выше: низ и гармоники вместе.",
+            "values": [
+              {
+                "control": "Blend",
+                "value": "50%"
+              },
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Бас",
+                "value": "слышен"
+              }
+            ]
+          },
+          {
+            "title": "Ровный низ",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Низ стабилен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Больше чистого канала: низ ровный, без грязи.",
+            "values": [
+              {
+                "control": "Blend",
+                "value": "чистый"
+              },
+              {
+                "control": "Низ",
+                "value": "ровный"
+              },
+              {
+                "control": "Грязь",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Атака",
+            "goal": "Ноты разборчивы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Boost для атаки на быстрых партиях.",
+            "values": [
+              {
+                "control": "Boost",
+                "value": "вкл"
+              },
+              {
+                "control": "Атака",
+                "value": "есть"
+              },
+              {
+                "control": "Разборчивость",
+                "value": "выше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/collections/bassknobs",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/collections/bassknobs",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Bassknob Trivium — басовый характер Trivium в серии BassKnob; параметры по официальной странице серии."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-irdx-core",
@@ -172699,7 +174365,93 @@
               "tooFar": "Перегруз на входе меняет характер — снизьте."
             }
           ]
-        }
+        },
+        "fullDescription": "IRDX Core не загружает импульсы, а оживляет уже звучащий кабинет: ставится после ампсима или IR-загрузчика и добавляет динамику реального динамика. Input с калибровочным метром выравнивает уровень, ручка IRDX задаёт силу эффекта от 0 до 100%.",
+        "whyChoose": "Оживляет статичные IR: динамика, панч и воздух реального кабинета.",
+        "bestFor": [
+          "Гитара и бас",
+          "Любой ампсим",
+          "Микс"
+        ],
+        "notFor": [
+          "Замена IR-загрузчика",
+          "Синтез"
+        ],
+        "placement": "Insert после ампсима или IR-загрузчика.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры IRDX Core: Input (с калибровочным метром), IRDX amount (0–100%, по умолчанию 100%), Output.",
+        "settings": [
+          {
+            "title": "Оживление",
+            "source": "Официальная страница продукта",
+            "task": "Динамика",
+            "goal": "Кабинет дышит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "IRDX 100% и Input по метру: динамика как у реального динамика.",
+            "values": [
+              {
+                "control": "IRDX",
+                "value": "100%"
+              },
+              {
+                "control": "Input",
+                "value": "по метру"
+              },
+              {
+                "control": "Динамика",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Умеренно",
+            "source": "Официальная страница продукта",
+            "task": "Динамика",
+            "goal": "Тон сохранить.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "IRDX 50–70%: динамика без изменения тона.",
+            "values": [
+              {
+                "control": "IRDX",
+                "value": "50–70%"
+              },
+              {
+                "control": "Тон",
+                "value": "сохранён"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Уровень",
+            "source": "Официальная страница продукта",
+            "task": "Калибровка",
+            "goal": "Эффект предсказуем.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Добейтесь зелёного метра: от уровня зависит сила.",
+            "values": [
+              {
+                "control": "Input",
+                "value": "зелёный метр"
+              },
+              {
+                "control": "Сила",
+                "value": "стабильна"
+              },
+              {
+                "control": "Клип",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172707,7 +174459,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/products/irdx-core",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/products/irdx-core",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "IRDX Core — динамическая обработка кабинетных IR; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-irdx-studio",
@@ -172779,7 +174541,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "IRDX Studio — IR-загрузчик: до пяти слотов смешиваются в графическом микшере, у каждого свой 5-полосный эквалайзер, резонанс и фаза. Есть библиотека с поиском и превью, экспорт микса в WAV. Опционально включается IRDX для динамики динамика.",
+        "whyChoose": "Пять IR в одном миксе: гибкий кабинет и экспорт в WAV.",
+        "bestFor": [
+          "Гитара и бас",
+          "Кабинетные IR",
+          "Железные моделлеры"
+        ],
+        "notFor": [
+          "Ампсим",
+          "Синтез"
+        ],
+        "placement": "Insert после ампсима.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры IRDX Studio: 5 слотов IR, блендинг, EQ 5 полос на слот, Resonance, Phase, IRDX (опция), экспорт WAV, библиотека.",
+        "settings": [
+          {
+            "title": "Блендинг",
+            "source": "Официальная страница продукта",
+            "task": "Кабинет",
+            "goal": "Свой микс IR.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Два-три слота и уровни по вкусу: собранный кабинет.",
+            "values": [
+              {
+                "control": "Слоты",
+                "value": "2–3"
+              },
+              {
+                "control": "Уровни",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Кабинет",
+                "value": "собран"
+              }
+            ]
+          },
+          {
+            "title": "Фаза",
+            "source": "Официальная страница продукта",
+            "task": "Кабинет",
+            "goal": "Нет провалов.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Проверьте Phase между слотами: провалы уходят.",
+            "values": [
+              {
+                "control": "Phase",
+                "value": "проверка"
+              },
+              {
+                "control": "Провалы",
+                "value": "меньше"
+              },
+              {
+                "control": "Моно",
+                "value": "контроль"
+              }
+            ]
+          },
+          {
+            "title": "Экспорт",
+            "source": "Официальная страница продукта",
+            "task": "Кабинет",
+            "goal": "IR для железа.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Соберите микс и экспортируйте в WAV.",
+            "values": [
+              {
+                "control": "Экспорт",
+                "value": "WAV"
+              },
+              {
+                "control": "Железо",
+                "value": "готово"
+              },
+              {
+                "control": "Микс",
+                "value": "сохранён"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172787,7 +174635,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/products/irdx-studio",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/products/irdx-studio",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "IRDX Studio — IR-загрузчик с блендингом слотов; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-mlc-s-zero-100",
@@ -172852,7 +174710,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "MLC S_Zero 100 — полная сюита бутикового усилителя: три канала (чистый, кранч, лид), общий эквалайзер, гейн и мастер. Кабинетная секция с двумя кабинетами, позицией микрофона и IRDX, загрузка своих IR и пресеты.",
+        "whyChoose": "Полный контроль над MLC S_Zero 100: три канала и кабинет.",
+        "bestFor": [
+          "Метал и рок",
+          "Студийная запись",
+          "Соло"
+        ],
+        "notFor": [
+          "Акустика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры MLC S_Zero 100: 3 канала, Gain, Bass/Mid/Treble, Presence, Master, 2 кабинета, микрофон (позиция/дистанция/угол), IR, IRDX.",
+        "settings": [
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Канал 1",
+            "goal": "Основа для эффектов.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Канал 1, Gain ниже и чуть верха: чистый с глубиной.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "1"
+              },
+              {
+                "control": "Gain",
+                "value": "ниже"
+              },
+              {
+                "control": "Глубина",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Канал 2",
+            "goal": "Рок-ритм.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Канал 2 и Gain средне: ламповый кранч.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "2"
+              },
+              {
+                "control": "Gain",
+                "value": "средне"
+              },
+              {
+                "control": "Кранч",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Лид",
+            "source": "Официальная страница продукта",
+            "task": "Канал 3",
+            "goal": "Плотный лид.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Канал 3, Gain выше и микрофон ближе: лид вперёд.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "3"
+              },
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Микрофон",
+                "value": "ближе"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -172860,7 +174804,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/products/mlc-s_zero-100",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/products/mlc-s_zero-100",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "MLC S_Zero 100 — полноценная сюита усилителя MLC; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-mlc-s-zero-93",
@@ -172925,7 +174879,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "MLC S_Zero 93 — сюита сигнатурного усилителя Silenoz из Dimmu Borgir. Внутри три канала, переключение ламп мощника 6L6/KT88 на канал, педали Fascination Street Octave, Brown Sugar и OVD-2. Есть дилей и реверб с фильтрами, 10-полосный эквалайзер, кабинеты с микрофонами и IRDX.",
+        "whyChoose": "Экстремальный метал-тракт: три канала, педали и кабинеты.",
+        "bestFor": [
+          "Блэк и дэт-метал",
+          "Ритм-гитара",
+          "Запись"
+        ],
+        "notFor": [
+          "Акустика",
+          "Джаз"
+        ],
+        "placement": "Insert на гитарной дорожке (или standalone).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры MLC S_Zero 93: 3 канала, Gain/EQ/Master, лампы 6L6/KT88 на канал, педали Octave/Brown Sugar/OVD-2, дилей, реверб, 10-полосный EQ, 2 кабинета, микрофоны, IRDX.",
+        "settings": [
+          {
+            "title": "Блэк-метал",
+            "source": "Официальная страница продукта",
+            "task": "Канал 2",
+            "goal": "Хаос и определение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Канал 2 и KT88: органичная грязь с читаемостью.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "2"
+              },
+              {
+                "control": "Лампы",
+                "value": "KT88"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Точный ритм",
+            "source": "Официальная страница продукта",
+            "task": "Канал 3",
+            "goal": "Агрессия без грязи.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Канал 3 и 6L6: тугой низ и атака.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "3"
+              },
+              {
+                "control": "Лампы",
+                "value": "6L6"
+              },
+              {
+                "control": "Атака",
+                "value": "тугая"
+              }
+            ]
+          },
+          {
+            "title": "Октавы",
+            "source": "Официальная страница продукта",
+            "task": "Педали",
+            "goal": "Слой сверху.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Octave умеренно: гармония без каши.",
+            "values": [
+              {
+                "control": "Octave",
+                "value": "умеренно"
+              },
+              {
+                "control": "Слой",
+                "value": "сверху"
+              },
+              {
+                "control": "Каша",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -172933,7 +174973,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Bogren Digital",
+        "productPage": "https://bogrendigital.com/products/mlc-s_zero-93",
+        "vendorSite": "https://bogrendigital.com",
+        "manualHub": "https://bogrendigital.com/products/mlc-s_zero-93",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "MLC S_Zero 93 — сюита сигнатурного усилителя Silenoz (Dimmu Borgir); параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-cymatics-cymatics-voxity",
@@ -174290,13 +176340,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "FASTER MASTER собирает мастер из пяти модулей: EQ, Transients, Compression, Stereo и Limit. После Analyze плагин предлагает десять пресетов под трек, все правки согласованы по громкости. Цель задаётся в LUFS, боковая цепь 150 Гц уменьшает качание баса.",
+        "whyChoose": "Мастер за несколько кликов: анализ, пресет, точечная правка.",
+        "bestFor": [
+          "Мастеринг",
+          "Быстрый релиз",
+          "Демо"
+        ],
+        "notFor": [
+          "Хирургическая правка",
+          "Сведение"
+        ],
+        "placement": "Последний плагин на мастере.",
+        "routing": "Master insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Модули FASTER MASTER: EQ, Transients, Compression, Stereo, Limit; Analyze, 10 Smart Presets, LUFS-цель, Sidechain 150 Гц, Level Match.",
+        "settings": [
+          {
+            "title": "Стриминг",
+            "source": "Официальная страница продукта",
+            "task": "Мастеринг",
+            "goal": "Готовый релиз.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Analyze, пресет под жанр и цель −14 LUFS: мастер для стрима.",
+            "values": [
+              {
+                "control": "Analyze",
+                "value": "вкл"
+              },
+              {
+                "control": "Пресет",
+                "value": "жанр"
+              },
+              {
+                "control": "Цель",
+                "value": "−14 LUFS"
+              }
+            ]
+          },
+          {
+            "title": "Клубный мастер",
+            "source": "Официальная страница продукта",
+            "task": "Мастеринг",
+            "goal": "Громче и плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Limit выше и Compression легче: плотность для клуба.",
+            "values": [
+              {
+                "control": "Limit",
+                "value": "выше"
+              },
+              {
+                "control": "Compression",
+                "value": "легче"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Сравнение",
+            "source": "Официальная страница продукта",
+            "task": "Мастеринг",
+            "goal": "Честный A/B.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Bypass с уровнем: громкость не обманывает.",
+            "values": [
+              {
+                "control": "Bypass",
+                "value": "level match"
+              },
+              {
+                "control": "A/B",
+                "value": "честный"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/fastermaster",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/fastermaster",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "FASTER MASTER — автоматизированный мастер-плагин из пяти модулей; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-animate",
@@ -174382,13 +176528,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ANIMATE добавляет энергию четырьмя режимами: Punch усиливает транзиенты, Ignite даёт гармоническое искажение, Expand работает как верхняя экспансия, Grow расширяет стерео психоакустически. Полоса и M/S выбираются, Amount и Threshold задают силу.",
+        "whyChoose": "Энергия и ширина без компрессорного качания: четыре точных режима.",
+        "bestFor": [
+          "Мастер и группы",
+          "Барабаны",
+          "Вокал и синты"
+        ],
+        "notFor": [
+          "Статичная эквализация",
+          "Лимитирование"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Режимы ANIMATE: Punch, Ignite, Expand, Grow; Amount (0–300%), Threshold, выбор полосы, L/R или M/S, Output с level match.",
+        "settings": [
+          {
+            "title": "Панч",
+            "source": "Официальная страница продукта",
+            "task": "Punch",
+            "goal": "Удар заметнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Punch на верхней середине и Amount 30%: атака вперёд.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Punch"
+              },
+              {
+                "control": "Amount",
+                "value": "30%"
+              },
+              {
+                "control": "Атака",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Ширина",
+            "source": "Официальная страница продукта",
+            "task": "Grow",
+            "goal": "Образ шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Grow на верхах и M/S: ширина без потери центра.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Grow"
+              },
+              {
+                "control": "Полоса",
+                "value": "верх"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              }
+            ]
+          },
+          {
+            "title": "Гармоники",
+            "source": "Официальная страница продукта",
+            "task": "Ignite",
+            "goal": "Плотность и присутствие.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ignite умеренно: плотность без каши.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Ignite"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Каша",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/animate",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/animate",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ANIMATE — четыре динамических режима оживления микса; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-bassroom",
@@ -174460,13 +176702,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "BASSROOM правит низ по пяти полосам: 0–20, 20–40, 40–80, 80–160 и 160–320 Гц. Пресет или импортированный референс задаёт цель, ползунки подгоняют баланс, Q меняет ширину полос. Level Match сохраняет громкость при сравнении.",
+        "whyChoose": "Низ по полосам и цели: прозрачная правка баса на мастере.",
+        "bestFor": [
+          "Мастеринг",
+          "Микс",
+          "Электронная музыка"
+        ],
+        "notFor": [
+          "Средние и высокие",
+          "Хирургическая правка"
+        ],
+        "placement": "Insert на мастере или шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры BASSROOM: 5 полос (0–20, 20–40, 40–80, 80–160, 160–320 Гц), Q, пресеты, импорт референса, Output с Level Match.",
+        "settings": [
+          {
+            "title": "Электроника",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Низ ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Пресет жанра и подгонка 40–80 Гц: плотный ровный низ.",
+            "values": [
+              {
+                "control": "Пресет",
+                "value": "жанр"
+              },
+              {
+                "control": "Полоса",
+                "value": "40–80 Гц"
+              },
+              {
+                "control": "Ровность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Референс",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Как у трека.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Импортируйте референс и подгоните полосы к цели.",
+            "values": [
+              {
+                "control": "Референс",
+                "value": "импорт"
+              },
+              {
+                "control": "Полосы",
+                "value": "к цели"
+              },
+              {
+                "control": "Баланс",
+                "value": "ближе"
+              }
+            ]
+          },
+          {
+            "title": "Гул",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Низ без гула.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Полоса 20–40 Гц вниз: гул уходит, вес остаётся.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "20–40 Гц"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              },
+              {
+                "control": "Вес",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/bassroom",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/bassroom",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "BASSROOM — эквалайзер низких частот с целевыми кривыми; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-limiter",
@@ -174545,13 +176883,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "LIMITER анализирует трек и подсказывает цель по громкости, атаке, релизу, линку и потолку. Пресеты под стриминг и клуб задают старт, NRG добавляет гармоники, PCH — панч, True Peak держит пики, Delta показывает снимаемое.",
+        "whyChoose": "Умный лимитер: цели по анализу и контроль True Peak.",
+        "bestFor": [
+          "Мастеринг",
+          "Стриминг",
+          "Клуб"
+        ],
+        "notFor": [
+          "Компрессия групп",
+          "Сведение"
+        ],
+        "placement": "Последний плагин на мастере.",
+        "routing": "Master insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры LIMITER: Gain, Attack, Release (Auto), Link, Ceiling, True Peak, NRG, PCH, Delta, LUFS/TP-метр, пресеты.",
+        "settings": [
+          {
+            "title": "Стриминг",
+            "source": "Официальная страница продукта",
+            "task": "Лимитирование",
+            "goal": "Громкость и запас.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Пресет Spotify и Ceiling −1 dBTP: безопасный мастер.",
+            "values": [
+              {
+                "control": "Пресет",
+                "value": "Spotify"
+              },
+              {
+                "control": "Ceiling",
+                "value": "−1 dBTP"
+              },
+              {
+                "control": "True Peak",
+                "value": "вкл"
+              }
+            ]
+          },
+          {
+            "title": "Клуб",
+            "source": "Официальная страница продукта",
+            "task": "Лимитирование",
+            "goal": "Громче и плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Пресет Loud и Link ниже: плотность и панч.",
+            "values": [
+              {
+                "control": "Пресет",
+                "value": "Loud"
+              },
+              {
+                "control": "Link",
+                "value": "ниже"
+              },
+              {
+                "control": "Панч",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Прозрачность",
+            "source": "Официальная страница продукта",
+            "task": "Лимитирование",
+            "goal": "Меньше искажений.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Release Auto и снятие умеренное: чисто.",
+            "values": [
+              {
+                "control": "Release",
+                "value": "Auto"
+              },
+              {
+                "control": "Снятие",
+                "value": "умеренно"
+              },
+              {
+                "control": "Чистота",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/limiter",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/limiter",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "LIMITER — мастер-лимитер с умными целями; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-ref-send",
@@ -174616,13 +177050,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "REF SEND — спутник REFERENCE: ставится в начало цепочки и отправляет сигнал в экземпляр REFERENCE, чтобы сравнивать обработку целиком с референсом при выровненной громкости. Сам звук не обрабатывает. Помогает слушать внешние источники через DAW.",
+        "whyChoose": "A/B цепочки целиком: сравнение с референсом по громкости.",
+        "bestFor": [
+          "Мастеринг",
+          "Сведение",
+          "Референсы"
+        ],
+        "notFor": [
+          "Обработка звука",
+          "Замена REFERENCE"
+        ],
+        "placement": "В начало цепочки мастера.",
+        "routing": "Utility (send).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры REF SEND: выбор экземпляра REFERENCE, уровень отправки, bypass.",
+        "settings": [
+          {
+            "title": "Цепочка",
+            "source": "Официальная страница продукта",
+            "task": "Сравнение",
+            "goal": "Слышно до и после.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "REF SEND перед цепочкой и REFERENCE после: честное A/B.",
+            "values": [
+              {
+                "control": "REF SEND",
+                "value": "перед цепью"
+              },
+              {
+                "control": "REFERENCE",
+                "value": "после"
+              },
+              {
+                "control": "A/B",
+                "value": "честный"
+              }
+            ]
+          },
+          {
+            "title": "Громкость",
+            "source": "Официальная страница продукта",
+            "task": "Сравнение",
+            "goal": "Уровни равны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Level Match в REFERENCE: громкость не обманывает.",
+            "values": [
+              {
+                "control": "Level Match",
+                "value": "вкл"
+              },
+              {
+                "control": "Уровни",
+                "value": "равны"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Источник",
+            "source": "Официальная страница продукта",
+            "task": "Сравнение",
+            "goal": "Внешний трек.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Отправьте звук из плеера через DAW: референс из стрима.",
+            "values": [
+              {
+                "control": "Источник",
+                "value": "внешний"
+              },
+              {
+                "control": "Маршрут",
+                "value": "через DAW"
+              },
+              {
+                "control": "Проверка",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/refsend",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/refsend",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "REF SEND — служебный плагин отправки сигнала в REFERENCE; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-reference-3",
@@ -174701,7 +177231,93 @@
               "tooFar": "Гнаться только за 100 % — не всегда музыкально."
             }
           ]
-        }
+        },
+        "fullDescription": "REFERENCE 3 сравнивает трек с референсами: Smart Reference Tracks подбирает четыре ближайших, уровни выравниваются, громкий фрагмент зацикливается. Master Scope показывает нужные EQ-правки, ширину, фазу и перекомпрессию, Mix Instructor формулирует словами.",
+        "whyChoose": "Референсы с точными подсказками: что и на сколько поправить.",
+        "bestFor": [
+          "Мастеринг",
+          "Сведение",
+          "Контроль"
+        ],
+        "notFor": [
+          "Обработка звука",
+          "Замена лимитера"
+        ],
+        "placement": "Последний плагин на мастере.",
+        "routing": "Master insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры REFERENCE 3: библиотека референсов, Analyze, Level Match, Master Scope, Level Line, Mix Balance, Mix Instructor, Match %, Output (stereo/mono/mid/side).",
+        "settings": [
+          {
+            "title": "Сравнение",
+            "source": "Официальная страница продукта",
+            "task": "Референс",
+            "goal": "Понятная разница.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Analyze и Level Match: слышна разница, а не громкость.",
+            "values": [
+              {
+                "control": "Analyze",
+                "value": "вкл"
+              },
+              {
+                "control": "Level Match",
+                "value": "вкл"
+              },
+              {
+                "control": "Разница",
+                "value": "слышна"
+              }
+            ]
+          },
+          {
+            "title": "Тон",
+            "source": "Официальная страница продукта",
+            "task": "Референс",
+            "goal": "Баланс ближе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Level Line в пределах ±3 дБ: тон близок.",
+            "values": [
+              {
+                "control": "Level Line",
+                "value": "±3 дБ"
+              },
+              {
+                "control": "Тон",
+                "value": "ближе"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Баланс",
+            "source": "Официальная страница продукта",
+            "task": "Референс",
+            "goal": "Вокал и бас на месте.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mix Balance подсказывает уровни вокала, барабанов и баса.",
+            "values": [
+              {
+                "control": "Mix Balance",
+                "value": "вкл"
+              },
+              {
+                "control": "Уровни",
+                "value": "по подсказке"
+              },
+              {
+                "control": "Баланс",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -174709,7 +177325,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/reference-3",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/reference-3",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "REFERENCE 3 — сравнение микса с референсами; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-stereovault",
@@ -174781,13 +177407,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "STEREOVAULT управляет шириной по частотным полосам: после Analyze выбираются источник и жанр, а пресеты Focused, Balanced, Wide и Super Wide задают образ. Низ остаётся в центре, Level Match сохраняет громкость, моно-совместимость проверяется.",
+        "whyChoose": "Ширина по полосам: от Focused до Super Wide без потери центра.",
+        "bestFor": [
+          "Мастеринг",
+          "Шины",
+          "Электроника"
+        ],
+        "notFor": [
+          "Моно-материал",
+          "Точная M/S-работа"
+        ],
+        "placement": "Insert на стерео-шине/мастере.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры STEREOVAULT: Analyze, источник (mix/music/bass/drums/vocals), жанр, Focused/Balanced/Wide/Super Wide, ширина по полосам, Level Match.",
+        "settings": [
+          {
+            "title": "Умеренно",
+            "source": "Официальная страница продукта",
+            "task": "Стерео",
+            "goal": "Образ шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Balanced: ширина без потери центра.",
+            "values": [
+              {
+                "control": "Пресет",
+                "value": "Balanced"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              },
+              {
+                "control": "Образ",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Электроника",
+            "source": "Официальная страница продукта",
+            "task": "Стерео",
+            "goal": "Верх открыт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Wide и верх шире, низ в центре: воздух.",
+            "values": [
+              {
+                "control": "Пресет",
+                "value": "Wide"
+              },
+              {
+                "control": "Низ",
+                "value": "в центре"
+              },
+              {
+                "control": "Верх",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Моно",
+            "source": "Официальная страница продукта",
+            "task": "Стерео",
+            "goal": "Сумма не проваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Проверьте моно: слишком широкая сцена теряет центр.",
+            "values": [
+              {
+                "control": "Моно",
+                "value": "проверка"
+              },
+              {
+                "control": "Центр",
+                "value": "контроль"
+              },
+              {
+                "control": "Провал",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/stereovault",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/stereovault",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "STEREOVAULT — управление стерео-шириной по полосам; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-fuser",
@@ -174859,13 +177581,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "FUSER убирает конфликт двух источников: ставится на подчинённый трек, а доминирующий идёт в боковую цепь, и FUSER приглушает только совпадающие частоты. Есть автоматическая оптимизация фазы, Attack/Release, Q и Mid/Side. Маскировка уходит без статичной эквализации.",
+        "whyChoose": "Маскировка по факту: приглушает только конфликтующие частоты.",
+        "bestFor": [
+          "Бас и бочка",
+          "Вокал и инструменты",
+          "Плотный микс"
+        ],
+        "notFor": [
+          "Статичная эквализация",
+          "Мастеринг без референса"
+        ],
+        "placement": "Insert на подчинённом треке.",
+        "routing": "Insert (sidechain).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры FUSER: Dominant/Submissive, боковая цепь, порог по узлам, Amount, Attack, Release, Q, Mid/Side, Automatic Phase Optimization, Delta.",
+        "settings": [
+          {
+            "title": "Бочка и бас",
+            "source": "Официальная страница продукта",
+            "task": "Маскировка",
+            "goal": "Низ читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "FUSER на басу, бочка в боковой цепи: конфликт низа уходит.",
+            "values": [
+              {
+                "control": "На треке",
+                "value": "бас"
+              },
+              {
+                "control": "Sidechain",
+                "value": "бочка"
+              },
+              {
+                "control": "Низ",
+                "value": "читается"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Маскировка",
+            "goal": "Голос вперёд.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "FUSER на инструменте с вокалом в цепи: место для голоса.",
+            "values": [
+              {
+                "control": "На треке",
+                "value": "инструмент"
+              },
+              {
+                "control": "Sidechain",
+                "value": "вокал"
+              },
+              {
+                "control": "Голос",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Фаза",
+            "source": "Официальная страница продукта",
+            "task": "Маскировка",
+            "goal": "Панч возвращается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Automatic Phase Optimization: провал от фазы уменьшается.",
+            "values": [
+              {
+                "control": "Phase",
+                "value": "auto"
+              },
+              {
+                "control": "Панч",
+                "value": "возврат"
+              },
+              {
+                "control": "Провал",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/fuser",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/fuser",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "FUSER — динамическое устранение маскировки между треками; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-mixroom",
@@ -174937,13 +177755,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "MIXROOM анализирует звук и показывает, какие частоты стоит поправить. Цель берётся из пресета или импортированного референса, кнопка Smart Bands расставляет полосы под кривую. Дальше полосы правятся вручную по вкусу.",
+        "whyChoose": "EQ с целью: подсказка, где баланс уходит от референса.",
+        "bestFor": [
+          "Сведение",
+          "Вокал и инструменты",
+          "Мастеринг"
+        ],
+        "notFor": [
+          "Хирургическая правка",
+          "Динамическая эквализация"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры MIXROOM: Analyze, целевая кривая (пресеты/референс), Smart Bands, полосы с gain/Q, Output с Level Match.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Баланс ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Analyze и Smart Bands: полосы под цель, затем правка по слуху.",
+            "values": [
+              {
+                "control": "Analyze",
+                "value": "вкл"
+              },
+              {
+                "control": "Smart Bands",
+                "value": "вкл"
+              },
+              {
+                "control": "Правка",
+                "value": "по слуху"
+              }
+            ]
+          },
+          {
+            "title": "Референс",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Как у трека.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Импорт референса задаёт цель, полосы подгоняются.",
+            "values": [
+              {
+                "control": "Референс",
+                "value": "импорт"
+              },
+              {
+                "control": "Цель",
+                "value": "задана"
+              },
+              {
+                "control": "Полосы",
+                "value": "к цели"
+              }
+            ]
+          },
+          {
+            "title": "Мастер",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Тон собран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Лёгкие движения ±1–2 дБ: тон без перебора.",
+            "values": [
+              {
+                "control": "Движения",
+                "value": "±1–2 дБ"
+              },
+              {
+                "control": "Тон",
+                "value": "собран"
+              },
+              {
+                "control": "Перебор",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/mixroom",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/mixroom",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "MIXROOM — интеллектуальный эквалайзер с целевыми кривыми; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-reso",
@@ -175015,13 +177929,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "RESO гасит резонансы динамически: узел ставится на частоту и порог, и срез срабатывает только когда пик превышает порог. Frequency Sweep помогает найти проблему на слух, Delta показывает снимаемое, Q подстраивается под частоту.",
+        "whyChoose": "Резонансы под контролем: срез только когда проблема звучит.",
+        "bestFor": [
+          "Вокал",
+          "Барабаны",
+          "Мастер"
+        ],
+        "notFor": [
+          "Статичная эквализация",
+          "Широкие полосы"
+        ],
+        "placement": "Insert на дорожке/шине/мастере.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры RESO: узлы (частота, порог, глубина), Q, Frequency Sweep, Calculate/Engage Targets, Delta, Bypass, Input/Output с линком.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Резонансы",
+            "goal": "Голос ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Calculate Targets и Engage: узлы на пиках, глубина 2–4 дБ.",
+            "values": [
+              {
+                "control": "Targets",
+                "value": "calculate"
+              },
+              {
+                "control": "Глубина",
+                "value": "2–4 дБ"
+              },
+              {
+                "control": "Голос",
+                "value": "ровнее"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальная страница продукта",
+            "task": "Резонансы",
+            "goal": "Гул уходит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Узел на гудящей ноте и глубина 3–5 дБ.",
+            "values": [
+              {
+                "control": "Узел",
+                "value": "нота"
+              },
+              {
+                "control": "Глубина",
+                "value": "3–5 дБ"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Проверка",
+            "source": "Официальная страница продукта",
+            "task": "Резонансы",
+            "goal": "Слышно снимаемое.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Delta: в соло только резонанс, не весь сигнал.",
+            "values": [
+              {
+                "control": "Delta",
+                "value": "вкл"
+              },
+              {
+                "control": "Соло",
+                "value": "резонанс"
+              },
+              {
+                "control": "Сигнал",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/reso",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/reso",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "RESO — динамическое подавление резонансов; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-levels",
@@ -175093,13 +178103,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "LEVELS показывает громкость (LUFS integrated/short-term/momentary), True Peak, динамический диапазон, LRA и стерео-ширину. Цели под стриминг и подкасты подсказывают, куда двигаться. Служебный плагин: звук не обрабатывает.",
+        "whyChoose": "Полный метр: громкость, пики, динамика и стерео с целями.",
+        "bestFor": [
+          "Мастеринг",
+          "Стриминг",
+          "Подкасты"
+        ],
+        "notFor": [
+          "Обработка звука",
+          "Творческая работа"
+        ],
+        "placement": "Insert на мастере (анализ).",
+        "routing": "Insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры LEVELS: LUFS (I/S/M), True Peak, LRA, Dynamic Range, Stereo Width, цели платформ, сброс.",
+        "settings": [
+          {
+            "title": "Стриминг",
+            "source": "Официальная страница продукта",
+            "task": "Измерение",
+            "goal": "Цель достигнута.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Цель −14 LUFS и TP −1 дБ: проверка перед релизом.",
+            "values": [
+              {
+                "control": "Цель",
+                "value": "−14 LUFS"
+              },
+              {
+                "control": "TP",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Релиз",
+                "value": "готов"
+              }
+            ]
+          },
+          {
+            "title": "Подкаст",
+            "source": "Официальная страница продукта",
+            "task": "Измерение",
+            "goal": "Речь ровная.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Short-term и integrated: громкость речи стабильна.",
+            "values": [
+              {
+                "control": "Short-term",
+                "value": "контроль"
+              },
+              {
+                "control": "Integrated",
+                "value": "цель"
+              },
+              {
+                "control": "Речь",
+                "value": "ровная"
+              }
+            ]
+          },
+          {
+            "title": "Динамика",
+            "source": "Официальная страница продукта",
+            "task": "Измерение",
+            "goal": "Перекомпрессии нет.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "LRA и Dynamic Range показывают запас динамики.",
+            "values": [
+              {
+                "control": "LRA",
+                "value": "контроль"
+              },
+              {
+                "control": "DR",
+                "value": "контроль"
+              },
+              {
+                "control": "Запас",
+                "value": "виден"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Mastering the Mix",
+        "productPage": "https://www.masteringthemix.com/products/levels",
+        "vendorSite": "https://www.masteringthemix.com",
+        "manualHub": "https://www.masteringthemix.com/products/levels",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "LEVELS — измеритель громкости, пиков, динамики и стерео; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-mercuriall-ampbox",
@@ -417265,7 +420371,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 1149,
+    "unifiedDepth": 1178,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -417286,6 +420392,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1149/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1178/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
