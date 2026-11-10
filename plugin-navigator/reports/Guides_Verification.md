@@ -52,3 +52,35 @@
 - Волна 3: длинные предложения (191) и english_run (384) — ясность формулировок.
 - Релиз: по завершении кампании (кандидат 3.6.0) — полная сборка, тесты,
   выкладка Drive + каталог по накатанному конвейеру.
+
+## Волна 1 — исправления по отчёту + free-статусы + Waves-варианты (10.11.2026, команда «Делай»)
+
+Исправлено 9 карточек (все — по сетевым источникам):
+
+- **NLS Buss Stereo/Mono**: консоли исправлены на SSL 4000 G (Mark «Spike» Stent),
+  EMI TG12345 Mk IV (Mike Hedges), кастомная Neve 5116 (Yoad Nevo) — Sweetwater,
+  Mixonline, B&H, KVR.
+- **Abbey Road J37 Tape Mono/Stereo**: скорости 15/30 → 7.5/15 ips; плёнки
+  EMI 888/811/815 — Sweetwater, pluginlib.
+- **Magma Lil Tube Mono + BB Tubes diff**: снят «бесплатный» (промо Black Friday
+  2022) — rekkerd.
+- **CLA EchoSphere Mono/Stereo**: снят «бесплатный подарок» — сейчас продаётся в
+  наборе CLA Epic (был бесплатным только в промо 2020) — vst3s, Gearspace.
+- **Abbey Road Chambers**: пространства исправлены (камера Studio Two, Mirror
+  Room, Stone Room Olympic — живая каменная, большие барабаны), S.T.E.E.D. =
+  Send. Tape. Echo. Delay., петля REDD → дилей → RS106/RS127 — Sweetwater.
+
+Free-волна: 72 упоминания → ~35 реальных заявлений. Подтверждены сетью:
+StudioRack (бесплатный), bx_megasingle (PA Free), Double Dare (Canvas Audio),
+Chance (Friendgineer Labs), RESTRUKT (DSPTone), DUEL LT (Audiorift); стабильные
+бесплатные линейки (Voxengo, TBProAudio, Valhalla, bx_solo/subfilter/cleansweep,
+SPL Free Ranger, Ozone Imager, Youlean base, Soundshed, Gateway) приняты без
+изменений. Устаревших статусов после EchoSphere/Lil Tube не осталось.
+
+Waves-варианты: Space Rider подтверждён (3 эффекта с нуля + Rider-морфинг),
+CLA-3A (LA-3A оптический) подтверждён, Kramer 15/7.5 ips подтверждён ранее.
+
+Остаток кампании: полная сверка курированных 365 по кластерам вендоров,
+авто-описания (312), ясность (191 длинное предложение), подробность
+(703 тонких plain + 146 коротких what). Затем релиз 3.6.0.
+
