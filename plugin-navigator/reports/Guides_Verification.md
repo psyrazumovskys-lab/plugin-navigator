@@ -128,4 +128,53 @@ guide-поля), инвариант «у авто только plain» заме�
 
 Остаток: 1153 карточки.
 
+### Партия 2 — мега-заход: +296 (итого 321/1178, 27%) — 10.11.2026
+
+Команда пользователя: «Попробуй сделать побольше карточек сразу». Два метода:
+
+**Вывод из курированных близнецов — 240 карточек.** 214+26 авто-вариантов
+(Mono/Stereo/Live/5.0/LT/long/comp-sc) — варианты продуктов, у которых уже есть
+курированная карточка с проверенными фактами: H-Reverb/H-Delay/H-Comp, C1/C4/C6,
+CLA-2A/3A/76, API 2500/550A/550B/560, L1/L2/L3/L3-16/L3-LL, TrueVerb, RVerb
+(=Renaissance Reverb), RCompressor, RVox, RBass, RDeEsser, Sibilance, F6,
+NS1, OVox, Doubler, SuperTap, UltraPitch, MondoMod/Morphoder/MetaFlanger,
+OneKnob (7 продуктов), Kramer-серия, Eddie Kramer BA/DR/GT/VC, JJP-серия (7),
+Greg Wells-серия, Maserati-серия, MannyM-серия, Abbey Road (TG Mastering/
+Saturator/J37/Plates/RS56/Studio 3/Chambers), Scheps 73/Particles, CLA-серия,
+Vocal Rider, Waves Tune (+LT/Real-Time), Clarity Vx, PuigChild, Center, DeBreath,
+DeEsser, LoAir, MaxxBass/MaxxVolume, MV2, Smack Attack, Torque, Vitamin, W43,
+InPhase. Вариант получает префикс о формате; факты, ссылки и рецепты — из
+курированной карточки (сетевая проверка выполнена при её курировании).
+
+**Свежие по сетевым волнам — 56 карточек (9 продуктов, 9 поиск-волн):**
+- Curves Equator/AQ/Resolve ×4 (12): подавитель резонансов с Learn / автономный
+  EQ (генеративный ИИ, 5 вариаций, Smart Tilt, Offset) / размаскировка с
+  сайдчейн-связкой — Waves, audioxpress, форум Waves.
+- X-Click/X-Crackle/X-Hum/X-Noise/Z-Noise ×2 (10): набор Restoration —
+  по официальному описанию и ритейлерским сводкам.
+- Abbey Road Reel ADT ×6 + ADT2V ×4: ADT Кена Таунсенда (Lennon/Beatles),
+  2 деки, Varispeed (ручной/LFO 5 форм/random/синх), ADT2V — два голоса.
+- Silk Vocal ×4: 2000 полос анализа, Low/Mid/High + Dynamics, male/female,
+  HPF 60 Гц, Speed/Precision, Delta.
+- Abbey Road RS124 ×2: Altec 436B, ~25 юнитов, бас Маккартни («Come Together»),
+  15–20 дБ GR, Studio/Cutter, Super Fuse — waves.com, SOS, gearnews.
+- Abbey Road REDD.17 ×2 и REDD.37.51 ×2: консоли REDD (V72 против REDD.47,
+  Pop/Classic EQ: колокол 5 кГц против полки 10 кГц, Bass Lift) — waves.com.
+- OneKnob Pumper ×2: мгновенный дакинг, 10 ритмов 1/32–такты, 3 смещения.
+- InTrigger ×6: умный замены барабанов 2025 (авто-порог, Onset Gate, COSMOS,
+  8 слоёв, Humanize, + Live-версия) — sonicstate, SOS, rekkerd.
+- PAZ ×6: психоакустический анализатор (полосы слуха, Stereo Position,
+  Peak/RMS, бит-прозрачен) — официальный PDF-мануал.
+
+Интеграция: unified_curation.json = 321 запись; coverage.unifiedDepth = 321;
+сборка и ВСЕ тесты PASS (включая ui-test против свежего HTML и инварианты
+settings>=3/official/полноты для каждой unified-карточки). Релизные артефакты
+current/ не тронуты.
+
+Остаток: 857 карточек. Следующие кластеры Waves: GTR-серия, Voltage-ампы,
+Retro Fi, Lofi Space, Kaleidoscopes, MetaFilter, Doubler2/4, RChannel, NX,
+B360, WLM, Immersive Wrapper, TG Meter Bridge, REDD-хвосты, King's Mics,
+Vinyl, EMI TG12345; далее Plugin Alliance (161) и остальные вендоры.
+
+
 
