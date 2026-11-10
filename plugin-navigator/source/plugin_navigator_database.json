@@ -171495,7 +171495,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gateway — бесплатный плеер моделей Neural Amp Modeler: загружает снимки реальных усилителей и педалей в формате .nam и воспроизводит их звук. Input/Output выравнивают уровень, EQ и гейт правят сигнал, IR-кабинет добавляет динамик. Поддерживает архитектуру NAM A2.",
+        "whyChoose": "Открытый плеер NAM: звук реальных усилителей из моделей сообщества.",
+        "bestFor": [
+          "Гитара и бас",
+          "Модели NAM",
+          "Бесплатный тракт"
+        ],
+        "notFor": [
+          "Собственный синтез",
+          "Эмуляция без моделей"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gateway: Model (.nam), Input, Output, Bass/Mid/Treble, Gate, IR Cab, A2-модели.",
+        "settings": [
+          {
+            "title": "Загрузка модели",
+            "source": "Официальная страница продукта",
+            "task": "Плеер",
+            "goal": "Звук усилителя.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Загрузите .nam и выставьте Input так, чтобы гейт не срабатывал зря.",
+            "values": [
+              {
+                "control": "Model",
+                "value": ".nam"
+              },
+              {
+                "control": "Input",
+                "value": "по уровню"
+              },
+              {
+                "control": "Гейт",
+                "value": "не мешает"
+              }
+            ]
+          },
+          {
+            "title": "Кабинет",
+            "source": "Официальная страница продукта",
+            "task": "Плеер",
+            "goal": "Полный тракт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Включите IR-кабинет: без него звук резкий.",
+            "values": [
+              {
+                "control": "IR Cab",
+                "value": "вкл"
+              },
+              {
+                "control": "Верх",
+                "value": "мягче"
+              },
+              {
+                "control": "Тракт",
+                "value": "полный"
+              }
+            ]
+          },
+          {
+            "title": "Гейт",
+            "source": "Официальная страница продукта",
+            "task": "Плеер",
+            "goal": "Тишина между нотами.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gate чуть выше шума: паузы чистые.",
+            "values": [
+              {
+                "control": "Gate",
+                "value": "чуть выше шума"
+              },
+              {
+                "control": "Паузы",
+                "value": "чистые"
+              },
+              {
+                "control": "Хвост",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -171503,7 +171589,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Atkinson Advanced Modeling, LLC",
+        "productPage": "https://www.neuralampmodeler.com/",
+        "vendorSite": "https://www.neuralampmodeler.com",
+        "manualHub": "https://www.neuralampmodeler.com/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gateway — открытый плеер моделей NAM (Neural Amp Modeler); параметры по официальному сайту и репозиторию проекта."
+      },
+      "unified": true
     },
     {
       "id": "auto-bogren-digital-ampknob-bde-120",
@@ -172916,7 +173012,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Voxity собирает вокальную цепочку в одном окне. Внутри: Compress (динамика), Enhance (де-эссер и дыхание), трёхполосный EQ в режимах Vocal и Ad-lib, Multiply (ширина, даблинг, питч), Space (реверб и дилей) и Gain (сатурация и выход). Одна вставка вместо пяти плагинов.",
+        "whyChoose": "Готовая вокальная цепочка в одном окне: быстро и предсказуемо.",
+        "bestFor": [
+          "Лидовый вокал",
+          "Бэки и ад-либы",
+          "Быстрый микс"
+        ],
+        "notFor": [
+          "Тонкая ручная правка",
+          "Мастеринг"
+        ],
+        "placement": "Insert на вокальной дорожке (первым в цепочке).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Модули Voxity: Compress, Enhance (de-ess/breath), EQ 3-band (Vocal / Ad-lib), Multiply, Space (reverb/delay), Gain.",
+        "settings": [
+          {
+            "title": "Лидовый вокал",
+            "source": "Официальная страница продукта",
+            "task": "Полная цепочка",
+            "goal": "Голос в миксе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Compress умеренно, EQ Vocal, Space 20%: цепочка целиком.",
+            "values": [
+              {
+                "control": "Compress",
+                "value": "умеренно"
+              },
+              {
+                "control": "EQ",
+                "value": "Vocal"
+              },
+              {
+                "control": "Space",
+                "value": "20%"
+              }
+            ]
+          },
+          {
+            "title": "Бэки",
+            "source": "Официальная страница продукта",
+            "task": "Полная цепочка",
+            "goal": "Слой шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "EQ Ad-lib и Multiply выше: бэки отходят назад.",
+            "values": [
+              {
+                "control": "EQ",
+                "value": "Ad-lib"
+              },
+              {
+                "control": "Multiply",
+                "value": "+"
+              },
+              {
+                "control": "Слой",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Сатурация",
+            "source": "Официальная страница продукта",
+            "task": "Характер",
+            "goal": "Голос плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain с сатурацией: плотность без потери разборчивости.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "сатурация"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -172924,7 +173106,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Cymatics",
+        "productPage": "https://cymatics.fm/products/voxity",
+        "vendorSite": "https://cymatics.fm",
+        "manualHub": "https://cymatics.fm/products/voxity",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Voxity — вокальная цепочка из шести модулей; параметры по официальной странице и обзору производителя."
+      },
+      "unified": true
     },
     {
       "id": "auto-korg-durban",
@@ -173003,7 +173195,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Durban — басовый аудио-гаджет Gadget: 8 моделей усилителей, 12 кабинетов и два блока по 26 педалей. Работает как усилитель для записанного баса или как эффект-процессор для импортированного аудио. Gain и мастер задают уровень, эквалайзер — тон, педали — характер.",
+        "whyChoose": "Басовый тракт целиком: усилитель, кабинет и педали в одном гаджете.",
+        "bestFor": [
+          "Запись баса",
+          "Обработка бас-трека",
+          "Быстрый тон"
+        ],
+        "notFor": [
+          "Гитара",
+          "Мастеринг"
+        ],
+        "placement": "Аудио-дорожка Gadget (или плагин в DAW).",
+        "routing": "Audio track / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Durban: Amp (8 моделей), Cabinet (12), Stomp 1/2 (26 эффектов каждый), Gain, Bass/Mid/Treble, Master.",
+        "settings": [
+          {
+            "title": "Плотный бас",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Бас читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Amp с серединой, Gain умеренно: плотность без грязи.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "с серединой"
+              },
+              {
+                "control": "Gain",
+                "value": "умеренно"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Педаль",
+            "source": "Официальная страница продукта",
+            "task": "Характер",
+            "goal": "Бас злее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Stomp с овердрайвом и Blend: грязь поверх чистого.",
+            "values": [
+              {
+                "control": "Stomp",
+                "value": "overdrive"
+              },
+              {
+                "control": "Blend",
+                "value": "смешение"
+              },
+              {
+                "control": "Характер",
+                "value": "злее"
+              }
+            ]
+          },
+          {
+            "title": "Кабинет",
+            "source": "Официальная страница продукта",
+            "task": "Окрас",
+            "goal": "Тон ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Cabinet по вкусу и эквалайзер: проверка на малых системах.",
+            "values": [
+              {
+                "control": "Cabinet",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Эквалайзер",
+                "value": "ровно"
+              },
+              {
+                "control": "Малые системы",
+                "value": "проверка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -173011,7 +173289,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "KORG",
+        "productPage": "https://www.korg.com/us/products/software/korg_gadget/gadget_collection.php",
+        "vendorSite": "https://www.korg.com",
+        "manualHub": "https://www.korg.com/us/products/software/korg_gadget/gadget_collection.php",
+        "referenceType": "Official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Durban — бас-процессор Gadget: 8 моделей усилителей, 12 кабинетов, 2×26 педалей; параметры по официальной странице KORG Gadget."
+      },
+      "unified": true
     },
     {
       "id": "auto-korg-rosario",
@@ -173090,7 +173378,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Rosario — гитарный аудио-гаджет Gadget: 19 моделей усилителей от винтажных до современных, 12 кабинетов и 24 педали. 30 готовых пресетов. Gain и тембр задают характер, кабинет и педали доводят тон; можно обрабатывать импортированное аудио.",
+        "whyChoose": "Гитарный тракт в одном гаджете: усилитель, кабинет и педали.",
+        "bestFor": [
+          "Гитарные треки",
+          "Демо и эскизы",
+          "Быстрый тон"
+        ],
+        "notFor": [
+          "Акустическая точность",
+          "Мастеринг"
+        ],
+        "placement": "Аудио-дорожка Gadget (или плагин в DAW).",
+        "routing": "Audio track / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Rosario: Amp (19 моделей), Cabinet (12), Pedals (24), Gain, Bass/Mid/Treble, Master, 30 пресетов.",
+        "settings": [
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Основа для педалей.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Модель с чистым каналом и Gain ниже: педали звучат отчётливо.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Gain",
+                "value": "ниже"
+              },
+              {
+                "control": "Педали",
+                "value": "отчётливо"
+              }
+            ]
+          },
+          {
+            "title": "Хай-гейн",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотный ритм.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Современный усилитель и Gain выше: плотность.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "high-gain"
+              },
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кабинет",
+            "source": "Официальная страница продукта",
+            "task": "Окрас",
+            "goal": "Звук собран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Смените кабинет: верх и низ сбалансированы.",
+            "values": [
+              {
+                "control": "Cabinet",
+                "value": "смена"
+              },
+              {
+                "control": "Баланс",
+                "value": "ровнее"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -173098,7 +173472,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "KORG",
+        "productPage": "https://www.korg.com/us/products/software/korg_gadget/gadget_collection.php",
+        "vendorSite": "https://www.korg.com",
+        "manualHub": "https://www.korg.com/us/products/software/korg_gadget/gadget_collection.php",
+        "referenceType": "Official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Rosario — гитарный процессор Gadget: 19 усилителей, 12 кабинетов, 24 педали, 30 пресетов; параметры по официальной странице KORG Gadget."
+      },
+      "unified": true
     },
     {
       "id": "auto-korg-zurich",
@@ -173176,7 +173560,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Zurich — аудио-гаджет для записи и воспроизведения: стилизован под ленточный магнитофон, умеет импортировать файлы и записывать вокал или акустику. Внутри 26 эффектов, включая компрессор, эквалайзер, фильтры и реверб. Gain управляет уровнем входа.",
+        "whyChoose": "Запись и воспроизведение аудио с обработкой: вокальный или инструментальный трек.",
+        "bestFor": [
+          "Вокал",
+          "Акустические инструменты",
+          "Импорт аудио"
+        ],
+        "notFor": [
+          "Синтез",
+          "Мастеринг"
+        ],
+        "placement": "Аудио-дорожка Gadget (или плагин в DAW).",
+        "routing": "Audio track / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Zurich: Gain, 26 вставных эффектов (компрессор, EQ, фильтры, реверб), запись/воспроизведение, импорт файлов.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Запись/обработка",
+            "goal": "Голос ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Компрессор вставкой и Gain: уровень стабилен.",
+            "values": [
+              {
+                "control": "Эффект",
+                "value": "компрессор"
+              },
+              {
+                "control": "Gain",
+                "value": "по уровню"
+              },
+              {
+                "control": "Ровность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Акустика",
+            "source": "Официальная страница продукта",
+            "task": "Запись",
+            "goal": "Естественный тон.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "EQ с мягким срезом низа и реверб чуть-чуть.",
+            "values": [
+              {
+                "control": "EQ",
+                "value": "срез низа"
+              },
+              {
+                "control": "Реверб",
+                "value": "мало"
+              },
+              {
+                "control": "Тон",
+                "value": "естественный"
+              }
+            ]
+          },
+          {
+            "title": "Импорт",
+            "source": "Официальная страница продукта",
+            "task": "Обработка",
+            "goal": "Файл в сессии.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Импортируйте файл и обработайте эффектом, если нужен новый окрас.",
+            "values": [
+              {
+                "control": "Импорт",
+                "value": "файл"
+              },
+              {
+                "control": "Эффект",
+                "value": "по задаче"
+              },
+              {
+                "control": "Окрас",
+                "value": "новый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -173184,7 +173654,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "KORG",
+        "productPage": "https://www.korg.com/us/products/software/korg_gadget/gadget_collection.php",
+        "vendorSite": "https://www.korg.com",
+        "manualHub": "https://www.korg.com/us/products/software/korg_gadget/gadget_collection.php",
+        "referenceType": "Official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Zurich — универсальный аудио-рекордер Gadget в духе ленточного магнитофона с 26 эффектами; параметры по официальной странице KORG Gadget."
+      },
+      "unified": true
     },
     {
       "id": "auto-leapwing-audio-dynone3",
@@ -174698,7 +175178,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Ampbox — модульная среда гитарного тракта: гейт, педали овердрайва и дисторшна, эквалайзеры, преампы (покупаются отдельно), мощник, кабинет с IR, пространственные эффекты и тюнер. Модули свободно двигаются по окну, оверсэмплинг до 8×. Один плагин вместо стека.",
+        "whyChoose": "Модульный гитарный тракт с белым моделированием: собирается под задачу.",
+        "bestFor": [
+          "Гитара и бас",
+          "Студийная запись",
+          "Концерт"
+        ],
+        "notFor": [
+          "Простой «включил и играй»",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Модули Ampbox: Gate, Overdrive/Distortion, EQ (графический/параметрический), Preamp, Poweramp, Cab/IR, Delay, Reverb, Tuner; Oversampling 1×/2×/4×/8×.",
+        "settings": [
+          {
+            "title": "Ритм",
+            "source": "Официальная страница продукта",
+            "task": "Тракт",
+            "goal": "Плотный хай-гейн.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Преамп с Gain выше, мощник вкл, кабинет с IR: плотный ритм.",
+            "values": [
+              {
+                "control": "Preamp",
+                "value": "high-gain"
+              },
+              {
+                "control": "Poweramp",
+                "value": "вкл"
+              },
+              {
+                "control": "Cab",
+                "value": "IR"
+              }
+            ]
+          },
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Тракт",
+            "goal": "Основа для педалей.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Преамп с чистым каналом и педаль овердрайва перед ним.",
+            "values": [
+              {
+                "control": "Preamp",
+                "value": "clean"
+              },
+              {
+                "control": "Педаль",
+                "value": "overdrive"
+              },
+              {
+                "control": "Основа",
+                "value": "чистая"
+              }
+            ]
+          },
+          {
+            "title": "Задержка",
+            "source": "Официальная страница продукта",
+            "task": "Настройки",
+            "goal": "Играть удобно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Oversampling 2× и размер окна поменьше: баланс CPU и качества.",
+            "values": [
+              {
+                "control": "Oversampling",
+                "value": "2×"
+              },
+              {
+                "control": "CPU",
+                "value": "контроль"
+              },
+              {
+                "control": "Игра",
+                "value": "удобно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -174706,7 +175272,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Mercuriall",
+        "productPage": "https://mercuriall.com/cms/details_ampbox",
+        "vendorSite": "https://mercuriall.com",
+        "manualHub": "https://mercuriall.com/cms/details_ampbox",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Ampbox — модульная платформа гитарного моделирования; параметры по официальной странице Mercuriall."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-soldano-slo-100-x",
@@ -203256,7 +203832,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Scaler 3 Audio — версия Scaler 3 для аудио-дорожек: слушает входящий звук и определяет аккорды и тональность, после чего можно играть найденные аккорды, строить прогрессии и применять исполнение. Ноты не генерирует, а распознаёт гармонию.",
+        "whyChoose": "Аккорды из аудио: гармония трека становится доступной для игры.",
+        "bestFor": [
+          "Сэмплы и лупы",
+          "Разбор трека",
+          "Регармонизация"
+        ],
+        "notFor": [
+          "Синтез звука",
+          "Замена тюнинга"
+        ],
+        "placement": "Insert на аудио-дорожке.",
+        "routing": "Insert (audio detection).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Scaler 3 Audio: Detect, Key/Scale, Chord Set, Performance, Bind, Humanize.",
+        "settings": [
+          {
+            "title": "Разбор лупа",
+            "source": "Официальная страница продукта",
+            "task": "Определение",
+            "goal": "Аккорды найдены.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Detect на петле: Key и аккорды появляются в сетке.",
+            "values": [
+              {
+                "control": "Detect",
+                "value": "вкл"
+              },
+              {
+                "control": "Петля",
+                "value": "играет"
+              },
+              {
+                "control": "Аккорды",
+                "value": "найдены"
+              }
+            ]
+          },
+          {
+            "title": "Прогрессия",
+            "source": "Официальная страница продукта",
+            "task": "Игра",
+            "goal": "Своя гармония.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Возьмите найденные аккорды и постройте прогрессию.",
+            "values": [
+              {
+                "control": "Аккорды",
+                "value": "из детекции"
+              },
+              {
+                "control": "Прогрессия",
+                "value": "своя"
+              },
+              {
+                "control": "Игра",
+                "value": "готова"
+              }
+            ]
+          },
+          {
+            "title": "Исполнение",
+            "source": "Официальная страница продукта",
+            "task": "Игра",
+            "goal": "Живее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Performance и Humanize добавляют движение.",
+            "values": [
+              {
+                "control": "Performance",
+                "value": "вкл"
+              },
+              {
+                "control": "Humanize",
+                "value": "умеренно"
+              },
+              {
+                "control": "Движение",
+                "value": "живее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -203264,7 +203926,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Scaler Music",
+        "productPage": "https://scalermusic.com/products/scaler-3/",
+        "vendorSite": "https://scalermusic.com",
+        "manualHub": "https://scalermusic.com/products/scaler-3/",
+        "referenceType": "Official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Scaler 3 Audio — аудио-режим Scaler 3: определение аккордов из звука; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-soundtoys-littlemicroshift",
@@ -203686,7 +204358,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Soundshed Guitar — бесплатный гитарный плагин и приложение: нейросетевые модели усилителей, IR-кабинеты, педали овердрайва, дисторшна и фузза, реверб, дилей, модуляция и тюнер. Скачивает оборудование из Tone3000, поддерживает NAM и переключение пресетов без пауз.",
+        "whyChoose": "Бесплатный нейро-тракт: усилители, кабинеты и педали в одном окне.",
+        "bestFor": [
+          "Гитара",
+          "Демо и запись",
+          "Tone3000"
+        ],
+        "notFor": [
+          "Платный премиум-звук",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Soundshed Guitar: Input, Gate, Amp (NAM/нейро), IR Cab, педали (OD/DS/Fuzz), Delay, Reverb, Modulation, Output, пресеты.",
+        "settings": [
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Тракт",
+            "goal": "Чистый звук для педалей.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Амп чистый, IR Cab вкл, гейт чуть выше шума.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "IR Cab",
+                "value": "вкл"
+              },
+              {
+                "control": "Гейт",
+                "value": "чуть выше шума"
+              }
+            ]
+          },
+          {
+            "title": "Плотный ритм",
+            "source": "Официальная страница продукта",
+            "task": "Тракт",
+            "goal": "Хай-гейн.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Модель high-gain и педаль буста перед ней: плотность.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "high-gain"
+              },
+              {
+                "control": "Педаль",
+                "value": "boost"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Пространство",
+            "source": "Официальная страница продукта",
+            "task": "Эффекты",
+            "goal": "Хвост после нот.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Delay и Reverb умеренно: пространство без каши.",
+            "values": [
+              {
+                "control": "Delay",
+                "value": "умеренно"
+              },
+              {
+                "control": "Reverb",
+                "value": "умеренно"
+              },
+              {
+                "control": "Каша",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -203694,7 +204452,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Soundshed",
+        "productPage": "https://guitar.soundshed.com/",
+        "vendorSite": "https://guitar.soundshed.com",
+        "manualHub": "https://guitar.soundshed.com/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Soundshed Guitar — бесплатный нейро-усилитель и мультиэффект; параметры по официальному сайту."
+      },
+      "unified": true
     },
     {
       "id": "auto-steinberg-media-technologies-lin-dither",
@@ -223313,13 +224081,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Audio Sender — служебный плагин: передаёт звук с любой дорожки DAW в совместимые продукты Toontrack, например в Audio Tracker у EZbass. Сам звук не обрабатывает. Вставьте на дорожку-источник и выберите получателя в продукте Toontrack.",
+        "whyChoose": "Мост между DAW и Toontrack: аудио уходит на анализ без экспорта файлов.",
+        "bestFor": [
+          "EZbass",
+          "Audio-to-MIDI",
+          "Groove matching"
+        ],
+        "notFor": [
+          "Обработка звука",
+          "Замена маршрутизации DAW"
+        ],
+        "placement": "Insert на дорожке-источнике.",
+        "routing": "Insert (utility).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Audio Sender: выбор дорожки-источника, уровень, отправка в продукт Toontrack.",
+        "settings": [
+          {
+            "title": "Отправка в EZbass",
+            "source": "Официальная страница продукта",
+            "task": "Маршрутизация",
+            "goal": "Бас из аудио.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Вставьте на бас-дорожку и запустите Audio Tracker в EZbass.",
+            "values": [
+              {
+                "control": "Источник",
+                "value": "бас-дорожка"
+              },
+              {
+                "control": "Получатель",
+                "value": "EZbass"
+              },
+              {
+                "control": "Трекер",
+                "value": "запуск"
+              }
+            ]
+          },
+          {
+            "title": "Уровень",
+            "source": "Официальная страница продукта",
+            "task": "Маршрутизация",
+            "goal": "Сигнал не клипует.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Следите за уровнем на входе: перегруз мешает анализу.",
+            "values": [
+              {
+                "control": "Уровень",
+                "value": "без клипа"
+              },
+              {
+                "control": "Анализ",
+                "value": "точнее"
+              },
+              {
+                "control": "Клип",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Синхронизация",
+            "source": "Официальная страница продукта",
+            "task": "Маршрутизация",
+            "goal": "Аудио совпадает по времени.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Плагин передаёт синхронный сигнал: не сдвигайте дорожку.",
+            "values": [
+              {
+                "control": "Синхрон",
+                "value": "есть"
+              },
+              {
+                "control": "Сдвиг",
+                "value": "нет"
+              },
+              {
+                "control": "Время",
+                "value": "совпадает"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Toontrack",
+        "productPage": "https://www.toontrack.com/product/audio-sender/",
+        "vendorSite": "https://www.toontrack.com",
+        "manualHub": "https://www.toontrack.com/product/audio-sender/",
+        "referenceType": "Official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Audio Sender — служебный плагин передачи аудио в продукты Toontrack; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallaplate",
@@ -375877,7 +376741,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Serum 2 FX — отдельный плагин эффектов из Serum 2: цепочка слотов, куда ставятся фильтры, хорус, фленджер, фэйзер, дилей, реверб, конволюция, дисторшн, компрессор и EQ. Обрабатывает любой звук, не требуя синтезатора. Порядок слотов свободный.",
+        "whyChoose": "Эффект-цепочка Serum 2 для любого трека: гибкие слоты и модуляция.",
+        "bestFor": [
+          "Синты и вокал",
+          "Творческая обработка",
+          "Дизайн звука"
+        ],
+        "notFor": [
+          "Простой канал-стрип",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Serum 2 FX: слоты эффектов (фильтр, хорус, фленджер, фэйзер, дилей, реверб, конволюция, дисторшн, компрессор, EQ), порядок, Mix, модуляция.",
+        "settings": [
+          {
+            "title": "Ширина",
+            "source": "Официальная страница продукта",
+            "task": "Эффекты",
+            "goal": "Стерео шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Хорус и дилей в слотах: ширина без потери центра.",
+            "values": [
+              {
+                "control": "Слот 1",
+                "value": "chorus"
+              },
+              {
+                "control": "Слот 2",
+                "value": "delay"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              }
+            ]
+          },
+          {
+            "title": "Пространство",
+            "source": "Официальная страница продукта",
+            "task": "Эффекты",
+            "goal": "Хвост в миксе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Реверб и конволюция умеренно: пространство.",
+            "values": [
+              {
+                "control": "Реверб",
+                "value": "умеренно"
+              },
+              {
+                "control": "Конволюция",
+                "value": "умеренно"
+              },
+              {
+                "control": "Хвост",
+                "value": "в миксе"
+              }
+            ]
+          },
+          {
+            "title": "Характер",
+            "source": "Официальная страница продукта",
+            "task": "Эффекты",
+            "goal": "Плотнее и ярче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Дисторшн легкий и EQ: плотность и верх.",
+            "values": [
+              {
+                "control": "Дисторшн",
+                "value": "легкий"
+              },
+              {
+                "control": "EQ",
+                "value": "+верх"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -375885,7 +376835,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Xfer Records",
+        "productPage": "https://xferrecords.com/products/serum-2",
+        "vendorSite": "https://xferrecords.com",
+        "manualHub": "https://xferrecords.com/products/serum-2",
+        "referenceType": "Official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Serum 2 FX — эффект-версия Serum 2; параметры по официальной странице Xfer Records."
+      },
+      "unified": true
     },
     {
       "id": "auto-youlean-youlean-loudness-meter-2",
@@ -414481,7 +415441,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 1120,
+    "unifiedDepth": 1130,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -414502,6 +415462,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1120/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1130/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
