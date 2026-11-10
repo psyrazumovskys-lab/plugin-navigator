@@ -163704,13 +163704,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Auto-Key 2 слушает материал и определяет тональность, лад и темп. Результат можно отправить в Auto-Tune, чтобы не выставлять гамму вручную. Сам звук не обрабатывает.",
+        "whyChoose": "Тональность и темп автоматически: гамма для Auto-Tune без догадок.",
+        "bestFor": [
+          "Вокал",
+          "Быстрый старт",
+          "Сессии с Auto-Tune"
+        ],
+        "notFor": [
+          "Обработка звука",
+          "Творческая работа"
+        ],
+        "placement": "Служебный плагин (анализ).",
+        "routing": "Utility (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Auto-Key 2: Detect, Key, Scale, Tempo, Send to Auto-Tune.",
+        "settings": [
+          {
+            "title": "Определение",
+            "source": "Официальная страница продукта",
+            "task": "Анализ",
+            "goal": "Тональность найдена.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Detect на припеве: Key и Scale определены.",
+            "values": [
+              {
+                "control": "Detect",
+                "value": "вкл"
+              },
+              {
+                "control": "Фрагмент",
+                "value": "припев"
+              },
+              {
+                "control": "Key",
+                "value": "найден"
+              }
+            ]
+          },
+          {
+            "title": "Отправка",
+            "source": "Официальная страница продукта",
+            "task": "Анализ",
+            "goal": "Auto-Tune настроен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Send to Auto-Tune передаёт Key и Scale.",
+            "values": [
+              {
+                "control": "Send",
+                "value": "вкл"
+              },
+              {
+                "control": "Key",
+                "value": "передан"
+              },
+              {
+                "control": "Ручной ввод",
+                "value": "не нужен"
+              }
+            ]
+          },
+          {
+            "title": "Темп",
+            "source": "Официальная страница продукта",
+            "task": "Анализ",
+            "goal": "Темп известен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Tempo определяется вместе с тональностью.",
+            "values": [
+              {
+                "control": "Tempo",
+                "value": "найден"
+              },
+              {
+                "control": "Сессия",
+                "value": "синхрон"
+              },
+              {
+                "control": "Ручной ввод",
+                "value": "не нужен"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Antares",
+        "productPage": "https://www.antarestech.com/products/auto-key",
+        "vendorSite": "https://www.antarestech.com",
+        "manualHub": "https://www.antarestech.com/products/auto-key",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Auto-Key 2 — определение тональности и темпа; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-antares-auto-tune-pro",
@@ -163803,7 +163899,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Auto-Tune Pro корректирует вокал по выбранной гамме: Retune Speed задаёт скорость, Humanize сохраняет естественность, Flex-Tune — мягкость. Formant меняет тембр, Mix — баланс, а режим эффекта даёт явный тюн.",
+        "whyChoose": "Коррекция вокала и тюн-эффект: от незаметной правки до робота.",
+        "bestFor": [
+          "Вокал",
+          "Тюн-эффекты",
+          "Быстрая работа"
+        ],
+        "notFor": [
+          "Ручное редактирование нот",
+          "Полифония"
+        ],
+        "placement": "Insert на вокальной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Auto-Tune Pro: Key, Scale, Retune Speed, Humanize, Flex-Tune, Formant, Mix, Pitch.",
+        "settings": [
+          {
+            "title": "Незаметная правка",
+            "source": "Официальная страница продукта",
+            "task": "Коррекция питча",
+            "goal": "Голос чистый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Retune Speed средний, Humanize выше: естественность.",
+            "values": [
+              {
+                "control": "Retune Speed",
+                "value": "средний"
+              },
+              {
+                "control": "Humanize",
+                "value": "выше"
+              },
+              {
+                "control": "Естественность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Явный тюн",
+            "source": "Официальная страница продукта",
+            "task": "Коррекция питча",
+            "goal": "Современный эффект.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Retune Speed 0 и Mix 100%: мгновенное притяжение нот.",
+            "values": [
+              {
+                "control": "Retune Speed",
+                "value": "0"
+              },
+              {
+                "control": "Mix",
+                "value": "100%"
+              },
+              {
+                "control": "Эффект",
+                "value": "явный"
+              }
+            ]
+          },
+          {
+            "title": "Формант",
+            "source": "Официальная страница продукта",
+            "task": "Коррекция питча",
+            "goal": "Тембр под контролем.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Formant корректирует «бурундука» при сильном тюне.",
+            "values": [
+              {
+                "control": "Formant",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Тембр",
+                "value": "естественнее"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -163811,7 +163993,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Antares",
+        "productPage": "https://www.antarestech.com/products/auto-tune-pro",
+        "vendorSite": "https://www.antarestech.com",
+        "manualHub": "https://www.antarestech.com/products/auto-tune-pro",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Auto-Tune Pro — коррекция и эффект питча; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-bus-force",
@@ -173071,13 +173263,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "DynOne3 — параллельный многополосный компрессор: четыре полосы сжимаются отдельно и смешиваются с сухим сигналом. Amount задаёт силу, Timing — скорость, Mix — баланс. Прозрачная плотность без обычного «пампинга».",
+        "whyChoose": "Параллельная компрессия по полосам: плотность без потери деталей.",
+        "bestFor": [
+          "Мастеринг",
+          "Группы",
+          "Вокал и бас"
+        ],
+        "notFor": [
+          "Однополосная склейка",
+          "Творческая окраска"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры DynOne3: 4 полосы, Amount, Attack/Release (Timing), Mix, Output.",
+        "settings": [
+          {
+            "title": "Прозрачная плотность",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Микс плотнее, детали целы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Amount умеренно и Mix 50%: параллельная компрессия.",
+            "values": [
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Mix",
+                "value": "50%"
+              },
+              {
+                "control": "Детали",
+                "value": "целы"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Низ ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Timing медленнее на низкой полосе: бас не качается.",
+            "values": [
+              {
+                "control": "Timing",
+                "value": "медленнее"
+              },
+              {
+                "control": "Полоса",
+                "value": "низ"
+              },
+              {
+                "control": "Стабильность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Атака",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Удар сохранён.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Timing быстрее и Amount ниже: транзиенты проходят.",
+            "values": [
+              {
+                "control": "Timing",
+                "value": "быстрее"
+              },
+              {
+                "control": "Amount",
+                "value": "ниже"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Leapwing Audio",
+        "productPage": "https://www.leapwingaudio.com/product/dynone3/",
+        "vendorSite": "https://www.leapwingaudio.com",
+        "manualHub": "https://www.leapwingaudio.com/product/dynone3/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "DynOne3 — параллельный многополосный компрессор; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-leapwing-audio-centerone",
@@ -173156,7 +173444,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "CenterOne выделяет центр стерео и позволяет им управлять: уровень, тембр и ширина центра. Side-часть остаётся нетронутой. Помогает поправить вокал или бас в центре, не трогая инструменты по сторонам.",
+        "whyChoose": "Центр отдельно: уровень и тембр вокала без побочных эффектов.",
+        "bestFor": [
+          "Вокал в центре",
+          "Бас и бочка",
+          "Мастеринг"
+        ],
+        "notFor": [
+          "Широкие стерео-текстуры",
+          "Моно-источники"
+        ],
+        "placement": "Insert на стерео-шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры CenterOne: Center Level, Center Tone/EQ, Side Level, Width, Output.",
+        "settings": [
+          {
+            "title": "Вокал вперёд",
+            "source": "Официальная страница продукта",
+            "task": "Центр",
+            "goal": "Голос слышнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Center Level +1 дБ: инструменты по сторонам не тронуты.",
+            "values": [
+              {
+                "control": "Center Level",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Стороны",
+                "value": "целы"
+              },
+              {
+                "control": "Голос",
+                "value": "слышнее"
+              }
+            ]
+          },
+          {
+            "title": "Бас в центре",
+            "source": "Официальная страница продукта",
+            "task": "Центр",
+            "goal": "Низ плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Center Level небольшой и Tone ниже: центр весомее.",
+            "values": [
+              {
+                "control": "Center Level",
+                "value": "небольшой"
+              },
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Вес",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Ширина",
+            "source": "Официальная страница продукта",
+            "task": "Центр",
+            "goal": "Образ шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Width выше: центр сужается, стороны расходятся.",
+            "values": [
+              {
+                "control": "Width",
+                "value": "+"
+              },
+              {
+                "control": "Центр",
+                "value": "уже"
+              },
+              {
+                "control": "Стороны",
+                "value": "шире"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -173164,7 +173538,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Leapwing Audio",
+        "productPage": "https://www.leapwingaudio.com/product/centerone/",
+        "vendorSite": "https://www.leapwingaudio.com",
+        "manualHub": "https://www.leapwingaudio.com/product/centerone/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "CenterOne — обработка центрального канала; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-leapwing-audio-stageone2",
@@ -173243,7 +173627,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "StageOne2 управляет стерео-сценой: Width расширяет или сужает образ, Center и Sides балансируют центр и стороны, Tone правит верх. Обработка сохраняет моно-совместимость и центр.",
+        "whyChoose": "Стерео-сцена под контролем: ширина, центр и стороны отдельно.",
+        "bestFor": [
+          "Мастеринг",
+          "Шины",
+          "Синты и гитары"
+        ],
+        "notFor": [
+          "Моно-материал",
+          "Точная M/S-работа"
+        ],
+        "placement": "Insert на стерео-шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры StageOne2: Width, Center, Sides, Tone, Output, Mono.",
+        "settings": [
+          {
+            "title": "Умеренная ширина",
+            "source": "Официальная страница продукта",
+            "task": "Стерео",
+            "goal": "Образ шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Width немного вверх: центр держится.",
+            "values": [
+              {
+                "control": "Width",
+                "value": "+"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              },
+              {
+                "control": "Образ",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Центр плотнее",
+            "source": "Официальная страница продукта",
+            "task": "Стерео",
+            "goal": "Вокал стабилен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Center выше и Sides ниже: центр собран.",
+            "values": [
+              {
+                "control": "Center",
+                "value": "+"
+              },
+              {
+                "control": "Sides",
+                "value": "−"
+              },
+              {
+                "control": "Вокал",
+                "value": "стабилен"
+              }
+            ]
+          },
+          {
+            "title": "Моно-проверка",
+            "source": "Официальная страница продукта",
+            "task": "Стерео",
+            "goal": "Сумма не проваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mono вкл и сравнение: слишком широкая сцена теряет центр.",
+            "values": [
+              {
+                "control": "Mono",
+                "value": "вкл"
+              },
+              {
+                "control": "Центр",
+                "value": "проверка"
+              },
+              {
+                "control": "Провал",
+                "value": "контроль"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -173251,7 +173721,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Leapwing Audio",
+        "productPage": "https://www.leapwingaudio.com/product/stageone2/",
+        "vendorSite": "https://www.leapwingaudio.com",
+        "manualHub": "https://www.leapwingaudio.com/product/stageone2/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "StageOne2 — стерео-расширение; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-mastering-the-mix-fastermaster",
@@ -202848,7 +203328,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "LittleMicroShift создаёт широкое стерео из моно: два канала получают противоположный микросдвиг питча. Detune и Width задают силу и ширину, Mix — баланс. Классический приём для гитар и бэков.",
+        "whyChoose": "Широкое стерео из моно: микросдвиг в обе стороны.",
+        "bestFor": [
+          "Гитары и бэки",
+          "Синты",
+          "Пэды"
+        ],
+        "notFor": [
+          "Точная гармонизация",
+          "Моно-материал"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры LittleMicroShift: Detune (Shift), Width, Mix.",
+        "settings": [
+          {
+            "title": "Широкая гитара",
+            "source": "Официальная страница продукта",
+            "task": "Микросдвиг",
+            "goal": "Звук стерео.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Detune малый и Width выше: ширина без фальши.",
+            "values": [
+              {
+                "control": "Detune",
+                "value": "малый"
+              },
+              {
+                "control": "Width",
+                "value": "+"
+              },
+              {
+                "control": "Фальшь",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Бэки",
+            "source": "Официальная страница продукта",
+            "task": "Микросдвиг",
+            "goal": "Слой шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mix 50% и Detune средний: бэки расходятся.",
+            "values": [
+              {
+                "control": "Mix",
+                "value": "50%"
+              },
+              {
+                "control": "Detune",
+                "value": "средний"
+              },
+              {
+                "control": "Слой",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Моно-проверка",
+            "source": "Официальная страница продукта",
+            "task": "Микросдвиг",
+            "goal": "Сумма не проваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Проверьте в моно: широкий сдвиг может терять центр.",
+            "values": [
+              {
+                "control": "Моно",
+                "value": "проверка"
+              },
+              {
+                "control": "Центр",
+                "value": "контроль"
+              },
+              {
+                "control": "Провал",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -202856,7 +203422,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "SoundToys",
+        "productPage": "https://www.soundtoys.com/product/little-microshift/",
+        "vendorSite": "https://www.soundtoys.com",
+        "manualHub": "https://www.soundtoys.com/product/little-microshift/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "LittleMicroShift — микросдвиг питча; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-soundtoys-littleradiator",
@@ -202927,7 +203503,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "LittleRadiator добавляет характер лампового радиоприёмника: Drive поднимает насыщение, Tone правит спектр, Mix оставляет сухой сигнал. Плотность и грязь без сложной настройки.",
+        "whyChoose": "Тёплая сатурация с характером: драйв и тон в двух ручках.",
+        "bestFor": [
+          "Вокал и гитары",
+          "Барабаны и бас",
+          "Синты"
+        ],
+        "notFor": [
+          "Прозрачная динамика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры LittleRadiator: Drive, Tone, Mix, Output.",
+        "settings": [
+          {
+            "title": "Тёплый вокал",
+            "source": "Официальная страница продукта",
+            "task": "Сатурация",
+            "goal": "Голос плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive малый и Mix 60%: окраска без грязи.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "малый"
+              },
+              {
+                "control": "Mix",
+                "value": "60%"
+              },
+              {
+                "control": "Грязь",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальная страница продукта",
+            "task": "Сатурация",
+            "goal": "Удар плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive выше и Tone ниже: грязь в середине.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "выше"
+              },
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальная страница продукта",
+            "task": "Сатурация",
+            "goal": "Бас читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренно и Mix 50%: гармоники для малых систем.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Mix",
+                "value": "50%"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -202935,7 +203597,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "SoundToys",
+        "productPage": "https://www.soundtoys.com/product/little-radiator/",
+        "vendorSite": "https://www.soundtoys.com",
+        "manualHub": "https://www.soundtoys.com/product/little-radiator/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "LittleRadiator — сатурация; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-soundshed-soundshed-guitar",
@@ -222740,7 +223412,93 @@
               "tooFar": "Глубокая модуляция — хорус-эффект."
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaPlate — пластинчатый реверб с четырьмя алгоритмами и регулируемой модуляцией. Decay задаёт длину, PreDelay — расстояние, Size — масштаб пластины, Damping — мягкость верха. Width расширяет хвост, Mix балансирует с сухим.",
+        "whyChoose": "Плотная пластина с характером: от короткой комнаты до длинного хвоста.",
+        "bestFor": [
+          "Вокал и барабаны",
+          "Гитары и синты",
+          "Ретро-микс"
+        ],
+        "notFor": [
+          "Естественные большие залы",
+          "Реверб без модуляции"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaPlate: Mode (4 алгоритма), Decay, PreDelay, Size, Damping, Modulation, Width, Mix.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Голос в плотном хвосте.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "PreDelay 20 мс и Decay средний: слова остаются разборчивыми.",
+            "values": [
+              {
+                "control": "PreDelay",
+                "value": "20 мс"
+              },
+              {
+                "control": "Decay",
+                "value": "средний"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Яркий короткий хвост.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay короче и Damping ниже: пластина подчёркивает удар.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "короче"
+              },
+              {
+                "control": "Damping",
+                "value": "ниже"
+              },
+              {
+                "control": "Удар",
+                "value": "ярче"
+              }
+            ]
+          },
+          {
+            "title": "Длинный хвост",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Пространство большое.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Size и Decay выше: хвост тянется, проверьте микс.",
+            "values": [
+              {
+                "control": "Size",
+                "value": "+"
+              },
+              {
+                "control": "Decay",
+                "value": "+"
+              },
+              {
+                "control": "Микс",
+                "value": "проверка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -222748,7 +223506,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/reverb/valhalla-plate/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/reverb/valhalla-plate/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaPlate — пластинчатый реверб; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallasupermassive",
@@ -222848,7 +223616,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaSupermassive создаёт огромные пространства и задержки: Delay и Feedback задают повторения, Density и Length — плотность и длину, Damping гасит верх. Mode выбирает характер, Width расширяет образ, Mix балансирует.",
+        "whyChoose": "Космические пространства: бесконечные хвосты и плотные текстуры.",
+        "bestFor": [
+          "Эмбиент и кино",
+          "Пэды и синты",
+          "Творческие переходы"
+        ],
+        "notFor": [
+          "Естественные комнаты",
+          "Быстрый вокал"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaSupermassive: Mode, Delay, Feedback, Density, Length, Damping, Width, Mix.",
+        "settings": [
+          {
+            "title": "Бесконечный хвост",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Пространство не кончается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Feedback выше и Length больше: хвост живёт.",
+            "values": [
+              {
+                "control": "Feedback",
+                "value": "+"
+              },
+              {
+                "control": "Length",
+                "value": "+"
+              },
+              {
+                "control": "Хвост",
+                "value": "длинный"
+              }
+            ]
+          },
+          {
+            "title": "Плотная текстура",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Звук густой.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Density выше и Damping ниже: плотный яркий хвост.",
+            "values": [
+              {
+                "control": "Density",
+                "value": "+"
+              },
+              {
+                "control": "Damping",
+                "value": "ниже"
+              },
+              {
+                "control": "Текстура",
+                "value": "густая"
+              }
+            ]
+          },
+          {
+            "title": "Переход",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Связка секций.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode смените на переходе: пространство меняется.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "смена"
+              },
+              {
+                "control": "Переход",
+                "value": "слышен"
+              },
+              {
+                "control": "Роль",
+                "value": "событие"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -222856,7 +223710,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/reverb/valhalla-supermassive/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/reverb/valhalla-supermassive/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaSupermassive — огромные ревербы и дилеи; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallaubermod",
@@ -222942,7 +223806,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaUberMod — модулятор с несколькими режимами: хорус, фленджер, фэйзер, дилей-модуляция. Rate и Depth задают движение, Feedback — резкость, Delay — расстояние, Width — стерео. Один плагин заменяет несколько модуляционных эффектов.",
+        "whyChoose": "Многомодовый модулятор: от хоруса до фленджера в одном окне.",
+        "bestFor": [
+          "Гитары и синты",
+          "Пэды",
+          "Творческие текстуры"
+        ],
+        "notFor": [
+          "Статичная обработка",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaUberMod: Mode, Rate, Depth, Feedback, Delay, Width, Mix.",
+        "settings": [
+          {
+            "title": "Хорус",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Ширина и движение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Chorus, Rate средний, Depth умеренная.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Chorus"
+              },
+              {
+                "control": "Rate",
+                "value": "средний"
+              },
+              {
+                "control": "Depth",
+                "value": "умеренная"
+              }
+            ]
+          },
+          {
+            "title": "Фленджер",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Свист и металл.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Feedback выше и Delay малый: характер фленджера.",
+            "values": [
+              {
+                "control": "Feedback",
+                "value": "+"
+              },
+              {
+                "control": "Delay",
+                "value": "малый"
+              },
+              {
+                "control": "Свист",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Медленное движение",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Пэд дышит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Rate ниже и Width выше: плавное широкое движение.",
+            "values": [
+              {
+                "control": "Rate",
+                "value": "ниже"
+              },
+              {
+                "control": "Width",
+                "value": "+"
+              },
+              {
+                "control": "Движение",
+                "value": "плавное"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -222950,7 +223900,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/modulation/valhalla-ubermod/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/modulation/valhalla-ubermod/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaUberMod — многомодовый модулятор; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhalladelay",
@@ -223043,7 +224003,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaDelay — дилей с режимами от цифрового до ленточного и питч-дилея. Delay и Feedback задают рисунок, Width — стерео, Damping/HP — окрас, Mix — баланс. Синхронизируется с темпом хоста.",
+        "whyChoose": "Дилей на все случаи: от чистого цифрового до ленточного.",
+        "bestFor": [
+          "Гитары и вокал",
+          "Синты",
+          "Пинг-понг"
+        ],
+        "notFor": [
+          "Реверберация",
+          "Точное выравнивание"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaDelay: Mode, Delay, Feedback, Width, Damping, HP, Mix, Sync.",
+        "settings": [
+          {
+            "title": "Чистый дилей",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Точные повторы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Digital и Damping низкий: хвост чистый.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Digital"
+              },
+              {
+                "control": "Damping",
+                "value": "низкий"
+              },
+              {
+                "control": "Повторы",
+                "value": "точные"
+              }
+            ]
+          },
+          {
+            "title": "Ленточный",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Тёплые повторы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Tape и Damping выше: верх темнеет.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Tape"
+              },
+              {
+                "control": "Damping",
+                "value": "выше"
+              },
+              {
+                "control": "Хвост",
+                "value": "тёплый"
+              }
+            ]
+          },
+          {
+            "title": "Пинг-понг",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Повторы по каналам.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Width выше и Sync по ноте: ровный рисунок.",
+            "values": [
+              {
+                "control": "Width",
+                "value": "+"
+              },
+              {
+                "control": "Sync",
+                "value": "вкл"
+              },
+              {
+                "control": "Рисунок",
+                "value": "ровный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -223051,7 +224097,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/delay/valhalla-delay/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/delay/valhalla-delay/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaDelay — дилей с несколькими режимами; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallafreqecho",
@@ -223123,7 +224179,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaFreqEcho сдвигает частоты и отправляет результат в эхо: Shift меняет высоты негармонически, Delay и Feedback задают повторы, Mix — баланс. Звук уходит от тональности и становится металлическим.",
+        "whyChoose": "Частотный сдвиг в эхо: негармонические металлические текстуры.",
+        "bestFor": [
+          "Саунд-дизайн",
+          "Психоделические текстуры",
+          "Переходы"
+        ],
+        "notFor": [
+          "Тональная музыка",
+          "Естественные инструменты"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaFreqEcho: Shift, Delay, Feedback, Mix, Output.",
+        "settings": [
+          {
+            "title": "Лёгкий сдвиг",
+            "source": "Официальная страница продукта",
+            "task": "Частотное эхо",
+            "goal": "Металлический оттенок.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shift малый и Mix 30%: эффект слышен, но не разрушает.",
+            "values": [
+              {
+                "control": "Shift",
+                "value": "малый"
+              },
+              {
+                "control": "Mix",
+                "value": "30%"
+              },
+              {
+                "control": "Оттенок",
+                "value": "металл"
+              }
+            ]
+          },
+          {
+            "title": "Космос",
+            "source": "Официальная страница продукта",
+            "task": "Частотное эхо",
+            "goal": "Звук неузнаваем.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shift выше и Feedback умеренно: тембр уходит.",
+            "values": [
+              {
+                "control": "Shift",
+                "value": "выше"
+              },
+              {
+                "control": "Feedback",
+                "value": "умеренно"
+              },
+              {
+                "control": "Тембр",
+                "value": "новый"
+              }
+            ]
+          },
+          {
+            "title": "Переход",
+            "source": "Официальная страница продукта",
+            "task": "Частотное эхо",
+            "goal": "Связка частей.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кратковременно на переходе: эффект как событие.",
+            "values": [
+              {
+                "control": "Роль",
+                "value": "переход"
+              },
+              {
+                "control": "Время",
+                "value": "кратко"
+              },
+              {
+                "control": "Событие",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -223131,7 +224273,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/delay/valhalla-freqecho/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/delay/valhalla-freqecho/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaFreqEcho — частотный сдвиг с эхом; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallaspacemodulator",
@@ -223203,7 +224355,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaSpaceModulator — модулятор в духе фленджера с необычными режимами. Rate и Depth задают движение, Feedback — резкость, Delay — диапазон, Mix — баланс. Может звучать как мягкий хорус или как реактивный фленджер.",
+        "whyChoose": "Фленджер с характером: от мягкого движения до реактивного свиста.",
+        "bestFor": [
+          "Гитары и синты",
+          "Барабаны",
+          "Переходы"
+        ],
+        "notFor": [
+          "Спокойные фоны",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaSpaceModulator: Mode, Rate, Depth, Feedback, Delay, Mix.",
+        "settings": [
+          {
+            "title": "Мягкий хорус",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Тонкое движение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Chorus и Depth малая: ширина без свиста.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Chorus"
+              },
+              {
+                "control": "Depth",
+                "value": "малая"
+              },
+              {
+                "control": "Свист",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Фленджер",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Реактивный свист.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Feedback выше и Delay малый: классический эффект.",
+            "values": [
+              {
+                "control": "Feedback",
+                "value": "+"
+              },
+              {
+                "control": "Delay",
+                "value": "малый"
+              },
+              {
+                "control": "Свист",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Переход",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Акцент.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Rate выше на короткое время: эффект как событие.",
+            "values": [
+              {
+                "control": "Rate",
+                "value": "+"
+              },
+              {
+                "control": "Время",
+                "value": "кратко"
+              },
+              {
+                "control": "Акцент",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -223211,7 +224449,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/modulation/valhalla-space-modulator/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/modulation/valhalla-space-modulator/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaSpaceModulator — фленджер/хорус; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallaroom",
@@ -223297,13 +224545,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaRoom — реверб с несколькими алгоритмами: room, hall, plate, chamber. Decay и PreDelay задают пространство, Size — масштаб, Diffusion — плотность, Damping — верх. Width расширяет, Mix балансирует.",
+        "whyChoose": "Универсальный реверб: комнаты и залы с чистым хвостом.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Барабаны",
+          "Микс"
+        ],
+        "notFor": [
+          "Творческий шиммер",
+          "Питч-реверб"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaRoom: Mode, Decay, PreDelay, Size, Diffusion, Damping, Width, Mix.",
+        "settings": [
+          {
+            "title": "Комната",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Источник в комнате.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Room, Size малый, Decay короткий: естественно.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Room"
+              },
+              {
+                "control": "Size",
+                "value": "малый"
+              },
+              {
+                "control": "Decay",
+                "value": "короткий"
+              }
+            ]
+          },
+          {
+            "title": "Зал",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Большое пространство.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Hall, Size и Decay выше: длинный хвост.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Hall"
+              },
+              {
+                "control": "Size",
+                "value": "+"
+              },
+              {
+                "control": "Decay",
+                "value": "+"
+              }
+            ]
+          },
+          {
+            "title": "Плотный хвост",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Хвост густой.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Diffusion выше и Damping ниже: плотность и яркость.",
+            "values": [
+              {
+                "control": "Diffusion",
+                "value": "+"
+              },
+              {
+                "control": "Damping",
+                "value": "ниже"
+              },
+              {
+                "control": "Хвост",
+                "value": "густой"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/reverb/valhalla-room/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/reverb/valhalla-room/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaRoom — алгоритмический реверб; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallashimmer",
@@ -223389,7 +224733,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaShimmer добавляет к ревербу питч-сдвиг: хвост поднимается октавами и создаёт сияние. Pitch задаёт интервал, Shimmer — количество эффекта, Decay и Size — пространство, Damping — мягкость.",
+        "whyChoose": "Сияющий питч-реверб: октавы в хвосте и большие пространства.",
+        "bestFor": [
+          "Эмбиент и кино",
+          "Пэды и гитары",
+          "Вокал в глубине"
+        ],
+        "notFor": [
+          "Сухой близкий звук",
+          "Точная эмуляция комнат"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaShimmer: Pitch, Shimmer, Decay, Size, Damping, Width, Mix.",
+        "settings": [
+          {
+            "title": "Лёгкое сияние",
+            "source": "Официальная страница продукта",
+            "task": "Питч-реверб",
+            "goal": "Хвост светлее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shimmer малый и Pitch +12: намёк на октаву.",
+            "values": [
+              {
+                "control": "Shimmer",
+                "value": "малый"
+              },
+              {
+                "control": "Pitch",
+                "value": "+12"
+              },
+              {
+                "control": "Хвост",
+                "value": "светлее"
+              }
+            ]
+          },
+          {
+            "title": "Октавы",
+            "source": "Официальная страница продукта",
+            "task": "Питч-реверб",
+            "goal": "Сияние заметно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shimmer выше: октавы накапливаются.",
+            "values": [
+              {
+                "control": "Shimmer",
+                "value": "+"
+              },
+              {
+                "control": "Октавы",
+                "value": "слышны"
+              },
+              {
+                "control": "Микс",
+                "value": "контроль"
+              }
+            ]
+          },
+          {
+            "title": "Тёмный хвост",
+            "source": "Официальная страница продукта",
+            "task": "Питч-реверб",
+            "goal": "Мягкое сияние.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Damping выше: верх хвоста гаснет.",
+            "values": [
+              {
+                "control": "Damping",
+                "value": "+"
+              },
+              {
+                "control": "Верх",
+                "value": "мягкий"
+              },
+              {
+                "control": "Сияние",
+                "value": "тише"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -223397,7 +224827,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/reverb/valhalla-shimmer/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/reverb/valhalla-shimmer/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaShimmer — питч-шифтинговый реверб; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-valhalla-dsp-llc-valhallavintageverb",
@@ -223483,7 +224923,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "ValhallaVintageVerb воспроизводит цифровые ревербы 70-х и 80-х: режимы Concert Hall, Bright Hall, Plate, Room, Chamber и Random Space. Decay и PreDelay задают пространство, Color меняет эпоху, Mod — движение, Damping — верх.",
+        "whyChoose": "Ретро-реверб: характер цифровых залов и пластин прошлого.",
+        "bestFor": [
+          "Вокал и барабаны",
+          "Синты",
+          "Ретро-микс"
+        ],
+        "notFor": [
+          "Современный чистый реверб",
+          "Малые комнаты"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры ValhallaVintageVerb: Mode, Decay, PreDelay, Size, Damping, Mod, Color, Width, Mix.",
+        "settings": [
+          {
+            "title": "Зал 80-х",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Узнаваемый хвост.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Concert Hall, Color 80s, Decay средний.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Concert Hall"
+              },
+              {
+                "control": "Color",
+                "value": "80s"
+              },
+              {
+                "control": "Decay",
+                "value": "средний"
+              }
+            ]
+          },
+          {
+            "title": "Пластина",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Плотный яркий хвост.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode Plate и Damping ниже: верх ярче.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Plate"
+              },
+              {
+                "control": "Damping",
+                "value": "ниже"
+              },
+              {
+                "control": "Верх",
+                "value": "ярче"
+              }
+            ]
+          },
+          {
+            "title": "Движение",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Хвост живой.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mod выше: модуляция добавляет движение.",
+            "values": [
+              {
+                "control": "Mod",
+                "value": "+"
+              },
+              {
+                "control": "Хвост",
+                "value": "живой"
+              },
+              {
+                "control": "Слух",
+                "value": "проверка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -223491,7 +225017,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Valhalla DSP, LLC",
+        "productPage": "https://valhalladsp.com/shop/reverb/valhalla-vintageverb/",
+        "vendorSite": "https://valhalladsp.com",
+        "manualHub": "https://valhalladsp.com/shop/reverb/valhalla-vintageverb/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "ValhallaVintageVerb — реверб 70-х и 80-х; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-elephant",
@@ -374428,13 +375964,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Youlean Loudness Meter 2 измеряет громкость по EBU R128 и ITU-R BS.1770: integrated, short-term, momentary, LRA и True Peak. Есть цели под платформы и графики. Служебный инструмент без обработки.",
+        "whyChoose": "Громкость по стандартам: LUFS, LRA и True Peak с целями платформ.",
+        "bestFor": [
+          "Мастеринг",
+          "Стриминг",
+          "Подкасты"
+        ],
+        "notFor": [
+          "Обработка звука",
+          "Творческая работа"
+        ],
+        "placement": "Insert на мастере (анализ).",
+        "routing": "Insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Youlean Loudness Meter 2: EBU R128 (I/S/M), LRA, True Peak, цели платформ, графики, сброс.",
+        "settings": [
+          {
+            "title": "Стриминг",
+            "source": "Официальная страница продукта",
+            "task": "Измерение",
+            "goal": "Громкость в норме.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Цель −14 LUFS и True Peak −1 дБ: проверка по платформе.",
+            "values": [
+              {
+                "control": "Цель",
+                "value": "−14 LUFS"
+              },
+              {
+                "control": "True Peak",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Платформа",
+                "value": "выбрана"
+              }
+            ]
+          },
+          {
+            "title": "Подкаст",
+            "source": "Официальная страница продукта",
+            "task": "Измерение",
+            "goal": "Речь ровная.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Short-term и integrated: громкость речи стабильна.",
+            "values": [
+              {
+                "control": "Short-term",
+                "value": "контроль"
+              },
+              {
+                "control": "Integrated",
+                "value": "цель"
+              },
+              {
+                "control": "Речь",
+                "value": "ровная"
+              }
+            ]
+          },
+          {
+            "title": "LRA",
+            "source": "Официальная страница продукта",
+            "task": "Измерение",
+            "goal": "Динамика видна.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Loudness Range показывает разброс.",
+            "values": [
+              {
+                "control": "LRA",
+                "value": "контроль"
+              },
+              {
+                "control": "Разброс",
+                "value": "виден"
+              },
+              {
+                "control": "Решение",
+                "value": "осознанное"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Youlean",
+        "productPage": "https://youlean.co/youlean-loudness-meter/",
+        "vendorSite": "https://youlean.co",
+        "manualHub": "https://youlean.co/youlean-loudness-meter/",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Youlean Loudness Meter 2 — метр громкости; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-izotope-ozone-12",
@@ -380475,7 +382107,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Pro-C 3 — компрессор с несколькими стилями: Clean, Classic, Opto, Vocal, Mastering, Bus, Punch и Pumping. Threshold, Ratio, Attack, Release, Knee и Range задают динамику, Lookahead и Hold — точность. Есть боковая цепь, Mix и режим эксперта.",
+        "whyChoose": "Компрессор на все задачи: восемь стилей и полный контроль.",
+        "bestFor": [
+          "Вокал и барабаны",
+          "Группы и мастер",
+          "Бас"
+        ],
+        "notFor": [
+          "Многополосная компрессия",
+          "Лимитирование"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Pro-C 3: Threshold, Ratio, Attack, Release, Knee, Range, Lookahead, Hold, Sidechain, Mix, стиль компрессии.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Фразы ровные.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Стиль Vocal, Ratio 3:1, Attack средний.",
+            "values": [
+              {
+                "control": "Стиль",
+                "value": "Vocal"
+              },
+              {
+                "control": "Ratio",
+                "value": "3:1"
+              },
+              {
+                "control": "Attack",
+                "value": "средний"
+              }
+            ]
+          },
+          {
+            "title": "Мастер",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Прозрачная склейка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Стиль Mastering, Ratio 1.5:1, Lookahead вкл.",
+            "values": [
+              {
+                "control": "Стиль",
+                "value": "Mastering"
+              },
+              {
+                "control": "Ratio",
+                "value": "1.5:1"
+              },
+              {
+                "control": "Lookahead",
+                "value": "вкл"
+              }
+            ]
+          },
+          {
+            "title": "Панч",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Удар заметнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Стиль Punch и Attack выше: атака проходит.",
+            "values": [
+              {
+                "control": "Стиль",
+                "value": "Punch"
+              },
+              {
+                "control": "Attack",
+                "value": "выше"
+              },
+              {
+                "control": "Удар",
+                "value": "заметнее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -380483,7 +382201,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "FabFilter",
+        "productPage": "https://www.fabfilter.com/products/pro-c-3-compressor-plug-in",
+        "vendorSite": "https://www.fabfilter.com",
+        "manualHub": "https://www.fabfilter.com/products/pro-c-3-compressor-plug-in",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Pro-C 3 — компрессор; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-fabfilter-pro-r-2",
@@ -380624,13 +382352,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Pro-R 2 — алгоритмический реверб с управлением пространством: Decay, Pre-delay, Brightness, Character, Distance и Width. Есть эквалайзер хвоста и режим Space. Хвост читается и не заливает микс.",
+        "whyChoose": "Чистый алгоритмический реверб: пространство и тон под контролем.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Барабаны",
+          "Микс"
+        ],
+        "notFor": [
+          "Питч-шиммер",
+          "Пружинный реверб"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Pro-R 2: Decay, Pre-delay, Brightness, Character, Distance, Width, EQ хвоста, Mix.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Голос в пространстве.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pre-delay 20 мс и Brightness выше: разборчивость и воздух.",
+            "values": [
+              {
+                "control": "Pre-delay",
+                "value": "20 мс"
+              },
+              {
+                "control": "Brightness",
+                "value": "+"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Комната вокруг.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay короче и Distance меньше: близкая комната.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "короче"
+              },
+              {
+                "control": "Distance",
+                "value": "−"
+              },
+              {
+                "control": "Комната",
+                "value": "близкая"
+              }
+            ]
+          },
+          {
+            "title": "Хвост темнее",
+            "source": "Официальная страница продукта",
+            "task": "Реверб",
+            "goal": "Верх не шипит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Brightness ниже и EQ хвоста срезом: мягкий хвост.",
+            "values": [
+              {
+                "control": "Brightness",
+                "value": "−"
+              },
+              {
+                "control": "EQ",
+                "value": "срез верха"
+              },
+              {
+                "control": "Хвост",
+                "value": "мягкий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "FabFilter",
+        "productPage": "https://www.fabfilter.com/products/pro-r-2-reverb-plug-in",
+        "vendorSite": "https://www.fabfilter.com",
+        "manualHub": "https://www.fabfilter.com/products/pro-r-2-reverb-plug-in",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Pro-R 2 — алгоритмический реверб; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-plugin-alliance-unfiltered-audio-dent-2",
@@ -412657,7 +414481,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 1101,
+    "unifiedDepth": 1120,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -412678,6 +414502,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1101/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1120/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
