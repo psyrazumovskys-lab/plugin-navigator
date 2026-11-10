@@ -1815,17 +1815,7 @@
    {
     "plugin": "SSLComp Mono",
     "field": "fullDescription",
-    "run": "SSL G-Master Buss Compressor"
-   },
-   {
-    "plugin": "SSLComp Mono",
-    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
-   },
-   {
-    "plugin": "SSLComp Stereo",
-    "field": "fullDescription",
-    "run": "SSL G-Master Buss Compressor"
    },
    {
     "plugin": "SSLComp Stereo",
