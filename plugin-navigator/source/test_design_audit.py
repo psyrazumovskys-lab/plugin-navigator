@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 html=Path(__file__).resolve().parent.parent.joinpath('current','Plugin_Navigator_Full.html').read_text()
 soup=BeautifulSoup(html,'html.parser')
 DB=json.loads(soup.select_one('#db').string)
-assert DB['version']=='3.5.0'
+assert DB['version']=='3.5.1'
 
 # Autonomous/offline shell and static accessibility.
 assert not soup.select('script[src],link[rel="stylesheet"]')
@@ -27,6 +27,10 @@ for token in ['@media(max-width:900px)','@media(max-width:560px)','@media(max-wi
     assert token in style,token
 script=soup.find_all('script')[-1].string
 assert "['more','⋯','Ещё']" in script
+# 3.5.1: фильтры по всем оценкам (сложность + статус + характеры) в панели каталога.
+for sel,label in [('levelFilter','Сложность'),('statusFilter','Статус'),('charFilter','Характер')]:
+    assert f'<select id="{sel}" aria-label="{label}"' in script, sel
+assert 'Любой статус' in script and 'Любой характер' in script and 'Любая сложность' in script
 assert "const bottom=[['dashboard','⌂','Главная'],['wizard','◎','Подбор'],['builder','＋','Цепочка'],['plugins','◫','Каталог'],['more','⋯','Ещё']]" in script
 assert 'function navGroups' in script and 'Подготовка' in script and 'nav-group' in script
 assert 'id="sideSources"' not in html

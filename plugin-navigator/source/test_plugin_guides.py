@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB['version'] == '3.5.0'
+assert DB["version"] == "3.5.1"
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
