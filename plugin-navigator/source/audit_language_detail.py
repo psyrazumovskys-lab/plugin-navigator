@@ -81,6 +81,11 @@ def audit() -> dict:
         fields = {"what": texts["what"], "why": texts["why"], "hear": texts["hear"], "diff": diff}
         if auto:
             fields["description"] = desc
+        # Полное описание карточки (guide.fullDescription) тоже видно пользователю —
+        # проверяем и его, иначе длинные предложения уходят из-под аудита.
+        _full = ((p.get("guide") or {}).get("fullDescription") or "").strip()
+        if _full:
+            fields["fullDescription"] = _full
         for fld, txt in fields.items():
             if not txt:
                 continue
