@@ -104,7 +104,7 @@
    "developer": "Arturia",
    "kind": "Фильтр (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.5, версия 1.9.1.6566). Категория «Creative FX и sound design» определена по типу Fx|Filter. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Лестничный фильтр Minimoog: легендарный тёплый резонанс и характер лэддер-схемы без цифровой резкости.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -117,7 +117,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Filter",
    "cubaseVersion": "1.9.1.6566",
-   "desc": "Лестничный фильтр Minimoog: легендарный тёплый резонанс",
+   "desc": "Лестничный фильтр Minimoog: легендарный тёплый резонанс и характер лэддер-схемы без цифровой резкости.",
    "descSource": "knowledge"
   },
   {
@@ -416,7 +416,7 @@
    "developer": "Arturia",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.5, версия 1.8.1.6566). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Преамп Trident A-Range: редкий британский характер, плотная середина и мягкий верх для вокала и барабанов.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -429,7 +429,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "1.8.1.6566",
-   "desc": "Преамп Trident A-Range: редкий британский характер",
+   "desc": "Преамп Trident A-Range: редкий британский характер, плотная середина и мягкий верх для вокала и барабанов.",
    "descSource": "knowledge"
   },
   {
@@ -440,7 +440,7 @@
    "developer": "Arturia",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.5, версия 1.8.1.6566). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Преамп Telefunken V76: винтажный ламповый подъём середины и мягкая компрессия на громких источниках.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -453,7 +453,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "1.8.1.6566",
-   "desc": "Преамп Telefunken V76: винтажный ламповый подъём",
+   "desc": "Преамп Telefunken V76: винтажный ламповый подъём середины и мягкая компрессия на громких источниках.",
    "descSource": "knowledge"
   },
   {
@@ -800,7 +800,7 @@
    "developer": "Arturia",
    "kind": "Реверберация (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.5, версия 1.2.1.6567). Категория «Reverb» определена по типу Fx|Reverb. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Эмуляция Lexicon 224: классический цифровой реверб 80-х с характерным мерцающим хвостом.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -813,7 +813,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
    "cubaseVersion": "1.2.1.6567",
-   "desc": "Эмуляция Lexicon 224: классический цифровой реверб 80-х",
+   "desc": "Эмуляция Lexicon 224: классический цифровой реверб 80-х с характерным мерцающим хвостом.",
    "descSource": "vendor"
   },
   {
@@ -824,7 +824,7 @@
    "developer": "Arturia",
    "kind": "Реверберация (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.5, версия 1.7.1.6566). Категория «Reverb» определена по типу Fx|Reverb. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Эмуляция EMT 140: легендарная стальная пластина с плотным ярким хвостом для вокала и барабанов.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -837,7 +837,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Reverb",
    "cubaseVersion": "1.7.1.6566",
-   "desc": "Эмуляция EMT 140: легендарная стальная пластина",
+   "desc": "Эмуляция EMT 140: легендарная стальная пластина с плотным ярким хвостом для вокала и барабанов.",
    "descSource": "vendor"
   },
   {
@@ -1328,7 +1328,7 @@
    "developer": "Bogren Digital",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 1.0.189). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Однокнопочный бас-усилитель: подписной бас-звук Trivium с чистым и грязным каналами и бустом.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -1341,7 +1341,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "1.0.189",
-   "desc": "Однокнопочный бас-усилитель: подписной бас-звук Trivium",
+   "desc": "Однокнопочный бас-усилитель: подписной бас-звук Trivium с чистым и грязным каналами и бустом.",
    "descSource": "knowledge"
   },
   {
@@ -1664,7 +1664,7 @@
    "developer": "Mastering the Mix",
    "kind": "Креативный эффект (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.8.0, версия 1.1.2). Категория «Creative FX и sound design» определена по типу Fx. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "EQ низа с целевыми подсказками по жанру или референсу: пять полос от 0 до 320 Гц и level match.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -1677,7 +1677,7 @@
    "autoCard": true,
    "cubaseType": "Fx",
    "cubaseVersion": "1.1.2",
-   "desc": "EQ низа с целевыми подсказками — корректный фундамент микса",
+   "desc": "EQ низа с целевыми подсказками по жанру или референсу: пять полос от 0 до 320 Гц и level match.",
    "descSource": "vendor"
   },
   {
@@ -1688,7 +1688,7 @@
    "developer": "Mastering the Mix",
    "kind": "Креативный эффект (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.8.0, версия 1.0.6). Категория «Creative FX и sound design» определена по типу Fx. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Мастеринг-лимитер с умными подсказками громкости, True Peak, NRG/PCH и Delta-мониторингом.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -1701,7 +1701,7 @@
    "autoCard": true,
    "cubaseType": "Fx",
    "cubaseVersion": "1.0.6",
-   "desc": "Мастеринг-лимитер с умными подсказками целевой громкости",
+   "desc": "Мастеринг-лимитер с умными подсказками громкости, True Peak, NRG/PCH и Delta-мониторингом.",
    "descSource": "vendor"
   },
   {
@@ -6120,7 +6120,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Креативный эффект (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Creative FX и sound design» определена по типу Fx|Pitch Shift. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Октавер: добавляет копии сигнала на октаву выше и ниже с независимыми уровнями.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6133,7 +6133,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Pitch Shift",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Октавер: добавляет копии сигнала на октаву выше и ниже",
+   "desc": "Октавер: добавляет копии сигнала на октаву выше и ниже с независимыми уровнями.",
    "descSource": "knowledge"
   },
   {
@@ -6312,7 +6312,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Креативный эффект (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.6.6, версия 5.6.10.751). Категория «Creative FX и sound design» определена по типу Fx|Network. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Мониторинг удалённого исполнителя в сессии VST Connect: слышно, что играет собеседник.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6325,7 +6325,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Network",
    "cubaseVersion": "5.6.10.751",
-   "desc": "Мониторинг удалённого исполнителя в сессии VST Connect",
+   "desc": "Мониторинг удалённого исполнителя в сессии VST Connect: слышно, что играет собеседник.",
    "descSource": "knowledge"
   },
   {
@@ -6432,7 +6432,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Дилей (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Delay» определена по типу Fx|Delay. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Моно-дилей с фильтрами и обратной связью: простые синхронизированные повторы без стерео-сложностей.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6445,7 +6445,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Delay",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Моно-дилей с фильтрами и обратной связью",
+   "desc": "Моно-дилей с фильтрами и обратной связью: простые синхронизированные повторы без стерео-сложностей.",
    "descSource": "knowledge"
   },
   {
@@ -6456,7 +6456,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Дилей (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Delay» определена по типу Fx|Delay. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Многотаповый дилей с отдельными уровнями и панорамами тапов: ритмичные узоры из одного сигнала.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6469,7 +6469,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Delay",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Многотаповый дилей с отдельными уровнями и панорамами тапов",
+   "desc": "Многотаповый дилей с отдельными уровнями и панорамами тапов: ритмичные узоры из одного сигнала.",
    "descSource": "knowledge"
   },
   {
@@ -6480,7 +6480,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Дилей (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Delay» определена по типу Fx|Delay. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Пинг-понг дилей: эхо скачет между левым и правым каналом и синхронизируется с темпом проекта.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6493,7 +6493,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Delay",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Пинг-понг дилей — эхо скачет между левым и правым каналом",
+   "desc": "Пинг-понг дилей: эхо скачет между левым и правым каналом и синхронизируется с темпом проекта.",
    "descSource": "knowledge"
   },
   {
@@ -6648,7 +6648,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Классический гейт с порогом, атакой и удержанием: убирает шум между фразами.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6661,7 +6661,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Классический гейт с порогом, атакой и удержанием",
+   "desc": "Классический гейт с порогом, атакой и удержанием: убирает шум между фразами.",
    "descSource": "knowledge"
   },
   {
@@ -6672,7 +6672,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Лимитер с lookahead и мягким потолком: держит пики, не ломая транзиенты.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6685,7 +6685,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Лимитер с lookahead и мягким потолком для контроля пиков",
+   "desc": "Лимитер с lookahead и мягким потолком: держит пики, не ломая транзиенты.",
    "descSource": "knowledge"
   },
   {
@@ -6720,7 +6720,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.12, версия 1.7.0.241). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Гейт, открываемый MIDI-нотами: ритмичные прорезки сигнала в такт партии.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6733,7 +6733,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "1.7.0.241",
-   "desc": "Гейт, открываемый MIDI-нотами, — ритмичные прорезки сигнала",
+   "desc": "Гейт, открываемый MIDI-нотами: ритмичные прорезки сигнала в такт партии.",
    "descSource": "knowledge"
   },
   {
@@ -6960,7 +6960,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Комбо динамики: гейт, компрессор и лимитер в одном корпусе для быстрой обработки.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -6973,7 +6973,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Комбо динамики: гейт, компрессор и лимитер в одном корпусе",
+   "desc": "Комбо динамики: гейт, компрессор и лимитер в одном корпусе для быстрой обработки.",
    "descSource": "knowledge"
   },
   {
@@ -7080,7 +7080,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Графический 10-полосный EQ с октавными полосами: быстрая коррекция тона.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7093,7 +7093,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Графический 10-полосный EQ с октавными полосами",
+   "desc": "Графический 10-полосный EQ с октавными полосами: быстрая коррекция тона.",
    "descSource": "knowledge"
   },
   {
@@ -7104,7 +7104,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Графический 30-полосный EQ с третьоктавными полосами: точная правка спектра.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7117,7 +7117,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Графический 30-полосный EQ с третьоктавными полосами",
+   "desc": "Графический 30-полосный EQ с третьоктавными полосами: точная правка спектра.",
    "descSource": "knowledge"
   },
   {
@@ -7176,7 +7176,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Утилита (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Metering и utility» определена по типу Fx|Tools. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Генератор SMPTE-таймкода для синхронизации оборудования и внешних устройств.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7189,7 +7189,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Tools",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Генератор SMPTE-таймкода для синхронизации оборудования",
+   "desc": "Генератор SMPTE-таймкода для синхронизации оборудования и внешних устройств.",
    "descSource": "knowledge"
   },
   {
@@ -7224,7 +7224,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Утилита (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Metering и utility» определена по типу Fx|Tools. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Генератор тест-сигналов: синус, шум и свип для проверки тракта и уровней.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7237,7 +7237,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Tools",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Генератор тест-сигналов: синус, шум, свип — проверка тракта",
+   "desc": "Генератор тест-сигналов: синус, шум и свип для проверки тракта и уровней.",
    "descSource": "knowledge"
   },
   {
@@ -7392,7 +7392,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Классический фленжер с обратной связью и тональной окраской: свист и металл.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7405,7 +7405,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Классический фленжер с обратной связью и тональной окраской",
+   "desc": "Классический фленжер с обратной связью и тональной окраской: свист и металл.",
    "descSource": "knowledge"
   },
   {
@@ -7464,7 +7464,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.12, версия 1.7.0.241). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Фленжер-«металлизатор» с резонансным характерным окрасом: жёстче обычного фленджера.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7477,7 +7477,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "1.7.0.241",
-   "desc": "Фленжер-«металлизатор» с резонансным характерным окрасом",
+   "desc": "Фленжер-«металлизатор» с резонансным характерным окрасом: жёстче обычного фленджера.",
    "descSource": "knowledge"
   },
   {
@@ -7488,7 +7488,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Стерео / surround (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Surround. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Даунмикс 6 каналов в стерео с уровнями каналов: сведение объёмной фонограммы.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7501,7 +7501,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Surround",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Даунмикс 6 каналов в стерео с уровнями каналов",
+   "desc": "Даунмикс 6 каналов в стерео с уровнями каналов: сведение объёмной фонограммы.",
    "descSource": "knowledge"
   },
   {
@@ -7512,7 +7512,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Стерео / surround (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Surround. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Даунмикс 8 каналов в стерео с уровнями каналов: сведение объёмной фонограммы.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7525,7 +7525,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Surround",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Даунмикс 8 каналов в стерео с уровнями каналов",
+   "desc": "Даунмикс 8 каналов в стерео с уровнями каналов: сведение объёмной фонограммы.",
    "descSource": "knowledge"
   },
   {
@@ -7560,7 +7560,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Пространственная обработка (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Spatial. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Конвертер моно в стерео с настройкой псевдо-стерео: ширина из одного канала.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7573,7 +7573,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Конвертер моно в стерео с настройкой псевдо-стерео",
+   "desc": "Конвертер моно в стерео с настройкой псевдо-стерео: ширина из одного канала.",
    "descSource": "knowledge"
   },
   {
@@ -7584,7 +7584,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Классический фейзер со стадиями и обратной связью: плавающие провалы в спектре.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7597,7 +7597,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Классический фейзер со стадиями и обратной связью",
+   "desc": "Классический фейзер со стадиями и обратной связью: плавающие провалы в спектре.",
    "descSource": "knowledge"
   },
   {
@@ -7656,7 +7656,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Симулятор ротари-спикера (Лесли) с ускорением ротора: органное вращение.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7669,7 +7669,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Симулятор ротари-спикера (Лесли) с ускорением ротора",
+   "desc": "Симулятор ротари-спикера (Лесли) с ускорением ротора: органное вращение.",
    "descSource": "knowledge"
   },
   {
@@ -7752,7 +7752,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Тремоло: амплитудная модуляция с выбором формы волны и синхронизацией.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7765,7 +7765,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Тремоло: амплитудная модуляция с выбором формы волны",
+   "desc": "Тремоло: амплитудная модуляция с выбором формы волны и синхронизацией.",
    "descSource": "knowledge"
   },
   {
@@ -7776,7 +7776,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Вибрато: частотная модуляция с контролем глубины и скорости.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -7789,7 +7789,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Вибрато: частотная модуляция с контролем глубины и скорости",
+   "desc": "Вибрато: частотная модуляция с контролем глубины и скорости.",
    "descSource": "knowledge"
   },
   {
@@ -7992,7 +7992,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Базовый дисторшн с управлением drive, тоном и миксом для гитары и синтов.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8005,7 +8005,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Базовый дисторшн с управлением drive, тоном и миксом",
+   "desc": "Базовый дисторшн с управлением drive, тоном и миксом для гитары и синтов.",
    "descSource": "knowledge"
   },
   {
@@ -8112,7 +8112,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Мягкий клиппер: сатурация пиков вместо жёсткого среза, громче без клипа.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8125,7 +8125,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Мягкий клиппер: сатурация пиков вместо жёсткого среза",
+   "desc": "Мягкий клиппер: сатурация пиков вместо жёсткого среза, громче без клипа.",
    "descSource": "knowledge"
   },
   {
@@ -8160,7 +8160,7 @@
    "developer": "Steinberg Media Technologies",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.14, версия 15.0.30.131). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Бас-гитарный риг: усилители и кабинеты для записи баса прямо в DAW.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8173,7 +8173,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "15.0.30.131",
-   "desc": "Бас-гитарный риг: усилители и кабинеты для записи баса",
+   "desc": "Бас-гитарный риг: усилители и кабинеты для записи баса прямо в DAW.",
    "descSource": "knowledge"
   },
   {
@@ -8280,7 +8280,7 @@
    "developer": "TBProAudio",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 3.5.7). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Гибкий компрессор с широким набором характеристик и режимов: от вокала до мастера.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8293,7 +8293,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "3.5.7",
-   "desc": "Гибкий компрессор с широким набором характеристик и режимов",
+   "desc": "Гибкий компрессор с широким набором характеристик и режимов: от вокала до мастера.",
    "descSource": "vendor"
   },
   {
@@ -8304,7 +8304,7 @@
    "developer": "TBProAudio",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 4.3.2). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Лимитер с оверсэмплингом до 64× и точным контролем потолка: чистый мастеринг.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8317,7 +8317,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "4.3.2",
-   "desc": "Лимитер с оверсемплингом и точным контролем потолка",
+   "desc": "Лимитер с оверсэмплингом до 64× и точным контролем потолка: чистый мастеринг.",
    "descSource": "vendor"
   },
   {
@@ -8328,7 +8328,7 @@
    "developer": "TBProAudio",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 2.1.18). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Умный максимайзер громкости: EBU-совместимый подъём уровня под целевой LUFS.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8341,7 +8341,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "2.1.18",
-   "desc": "Умный максимайзер громкости: EBU-совместимый подъём уровня",
+   "desc": "Умный максимайзер громкости: EBU-совместимый подъём уровня под целевой LUFS.",
    "descSource": "vendor"
   },
   {
@@ -8424,7 +8424,7 @@
    "developer": "TBProAudio",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 4.4.19). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "12-полосный параметрический и графический EQ: точная коррекция тона.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8437,7 +8437,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "4.4.19",
-   "desc": "12-полосный параметрический и графический EQ",
+   "desc": "12-полосный параметрический и графический EQ: точная коррекция тона.",
    "descSource": "vendor"
   },
   {
@@ -8472,7 +8472,7 @@
    "developer": "TBProAudio",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 2.3.13). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Тилт-EQ: одна ручка баланса «темнее — ярче» для быстрой правки наклона.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8485,7 +8485,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "2.3.13",
-   "desc": "Тилт-EQ: одна ручка баланса «темнее — ярче»",
+   "desc": "Тилт-EQ: одна ручка баланса «темнее — ярче» для быстрой правки наклона.",
    "descSource": "vendor"
   },
   {
@@ -8544,7 +8544,7 @@
    "developer": "TBProAudio",
    "kind": "Анализатор (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 5.3.8). Категория «Metering и utility» определена по типу Fx|Analyzer. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Измеритель громкости LUFS и True Peak с логом: контроль стриминговых целей.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8557,7 +8557,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
    "cubaseVersion": "5.3.8",
-   "desc": "Измеритель громкости LUFS и True Peak с логом",
+   "desc": "Измеритель громкости LUFS и True Peak с логом: контроль стриминговых целей.",
    "descSource": "vendor"
   },
   {
@@ -8616,7 +8616,7 @@
    "developer": "TBProAudio",
    "kind": "Анализатор (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 1.0.1). Категория «Metering и utility» определена по типу Fx|Analyzer. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Измеритель уровня с настраиваемыми шкалами: VU, PPM и пики для контроля тракта.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8629,7 +8629,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Analyzer",
    "cubaseVersion": "1.0.1",
-   "desc": "Измеритель уровня с настраиваемыми шкалами",
+   "desc": "Измеритель уровня с настраиваемыми шкалами: VU, PPM и пики для контроля тракта.",
    "descSource": "vendor"
   },
   {
@@ -8640,7 +8640,7 @@
    "developer": "TBProAudio",
    "kind": "Утилита (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 1.1.1). Категория «Metering и utility» определена по типу Fx|Tools. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Утилита громкости: точная регулировка гейна трека и шины без окраски.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8653,7 +8653,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Tools",
    "cubaseVersion": "1.1.1",
-   "desc": "Утилита громкости: точная регулировка гейна трека и шины",
+   "desc": "Утилита громкости: точная регулировка гейна трека и шины без окраски.",
    "descSource": "vendor"
   },
   {
@@ -8664,7 +8664,7 @@
    "developer": "TBProAudio",
    "kind": "Пространственная обработка (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 2.1.8). Категория «Modulation и stereo» определена по типу Fx|Spatial. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Стерео-инструмент: ширина и панорама с контролем mono-совместимости.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8677,7 +8677,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Spatial",
    "cubaseVersion": "2.1.8",
-   "desc": "Стерео-инструмент: ширина и панорама с контролем mono",
+   "desc": "Стерео-инструмент: ширина и панорама с контролем mono-совместимости.",
    "descSource": "vendor"
   },
   {
@@ -8712,7 +8712,7 @@
    "developer": "TBProAudio",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 1.3.11). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Сатурация с гибким управлением гармониками, VU и защитой от клипа.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8725,7 +8725,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "1.3.11",
-   "desc": "Сатурация с гибким управлением гармониками",
+   "desc": "Сатурация с гибким управлением гармониками, VU и защитой от клипа.",
    "descSource": "vendor"
   },
   {
@@ -8736,7 +8736,7 @@
    "developer": "TBProAudio",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.11, версия 1.3.2). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Клиппер: мягкий и жёсткий клип для громкости и окраски на мастере и шинах.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8749,7 +8749,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "1.3.2",
-   "desc": "Клиппер: мягкий и жёсткий клип для громкости и окраски",
+   "desc": "Клиппер: мягкий и жёсткий клип для громкости и окраски на мастере и шинах.",
    "descSource": "vendor"
   },
   {
@@ -8904,7 +8904,7 @@
    "developer": "Valhalla DSP, LLC",
    "kind": "Модуляция (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.6.13, версия 1.1.6). Категория «Modulation и stereo» определена по типу Fx|Modulation. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Фленжер с barber-pole режимами и космической модуляцией: движение без конца.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -8917,7 +8917,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Modulation",
    "cubaseVersion": "1.1.6",
-   "desc": "Фленжер с barber-pole режимами и космической модуляцией",
+   "desc": "Фленжер с barber-pole режимами и космической модуляцией: движение без конца.",
    "descSource": "knowledge"
   },
   {
@@ -25806,7 +25806,7 @@
    "developer": "iZotope",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 5.2.0). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль гейта Neutron 5: чистка шумов и утечек между фразами.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -25819,7 +25819,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "5.2.0",
-   "desc": "Модуль гейта Neutron 5: чистка шумов и утечек",
+   "desc": "Модуль гейта Neutron 5: чистка шумов и утечек между фразами.",
    "descSource": "knowledge"
   },
   {
@@ -25902,7 +25902,7 @@
    "developer": "iZotope",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль Impact: транзиент-подчёркивание панча микса и атаки барабанов.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -25915,7 +25915,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "12.1.0",
-   "desc": "Модуль Impact: транзиент-подчёркивание панча микса",
+   "desc": "Модуль Impact: транзиент-подчёркивание панча микса и атаки барабанов.",
    "descSource": "knowledge"
   },
   {
@@ -25926,7 +25926,7 @@
    "developer": "iZotope",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Финальный лимитер-максимайзер Ozone с алгоритмами IRC и контролем True Peak.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -25939,7 +25939,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "12.1.0",
-   "desc": "Финальный лимитер-максимайзер Ozone с алгоритмами IRC",
+   "desc": "Финальный лимитер-максимайзер Ozone с алгоритмами IRC и контролем True Peak.",
    "descSource": "knowledge"
   },
   {
@@ -25950,7 +25950,7 @@
    "developer": "iZotope",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Спектральный шейпер: сглаживание резонансов по полосам и мягкая правка верха.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -25963,7 +25963,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "12.1.0",
-   "desc": "Спектральный шейпер: сглаживание резонансов по полосам",
+   "desc": "Спектральный шейпер: сглаживание резонансов по полосам и мягкая правка верха.",
    "descSource": "knowledge"
   },
   {
@@ -26022,7 +26022,7 @@
    "developer": "iZotope",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Винтажный лимитер Ozone: классический характер потолка и мягкая окраска.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26035,7 +26035,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "12.1.0",
-   "desc": "Винтажный лимитер Ozone: классический характер потолка",
+   "desc": "Винтажный лимитер Ozone: классический характер потолка и мягкая окраска.",
    "descSource": "knowledge"
   },
   {
@@ -26046,7 +26046,7 @@
    "developer": "iZotope",
    "kind": "Компрессор / лимитер / гейт (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «Dynamics» определена по типу Fx|Dynamics. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Винтажная лента Ozone: плёночная окраска, мягкий верх и лёгкая компрессия.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26059,7 +26059,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Dynamics",
    "cubaseVersion": "12.1.0",
-   "desc": "Винтажная лента Ozone: плёночная окраска микса",
+   "desc": "Винтажная лента Ozone: плёночная окраска, мягкий верх и лёгкая компрессия.",
    "descSource": "knowledge"
   },
   {
@@ -26118,7 +26118,7 @@
    "developer": "iZotope",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 5.2.0). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль EQ Neutron 5: до 12 полос с динамическими режимами и боковой цепью.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26131,7 +26131,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "5.2.0",
-   "desc": "Модуль EQ Neutron 5: до 12 полос с динамическими режимами",
+   "desc": "Модуль EQ Neutron 5: до 12 полос с динамическими режимами и боковой цепью.",
    "descSource": "knowledge"
   },
   {
@@ -26262,7 +26262,7 @@
    "developer": "iZotope",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль EQ Ozone 12: до 16 полос, mid/side и линейная фаза для мастеринга.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26275,7 +26275,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "12.1.0",
-   "desc": "Модуль EQ Ozone 12: до 16 полос, mid/side, линейная фаза",
+   "desc": "Модуль EQ Ozone 12: до 16 полос, mid/side и линейная фаза для мастеринга.",
    "descSource": "knowledge"
   },
   {
@@ -26310,7 +26310,7 @@
    "developer": "iZotope",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль подгонки спектра под референс: тон ближе к выбранному треку.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26323,7 +26323,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "12.1.0",
-   "desc": "Модуль подгонки спектра микса под референс",
+   "desc": "Модуль подгонки спектра под референс: тон ближе к выбранному треку.",
    "descSource": "knowledge"
   },
   {
@@ -26334,7 +26334,7 @@
    "developer": "iZotope",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Умный стабилизатор тонального баланса: ровный спектр без ручной правки.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26347,7 +26347,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "12.1.0",
-   "desc": "Умный стабилизатор тонального баланса микса",
+   "desc": "Умный стабилизатор тонального баланса: ровный спектр без ручной правки.",
    "descSource": "knowledge"
   },
   {
@@ -26382,7 +26382,7 @@
    "developer": "iZotope",
    "kind": "Эквалайзер (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «EQ и tone shaping» определена по типу Fx|EQ. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Винтажный EQ Ozone: тёплые полосы в духе старых консолей и лёгкая сатурация.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26395,7 +26395,7 @@
    "autoCard": true,
    "cubaseType": "Fx|EQ",
    "cubaseVersion": "12.1.0",
-   "desc": "Винтажный EQ Ozone: тёплые полосы в духе старых консолей",
+   "desc": "Винтажный EQ Ozone: тёплые полосы в духе старых консолей и лёгкая сатурация.",
    "descSource": "knowledge"
   },
   {
@@ -26430,7 +26430,7 @@
    "developer": "iZotope",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 5.2.0). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль эксайтера Neutron 5: гармоническое оживление верхов и середины.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26443,7 +26443,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "5.2.0",
-   "desc": "Модуль эксайтера Neutron 5: гармоническое оживление верхов",
+   "desc": "Модуль эксайтера Neutron 5: гармоническое оживление верхов и середины.",
    "descSource": "knowledge"
   },
   {
@@ -26454,7 +26454,7 @@
    "developer": "iZotope",
    "kind": "Сатурация / дисторшн (авто-карточка)",
    "where": "Установлен на этом компьютере (отчёт Cubase Pro 15, 27.10.2026).",
-   "description": "Авто-карточка из вашего отчёта Cubase Pro 15 (27.10.2026): плагин установлен на этом компьютере (VST 3.7.8, версия 12.1.0). Категория «Saturation и color» определена по типу Fx|Distortion. Данные Family-level: подробные Controls и Starting Settings не курированы — сверяйтесь с официальным manual.",
+   "description": "Модуль эксайтера Ozone: гармоника для блеска и плотности микса.",
    "analoguesText": "",
    "priority": "Альтернатива / характер",
    "note": "Авто-карточка из отчёта Cubase Pro 15 (27.10.2026). Данные Family-level; Controls и Starting Settings не курированы.",
@@ -26467,7 +26467,7 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "12.1.0",
-   "desc": "Модуль эксайтера Ozone: гармоника для блеска и плотности",
+   "desc": "Модуль эксайтера Ozone: гармоника для блеска и плотности микса.",
    "descSource": "knowledge"
   },
   {
