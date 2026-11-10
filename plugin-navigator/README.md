@@ -7,7 +7,7 @@
 ## Структура папки
 
 - `current/` — актуальная версия: HTML-приложение, Windows x64, инструкция пользователя, видеоинструкция, контрольные суммы;
-- `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы);
+- `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
 - `reports/` — отчёты и аудиты по всем версиям;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
 
