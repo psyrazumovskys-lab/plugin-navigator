@@ -263,6 +263,31 @@ def _family_hint_for(plugin):
     return FAMILY_HINT.get(family, '')
 
 
+# Русские версии практических заметок (перенос смысла без потери фактов).
+# Файл пополняется партиями; ключ — исходная заметка из каталога.
+from pathlib import Path as _Path
+import json as _json
+_NOTES_RU = {}
+_np = _Path(__file__).with_name("notes_ru.json")
+if _np.exists():
+    _NOTES_RU = _json.loads(_np.read_text(encoding="utf-8"))
+
+
+def ru_note(text: str) -> str:
+    key = (text or "").strip()
+    if not key:
+        return text
+    for variant in (key, key.rstrip("."), key.rstrip(".") + "."):
+        if variant in _NOTES_RU:
+            return _NOTES_RU[variant]
+    # каталог хранит укороченную заметку: ищем русскую версию по началу
+    base = key.rstrip(".")
+    if len(base) >= 40:
+        for src, ru in _NOTES_RU.items():
+            if src.startswith(base):
+                return ru
+    return text
+
 PRODUCT_SIMPLE={
     'Chakra':'Одним главным macro смешивает три harmonic colors, затем Tone EQ, THD и Mix формируют weight, density, openness и analog-style color',
     'Ultimate Snare':'Специализированно формирует snare через Heat, Body, Crack, Air, Punch, Plate и Bomb — от тонкого усиления до dramatic destruction',
@@ -356,11 +381,13 @@ def beginner_copy(plugin, profile, sources):
         _sentence(cat['start']),
     ]))
 
+    note = ru_note(note)
     why_bits = [
         _sentence(cat['when']),
     ]
     if note and len(note) > 20:
-        why_bits.append(_sentence(f'Практическая пометка по этому плагину: {note.rstrip(".")}'))
+        _note = note.rstrip(".")
+        why_bits.append(_sentence(_note[0].upper() + _note[1:]))
     choose = (profile or {}).get('choose') or ''
     if choose and _cyr_ratio(choose) >= 0.12:
         why_bits.append(_sentence(choose))
@@ -375,7 +402,7 @@ def beginner_copy(plugin, profile, sources):
         _sentence(cat['hear']),
         _sentence(cat['start']),
         _sentence(f'Пометка: {note.rstrip(".")}') if note else '',
-        _sentence('Названия ручек оставляйте английскими, как на панели. Если Controls помечены как модель семейства, сверяйте их с вашим GUI — это не дословный manual.'),
+        _sentence('Названия ручек оставляйте английскими, как на панели. Если карта ручек помечена как модель семейства, сверяйте названия с окном плагина: это не дословный текст руководства.'),
     ]))
 
     return {

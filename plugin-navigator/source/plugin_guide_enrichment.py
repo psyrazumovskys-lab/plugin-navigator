@@ -529,7 +529,7 @@ def enrich_plugins(plugins, profiles, source_records, chains):
             'routing': ('Не является VST/AU/AAX insert. Работает отдельно в Safari на macOS.' if plugin.get('standalone') else (_routing_for(plugin['uses'][0]['task'], plugin['category']) if plugin.get('uses') else _routing_for('', plugin['category']))),
             'controls': controls,
             'controlStatus': 'Product-specific curated map' if product_specific else 'Product-informed curated map' if product_informed else 'Family-level control model',
-            'controlNote': 'Сверено по известной структуре продукта; проверить установленную версию.' if product_specific else ('Адаптировано по роли продукта и curated use cases; названия Controls сверить с GUI/manual.' if product_informed else 'Нормализованная модель семейства, не карта конкретного GUI.'),
+            'controlNote': 'Сверено по известной структуре продукта; проверить установленную версию.' if product_specific else ('Собрано по роли продукта и типовым сценариям работы; названия ручек сверяйте с окном плагина и руководством.' if product_informed else 'Нормализованная модель семейства, не карта конкретного GUI.'),
             'settings': recipes[:4],
             'workflow': _workflow(plugin, controls, profile),
             'techniques': profile['techniques'],
