@@ -95396,6 +95396,4263 @@
      }
     ]
    }
+  },
+  "bx_2098 EQ": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_2098-eq",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_2098 EQ — чистая модель знаменитого Amek 9098 EQ (дизайн Руперта Нива) с TMT. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_2098 EQ — точная модель канального эквалайзера Amek 9098, спроектированного Рупертом Нивом. Технология TMT (Tolerance Modeling) воспроизводит разброс допусков аналоговых каналов. Четыре полосы с полками/колоколами и фильтры. Чистый, музыкальный тон консольного EQ.",
+    "whyChoose": "Консольный EQ дизайна Руперта Нива — прозрачные полки и музыкальные колокола для тональной доводки.",
+    "bestFor": [
+     "Канальная тональная правка в духе 9098",
+     "Полки и колокола без окраски",
+     "Шины при прозрачном сведении"
+    ],
+    "notFor": [
+     "Хирургия с узким Q (это музыкальный EQ)",
+     "Креативная окраска — характер нейтрально-чистый"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Стерео-вставка; TMT-каналы переключаются.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_2098 EQ (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Вокальная полка воздуха",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Верх открывается без резкости.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка +1…+3 дБ. Проверьте на громкости: полка 9098 мягкая, не звенит.",
+      "values": [
+       {
+        "control": "HF shelf",
+        "value": "+1…+3 дБ"
+       },
+       {
+        "control": "Частота полки",
+        "value": "по вокалу"
+       },
+       {
+        "control": "Контроль",
+        "value": "на громкости"
+       }
+      ]
+     },
+     {
+      "title": "Низ-полка баса",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Низ плотнее без гула.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1…+2 дБ, при гуле — вырез колоколом 60–120 Гц.",
+      "values": [
+       {
+        "control": "LF shelf",
+        "value": "+1…+2 дБ"
+       },
+       {
+        "control": "Вырез",
+        "value": "60–120 Гц"
+       },
+       {
+        "control": "Контроль",
+        "value": "с басом"
+       }
+      ]
+     },
+     {
+      "title": "TMT-каналы",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Живой разброс аналога.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Перебирайте TMT-каналы: у каждого свой микро-характер. Разные каналы на соседних дорожках дают «консольную» живость.",
+      "values": [
+       {
+        "control": "TMT",
+        "value": "перебор"
+       },
+       {
+        "control": "Соседние дорожки",
+        "value": "разные каналы"
+       },
+       {
+        "control": "Эффект",
+        "value": "живость"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_XL V3": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_xl-v3",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_XL V3 — M/S-лимитер для громких прозрачных мастеров. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_XL V3 — лимитер для громких и прозрачных мастеров. Работает в M/S: центр и боковые ограничиваются раздельно. Низ, середина и верх можно держать отдельно — контроль громкости без потери читаемости центра.",
+    "whyChoose": "Громкость мастера без мутной середины: M/S-лимитирование держит вокал впереди, пока боковые набирают уровень.",
+    "bestFor": [
+     "Громкие современные мастера",
+     "Максимальная громкость с сохранением центра",
+     "Электроника и хип-хоп на мастере"
+    ],
+    "notFor": [
+     "Простая быстрая максимизация (для этого однофазные лимитеры)",
+     "Стерео-совместимость без проверок"
+    ],
+    "placement": "Последняя вставка на мастере.",
+    "routing": "M/S-обработка на мастере.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_XL V3 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Громкость с чистым центром",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Максимизация",
+      "goal": "Громко и центр не мутнеет.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ограничивайте боковые сильнее, центр — бережнее. Баланс M/S решает, останется ли вокал впереди.",
+      "values": [
+       {
+        "control": "S-порог",
+        "value": "ниже M"
+       },
+       {
+        "control": "M-порог",
+        "value": "бережно"
+       },
+       {
+        "control": "Контроль",
+        "value": "вокал в миксе"
+       }
+      ]
+     },
+     {
+      "title": "Низ под контролем",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Максимизация",
+      "goal": "Бас не качает лимитер.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полосу низа держите отдельным порогом: грязь бокового низа не тянет за собой центр.",
+      "values": [
+       {
+        "control": "Полоса низа",
+        "value": "отдельный порог"
+       },
+       {
+        "control": "S-низ",
+        "value": "строже"
+       },
+       {
+        "control": "Результат",
+        "value": "стабильный низ"
+       }
+      ]
+     },
+     {
+      "title": "Финальная проверка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Максимизация",
+      "goal": "Мастер чист на любой системе.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Слушайте в моно: M/S-лимитер может припрятать фазовые сюрпризы. Проверьте тихие фрагменты на артефакты.",
+      "values": [
+       {
+        "control": "Проверка",
+        "value": "моно-сумма"
+       },
+       {
+        "control": "Тихие места",
+        "value": "артефакты"
+       },
+       {
+        "control": "Система",
+        "value": "малые мониторы"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_aura": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_aura",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_aura — мир ревербераций: пространства и время под контролем. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_aura — современный процессор пространств: набор алгоритмов реверберации от комнат до больших залов, с гибкой настройкой времени, фильтрации и характера. Дизайн под быструю работу: нужное пространство выбирается за минуты.",
+    "whyChoose": "Реверберации на все случаи в одном окне — от интимной комнаты до большого зала, без стека отдельных плагинов.",
+    "bestFor": [
+     "Быстрый подбор пространства под дорожку",
+     "Единая реверб-логика всей сессии",
+     "Сведёние с компактным набором инструментов"
+    ],
+    "notFor": [
+     "Эмуляция конкретных исторических залов (для этого Chambers/Spaces-класс)",
+     "Креативные инверсные/замороженные эффекты"
+    ],
+    "placement": "Insert на дорожке или send на aux.",
+    "routing": "Insert или send.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_aura (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Комната под дорожку",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Дорожка живёт в своём пространстве.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Начните с короткой комнаты: pre-delay 10–30 мс отодвинет эффект от источника.",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "комната"
+       },
+       {
+        "control": "Pre-delay",
+        "value": "10–30 мс"
+       },
+       {
+        "control": "Mix",
+        "value": "по вкусу"
+       }
+      ]
+     },
+     {
+      "title": "Зал на шине",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Единое пространство микса.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На aux-шине — зал средне-большого размера. Питайте несколько дорожек из одного возврата.",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "зал"
+       },
+       {
+        "control": "Место",
+        "value": "aux-шина"
+       },
+       {
+        "control": "Источники",
+        "value": "несколько"
+       }
+      ]
+     },
+     {
+      "title": "Фильтрация хвоста",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Хвост не мешает миксу.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-фильтр хвоста 4–8 кГц, НЧ — до 200–300 Гц. Грязный хвост убивает разборчивость.",
+      "values": [
+       {
+        "control": "HF damp",
+        "value": "4–8 кГц"
+       },
+       {
+        "control": "LF cut",
+        "value": "200–300 Гц"
+       },
+       {
+        "control": "Контроль",
+        "value": "разборчивость"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_bassdude": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_bassdude",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_bassdude — басовый комб 60-х, на котором играли гитарные легенды. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_bassdude — воссоздание басового комбо 1960-х (классический флип-топ), на котором играли не только басисты, но и гитарные легенды той эпохи. Тёплый круглый тон, минимум ручек, характерный «старый» низ.",
+    "whyChoose": "Тот самый винтажный бас-тон одной вставкой: круглый, мягкий, с естественной компрессией ламповой схемы.",
+    "bestFor": [
+     "Бас в ретро-стилистике 60-х",
+     "Гитара через басовый комб (классический приём)",
+     "Оживление стерильных бас-сэмплов"
+    ],
+    "notFor": [
+     "Современный металл-бас (не тот характер)",
+     "Быстрый перегруз — это чистый тёплый канал"
+    ],
+    "placement": "Insert на басовой/гитарной дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_bassdude (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Круглый бас 60-х",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Тёплый винтажный низ.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн умеренный, тон ближе к середине: характер комба даёт мягкую естественную компрессию.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "умеренный"
+       },
+       {
+        "control": "Тон",
+        "value": "середина"
+       },
+       {
+        "control": "Характер",
+        "value": "мягкий"
+       }
+      ]
+     },
+     {
+      "title": "Гитара сквозь бас-комб",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Классический гитарный приём эпохи.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На гитаре: гейн чуть выше, верх приглушить тоном — жирный ретро-звук.",
+      "values": [
+       {
+        "control": "Инструмент",
+        "value": "гитара"
+       },
+       {
+        "control": "Гейн",
+        "value": "выше"
+       },
+       {
+        "control": "Верх",
+        "value": "приглушить"
+       }
+      ]
+     },
+     {
+      "title": "DI-сэмпл в живой тон",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Запись оживает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Прогоните стерильный DI через комб: слегка, только за характером.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "DI"
+       },
+       {
+        "control": "Глубина",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Цель",
+        "value": "характер"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_blackdist2": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_blackdist2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_blackdist2 — от тёплого плотного до злого кусающего шреда. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_blackdist2 — педаль дисторшна: от тёплого плотного «чанки» до злого кусающего шреда. Диапазон хай-гейна в одном плагине, с фильтрацией под стиль.",
+    "whyChoose": "Гитарный дисторшн всем диапазоном — от блюза до метал-ритма — одной недорогой вставкой.",
+    "bestFor": [
+     "Ритм-гитары рока и метала",
+     "Быстрый перегруз под демо",
+     "Бас-грязь для панка/гранжа"
+    ],
+    "notFor": [
+     "Чистый канал и деликатный кранч",
+     "Продакшн-точность ампсимов старшего поколения"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_blackdist2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ритм-чанки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Плотный метал-ритм.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн до плотности, НЧ-фильтр до 80–100 Гц на входе — низ не разбухается.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "до плотности"
+       },
+       {
+        "control": "HP входа",
+        "value": "80–100 Гц"
+       },
+       {
+        "control": "Тон",
+        "value": "по стилю"
+       }
+      ]
+     },
+     {
+      "title": "Шред-лид",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Злой кусающий лид.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн выше, верх открыть. Играйте с фильтром: срез чуть ниже 4–5 кГц убирает пилу.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "высокий"
+       },
+       {
+        "control": "Верх",
+        "value": "открыт"
+       },
+       {
+        "control": "Срез",
+        "value": "< 4–5 кГц"
+       }
+      ]
+     },
+     {
+      "title": "Бас-грязь",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Гранж/панк-бас.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На басе: умеренный гейн, низ держать инструментом — педаль добавит середину и характер.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Гейн",
+        "value": "умеренный"
+       },
+       {
+        "control": "Акцент",
+        "value": "середина"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_bluechorus2": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_bluechorus2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_bluechorus2 — классическая «синяя» педаль хоруса в плагине. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_bluechorus2 — классическая «синяя» педаль хоруса в виде плагина. Тот самый тёплый аналоговый хорус 80-х: одна ручка скорости, одна — глубины.",
+    "whyChoose": "Культовый хорус одной парой ручек: узнаваемый тёплый вкус без меню и настроек.",
+    "bestFor": [
+     "Оживление чистых гитар",
+     "Синтезаторы 80-х",
+     "Лёгкое движение баса (классика фанка)"
+    ],
+    "notFor": [
+     "Стерео-размах современных мультиэффектов (это простая педаль)",
+     "Точные хирургические модуляции"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_bluechorus2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Чистая гитара 80-х",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Модуляция",
+      "goal": "Тёплое узнаваемое движение.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Rate средний, Depth умеренный: классический звук чистого канала той эпохи.",
+      "values": [
+       {
+        "control": "Rate",
+        "value": "средний"
+       },
+       {
+        "control": "Depth",
+        "value": "умеренный"
+       },
+       {
+        "control": "Стиль",
+        "value": "80-е"
+       }
+      ]
+     },
+     {
+      "title": "Синт в движении",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Модуляция",
+      "goal": "Пэд оживает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Медленный Rate и большая Depth на пэде: мягкое «плавание» без эффектности.",
+      "values": [
+       {
+        "control": "Rate",
+        "value": "медленный"
+       },
+       {
+        "control": "Depth",
+        "value": "большой"
+       },
+       {
+        "control": "Источник",
+        "value": "пэд"
+       }
+      ]
+     },
+     {
+      "title": "Фанк-бас",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Модуляция",
+      "goal": "Классическое скольжение баса.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Небольшая Depth на басу — фирменное «мокрое» скольжение фанка. Сверьте читаемость низа.",
+      "values": [
+       {
+        "control": "Depth",
+        "value": "небольшая"
+       },
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Контроль",
+        "value": "низ"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_boom": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_boom",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_boom! — делает бочки БОЛЬШИМИ: саб и атака кика. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_boom! — специализированный усилитель бочки: добавляет саб-глубину и атаку кика. Простой интерфейс, заточенный под одну задачу — большая читаемая бочка.",
+    "whyChoose": "Одна задача — один инструмент: кик становится большим без возни с EQ и сэмплами.",
+    "bestFor": [
+     "Кик без веса в плотных миксах",
+     "Хип-хоп и электроника",
+     "Быстрое спасение бочки"
+    ],
+    "notFor": [
+     "Тонкая хирургия бочки (для этого EQ)",
+     "Замена выбора правильного сэмпла"
+    ],
+    "placement": "Insert на дорожке кика.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_boom! (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Большая бочка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Усиление бочки",
+      "goal": "Кик читается на любой системе.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Усильте саб-область кика: контролируйте баланс с басом, чтобы низ не столкнулся.",
+      "values": [
+       {
+        "control": "Саб",
+        "value": "усилен"
+       },
+       {
+        "control": "Баланс",
+        "value": "с басом"
+       },
+       {
+        "control": "Контроль",
+        "value": "на малых колонках"
+       }
+      ]
+     },
+     {
+      "title": "Атака впереди",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Усиление бочки",
+      "goal": "Панч без потери низа.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Секция атаки добавляет щелчок; саб и атака регулируются раздельно.",
+      "values": [
+       {
+        "control": "Атака",
+        "value": "по вкусу"
+       },
+       {
+        "control": "Саб",
+        "value": "отдельно"
+       },
+       {
+        "control": "Результат",
+        "value": "панч"
+       }
+      ]
+     },
+     {
+      "title": "Проверка в миксе",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Усиление бочки",
+      "goal": "Бочка сидит, а не торчит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Слушайте с басом вместе: соло-бочка обманывает. Правьте до читаемости ритм-секции.",
+      "values": [
+       {
+        "control": "Проверка",
+        "value": "с басом"
+       },
+       {
+        "control": "Соло",
+        "value": "не верить"
+       },
+       {
+        "control": "Критерий",
+        "value": "ритм читается"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_boom V3": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_boom-v3",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_boom V3 — простой путь к мощным ударным (бесплатная версия). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_boom V3 — обновлённая версия усилителя ударных: простой и быстрый путь к мощным, объёмным битам. Доступна бесплатно в Plugin Alliance.",
+    "whyChoose": "Бесплатный усилитель ударных: те же задачи — саб и панч — без затрат.",
+    "bestFor": [
+     "Усиление кика без бюджета",
+     "Стартовый набор новичка",
+     "Мобильные/черновые сессии"
+    ],
+    "notFor": [
+     "Тонкая настройка (упрощённый функционал)",
+     "Профессиональная замена полноценной обработке"
+    ],
+    "placement": "Insert на дорожке кика.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_boom V3 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Большая бочка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Усиление бочки",
+      "goal": "Кик читается на любой системе.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Усильте саб-область кика: контролируйте баланс с басом, чтобы низ не столкнулся.",
+      "values": [
+       {
+        "control": "Саб",
+        "value": "усилен"
+       },
+       {
+        "control": "Баланс",
+        "value": "с басом"
+       },
+       {
+        "control": "Контроль",
+        "value": "на малых колонках"
+       }
+      ]
+     },
+     {
+      "title": "Атака впереди",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Усиление бочки",
+      "goal": "Панч без потери низа.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Секция атаки добавляет щелчок; саб и атака регулируются раздельно.",
+      "values": [
+       {
+        "control": "Атака",
+        "value": "по вкусу"
+       },
+       {
+        "control": "Саб",
+        "value": "отдельно"
+       },
+       {
+        "control": "Результат",
+        "value": "панч"
+       }
+      ]
+     },
+     {
+      "title": "Проверка в миксе",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Усиление бочки",
+      "goal": "Бочка сидит, а не торчит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Слушайте с басом вместе: соло-бочка обманывает. Правьте до читаемости ритм-секции.",
+      "values": [
+       {
+        "control": "Проверка",
+        "value": "с басом"
+       },
+       {
+        "control": "Соло",
+        "value": "не верить"
+       },
+       {
+        "control": "Критерий",
+        "value": "ритм читается"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_cleansweep Pro": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_cleansweep-pro",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_cleansweep Pro — фильтры HP/LP для чистых миксов. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_cleansweep Pro — пара фильтров высоких/низких частот для быстрой чистки микса. Задача — очистить крайние частоты дорожек, чтобы характер каждого источника читался без мусора.",
+    "whyChoose": "Быстрая гигиена спектра: один плагин на дорожку — и низ микса перестаёт гудеть от накопленного мусора.",
+    "bestFor": [
+     "Массовая чистка НЧ на дорожках",
+     "Кроссоверы саб-групп",
+     "Гигиена больших сессий"
+    ],
+    "notFor": [
+     "Тональная правка (это только фильтры)",
+     "Резонансные спецфильтры"
+    ],
+    "placement": "Первый insert на дорожке.",
+    "routing": "Insert первым.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_cleansweep Pro (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Чистка низа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фильтрация",
+      "goal": "Низ только там, где нужен.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "HP-фильтр на каждой дорожке кроме баса/кика: 80–120 Гц обычная рабочая зона.",
+      "values": [
+       {
+        "control": "HP",
+        "value": "80–120 Гц"
+       },
+       {
+        "control": "Применение",
+        "value": "не-басовые"
+       },
+       {
+        "control": "Результат",
+        "value": "чистый низ"
+       }
+      ]
+     },
+     {
+      "title": "Обрезание ультраверха",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фильтрация",
+      "goal": "Шипение и мусор уходят.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "LP 16–18 кГц на дорожках с цифровым мусором. Двигайте плавно, ловите момент потери воздуха.",
+      "values": [
+       {
+        "control": "LP",
+        "value": "16–18 кГц"
+       },
+       {
+        "control": "Движение",
+        "value": "плавное"
+       },
+       {
+        "control": "Контроль",
+        "value": "воздух"
+       }
+      ]
+     },
+     {
+      "title": "Кроссовер для саба",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фильтрация",
+      "goal": "Саб-группа получает только низ.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На саб-шине: LP 80–120 Гц. Парный HP уводит верхний контент мимо сабвуферов.",
+      "values": [
+       {
+        "control": "Саб-шина",
+        "value": "LP 80–120 Гц"
+       },
+       {
+        "control": "Пара",
+        "value": "HP верхним"
+       },
+       {
+        "control": "Схема",
+        "value": "кроссовер"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_cleansweep V2": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_cleansweep-v2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_cleansweep V2 — бюджетная версия фильтров HP/LP. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_cleansweep V2 — доступная версия фильтров чистки: те же HP/LP для гигиены микса по минимальной цене.",
+    "whyChoose": "Дешёвая гигиена спектра для массовых вставок.",
+    "bestFor": [
+     "Стартовый набор",
+     "Много дорожек при малом бюджете",
+     "Учебные сессии"
+    ],
+    "notFor": [
+     "Дополнительные режимы Pro-версии",
+     "Сложные крутые фильтры"
+    ],
+    "placement": "Первый insert на дорожке.",
+    "routing": "Insert первым.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_cleansweep V2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Чистка низа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фильтрация",
+      "goal": "Низ только там, где нужен.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "HP-фильтр на каждой дорожке кроме баса/кика: 80–120 Гц обычная рабочая зона.",
+      "values": [
+       {
+        "control": "HP",
+        "value": "80–120 Гц"
+       },
+       {
+        "control": "Применение",
+        "value": "не-басовые"
+       },
+       {
+        "control": "Результат",
+        "value": "чистый низ"
+       }
+      ]
+     },
+     {
+      "title": "Обрезание ультраверха",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фильтрация",
+      "goal": "Шипение и мусор уходят.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "LP 16–18 кГц на дорожках с цифровым мусором. Двигайте плавно, ловите момент потери воздуха.",
+      "values": [
+       {
+        "control": "LP",
+        "value": "16–18 кГц"
+       },
+       {
+        "control": "Движение",
+        "value": "плавное"
+       },
+       {
+        "control": "Контроль",
+        "value": "воздух"
+       }
+      ]
+     },
+     {
+      "title": "Кроссовер для саба",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фильтрация",
+      "goal": "Саб-группа получает только низ.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На саб-шине: LP 80–120 Гц. Парный HP уводит верхний контент мимо сабвуферов.",
+      "values": [
+       {
+        "control": "Саб-шина",
+        "value": "LP 80–120 Гц"
+       },
+       {
+        "control": "Пара",
+        "value": "HP верхним"
+       },
+       {
+        "control": "Схема",
+        "value": "кроссовер"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_clipper": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_clipper",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_clipper — решение для клиппинга: просто и без компромиссов. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_clipper — специализированный клиппер: срезает пики мягче жёсткого цифрового ограничения. Применяется перед лимитером — клиппер берёт на себя редкие пики, лимитер работает мягче.",
+    "whyChoose": "Классическая связка современного мастеринга: клиппер съедает пики, лимитер заканчивает работу.",
+    "bestFor": [
+     "Мастера с транзиентами (ударные, рок)",
+     "Шины барабанов",
+     "Громкость без пережатия"
+    ],
+    "notFor": [
+     "Единственный финальный лимитер (работает в паре)",
+     "Материал без запаса по пикам"
+    ],
+    "placement": "Перед лимитером на шине/мастере.",
+    "routing": "Insert перед лимитером.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_clipper (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Пики лимитеру не по зубам",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Клиппинг",
+      "goal": "Лимитер работает мягче.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Срежьте 1–3 дБ редких пиков клиппером. Лимитер после — с меньшей нагрузкой.",
+      "values": [
+       {
+        "control": "Срез",
+        "value": "1–3 дБ"
+       },
+       {
+        "control": "Цель",
+        "value": "редкие пики"
+       },
+       {
+        "control": "Порядок",
+        "value": "clipper → limiter"
+       }
+      ]
+     },
+     {
+      "title": "Барабанная шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Клиппинг",
+      "goal": "Плотный панч барабанов.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На бус-шине: лёгкий клип склеивает ударные и добавляет плоти.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "барабанная шина"
+       },
+       {
+        "control": "Глубина",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Эффект",
+        "value": "плотность"
+       }
+      ]
+     },
+     {
+      "title": "Контроль на слух",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Клиппинг",
+      "goal": "Граница между плотью и кашей.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Поднимайте порог до слышимых артефактов, затем чуть назад. Слушайте атаку ударных.",
+      "values": [
+       {
+        "control": "Метод",
+        "value": "до артефактов"
+       },
+       {
+        "control": "Откат",
+        "value": "чуть назад"
+       },
+       {
+        "control": "Контроль",
+        "value": "атака"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_console AMEK 200": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_console-amek-200",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_console AMEK 200 — прозрачный TMT-канальный стрип (дизайн Руперта Нива). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_console AMEK 200 — прозрачный точный канальный стрип по консоли AMEK 200 (дизайн Руперта Нива) с технологией TMT: каждый инстанс — чуть другой «аналоговый» канал. EQ, динамика, фильтры — для сведения и мастеринга.",
+    "whyChoose": "Консольная чистота Нива с TMT-разбросом каналов: прозрачный стрип для дорожек и шин.",
+    "bestFor": [
+     "Прозрачное канальное сведение",
+     "Шины и мастер при чистом звуке",
+     "TMT-живость на массовых вставках"
+    ],
+    "notFor": [
+     "Винтажная окраска (это чистая консоль)",
+     "Креативные спецэффекты"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_console AMEK 200 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Канальный стрип дорожки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Дорожка собрана одной вставкой.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Фильтры чистят крайности, EQ правит тон, компрессор 2–4 дБ GR. Всё в одном окне.",
+      "values": [
+       {
+        "control": "Фильтры",
+        "value": "крайности"
+       },
+       {
+        "control": "EQ",
+        "value": "тон"
+       },
+       {
+        "control": "Comp",
+        "value": "2–4 дБ GR"
+       }
+      ]
+     },
+     {
+      "title": "TMT на массовых вставках",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Сессия живая, не стерильная.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Разные TMT-каналы на дорожках: микс дышит как аналоговая консоль.",
+      "values": [
+       {
+        "control": "TMT",
+        "value": "разные каналы"
+       },
+       {
+        "control": "Эффект",
+        "value": "живость"
+       },
+       {
+        "control": "Масштаб",
+        "value": "вся сессия"
+       }
+      ]
+     },
+     {
+      "title": "Мастер в чистоте",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Финальная доводка без окраски.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: только фильтры и полки, динамику — минимально. Консоль добавляет «лак», не характер.",
+      "values": [
+       {
+        "control": "Мастер",
+        "value": "фильтры+полки"
+       },
+       {
+        "control": "Динамика",
+        "value": "минимум"
+       },
+       {
+        "control": "Результат",
+        "value": "лак"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_crispytuner": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_crispytuner",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_crispytuner — быстрая коррекция: от тонкой до экстрим-настройки. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_crispytuner — коррекция высоты тона вокала: от тонкой незаметной настройки до радикальных экстрим-эффектов. Режимы под задачу — деликатная правка или явный тюн-звук.",
+    "whyChoose": "Один тюнер на оба мира: естественная коррекция и современный автотюн-эффект в одном плагине.",
+    "bestFor": [
+     "Вокал: честная коррекция",
+     "Хип-хоп/поп тюн-эффекты",
+     "Быстрая правка демо-вокала"
+    ],
+    "notFor": [
+     "Ручное редактирование нот (это режим реального времени)",
+     "Глубокая полифония"
+    ],
+    "placement": "Insert на вокальной дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_crispytuner (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Незаметная правка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Коррекция тона",
+      "goal": "Вокал чист, правки не слышно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Тонкий режим, скорость средняя: слушайте фразы, а не ноты.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "тонкий"
+       },
+       {
+        "control": "Скорость",
+        "value": "средняя"
+       },
+       {
+        "control": "Критерий",
+        "value": "естественность"
+       }
+      ]
+     },
+     {
+      "title": "Явный тюн-эффект",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Коррекция тона",
+      "goal": "Современный автотюн-звук.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Быстрая скорость притягивает ноты мгновенно — фирменный эффект жанра.",
+      "values": [
+       {
+        "control": "Скорость",
+        "value": "быстрая"
+       },
+       {
+        "control": "Эффект",
+        "value": "явный"
+       },
+       {
+        "control": "Жанр",
+        "value": "хип-хоп/поп"
+       }
+      ]
+     },
+     {
+      "title": "Двойной вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Коррекция тона",
+      "goal": "Слои согласованы по нотам.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Прогоните даблы тем же пресетом, что и лид: стек получается ровным.",
+      "values": [
+       {
+        "control": "Слои",
+        "value": "даблы"
+       },
+       {
+        "control": "Пресет",
+        "value": "единый"
+       },
+       {
+        "control": "Результат",
+        "value": "ровный стек"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_delay2500": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_delay-2500",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_delay 2500 — креативный дилей: M/S, модуляция, дакинг, дисторшн. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_delay 2500 — креативный дилей с M/S-фичами: разные времена левого/правого, модуляция, дакинг (эффект тише при сигнале) и встроенный дисторшн повтора. Классика Brainworx — стерео-мышление в дилее.",
+    "whyChoose": "Один дилей — целая полка эффектов: ping-pong, M/S-хитрости, грязные повторы и авторегуляция громкости.",
+    "bestFor": [
+     "Вокальные и гитарные эхо",
+     "Стерео-фигуры в электронике",
+     "Эффекты с характером на aux"
+    ],
+    "notFor": [
+     "Прозрачная коррекция задержки (это креатив)",
+     "Эмуляция конкретных ленточных машин"
+    ],
+    "placement": "Send на aux (или insert).",
+    "routing": "Send/insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_delay 2500 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Вокальное эхо с дакингом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Эхо появляется в паузах.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Включите дакинг: повторы слышны, когда вокал молчит, и не мешают словам.",
+      "values": [
+       {
+        "control": "Ducking",
+        "value": "вкл"
+       },
+       {
+        "control": "Порог",
+        "value": "по вокалу"
+       },
+       {
+        "control": "Результат",
+        "value": "чистые фразы"
+       }
+      ]
+     },
+     {
+      "title": "Разные времена L/R",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Живая стерео-фигура.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Левый 1/4, правый 1/8D — повтор гуляет между каналами.",
+      "values": [
+       {
+        "control": "L",
+        "value": "1/4"
+       },
+       {
+        "control": "R",
+        "value": "1/8D"
+       },
+       {
+        "control": "Эффект",
+        "value": "движение"
+       }
+      ]
+     },
+     {
+      "title": "Грязный повтор",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Повторы с характером.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Секция дисторшна окрашивает хвосты: старая плёнка/кассета без отдельного плагина.",
+      "values": [
+       {
+        "control": "Distortion",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Хвост",
+        "value": "окрашен"
+       },
+       {
+        "control": "Стиль",
+        "value": "ретро"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_digital V3 mix": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_digital-v3",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_digital V3 — «мать M/S-эквалайзеров» (mix-компонент). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_digital V3 — флагманский M/S-эквалайзер Brainworx, «мать M/S-EQ»: пятиполосный параметрический EQ с раздельной обработкой середины и боковых, динамическими полосами, Mono Maker и революционным набором M/S-инструментов. Mix-компонент — для сведения и мастеринга стереоматериала.",
+    "whyChoose": "Легендарный M/S-EQ: править центр и края раздельно — значит лечить гул боковых, не трогая вокал.",
+    "bestFor": [
+     "M/S-мастеринг и сведение",
+     "Точечная работа с центром/краями",
+     "Динамические полосы против резонансов"
+    ],
+    "notFor": [
+     "Обычный стерео-EQ без M/S-логики (здесь она главная)",
+     "Моно-дорожки (M/S не применим)"
+    ],
+    "placement": "Insert на стерео-шине/мастере.",
+    "routing": "M/S-обработка стерео.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_digital V3 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Гул только в краях",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "M/S-эквализация",
+      "goal": "Боковые чистые, центр цел.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "В S-канале вырежьте гул 150–300 Гц: центр (вокал/бас) не тронут.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "S"
+       },
+       {
+        "control": "Вырез",
+        "value": "150–300 Гц"
+       },
+       {
+        "control": "Центр",
+        "value": "не тронут"
+       }
+      ]
+     },
+     {
+      "title": "Воздух по краям",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "M/S-эквализация",
+      "goal": "Ширина с блеском, центр собран.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка только в S: края блестят, центр не «песочит».",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "S"
+       },
+       {
+        "control": "Полка ВЧ",
+        "value": "+1…3 дБ"
+       },
+       {
+        "control": "Центр",
+        "value": "собран"
+       }
+      ]
+     },
+     {
+      "title": "Динамическая полоса",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "M/S-эквализация",
+      "goal": "Резонанс придержен динамически.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полосу DynPEQ на проблемную частоту: она давится только когда выпирает.",
+      "values": [
+       {
+        "control": "Полоса",
+        "value": "динамическая"
+       },
+       {
+        "control": "Частота",
+        "value": "по проблеме"
+       },
+       {
+        "control": "Порог",
+        "value": "лёгкий"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_distorange": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_distorange",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_distorange — «тот самый» оранжевый тон дисторшна. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_distorange — педаль дисторшна с «тем самым» оранжевым тоном: плотный зернистый перегруз, знакомый по бесчисленным записям. Простой характер без лишних настроек.",
+    "whyChoose": "Узнаваемый педальный тон одной вставкой: минимум ручек, максимум характера.",
+    "bestFor": [
+     "Гитарные партии в духе классического рока",
+     "Грязь на басу",
+     "Быстрые демо-гитары"
+    ],
+    "notFor": [
+     "Гибкий хай-гейн процессор (один фиксированный характер)",
+     "Чистые каналы"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_distorange (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Классический ритм",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Плотный зернистый рок-ритм.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн на 2/3, фильтр тона в середину: характер педали делает остальное.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "2/3"
+       },
+       {
+        "control": "Тон",
+        "value": "середина"
+       },
+       {
+        "control": "Стиль",
+        "value": "классик-рок"
+       }
+      ]
+     },
+     {
+      "title": "Лид с зерном",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Певучий зернистый лид.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн выше, тон чуть вверх. Характер держит читаемость даже в плотном миксе.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "выше"
+       },
+       {
+        "control": "Тон",
+        "value": "вверх"
+       },
+       {
+        "control": "Контроль",
+        "value": "в миксе"
+       }
+      ]
+     },
+     {
+      "title": "Грязный бас",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Агрессивный альт-бас.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На басе: гейн небольшой, характер даст середину и зерно.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Гейн",
+        "value": "небольшой"
+       },
+       {
+        "control": "Акцент",
+        "value": "зерно"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_dynEQ V2": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_dyneq-v2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_dynEQ V2 — динамический EQ с M/S и Cross-Feed взаимодействием каналов. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_dynEQ V2 — динамический эквалайзер Brainworx: полосы, которые реагируют на сигнал, с уникальным M/S Cross-Feed — взаимодействием каналов. От де-эссинга до динамической коррекции резонансов.",
+    "whyChoose": "EQ, который думает: полосы включаются только когда проблема появляется, а не вечно.",
+    "bestFor": [
+     "Де-эссинг и динамические вырезы",
+     "M/S-коррекция центра и краёв",
+     "Живые резонансы инструментов"
+    ],
+    "notFor": [
+     "Статическая тональная правка (для этого обычный EQ)",
+     "Мультиполосная компрессия целиком (это точечные полосы)"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert; M/S опционально.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_dynEQ V2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Де-эссер на steroids",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Динамический EQ",
+      "goal": "Сибилянты уходят, воздух остаётся.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полоса 5–8 кГц в динамике: порог до лёгкой работы на «с». M/S-режим уберёт сибилянты только из краёв.",
+      "values": [
+       {
+        "control": "Полоса",
+        "value": "5–8 кГц"
+       },
+       {
+        "control": "Режим",
+        "value": "динамика"
+       },
+       {
+        "control": "M/S",
+        "value": "по вкусу"
+       }
+      ]
+     },
+     {
+      "title": "Бокс из середины",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Динамический EQ",
+      "goal": "Вокал чист, края живы.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Dynamic EQ в M-канале на 200–400 Гц: гул держится, боковые дышат.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "M"
+       },
+       {
+        "control": "Полоса",
+        "value": "200–400 Гц"
+       },
+       {
+        "control": "Режим",
+        "value": "динамика"
+       }
+      ]
+     },
+     {
+      "title": "Резонанс под присмотром",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Динамический EQ",
+      "goal": "Проблема звучит только когда мешает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Узкая полоса на резонанс, порог на выпирание: статика убила бы тон, динамика лечит.",
+      "values": [
+       {
+        "control": "Q",
+        "value": "узкий"
+       },
+       {
+        "control": "Порог",
+        "value": "по выпиранию"
+       },
+       {
+        "control": "Философия",
+        "value": "динамика"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_dynEQ V2 Mono": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_dyneq-v2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_dynEQ V2 — моно-компонент динамического EQ. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. Моно-компонент bx_dynEQ V2 — динамический EQ для одного канала: бас, вокал, отдельные моно-источники. Те же динамические полосы без M/S-секции.",
+    "whyChoose": "Динамический EQ на моно-дорожках: бас-резонансы и вокальные проблемы — точечно.",
+    "bestFor": [
+     "Моно-бас и резонансы",
+     "Вокальные дорожки",
+     "Речевые записи"
+    ],
+    "notFor": [
+     "Стерео-M/S-приёмы (моно-компонент)",
+     "Большие стерео-шины"
+    ],
+    "placement": "Insert на моно-дорожке.",
+    "routing": "Моно-вставка.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_dynEQ V2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Де-эссер на steroids",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Динамический EQ",
+      "goal": "Сибилянты уходят, воздух остаётся.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полоса 5–8 кГц в динамике: порог до лёгкой работы на «с». M/S-режим уберёт сибилянты только из краёв.",
+      "values": [
+       {
+        "control": "Полоса",
+        "value": "5–8 кГц"
+       },
+       {
+        "control": "Режим",
+        "value": "динамика"
+       },
+       {
+        "control": "M/S",
+        "value": "по вкусу"
+       }
+      ]
+     },
+     {
+      "title": "Бокс из середины",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Динамический EQ",
+      "goal": "Вокал чист, края живы.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Dynamic EQ в M-канале на 200–400 Гц: гул держится, боковые дышат.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "M"
+       },
+       {
+        "control": "Полоса",
+        "value": "200–400 Гц"
+       },
+       {
+        "control": "Режим",
+        "value": "динамика"
+       }
+      ]
+     },
+     {
+      "title": "Резонанс под присмотром",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Динамический EQ",
+      "goal": "Проблема звучит только когда мешает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Узкая полоса на резонанс, порог на выпирание: статика убила бы тон, динамика лечит.",
+      "values": [
+       {
+        "control": "Q",
+        "value": "узкий"
+       },
+       {
+        "control": "Порог",
+        "value": "по выпиранию"
+       },
+       {
+        "control": "Философия",
+        "value": "динамика"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_enhancer": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_enhancer",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_enhancer — жизнь и характер инструментов за минуты. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_enhancer — энхансер тона: быстро добавляет инструментам жизнь и характер. Подчёркивает достоинства сигнала — присутствие, плотность, блеск — без сложной настройки.",
+    "whyChoose": "Быстрый «улучшатель»: одна вставка — дорожка звучит дороже.",
+    "bestFor": [
+     "Оживление тусклых дорожек",
+     "Быстрая полировка демо",
+     "Простые рабочие цепи"
+    ],
+    "notFor": [
+     "Точная параметрика (это маркетинговый enhancer-тон)",
+     "Мастеринг-контроль"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_enhancer (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Оживить тусклую дорожку",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тон-энхансмент",
+      "goal": "Сигнал звучит дороже.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренные значения с обеих сторон (низ/верх): слушайте момент, когда дорожка оживает.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "умеренно"
+       },
+       {
+        "control": "Верх",
+        "value": "умеренно"
+       },
+       {
+        "control": "Критерий",
+        "value": "оживание"
+       }
+      ]
+     },
+     {
+      "title": "Присутствие вокала",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тон-энхансмент",
+      "goal": "Вокал ближе к слушателю.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Акцент на середину-верх: присутствие без поднятия громкости.",
+      "values": [
+       {
+        "control": "Зона",
+        "value": "середина-верх"
+       },
+       {
+        "control": "Глубина",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Результат",
+        "value": "присутствие"
+       }
+      ]
+     },
+     {
+      "title": "Не пересахарить",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тон-энхансмент",
+      "goal": "Улучшение не превращается в резкость.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Проверяйте в bypass на выравненной громкости: enhancer легко переборщить.",
+      "values": [
+       {
+        "control": "Контроль",
+        "value": "A/B bypass"
+       },
+       {
+        "control": "Громкость",
+        "value": "выровнена"
+       },
+       {
+        "control": "Риск",
+        "value": "перебор"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_glue": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_glue",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_glue — клеящая компрессия с цифровой точностью. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_glue — компрессор шин «аналоговый клей с цифровой точностью»: склеивает группы дорожек в единое целое. Стерео и M/S-режимы, плавная регулировка под шины и мастер.",
+    "whyChoose": "Клей для групп и мастеров: дорожки перестают быть набором, становятся аранжировкой.",
+    "bestFor": [
+     "Барабанные и вокальные шины",
+     "Мастер-склейка перед лимитером",
+     "Групповое сведение"
+    ],
+    "notFor": [
+     "Канальная динамика (это шинный инструмент)",
+     "Креативная накачка"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_glue (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Клей барабанной шины",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Ударные — одно целое.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ratio 2:1, 2–4 дБ GR, атака средняя: барабаны дышат вместе.",
+      "values": [
+       {
+        "control": "Ratio",
+        "value": "2:1"
+       },
+       {
+        "control": "GR",
+        "value": "2–4 дБ"
+       },
+       {
+        "control": "Attack",
+        "value": "средняя"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-склейка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Микс собран.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: 1–2 дБ GR, релиз по темпу. Клей — не громкость.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       },
+       {
+        "control": "Release",
+        "value": "по темпу"
+       }
+      ]
+     },
+     {
+      "title": "M/S-клей",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Центр собран, края живы.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "M/S-режим: центр компрессим сильнее, боковые легче — ширина сохраняется.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "M/S"
+       },
+       {
+        "control": "M",
+        "value": "сильнее"
+       },
+       {
+        "control": "S",
+        "value": "легче"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_hybrid V2": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_hybrid-v2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_hybrid V2 — 11-полосный EQ: аналоговые фильтры, цифровой workflow. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_hybrid V2 — 11-полосный параметрический EQ: аналоговое качество фильтров Brainworx с цифровым удобством управления. Разработан как доступная альтернатива топовым bx_-эквалайзерам.",
+    "whyChoose": "Много полос за небольшие деньги: тональная работа без компромисса в характере фильтров.",
+    "bestFor": [
+     "Подробная тональная правка дорожек",
+     "Шины при ограниченном бюджете",
+     "Учебные сессии с полным EQ"
+    ],
+    "notFor": [
+     "M/S-логика bx_digital (это стерео-EQ)",
+     "Динамические полосы (для этого bx_dynEQ)"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_hybrid V2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Одиннадцать полос",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Тонкая работа всей полосы спектра.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "11 полос параметрики: правьте зоны, не отдельные точки. Аналоговое качество фильтров — без цифровой резкости.",
+      "values": [
+       {
+        "control": "Полос",
+        "value": "11"
+       },
+       {
+        "control": "Фильтры",
+        "value": "аналоговый характер"
+       },
+       {
+        "control": "Задача",
+        "value": "зоны"
+       }
+      ]
+     },
+     {
+      "title": "Широкие музыкальные правки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Тон меняется, а не «лечится».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полки и широкие колокола: характерные тёплые кривые для тона дорожек.",
+      "values": [
+       {
+        "control": "Правки",
+        "value": "широкие"
+       },
+       {
+        "control": "Тип",
+        "value": "полки/колокола"
+       },
+       {
+        "control": "Стиль",
+        "value": "музыкальный"
+       }
+      ]
+     },
+     {
+      "title": "Цифровой workflow",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Быстро и наглядно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Цифровое управление поверх аналогового характера: пресеты, точные значения, скорость.",
+      "values": [
+       {
+        "control": "Управление",
+        "value": "цифровое"
+       },
+       {
+        "control": "Пресеты",
+        "value": "есть"
+       },
+       {
+        "control": "Темп",
+        "value": "быстрый"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_hybrid V2 mix": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_hybrid-v2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_hybrid V2 — mix-компонент 11-полосного EQ. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Mix-компонент bx_hybrid V2 — 11-полосный EQ для сведения стереоматериала: аналоговый характер фильтров, цифровая точность настроек.",
+    "whyChoose": "Полный EQ на стерео-шинах: тональная доводка микса без отдельного мастеринга-EQ.",
+    "bestFor": [
+     "Стерео-шины и мастер-доводка",
+     "Сведение на бюджетной цепи",
+     "Правки тона всей картины"
+    ],
+    "notFor": [
+     "M/S-инструменты (обычный стерео-режим)",
+     "Динамическая реакция полос"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_hybrid V2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Одиннадцать полос",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Тонкая работа всей полосы спектра.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "11 полос параметрики: правьте зоны, не отдельные точки. Аналоговое качество фильтров — без цифровой резкости.",
+      "values": [
+       {
+        "control": "Полос",
+        "value": "11"
+       },
+       {
+        "control": "Фильтры",
+        "value": "аналоговый характер"
+       },
+       {
+        "control": "Задача",
+        "value": "зоны"
+       }
+      ]
+     },
+     {
+      "title": "Широкие музыкальные правки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Тон меняется, а не «лечится».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полки и широкие колокола: характерные тёплые кривые для тона дорожек.",
+      "values": [
+       {
+        "control": "Правки",
+        "value": "широкие"
+       },
+       {
+        "control": "Тип",
+        "value": "полки/колокола"
+       },
+       {
+        "control": "Стиль",
+        "value": "музыкальный"
+       }
+      ]
+     },
+     {
+      "title": "Цифровой workflow",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Быстро и наглядно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Цифровое управление поверх аналогового характера: пресеты, точные значения, скорость.",
+      "values": [
+       {
+        "control": "Управление",
+        "value": "цифровое"
+       },
+       {
+        "control": "Пресеты",
+        "value": "есть"
+       },
+       {
+        "control": "Темп",
+        "value": "быстрый"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_limiter True Peak": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_limiter-true-peak",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_limiter True Peak — true-peak лимитер, который звучит. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_limiter True Peak — true-peak лимитер Brainworx: контроль межвыборочных пиков (ITP) по стандартам стриминга — со звуком, к которому не придерёшься. До 16x oversampling.",
+    "whyChoose": "Потолок по нормам доставки и музыкальный звук одновременно — то, чего обычно просят и не получают.",
+    "bestFor": [
+     "Финальные мастера под стриминг",
+     "Подкасты и вещание",
+     "Любая доставка с true-peak-нормой"
+    ],
+    "notFor": [
+     "Креативная мультиполосная максимизация",
+     "Шинная компрессия (это именно лимитер)"
+    ],
+    "placement": "Последняя вставка на мастере.",
+    "routing": "Финальный insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_limiter True Peak (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Норма доставки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Лимитирование",
+      "goal": "True Peak в рамках нормы.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Потолок −1 dBTP для стриминга: ITP-контроль ловит пики между сэмплами.",
+      "values": [
+       {
+        "control": "Ceiling",
+        "value": "−1 dBTP"
+       },
+       {
+        "control": "ITP",
+        "value": "вкл"
+       },
+       {
+        "control": "Стандарт",
+        "value": "стриминг"
+       }
+      ]
+     },
+     {
+      "title": "Громкость до цели",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Лимитирование",
+      "goal": "Уровень достигнут без смерти звука.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Опускайте порог до цели LUFS; слушайте транзиенты — как только тускнеют, стоп.",
+      "values": [
+       {
+        "control": "Порог",
+        "value": "до LUFS-цели"
+       },
+       {
+        "control": "Контроль",
+        "value": "транзиенты"
+       },
+       {
+        "control": "Стоп",
+        "value": "при тускнении"
+       }
+      ]
+     },
+     {
+      "title": "Oversampling",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Лимитирование",
+      "goal": "Чистые высокие на плотном материале.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Повышайте oversampling на проблемном материале: артефактов меньше, CPU больше.",
+      "values": [
+       {
+        "control": "Oversampling",
+        "value": "по материалу"
+       },
+       {
+        "control": "Критерий",
+        "value": "чистота ВЧ"
+       },
+       {
+        "control": "Цена",
+        "value": "CPU"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_masterdesk": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_masterdesk",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_masterdesk — аналоговый мастеринг-стол «простым путём» (бесплатно). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_masterdesk — компактный мастеринговый стол Brainworx: высококлассный аналоговый мастеринг в один запуск. Простая панель макро-управления над профессиональной цепью. Доступен бесплатно.",
+    "whyChoose": "Мастеринг-цепь целиком без изучения мастеринга: пара макро-ручек — и микс звучит закончено.",
+    "bestFor": [
+     "Быстрый мастеринг демо и синглов",
+     "Домашние студии без мастерингового стека",
+     "Черновые референсы"
+    ],
+    "notFor": [
+     "Хирургический контроль каждого звена (это макро)",
+     "Профессиональная доставка с полным контролем"
+    ],
+    "placement": "Insert на мастер-шине.",
+    "routing": "Мастер-цепь.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_masterdesk (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастеринг в три шага",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Готовый мастер без стека плагинов.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Основа: тон (EQ), плотность (компрессия), громкость (лимитер) — в одном окне, без маршрутизации.",
+      "values": [
+       {
+        "control": "Шаги",
+        "value": "тон-плотность-громкость"
+       },
+       {
+        "control": "Окно",
+        "value": "одно"
+       },
+       {
+        "control": "Маршрутизация",
+        "value": "не нужна"
+       }
+      ]
+     },
+     {
+      "title": "Тон под жанр",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Характер соответствует материалу.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Пресетные стили тонируют цепь; правьте макро-ручками, не отдельными полосами.",
+      "values": [
+       {
+        "control": "Стиль",
+        "value": "по жанру"
+       },
+       {
+        "control": "Правки",
+        "value": "макро"
+       },
+       {
+        "control": "Глубина",
+        "value": "умеренная"
+       }
+      ]
+     },
+     {
+      "title": "Финальная громкость",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Уровень доставки достигнут.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Секция громкости ведёт к цели; проверьте true peak и LUFS внешним метром при доставке.",
+      "values": [
+       {
+        "control": "Громкость",
+        "value": "до цели"
+       },
+       {
+        "control": "True Peak",
+        "value": "контроль"
+       },
+       {
+        "control": "LUFS",
+        "value": "сверка"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_masterdesk Pro": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/brainworx-bx_masterdesk-pro",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_masterdesk PRO — гибкая высококлассная мастеринг-цепь. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_masterdesk PRO — расширенная версия мастерингового стола: та же высококлассная аналоговая цепь, но с гибкостью под профи — больше контроля над каждым звеном, больше опций тона и динамики.",
+    "whyChoose": "Мастеринг-стол для профи: скорость макро + глубина ручного контроля в одном окне.",
+    "bestFor": [
+     "Регулярный мастеринг проектов",
+     "Сведение и мастеринг в одном плагине",
+     "Быстрые, но профессиональные мастеры"
+    ],
+    "notFor": [
+     "Максимальная простота базовой версии (здесь больше ручек)",
+     "Замена узкоспециализированных инструментов"
+    ],
+    "placement": "Insert на мастер-шине.",
+    "routing": "Мастер-цепь.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_masterdesk PRO (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастеринг в три шага",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Готовый мастер без стека плагинов.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Основа: тон (EQ), плотность (компрессия), громкость (лимитер) — в одном окне, без маршрутизации.",
+      "values": [
+       {
+        "control": "Шаги",
+        "value": "тон-плотность-громкость"
+       },
+       {
+        "control": "Окно",
+        "value": "одно"
+       },
+       {
+        "control": "Маршрутизация",
+        "value": "не нужна"
+       }
+      ]
+     },
+     {
+      "title": "Тон под жанр",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Характер соответствует материалу.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Пресетные стили тонируют цепь; правьте макро-ручками, не отдельными полосами.",
+      "values": [
+       {
+        "control": "Стиль",
+        "value": "по жанру"
+       },
+       {
+        "control": "Правки",
+        "value": "макро"
+       },
+       {
+        "control": "Глубина",
+        "value": "умеренная"
+       }
+      ]
+     },
+     {
+      "title": "Финальная громкость",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Уровень доставки достигнут.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Секция громкости ведёт к цели; проверьте true peak и LUFS внешним метром при доставке.",
+      "values": [
+       {
+        "control": "Громкость",
+        "value": "до цели"
+       },
+       {
+        "control": "True Peak",
+        "value": "контроль"
+       },
+       {
+        "control": "LUFS",
+        "value": "сверка"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_masterdesk True Peak": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_masterdesk-true-peak",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_masterdesk True Peak — мастеринговое решение с true-peak потолком. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_masterdesk True Peak — мастеринговый стол с true-peak-лимитером: высокая точность потолка по современным нормам, простота знаменитой серии «1-2-3».",
+    "whyChoose": "Вся простота masterdesk плюс нормативный true-peak — готово к доставке стриминга.",
+    "bestFor": [
+     "Мастеры под стриминг-нормы",
+     "Подкаст-доставка",
+     "Быстрые нормативные мастеры"
+    ],
+    "notFor": [
+     "Максимальная гибкость PRO (это streamlined-версия)",
+     "Мастеринг без норм true peak"
+    ],
+    "placement": "Insert на мастер-шине.",
+    "routing": "Мастер-цепь.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_masterdesk True Peak (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастеринг в три шага",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Готовый мастер без стека плагинов.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Основа: тон (EQ), плотность (компрессия), громкость (лимитер) — в одном окне, без маршрутизации.",
+      "values": [
+       {
+        "control": "Шаги",
+        "value": "тон-плотность-громкость"
+       },
+       {
+        "control": "Окно",
+        "value": "одно"
+       },
+       {
+        "control": "Маршрутизация",
+        "value": "не нужна"
+       }
+      ]
+     },
+     {
+      "title": "Тон под жанр",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Характер соответствует материалу.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Пресетные стили тонируют цепь; правьте макро-ручками, не отдельными полосами.",
+      "values": [
+       {
+        "control": "Стиль",
+        "value": "по жанру"
+       },
+       {
+        "control": "Правки",
+        "value": "макро"
+       },
+       {
+        "control": "Глубина",
+        "value": "умеренная"
+       }
+      ]
+     },
+     {
+      "title": "Финальная громкость",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-цепь",
+      "goal": "Уровень доставки достигнут.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Секция громкости ведёт к цели; проверьте true peak и LUFS внешним метром при доставке.",
+      "values": [
+       {
+        "control": "Громкость",
+        "value": "до цели"
+       },
+       {
+        "control": "True Peak",
+        "value": "контроль"
+       },
+       {
+        "control": "LUFS",
+        "value": "сверка"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_megadual": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_megadual",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_megadual — двухканальный ламповый ректифаер-тон. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_megadual — модель двухканального лампового усилителя с ректифаер-схемой: знаменитый плотный американский хай-гейн. От чистого до брутального, с характерной «стеной».",
+    "whyChoose": "Тон современной тяжести в DAW: ректифаер-характер без громкой комнаты.",
+    "bestFor": [
+     "Метал и хардкор-ритмы",
+     "Современный рок-продакшн",
+     "Дабл-трекинг гитар"
+    ],
+    "notFor": [
+     "Джазовые клины (характер другой)",
+     "Бюджет по CPU на слабых машинах"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_megadual (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ритм современной тяжести",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный современный ритм.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Канал хай-гейн,presence и resonance под микс. Двойной трекинг L/R — стандарт жанра.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "hi-gain"
+       },
+       {
+        "control": "Presence/Resonance",
+        "value": "под микс"
+       },
+       {
+        "control": "Трекинг",
+        "value": "двойной"
+       }
+      ]
+     },
+     {
+      "title": "Клин и кранч",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистые и слегка грязные тона.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин-канал с объёмом, кранч — на грани. Ректифаер-семья знаменита и чистыми.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean/crunch"
+       },
+       {
+        "control": "Объём",
+        "value": "есть"
+       },
+       {
+        "control": "Грань",
+        "value": "легкая"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-отсечка низа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Гитары не лезут в бас.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "HP 70–100 Гц на гитарных шинах: низ остаётся басу и кику.",
+      "values": [
+       {
+        "control": "HP",
+        "value": "70–100 Гц"
+       },
+       {
+        "control": "Место",
+        "value": "гитарные шины"
+       },
+       {
+        "control": "Низ",
+        "value": "басу и кику"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_megasingle": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_megasingle",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_megasingle — одноканальный ректифаер-тон. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_megasingle — одноканальная версия лампового ректифаер-тона: тот же характер в более простой упаковке.",
+    "whyChoose": "Ректифаер-тон проще и дешевле: одна палка — тот же характер.",
+    "bestFor": [
+     "Ритм-гитары тяжёлых жанров",
+     "Ограниченный бюджет",
+     "Простые гитарные цепи"
+    ],
+    "notFor": [
+     "Многоканальная гибкость megadual",
+     "Чистые каналы"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_megasingle (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ритм современной тяжести",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный современный ритм.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Канал хай-гейн,presence и resonance под микс. Двойной трекинг L/R — стандарт жанра.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "hi-gain"
+       },
+       {
+        "control": "Presence/Resonance",
+        "value": "под микс"
+       },
+       {
+        "control": "Трекинг",
+        "value": "двойной"
+       }
+      ]
+     },
+     {
+      "title": "Клин и кранч",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистые и слегка грязные тона.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин-канал с объёмом, кранч — на грани. Ректифаер-семья знаменита и чистыми.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean/crunch"
+       },
+       {
+        "control": "Объём",
+        "value": "есть"
+       },
+       {
+        "control": "Грань",
+        "value": "легкая"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-отсечка низа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Гитары не лезут в бас.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "HP 70–100 Гц на гитарных шинах: низ остаётся басу и кику.",
+      "values": [
+       {
+        "control": "HP",
+        "value": "70–100 Гц"
+       },
+       {
+        "control": "Место",
+        "value": "гитарные шины"
+       },
+       {
+        "control": "Низ",
+        "value": "басу и кику"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_metal2": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_metal2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_metal2 — «полностью аутентичный метал-хаос». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_metal2 — педаль метал-дисторшна: «полностью аутентичный метал-хаос». Экстремальный гейн с сохранением читаемости — фирменная проблема жанра решена.",
+    "whyChoose": "Экстрим-гейн, который не превращается в кашу: читаемый метал одной педалью.",
+    "bestFor": [
+     "Метал-ритмы и лиды",
+     "Экстрим-грязь на басу",
+     "Агрессивные эффекты на сэмплы"
+    ],
+    "notFor": [
+     "Блюзовые кранчи (это экстрим)",
+     "Деликатные перегрузы"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_metal2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Метал-ритм",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Брутально и читаемо.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн близко к максимуму, тон под микс. Проверьте дабл-трек — педаль держит.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "около макс"
+       },
+       {
+        "control": "Тон",
+        "value": "под микс"
+       },
+       {
+        "control": "Тест",
+        "value": "дабл-трек"
+       }
+      ]
+     },
+     {
+      "title": "Лид сквозь стену",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Соло слышно над ритмом.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Тон лида чуть выше ритмовых, presence добавить. Эквалайзером — вырез 200–300 Гц при мутности.",
+      "values": [
+       {
+        "control": "Тон",
+        "value": "выше ритма"
+       },
+       {
+        "control": "Presence",
+        "value": "добавить"
+       },
+       {
+        "control": "Вырез",
+        "value": "200–300 Гц"
+       }
+      ]
+     },
+     {
+      "title": "Экстрим на сэмпл",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Луп звучит злее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На драм-лупах и синтах: лёгкий гейн превращает вежливый сэмпл в агрессию.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "лупы/синты"
+       },
+       {
+        "control": "Гейн",
+        "value": "лёгкий"
+       },
+       {
+        "control": "Эффект",
+        "value": "агрессия"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_meter": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_meter",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_meter — измеритель динамического диапазона с M/S. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_meter — измеритель динамического диапазона: пик/RMS-соотношение и M/S-режим. Показывает не только уровень, но и плотность сигнала — насколько он прожат.",
+    "whyChoose": "Видно и громкость, и плотность: RMS против пика сразу говорит, живой сигнал или блин.",
+    "bestFor": [
+     "Контроль динамики при сведении",
+     "Сравнение с референсами",
+     "Обучение пониманию громкости/плотности"
+    ],
+    "notFor": [
+     "LUFS-нормы доставки (для этого WLM/bx_limiter TP)",
+     "Спектральный анализ (для этого PAZ)"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Измеритель, сигнал не меняет.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_meter (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотность сигнала",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Измерение",
+      "goal": "Видно, прожат ли микс.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Смотрите разрыв пик/RMS: 12–14 дБ — живой поп-микс, меньше 8 — пережато.",
+      "values": [
+       {
+        "control": "Peak/RMS",
+        "value": "12–14 дБ"
+       },
+       {
+        "control": "Меньше 8",
+        "value": "пережато"
+       },
+       {
+        "control": "Зона",
+        "value": "по жанру"
+       }
+      ]
+     },
+     {
+      "title": "M/S-баланс",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Измерение",
+      "goal": "Центр и края согласованы.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "M/S-режим показывает энергию центра против боковых: перекос виден до уха.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "M/S"
+       },
+       {
+        "control": "Перекос",
+        "value": "виден"
+       },
+       {
+        "control": "Правка",
+        "value": "до уха"
+       }
+      ]
+     },
+     {
+      "title": "Сверьте с референсом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Измерение",
+      "goal": "Динамика в жанровых рамках.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Прогоните референс через тот же метр: сравнение цифр честнее сравнения на слух.",
+      "values": [
+       {
+        "control": "Референс",
+        "value": "через метр"
+       },
+       {
+        "control": "Сравнение",
+        "value": "цифрами"
+       },
+       {
+        "control": "Вывод",
+        "value": "по жанру"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_opto Pedal": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_opto-pedal",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_opto Pedal — педальная версия оптического компрессора bx_opto. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_opto Pedal — педальная версия оптического компрессора bx_opto: весь панч оригинала в педальном форм-факторе. Оптическая схема — мягкая, музыкальная, с характерным «дыханием».",
+    "whyChoose": "Опто-характер в педальном корпусе: мягкая компрессия для гитары и баса.",
+    "bestFor": [
+     "Гитарный клин-канал: плотность",
+     "Бас: округление атаки",
+     "Педальный workflow"
+    ],
+    "notFor": [
+     "Тонкая студийная настройка (упрощённое управление)",
+     "Быстрая атака/панк (опто медленный)"
+    ],
+    "placement": "Insert на гитарной/басовой дорожке.",
+    "routing": "Insert (педаль в цепи).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_opto Pedal (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотный клин",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Чистая гитара собраннее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренная компрессия на клине: опто мягко скругляет пики медиатора.",
+      "values": [
+       {
+        "control": "Глубина",
+        "value": "умеренная"
+       },
+       {
+        "control": "Характер",
+        "value": "мягкий"
+       },
+       {
+        "control": "Цель",
+        "value": "собранность"
+       }
+      ]
+     },
+     {
+      "title": "Округлый бас",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Атака баса гладкая.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На басу: опто сглаживает щелчки атаки, тон становится округлым.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Эффект",
+        "value": "округление"
+       },
+       {
+        "control": "Атака",
+        "value": "сглажена"
+       }
+      ]
+     },
+     {
+      "title": "Педальный порядок",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Компрессор до перегруза.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Классика педалборда: опто до дисторшна — перегруз получает ровный сигнал.",
+      "values": [
+       {
+        "control": "Порядок",
+        "value": "opto → drive"
+       },
+       {
+        "control": "Причина",
+        "value": "ровный вход"
+       },
+       {
+        "control": "Традиция",
+        "value": "педалборд"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_panEQ": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_paneq",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_panEQ — дискретный EQ в стерео-панораме. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_panEQ — трёхполосный EQ, работающий в стерео-панораме: полосы можно панорамировать и обрабатывать раздельно в L/R или M/S. Тональная правка с пространственной логикой.",
+    "whyChoose": "EQ, который понимает панораму: ярче — не значит везде, можно только слева или только в краях.",
+    "bestFor": [
+     "Тональные акценты в панораме",
+     "M/S-правки без полного M/S-набора",
+     "Оживление стерео-картины"
+    ],
+    "notFor": [
+     "Обычная статичная эквализация (тут пространственная логика)",
+     "Моно-материал"
+    ],
+    "placement": "Insert на стерео-дорожке/шине.",
+    "routing": "Insert; L/R или M/S.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_panEQ (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Акцент в панораме",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Панорамный EQ",
+      "goal": "Ярче только там, где нужно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полосу ВЧ поднимите и панорамируйте в сторону: акцент без общего осветления.",
+      "values": [
+       {
+        "control": "Полоса ВЧ",
+        "value": "подъём"
+       },
+       {
+        "control": "Панорама",
+        "value": "в сторону"
+       },
+       {
+        "control": "Остальное",
+        "value": "не тронуто"
+       }
+      ]
+     },
+     {
+      "title": "Края отдельно от центра",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Панорамный EQ",
+      "goal": "Центр стабилен, края интересны.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "M/S: подъём ВЧ только в S — ширина с блеском, вокал в центре цел.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "M/S"
+       },
+       {
+        "control": "S-полка",
+        "value": "+1…2 дБ"
+       },
+       {
+        "control": "M",
+        "value": "не тронут"
+       }
+      ]
+     },
+     {
+      "title": "Разные тона слева/справа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Панорамный EQ",
+      "goal": "Живая асимметрия.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "L/R-режим: разные подъёмы каналов — стерео-картина дышит.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "L/R"
+       },
+       {
+        "control": "Каналы",
+        "value": "разные"
+       },
+       {
+        "control": "Эффект",
+        "value": "асимметрия"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_pulsar": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/brainworx-bx_pulsar",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_pulsar — галактика стилей и цветов дилея в одном месте. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_pulsar — коллекция дилеев: «галактика стилей и цветов» — лента, цифра, аналог, экзотика — в одном плагине с быстрым переключением характеров.",
+    "whyChoose": "Вся полка дилеев в одном окне: цвет повтора выбирается как пресет, а не отдельным плагином.",
+    "bestFor": [
+     "Подбор характера эха под дорожку",
+     "Разнообразие эффектов в компактной цепи",
+     "Креативные повторы"
+    ],
+    "notFor": [
+     "Идеальная эмуляция одной конкретной машины (это подборка характеров)",
+     "Простая задержка без вкусов"
+    ],
+    "placement": "Send на aux (или insert).",
+    "routing": "Send/insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_pulsar (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Цвет под материал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Повтор подходит дорожке.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Переберите стили: лента — тепло, цифра — чистота. Правильный цвет слышен сразу.",
+      "values": [
+       {
+        "control": "Стили",
+        "value": "перебор"
+       },
+       {
+        "control": "Лента",
+        "value": "тепло"
+       },
+       {
+        "control": "Цифра",
+        "value": "чистота"
+       }
+      ]
+     },
+     {
+      "title": "Стерео-характеры",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Повторы объёмные.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Разные характеры L/R или ping-pong: эхо заполняет поле.",
+      "values": [
+       {
+        "control": "L/R",
+        "value": "разные"
+       },
+       {
+        "control": "Ping-pong",
+        "value": "опционально"
+       },
+       {
+        "control": "Поле",
+        "value": "заполнено"
+       }
+      ]
+     },
+     {
+      "title": "Управляемый хвост",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Повторы не засоряют микс.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Фильтры и feedback под контролем: хвост уходит ниже слов.",
+      "values": [
+       {
+        "control": "Фильтры",
+        "value": "под контролем"
+       },
+       {
+        "control": "Feedback",
+        "value": "умеренный"
+       },
+       {
+        "control": "Контроль",
+        "value": "под словами"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_refinement": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_refinement-v3",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_refinement — «чит-код для более чистых и гладких миксов» (V3). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_refinement — «чит-код для чистых гладких миксов»: смягчает резкость и жёсткость сигнала — там, где обычно вручную ищут проблемные частоты. V3 — обновлённая версия.",
+    "whyChoose": "Резкость уходит сама: плагин придерживает жёсткие проявления, которые утомляют слух.",
+    "bestFor": [
+     "Убирание резкости вокала и цимбалов",
+     "Гладкие мастера без ручной охоты",
+     "Быстрое «успокоение» ярких сессий"
+    ],
+    "notFor": [
+     "Тональная правка как таковая (это селективное смягчение)",
+     "Материал, где нужна агрессия"
+    ],
+    "placement": "Insert на дорожке/шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_refinement V3 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Гладкий вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Смягчение резкости",
+      "goal": "Голос не режет слух.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренное значение на вокале: жёсткие согласные и резонансы придерживаются.",
+      "values": [
+       {
+        "control": "Значение",
+        "value": "умеренное"
+       },
+       {
+        "control": "Цель",
+        "value": "согласные/резонансы"
+       },
+       {
+        "control": "Контроль",
+        "value": "на громкости"
+       }
+      ]
+     },
+     {
+      "title": "Мастер без усталости",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Смягчение резкости",
+      "goal": "Долгое прослушивание комфортно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: деликатно. Проверьте A/B — разница мала, но утомляемость падает.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Глубина",
+        "value": "деликатная"
+       },
+       {
+        "control": "Критерий",
+        "value": "утомляемость"
+       }
+      ]
+     },
+     {
+      "title": "Цимбалы мягче",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Смягчение резкости",
+      "goal": "Верх присутствует без песка.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На оверхедах/цимбалах: верх остаётся, жёсткость уходит.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "оверхеды"
+       },
+       {
+        "control": "Верх",
+        "value": "сохранён"
+       },
+       {
+        "control": "Жёсткость",
+        "value": "ушла"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_rockergain100": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_rockergain100",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_rockergain100 — «землетрясающие тяжёлые гитары». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_rockergain100 — модель 100-ваттного гитарного головы: «землетрясающие тяжёлые гитары». Классический британский склад характера на сто ватт.",
+    "whyChoose": "Стоваттная стена в DAW: рок-тон с запасом головы и плотным низом.",
+    "bestFor": [
+     "Классический хард-рок",
+     "Тяжёлые ритмы с читаемостью",
+     "Современный рок-продакшн"
+    ],
+    "notFor": [
+     "Чистые джазовые тона",
+     "Экстрим-жанры (для этого экстрим-линейка)"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_rockergain100 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Классический хард-ритм",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Рок-стена с читаемостью.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Канал хай-гейн умеренно, presence под микс. Дабл-трек L/R делает стену.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "hi-gain"
+       },
+       {
+        "control": "Дабл-трек",
+        "value": "L/R"
+       },
+       {
+        "control": "Presence",
+        "value": "под микс"
+       }
+      ]
+     },
+     {
+      "title": "Клин с головой",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистый канал живой и плотный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин-канал на сто ватт: запас головы даёт плотный чистый тон.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean"
+       },
+       {
+        "control": "Запас",
+        "value": "100 Вт"
+       },
+       {
+        "control": "Тон",
+        "value": "плотный"
+       }
+      ]
+     },
+     {
+      "title": "Низ гитарам — отрезан",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Басу не мешают.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "HP 70–100 Гц на гитарных шинах: фундамент остаётся ритм-секции.",
+      "values": [
+       {
+        "control": "HP",
+        "value": "70–100 Гц"
+       },
+       {
+        "control": "Место",
+        "value": "гитарные шины"
+       },
+       {
+        "control": "Фундамент",
+        "value": "ритм-секции"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_rockrack V3 Player": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_rockrack-v3-player",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_rockrack V3 Player — знакомство с амп-мощью Brainworx. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_rockrack V3 Player — ознакомительная версия гитарного усилительного рэка Brainworx: избранные звуки полного rockrack для быстрого старта.",
+    "whyChoose": "Попробовать амп-линейку без покупки: базовые рок-тоны в лёгкой упаковке.",
+    "bestFor": [
+     "Первые шаги в амп-симах",
+     "Черновые гитарные даблы",
+     "Проверка концепции перед покупкой"
+    ],
+    "notFor": [
+     "Полный набор ампов и кабинетов (это Player-версия)",
+     "Глубокая настройка цепи"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_rockrack V3 Player (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Быстрый рок-тон",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Гитара звучит как гитара.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Выберите готовый звук из набора: от клина до рока — без конструктора.",
+      "values": [
+       {
+        "control": "Звуки",
+        "value": "готовые"
+       },
+       {
+        "control": "Настройка",
+        "value": "минимальная"
+       },
+       {
+        "control": "Диапазон",
+        "value": "клин-рок"
+       }
+      ]
+     },
+     {
+      "title": "Черновой дабл-трек",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Идея оценивается быстро.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Запишите дубль L/R пресетом: для демо достаточно, для финала — полная версия.",
+      "values": [
+       {
+        "control": "Дубль",
+        "value": "L/R"
+       },
+       {
+        "control": "Статус",
+        "value": "черновой"
+       },
+       {
+        "control": "Финал",
+        "value": "полная версия"
+       }
+      ]
+     },
+     {
+      "title": "Оценить перед покупкой",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Решение осознанное.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Проверьте характер линейки на своём материале: тот же движок, что в полном rockrack.",
+      "values": [
+       {
+        "control": "Материал",
+        "value": "свой"
+       },
+       {
+        "control": "Движок",
+        "value": "тот же"
+       },
+       {
+        "control": "Решение",
+        "value": "информированное"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_rooMS": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_rooms",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_rooMS — аутентичные пространства с M/S-обработкой и эффектами. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_rooMS — процессор пространств: аутентичные комнаты и залы с продвинутой M/S-обработкой и эффектами. Пространство можно позиционировать в стерео-поле.",
+    "whyChoose": "Комната с мозгом: M/S-логика ставит пространство точно туда, куда нужно.",
+    "bestFor": [
+     "Точные пространства под дорожки",
+     "M/S-позиционирование реверба",
+     "Компактный реверб-набор сессии"
+    ],
+    "notFor": [
+     "Эмуляция конкретных легендарных залов",
+     "Креативные инверсные эффекты"
+    ],
+    "placement": "Insert на дорожке или send на aux.",
+    "routing": "Insert или send; M/S.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_rooMS (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Комната на дорожку",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Источник в реальном пространстве.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Короткая комната + pre-delay: дорожка обретает «место» без размытия.",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "комната"
+       },
+       {
+        "control": "Pre-delay",
+        "value": "10–30 мс"
+       },
+       {
+        "control": "Размытие",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "M/S-позиция пространства",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Реверб там, где пусто.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Пространство панорамируйте в S или в сторону: центр остаётся сухим и читаемым.",
+      "values": [
+       {
+        "control": "Позиция",
+        "value": "S/сторона"
+       },
+       {
+        "control": "Центр",
+        "value": "сухой"
+       },
+       {
+        "control": "Читаемость",
+        "value": "сохранена"
+       }
+      ]
+     },
+     {
+      "title": "Эффекты в хвосте",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Хвост с характером.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Встроенные эффекты окрашивают хвост: модуляция и фильтры без соседних плагинов.",
+      "values": [
+       {
+        "control": "Эффекты",
+        "value": "встроенные"
+       },
+       {
+        "control": "Хвост",
+        "value": "окрашен"
+       },
+       {
+        "control": "Цепь",
+        "value": "короче"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_shredspread": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_shredspread",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_shredspread — M/S-ширина и EQ для гитар и клавиш. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_shredspread — M/S-инструмент ширины и EQ для гитар и клавиш: раскладывает стерео-пары, расширяет края, держит низ в центре. Создан под дабл-трекинг.",
+    "whyChoose": "Гитарная стена правильной формы: широкие края, собранный центр, никакого развала низа.",
+    "bestFor": [
+     "Дабл-трекинг гитар L/R",
+     "Синт-пары и клавишные слои",
+     "Быстрая ширина без фазовых сюрпризов"
+    ],
+    "notFor": [
+     "Моно-материал (нечего раскладывать)",
+     "Экстремальные фазовые эффекты"
+    ],
+    "placement": "Insert на гитарной шине.",
+    "routing": "M/S-обработка шины.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_shredspread (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Стена из даблов",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "M/S-ширина",
+      "goal": "Две гитары — одна стена.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На шине двух даблов: расширьте S, низ зафиксируйте в M. Стена стоит, низ не плывёт.",
+      "values": [
+       {
+        "control": "S",
+        "value": "расширен"
+       },
+       {
+        "control": "M-низ",
+        "value": "зафиксирован"
+       },
+       {
+        "control": "Источник",
+        "value": "даблы L/R"
+       }
+      ]
+     },
+     {
+      "title": "Ширина с фильтрацией",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "M/S-ширина",
+      "goal": "Широкое не значит мутное.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ расширяйте, НЧ держите моно: прозрачная ширина на маленьких колонках.",
+      "values": [
+       {
+        "control": "ВЧ",
+        "value": "ширине"
+       },
+       {
+        "control": "НЧ",
+        "value": "моно"
+       },
+       {
+        "control": "Контроль",
+        "value": "малые колонки"
+       }
+      ]
+     },
+     {
+      "title": "Клавишные слои",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "M/S-ширина",
+      "goal": "Пэды не спорят с вокалом.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На клавишной шине: края шире, середина уже — место для вокала освобождается.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "клавиши"
+       },
+       {
+        "control": "Середина",
+        "value": "уже"
+       },
+       {
+        "control": "Вокал",
+        "value": "место есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_stereomaker": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_stereomaker",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_stereomaker — из моно в M/S-стерео без усилий. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_stereomaker — генератор стерео из моно: строит M/S-стерео из моно-источника без хушных трюков — контролируемая ширина с сохранением совместимости.",
+    "whyChoose": "Моно-сэмпл становится стерео без фазовой магии: ширина под контролем, моно-сумма не проваливается.",
+    "bestFor": [
+     "Оживление моно-сэмплов и синтов",
+     "Стерео для моно-возвратов эффектов",
+     "Ширина с гарантией совместимости"
+    ],
+    "notFor": [
+     "Расширение уже широкого материала",
+     "Фленжерные спецэффекты"
+    ],
+    "placement": "Insert на моно-дорожке (выход стерео).",
+    "routing": "Моно-вход, стерео-выход.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_stereomaker (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Моно-сэмпл в поле",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Генерация стерео",
+      "goal": "Сэмпл больше не точка.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренная ширина: сэмпл занимает поле, не теряя тела.",
+      "values": [
+       {
+        "control": "Ширина",
+        "value": "умеренная"
+       },
+       {
+        "control": "Тело",
+        "value": "сохранено"
+       },
+       {
+        "control": "Поле",
+        "value": "занято"
+       }
+      ]
+     },
+     {
+      "title": "Моно-совместимость",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Генерация стерео",
+      "goal": "Сумма не проваливается.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Периодически проверяйте моно: M/S-подход держит сумму стабильной.",
+      "values": [
+       {
+        "control": "Проверка",
+        "value": "моно"
+       },
+       {
+        "control": "M/S",
+        "value": "стабилен"
+       },
+       {
+        "control": "Сумма",
+        "value": "не падает"
+       }
+      ]
+     },
+     {
+      "title": "Возвраты эффектов",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Генерация стерео",
+      "goal": "Моно-дилей заполняет поле.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На моно-возврате дилея/реверба: ширина уводит эффект из точки.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "моно-возврат"
+       },
+       {
+        "control": "Эффект",
+        "value": "из точки"
+       },
+       {
+        "control": "Поле",
+        "value": "заполнено"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_subsynth": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_subsynth",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_subsynth — субгармонический генератор веса записи. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_subsynth — субгармонический генератор: добавляет вес записям, синтезируя суб-низ под исходным материалом. Там, где EQ-буст уже не помогает — генерация нового низа.",
+    "whyChoose": "Низ там, где его физически нет: кик и бас получают фундамент ниже оригинала.",
+    "bestFor": [
+     "Кик/бас без фундамента",
+     "Танцевальные жанры на маленьких мониторах",
+     "Оживление старых записей"
+    ],
+    "notFor": [
+     "Уже перегруженный низ (сначала чистка)",
+     "Акустические жанры (не тот язык)"
+    ],
+    "placement": "Insert на дорожке кика/баса.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_subsynth (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Фундамент под кик",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Суб-генерация",
+      "goal": "Кик обретает грудь.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Синтезируйте октавой ниже фундаментали кика: глубина без грязи верха.",
+      "values": [
+       {
+        "control": "Октава",
+        "value": "−1"
+       },
+       {
+        "control": "Цель",
+        "value": "фундаменталь"
+       },
+       {
+        "control": "Грязь",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Вес баса",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Суб-генерация",
+      "goal": "Бас чувствуется телом.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Добавьте суб под бас-линию; на маленьких колонках сверяйте с спектроанализатором.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Сверка",
+        "value": "анализатором"
+       },
+       {
+        "control": "Ощущение",
+        "value": "телом"
+       }
+      ]
+     },
+     {
+      "title": "Сверка с лимитером",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Суб-генерация",
+      "goal": "Низ не ломает мастер.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Суб жрёт запас громкости: следите за true peak финальной цепи.",
+      "values": [
+       {
+        "control": "Контроль",
+        "value": "true peak"
+       },
+       {
+        "control": "Запас",
+        "value": "следить"
+       },
+       {
+        "control": "Цепь",
+        "value": "финальная"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_tonebox": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_tonebox",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_tonebox — креативный мультиэффект-рэк: шесть модулей, бесконечный характер. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_tonebox — креативный мультиэффект-рэк: шесть модулей эффектов в одном корпусе, собираемых в свои цепи. Характер — от тонкой обработки до звукового дизайна.",
+    "whyChoose": "Комбайн эффектов для смелых ходов: сатурация, фильтры, модуляция и пространство пересобираются под трек.",
+    "bestFor": [
+     "Саунд-дизайн одним плагином",
+     "Креативные цепочки на сэмплы и синты",
+     "Эксперименты без стека окон"
+    ],
+    "notFor": [
+     "Прозрачная канальная обработка (это характерный рэк)",
+     "Простые точечные задачи"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_tonebox (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Цепь под трек",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мультиэффект",
+      "goal": "Своя комбинация вместо готовой.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Соберите порядок модулей под идею: сатура → фильтр → модуляция — базовый рецепт.",
+      "values": [
+       {
+        "control": "Модули",
+        "value": "по вкусу"
+       },
+       {
+        "control": "База",
+        "value": "sat→filter→mod"
+       },
+       {
+        "control": "Порядок",
+        "value": "меняется"
+       }
+      ]
+     },
+     {
+      "title": "Характер на сэмпл",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мультиэффект",
+      "goal": "Скучный луп становится героем.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Прогоните луп через рэк: один смелый модуль меняет личность сэмпла.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "лупы"
+       },
+       {
+        "control": "Глубина",
+        "value": "смелая"
+       },
+       {
+        "control": "Результат",
+        "value": "новая личность"
+       }
+      ]
+     },
+     {
+      "title": "Контроль wet/dry",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мультиэффект",
+      "goal": "Эффект дозируется.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Микшуйте обработку с исходом: параллельная подача сохраняет читаемость.",
+      "values": [
+       {
+        "control": "Mix",
+        "value": "параллельно"
+       },
+       {
+        "control": "Исход",
+        "value": "сохранён"
+       },
+       {
+        "control": "Читаемость",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_tuner": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_tuner",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_tuner — быстрая и точная настройка перед записью. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_tuner — тюнер для настройки инструментов: быстро, точно, и сразу запись. Встал, настроился, играешь.",
+    "whyChoose": "Простой точный тюнер в DAW: без лишнего, зато всегда под рукой.",
+    "bestFor": [
+     "Настройка гитар/басов перед дублем",
+     "Проверка сэмплов и синтов",
+     "Учебные сессии"
+    ],
+    "notFor": [
+     "Коррекция записанного (это тюнер реального времени)",
+     "Анализ гармоник"
+    ],
+    "placement": "Insert на входной дорожке.",
+    "routing": "Измеритель входа.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_tuner (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Перед дублем",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Настройка",
+      "goal": "Инструмент честен с первой ноты.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Откройте на входной дорожке и стройте по стрелке: полминуты экономят час правок.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "входная дорожка"
+       },
+       {
+        "control": "Время",
+        "value": "полминуты"
+       },
+       {
+        "control": "Экономия",
+        "value": "час правок"
+       }
+      ]
+     },
+     {
+      "title": "Проверка сэмпла",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Настройка",
+      "goal": "Сэмпл в ключе трека.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Прогоните сэмпл: показание подскажет, транспонировать или оставить.",
+      "values": [
+       {
+        "control": "Объект",
+        "value": "сэмпл"
+       },
+       {
+        "control": "Решение",
+        "value": "транспонировать?"
+       },
+       {
+        "control": "Ключ",
+        "value": "трека"
+       }
+      ]
+     },
+     {
+      "title": "Проверка баса",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Настройка",
+      "goal": "Низ настроен точно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Басовые ноты ловятся надёжно: проверяйте открытые струны и двенадцатый лад.",
+      "values": [
+       {
+        "control": "Инструмент",
+        "value": "бас"
+       },
+       {
+        "control": "Точки",
+        "value": "открытые/12-й лад"
+       },
+       {
+        "control": "Точность",
+        "value": "надёжная"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bx_yellowdrive": {
+   "official": {
+    "vendor": "Brainworx",
+    "productPage": "https://www.plugin-alliance.com/products/bx_yellowdrive",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "bx_yellowdrive — классический «жёлтый» овердрайв-тон. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "bx_yellowdrive — педаль овердрайва: классический «жёлтый» тон. Тёплая прозрачная грязь, которая любит динамику игры.",
+    "whyChoose": "Классика овердрайва: от лёгкого песка до рвущихся стен — с ощущением лампы.",
+    "bestFor": [
+     "Блюзовые и рок-гитары",
+     "Кранч поверх клина",
+     "Динамичная игра (педаль слышит руки)"
+    ],
+    "notFor": [
+     "Экстрим-гейн (это овердрайв)",
+     "Студийная точность"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице bx_yellowdrive (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Прозрачный кранч",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Грязь есть, ноты слышны.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн до лёгкого песка, тон нейтрально: аккорды остаются аккордами.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "лёгкий песок"
+       },
+       {
+        "control": "Тон",
+        "value": "нейтрально"
+       },
+       {
+        "control": "Ноты",
+        "value": "слышны"
+       }
+      ]
+     },
+     {
+      "title": "Динамика рук",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Громче играешь — грязнее звук.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Играйте громкостью медиатора: педаль отзывается на атаку, как аналоговая.",
+      "values": [
+       {
+        "control": "Контроль",
+        "value": "атака"
+       },
+       {
+        "control": "Отклик",
+        "value": "как аналог"
+       },
+       {
+        "control": "Приём",
+        "value": "динамика"
+       }
+      ]
+     },
+     {
+      "title": "Буст перед риффом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарный перегруз",
+      "goal": "Соло выпрыгивает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Второй слой драйва на лид-дорожке: рифф остаётся, соло рвётся вперёд.",
+      "values": [
+       {
+        "control": "Слой",
+        "value": "на лид"
+       },
+       {
+        "control": "Рифф",
+        "value": "не тронут"
+       },
+       {
+        "control": "Соло",
+        "value": "вперёд"
+       }
+      ]
+     }
+    ]
+   }
   }
  }
 }
