@@ -217522,7 +217522,93 @@
               "tooFar": "8x — CPU."
             }
           ]
-        }
+        },
+        "fullDescription": "Elephant — прозрачный мастер-лимитер: режимы, Release, Ceiling и линейно-фазный oversampling дают контроль над настоящими пиками. Есть DC-фильтр, дизеринг с noise shaping и метры EBU R128 и K-system. Работает в стерео, моно и surround.",
+        "whyChoose": "Прозрачный лимитер для мастеринга: громкость без «фузза» и качания.",
+        "bestFor": [
+          "Мастеринг и сабмиксы",
+          "Громкость под стриминг",
+          "Дизеринг при понижении разрядности"
+        ],
+        "notFor": [
+          "Творческое искажение",
+          "Ограничение отдельных треков"
+        ],
+        "placement": "Insert на мастере последним.",
+        "routing": "Insert (master, последний).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Elephant по официальному User Guide: In Gain, Out Gain, Ceiling, Release, Mode, Link, Oversampling, Dithering, Noise Shaping, DC Filter, метры EBU R128/K.",
+        "settings": [
+          {
+            "title": "Прозрачный мастер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Лимитирование",
+            "goal": "Громкость выше без слышимых артефактов.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ceiling −1 дБ для стриминга, Release средний: лимитер работает мягко.",
+            "values": [
+              {
+                "control": "Ceiling",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Release",
+                "value": "средний"
+              },
+              {
+                "control": "Артефакты",
+                "value": "не слышны"
+              }
+            ]
+          },
+          {
+            "title": "Плотный EDM",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Лимитирование",
+            "goal": "Громко и плотно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "In Gain больше, Release короче: атаки держат энергию.",
+            "values": [
+              {
+                "control": "In Gain",
+                "value": "больше"
+              },
+              {
+                "control": "Release",
+                "value": "короче"
+              },
+              {
+                "control": "Энергия",
+                "value": "держится"
+              }
+            ]
+          },
+          {
+            "title": "Дизеринг",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Понижение разрядности",
+            "goal": "16 бит без цифровой грязи.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Dithering и Noise Shaping включайте только при экспорте в 16 бит.",
+            "values": [
+              {
+                "control": "Dithering",
+                "value": "вкл"
+              },
+              {
+                "control": "Noise Shaping",
+                "value": "вкл"
+              },
+              {
+                "control": "Разрядность",
+                "value": "16 бит"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -217530,7 +217616,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/elephant/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/elephant/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Elephant — мастер-лимитер и максимизатор громкости. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-latency-delay",
@@ -217595,7 +217691,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Latency Delay вносит собственные 10 000 сэмплов и задерживает сигнал на 10 000 минус заданное значение. Так компенсируется задержка плагинов и процессов, которые не сообщают её хосту. Значение задаётся в миллисекундах или сэмплах, есть поле быстрого ввода.",
+        "whyChoose": "Ручная компенсация задержки там, где плагин её не заявил.",
+        "bestFor": [
+          "Многомикрофонные записи",
+          "Плагины без отчёта о задержке",
+          "Точное выравнивание"
+        ],
+        "notFor": [
+          "Творческие эффекты",
+          "Реверберация"
+        ],
+        "placement": "Insert на дорожке, которую нужно сдвинуть.",
+        "routing": "Insert (utility).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Latency Delay по официальному User Guide: миллисекунды по разрядам, сэмплы, Quick entry; внутренняя задержка 10 000 сэмплов.",
+        "settings": [
+          {
+            "title": "Выравнивание по сэмплам",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компенсация",
+            "goal": "Дорожки совпали по времени.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Введите точное число сэмплов в Quick entry: фаза совпадает.",
+            "values": [
+              {
+                "control": "Quick entry",
+                "value": "сэмплы"
+              },
+              {
+                "control": "Совпадение",
+                "value": "точное"
+              },
+              {
+                "control": "Фаза",
+                "value": "цела"
+              }
+            ]
+          },
+          {
+            "title": "По расстоянию",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компенсация",
+            "goal": "Второй микрофон выровнен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Переведите разницу расстояний в миллисекунды и введите значение.",
+            "values": [
+              {
+                "control": "Единицы",
+                "value": "мс"
+              },
+              {
+                "control": "Расчёт",
+                "value": "расстояние"
+              },
+              {
+                "control": "Совпадение",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Проверка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компенсация",
+            "goal": "Компенсация верна.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Сравните с исходной дорожкой: сумма должна стать плотнее, а не тоньше.",
+            "values": [
+              {
+                "control": "Проверка",
+                "value": "сумма"
+              },
+              {
+                "control": "Плотность",
+                "value": "растёт"
+              },
+              {
+                "control": "Тоньше",
+                "value": "не должно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -217603,7 +217785,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/latencydelay/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/latencydelay/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Latency Delay — компенсация незаявленной задержки. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-sound-delay",
@@ -217668,7 +217860,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Sound Delay задерживает сигнал с точностью до сэмпла и миллисекунды, без обратной связи и модуляции. Поддерживает mid/side-задержку отдельно, инверсию фазы и многоканальную работу. До 12 секунд задержки на канал.",
+        "whyChoose": "Чистая задержка без эффектов: выравнивание и Haas-ширина.",
+        "bestFor": [
+          "Выравнивание многомикрофонных записей",
+          "Haas-расширение",
+          "Мид/сайд задержка"
+        ],
+        "notFor": [
+          "Эхо и повторения",
+          "Модуляция"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Sound Delay по официальному User Guide: задержка в мс и сэмплах, mid/side, инверсия фазы, маршрутизация, до 12 секунд.",
+        "settings": [
+          {
+            "title": "Haas-ширина",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Задержка",
+            "goal": "Моно звучит шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Задержка 10–30 мс на одном канале: ширина без слышимого эха.",
+            "values": [
+              {
+                "control": "Задержка",
+                "value": "10–30 мс"
+              },
+              {
+                "control": "Канал",
+                "value": "один"
+              },
+              {
+                "control": "Эхо",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Выравнивание",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Задержка",
+            "goal": "Микрофоны в фазе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Сдвиньте ближний микрофон на разницу прихода, проверьте сумму.",
+            "values": [
+              {
+                "control": "Сдвиг",
+                "value": "разница"
+              },
+              {
+                "control": "Сумма",
+                "value": "плотная"
+              },
+              {
+                "control": "Фаза",
+                "value": "в фазе"
+              }
+            ]
+          },
+          {
+            "title": "Mid/Side",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Задержка",
+            "goal": "Бока отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "M/S-режим: задержите side-канал для более широкого образа.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "M/S"
+              },
+              {
+                "control": "Side",
+                "value": "задержан"
+              },
+              {
+                "control": "Образ",
+                "value": "шире"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -217676,7 +217954,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/sounddelay/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/sounddelay/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Sound Delay — точная задержка до 12 секунд. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-tempo-delay",
@@ -217748,7 +218036,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Tempo Delay строит повторы от темпа: отдельно задаются первый Delay, период Rep Period и панорама, поэтому ping-pong звучит ровно. Фильтр с Drive и Q окрашивает повторы, тремоло работает до или после них. BPM синхронизируется с хостом.",
+        "whyChoose": "Ритмичные повторы с фильтром и тремоло: ping-pong без перекосов.",
+        "bestFor": [
+          "Пинг-понг эхо",
+          "Винтажные эхо-текстуры",
+          "Ритмичные переходы"
+        ],
+        "notFor": [
+          "Точное выравнивание",
+          "Реверберация"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Tempo Delay по официальному User Guide: BPM, BPM Mult, Host BPM, Delay, Rep Period, Feedback, Panning, Gain, Tremolo Pre/Post/Period/Depth, Filter Freq/Q/Drive, Wet/Dry Gain.",
+        "settings": [
+          {
+            "title": "Пинг-понг",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Дилей",
+            "goal": "Повторы ходят по стерео.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Delay и Rep Period под ноту, Panning в стороны: ровный ping-pong.",
+            "values": [
+              {
+                "control": "Delay",
+                "value": "1/4"
+              },
+              {
+                "control": "Rep Period",
+                "value": "1/4"
+              },
+              {
+                "control": "Panning",
+                "value": "L/R"
+              }
+            ]
+          },
+          {
+            "title": "Фильтрованное эхо",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Дилей",
+            "goal": "Повторы темнеют.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Freq фильтра ниже и Drive малый: хвост уходит в тепло.",
+            "values": [
+              {
+                "control": "Freq",
+                "value": "ниже"
+              },
+              {
+                "control": "Drive",
+                "value": "малый"
+              },
+              {
+                "control": "Хвост",
+                "value": "тёмный"
+              }
+            ]
+          },
+          {
+            "title": "Тремоло",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Дилей",
+            "goal": "Пульс в повторах.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Tremolo Post и Period по ноте: хвост пульсирует в темп.",
+            "values": [
+              {
+                "control": "Tremolo",
+                "value": "Post"
+              },
+              {
+                "control": "Period",
+                "value": "нота"
+              },
+              {
+                "control": "Пульс",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -217756,7 +218130,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/tempodelay/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/tempodelay/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Tempo Delay — темповый дилей с фильтром и тремоло. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-crunchessor",
@@ -217828,13 +218212,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Crunchessor — компрессор с управлением Drive: один регулятор задаёт степень сжатия, а стиль окраски добавляет ламповый характер. Есть Attack, Release, боковая цепь с фильтром ключа и параллельная смесь Dry. Подходит и для треков, и для целого микса.",
+        "whyChoose": "Один Drive вместо порога и ratio: быстрый «вкусный» компрессор.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Вокал и гитары",
+          "Плотный микс"
+        ],
+        "notFor": [
+          "Точная прозрачная динамика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Crunchessor по официальному User Guide: Drive, Attack, Release, стиль окраски, Key Filter, Int/Ext, Dry Mix, Out Gain, три метра RMS.",
+        "settings": [
+          {
+            "title": "Бочка и бас",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Плотный низ.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive до заметного уплотнения, Attack быстрый: атака сохраняется.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "средний"
+              },
+              {
+                "control": "Attack",
+                "value": "быстрый"
+              },
+              {
+                "control": "Низ",
+                "value": "плотный"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Ровная громкость фраз.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренный, Dry Mix около 20%: динамика живая.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренный"
+              },
+              {
+                "control": "Dry Mix",
+                "value": "20%"
+              },
+              {
+                "control": "Живость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Фильтр ключа",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Компрессор реагирует на нужное.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Поднимите ключ в области вокала: срабатывание идёт по голосу.",
+            "values": [
+              {
+                "control": "Key Filter",
+                "value": "подъём"
+              },
+              {
+                "control": "Источник",
+                "value": "голос"
+              },
+              {
+                "control": "Точность",
+                "value": "выше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/crunchessor/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/crunchessor/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Crunchessor — канальный компрессор с ламповым характером. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-deft-compressor",
@@ -217906,13 +218386,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Deft Compressor использует S-образную кривую времени: атака и восстановление идут плавно, звук остаётся «дорогим». Punch смещает характер к резкой L-кривой, режим Vintage добавляет ламповое тепло. Есть боковая цепь, Key Gain и три метра.",
+        "whyChoose": "Компрессор с музыкальной временной кривой: от мягкой склейки до удара.",
+        "bestFor": [
+          "Шины и группы",
+          "Вокал и бас",
+          "Прозрачная склейка микса"
+        ],
+        "notFor": [
+          "Жёсткий лимитинг",
+          "Дисторшн"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Deft Compressor по официальному User Guide: Threshold, Ratio, Attack, Release, Punch, Vintage, Key Gain, Output Gain.",
+        "settings": [
+          {
+            "title": "Склейка шины",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Группа звучит цельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold низкий и Ratio около 1.3:1, Punch 100 для S-кривой.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "низкий"
+              },
+              {
+                "control": "Ratio",
+                "value": "1.3:1"
+              },
+              {
+                "control": "Punch",
+                "value": "100"
+              }
+            ]
+          },
+          {
+            "title": "Атака вперёд",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Транзиенты заметнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Attack выше: компрессор пропускает атаку и поджимает тело.",
+            "values": [
+              {
+                "control": "Attack",
+                "value": "выше"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              },
+              {
+                "control": "Тело",
+                "value": "поджато"
+              }
+            ]
+          },
+          {
+            "title": "Vintage",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Тёплый округлый характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Vintage вкл для акустики и живых записей: панч мягче.",
+            "values": [
+              {
+                "control": "Vintage",
+                "value": "вкл"
+              },
+              {
+                "control": "Панч",
+                "value": "мягче"
+              },
+              {
+                "control": "Тепло",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/deftcompressor/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/deftcompressor/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Deft Compressor — компрессор с S-кривой. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-drumformer",
@@ -217984,7 +218560,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Drumformer делит сигнал на полосы и обрабатывает каждую своим компрессором, сатуратором и гейтом. Есть пост-эквалайзер и выходной клиппер. Задуман для барабанов и мастер-шины: полосы можно сводить по уровню и поджимать отдельно.",
+        "whyChoose": "Полосная динамика для барабанов: компрессор, сатурация и гейт в одном.",
+        "bestFor": [
+          "Барабанная шина",
+          "Луп и перкуссия",
+          "Плотный мастер-трек"
+        ],
+        "notFor": [
+          "Прозрачная вокальная динамика",
+          "Моно-источники без низа"
+        ],
+        "placement": "Insert на барабанной шине.",
+        "routing": "Insert (drum bus).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Drumformer по официальному User Guide: Bands, Threshold/Ratio/Attack/Release, Drive на полосу, Gate/Expander, пост-EQ, Dry Mix, Clipper, Out Gain.",
+        "settings": [
+          {
+            "title": "Плотная барабанная шина",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Многополосная динамика",
+            "goal": "Барабаны ровные и плотные.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Bands 3: низ поджать, середину оставить, верх чуть тронуть.",
+            "values": [
+              {
+                "control": "Bands",
+                "value": "3"
+              },
+              {
+                "control": "Низ",
+                "value": "поджать"
+              },
+              {
+                "control": "Середина",
+                "value": "ровно"
+              }
+            ]
+          },
+          {
+            "title": "Больше панча",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Многополосная динамика",
+            "goal": "Удар читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Attack выше на низкой полосе: бочка сохраняет атаку.",
+            "values": [
+              {
+                "control": "Полоса",
+                "value": "низ"
+              },
+              {
+                "control": "Attack",
+                "value": "выше"
+              },
+              {
+                "control": "Панч",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Клиппер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Многополосная динамика",
+            "goal": "Пики не проскакивают.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Clipper вкл: выход ограничен, плотность выше.",
+            "values": [
+              {
+                "control": "Clipper",
+                "value": "вкл"
+              },
+              {
+                "control": "Пики",
+                "value": "срезаны"
+              },
+              {
+                "control": "Плотность",
+                "value": "выше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -217992,7 +218654,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/drumformer/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/drumformer/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Drumformer — многополосная обработка барабанов. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-ebuslim",
@@ -218050,13 +218722,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "EBusLim — лимитер с кирпичной стеной на выходе и метром EBU R128: быстрый способ поднять громкость и не превысить потолок. Настройка минимальна: вход, потолок, выход и Release. Подходит для треков, подкастов и стриминговой сдачи.",
+        "whyChoose": "Простой лимитер: громкость и потолок без долгой настройки.",
+        "bestFor": [
+          "Подкасты и видео",
+          "Быстрый мастер-трек",
+          "Громкость под стриминг"
+        ],
+        "notFor": [
+          "Тонкий мастеринг с характером",
+          "Творческая динамика"
+        ],
+        "placement": "Insert на мастере последним.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры EBusLim по официальной странице и User Guide: In Gain, Out Gain, Ceiling, Release, метр EBU R128.",
+        "settings": [
+          {
+            "title": "Стриминг",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Лимитирование",
+            "goal": "Громкость в норме.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ceiling −1 дБ и умеренный вход: EBU R128 не выше цели платформы.",
+            "values": [
+              {
+                "control": "Ceiling",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Вход",
+                "value": "умеренный"
+              },
+              {
+                "control": "R128",
+                "value": "по цели"
+              }
+            ]
+          },
+          {
+            "title": "Подкаст",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Лимитирование",
+            "goal": "Речь ровная.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Release средний: голос не «дышит» вслед за лимитером.",
+            "values": [
+              {
+                "control": "Release",
+                "value": "средний"
+              },
+              {
+                "control": "Речь",
+                "value": "ровная"
+              },
+              {
+                "control": "Дыхание",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Быстрый мастер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Лимитирование",
+            "goal": "Трек готов к сдаче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Два регулятора и потолок: для черновика и демо достаточно.",
+            "values": [
+              {
+                "control": "Вход",
+                "value": "+"
+              },
+              {
+                "control": "Потолок",
+                "value": "−1"
+              },
+              {
+                "control": "Время",
+                "value": "минимум"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/ebuslim/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/ebuslim/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "EBusLim — простой кирпичный лимитер и максимизатор. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-lf-max-punch",
@@ -218121,13 +218889,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "LF Max Punch обрабатывает низ: кроссовер, панчер, сатуратор и синтез субгармоники, затем смешивает полосы по уровню. Панчер меняет динамику только транзиентов ниже кроссовера, сатуратор добавляет гармоники, а суб-генератор — низ. Есть однокнопочный компрессор и Dry Mix.",
+        "whyChoose": "Низ с характером: панч, гармоники и субгармоника отдельно.",
+        "bestFor": [
+          "Бочка и бас",
+          "Электронная музыка",
+          "Тонкий низ на треках"
+        ],
+        "notFor": [
+          "Мастеринг без контроля",
+          "Акустический низ"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры LF Max Punch по официальному User Guide: Freq кроссовера, Punch, Drive, Lo/Hi Cut сатуратора, LF/Sat/Sub Gain, Mix Gain, Comp, Dry Mix, Out Gain.",
+        "settings": [
+          {
+            "title": "Суб для клуба",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Низ",
+            "goal": "Низ глубже.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Sub Gain понемногу и кроссовер около 80–100 Гц: низ не размазывается.",
+            "values": [
+              {
+                "control": "Sub Gain",
+                "value": "немного"
+              },
+              {
+                "control": "Кроссовер",
+                "value": "80–100"
+              },
+              {
+                "control": "Размаз",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Панч бочки",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Низ",
+            "goal": "Удар чётче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Punch вверх на низах: транзиенты бочки заметнее.",
+            "values": [
+              {
+                "control": "Punch",
+                "value": "+"
+              },
+              {
+                "control": "Транзиенты",
+                "value": "чётче"
+              },
+              {
+                "control": "Бочка",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Сатурация баса",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Низ",
+            "goal": "Бас слышен на малых системах.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренно и Hi Cut: гармоники дают читаемость.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Hi Cut",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Читаемость",
+                "value": "выше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/lfmaxpunch/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/lfmaxpunch/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "LF Max Punch — панч, сатурация и суб-низ. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-marquis-compressor",
@@ -218192,13 +219056,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Marquis Compressor — компрессор с гармонической окраской: три режима компрессии и четыре режима лампового усилителя, включая gate/downward expander. Есть фильтр ключа, внутренняя и внешняя боковая цепь, Dry Mix. Звук плотнее и «аналоговее» обычной цифровой динамики.",
+        "whyChoose": "Компрессор и гейт с ламповым характером: плотность и контроль.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Гитарные шины",
+          "Плотный вокал"
+        ],
+        "notFor": [
+          "Прозрачный мастеринг",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Marquis Compressor по официальному User Guide: Threshold, Ratio, Attack, Release, Amp и Drive, режимы компрессора, Key Filter, Int/Ext, Dry Mix, Out Gain.",
+        "settings": [
+          {
+            "title": "Плотная шина",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Группа собрана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold и Ratio умеренные, Drive с малым усилением: плотность без грязи.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "умеренный"
+              },
+              {
+                "control": "Ratio",
+                "value": "умеренный"
+              },
+              {
+                "control": "Drive",
+                "value": "малый"
+              }
+            ]
+          },
+          {
+            "title": "Гейт",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гейтирование",
+            "goal": "Тихие хвосты убраны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим gate/downward expander с низким Closed Gain: паузы чистые.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "gate"
+              },
+              {
+                "control": "Closed Gain",
+                "value": "низкий"
+              },
+              {
+                "control": "Паузы",
+                "value": "чистые"
+              }
+            ]
+          },
+          {
+            "title": "Чистый режим",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Нужна только динамика.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Amp On/Off выключен: остаётся компрессия без окраски.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "выкл"
+              },
+              {
+                "control": "Drive",
+                "value": "−10"
+              },
+              {
+                "control": "Окраска",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/marquiscompressor/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/marquiscompressor/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Marquis Compressor — компрессор с ламповой окраской и гейтом. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-peakbuster",
@@ -218270,7 +219230,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Peakbuster усиливает и подавляет транзиенты автоматически, в зависимости от материала. Trim задаёт рабочую точку, FX Lo и FX Hi — силу эффекта отдельно для низа и верха, Bands — число полос. Есть режим Spectral Compressor FX и мониторинг остатка.",
+        "whyChoose": "Транзиенты без ручной настройки: прозрачный «deharsher» и полировка.",
+        "bestFor": [
+          "Мастер-полировка",
+          "Барабаны и перкуссия",
+          "Убрать жёсткость верха"
+        ],
+        "notFor": [
+          "Полный ручной контроль атаки",
+          "Сильная компрессия"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Peakbuster по официальному User Guide: Trim, режимы M1/FX1/M3, FX Lo, FX Hi, Bands, Snap Time, Body Time, R (residue), Out Gain.",
+        "settings": [
+          {
+            "title": "Полировка мастера",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Транзиентная обработка",
+            "goal": "Верх мягче, ритм живее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "FX Hi чуть выше нуля и Trim по материалу: жёсткость уходит.",
+            "values": [
+              {
+                "control": "FX Hi",
+                "value": "+"
+              },
+              {
+                "control": "Trim",
+                "value": "по материалу"
+              },
+              {
+                "control": "Верх",
+                "value": "мягче"
+              }
+            ]
+          },
+          {
+            "title": "Панч барабанов",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Транзиентная обработка",
+            "goal": "Удар заметнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "FX Lo вверх и Snap Time короче: бочка и снейр отчётливее.",
+            "values": [
+              {
+                "control": "FX Lo",
+                "value": "+"
+              },
+              {
+                "control": "Snap Time",
+                "value": "короче"
+              },
+              {
+                "control": "Удар",
+                "value": "заметнее"
+              }
+            ]
+          },
+          {
+            "title": "Мониторинг остатка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Транзиентная обработка",
+            "goal": "Слышно, что меняется.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "R вкл: слышен только остаток правки, удобно ставить Trim.",
+            "values": [
+              {
+                "control": "R",
+                "value": "вкл"
+              },
+              {
+                "control": "Trim",
+                "value": "настройка"
+              },
+              {
+                "control": "Контроль",
+                "value": "точный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -218278,7 +219324,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/peakbuster/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/peakbuster/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Peakbuster — автоматический бустер транзиентов. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-polysquasher-3",
@@ -218350,13 +219406,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Polysquasher 3 — мастер-компрессор с минимумом параметров: Threshold, Ratio и Out Gain. Внутри режимы с Attack, Inertia, Knee, Lookahead, Ch Link и Hi Slope; отдельного Release нет, он зависит от материала. Задача — склейка без потери элементов микса.",
+        "whyChoose": "Прозрачная склейка мастера: мало ручек, предсказуемый результат.",
+        "bestFor": [
+          "Мастеринг",
+          "Сабмиксы",
+          "Склейка микса"
+        ],
+        "notFor": [
+          "Быстрый трековый контроль",
+          "Творческая окраска"
+        ],
+        "placement": "Insert на мастере.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Polysquasher 3 по официальному User Guide: Threshold, Ratio, Out Gain, режимы, Attack, Inertia, Knee, Dry Mix, Ch Link, Lookahead, Hi Slope.",
+        "settings": [
+          {
+            "title": "Склейка мастера",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Микс ровнее, детали целы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold низкий и Ratio 1.5:1, Lookahead небольшой: прозрачно.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "низкий"
+              },
+              {
+                "control": "Ratio",
+                "value": "1.5:1"
+              },
+              {
+                "control": "Lookahead",
+                "value": "небольшой"
+              }
+            ]
+          },
+          {
+            "title": "Мягкое колено",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Переход незаметен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Knee выше 0: сжатие входит плавно.",
+            "values": [
+              {
+                "control": "Knee",
+                "value": ">0"
+              },
+              {
+                "control": "Переход",
+                "value": "плавный"
+              },
+              {
+                "control": "Слух",
+                "value": "не замечает"
+              }
+            ]
+          },
+          {
+            "title": "Связанные каналы",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Компрессия",
+            "goal": "Стерео не разъезжается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ch Link 100: каналы сжимаются вместе, образ стабилен.",
+            "values": [
+              {
+                "control": "Ch Link",
+                "value": "100"
+              },
+              {
+                "control": "Образ",
+                "value": "стабилен"
+              },
+              {
+                "control": "Разъезд",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/polysquasher/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/polysquasher/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Polysquasher 3 — прозрачный мастер-компрессор. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-soniformer",
@@ -218428,13 +219580,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Soniformer делит сигнал на множество полос и управляет каждой огибающей на графике: Threshold, Ratio, Attack, Release и Range рисуются кривыми. Есть Mid-Side Mix и Panning по группам каналов. Инструмент мастеринга и реставрации, требователен к CPU.",
+        "whyChoose": "Спектральная динамика по нарисованным огибающим: тонкий контроль мастера.",
+        "bestFor": [
+          "Мастеринг",
+          "Реставрация",
+          "Спектральная компрессия"
+        ],
+        "notFor": [
+          "Быстрая трековая работа",
+          "Слабый процессор"
+        ],
+        "placement": "Insert на мастере.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Soniformer по официальному User Guide: огибающие Threshold/Ratio/Attack/Release/Range, Inverse Mode, In/Out Slope, Mid-Side Mix, Panning, Out Gain.",
+        "settings": [
+          {
+            "title": "Спектральная склейка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральная динамика",
+            "goal": "Полосы ровные.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold ниже средней линии спектра: сжатие по всем полосам.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "ниже средней"
+              },
+              {
+                "control": "Ratio",
+                "value": "умеренный"
+              },
+              {
+                "control": "Полосы",
+                "value": "ровно"
+              }
+            ]
+          },
+          {
+            "title": "Ограничить низ",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральная динамика",
+            "goal": "Низ не гудит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Range на низких полосах ограничивает усиление.",
+            "values": [
+              {
+                "control": "Range",
+                "value": "ограничить"
+              },
+              {
+                "control": "Низ",
+                "value": "чище"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Mid-Side",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральная динамика",
+            "goal": "Центр и бока отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mid-Side Mix разделяет обработку центра и сторон.",
+            "values": [
+              {
+                "control": "Mid-Side",
+                "value": "раздельно"
+              },
+              {
+                "control": "Центр",
+                "value": "свой"
+              },
+              {
+                "control": "Бока",
+                "value": "свои"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/soniformer/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/soniformer/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Soniformer — спектральная динамика с графическими огибающими. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-transgainer",
@@ -218506,7 +219754,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "TransGainer управляет атакой и сустейном отдельно: Trans Gain и Sustain Gain задают максимум правки, Det Delay и Contour — чувствительность. Есть алгоритмы Legacy и Precise, порог детектора и X.Attack/X.Decay. Работает и на барабанах, и на мастере.",
+        "whyChoose": "Атака и тело отдельно: точный транзиентный контроль.",
+        "bestFor": [
+          "Барабаны и перкуссия",
+          "Гитарные шины",
+          "Мастер-полировка"
+        ],
+        "notFor": [
+          "Простая компрессия",
+          "Лимитирование"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры TransGainer по официальному User Guide: Trans Gain, Sustain Gain, Det Delay, Contour, Det Thresh, X.Attack, X.Decay, алгоритмы, Out Gain.",
+        "settings": [
+          {
+            "title": "Бочка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Транзиенты",
+            "goal": "Удар суше и чётче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Sustain Gain вниз, Trans Gain чуть вверх: атака выходит вперёд.",
+            "values": [
+              {
+                "control": "Sustain Gain",
+                "value": "−"
+              },
+              {
+                "control": "Trans Gain",
+                "value": "+"
+              },
+              {
+                "control": "Атака",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Снейр",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Транзиенты",
+            "goal": "Больше «щелчка».",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Det Delay по темпу и X.Attack короче: короткие транзиенты ловятся точнее.",
+            "values": [
+              {
+                "control": "Det Delay",
+                "value": "по темпу"
+              },
+              {
+                "control": "X.Attack",
+                "value": "короче"
+              },
+              {
+                "control": "Щелчок",
+                "value": "заметнее"
+              }
+            ]
+          },
+          {
+            "title": "Мастер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Транзиенты",
+            "goal": "Ритм живее без компрессии.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Trans Gain +1–2 дБ на Precise B: мягкая полировка.",
+            "values": [
+              {
+                "control": "Алгоритм",
+                "value": "Precise B"
+              },
+              {
+                "control": "Trans Gain",
+                "value": "+1–2"
+              },
+              {
+                "control": "Ритм",
+                "value": "живее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -218514,7 +219848,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/transgainer/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/transgainer/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "TransGainer — шейпер атаки и сустейна. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-voxformer",
@@ -218586,7 +219930,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Voxformer собирает вокальную цепочку в одном окне: два компрессора с кроссовером, де-эссер, эквалайзер и модуль Presence. Каждый блок можно ставить до или после EQ и отключать. Настройка идёт от пресета под голос, а не с нуля.",
+        "whyChoose": "Вокальная цепочка целиком: компрессия, де-эссер, EQ и Presence.",
+        "bestFor": [
+          "Вокал: быстрый старт",
+          "Бэки и хоры",
+          "Подкаст и диктор"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Инструментальная обработка"
+        ],
+        "placement": "Insert на вокальной дорожке.",
+        "routing": "Insert (vocal).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Voxformer по официальному User Guide: Comp 1/Comp 2, X-Over, Gain 2, режимы Vocal/Serial, де-эссер Normal/Extreme/Precise, Presence Drive, EQ Off/Pre/Post, In Gain, Dry Mix.",
+        "settings": [
+          {
+            "title": "Вокал с нуля",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Вокальная цепочка",
+            "goal": "Голос ровный и разборчивый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим Vocals, Comp 1 умеренно, де-эссер Normal, Presence малый.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Vocals"
+              },
+              {
+                "control": "Comp 1",
+                "value": "умеренно"
+              },
+              {
+                "control": "Де-эссер",
+                "value": "Normal"
+              }
+            ]
+          },
+          {
+            "title": "Двойная компрессия",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Вокальная цепочка",
+            "goal": "Плотный вокал без провалов.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Serial: два компрессора подряд с небольшими степенями.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Serial"
+              },
+              {
+                "control": "Comp 1",
+                "value": "мало"
+              },
+              {
+                "control": "Comp 2",
+                "value": "мало"
+              }
+            ]
+          },
+          {
+            "title": "Жёсткий де-эссер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Вокальная цепочка",
+            "goal": "Свистящие приглушены.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Extreme для ярких микрофонов; Pre для сибилянтов до компрессии.",
+            "values": [
+              {
+                "control": "Де-эссер",
+                "value": "Extreme"
+              },
+              {
+                "control": "Позиция",
+                "value": "Pre"
+              },
+              {
+                "control": "Свист",
+                "value": "тише"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -218594,7 +220024,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/voxformer/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/voxformer/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Voxformer — вокальный мульти-эффект. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-curveeq",
@@ -218666,13 +220106,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "CurveEQ строит эквалайзер по непрерывной кривой, а не по отдельным полосам. До трёх EQ-кривых на группу каналов, линейная и минимальная фаза, импорт и экспорт CSV. Функция Spectrum Matching переносит спектр референса на трек, но общую громкость не поднимает: правки идут относительно линии 0 дБ.",
+        "whyChoose": "Кривая вместо полос: матчинг референса и плавная тональная коррекция.",
+        "bestFor": [
+          "Матчинг трека по референсу",
+          "Мягкая тональная правка микса",
+          "Импорт кривых из CSV"
+        ],
+        "notFor": [
+          "Точная узкая правка (для PrimeEQ)",
+          "Динамическая эквализация"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры CurveEQ по официальному User Guide: три EQ-кривые на канал, Min-Phase, Static & Match, Points, Load CSV, анализатор спектра.",
+        "settings": [
+          {
+            "title": "Матчинг по референсу",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральный матчинг",
+            "goal": "Трек звучит в балансе с референсом.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Снимите спектр референса в Static & Match и примените к треку. Points начните с 20–30: точнее не всегда лучше.",
+            "values": [
+              {
+                "control": "Points",
+                "value": "20–30"
+              },
+              {
+                "control": "Static & Match",
+                "value": "референс"
+              },
+              {
+                "control": "Громкость",
+                "value": "не меняется"
+              }
+            ]
+          },
+          {
+            "title": "Мягкая кривая",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Тональная правка",
+            "goal": "Баланс без резких полос.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Рисуйте кривую вручную: низ и верх правятся плавно, без узких пиков.",
+            "values": [
+              {
+                "control": "Кривая",
+                "value": "вручную"
+              },
+              {
+                "control": "Пики",
+                "value": "плавно"
+              },
+              {
+                "control": "Правка",
+                "value": "широкая"
+              }
+            ]
+          },
+          {
+            "title": "Минимальная фаза",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Тональная правка",
+            "goal": "Без пре-звона.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Min-Phase вкл при крутых склонах: линейная фаза на них даёт пре-звон.",
+            "values": [
+              {
+                "control": "Min-Phase",
+                "value": "вкл"
+              },
+              {
+                "control": "Склон",
+                "value": "крутой"
+              },
+              {
+                "control": "Пре-звон",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/curveeq/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/curveeq/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "CurveEQ — линейно-фазный сплайн-эквалайзер со спектральным матчингом. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-glisseq",
@@ -218744,13 +220280,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "GlissEQ — параметрический эквалайзер с динамическим поведением фильтров: усиление полосы меняется по программе. До 16 полос, срез и shelf-типы, свой анализатор спектра и настройка Slope. В статическом режиме работает как обычный параметрический EQ.",
+        "whyChoose": "Полосы, которые сами уступают дорогу: динамическая эквализация.",
+        "bestFor": [
+          "Динамическая правка проблемных частот",
+          "Тональная работа на мастере",
+          "Управляемый де-эссер"
+        ],
+        "notFor": [
+          "Стерильная статичная правка",
+          "Точный матчинг (для CurveEQ)"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры GlissEQ по официальному User Guide: полосы Freq/Gain/Q, динамика полосы, Slope, анализатор, In/Out Gain.",
+        "settings": [
+          {
+            "title": "Динамическая полоса",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Динамический EQ",
+            "goal": "Проблема гасится только на пиках.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Включите динамику полосы: срез растёт на громких местах и отпускает в тихих.",
+            "values": [
+              {
+                "control": "Динамика",
+                "value": "вкл"
+              },
+              {
+                "control": "Срез",
+                "value": "на пиках"
+              },
+              {
+                "control": "Тихие места",
+                "value": "чисто"
+              }
+            ]
+          },
+          {
+            "title": "Статичный EQ",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Тональная правка",
+            "goal": "Обычная параметрика.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Динамику выключите: полосы работают как в привычном эквалайзере.",
+            "values": [
+              {
+                "control": "Динамика",
+                "value": "выкл"
+              },
+              {
+                "control": "Полосы",
+                "value": "статика"
+              },
+              {
+                "control": "Поведение",
+                "value": "обычное"
+              }
+            ]
+          },
+          {
+            "title": "Низ без гула",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Динамический EQ",
+            "goal": "Гул не пробивается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Динамический срез на 60–120 Гц: гул гасится, тело остаётся.",
+            "values": [
+              {
+                "control": "Частота",
+                "value": "60–120"
+              },
+              {
+                "control": "Срез",
+                "value": "динамический"
+              },
+              {
+                "control": "Тело",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/glisseq/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/glisseq/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "GlissEQ — динамический параметрический эквалайзер. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-harmonieq",
@@ -218822,13 +220454,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "HarmoniEQ — параметрический эквалайзер с гармоническим обогащением: фильтры добавляют окраску, а модуль Lampthruster — насыщение. Семь полос, типы от peaking до notch, диапазон до 38 кГц. In Gain управляет силой гармоник, поэтому его стоит считать частью настройки.",
+        "whyChoose": "Эквалайзер с характером: гармоники и мягкая окраска вместе с EQ.",
+        "bestFor": [
+          "Мастер-лак с характером",
+          "Воздух на верхах",
+          "Тёплая тональная правка"
+        ],
+        "notFor": [
+          "Прозрачная хирургия",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры HarmoniEQ по официальному User Guide: 7 полос, типы фильтров, In Gain, Out Gain, модуль LT с режимами, oversampling.",
+        "settings": [
+          {
+            "title": "Воздух",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармонический EQ",
+            "goal": "Верх открыт без резкости.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shelf выше 10 кГц с небольшим подъёмом и умеренный In Gain.",
+            "values": [
+              {
+                "control": "Shelf",
+                "value": ">10 кГц"
+              },
+              {
+                "control": "Подъём",
+                "value": "небольшой"
+              },
+              {
+                "control": "In Gain",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Тёплая окраска",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармонический EQ",
+            "goal": "Звук плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Модуль LT включите на малом уровне: гармоники добавляют плотность.",
+            "values": [
+              {
+                "control": "LT",
+                "value": "вкл"
+              },
+              {
+                "control": "Уровень",
+                "value": "малый"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Чистая правка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармонический EQ",
+            "goal": "Когда нужен просто EQ.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "LT выключите: останется эквалайзер без окраски.",
+            "values": [
+              {
+                "control": "LT",
+                "value": "выкл"
+              },
+              {
+                "control": "Окраска",
+                "value": "нет"
+              },
+              {
+                "control": "Правка",
+                "value": "чистая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/harmonieq/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/harmonieq/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "HarmoniEQ — гармонический параметрический эквалайзер. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-marvel-geq",
@@ -218893,13 +220621,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Marvel GEQ — графический эквалайзер на 16 полос с линейной фазой и диапазоном ±12 дБ. Поддерживает M/S и многоканальную работу, есть свободное рисование кривой. Из-за конечного ядра фильтра ниже 100 Гц точность ниже: узкая правка на низах требует проверки на слух.",
+        "whyChoose": "Классический графический EQ: быстрая форма полос 20 Гц – 20 кГц.",
+        "bestFor": [
+          "Быстрая тональная форма",
+          "Графическая правка микса",
+          "M/S-эквализация"
+        ],
+        "notFor": [
+          "Точная узкая правка низа",
+          "Динамическая эквализация"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Marvel GEQ по официальному User Guide: 16 полос ±12 дБ, Reset, Inv, Up-Down, свободное рисование, M/S, выходная задержка 9 мс.",
+        "settings": [
+          {
+            "title": "Графическая форма",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Графический EQ",
+            "goal": "Быстрый баланс.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Рисуйте кривую по полосам: форма видна сразу, правка интуитивна.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "16"
+              },
+              {
+                "control": "Диапазон",
+                "value": "±12 дБ"
+              },
+              {
+                "control": "Форма",
+                "value": "видна"
+              }
+            ]
+          },
+          {
+            "title": "Инверсия",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Графический EQ",
+            "goal": "Проверка симметрии.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Inv переворачивает кривую: удобно сравнить подъём и срез.",
+            "values": [
+              {
+                "control": "Inv",
+                "value": "вкл"
+              },
+              {
+                "control": "Проверка",
+                "value": "симметрия"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Низ осторожно",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Графический EQ",
+            "goal": "Точность на низах.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ниже 100 Гц узкие полосы работают приблизительно: проверяйте результат.",
+            "values": [
+              {
+                "control": "Диапазон",
+                "value": "<100 Гц"
+              },
+              {
+                "control": "Точность",
+                "value": "ниже"
+              },
+              {
+                "control": "Проверка",
+                "value": "обязательна"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/marvelgeq/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/marvelgeq/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Marvel GEQ — линейно-фазный 16-полосный графический EQ. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-overtone-geq",
@@ -218964,13 +220788,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Overtone GEQ — графический эквалайзер на семь полос ±12 дБ с гармоническим обогащением: на каждую полосу работает свой модуль гармоник. Две панели EQ, M/S и многоканальная работа. Задуман для быстрой формы микса и сабмиксов, нагрузка на CPU выше обычного EQ.",
+        "whyChoose": "Семь полос плюс гармоники: быстрая форма с характером.",
+        "bestFor": [
+          "Быстрая форма микса",
+          "Сабмиксы",
+          "Тёплая графическая правка"
+        ],
+        "notFor": [
+          "Хирургическая правка",
+          "Экономия CPU"
+        ],
+        "placement": "Insert на шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Overtone GEQ по официальному User Guide: 7 полос ±12 дБ, две панели, Reset, Inv, гармонические модули на полосу, M/S.",
+        "settings": [
+          {
+            "title": "Форма микса",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармонический EQ",
+            "goal": "Баланс быстро.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Полосы двигайте по спектру, гармоники добавляют плотность.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "7"
+              },
+              {
+                "control": "Форма",
+                "value": "быстро"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Две панели",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармонический EQ",
+            "goal": "A/B-сравнение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Две панели EQ позволяют держать два варианта кривой.",
+            "values": [
+              {
+                "control": "Панели",
+                "value": "A/B"
+              },
+              {
+                "control": "Сравнение",
+                "value": "быстро"
+              },
+              {
+                "control": "Кривые",
+                "value": "две"
+              }
+            ]
+          },
+          {
+            "title": "Гармоники умеренно",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармонический EQ",
+            "goal": "Не перекрасить.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На сабмиксе гармоники дозируйте: накопление даёт грязь.",
+            "values": [
+              {
+                "control": "Дозировка",
+                "value": "мало"
+              },
+              {
+                "control": "Грязь",
+                "value": "контроль"
+              },
+              {
+                "control": "Микс",
+                "value": "чище"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/overtonegeq/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/overtonegeq/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Overtone GEQ — 7-полосный графический EQ с гармониками. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-primeeq",
@@ -219042,13 +220962,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "PrimeEQ — параметрический эквалайзер с 13 типами фильтров и до 32 полос. Точки стоят прямо на общей кривой, а дифференциальный дисплей показывает вклад выбранного фильтра. Анализатор спектра того же класса, что в SPAN и GlissEQ.",
+        "whyChoose": "Быстрый параметрический EQ: точки на кривой и вклад каждой полосы.",
+        "bestFor": [
+          "Трековая и микшерная параметрика",
+          "Поиск резонансов",
+          "Точная правка верха и низа"
+        ],
+        "notFor": [
+          "Спектральный матчинг (для CurveEQ)",
+          "Гармоническая окраска"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры PrimeEQ по официальному User Guide: до 32 полос, 13 типов (peaking, shelves, LP/HP 6–48 дБ/окт, notch), Gain, Q, спектр.",
+        "settings": [
+          {
+            "title": "Резонанс",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Параметрический EQ",
+            "goal": "Пик найден и убран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Узкая полоса с высоким Q: найдите пик по спектру и срежьте.",
+            "values": [
+              {
+                "control": "Q",
+                "value": "высокий"
+              },
+              {
+                "control": "Тип",
+                "value": "peaking"
+              },
+              {
+                "control": "Срез",
+                "value": "узкий"
+              }
+            ]
+          },
+          {
+            "title": "Срез низа",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Параметрический EQ",
+            "goal": "Мусор ниже диапазона убран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Hi-pass 24 или 48 дБ/окт: крутой срез без потери тела.",
+            "values": [
+              {
+                "control": "Тип",
+                "value": "Hi-pass 24"
+              },
+              {
+                "control": "Частота",
+                "value": "по источнику"
+              },
+              {
+                "control": "Тело",
+                "value": "сохранено"
+              }
+            ]
+          },
+          {
+            "title": "Широкий подъём",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Параметрический EQ",
+            "goal": "Мягкая окраска.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shelf с малым Gain: подъём широкий и музыкальный.",
+            "values": [
+              {
+                "control": "Тип",
+                "value": "Shelf"
+              },
+              {
+                "control": "Gain",
+                "value": "малый"
+              },
+              {
+                "control": "Характер",
+                "value": "мягкий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/primeeq/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/primeeq/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "PrimeEQ — параметрический EQ с 32 полосами. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-teote",
@@ -219120,7 +221136,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "TEOTE выравнивает спектр по заданному профилю: Slope задаёт наклон, Lo Cut и Hi Cut — края, Room Dip убирает провал комнаты. Bands управляет числом полос и точностью, FX — силой вмешательства, Ch Link держит каналы вместе. Boost T ограничивает подъём тихих и узких участков.",
+        "whyChoose": "Автоматический баланс спектра: профиль вместо ручной эквализации.",
+        "bestFor": [
+          "Мастер-баланс",
+          "Быстрый старт после сведения",
+          "Контроль тонального профиля"
+        ],
+        "notFor": [
+          "Точная ручная эквализация",
+          "Творческая окраска"
+        ],
+        "placement": "Insert на мастере.",
+        "routing": "Insert (master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры TEOTE по официальному User Guide: FX, Boost T, Slope, Lo Cut, Hi Cut, Room Dip, Bands, Ch Link, Base Attack/Release, профиль.",
+        "settings": [
+          {
+            "title": "Стандартный мастер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральный баланс",
+            "goal": "Микс собран по профилю.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Slope −4.5 дБ/окт, FX около 50, Bands 64: базовый современный профиль.",
+            "values": [
+              {
+                "control": "Slope",
+                "value": "−4.5"
+              },
+              {
+                "control": "FX",
+                "value": "50"
+              },
+              {
+                "control": "Bands",
+                "value": "64"
+              }
+            ]
+          },
+          {
+            "title": "Края диапазона",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральный баланс",
+            "goal": "Низ и верх не трогаются лишний раз.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Lo Cut 35 Гц, Hi Cut 14 кГц: края ограничены.",
+            "values": [
+              {
+                "control": "Lo Cut",
+                "value": "35"
+              },
+              {
+                "control": "Hi Cut",
+                "value": "14k"
+              },
+              {
+                "control": "Края",
+                "value": "чистые"
+              }
+            ]
+          },
+          {
+            "title": "Провал комнаты",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Спектральный баланс",
+            "goal": "Меньше «мутности» в середине.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Room Dip на 130–200 Гц убирает провал комнаты; на 20 Гц он выключен.",
+            "values": [
+              {
+                "control": "Room Dip",
+                "value": "вкл"
+              },
+              {
+                "control": "Частота",
+                "value": "130–200"
+              },
+              {
+                "control": "Мутность",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -219128,7 +221230,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/teote/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/teote/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "TEOTE — автоматический спектральный балансировщик. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-teq-421",
@@ -219193,13 +221305,109 @@
               "tooFar": "На мастере спорно — проверяйте аккуратно."
             }
           ]
-        }
+        },
+        "fullDescription": "TEQ-421 — простой эквалайзер на три полосы с фиксированными частотами и гармонической окраской из HarmoniEQ. Полосы подобраны под восприятие: низ около 70 Гц, середина около 750 Гц, верх около 7 кГц. Создан для акустических записей, которым не хватает современного баланса.",
+        "whyChoose": "Три полосы и ничего лишнего: быстрый музыкальный EQ.",
+        "bestFor": [
+          "Акустические записи",
+          "Быстрая правка трека",
+          "Вокал и гитара"
+        ],
+        "notFor": [
+          "Точная параметрика",
+          "Поиск резонансов"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры TEQ-421 по официальной странице: три фиксированные полосы, Gain каждой, гармоническая окраска, In/Out Gain.",
+        "settings": [
+          {
+            "title": "Акустика",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Трёхполосный EQ",
+            "goal": "Запись звучит современно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Низ и верх по чуть-чуть: середина остаётся естественной.",
+            "values": [
+              {
+                "control": "Низ",
+                "value": "+1…2 дБ"
+              },
+              {
+                "control": "Верх",
+                "value": "+1…2 дБ"
+              },
+              {
+                "control": "Середина",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Трёхполосный EQ",
+            "goal": "Голос ближе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Верх немного вверх, низ вниз: голос выходит вперёд.",
+            "values": [
+              {
+                "control": "Верх",
+                "value": "+"
+              },
+              {
+                "control": "Низ",
+                "value": "−"
+              },
+              {
+                "control": "Голос",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Проверка A/B",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Трёхполосный EQ",
+            "goal": "Правка идёт на пользу.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Сравнивайте на равной громкости: окраска не должна заменить баланс.",
+            "values": [
+              {
+                "control": "A/B",
+                "value": "равная громкость"
+              },
+              {
+                "control": "Окраска",
+                "value": "умеренно"
+              },
+              {
+                "control": "Баланс",
+                "value": "главнее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/teq421/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/teq421/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "TEQ-421 — бесплатный трёхполосный эквалайзер. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-anspec",
@@ -219257,13 +221465,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "AnSpec показывает спектр в стиле аналоговых анализаторов: третьоктавные полосы, плавная баллистика, индикация пиков. Настраиваемых параметров почти нет, зато есть естественный наклон +3 дБ на октаву, как у аппаратных приборов. Окно масштабируется.",
+        "whyChoose": "Аналоговый взгляд на спектр: третьоктавные полосы без настройки.",
+        "bestFor": [
+          "Быстрая визуальная проверка",
+          "Совместимость с аппаратными привычками",
+          "Живая работа"
+        ],
+        "notFor": [
+          "Точный FFT-анализ (для SPAN)",
+          "Измерение громкости"
+        ],
+        "placement": "Insert на шине (без обработки).",
+        "routing": "Insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры AnSpec по официальному User Guide: настройка баллистики в Settings, размер окна; наклон спектра +3 дБ/окт.",
+        "settings": [
+          {
+            "title": "Общий баланс",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Видно распределение энергии.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Смотрите третьоктавные полосы: низ, середина и верх читаются как на приборе.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "1/3 окт"
+              },
+              {
+                "control": "Наклон",
+                "value": "+3 дБ/окт"
+              },
+              {
+                "control": "Баланс",
+                "value": "виден"
+              }
+            ]
+          },
+          {
+            "title": "Пики",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Перегруз виден.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Индикация пиков показывает, где сигнал подходит к пределу.",
+            "values": [
+              {
+                "control": "Пики",
+                "value": "индикация"
+              },
+              {
+                "control": "Предел",
+                "value": "виден"
+              },
+              {
+                "control": "Решение",
+                "value": "быстрее"
+              }
+            ]
+          },
+          {
+            "title": "Сравнение источников",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Разница слышна и видна.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Переключайте источники на равной громкости: форма спектра покажет разницу.",
+            "values": [
+              {
+                "control": "Громкость",
+                "value": "равная"
+              },
+              {
+                "control": "Форма",
+                "value": "сравнение"
+              },
+              {
+                "control": "Слух",
+                "value": "вместе"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/anspec/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/anspec/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "AnSpec — аналоговый третьоктавный анализатор. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-beeper",
@@ -219328,7 +221632,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Beeper вставляет в материал короткие бипы, шумовые всплески или паузы с заданным периодом и длительностью. Параметр Variation случайно меняет все настройки, чтобы автоматическое удаление было сложнее. В остальное время сигнал не обрабатывается.",
+        "whyChoose": "Защита демо и стемов: метки, шум и паузы по расписанию.",
+        "bestFor": [
+          "Демо и превью",
+          "Защита стемов",
+          "Технические метки"
+        ],
+        "notFor": [
+          "Музыкальная обработка",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert (utility).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Beeper по официальному User Guide: Signal (Beep/Noise/Mute), Period, Duration, Freq, Gain, Variation.",
+        "settings": [
+          {
+            "title": "Метка в демо",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Вставка сигнала",
+            "goal": "Демо помечено.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Beep каждые 30 секунд, короткий и тихий: слышно, но не мешает.",
+            "values": [
+              {
+                "control": "Signal",
+                "value": "Beep"
+              },
+              {
+                "control": "Period",
+                "value": "30 с"
+              },
+              {
+                "control": "Gain",
+                "value": "тихо"
+              }
+            ]
+          },
+          {
+            "title": "Шумовая защита",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Вставка сигнала",
+            "goal": "Стем сложнее украсть.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Noise с Variation 50%: параметры меняются, удаление затруднено.",
+            "values": [
+              {
+                "control": "Signal",
+                "value": "Noise"
+              },
+              {
+                "control": "Variation",
+                "value": "50%"
+              },
+              {
+                "control": "Защита",
+                "value": "выше"
+              }
+            ]
+          },
+          {
+            "title": "Пауза",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Вставка сигнала",
+            "goal": "Тишина по расписанию.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mute снижает уровень на заданное время, не трогая пик.",
+            "values": [
+              {
+                "control": "Signal",
+                "value": "Mute"
+              },
+              {
+                "control": "Duration",
+                "value": "по задаче"
+              },
+              {
+                "control": "Пик",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -219336,7 +221726,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/beeper/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/beeper/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Beeper — вставка бипов, шума и тишины. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-bms",
@@ -219401,7 +221801,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "BMS извлекает низ из каналов, которые не являются LFE, и позволяет слушать его через сабвуфер. Извлечённый сигнал можно подмешать в LFE или убрать из исходных каналов. Кроссовер настраивается по частоте и крутизне, конфигурации до 7.1.",
+        "whyChoose": "Контроль низа в surround: извлечение, прослушивание и LFE.",
+        "bestFor": [
+          "Мастеринг surround",
+          "Проверка низа в 5.1 и 7.1",
+          "Калибровка сабвуфера"
+        ],
+        "notFor": [
+          "Стерео-микс",
+          "Творческая обработка"
+        ],
+        "placement": "Insert на surround-шине.",
+        "routing": "Insert (surround).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры BMS по официальному User Guide: частота и крутизна кроссовера, микширование в LFE, удаление из не-LFE каналов, конфигурации до 7.1.",
+        "settings": [
+          {
+            "title": "Прослушать низ",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Bass management",
+            "goal": "Слышно, что уходит в саб.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кроссовер 80 Гц: низ не-LFE каналов идёт в сабвуфер.",
+            "values": [
+              {
+                "control": "Кроссовер",
+                "value": "80 Гц"
+              },
+              {
+                "control": "Низ",
+                "value": "в саб"
+              },
+              {
+                "control": "Контроль",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "LFE-микс",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Bass management",
+            "goal": "Низ собран в LFE.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Извлечённый сигнал подмешайте в LFE, уровень проверьте по метру.",
+            "values": [
+              {
+                "control": "LFE Mix",
+                "value": "вкл"
+              },
+              {
+                "control": "Уровень",
+                "value": "по метру"
+              },
+              {
+                "control": "Сбор",
+                "value": "в LFE"
+              }
+            ]
+          },
+          {
+            "title": "Убрать из каналов",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Bass management",
+            "goal": "Дубли низа не мешают.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Удалите извлечённый низ из основных каналов: останется только саб.",
+            "values": [
+              {
+                "control": "Remove",
+                "value": "вкл"
+              },
+              {
+                "control": "Дубли",
+                "value": "нет"
+              },
+              {
+                "control": "Саб",
+                "value": "один"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -219409,7 +221895,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/bms/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/bms/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "BMS — bass management для surround. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-correlometer",
@@ -219467,13 +221963,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Correlometer показывает корреляцию между двумя источниками по полосам: где каналы совпадают, а где работают друг против друга. При, Sec, Bandwidth, Scale и Avg Time настраивают источники, полосы и время усреднения. Незаменим при выравнивании фаз и проверке моносовместимости.",
+        "whyChoose": "Корреляция по полосам: видно, где стерео разваливается.",
+        "bestFor": [
+          "Проверка моносовместимости",
+          "Выравнивание фаз",
+          "Контроль стерео-обработки"
+        ],
+        "notFor": [
+          "Измерение громкости",
+          "Спектральный анализ"
+        ],
+        "placement": "Insert на шине (без обработки).",
+        "routing": "Insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Correlometer по официальному User Guide: Pri, Sec, Bandwidth, Scale (Full/Pos/Neg/Null), Avg Time.",
+        "settings": [
+          {
+            "title": "Моно-проверка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Корреляция",
+            "goal": "Сумма не разваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Scale Full: ниже 1 кГц ждите значения около 1.0.",
+            "values": [
+              {
+                "control": "Scale",
+                "value": "Full"
+              },
+              {
+                "control": "Низ",
+                "value": "≈1.0"
+              },
+              {
+                "control": "Сумма",
+                "value": "цела"
+              }
+            ]
+          },
+          {
+            "title": "Поиск проблем",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Корреляция",
+            "goal": "Видно полосу с минусом.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Scale Neg: отрицательная корреляция подсвечивает полосы, которые исчезнут в моно.",
+            "values": [
+              {
+                "control": "Scale",
+                "value": "Neg"
+              },
+              {
+                "control": "Минус",
+                "value": "виден"
+              },
+              {
+                "control": "Моно",
+                "value": "провал"
+              }
+            ]
+          },
+          {
+            "title": "Усреднение",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Корреляция",
+            "goal": "Показания стабильны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Avg Time больше: прибор не дёргается на переходных.",
+            "values": [
+              {
+                "control": "Avg Time",
+                "value": "больше"
+              },
+              {
+                "control": "Стабильность",
+                "value": "есть"
+              },
+              {
+                "control": "Дёрганье",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/correlometer/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/correlometer/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Correlometer — многополосный измеритель корреляции. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-pha-979",
@@ -219545,7 +222137,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "PHA-979 сдвигает фазу левого и правого каналов в градусах и двигает их во времени вперёд и назад. Есть инверсия 180°, mid/side-баланс, панорама, Force Mono и встроенный Correlometer. Линейно-фазная схема даёт предсказуемый результат при сведении многомикрофонных записей.",
+        "whyChoose": "Фаза и время по каналам: точное сведение микрофонов.",
+        "bestFor": [
+          "Многомикрофонные записи",
+          "Выравнивание DI и микрофона",
+          "Стерео-пары"
+        ],
+        "notFor": [
+          "Творческая модуляция",
+          "Реверберация"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры PHA-979 по официальному User Guide: Left/Right фаза в градусах, L 180/R 180, задержка вперёд и назад, Side Mix, Pan, Out Gain, Force Mono, L/R Swap, Mono Mix, Correlometer.",
+        "settings": [
+          {
+            "title": "DI и микрофон",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Выравнивание",
+            "goal": "Сумма плотная.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Correlometer в помощь: на низах correlation ближе к 1.0.",
+            "values": [
+              {
+                "control": "Corr",
+                "value": "низ ≈1.0"
+              },
+              {
+                "control": "Сумма",
+                "value": "плотная"
+              },
+              {
+                "control": "Фаза",
+                "value": "в фазе"
+              }
+            ]
+          },
+          {
+            "title": "Тонкая фаза",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Выравнивание",
+            "goal": "Убрать провал.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Сдвиг фазы на несколько градусов: провал в сумме уменьшается.",
+            "values": [
+              {
+                "control": "Фаза",
+                "value": "несколько°"
+              },
+              {
+                "control": "Провал",
+                "value": "меньше"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Force Mono",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Выравнивание",
+            "goal": "Экономия CPU на моно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Force Mono обрабатывает только левый канал: для моно-источников.",
+            "values": [
+              {
+                "control": "Force Mono",
+                "value": "вкл"
+              },
+              {
+                "control": "Канал",
+                "value": "левый"
+              },
+              {
+                "control": "CPU",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -219553,7 +222231,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/pha979/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/pha979/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "PHA-979 — выравнивание фазы и времени. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-span",
@@ -219632,13 +222320,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "SPAN — бесплатный FFT-анализатор: спектр, курсор с частотой и нотой, статистика, уровень и корреляция. Block Size задаёт детализацию, Overlap — скорость обновления, Slope наклон отображения. Второй спектр позволяет сравнивать две кривые.",
+        "whyChoose": "Главный рабочий анализатор: спектр, уровни и корреляция в одном окне.",
+        "bestFor": [
+          "Сведение и мастеринг",
+          "Поиск резонансов",
+          "Проверка низа и верха"
+        ],
+        "notFor": [
+          "Измерение громкости по стандарту (для EBusLim)",
+          "Третьоктавный анализ"
+        ],
+        "placement": "Insert на шине (без обработки).",
+        "routing": "Insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры SPAN по официальному User Guide: Type, Block Size, Overlap, Window, Avg Time, Smooth, Slope, Offset, второй спектр, Correlation, Level meter.",
+        "settings": [
+          {
+            "title": "Общий баланс",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Спектр читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "RT Avg, Block Size 8192, Avg Time 5–6 с, Slope 4.5 дБ/окт.",
+            "values": [
+              {
+                "control": "Type",
+                "value": "RT Avg"
+              },
+              {
+                "control": "Block Size",
+                "value": "8192"
+              },
+              {
+                "control": "Slope",
+                "value": "4.5"
+              }
+            ]
+          },
+          {
+            "title": "Низ и 808",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Нота и резонанс видны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Block Size выше и Overlap больше: низ детальнее.",
+            "values": [
+              {
+                "control": "Block Size",
+                "value": "выше"
+              },
+              {
+                "control": "Overlap",
+                "value": "больше"
+              },
+              {
+                "control": "Низ",
+                "value": "детально"
+              }
+            ]
+          },
+          {
+            "title": "Сравнение",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Видна разница двух источников.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Второй спектр включён и Offset по центру: сравнивайте на равной громкости.",
+            "values": [
+              {
+                "control": "2nd Spectrum",
+                "value": "вкл"
+              },
+              {
+                "control": "Offset",
+                "value": "Center"
+              },
+              {
+                "control": "Громкость",
+                "value": "равная"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/span/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/span/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "SPAN — анализатор спектра в реальном времени. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-span-plus",
@@ -219710,13 +222494,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "SPAN Plus добавляет к SPAN спектрограмму: видно, как меняется спектр во времени. Настройки FFT, сглаживания и наклона те же, плюс статистика и второй спектр. Удобен для поиска кратковременных проблем и контроля верха.",
+        "whyChoose": "Спектр во времени: спектрограмма плюс все возможности SPAN.",
+        "bestFor": [
+          "Поиск кратких резонансов",
+          "Контроль верха",
+          "Мастеринг"
+        ],
+        "notFor": [
+          "Простая проверка уровня",
+          "Третьоктавный анализ"
+        ],
+        "placement": "Insert на шине (без обработки).",
+        "routing": "Insert (analysis).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры SPAN Plus по официальному User Guide: Block Size, Overlap, Window, Avg Time, Smooth, Slope, Offset, второй спектр, спектрограмма, статистика.",
+        "settings": [
+          {
+            "title": "Контроль верха",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Кратковременный свист виден.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Спектрограмма показывает всплески, которые не ловит усреднённый спектр.",
+            "values": [
+              {
+                "control": "Спектрограмма",
+                "value": "вкл"
+              },
+              {
+                "control": "Свист",
+                "value": "виден"
+              },
+              {
+                "control": "Время",
+                "value": "в разрезе"
+              }
+            ]
+          },
+          {
+            "title": "Долгий анализ",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Общая картина трека.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Block Size 8192 и Avg Time больше: стабильная средняя картина.",
+            "values": [
+              {
+                "control": "Block Size",
+                "value": "8192"
+              },
+              {
+                "control": "Avg Time",
+                "value": "больше"
+              },
+              {
+                "control": "Картина",
+                "value": "стабильна"
+              }
+            ]
+          },
+          {
+            "title": "Сравнение",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Анализ спектра",
+            "goal": "Разница источников видна.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Второй спектр и Offset Center для честного сравнения.",
+            "values": [
+              {
+                "control": "2nd Spectrum",
+                "value": "вкл"
+              },
+              {
+                "control": "Offset",
+                "value": "Center"
+              },
+              {
+                "control": "Сравнение",
+                "value": "честное"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "golden",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/spanplus/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/spanplus/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "SPAN Plus — расширенный анализатор со спектрограммой. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-msed",
@@ -219788,7 +222668,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "MSED переводит стерео в mid/side и обратно, а в режиме Inline позволяет править центр и стороны в одной вставке. Есть инверсия фазы, перестановка каналов, усиление и панорама каждой части, Mute и корреляционный метр. Бесплатный инструмент для точной стерео-работы.",
+        "whyChoose": "Mid/side без двух плагинов: центр и стороны отдельно.",
+        "bestFor": [
+          "Стерео-сведение",
+          "Проверка центра",
+          "M/S-эквализация"
+        ],
+        "notFor": [
+          "Моно-источники",
+          "Творческая модуляция"
+        ],
+        "placement": "Insert на стерео-дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры MSED по официальному User Guide: Mode Encode/Decode/Inline, Ch Swap, Flip 180, Mid/Side Gain, Mute, Mid/Side Pan, корреляция и баланс.",
+        "settings": [
+          {
+            "title": "Центр и бока",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Mid/side",
+            "goal": "Стерео под контролем.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Inline: Mid Gain и Side Gain правятся отдельно.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Inline"
+              },
+              {
+                "control": "Mid Gain",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Side Gain",
+                "value": "по вкусу"
+              }
+            ]
+          },
+          {
+            "title": "Убрать центр",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Mid/side",
+            "goal": "Только стороны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mid Mute: остаётся side-сигнал для проверки стерео-содержимого.",
+            "values": [
+              {
+                "control": "Mid Mute",
+                "value": "вкл"
+              },
+              {
+                "control": "Side",
+                "value": "слышен"
+              },
+              {
+                "control": "Центр",
+                "value": "убран"
+              }
+            ]
+          },
+          {
+            "title": "Фаза",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Mid/side",
+            "goal": "Проверка полярности.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Flip 180 инвертирует обе части, не меняя каналы местами.",
+            "values": [
+              {
+                "control": "Flip 180",
+                "value": "вкл"
+              },
+              {
+                "control": "Фаза",
+                "value": "инверт"
+              },
+              {
+                "control": "Каналы",
+                "value": "на месте"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -219796,7 +222762,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/msed/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/msed/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "MSED — кодирование и обработка mid/side. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-shumovick",
@@ -219861,7 +222837,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Shumovick добавляет шум, форму которого повторяет огибающую сигнала: тише музыка — тише шум. Attack и Release задают реакцию, Dynamics — сжатие или расширение огибающей, Pre-Delay отделяет шум от атаки. Bands и Gain Lo/Hi формируют спектр шума.",
+        "whyChoose": "Шум под сигнал: заполняет паузы и уплотняет текстуру.",
+        "bestFor": [
+          "Лоу-фай и эмбиент",
+          "Плотность сэмплов",
+          "Кино-текстуры"
+        ],
+        "notFor": [
+          "Чистая запись",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Shumovick по официальному User Guide: Attack, Release, Dynamics, Pre-Delay, Bands, Gain Lo/Hi, +3/0/−3, Stereo, Noise, Dry Gain, Mute.",
+        "settings": [
+          {
+            "title": "Тихий фон",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Шумовое заполнение",
+            "goal": "Паузы не пустые.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Noise малый и Attack средний: шум проявляется между фразами.",
+            "values": [
+              {
+                "control": "Noise",
+                "value": "малый"
+              },
+              {
+                "control": "Attack",
+                "value": "средний"
+              },
+              {
+                "control": "Паузы",
+                "value": "заполнены"
+              }
+            ]
+          },
+          {
+            "title": "Широкий шум",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Шумовое заполнение",
+            "goal": "Текстура объёмная.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Stereo выше 100 и Pre-Delay: шум отделён от атаки.",
+            "values": [
+              {
+                "control": "Stereo",
+                "value": ">100"
+              },
+              {
+                "control": "Pre-Delay",
+                "value": "есть"
+              },
+              {
+                "control": "Объём",
+                "value": "шире"
+              }
+            ]
+          },
+          {
+            "title": "Спектр шума",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Шумовое заполнение",
+            "goal": "Шум не шипит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain Hi ниже: шум темнее и мягче.",
+            "values": [
+              {
+                "control": "Gain Hi",
+                "value": "ниже"
+              },
+              {
+                "control": "Шум",
+                "value": "темнее"
+              },
+              {
+                "control": "Шипение",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -219869,7 +222931,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/shumovick/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/shumovick/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Shumovick — шумовое заполнение сигнала. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-spatifier",
@@ -219941,7 +223013,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Spatifier декореллирует каналы по 16 полосам и создаёт широкое, но моносовместимое стерео из моно-источника. Шесть пространственных впечатлений и настройка Spatial Time по частотам меняют характер: от объёма до ранних отражений. Есть отдельные Dry Mix по полосам.",
+        "whyChoose": "Моно становится объёмным: ширина с сохранением моно-совместимости.",
+        "bestFor": [
+          "Моно-гитары и синты",
+          "Бэк-вокал",
+          "Уплотнение реверб-посылов"
+        ],
+        "notFor": [
+          "Уже стерео-материал",
+          "Точные измерения"
+        ],
+        "placement": "Insert на моно-дорожке (стерео-выход).",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Spatifier по официальному User Guide: 6 impressions, Spatial Time по полосам, Dry Mix по полосам, Stereo, master Dry Mix, Out Gain.",
+        "settings": [
+          {
+            "title": "Широкая гитара",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Пространственное расширение",
+            "goal": "Моно звучит стерео.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Impression по вкусу, Spatial Time малый на верхах: ширина без металла.",
+            "values": [
+              {
+                "control": "Impression",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Spatial Time",
+                "value": "малый"
+              },
+              {
+                "control": "Металл",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Бэк-вокал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Пространственное расширение",
+            "goal": "Слой расходится в стороны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Dry Mix по полосам снижен в середине: голос читается, края шире.",
+            "values": [
+              {
+                "control": "Dry Mix",
+                "value": "по полосам"
+              },
+              {
+                "control": "Середина",
+                "value": "уже"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Контроль моно",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Пространственное расширение",
+            "goal": "Сумма не проваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Stereo 100 — без изменения ширины; проверяйте моно-совместимость.",
+            "values": [
+              {
+                "control": "Stereo",
+                "value": "100"
+              },
+              {
+                "control": "Моно",
+                "value": "проверка"
+              },
+              {
+                "control": "Провал",
+                "value": "нет"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -219949,7 +223107,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/spatifier/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/spatifier/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Spatifier — пространственное расширение моно. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-stereo-touch",
@@ -220014,7 +223182,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Stereo Touch превращает моно в стерео классическим приёмом: задержанный сигнал становится side-каналом, затем идёт mid/side-декодирование. Две линии задержки, фильтры и инверсия фазы второй линии дают контроль над шириной и низом. Лучше всего работает на моно-источниках без резких транзиентов.",
+        "whyChoose": "Проверенная схема ширины: задержка в side и mid/side-декод.",
+        "bestFor": [
+          "Гитары и пэды",
+          "Моно-вокал",
+          "Синты"
+        ],
+        "notFor": [
+          "Ударные с резкими атаками",
+          "Уже широкий стерео"
+        ],
+        "placement": "Insert на моно-дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Stereo Touch по официальному User Guide: Delay 1/2 и их Gain, D2 Ph Inv, HP/LP Filter и Enable, Out Gain.",
+        "settings": [
+          {
+            "title": "Широкий пэд",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Стерео из моно",
+            "goal": "Слой объёмный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Delay 1 около 20 мс, Delay 2 выключен: простая и чистая ширина.",
+            "values": [
+              {
+                "control": "Delay 1",
+                "value": "20 мс"
+              },
+              {
+                "control": "Delay 2",
+                "value": "выкл"
+              },
+              {
+                "control": "Ширина",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Две линии",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Стерео из моно",
+            "goal": "Богаче и сложнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Вторая линия с инверсией фазы: низ не накапливается.",
+            "values": [
+              {
+                "control": "Delay 2",
+                "value": "вкл"
+              },
+              {
+                "control": "D2 Ph Inv",
+                "value": "вкл"
+              },
+              {
+                "control": "Низ",
+                "value": "чистый"
+              }
+            ]
+          },
+          {
+            "title": "Фильтр низа",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Стерео из моно",
+            "goal": "Низ остаётся моно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "HP Filter на side-канале: ширина только выше выбранной частоты.",
+            "values": [
+              {
+                "control": "HPF Enable",
+                "value": "вкл"
+              },
+              {
+                "control": "HP Filter",
+                "value": "150–200 Гц"
+              },
+              {
+                "control": "Низ",
+                "value": "моно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -220022,7 +223276,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/stereotouch/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/stereotouch/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Stereo Touch — стерео из моно через mid/side. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-water-chorus",
@@ -220094,7 +223358,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Water Chorus использует четыре оператора на канал: хорус получается плотным и плавным. Feedback добавляет флейнджеровый оттенок, Wet Cut делает лоу-фай, а Delay управляет пространством. Это не только классический хорус, но и инструмент странных «водяных» модуляций.",
+        "whyChoose": "Плотный «водяной» хорус: четыре оператора на канал.",
+        "bestFor": [
+          "Пэды и синты",
+          "Гитарные слои",
+          "Странные модуляции"
+        ],
+        "notFor": [
+          "Точная модуляция",
+          "Моно-материал"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Water Chorus по официальному User Guide: Freq, Depth, Delay, Feedback, Wet Cut, Dry Mix, Out Gain.",
+        "settings": [
+          {
+            "title": "Классический хорус",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Хорус",
+            "goal": "Мягкая ширина.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Freq средняя, Depth умеренная, Feedback около нуля.",
+            "values": [
+              {
+                "control": "Freq",
+                "value": "средняя"
+              },
+              {
+                "control": "Depth",
+                "value": "умеренная"
+              },
+              {
+                "control": "Feedback",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "title": "Флейнджер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Хорус",
+            "goal": "Металлический оттенок.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Feedback выше и Delay малый: появляется свист.",
+            "values": [
+              {
+                "control": "Feedback",
+                "value": "выше"
+              },
+              {
+                "control": "Delay",
+                "value": "малый"
+              },
+              {
+                "control": "Свист",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Лоу-фай",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Хорус",
+            "goal": "Тёплый старый хорус.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Wet Cut ниже 8 кГц: верх приглушён, характер ретро.",
+            "values": [
+              {
+                "control": "Wet Cut",
+                "value": "<8 кГц"
+              },
+              {
+                "control": "Верх",
+                "value": "приглушён"
+              },
+              {
+                "control": "Стиль",
+                "value": "ретро"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -220102,7 +223452,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/waterchorus/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/waterchorus/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Water Chorus — плотный стерео-хорус. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-oldskoolverb",
@@ -220167,13 +223527,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "OldSkoolVerb даёт классические пространства: plate, room и hall настраиваются Pre-delay, Space, Time и Width. Редактор режима меняет число операторов, рампы и Cross Gain, то есть плотность и ширину хвоста. Простой снаружи и гибкий внутри.",
+        "whyChoose": "Бесплатный реверб с честным характером: от пластины до холла.",
+        "bestFor": [
+          "Вокал и гитары",
+          "Барабаны",
+          "Демо и быстрый старт"
+        ],
+        "notFor": [
+          "Точная эмуляция помещений",
+          "Реверб с модуляцией"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры OldSkoolVerb по официальному User Guide: Pre-Delay, Space, Time, Width, Mode, Reverb Mode Editor (Op Count, Vol Ramp, Delay Ramp, Length Ramp, Cross Gain, Makeup Gain, Ramp Type).",
+        "settings": [
+          {
+            "title": "Пластина на вокал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Вокал в пространстве.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Space малый, Time средний, Damp Hi ниже: плотная пластина.",
+            "values": [
+              {
+                "control": "Space",
+                "value": "малый"
+              },
+              {
+                "control": "Time",
+                "value": "средний"
+              },
+              {
+                "control": "Хвост",
+                "value": "плотный"
+              }
+            ]
+          },
+          {
+            "title": "Холл",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Большое пространство.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Space и Time выше: разреженный длинный хвост.",
+            "values": [
+              {
+                "control": "Space",
+                "value": "выше"
+              },
+              {
+                "control": "Time",
+                "value": "выше"
+              },
+              {
+                "control": "Хвост",
+                "value": "длинный"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Короткий плотный реверб.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pre-Delay и Space низкие: меньше гула, плотнее звук.",
+            "values": [
+              {
+                "control": "Pre-Delay",
+                "value": "низкий"
+              },
+              {
+                "control": "Space",
+                "value": "низкий"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/oldskoolverb/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/oldskoolverb/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "OldSkoolVerb — бесплатный алгоритмический реверб. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-oldskoolverb-plus",
@@ -220238,13 +223694,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "OldSkoolVerb Plus развивает бесплатный реверб: больше контроля над пространством и характером хвоста. Настройки Pre-delay, Space, Time и Width остаются основой, а редактор режима даёт плотность и ширину. Подходит для вокала, инструментов и микса.",
+        "whyChoose": "Тот же характер, больше контроля: расширенная версия OldSkoolVerb.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Микс",
+          "Создание пространств"
+        ],
+        "notFor": [
+          "Точная эмуляция залов",
+          "Дешёвый CPU"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры OldSkoolVerb Plus по официальной странице и User Guide: Pre-Delay, Space, Time, Width, режим и редактор реверба, модуляция.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Голос в комнате.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pre-Delay 20–30 мс и Width по вкусу: голос не теряет разборчивость.",
+            "values": [
+              {
+                "control": "Pre-Delay",
+                "value": "20–30 мс"
+              },
+              {
+                "control": "Width",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Инструмент",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Пространство вокруг.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Space средний и Time короче: инструмент остаётся впереди.",
+            "values": [
+              {
+                "control": "Space",
+                "value": "средний"
+              },
+              {
+                "control": "Time",
+                "value": "короче"
+              },
+              {
+                "control": "Инструмент",
+                "value": "впереди"
+              }
+            ]
+          },
+          {
+            "title": "Микс",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Осторожно с количеством.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На мастере реверб минимальный: проверяйте в моно.",
+            "values": [
+              {
+                "control": "Количество",
+                "value": "минимум"
+              },
+              {
+                "control": "Моно",
+                "value": "проверка"
+              },
+              {
+                "control": "Микс",
+                "value": "чище"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/oldskoolverbplus/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/oldskoolverbplus/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "OldSkoolVerb Plus — расширенный OldSkoolVerb. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-sobor",
@@ -220309,7 +223861,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Sobor построен на сети задержек с матрицей Адамара и само-модуляцией: хвост плотный и живой. Size управляет размером и временем, Ambience — характером от пластины до открытого пространства, Pre-Delay и Stereo — местом и шириной. Damp Lo и Damp Hi настраивают низ и верх хвоста.",
+        "whyChoose": "Густой натуральный реверб: от кабинета до большого зала.",
+        "bestFor": [
+          "Вокал, гитары, синты",
+          "Барабаны и бас",
+          "Микс"
+        ],
+        "notFor": [
+          "Экономия CPU",
+          "Точная эмуляция помещений"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Sobor по официальному User Guide: Size/ER, Ambience и Ambience Mode, Pre-Delay, Stereo, Damp Lo, Damp Hi (1x/2x/3x), Tilt, Reverb, Polarity, complexity selector.",
+        "settings": [
+          {
+            "title": "Большой зал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Пространство вокруг микса.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Size выше, Ambience средний, Pre-Delay 20 мс: длинный натуральный хвост.",
+            "values": [
+              {
+                "control": "Size",
+                "value": "выше"
+              },
+              {
+                "control": "Ambience",
+                "value": "средний"
+              },
+              {
+                "control": "Pre-Delay",
+                "value": "20 мс"
+              }
+            ]
+          },
+          {
+            "title": "Пластина",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Плотный яркий хвост.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ambience низкий, Damp Hi 2x: закрытая комната и мягкий верх.",
+            "values": [
+              {
+                "control": "Ambience",
+                "value": "низкий"
+              },
+              {
+                "control": "Damp Hi",
+                "value": "2x"
+              },
+              {
+                "control": "Верх",
+                "value": "мягкий"
+              }
+            ]
+          },
+          {
+            "title": "Бас-бочка",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Реверб",
+            "goal": "Низ не гудит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Damp Lo выше и Reverb умеренно: низ хвоста под контролем.",
+            "values": [
+              {
+                "control": "Damp Lo",
+                "value": "выше"
+              },
+              {
+                "control": "Reverb",
+                "value": "умеренно"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -220317,7 +223955,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/sobor/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/sobor/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Sobor — алгоритмический реверб на FDN. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-boogex",
@@ -220382,13 +224030,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Boogex — гитарный ампсим с двумя типами усилителя, 14 режимами и 61 встроенным импульсом кабинета. Есть Pre EQ, гейт, динамическое переключение кабинетов DynaCab и акцентный EQ. Реверб OldSkoolVerb встроен в цепь, а с выключенным Amp плагин работает как обычный convolution-процессор.",
+        "whyChoose": "Гитарный тракт с импульсами: усилитель, кабинет и реверб в одном.",
+        "bestFor": [
+          "Запись гитары в линию",
+          "Реамп и демо",
+          "Кабинетные импульсы"
+        ],
+        "notFor": [
+          "Бас-цепь",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert (guitar).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Boogex по официальному User Guide: Pre EQ, Gate, Amp Type/Mode, кабинет и импульс, DynaCab (Cab 1 Thrs, Dyn Range, Cab 1 Gain/Delay), Emphasis EQ, Dry Mix, Reverb, Output.",
+        "settings": [
+          {
+            "title": "Рок-ритм",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гитарное усиление",
+            "goal": "Плотный ритм-тон.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode 2, средний Drive, кабинет 4×12, Pre EQ срезает лишний низ.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "2"
+              },
+              {
+                "control": "Drive",
+                "value": "средний"
+              },
+              {
+                "control": "Кабинет",
+                "value": "4×12"
+              }
+            ]
+          },
+          {
+            "title": "Чистый с ревербом",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гитарное усиление",
+            "goal": "Пространство без педалей.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Amp слабый, Reverb OldSkoolVerb умеренно: чистый тон с комнатой.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "слабый"
+              },
+              {
+                "control": "Reverb",
+                "value": "умеренно"
+              },
+              {
+                "control": "Тон",
+                "value": "чистый"
+              }
+            ]
+          },
+          {
+            "title": "DynaCab",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гитарное усиление",
+            "goal": "Кабинет реагирует на игру.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Cab 1 Thrs и Dyn Range настраиваются под атаку: тише — один кабинет, громче — другой.",
+            "values": [
+              {
+                "control": "Cab 1 Thrs",
+                "value": "по атаке"
+              },
+              {
+                "control": "Dyn Range",
+                "value": "под игру"
+              },
+              {
+                "control": "Отклик",
+                "value": "живой"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/boogex/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/boogex/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Boogex — гитарный усилитель и кабинет с импульсами. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-crtiv-tape-bus",
@@ -220453,13 +224197,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "CRTIV Tape Bus имитирует магнитную ленту: Rec Gain задаёт силу записи, Hardness — мягкость или жёсткость кривой, Flutter добавляет дрожание. Режимы F25–F150 включают защиту от перегруза с разной скоростью. Верх и низ правятся Hi Emphas и Hi Gain.",
+        "whyChoose": "Лента с характером: сатурация, флаттер и мягкий перегруз.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Мастер-шина",
+          "Ретро-характер"
+        ],
+        "notFor": [
+          "Прозрачная цифровая работа",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры CRTIV Tape Bus по официальному User Guide: Rec Gain, F25–F150, Hi Emphas, Hardness, Saturate, Flutter, Hi Gain, Out Gain, выбор импульса.",
+        "settings": [
+          {
+            "title": "Лёгкая лента",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ленточная сатурация",
+            "goal": "Тепло и склейка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Rec Gain небольшим, Hardness около 40%: лента греет, не ломая.",
+            "values": [
+              {
+                "control": "Rec Gain",
+                "value": "небольшой"
+              },
+              {
+                "control": "Hardness",
+                "value": "40%"
+              },
+              {
+                "control": "Склейка",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ленточная сатурация",
+            "goal": "Ударные плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Saturate выше среднего и F25: перегруз сглаживает пики.",
+            "values": [
+              {
+                "control": "Saturate",
+                "value": "выше среднего"
+              },
+              {
+                "control": "F25",
+                "value": "вкл"
+              },
+              {
+                "control": "Пики",
+                "value": "сглажены"
+              }
+            ]
+          },
+          {
+            "title": "Флаттер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ленточная сатурация",
+            "goal": "Живое дрожание.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Flutter немного: слышно на чистых верхах, в миксе почти нет.",
+            "values": [
+              {
+                "control": "Flutter",
+                "value": "немного"
+              },
+              {
+                "control": "Верх",
+                "value": "чистый"
+              },
+              {
+                "control": "Дрожание",
+                "value": "живое"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/crtivtapebus/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/crtivtapebus/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "CRTIV Tape Bus — ленточная сатурация на импульсах. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-ovc-128",
@@ -220524,7 +224364,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "OVC-128 клиппирует сигнал при 0 dBFS с фиксированным 128-кратным линейно-фазным оверсэмплингом: алиасинг почти отсутствует. Gain подталкивает вход к клиппингу, Hardness выбирает между мягким tanh и жёстким клипом, R включает мониторинг остатка.",
+        "whyChoose": "Чистый клиппинг перед лимитером: плотность без алиасинга.",
+        "bestFor": [
+          "Электронная музыка",
+          "Мастер-цепь перед лимитером",
+          "Плотные барабаны"
+        ],
+        "notFor": [
+          "Прозрачная динамика",
+          "Слабый процессор"
+        ],
+        "placement": "Insert на мастере перед лимитером.",
+        "routing": "Insert (master, pre-limiter).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры OVC-128 по официальному User Guide: Gain, Hardness, R (residue), Out Gain; оверсэмплинг 128x фиксирован.",
+        "settings": [
+          {
+            "title": "Плотный мастер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Клиппинг",
+            "goal": "Громче без грязи.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain до 2–3 дБ клиппинга, Hardness 0.5: смесь мягкого и жёсткого.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "+2…3 дБ"
+              },
+              {
+                "control": "Hardness",
+                "value": "0.5"
+              },
+              {
+                "control": "Грязь",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Мягкий клип",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Клиппинг",
+            "goal": "Максимально незаметно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Hardness 0 и малый Gain: tanh-клиппинг мягко ограничивает пики.",
+            "values": [
+              {
+                "control": "Hardness",
+                "value": "0"
+              },
+              {
+                "control": "Gain",
+                "value": "малый"
+              },
+              {
+                "control": "Пики",
+                "value": "мягко"
+              }
+            ]
+          },
+          {
+            "title": "Остаток",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Клиппинг",
+            "goal": "Слышно, что срезается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "R вкл: мониторинг разницы между клипнутым и исходным сигналом.",
+            "values": [
+              {
+                "control": "R",
+                "value": "вкл"
+              },
+              {
+                "control": "Разница",
+                "value": "слышна"
+              },
+              {
+                "control": "Контроль",
+                "value": "точный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -220532,7 +224458,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/ovc128/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/ovc128/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "OVC-128 — клиппер со 128-кратным оверсэмплингом. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-powershaper",
@@ -220597,13 +224533,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Powershaper проводит сигнал через несколько ступеней сатурации: Drive, Emph, Hi Emph и Boost управляют силой и спектром, Bias смещает от транзисторного к ламповому характеру. Variation меняет внутреннюю конфигурацию ступеней. Подходит и для отдельных инструментов, и для микса.",
+        "whyChoose": "Сильная сатурация с управлением гармониками: от присутствия до драйва.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Синты и гитары",
+          "Плотный микс"
+        ],
+        "notFor": [
+          "Прозрачная работа",
+          "Слабый процессор"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Powershaper по официальному User Guide: Drive, Emph с режимом wide, Hi Emph, Bias, Boost, Variation, Dry Mix, Out Gain.",
+        "settings": [
+          {
+            "title": "Присутствие",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Сатурация",
+            "goal": "Звук ближе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренный, Emph малый: гармоники добавляют ясность.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренный"
+              },
+              {
+                "control": "Emph",
+                "value": "малый"
+              },
+              {
+                "control": "Ясность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Ламповый характер",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Сатурация",
+            "goal": "Чётные гармоники теплее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Bias выше: в звуке больше чётных гармоник.",
+            "values": [
+              {
+                "control": "Bias",
+                "value": "выше"
+              },
+              {
+                "control": "Гармоники",
+                "value": "чётные"
+              },
+              {
+                "control": "Тепло",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Сатурация",
+            "goal": "Луп плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Variation подбирается на слух: на ударных разница слышна сразу.",
+            "values": [
+              {
+                "control": "Variation",
+                "value": "подбор"
+              },
+              {
+                "control": "Источник",
+                "value": "барабаны"
+              },
+              {
+                "control": "Плотность",
+                "value": "слышна"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/powershaper/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/powershaper/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Powershaper — многоступенчатая сатурация. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-shinechilla",
@@ -220668,7 +224700,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Shinechilla добавляет гармоники поверх сигнала, а не искажает его целиком: почти без интермодуляции. Управление идёт огибающими по частоте — Threshold, уровни 2-й, 3-й и 4-й гармоник, отдельная ступень Sat. Сильнее всего работает на сольных инструментах.",
+        "whyChoose": "Гармоническое обогащение без грязи: спектральные огибающие.",
+        "bestFor": [
+          "Соло-инструменты",
+          "Вокал",
+          "Тонкие синты"
+        ],
+        "notFor": [
+          "Плотные миксы",
+          "Жёсткий дисторшн"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Shinechilla по официальному User Guide: огибающие Threshold, 2nd/3rd/4th harmonic, Sat, Sat Enable, Out Gain, узкополосное прослушивание.",
+        "settings": [
+          {
+            "title": "Соло оживает",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармоники",
+            "goal": "Инструмент полнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold по среднему уровню и небольшие уровни 2-й и 3-й гармоник.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "по среднему"
+              },
+              {
+                "control": "2nd",
+                "value": "малый"
+              },
+              {
+                "control": "3rd",
+                "value": "малый"
+              }
+            ]
+          },
+          {
+            "title": "Яркость",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармоники",
+            "goal": "Верх богаче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Огибающую 4-й гармоники поднимите в верхнем диапазоне.",
+            "values": [
+              {
+                "control": "4th",
+                "value": "верх"
+              },
+              {
+                "control": "Яркость",
+                "value": "есть"
+              },
+              {
+                "control": "Грязь",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Сатурация",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Гармоники",
+            "goal": "Плотность без гармоник.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Sat Enable вкл: ступень сатурации работает даже при нулевых гармониках.",
+            "values": [
+              {
+                "control": "Sat Enable",
+                "value": "вкл"
+              },
+              {
+                "control": "Sat",
+                "value": "умеренно"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -220676,7 +224794,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/shinechilla/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/shinechilla/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Shinechilla — генератор второй, третьей и четвёртой гармоник. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-tube-amp",
@@ -220748,13 +224876,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Tube Amp моделирует асимметричный триодный овердрайв лампового преампа: от лёгкого тепла до фуззового дисторшна. Mode 1 — базовая триодная модель, Mode 2 — современная с сильным искажением. Bias меняет характер гармоник, LP Freq имитирует лампу пониже качеством.",
+        "whyChoose": "Простой ламповый овердрайв: тепло и грязь без настройки цепи.",
+        "bestFor": [
+          "Гитары и синты",
+          "Бас-грязь",
+          "Лоу-фай характер"
+        ],
+        "notFor": [
+          "Чистая обработка",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Tube Amp по официальному User Guide: Mode 1/2, Drive, Bias, LP Freq, Dry Mix, Out Gain, oversampling до 8x.",
+        "settings": [
+          {
+            "title": "Лёгкое тепло",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ламповый овердрайв",
+            "goal": "Сигнал теплее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode 1 и малый Drive: только мягкая окраска.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "1"
+              },
+              {
+                "control": "Drive",
+                "value": "малый"
+              },
+              {
+                "control": "Окраска",
+                "value": "мягкая"
+              }
+            ]
+          },
+          {
+            "title": "Гитарный драйв",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ламповый овердрайв",
+            "goal": "Плотный перегруз.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode 2 и Drive выше: сильное искажение под гитару.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "2"
+              },
+              {
+                "control": "Drive",
+                "value": "выше"
+              },
+              {
+                "control": "Перегруз",
+                "value": "плотный"
+              }
+            ]
+          },
+          {
+            "title": "Тёплый тембр",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ламповый овердрайв",
+            "goal": "Больше нечётных гармоник.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Bias выше: звук теплее, но с характером.",
+            "values": [
+              {
+                "control": "Bias",
+                "value": "выше"
+              },
+              {
+                "control": "Гармоники",
+                "value": "нечётные"
+              },
+              {
+                "control": "Тембр",
+                "value": "тёплый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/tubeamp/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/tubeamp/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Tube Amp — ламповый овердрайв. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-varisaturator",
@@ -220819,13 +225043,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "VariSaturator ставит последовательно ламповый и цифровой сатураторы: первый даёт асимметричное тепло, второй — плавную волновую характеристику с обратной связью. Работает в широкой полосе или в двух полосах с настраиваемым кроссовером. Может и поднять громкость, и добавить окраску.",
+        "whyChoose": "Два характера сатурации: лампа и цифра, вместе или по полосам.",
+        "bestFor": [
+          "Барабаны, бас, вокал",
+          "Сабмиксы",
+          "Мастер-лак"
+        ],
+        "notFor": [
+          "Точные измерения",
+          "Стерильная обработка"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры VariSaturator по официальному User Guide: двухполосный/широкополосный режим, кроссовер, Drive лампового и цифрового модулей, Mix, Out Gain, oversampling до 8x.",
+        "settings": [
+          {
+            "title": "Широкая полоса",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Сатурация",
+            "goal": "Плотность и тепло.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Оба модуля умеренно в широкой полосе: окраска без развала.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "широкий"
+              },
+              {
+                "control": "Лампа",
+                "value": "умеренно"
+              },
+              {
+                "control": "Цифра",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Две полосы",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Сатурация",
+            "goal": "Низ и верх отдельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кроссовер около 200 Гц: низ насыщается лампой, верх — цифрой.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "2 полосы"
+              },
+              {
+                "control": "Кроссовер",
+                "value": "200 Гц"
+              },
+              {
+                "control": "Полосы",
+                "value": "отдельно"
+              }
+            ]
+          },
+          {
+            "title": "Громкость",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Сатурация",
+            "goal": "Громче без пиков.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive вверх и Mix под контроль: пики растут медленнее громкости.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "+"
+              },
+              {
+                "control": "Mix",
+                "value": "контроль"
+              },
+              {
+                "control": "Пики",
+                "value": "медленнее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/varisaturator/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/varisaturator/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "VariSaturator — двухполосная сатурация. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-voxengo-warmifier",
@@ -220890,13 +225210,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Warmifier имитирует ламповый преамп и окраску консоли: эффект тонкий, но заметный на сравнении. Он добавляет блеск, присутствие и плотность, не превращая сигнал в перегруз. Работает в стерео и surround, подходит для треков, групп и микса.",
+        "whyChoose": "Незаметное, но слышимое тепло: консольный характер без драйва.",
+        "bestFor": [
+          "Микс и группы",
+          "Вокал и акустика",
+          "Стерео и surround"
+        ],
+        "notFor": [
+          "Экстрим-дисторшн",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Warmifier по официальной странице и User Guide: уровень нагрева, тембр, Mix, Out Gain; стерео и многоканальная обработка.",
+        "settings": [
+          {
+            "title": "Консольная окраска",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ламповое тепло",
+            "goal": "Микс плотнее и ярче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Нагрев умеренный, Mix полный: окраска слышна на A/B.",
+            "values": [
+              {
+                "control": "Нагрев",
+                "value": "умеренный"
+              },
+              {
+                "control": "Mix",
+                "value": "полный"
+              },
+              {
+                "control": "A/B",
+                "value": "слышно"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ламповое тепло",
+            "goal": "Голос мягче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Нагрев малый и Mix около 50%: тепло без потери деталей.",
+            "values": [
+              {
+                "control": "Нагрев",
+                "value": "малый"
+              },
+              {
+                "control": "Mix",
+                "value": "50%"
+              },
+              {
+                "control": "Детали",
+                "value": "целы"
+              }
+            ]
+          },
+          {
+            "title": "Surround",
+            "source": "Официальный User Guide Voxengo",
+            "task": "Ламповое тепло",
+            "goal": "Окраска по каналам.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Многоканальный режим: тепло применяется к объёмной шине.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "surround"
+              },
+              {
+                "control": "Каналы",
+                "value": "все"
+              },
+              {
+                "control": "Тепло",
+                "value": "ровно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Voxengo",
+        "productPage": "https://www.voxengo.com/product/warmifier/",
+        "vendorSite": "https://www.voxengo.com",
+        "manualHub": "https://www.voxengo.com/product/warmifier/",
+        "referenceType": "Official product page and user guide (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Warmifier — ламповое тепло и консольная окраска. Параметры сверены с официальным User Guide Voxengo."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-gw-mixcentric-stereo",
@@ -398929,7 +403345,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 958,
+    "unifiedDepth": 1004,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -398950,6 +403366,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 958/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1004/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
