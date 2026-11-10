@@ -1,0 +1,6320 @@
+{
+ "flags": {
+  "empty_field": [],
+  "thin_what": [
+   {
+    "plugin": "Q6 Mono",
+    "len": 77,
+    "auto": true
+   },
+   {
+    "plugin": "Q6 Stereo",
+    "len": 69,
+    "auto": true
+   },
+   {
+    "plugin": "GTR Tuner Mono",
+    "len": 74,
+    "auto": true
+   },
+   {
+    "plugin": "S360 Panner Stereo/5.0",
+    "len": 78,
+    "auto": true
+   }
+  ],
+  "few_controls": [],
+  "thin_control": [
+   {
+    "plugin": "Manny Marroquin Triple D",
+    "control": "Amount / Damping"
+   },
+   {
+    "plugin": "RESTRUKT",
+    "control": "Amount / Macro"
+   },
+   {
+    "plugin": "Waves L1",
+    "control": "Out Ceiling"
+   },
+   {
+    "plugin": "Waves L2",
+    "control": "Out Ceiling"
+   },
+   {
+    "plugin": "Waves Vocal Rider",
+    "control": "Target"
+   },
+   {
+    "plugin": "Waves L3",
+    "control": "True Peak / ISP"
+   },
+   {
+    "plugin": "Waves L3-16",
+    "control": "True Peak / ISP"
+   },
+   {
+    "plugin": "Waves L3-LL",
+    "control": "True Peak / ISP"
+   },
+   {
+    "plugin": "Shadow Hills Dual Vandergraph",
+    "control": "Mix"
+   },
+   {
+    "plugin": "Gyraf Gyratec X",
+    "control": "Mix"
+   },
+   {
+    "plugin": "Gem EQ550",
+    "control": "Dynamic Range / Threshold"
+   },
+   {
+    "plugin": "8K",
+    "control": "Dynamic Range / Threshold"
+   },
+   {
+    "plugin": "8K",
+    "control": "M/S / Stereo"
+   },
+   {
+    "plugin": "Gem EQ84",
+    "control": "Dynamic Range / Threshold"
+   },
+   {
+    "plugin": "SA1057",
+    "control": "Dynamic Range / Threshold"
+   },
+   {
+    "plugin": "SA1057",
+    "control": "M/S / Stereo"
+   },
+   {
+    "plugin": "Gem EQP-1A",
+    "control": "Dynamic Range / Threshold"
+   },
+   {
+    "plugin": "PuigTec MEQ-5",
+    "control": "Dynamic Range / Threshold"
+   },
+   {
+    "plugin": "Ampeg SGT-DI",
+    "control": "Presence / Resonance"
+   },
+   {
+    "plugin": "Ampeg SGT-DI",
+    "control": "Mic / Position"
+   },
+   {
+    "plugin": "Ampeg SVT-4PRO",
+    "control": "Presence / Resonance"
+   },
+   {
+    "plugin": "Darkglass Ultra",
+    "control": "Mic / Position"
+   },
+   {
+    "plugin": "Gas Can Amp",
+    "control": "Presence / Resonance"
+   },
+   {
+    "plugin": "Suhr Koji Comp",
+    "control": "Presence / Resonance"
+   },
+   {
+    "plugin": "Suhr Koji Comp",
+    "control": "Cab / IR"
+   },
+   {
+    "plugin": "Suhr Koji Comp",
+    "control": "Mic / Position"
+   },
+   {
+    "plugin": "Portable Mono Speaker Check",
+    "control": "Pink Noise"
+   },
+   {
+    "plugin": "Session Inspector",
+    "control": "Track List"
+   },
+   {
+    "plugin": "Box Of Color 1",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "SA1064",
+    "control": "Bias / Flux / Speed"
+   },
+   {
+    "plugin": "SA1064",
+    "control": "Mix"
+   },
+   {
+    "plugin": "Greg Wells ToneCentric",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Manny Marroquin Tone Shaper",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Maserati HMX",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Manny Marroquin Distortion",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Violet Fuzz",
+    "control": "Bias / Flux / Speed"
+   },
+   {
+    "plugin": "Looptrotter SA2RATE",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Vertigo VSM-3",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Waves Abbey Road Saturator",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "Auto-Key 2",
+    "control": "Tempo / BPM"
+   },
+   {
+    "plugin": "Filter SEM",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "Filter SEM",
+    "control": "Resonance"
+   },
+   {
+    "plugin": "Ampknob - BDH 66o6 Plus",
+    "control": "PEDAL"
+   },
+   {
+    "plugin": "Ampknob - BDH III",
+    "control": "PEDAL"
+   },
+   {
+    "plugin": "Ampknob - Trivium Lead",
+    "control": "Delay"
+   },
+   {
+    "plugin": "Ampknob - Trivium Lead",
+    "control": "Tuner / Metronome"
+   },
+   {
+    "plugin": "BassKnob - STD",
+    "control": "Channels (Clean / Dirt)"
+   },
+   {
+    "plugin": "ANIMATE",
+    "control": "Ignite"
+   },
+   {
+    "plugin": "ANIMATE",
+    "control": "Grow"
+   },
+   {
+    "plugin": "BASSROOM",
+    "control": "Q"
+   },
+   {
+    "plugin": "Gem ECHOSON",
+    "control": "Feedback / Swell"
+   },
+   {
+    "plugin": "Gem EQ495",
+    "control": "High / Low Shelving"
+   },
+   {
+    "plugin": "Gem Modula",
+    "control": "Unit (Dimension / Ensemble / Symphonic)"
+   },
+   {
+    "plugin": "bx_cleansweep Pro",
+    "control": "Order / Slope"
+   },
+   {
+    "plugin": "bx_cleansweep V2",
+    "control": "HP Cutoff"
+   },
+   {
+    "plugin": "bx_cleansweep V2",
+    "control": "LP Cutoff"
+   },
+   {
+    "plugin": "bx_dynEQ V2",
+    "control": "Sidechain Monitor"
+   },
+   {
+    "plugin": "bx_dynEQ V2 Mono",
+    "control": "Gain / Range"
+   },
+   {
+    "plugin": "bx_hybrid V2 mix",
+    "control": "Auto Solo"
+   },
+   {
+    "plugin": "SPL Free Ranger",
+    "control": "40 Hz"
+   },
+   {
+    "plugin": "SPL Free Ranger",
+    "control": "150 Hz / 1.8 kHz"
+   },
+   {
+    "plugin": "SPL Free Ranger",
+    "control": "16 kHz"
+   },
+   {
+    "plugin": "SPL PQ",
+    "control": "Gain per Band"
+   },
+   {
+    "plugin": "Swivel Audio Knocktonal",
+    "control": "Note / Pitch"
+   },
+   {
+    "plugin": "bx_distorange",
+    "control": "Distortion"
+   },
+   {
+    "plugin": "bx_metal2",
+    "control": "Distortion"
+   },
+   {
+    "plugin": "Lindell 80 Bus",
+    "control": "Bus Fader"
+   },
+   {
+    "plugin": "LittleRadiator",
+    "control": "Noise"
+   },
+   {
+    "plugin": "MorphFilter",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "MorphFilter",
+    "control": "Resonance"
+   },
+   {
+    "plugin": "Pitch Correct",
+    "control": "Amount / Depth"
+   },
+   {
+    "plugin": "ToneBooster",
+    "control": "Gain / Boost"
+   },
+   {
+    "plugin": "Brickwall Limiter",
+    "control": "Limit / Ceiling"
+   },
+   {
+    "plugin": "Grungelizer",
+    "control": "Crackle / Noise"
+   },
+   {
+    "plugin": "ValhallaFreqEcho",
+    "control": "LowCut / HighCut"
+   },
+   {
+    "plugin": "ValhallaShimmer",
+    "control": "Shift Quantity / Comb"
+   },
+   {
+    "plugin": "EBusLim",
+    "control": "Out / In Gain"
+   },
+   {
+    "plugin": "Peakbuster",
+    "control": "Band Count (до 30)"
+   },
+   {
+    "plugin": "Soniformer",
+    "control": "Multiband Panning"
+   },
+   {
+    "plugin": "Overtone GEQ",
+    "control": "Band Sliders (×7)"
+   },
+   {
+    "plugin": "PrimeEQ",
+    "control": "Narrow-band Sweep"
+   },
+   {
+    "plugin": "Beeper",
+    "control": "Variation"
+   },
+   {
+    "plugin": "Shumovick",
+    "control": "Noise Envelope"
+   },
+   {
+    "plugin": "Shinechilla",
+    "control": "M/S"
+   },
+   {
+    "plugin": "GW MixCentric Stereo",
+    "control": "One-Knob Amount"
+   },
+   {
+    "plugin": "Butch Vig Vocals Mono",
+    "control": "De-Esser"
+   },
+   {
+    "plugin": "CLA Drums Mono/Stereo",
+    "control": "Sliders + Style Buttons"
+   },
+   {
+    "plugin": "GW MixCentric Mono",
+    "control": "Big Knob"
+   },
+   {
+    "plugin": "GW VoiceCentric Mono",
+    "control": "Voice Knob"
+   },
+   {
+    "plugin": "GW VoiceCentric Mono/Stereo",
+    "control": "One-Knob Voice"
+   },
+   {
+    "plugin": "GW VoiceCentric Mono/Stereo",
+    "control": "Tempo-Sync FX"
+   },
+   {
+    "plugin": "GW VoiceCentric Stereo",
+    "control": "Voice Amount"
+   },
+   {
+    "plugin": "GW VoiceCentric Stereo",
+    "control": "Doubling"
+   },
+   {
+    "plugin": "IMPusher Mono",
+    "control": "Multiband Enhance"
+   },
+   {
+    "plugin": "JJP-Cymb-Perc Mono/Stereo",
+    "control": "Central Faders (4)"
+   },
+   {
+    "plugin": "JJP-Cymb-Perc Stereo",
+    "control": "Signature Faders"
+   },
+   {
+    "plugin": "JJP-Vocals Mono/Stereo",
+    "control": "Посадка (Signature)"
+   },
+   {
+    "plugin": "JJP-Vocals Mono/Stereo",
+    "control": "De-esser"
+   },
+   {
+    "plugin": "Maserati DRM Mono",
+    "control": "Snap"
+   },
+   {
+    "plugin": "Maserati DRM Stereo",
+    "control": "Snap + Punch"
+   },
+   {
+    "plugin": "Maserati DRM Stereo",
+    "control": "Brightness"
+   },
+   {
+    "plugin": "Maserati GRP Stereo",
+    "control": "Group Processing"
+   },
+   {
+    "plugin": "Maserati VX1 Mono/Stereo",
+    "control": "Vocal Chain"
+   },
+   {
+    "plugin": "Maserati VX1 Stereo",
+    "control": "Enhancer Core"
+   },
+   {
+    "plugin": "Sync Vx",
+    "control": "Reference Tracks (4)"
+   },
+   {
+    "plugin": "Sync Vx",
+    "control": "Per Track / Region"
+   },
+   {
+    "plugin": "Sync Vx",
+    "control": "Transpose / Formant"
+   },
+   {
+    "plugin": "Vocal Rider Live Mono",
+    "control": "Automation Write"
+   },
+   {
+    "plugin": "Vocal Rider Live Stereo",
+    "control": "Riding Target"
+   },
+   {
+    "plugin": "Vocal Rider Mono",
+    "control": "Target"
+   },
+   {
+    "plugin": "Vocal Rider Mono",
+    "control": "Sidechain (микс)"
+   },
+   {
+    "plugin": "Vocal Rider Stereo",
+    "control": "Target + SC"
+   },
+   {
+    "plugin": "Vocal Rider Stereo",
+    "control": "Automation Write"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Mono",
+    "control": "Neural Network"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Mono",
+    "control": "Bands / Focus Range"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Mono",
+    "control": "NN Choice"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Stereo",
+    "control": "Pro Controls"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Stereo",
+    "control": "Neural Engine"
+   },
+   {
+    "plugin": "Clarity Vx Pro Mono",
+    "control": "Neural Networks (выбор)"
+   },
+   {
+    "plugin": "Clarity Vx Stereo",
+    "control": "Neural Net"
+   },
+   {
+    "plugin": "NS1 Mono",
+    "control": "Noise Suppression Fader"
+   },
+   {
+    "plugin": "W43 Stereo",
+    "control": "Bands (4)"
+   },
+   {
+    "plugin": "WNS Mono",
+    "control": "Reduction"
+   },
+   {
+    "plugin": "WNS Stereo",
+    "control": "Band Zoom + Reduction"
+   },
+   {
+    "plugin": "X-Crackle Mono",
+    "control": "Reduction"
+   },
+   {
+    "plugin": "X-Crackle Mono",
+    "control": "Discrimination"
+   },
+   {
+    "plugin": "X-Crackle Stereo",
+    "control": "Crackle Reduction"
+   },
+   {
+    "plugin": "X-Hum Mono",
+    "control": "Fundamental (50/60 Hz)"
+   },
+   {
+    "plugin": "X-Noise Mono",
+    "control": "Learn (Noise Profile)"
+   },
+   {
+    "plugin": "X-Noise Mono",
+    "control": "Reduction"
+   },
+   {
+    "plugin": "X-Noise Stereo",
+    "control": "Reduction"
+   },
+   {
+    "plugin": "Z-Noise Mono",
+    "control": "Dynamic Profile"
+   },
+   {
+    "plugin": "S1 Imager Stereo",
+    "control": "Gain / Balance"
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Stereo",
+    "control": "Analog Noise"
+   },
+   {
+    "plugin": "B360 7.1/Quad",
+    "control": "7.1 → B-Format"
+   },
+   {
+    "plugin": "B360 7.1/Quad",
+    "control": "Format Utilities"
+   },
+   {
+    "plugin": "B360 AmbiX-FuMa Quad",
+    "control": "Conversion Direction"
+   },
+   {
+    "plugin": "B360 Stereo/Quad",
+    "control": "Spatial Positioning"
+   },
+   {
+    "plugin": "C4 Mono",
+    "control": "4 Band Split (кроссовер)"
+   },
+   {
+    "plugin": "C4 Mono",
+    "control": "Comp / Expand / Limit"
+   },
+   {
+    "plugin": "C4 Mono",
+    "control": "Gain + Behavior"
+   },
+   {
+    "plugin": "C6 Stereo",
+    "control": "Sidechain per Band"
+   },
+   {
+    "plugin": "C6 Stereo",
+    "control": "Range + Gain"
+   },
+   {
+    "plugin": "C6-SideChain Stereo",
+    "control": "Crossover + Floating"
+   },
+   {
+    "plugin": "CLA EchoSphere Mono/Stereo",
+    "control": "Slap Delay"
+   },
+   {
+    "plugin": "CLA Effects Mono/Stereo",
+    "control": "Sliders"
+   },
+   {
+    "plugin": "CLA Effects Stereo",
+    "control": "Pitch Shift"
+   },
+   {
+    "plugin": "CLA Epic Mono/Stereo",
+    "control": "Internal Routing"
+   },
+   {
+    "plugin": "CLA Epic Stereo",
+    "control": "Delay Grid"
+   },
+   {
+    "plugin": "CLA MixHub Mono",
+    "control": "Mic / Line / 20dB Pad"
+   },
+   {
+    "plugin": "CLA MixHub Stereo",
+    "control": "Mic/Line/Pad"
+   },
+   {
+    "plugin": "EKramer FX Mono/Stereo",
+    "control": "Effect Chains"
+   },
+   {
+    "plugin": "EMO-Generator Stereo",
+    "control": "Noise / Sine"
+   },
+   {
+    "plugin": "EMO-Generator Stereo",
+    "control": "L/R Balance"
+   },
+   {
+    "plugin": "Feedback Hunter Stereo",
+    "control": "Range Settings"
+   },
+   {
+    "plugin": "GW PianoCentric Mono/Stereo",
+    "control": "Doubler Amount"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Mono",
+    "control": "Tilt"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Mono",
+    "control": "Zero-Latency Engine"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Stere",
+    "control": "Auto-Gain"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Stere",
+    "control": "Zero Latency"
+   },
+   {
+    "plugin": "InTrigger Live Mono",
+    "control": "Learn (Detection)"
+   },
+   {
+    "plugin": "InTrigger Live Mono",
+    "control": "Sample Trigger"
+   },
+   {
+    "plugin": "InTrigger Live Mono/Stereo",
+    "control": "Auto Hit Detection"
+   },
+   {
+    "plugin": "InTrigger Live Stereo",
+    "control": "Transient Detection"
+   },
+   {
+    "plugin": "InTrigger Mono",
+    "control": "Learn + Markers"
+   },
+   {
+    "plugin": "InTrigger Mono",
+    "control": "8-Layer Sample Editor"
+   },
+   {
+    "plugin": "InTrigger Mono",
+    "control": "Humanize + MIDI Out"
+   },
+   {
+    "plugin": "InTrigger Mono/Stereo",
+    "control": "Detection + Target %"
+   },
+   {
+    "plugin": "InTrigger Mono/Stereo",
+    "control": "Sample Finder + CR8"
+   },
+   {
+    "plugin": "InTrigger Stereo",
+    "control": "Hit Detection"
+   },
+   {
+    "plugin": "InTrigger Stereo",
+    "control": "Sample Editor (8 слоёв)"
+   },
+   {
+    "plugin": "Key Detector Mono",
+    "control": "Detect"
+   },
+   {
+    "plugin": "Key Detector Mono",
+    "control": "Manual Override"
+   },
+   {
+    "plugin": "Key Detector Stereo",
+    "control": "Detect (AI)"
+   },
+   {
+    "plugin": "Key Detector Stereo",
+    "control": "Transmit"
+   },
+   {
+    "plugin": "Key Detector Stereo",
+    "control": "Manual Set"
+   },
+   {
+    "plugin": "L3 MultiMaximizer Mono",
+    "control": "Band Priorities"
+   },
+   {
+    "plugin": "L3 MultiMaximizer Mono",
+    "control": "Out Ceiling"
+   },
+   {
+    "plugin": "L3 MultiMaximizer Mono",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L3 MultiMaximizer Stereo",
+    "control": "Ceiling + IDR"
+   },
+   {
+    "plugin": "L3 UltraMaximizer Mono",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L3 UltraMaximizer Stereo",
+    "control": "ARC Profile"
+   },
+   {
+    "plugin": "L3 UltraMaximizer Stereo",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L3-LL Multi Mono",
+    "control": "Band Limits"
+   },
+   {
+    "plugin": "L3-LL Multi Stereo",
+    "control": "Multiband Limiting"
+   },
+   {
+    "plugin": "L316 Mono",
+    "control": "16 Bands"
+   },
+   {
+    "plugin": "L316 Stereo",
+    "control": "Multiband Priority"
+   },
+   {
+    "plugin": "L316 Stereo",
+    "control": "Maximizer Types (5)"
+   },
+   {
+    "plugin": "LinMB Mono",
+    "control": "5 User Bands"
+   },
+   {
+    "plugin": "LinMB Stereo",
+    "control": "Band Structure (5)"
+   },
+   {
+    "plugin": "LoAir Mono",
+    "control": "Direct / Sub"
+   },
+   {
+    "plugin": "LoAir Stereo",
+    "control": "Direct/Sub Balance"
+   },
+   {
+    "plugin": "Lofi Space Mono",
+    "control": "Echo (BPM/sync)"
+   },
+   {
+    "plugin": "Lofi Space Mono/Stereo",
+    "control": "Sync / Ping-Pong"
+   },
+   {
+    "plugin": "MannyM Tone Shaper Mono",
+    "control": "Multiband Parallel"
+   },
+   {
+    "plugin": "MannyM Tone Shaper Mono",
+    "control": "Band Gains"
+   },
+   {
+    "plugin": "MannyM Tone Shaper Stereo",
+    "control": "Parallel Bands"
+   },
+   {
+    "plugin": "MannyM TripleD Mono",
+    "control": "DeBoxy"
+   },
+   {
+    "plugin": "MannyM TripleD Mono",
+    "control": "DeHarsher"
+   },
+   {
+    "plugin": "MannyM TripleD Mono",
+    "control": "DeEsser"
+   },
+   {
+    "plugin": "MannyM TripleD Stereo",
+    "control": "DeBoxy / DeHarsher / DeEsser"
+   },
+   {
+    "plugin": "Maserati HMX Mono/Stereo",
+    "control": "Contour / Air"
+   },
+   {
+    "plugin": "Maserati HMX Stereo",
+    "control": "Air / Contour"
+   },
+   {
+    "plugin": "NX 5.0",
+    "control": "Surround Format"
+   },
+   {
+    "plugin": "NX 5.1",
+    "control": "Channel Layout"
+   },
+   {
+    "plugin": "NX 7.1",
+    "control": "7.1 Layout"
+   },
+   {
+    "plugin": "NX Ambisonics Quad",
+    "control": "Ambisonics Order"
+   },
+   {
+    "plugin": "Nx Germano Studios Stereo",
+    "control": "Sweet Spot"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "control": "Perspective"
+   },
+   {
+    "plugin": "NX Stereo",
+    "control": "Head Tracking (camera)"
+   },
+   {
+    "plugin": "NX Stereo",
+    "control": "Sweet Spot Reset"
+   },
+   {
+    "plugin": "OneKnob Brighter Mono",
+    "control": "Brighter (ручка)"
+   },
+   {
+    "plugin": "OneKnob Brighter Stereo",
+    "control": "Brighter"
+   },
+   {
+    "plugin": "OneKnob Louder Mono",
+    "control": "Louder (ручка)"
+   },
+   {
+    "plugin": "OneKnob Louder Stereo",
+    "control": "Louder"
+   },
+   {
+    "plugin": "OneKnob Phatter Mono",
+    "control": "Phatter (ручка)"
+   },
+   {
+    "plugin": "OneKnob Pressure Stereo",
+    "control": "Pressure"
+   },
+   {
+    "plugin": "OneKnob Wetter Mono/Stereo",
+    "control": "Wetter"
+   },
+   {
+    "plugin": "OneKnob Wetter Stereo",
+    "control": "Wetter"
+   },
+   {
+    "plugin": "PS22 Split Mono/Stereo",
+    "control": "Split Controls"
+   },
+   {
+    "plugin": "PS22 Split Stereo",
+    "control": "Split Amount"
+   },
+   {
+    "plugin": "PS22 Split Stereo",
+    "control": "Delay Offset"
+   },
+   {
+    "plugin": "PS22 Spread(10) Stereo",
+    "control": "Band Structure"
+   },
+   {
+    "plugin": "PS22 XSplit Stereo",
+    "control": "Cross Controls"
+   },
+   {
+    "plugin": "RChannel Mono",
+    "control": "Comp (RComp/RVox)"
+   },
+   {
+    "plugin": "RChannel Mono",
+    "control": "Limiter + Sidechain"
+   },
+   {
+    "plugin": "RChannel Mono/Stereo",
+    "control": "Comp Choice"
+   },
+   {
+    "plugin": "RChannel Mono/Stereo",
+    "control": "Limiter"
+   },
+   {
+    "plugin": "RChannel Stereo",
+    "control": "Rotation"
+   },
+   {
+    "plugin": "Retro Fi Mono",
+    "control": "Mechanics (wow/flutter/dropout)"
+   },
+   {
+    "plugin": "Retro Fi Mono/Stereo",
+    "control": "Retro Styler"
+   },
+   {
+    "plugin": "Retro Fi Stereo",
+    "control": "Wow & Wobble (2 движка)"
+   },
+   {
+    "plugin": "S1 MS Matrix Stereo",
+    "control": "M/S Encode-Decode"
+   },
+   {
+    "plugin": "S1 Shuffler Stereo",
+    "control": "Shuffling (1–3)"
+   },
+   {
+    "plugin": "Scheps Omni Channel 2 Stereo",
+    "control": "Parallel Path"
+   },
+   {
+    "plugin": "SoundShifter Pitch Mono",
+    "control": "Formant (если есть)"
+   },
+   {
+    "plugin": "SoundShifter Pitch Stereo",
+    "control": "Pitch Amount"
+   },
+   {
+    "plugin": "SSLChannel Mono",
+    "control": "Channel Comp"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "control": "Chain Slots"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "control": "8 Macros"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "control": "Parallel / Multiband Racks"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono/Ster",
+    "control": "Rack Hosting"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono/Ster",
+    "control": "Macros (8)"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "control": "Chain Builder"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "control": "Multiband Rack"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "control": "Macros"
+   },
+   {
+    "plugin": "Sub Align Mono",
+    "control": "Crossover Control"
+   },
+   {
+    "plugin": "Sub Align Mono",
+    "control": "Sub Delay / Advance"
+   },
+   {
+    "plugin": "Sub Align Stereo",
+    "control": "System Crossover"
+   },
+   {
+    "plugin": "Sub Align Stereo",
+    "control": "Alignment Offset"
+   },
+   {
+    "plugin": "Submarine Mono",
+    "control": "Sub Generators (2)"
+   },
+   {
+    "plugin": "Submarine Stereo",
+    "control": "Octaves (−1/−2)"
+   },
+   {
+    "plugin": "Torque Mono",
+    "control": "Pitch (±1200 центов)"
+   },
+   {
+    "plugin": "Torque Mono",
+    "control": "Focus Area"
+   },
+   {
+    "plugin": "Torque Stereo",
+    "control": "Pitch Shift"
+   },
+   {
+    "plugin": "Torque-Live Mono",
+    "control": "Pitch"
+   },
+   {
+    "plugin": "TransX Multi Mono",
+    "control": "Multiband Transient"
+   },
+   {
+    "plugin": "TransX Multi Mono",
+    "control": "Band Split"
+   },
+   {
+    "plugin": "TransX Multi Stereo",
+    "control": "Bands + Shaping"
+   },
+   {
+    "plugin": "TransX Multi Stereo",
+    "control": "Band Gains"
+   },
+   {
+    "plugin": "UltraPitch 3 Voices Mono",
+    "control": "3 Voice Bands"
+   },
+   {
+    "plugin": "UltraPitch 3 Voices Mono",
+    "control": "Per-Voice Params"
+   },
+   {
+    "plugin": "UltraPitch 3 Voices Mono/Stereo",
+    "control": "Voices (3)"
+   },
+   {
+    "plugin": "UltraPitch 6 Voices Mono",
+    "control": "6 Voice Bands"
+   },
+   {
+    "plugin": "UltraPitch 6 Voices Mono/Stereo",
+    "control": "Voices (6)"
+   },
+   {
+    "plugin": "UltraPitch 6 Voices Mono/Stereo",
+    "control": "Animation + Delays"
+   },
+   {
+    "plugin": "UltraPitch Shift Mono",
+    "control": "Pitch (±1 октава, 5 центов)"
+   },
+   {
+    "plugin": "UltraPitch Shift Mono",
+    "control": "Virtual Keyboard"
+   },
+   {
+    "plugin": "UltraPitch Shift Mono/Stereo",
+    "control": "Shift Amount"
+   },
+   {
+    "plugin": "Vitamin Mono",
+    "control": "Direct Fader"
+   },
+   {
+    "plugin": "Vocal Bender Mono",
+    "control": "Pitch + Formant"
+   },
+   {
+    "plugin": "Vocal Bender Mono",
+    "control": "Flatten (C2–B3)"
+   },
+   {
+    "plugin": "Vocal Bender Stereo",
+    "control": "Flatten"
+   },
+   {
+    "plugin": "Waves Gemstones Mono/Stereo",
+    "control": "Simple Controls"
+   },
+   {
+    "plugin": "Waves Gemstones Stereo",
+    "control": "Gems (14+)"
+   },
+   {
+    "plugin": "Waves Gemstones Stereo",
+    "control": "Per-Gem Controls"
+   },
+   {
+    "plugin": "Waves Harmony Mono/Stereo",
+    "control": "Key / Scale"
+   },
+   {
+    "plugin": "Waves Harmony Mono/Stereo",
+    "control": "Voices + Spacing"
+   },
+   {
+    "plugin": "Waves Stream Receive Mono",
+    "control": "Status (Live)"
+   },
+   {
+    "plugin": "Waves Stream Receive Stereo",
+    "control": "Live Status"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "control": "Big Play Button"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "control": "Talkback Mic"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "control": "Live Status"
+   },
+   {
+    "plugin": "Waves Stream Send Stereo",
+    "control": "Stream Start"
+   },
+   {
+    "plugin": "Waves Stream Send Stereo",
+    "control": "Talkback"
+   },
+   {
+    "plugin": "Waves Tune LT Mono",
+    "control": "Scale / Key"
+   },
+   {
+    "plugin": "Waves Tune LT Mono",
+    "control": "Correction Amount"
+   },
+   {
+    "plugin": "Waves Tune LT Stereo",
+    "control": "Key / Scale"
+   },
+   {
+    "plugin": "Waves Tune Real-Time Mono",
+    "control": "Scale + Key"
+   },
+   {
+    "plugin": "Waves Tune Stereo",
+    "control": "Note Editor"
+   },
+   {
+    "plugin": "X-FDBK Mono",
+    "control": "Feedback Detection"
+   },
+   {
+    "plugin": "X-FDBK Mono",
+    "control": "Suppression Depth"
+   },
+   {
+    "plugin": "X-FDBK Mono",
+    "control": "Reset"
+   },
+   {
+    "plugin": "X-FDBK Stereo",
+    "control": "Auto Detection"
+   },
+   {
+    "plugin": "H-Delay Mono/Stereo",
+    "control": "Analog / Lo-Fi"
+   },
+   {
+    "plugin": "H-Delay Stereo",
+    "control": "Delay + Tap Tempo"
+   },
+   {
+    "plugin": "H-Delay Stereo",
+    "control": "Ping-Pong"
+   },
+   {
+    "plugin": "H-Delay Stereo",
+    "control": "Mod + Analog/Lo-Fi"
+   },
+   {
+    "plugin": "SuperTap 2-Taps Mono",
+    "control": "Tap 1 / Tap 2"
+   },
+   {
+    "plugin": "SuperTap 2-Taps Mono",
+    "control": "Tempo Sync / Tap"
+   },
+   {
+    "plugin": "SuperTap 2-Taps Mono/Stereo",
+    "control": "2 Taps"
+   },
+   {
+    "plugin": "SuperTap 2-Taps Stereo",
+    "control": "Sync / Tap Tempo"
+   },
+   {
+    "plugin": "SuperTap 6-Taps Mono",
+    "control": "6 Taps"
+   },
+   {
+    "plugin": "SuperTap 6-Taps Mono",
+    "control": "Sync"
+   },
+   {
+    "plugin": "SuperTap 6-Taps Mono/Stereo",
+    "control": "Tap Grid"
+   },
+   {
+    "plugin": "SuperTap 6-Taps Mono/Stereo",
+    "control": "Mod + Feedback"
+   },
+   {
+    "plugin": "SuperTap 6-Taps Stereo",
+    "control": "6 Taps + Panning"
+   },
+   {
+    "plugin": "CLA-2A Stereo",
+    "control": "Peak Reduction + Gain"
+   },
+   {
+    "plugin": "C1 comp-sc Stereo",
+    "control": "SC HP/LP"
+   },
+   {
+    "plugin": "CLA-3A Stereo",
+    "control": "Peak Reduction / Gain"
+   },
+   {
+    "plugin": "Curves Equator Live Mono",
+    "control": "Learn / Balance"
+   },
+   {
+    "plugin": "Curves Equator Live Mono",
+    "control": "Amount / Strength"
+   },
+   {
+    "plugin": "Curves Equator Live Stereo",
+    "control": "Balance Amount"
+   },
+   {
+    "plugin": "Curves Equator Live Stereo",
+    "control": "Target Curve / Shape"
+   },
+   {
+    "plugin": "Curves Equator Live Stereo",
+    "control": "Resonance Focus"
+   },
+   {
+    "plugin": "Curves Equator Mono",
+    "control": "Nodes (клик)"
+   },
+   {
+    "plugin": "Curves Equator Stereo",
+    "control": "Learn + Suppress"
+   },
+   {
+    "plugin": "Curves Equator Stereo",
+    "control": "Shape"
+   },
+   {
+    "plugin": "Curves Equator Stereo",
+    "control": "Manual Nodes"
+   },
+   {
+    "plugin": "Curves Resolve Live Mono",
+    "control": "Range / Focus"
+   },
+   {
+    "plugin": "Curves Resolve Live Stereo",
+    "control": "SC Source + Learn"
+   },
+   {
+    "plugin": "Curves Resolve Live Stereo",
+    "control": "Band Range"
+   },
+   {
+    "plugin": "Curves Resolve Mono",
+    "control": "Focus Range"
+   },
+   {
+    "plugin": "Curves Resolve Stereo",
+    "control": "SC + Learn + Amount"
+   },
+   {
+    "plugin": "dbx-160 Mono",
+    "control": "HP-SC (90 Гц)"
+   },
+   {
+    "plugin": "DeEsser Mono",
+    "control": "Gain Reduction Range"
+   },
+   {
+    "plugin": "DeEsser Mono",
+    "control": "Split / Listen"
+   },
+   {
+    "plugin": "DeEsser Stereo",
+    "control": "Amount / Range"
+   },
+   {
+    "plugin": "DeEsser Stereo",
+    "control": "Listen (band)"
+   },
+   {
+    "plugin": "DPR-402 Mono",
+    "control": "Peak Limiter"
+   },
+   {
+    "plugin": "DPR-402 Stereo",
+    "control": "Peak Limiter (fast/slow)"
+   },
+   {
+    "plugin": "EMO-D5 Mono",
+    "control": "Limiter"
+   },
+   {
+    "plugin": "EMO-D5 Stereo",
+    "control": "Zero-Latency Engine"
+   },
+   {
+    "plugin": "H-Comp Stereo",
+    "control": "Analog + Limiter"
+   },
+   {
+    "plugin": "L1 limiter Mono",
+    "control": "Out Ceiling"
+   },
+   {
+    "plugin": "L1 limiter Mono",
+    "control": "IDR / Dither"
+   },
+   {
+    "plugin": "L1 limiter Stereo",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L1+ Ultramaximizer Stereo",
+    "control": "IDR Dither"
+   },
+   {
+    "plugin": "L2 Mono",
+    "control": "Out Ceiling"
+   },
+   {
+    "plugin": "L2 Mono",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L2 Stereo",
+    "control": "IDR (dither+shaping)"
+   },
+   {
+    "plugin": "L2-SC Mono",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L2-SC Stereo",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L4 Ultramaximizer Mono",
+    "control": "IDR"
+   },
+   {
+    "plugin": "L4 Ultramaximizer Stereo",
+    "control": "IDR (dither)"
+   },
+   {
+    "plugin": "Magma StressBox Mono",
+    "control": "Stress Amount"
+   },
+   {
+    "plugin": "MaxxVolume Mono",
+    "control": "Limiter"
+   },
+   {
+    "plugin": "MV2 Mono",
+    "control": "Auto Dither"
+   },
+   {
+    "plugin": "MV2 Stereo",
+    "control": "Low/High Faders"
+   },
+   {
+    "plugin": "OneKnob Pumper Stereo",
+    "control": "Pumper"
+   },
+   {
+    "plugin": "PlaylistRider Stereo",
+    "control": "Target"
+   },
+   {
+    "plugin": "PlaylistRider Stereo",
+    "control": "Pink Normalize"
+   },
+   {
+    "plugin": "PSE Stereo",
+    "control": "Ext Sidechain"
+   },
+   {
+    "plugin": "PuigChild 660 Mono",
+    "control": "Power / Mains"
+   },
+   {
+    "plugin": "RCompressor Stereo",
+    "control": "ARC"
+   },
+   {
+    "plugin": "RDeEsser Mono",
+    "control": "Audio/LD Monitor"
+   },
+   {
+    "plugin": "Renaissance Axx Mono",
+    "control": "Curve (зашитая)"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Mono",
+    "control": "Sub"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Mono",
+    "control": "Fire"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Mono",
+    "control": "Air + Spark"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Stereo",
+    "control": "Particles (4)"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Stereo",
+    "control": "Amounts"
+   },
+   {
+    "plugin": "Sibilance Mono",
+    "control": "Reduction"
+   },
+   {
+    "plugin": "Sibilance Mono",
+    "control": "Detection (AI)"
+   },
+   {
+    "plugin": "Sibilance Stereo",
+    "control": "AI Detection"
+   },
+   {
+    "plugin": "Sibilance-Live Mono",
+    "control": "Reduction"
+   },
+   {
+    "plugin": "Silk Vocal Live Stereo",
+    "control": "Midrange Tuning"
+   },
+   {
+    "plugin": "Silk Vocal Mono",
+    "control": "Amount (30–60 %)"
+   },
+   {
+    "plugin": "Silk Vocal Stereo",
+    "control": "Sections + Tuning"
+   },
+   {
+    "plugin": "Smack Attack Mono",
+    "control": "Sensitivity + Shape"
+   },
+   {
+    "plugin": "Smack Attack Mono",
+    "control": "Guard + Limiter/Clipper"
+   },
+   {
+    "plugin": "Smack Attack Stereo",
+    "control": "Shape Curves"
+   },
+   {
+    "plugin": "VComp Mono",
+    "control": "Limiter / De-Esser"
+   },
+   {
+    "plugin": "VComp Mono",
+    "control": "Analog"
+   },
+   {
+    "plugin": "VComp Stereo",
+    "control": "Comp Core"
+   },
+   {
+    "plugin": "VComp Stereo",
+    "control": "Limiter / De-Ess"
+   },
+   {
+    "plugin": "F6 Stereo",
+    "control": "Dynamic Bands (6)"
+   },
+   {
+    "plugin": "F6 Stereo",
+    "control": "Band Solo"
+   },
+   {
+    "plugin": "Abbey Road The King's Microphones S",
+    "control": "Proximity Settings"
+   },
+   {
+    "plugin": "API-550A Stereo",
+    "control": "Gain Steps (2–12 dB)"
+   },
+   {
+    "plugin": "API-550B Mono",
+    "control": "Shapes"
+   },
+   {
+    "plugin": "Curves AQ Live Mono",
+    "control": "Strength"
+   },
+   {
+    "plugin": "Curves AQ Mono",
+    "control": "5 Profiles"
+   },
+   {
+    "plugin": "Curves AQ Mono",
+    "control": "Strength"
+   },
+   {
+    "plugin": "Curves AQ Stereo",
+    "control": "Learn + Profiles"
+   },
+   {
+    "plugin": "Curves AQ Stereo",
+    "control": "Strength"
+   },
+   {
+    "plugin": "EMO-F2 Stereo",
+    "control": "HP / LP"
+   },
+   {
+    "plugin": "EMO-F2 Stereo",
+    "control": "Resonance / Slope"
+   },
+   {
+    "plugin": "EMO-Q4 Mono",
+    "control": "4 Bands"
+   },
+   {
+    "plugin": "EMO-Q4 Stereo",
+    "control": "4 Parametric Bands"
+   },
+   {
+    "plugin": "EMO-Q4 Stereo",
+    "control": "HP/LP"
+   },
+   {
+    "plugin": "F6-RTA Mono",
+    "control": "6 Dynamic Bands"
+   },
+   {
+    "plugin": "GEQ Classic Stereo",
+    "control": "30 Bands (proportional Q)"
+   },
+   {
+    "plugin": "GEQ Classic Stereo",
+    "control": "RTA Behind"
+   },
+   {
+    "plugin": "GEQ Modern Stereo",
+    "control": "Fixed-Q Bands"
+   },
+   {
+    "plugin": "H-EQ Stereo",
+    "control": "THD / Analog"
+   },
+   {
+    "plugin": "H-EQ-Light Mono",
+    "control": "Curve per Band"
+   },
+   {
+    "plugin": "H-EQ-Light Mono",
+    "control": "HP/LP"
+   },
+   {
+    "plugin": "H-EQ-Light Stereo",
+    "control": "Band Curves"
+   },
+   {
+    "plugin": "Kramer HLS Mono",
+    "control": "Low / High Bands"
+   },
+   {
+    "plugin": "Kramer HLS Mono",
+    "control": "Analog Noise"
+   },
+   {
+    "plugin": "Kramer HLS Stereo",
+    "control": "Helios Curves"
+   },
+   {
+    "plugin": "LinEQ Broadband Mono",
+    "control": "5 Parametric Stages"
+   },
+   {
+    "plugin": "LinEQ Broadband Mono",
+    "control": "9 Response Curves"
+   },
+   {
+    "plugin": "LinEQ Broadband Mono",
+    "control": "±30 dB Range"
+   },
+   {
+    "plugin": "LinEQ Broadband Stereo",
+    "control": "5 Bands / 9 Curves"
+   },
+   {
+    "plugin": "LinEQ Lowband Mono",
+    "control": "3 LF Stages"
+   },
+   {
+    "plugin": "LinEQ Lowband Mono",
+    "control": "Range до 11 Гц"
+   },
+   {
+    "plugin": "LinEQ Lowband Stereo",
+    "control": "LF Bands (3)"
+   },
+   {
+    "plugin": "MannyM EQ Mono",
+    "control": "Bands"
+   },
+   {
+    "plugin": "MannyM EQ Stereo",
+    "control": "Smoothness"
+   },
+   {
+    "plugin": "PuigTec EQP1A Mono",
+    "control": "Low Boost / Attenuate"
+   },
+   {
+    "plugin": "PuigTec EQP1A Mono",
+    "control": "Mains (50/60 Hz)"
+   },
+   {
+    "plugin": "PuigTec EQP1A Stereo",
+    "control": "High Section"
+   },
+   {
+    "plugin": "PuigTec MEQ5 Mono",
+    "control": "Mains"
+   },
+   {
+    "plugin": "PuigTec MEQ5 Stereo",
+    "control": "Mains"
+   },
+   {
+    "plugin": "Q-Capture Mono",
+    "control": "Capture Button"
+   },
+   {
+    "plugin": "Q-Capture Mono",
+    "control": "Loop Routing"
+   },
+   {
+    "plugin": "Q-Clone Stereo",
+    "control": "Captured Curve"
+   },
+   {
+    "plugin": "Q-Clone Stereo",
+    "control": "Library Browser"
+   },
+   {
+    "plugin": "Q1 Mono",
+    "control": "1 Band"
+   },
+   {
+    "plugin": "Q1 Stereo",
+    "control": "Single Band"
+   },
+   {
+    "plugin": "Q10 Mono",
+    "control": "10 Bands"
+   },
+   {
+    "plugin": "Q10 Mono",
+    "control": "Q / Gain"
+   },
+   {
+    "plugin": "Q10 Stereo",
+    "control": "Band Types"
+   },
+   {
+    "plugin": "Q2 Mono",
+    "control": "2 Bands"
+   },
+   {
+    "plugin": "Q2 Mono",
+    "control": "Types / Q"
+   },
+   {
+    "plugin": "Q2 Stereo",
+    "control": "Dual Bands"
+   },
+   {
+    "plugin": "Q3 Mono",
+    "control": "3 Bands"
+   },
+   {
+    "plugin": "Q3 Mono",
+    "control": "Types"
+   },
+   {
+    "plugin": "Q3 Stereo",
+    "control": "Bands (3)"
+   },
+   {
+    "plugin": "Q4 Mono",
+    "control": "4 Bands"
+   },
+   {
+    "plugin": "Q4 Mono",
+    "control": "Types"
+   },
+   {
+    "plugin": "Q4 Stereo",
+    "control": "Bands (4)"
+   },
+   {
+    "plugin": "Q6 Mono",
+    "control": "6 Bands"
+   },
+   {
+    "plugin": "Q6 Mono",
+    "control": "Types"
+   },
+   {
+    "plugin": "Q6 Stereo",
+    "control": "Bands (6)"
+   },
+   {
+    "plugin": "Q8 Mono",
+    "control": "8 Bands"
+   },
+   {
+    "plugin": "Q8 Mono",
+    "control": "Types"
+   },
+   {
+    "plugin": "Q8 Stereo",
+    "control": "Bands (8)"
+   },
+   {
+    "plugin": "REQ 2 Mono",
+    "control": "2 Bands"
+   },
+   {
+    "plugin": "REQ 2 Mono",
+    "control": "Curve (мягкая)"
+   },
+   {
+    "plugin": "REQ 2 Stereo",
+    "control": "Bands (2)"
+   },
+   {
+    "plugin": "REQ 4 Mono",
+    "control": "4 Bands"
+   },
+   {
+    "plugin": "REQ 4 Mono",
+    "control": "Renaissance Curves"
+   },
+   {
+    "plugin": "REQ 4 Stereo",
+    "control": "Bands (4)"
+   },
+   {
+    "plugin": "REQ 6 Mono",
+    "control": "6 Bands"
+   },
+   {
+    "plugin": "REQ 6 Mono",
+    "control": "Curves"
+   },
+   {
+    "plugin": "REQ 6 Stereo",
+    "control": "Bands (6)"
+   },
+   {
+    "plugin": "Scheps 73 Mono",
+    "control": "TransMod"
+   },
+   {
+    "plugin": "SSLEQ Mono",
+    "control": "E-Series Curves"
+   },
+   {
+    "plugin": "SSLEQ Mono",
+    "control": "Hi/Lo Bands"
+   },
+   {
+    "plugin": "SSLEQ Stereo",
+    "control": "E-Curves"
+   },
+   {
+    "plugin": "SSLEQ Stereo",
+    "control": "Gain Staging"
+   },
+   {
+    "plugin": "TRACT LinPhase Mono",
+    "control": "System Measurement"
+   },
+   {
+    "plugin": "TRACT LinPhase Stereo",
+    "control": "Measurement + Correction"
+   },
+   {
+    "plugin": "TRACT Mono",
+    "control": "Measurement Mic"
+   },
+   {
+    "plugin": "TRACT Mono",
+    "control": "Correction Curve"
+   },
+   {
+    "plugin": "VEQ3 Mono",
+    "control": "3 Bands (Neve)"
+   },
+   {
+    "plugin": "VEQ3 Stereo",
+    "control": "3 Bands"
+   },
+   {
+    "plugin": "VEQ4 Mono",
+    "control": "4 Bands (1081)"
+   },
+   {
+    "plugin": "VEQ4 Mono",
+    "control": "Midrange"
+   },
+   {
+    "plugin": "VEQ4 Stereo",
+    "control": "Bands (4)"
+   },
+   {
+    "plugin": "VEQ4 Stereo",
+    "control": "Analog"
+   },
+   {
+    "plugin": "Bass Rider Live Mono",
+    "control": "Write Automation"
+   },
+   {
+    "plugin": "Bass Rider Live Stereo",
+    "control": "Ride Range (up/down)"
+   },
+   {
+    "plugin": "CLA Bass Mono/Stereo",
+    "control": "Distortion (3 вида)"
+   },
+   {
+    "plugin": "CLA Bass Stereo",
+    "control": "Sub + Distortion"
+   },
+   {
+    "plugin": "CLA Guitars Mono/Stereo",
+    "control": "Distortion"
+   },
+   {
+    "plugin": "CLA Guitars Stereo",
+    "control": "Distortion Flavor"
+   },
+   {
+    "plugin": "GTR Amp Mono",
+    "control": "Amp Choice"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "control": "Effects Loop"
+   },
+   {
+    "plugin": "GTR Stomp 2 Mono",
+    "control": "Stomp Slots (2)"
+   },
+   {
+    "plugin": "GTR Stomp 2 Mono/Stereo",
+    "control": "2 Stomp Slots"
+   },
+   {
+    "plugin": "GTR Stomp 2 Stereo",
+    "control": "Stomp Pair"
+   },
+   {
+    "plugin": "GTR Stomp 4 Mono",
+    "control": "4 Slots"
+   },
+   {
+    "plugin": "GTR Stomp 4 Mono",
+    "control": "Drag Order"
+   },
+   {
+    "plugin": "GTR Stomp 4 Mono",
+    "control": "Per-Stomp Knobs"
+   },
+   {
+    "plugin": "GTR Stomp 4 Mono/Stereo",
+    "control": "4 Stomp Slots"
+   },
+   {
+    "plugin": "GTR Stomp 4 Stereo",
+    "control": "4 Pedals"
+   },
+   {
+    "plugin": "GTR Stomp 4 Stereo",
+    "control": "Knobs per Stomp"
+   },
+   {
+    "plugin": "GTR Stomp 6 Mono",
+    "control": "6 Slots"
+   },
+   {
+    "plugin": "GTR Stomp 6 Mono",
+    "control": "Order"
+   },
+   {
+    "plugin": "GTR Stomp 6 Mono/Stereo",
+    "control": "6 Stomp Slots"
+   },
+   {
+    "plugin": "GTR Stomp 6 Mono/Stereo",
+    "control": "Routing / Order"
+   },
+   {
+    "plugin": "GTR Stomp 6 Stereo",
+    "control": "6 Pedal Slots"
+   },
+   {
+    "plugin": "GTR Stomp 6 Stereo",
+    "control": "Per-Stomp Params"
+   },
+   {
+    "plugin": "GTR Tool Rack Mono/Stereo",
+    "control": "Rack Chain"
+   },
+   {
+    "plugin": "GTR Tool Rack Mono/Stereo",
+    "control": "Tuner"
+   },
+   {
+    "plugin": "GTR Tool Rack Stereo",
+    "control": "Tuner + Mute"
+   },
+   {
+    "plugin": "GTR Tuner Mono",
+    "control": "Note Display"
+   },
+   {
+    "plugin": "JJP-Bass Mono/Stereo",
+    "control": "Фазовый инвертор"
+   },
+   {
+    "plugin": "JJP-Bass Stereo",
+    "control": "Signature Controls"
+   },
+   {
+    "plugin": "JJP-Guitars Stereo",
+    "control": "Signature Controls"
+   },
+   {
+    "plugin": "Maserati ACG Mono/Stereo",
+    "control": "Body / Shine"
+   },
+   {
+    "plugin": "Maserati B72 Mono",
+    "control": "Phatten"
+   },
+   {
+    "plugin": "Maserati B72 Mono/Stereo",
+    "control": "Phattener"
+   },
+   {
+    "plugin": "Maserati B72 Stereo",
+    "control": "Phat Amount"
+   },
+   {
+    "plugin": "Maserati B72 Stereo",
+    "control": "Comp"
+   },
+   {
+    "plugin": "MaxxBass Stereo",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "PRS Archon Mono",
+    "control": "Clean / Gain Channel"
+   },
+   {
+    "plugin": "PRS Archon Mono/Stereo",
+    "control": "Channels"
+   },
+   {
+    "plugin": "PRS Archon Mono/Stereo",
+    "control": "Boost (6 вариантов)"
+   },
+   {
+    "plugin": "PRS V9 Mono",
+    "control": "Gain Structure"
+   },
+   {
+    "plugin": "PRS V9 Mono/Stereo",
+    "control": "Crunch Balance"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono",
+    "control": "Amp Choice (2)"
+   },
+   {
+    "plugin": "Voltage Amps Bass Stereo",
+    "control": "Amps (2)"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Mono",
+    "control": "Amp (5 моделей)"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Mono",
+    "control": "Clean / OD / Lead"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Stereo",
+    "control": "Amps (5)"
+   },
+   {
+    "plugin": "Dorrough Mono",
+    "control": "Meter Scale"
+   },
+   {
+    "plugin": "Dorrough Mono",
+    "control": "Peak / Average Balance"
+   },
+   {
+    "plugin": "Dorrough Stereo",
+    "control": "Window Size"
+   },
+   {
+    "plugin": "InPhase Live Mono",
+    "control": "Delay"
+   },
+   {
+    "plugin": "InPhase Live Stereo",
+    "control": "Delay L/R"
+   },
+   {
+    "plugin": "InPhase LT Live Mono",
+    "control": "Delay"
+   },
+   {
+    "plugin": "InPhase LT Live Stereo",
+    "control": "Delay (L/R)"
+   },
+   {
+    "plugin": "InPhase LT Mono",
+    "control": "Delay"
+   },
+   {
+    "plugin": "InPhase LT Mono",
+    "control": "Polarity"
+   },
+   {
+    "plugin": "InPhase LT Stereo",
+    "control": "Delay L/R"
+   },
+   {
+    "plugin": "InPhase LT Stereo",
+    "control": "Polarity"
+   },
+   {
+    "plugin": "InPhase Mono",
+    "control": "Delay"
+   },
+   {
+    "plugin": "PAZ- Frequency Mono",
+    "control": "Resolution / Smoothing"
+   },
+   {
+    "plugin": "PAZ- Frequency Mono",
+    "control": "Scale (dB)"
+   },
+   {
+    "plugin": "PAZ- Frequency Stereo",
+    "control": "Scale"
+   },
+   {
+    "plugin": "PAZ- Meters Mono",
+    "control": "Peak / RMS"
+   },
+   {
+    "plugin": "PAZ- Meters Mono",
+    "control": "Scale"
+   },
+   {
+    "plugin": "PAZ- Meters Stereo",
+    "control": "Scale"
+   },
+   {
+    "plugin": "PAZ- Position Stereo",
+    "control": "Balance Check"
+   },
+   {
+    "plugin": "PAZ- Position Stereo",
+    "control": "Scale"
+   },
+   {
+    "plugin": "VU Meter Mono",
+    "control": "Needle Ballistics"
+   },
+   {
+    "plugin": "VU Meter Mono",
+    "control": "Peak LED"
+   },
+   {
+    "plugin": "VU Meter Stereo",
+    "control": "Dual VU"
+   },
+   {
+    "plugin": "VU Meter Stereo",
+    "control": "Peak LEDs"
+   },
+   {
+    "plugin": "WLM Meter Mono",
+    "control": "LUFS (M/S/LT)"
+   },
+   {
+    "plugin": "WLM Meter Mono",
+    "control": "Target Settings"
+   },
+   {
+    "plugin": "WLM Meter Stereo",
+    "control": "Warning System"
+   },
+   {
+    "plugin": "WLM Plus Mono",
+    "control": "Target + Correct"
+   },
+   {
+    "plugin": "WLM Plus Mono",
+    "control": "Measure"
+   },
+   {
+    "plugin": "WLM Plus Mono",
+    "control": "Log"
+   },
+   {
+    "plugin": "WLM Plus Stereo",
+    "control": "LUFS Target"
+   },
+   {
+    "plugin": "WLM Plus Stereo",
+    "control": "Correction Gain"
+   },
+   {
+    "plugin": "WLM Plus Stereo",
+    "control": "True Peak Ceiling"
+   },
+   {
+    "plugin": "WLM Plus Stereo",
+    "control": "Measure + Log"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Mono",
+    "control": "ADT Delay"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Stereo",
+    "control": "Two Voices (A+B)"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Light Mono",
+    "control": "Noise / Cracke"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Light Mono",
+    "control": "Mechanics"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Light Stereo",
+    "control": "Noise + Mechanics"
+   },
+   {
+    "plugin": "C360 5.0",
+    "control": "Limiter Ceiling"
+   },
+   {
+    "plugin": "C360 5.1",
+    "control": "Built-in Limiter"
+   },
+   {
+    "plugin": "Dorrough360 5.0",
+    "control": "Scale / Reference"
+   },
+   {
+    "plugin": "Dorrough360 5.0",
+    "control": "Ballistics"
+   },
+   {
+    "plugin": "Dorrough360 5.0",
+    "control": "Layout"
+   },
+   {
+    "plugin": "Doubler2 Mono",
+    "control": "Voices (2)"
+   },
+   {
+    "plugin": "Doubler4 Mono/Stereo",
+    "control": "Voice Count / Setup"
+   },
+   {
+    "plugin": "Doubler4 Stereo",
+    "control": "Delay / Feedback"
+   },
+   {
+    "plugin": "Enigma Mono/Stereo",
+    "control": "Feedback Section"
+   },
+   {
+    "plugin": "IDR360 5.0",
+    "control": "Quantization"
+   },
+   {
+    "plugin": "IDR360 5.1",
+    "control": "Bit Depth"
+   },
+   {
+    "plugin": "IDR360 5.1",
+    "control": "Dither / Shaping"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.0",
+    "control": "Format Wrapping"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.0.2",
+    "control": "5.0.2 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.0.2",
+    "control": "Height Feed"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.0.4",
+    "control": "5.0.4 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.1",
+    "control": "5.1 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.1",
+    "control": "LFE Routing"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.1.2",
+    "control": "5.1.2 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.1.2",
+    "control": "Height Feed"
+   },
+   {
+    "plugin": "Immersive Wrapper 5.1.4",
+    "control": "5.1.4 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 6.0",
+    "control": "6.0 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 6.1",
+    "control": "6.1 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 6.1",
+    "control": "LFE Routing"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.0",
+    "control": "7.0 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.0.2",
+    "control": "7.0.2 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.0.2",
+    "control": "Height Feed"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.0.4",
+    "control": "7.0.4 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.0.6",
+    "control": "7.0.6 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.1",
+    "control": "7.1 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.1",
+    "control": "LFE Routing"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.1.2",
+    "control": "7.1.2 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.1.2",
+    "control": "Height Feed"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.1.4",
+    "control": "7.1.4 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 7.1.6",
+    "control": "7.1.6 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.0.4",
+    "control": "9.0.4 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.0.4",
+    "control": "Wide/Height Balance"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.0.6",
+    "control": "9.0.6 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.0.6",
+    "control": "Sphere Balance"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.1.4",
+    "control": "9.1.4 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.1.4",
+    "control": "Height/Wide Balance"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.1.6",
+    "control": "9.1.6 Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper 9.1.6",
+    "control": "Full-Sphere Balance"
+   },
+   {
+    "plugin": "Immersive Wrapper LCR",
+    "control": "LCR Layout"
+   },
+   {
+    "plugin": "Immersive Wrapper LCR",
+    "control": "Center Feed"
+   },
+   {
+    "plugin": "Immersive Wrapper Mono",
+    "control": "Polarity"
+   },
+   {
+    "plugin": "Immersive Wrapper Quad",
+    "control": "Quad Layout"
+   },
+   {
+    "plugin": "IR360 discrete Mono/5.0",
+    "control": "Discrete IR per Channel"
+   },
+   {
+    "plugin": "IR360 eff discrete 5.0",
+    "control": "Efficient Engine"
+   },
+   {
+    "plugin": "IR360 eff discrete 5.1",
+    "control": "Discrete IR Set"
+   },
+   {
+    "plugin": "IR360 eff discrete Stereo/5.0",
+    "control": "Efficient Engine"
+   },
+   {
+    "plugin": "IR360 eff s.field Stereo/5.0",
+    "control": "Sound Field IR"
+   },
+   {
+    "plugin": "IR360 sound field 5.0",
+    "control": "Channel Balance"
+   },
+   {
+    "plugin": "IR360 sound field Mono/5.0",
+    "control": "Field IR"
+   },
+   {
+    "plugin": "LFE360 5.1",
+    "control": "Monitor / Solo"
+   },
+   {
+    "plugin": "LoAir 5.0/5.1",
+    "control": "LFE Creation"
+   },
+   {
+    "plugin": "LoAir 5.1",
+    "control": "LFE / Channel Routing"
+   },
+   {
+    "plugin": "M360 Manager 5.0",
+    "control": "Format Management"
+   },
+   {
+    "plugin": "M360 Manager 5.0/5.1",
+    "control": "Chain Coordination"
+   },
+   {
+    "plugin": "M360 Manager 5.0/5.1",
+    "control": "Global Controls"
+   },
+   {
+    "plugin": "M360 Manager 5.1",
+    "control": "5.1 Chain Setup"
+   },
+   {
+    "plugin": "M360 Manager 5.1",
+    "control": "LFE Path"
+   },
+   {
+    "plugin": "MetaFilter Mono",
+    "control": "Resonance"
+   },
+   {
+    "plugin": "MetaFilter Mono/Stereo",
+    "control": "Cutoff / Res"
+   },
+   {
+    "plugin": "MetaFlanger Stereo",
+    "control": "Effect + Delay"
+   },
+   {
+    "plugin": "MondoMod Mono",
+    "control": "AM (тремоло)"
+   },
+   {
+    "plugin": "MondoMod Mono",
+    "control": "FM (вибрато)"
+   },
+   {
+    "plugin": "MondoMod Mono",
+    "control": "Rotation (пан)"
+   },
+   {
+    "plugin": "MondoMod Mono/Stereo",
+    "control": "AM / FM / Rotation"
+   },
+   {
+    "plugin": "MondoMod Stereo",
+    "control": "Rotation (авто-пан)"
+   },
+   {
+    "plugin": "MondoMod Stereo",
+    "control": "AM / FM Depth"
+   },
+   {
+    "plugin": "Morphoder Mono",
+    "control": "Formant Shift"
+   },
+   {
+    "plugin": "Morphoder Mono",
+    "control": "Carrier (синт)"
+   },
+   {
+    "plugin": "Morphoder Mono",
+    "control": "Pitch"
+   },
+   {
+    "plugin": "Morphoder Mono/Stereo",
+    "control": "Vocoder Bands"
+   },
+   {
+    "plugin": "MV360 5.1",
+    "control": "LFE Path"
+   },
+   {
+    "plugin": "OVox Mono/Stereo",
+    "control": "Internal Synth (8 голосов)"
+   },
+   {
+    "plugin": "OVox Mono/Stereo",
+    "control": "Arpeggiator + Note Mapper"
+   },
+   {
+    "plugin": "OVox Stereo",
+    "control": "Resynthesis Core"
+   },
+   {
+    "plugin": "R360 5.1",
+    "control": "Sound Params"
+   },
+   {
+    "plugin": "S360 Imager 5.0",
+    "control": "Distance Panning"
+   },
+   {
+    "plugin": "S360 Imager 5.0",
+    "control": "Imaging Controls"
+   },
+   {
+    "plugin": "S360 Imager 5.0",
+    "control": "Format (5.0)"
+   },
+   {
+    "plugin": "S360 Imager 5.1",
+    "control": "Distance / Position"
+   },
+   {
+    "plugin": "S360 Panner Mono/5.0",
+    "control": "Surround Panning"
+   },
+   {
+    "plugin": "S360 Panner Mono/5.1",
+    "control": "Panning Path"
+   },
+   {
+    "plugin": "S360 Panner Mono/5.1",
+    "control": "LFE Routing"
+   },
+   {
+    "plugin": "S360 Panner Stereo/5.1",
+    "control": "LFE + Distance"
+   },
+   {
+    "plugin": "Spherix Limiter 7.1.2",
+    "control": "Dither"
+   },
+   {
+    "plugin": "Spherix Limiter 7.1.4",
+    "control": "Dither"
+   },
+   {
+    "plugin": "UM225 Stereo/5.0",
+    "control": "Upmix Balance"
+   },
+   {
+    "plugin": "UM226 Stereo/5.1",
+    "control": "LFE LoAir"
+   },
+   {
+    "plugin": "WLM Meter 5.0",
+    "control": "Momentary / Short / Long Term"
+   },
+   {
+    "plugin": "WLM Meter 5.0",
+    "control": "Format (5.0)"
+   },
+   {
+    "plugin": "WLM Meter 5.1",
+    "control": "Loudness Readouts"
+   },
+   {
+    "plugin": "WLM Meter 5.1",
+    "control": "True Peak + LFE"
+   },
+   {
+    "plugin": "WLM Meter 5.1",
+    "control": "Log"
+   },
+   {
+    "plugin": "WLM Meter 5.1",
+    "control": "Format"
+   },
+   {
+    "plugin": "WLM Plus 5.0",
+    "control": "Measure + Correct"
+   },
+   {
+    "plugin": "WLM Plus 5.0",
+    "control": "LUFS Targets"
+   },
+   {
+    "plugin": "WLM Plus 5.0",
+    "control": "True Peak Limit"
+   },
+   {
+    "plugin": "WLM Plus 5.0",
+    "control": "Log / Report"
+   },
+   {
+    "plugin": "WLM Plus 5.1",
+    "control": "Correction"
+   },
+   {
+    "plugin": "WLM Plus 5.1",
+    "control": "M/S/LT + TP"
+   },
+   {
+    "plugin": "WLM Plus 5.1",
+    "control": "LFE Inclusion"
+   },
+   {
+    "plugin": "WLM Plus 5.1",
+    "control": "Logging"
+   },
+   {
+    "plugin": "H-Reverb long 5.0",
+    "control": "Multitap"
+   },
+   {
+    "plugin": "H-Reverb long 5.1",
+    "control": "5.1 Balance"
+   },
+   {
+    "plugin": "H-Reverb long Mono",
+    "control": "Diffusion"
+   },
+   {
+    "plugin": "H-Reverb long Stereo/5.1",
+    "control": "Center/Rear + LFE"
+   },
+   {
+    "plugin": "H-Reverb Mono",
+    "control": "Diffusion / Density"
+   },
+   {
+    "plugin": "H-Reverb Mono/5.0",
+    "control": "Format Routing"
+   },
+   {
+    "plugin": "IR-L efficient Stereo",
+    "control": "IR Choice"
+   },
+   {
+    "plugin": "IR-L efficient Stereo",
+    "control": "Efficient Engine"
+   },
+   {
+    "plugin": "IR-L full Stereo",
+    "control": "IR Load"
+   },
+   {
+    "plugin": "IR-L full Stereo",
+    "control": "Full-Quality Engine"
+   },
+   {
+    "plugin": "IR-L Mono",
+    "control": "Dry / Wet"
+   },
+   {
+    "plugin": "IR1 full Stereo",
+    "control": "Gain Envelope"
+   },
+   {
+    "plugin": "IR1 Mono",
+    "control": "IR Browser"
+   },
+   {
+    "plugin": "IR1 Mono/Stereo",
+    "control": "Decorrelation Degree"
+   },
+   {
+    "plugin": "IRLive Mono",
+    "control": "Mission-Critical Controls"
+   },
+   {
+    "plugin": "IRLive Mono/Stereo",
+    "control": "Quick Controls"
+   },
+   {
+    "plugin": "Magma Springs Stereo",
+    "control": "Damping"
+   },
+   {
+    "plugin": "RVerb Stereo",
+    "control": "Damping"
+   },
+   {
+    "plugin": "Space Rider Mono/Stereo",
+    "control": "Rider A→B"
+   },
+   {
+    "plugin": "Space Rider Stereo",
+    "control": "Effects Chain"
+   },
+   {
+    "plugin": "Space Rider Stereo",
+    "control": "Rider Automation"
+   },
+   {
+    "plugin": "Space Rider Stereo",
+    "control": "Ping-Pong / Mod"
+   },
+   {
+    "plugin": "TrueVerb Mono",
+    "control": "Early Reflections"
+   },
+   {
+    "plugin": "TrueVerb Stereo",
+    "control": "ER Balance"
+   },
+   {
+    "plugin": "TrueVerb Stereo",
+    "control": "Direct Off (на сенде)"
+   },
+   {
+    "plugin": "Abbey Road J37 Tape Stereo",
+    "control": "Hiss / Noise"
+   },
+   {
+    "plugin": "Berzerk Distortion Mono",
+    "control": "10 Distortion Shapes"
+   },
+   {
+    "plugin": "Kramer Tape Mono",
+    "control": "Slap Delay"
+   },
+   {
+    "plugin": "Kramer Tape Stereo",
+    "control": "Slap Echo"
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "control": "Beauty / Beast / Transformer"
+   },
+   {
+    "plugin": "Magma BB Tubes Stereo",
+    "control": "Beauty → Beast → Transformer"
+   },
+   {
+    "plugin": "MannyM Distortion Stereo",
+    "control": "Distortion Amount"
+   },
+   {
+    "plugin": "MDMX Fuzz Mono",
+    "control": "Octave Up/Down"
+   },
+   {
+    "plugin": "MDMX Fuzz Stereo",
+    "control": "Fuzz Gain"
+   },
+   {
+    "plugin": "MDMX Fuzz Stereo",
+    "control": "Octave + Temperature"
+   },
+   {
+    "plugin": "MDMX OverDrive Mono",
+    "control": "Soft Clip"
+   },
+   {
+    "plugin": "MultiMod Rack Mono",
+    "control": "Effect Slots"
+   },
+   {
+    "plugin": "MultiMod Rack Mono/Stereo",
+    "control": "Slots + Order"
+   },
+   {
+    "plugin": "MultiMod Rack Stereo",
+    "control": "Effects Chain"
+   },
+   {
+    "plugin": "MultiMod Rack Stereo",
+    "control": "Sync"
+   },
+   {
+    "plugin": "NLS Buss Mono",
+    "control": "Console Choice (3)"
+   },
+   {
+    "plugin": "NLS Buss Mono",
+    "control": "Noise (on/off)"
+   },
+   {
+    "plugin": "NLS Channel Mono",
+    "control": "Channel Assign"
+   },
+   {
+    "plugin": "NLS Channel Mono",
+    "control": "Console Choice"
+   },
+   {
+    "plugin": "NLS Channel Stereo",
+    "control": "Channel / Console"
+   },
+   {
+    "plugin": "Youlean Loudness Meter 2",
+    "control": "Resize / UI"
+   },
+   {
+    "plugin": "Ozone 12 Impact",
+    "control": "Crossover"
+   },
+   {
+    "plugin": "Ozone 12 Imager",
+    "control": "Crossover"
+   }
+  ],
+  "thin_desc": [
+   {
+    "plugin": "Filter MINI",
+    "len": 55
+   },
+   {
+    "plugin": "Pre TridA",
+    "len": 50
+   },
+   {
+    "plugin": "Pre V76",
+    "len": 48
+   },
+   {
+    "plugin": "Rev LX-24",
+    "len": 55
+   },
+   {
+    "plugin": "Rev PLATE-140",
+    "len": 47
+   },
+   {
+    "plugin": "Bassknob - Trivium",
+    "len": 55
+   },
+   {
+    "plugin": "BASSROOM",
+    "len": 59
+   },
+   {
+    "plugin": "LIMITER",
+    "len": 56
+   },
+   {
+    "plugin": "Octaver",
+    "len": 54
+   },
+   {
+    "plugin": "VST Connect Monitor",
+    "len": 54
+   },
+   {
+    "plugin": "MonoDelay",
+    "len": 40
+   },
+   {
+    "plugin": "MultiTap Delay",
+    "len": 59
+   },
+   {
+    "plugin": "PingPongDelay",
+    "len": 57
+   },
+   {
+    "plugin": "Gate",
+    "len": 48
+   },
+   {
+    "plugin": "Limiter",
+    "len": 56
+   },
+   {
+    "plugin": "MidiGate",
+    "len": 59
+   },
+   {
+    "plugin": "VSTDynamics",
+    "len": 58
+   },
+   {
+    "plugin": "GEQ-10",
+    "len": 47
+   },
+   {
+    "plugin": "GEQ-30",
+    "len": 52
+   },
+   {
+    "plugin": "SMPTEGenerator",
+    "len": 55
+   },
+   {
+    "plugin": "TestGenerator",
+    "len": 59
+   },
+   {
+    "plugin": "Flanger",
+    "len": 59
+   },
+   {
+    "plugin": "Metalizer",
+    "len": 56
+   },
+   {
+    "plugin": "Mix6To2",
+    "len": 46
+   },
+   {
+    "plugin": "Mix8To2",
+    "len": 46
+   },
+   {
+    "plugin": "MonoToStereo",
+    "len": 50
+   },
+   {
+    "plugin": "Phaser",
+    "len": 49
+   },
+   {
+    "plugin": "Rotary",
+    "len": 52
+   },
+   {
+    "plugin": "Tremolo",
+    "len": 52
+   },
+   {
+    "plugin": "Vibrato",
+    "len": 59
+   },
+   {
+    "plugin": "Distortion",
+    "len": 52
+   },
+   {
+    "plugin": "SoftClipper",
+    "len": 53
+   },
+   {
+    "plugin": "VST Bass Amp",
+    "len": 54
+   },
+   {
+    "plugin": "Impress3",
+    "len": 59
+   },
+   {
+    "plugin": "LAxLimit4",
+    "len": 51
+   },
+   {
+    "plugin": "SLM2V2",
+    "len": 58
+   },
+   {
+    "plugin": "gEQ12V4",
+    "len": 44
+   },
+   {
+    "plugin": "sTiltV2",
+    "len": 43
+   },
+   {
+    "plugin": "dpMeter5",
+    "len": 45
+   },
+   {
+    "plugin": "TBPAMeter",
+    "len": 42
+   },
+   {
+    "plugin": "TBPAVolume",
+    "len": 56
+   },
+   {
+    "plugin": "ST1V2",
+    "len": 53
+   },
+   {
+    "plugin": "GSatPlus",
+    "len": 42
+   },
+   {
+    "plugin": "TBPAClip",
+    "len": 54
+   },
+   {
+    "plugin": "ValhallaSpaceModulator",
+    "len": 55
+   },
+   {
+    "plugin": "Neutron 5 Gate",
+    "len": 45
+   },
+   {
+    "plugin": "Ozone 12 Impact",
+    "len": 50
+   },
+   {
+    "plugin": "Ozone 12 Maximizer",
+    "len": 53
+   },
+   {
+    "plugin": "Ozone 12 Spectral Shaper",
+    "len": 54
+   },
+   {
+    "plugin": "Ozone 12 Vintage Limiter",
+    "len": 54
+   },
+   {
+    "plugin": "Ozone 12 Vintage Tape",
+    "len": 46
+   },
+   {
+    "plugin": "Neutron 5 Equalizer",
+    "len": 57
+   },
+   {
+    "plugin": "Ozone 12 Equalizer",
+    "len": 56
+   },
+   {
+    "plugin": "Ozone 12 Match EQ",
+    "len": 42
+   },
+   {
+    "plugin": "Ozone 12 Stabilizer",
+    "len": 43
+   },
+   {
+    "plugin": "Ozone 12 Vintage EQ",
+    "len": 56
+   },
+   {
+    "plugin": "Neutron 5 Exciter",
+    "len": 58
+   },
+   {
+    "plugin": "Ozone 12 Exciter",
+    "len": 56
+   }
+  ],
+  "mixed_alpha": [],
+  "double_space": [],
+  "space_punct": [],
+  "no_space_comma": [],
+  "dup_word": [],
+  "long_sentence": [
+   {
+    "plugin": "Abbey Road TG Mastering Chain",
+    "field": "what",
+    "n": 40,
+    "head": "Модульный мастеринг-чейн по EMI TG12410 (Waves): модули Input, TG12412"
+   },
+   {
+    "plugin": "bx_masterdesk / Classic",
+    "field": "what",
+    "n": 34,
+    "head": "Аналоговый мастеринг-чейн в одном плагине (Brainworx): Volume → компре"
+   },
+   {
+    "plugin": "Ozone 12 suite",
+    "field": "what",
+    "n": 34,
+    "head": "Полный мастеринг-комплект iZotope Ozone 12: цепочка модулей (EQ, Dynam"
+   },
+   {
+    "plugin": "bx_console AMEK 9099",
+    "field": "what",
+    "n": 35,
+    "head": "Эмуляция канала Amek 9098i (Руперт Нив, «Artistry in Analogue») с TMT:"
+   },
+   {
+    "plugin": "bx_console British Class A",
+    "field": "what",
+    "n": 34,
+    "head": "Канальный стрип British Class A — классическая британская консоль 60–7"
+   },
+   {
+    "plugin": "Ultimate Snare",
+    "field": "what",
+    "n": 33,
+    "head": "Обработчик снейра (The Ultimate Production): семь ручек — Heat (сатура"
+   },
+   {
+    "plugin": "Maserati ACG",
+    "field": "what",
+    "n": 33,
+    "head": "«Дизайнер акустической гитары» Tony Maserati (Waves): два режима — ACG"
+   },
+   {
+    "plugin": "bx_refinement / V3",
+    "field": "diff",
+    "n": 35,
+    "head": "Против FabFilter Pro-Q 3 (динамическая полоса): Pro-Q 3 — универсальны"
+   },
+   {
+    "plugin": "Waves Clarity Vx",
+    "field": "what",
+    "n": 34,
+    "head": "Нейросетевое удаление шума из вокала/речи (Waves) в реальном времени: "
+   },
+   {
+    "plugin": "Waves Berzerk",
+    "field": "what",
+    "n": 33,
+    "head": "«Дикий, безумный, творческий» дисторшн Waves: 10 оригинальных форм, De"
+   },
+   {
+    "plugin": "Soundtoys PrimalTap",
+    "field": "what",
+    "n": 34,
+    "head": "Эмуляция и переосмысление Lexicon Prime Time Model 93 (1978): ретро ци"
+   },
+   {
+    "plugin": "Unfiltered Audio Sandman Pro",
+    "field": "what",
+    "n": 34,
+    "head": "Творческий дилей-«манглер» (Unfiltered Audio): шесть режимов задержки "
+   },
+   {
+    "plugin": "FabFilter Timeless 3",
+    "field": "what",
+    "n": 36,
+    "head": "Ленточный дилей FabFilter: две линии задержки (5 мс–5 с на канал) с ле"
+   },
+   {
+    "plugin": "Scheps 73",
+    "field": "what",
+    "n": 37,
+    "head": "Эмуляция EQ и преампа Neve 1073 (юнит Andrew Scheps): три полосы с фик"
+   },
+   {
+    "plugin": "FabFilter Pro-Q 3",
+    "field": "diff",
+    "n": 40,
+    "head": "Против AMEK EQ 200 и Maag EQ4: Pro-Q 3 — хирургический универсальный и"
+   },
+   {
+    "plugin": "TH-U / TH-U Premium",
+    "field": "what",
+    "n": 39,
+    "head": "Гигантская экосистема гитарного звука Overloud: 89 моделей усилителей,"
+   },
+   {
+    "plugin": "RIR",
+    "field": "what",
+    "n": 34,
+    "head": "IR-плеер/микшер кабинетов Overloud: загрузка и смешение импульсных отк"
+   },
+   {
+    "plugin": "RoundTrip",
+    "field": "what",
+    "n": 33,
+    "head": "Полный аналоговый маршрут Tokyo Speirs в одном плагине: преамп → канал"
+   },
+   {
+    "plugin": "Soundtoys Decapitator",
+    "field": "what",
+    "n": 48,
+    "head": "Сатуратор с пятью моделями реального железа: A — ламповская электроник"
+   },
+   {
+    "plugin": "FabFilter Pro-Q 4",
+    "field": "what",
+    "n": 35,
+    "head": "Эталонный параметрический EQ, четвёртое поколение: до 24 полос, режимы"
+   },
+   {
+    "plugin": "Delay ETERNITY",
+    "field": "diff",
+    "n": 35,
+    "head": "Против ValhallaDelay: MusicRadar прямо сравнивает — Eternity ближе к с"
+   },
+   {
+    "plugin": "Comp FET-76",
+    "field": "diff",
+    "n": 33,
+    "head": "Против Waves CLA-76 Black / Blue: обе — эмуляции 1176, у Arturia добав"
+   },
+   {
+    "plugin": "Comp TUBE-STA",
+    "field": "diff",
+    "n": 33,
+    "head": "Против Waves CLA-2A: CLA-2A — оптический компрессор, быстрее и проще х"
+   },
+   {
+    "plugin": "Pre 1973",
+    "field": "diff",
+    "n": 43,
+    "head": "Против Pre TridA и Pre V76 — один и тот же формат «преамп плюс EQ», но"
+   },
+   {
+    "plugin": "Bus TRANSIENT",
+    "field": "what",
+    "n": 35,
+    "head": "Оригинальный транзиент-шейпер Arturia (2025) для шин и полных миксов: "
+   },
+   {
+    "plugin": "Efx REFRACT",
+    "field": "what",
+    "n": 38,
+    "head": "Плагин Arturia на движке super unison: до восьми стерео-голосов, расст"
+   },
+   {
+    "plugin": "Flanger BL-20",
+    "field": "why",
+    "n": 33,
+    "head": "Рафинированный фленжер вместо привычного «реактивного» свиста: Sound O"
+   },
+   {
+    "plugin": "Bus EXCITER-104",
+    "field": "what",
+    "n": 34,
+    "head": "Оригинальный эксайтер Arturia (FX Collection 5, 104-й в честь Aphex Au"
+   },
+   {
+    "plugin": "AmpKnob - RevC",
+    "field": "what",
+    "n": 33,
+    "head": "Первая «одноручка» Bogren Digital (Jens Bogren): культовый хайгейн-амп"
+   },
+   {
+    "plugin": "IRDX Studio",
+    "field": "what",
+    "n": 40,
+    "head": "IR-лоадер Bogren Digital с технологией IRDX: графический микшер смешив"
+   },
+   {
+    "plugin": "MLC S_Zero 100",
+    "field": "what",
+    "n": 33,
+    "head": "Компонент-версия Ampknob MLC S_Zero 100 (Bogren Digital): симуляция ус"
+   },
+   {
+    "plugin": "MLC S_Zero 100",
+    "field": "why",
+    "n": 33,
+    "head": "Три канала в одной ручке: низкий Gain — Channel 1 (чистый и искристый "
+   },
+   {
+    "plugin": "LIMITER",
+    "field": "what",
+    "n": 38,
+    "head": "Умный мастеринг-лимитер Mastering the Mix: анализирует музыку и подска"
+   },
+   {
+    "plugin": "STEREOVAULT",
+    "field": "what",
+    "n": 33,
+    "head": "Всеобъемлющий стерео-инструмент Mastering the Mix: шесть вкладок обраб"
+   },
+   {
+    "plugin": "STEREOVAULT",
+    "field": "why",
+    "n": 41,
+    "head": "Ширина, которая держится в моно: Production Expert — каждое движение в"
+   },
+   {
+    "plugin": "MIXROOM",
+    "field": "what",
+    "n": 33,
+    "head": "EQ для середины и верха (от 320 Гц) от Mastering The Mix: 3D-интерфейс"
+   },
+   {
+    "plugin": "Archetype Nolly X",
+    "field": "what",
+    "n": 41,
+    "head": "Обновление Archetype: Nolly от Neural DSP: четыре амп-хеда Nolly (Clea"
+   },
+   {
+    "plugin": "Archetype Petrucci X",
+    "field": "what",
+    "n": 34,
+    "head": "Обновление Archetype: Petrucci: те же четыре амп-характера Dream Theat"
+   },
+   {
+    "plugin": "Archetype Tim Henson X",
+    "field": "what",
+    "n": 34,
+    "head": "Обновление Archetype: Tim Henson: редизайн UI, Multivoicer-синтезатор "
+   },
+   {
+    "plugin": "Mantra",
+    "field": "what",
+    "n": 41,
+    "head": "Вокальный процессор Neural DSP (первый не-гитарный плагин компании): с"
+   },
+   {
+    "plugin": "Gem OTD-2",
+    "field": "what",
+    "n": 33,
+    "head": "Gem-рекреация ADA STD-1 Stereo Tapped Delay (любимец Allan Holdsworth)"
+   },
+   {
+    "plugin": "Gem Comp G",
+    "field": "what",
+    "n": 33,
+    "head": "Gem-эмуляция SSL G-серийного шинного компрессора от Overloud: классиче"
+   },
+   {
+    "plugin": "TH-U",
+    "field": "what",
+    "n": 44,
+    "head": "Крупнейшая коллекция гитарно-басовых моделей в одном плагине Overloud:"
+   },
+   {
+    "plugin": "TH-U",
+    "field": "why",
+    "n": 33,
+    "head": "Риг на любой вкус: Rekkerd — модули топ-уровня, комбинация моделей, сн"
+   },
+   {
+    "plugin": "fiedler audio stage",
+    "field": "why",
+    "n": 45,
+    "head": "Моно-совместимая магия: Bobby Owsinski — «не только M/S: Haas-задержки"
+   },
+   {
+    "plugin": "Lindell 69 Channel",
+    "field": "why",
+    "n": 35,
+    "head": "Классик-рок в канале: Gearspace — «верхняя полка гладкая там, где Neve"
+   },
+   {
+    "plugin": "Lindell 80 Channel",
+    "field": "why",
+    "n": 38,
+    "head": "Тёплый Neve-канал: Reddit — «Lindell 80 — отличный Neve channel strip»"
+   },
+   {
+    "plugin": "Mixland Vac Attack",
+    "field": "why",
+    "n": 39,
+    "head": "Сливочность от Грэмми-миксера: Gerhard Westphalen — «уровень сливочнос"
+   },
+   {
+    "plugin": "Unfiltered Audio Bass Mint",
+    "field": "why",
+    "n": 33,
+    "head": "Чистый саб одним движением: Reddit — «с cutoff до упора вниз, strength"
+   },
+   {
+    "plugin": "Unfiltered Audio Needlepoint",
+    "field": "what",
+    "n": 34,
+    "head": "Винильная симуляция Unfiltered Audio Needlepoint: физическое моделиров"
+   },
+   {
+    "plugin": "Unfiltered Audio Needlepoint",
+    "field": "why",
+    "n": 35,
+    "head": "Лучшая винил-эмуляция рынка: Reddit — «это действительно лучший винил-"
+   },
+   {
+    "plugin": "Unfiltered Audio Tails",
+    "field": "what",
+    "n": 36,
+    "head": "Реверб с BT Unfiltered Audio TAILS: автоматически вычищает транзиенты "
+   },
+   {
+    "plugin": "Unfiltered Audio Tails",
+    "field": "why",
+    "n": 41,
+    "head": "Чистый хвост без диссонанса: Gearspace — «чистый reverb-decay без мета"
+   },
+   {
+    "plugin": "bx_delay2500",
+    "field": "why",
+    "n": 40,
+    "head": "Тулбокс креативных эхо: Reddit — «блестит на чистых цифровых дилеях, а"
+   },
+   {
+    "plugin": "bx_pulsar",
+    "field": "why",
+    "n": 38,
+    "head": "Привлекательные алгоритмы: Synth Anatomy — «интерфейс в духе bx_aura, "
+   },
+   {
+    "plugin": "Unfiltered Audio Sandman",
+    "field": "why",
+    "n": 38,
+    "head": "Свежий взгляд на дилей-лупинг: MusicRadar 4.5/5 — «от ритмического луп"
+   },
+   {
+    "plugin": "bx_glue",
+    "field": "why",
+    "n": 36,
+    "head": "Ещё один компрессор — да: KVR — «ожидал разочарования, а он звучит дов"
+   },
+   {
+    "plugin": "bx_limiter True Peak",
+    "field": "why",
+    "n": 34,
+    "head": "Феноменальный контроль: MusicTech 9/10 — «феноменальный плагин, сочета"
+   },
+   {
+    "plugin": "bx_XL V3",
+    "field": "why",
+    "n": 38,
+    "head": "Громко и прозрачно: Plugin Alliance — «разделение кика от остального м"
+   },
+   {
+    "plugin": "elysia alpha compressor V2",
+    "field": "why",
+    "n": 38,
+    "head": "Открытие M/S: Reddit — «этот плагин наконец открыл мне, как правильно "
+   },
+   {
+    "plugin": "HUM Audio Devices LAAL",
+    "field": "why",
+    "n": 39,
+    "head": "Лимитер с жизнью: Gearspace — «ставлю перед цифровым лимитером, он дел"
+   },
+   {
+    "plugin": "Kiive XTComp",
+    "field": "why",
+    "n": 36,
+    "head": "Классика с современным вкусом: Koen Heldens (XXXTentacion) — «режимы д"
+   },
+   {
+    "plugin": "Lindell 902 De-esser",
+    "field": "why",
+    "n": 43,
+    "head": "Плавающий де-эссер: покупатели PA — «ставится на вокальные ауксы и set"
+   },
+   {
+    "plugin": "Lindell MBC",
+    "field": "why",
+    "n": 41,
+    "head": "Король рок-н-ролльной шинной компрессии: Ian Schreier (10 лет на API V"
+   },
+   {
+    "plugin": "NEOLD U2A",
+    "field": "why",
+    "n": 33,
+    "head": "Сердце T4B открыто: midi-audio-expert — «U2A даёт доступ к сердцу маги"
+   },
+   {
+    "plugin": "Pro Audio DSP DSM V3",
+    "field": "why",
+    "n": 38,
+    "head": "believable результат: Plugin Alliance — «Dynamic Spectrum Mapping даёт"
+   },
+   {
+    "plugin": "Shadow Hills Class A Mastering Comp",
+    "field": "what",
+    "n": 35,
+    "head": "Class A-версия легендарного мастеринг-компрессора Shadow Hills: двухст"
+   },
+   {
+    "plugin": "Shadow Hills Class A Mastering Comp",
+    "field": "why",
+    "n": 47,
+    "head": "Глубина и размер: Plugin Alliance — «в суровых сравнительных тестах Cl"
+   },
+   {
+    "plugin": "SPL De-Verb Plus",
+    "field": "why",
+    "n": 36,
+    "head": "Сухость одной ручкой: покупатели PA (4.7/5, 46 отзывов) — «на шине с д"
+   },
+   {
+    "plugin": "Vertigo VSS-2",
+    "field": "what",
+    "n": 34,
+    "head": "Канал-стрип Vertigo VSS-2 — «Greatest Hits» мюнхенского Vertigo Sound:"
+   },
+   {
+    "plugin": "Vertigo VSS-2",
+    "field": "why",
+    "n": 51,
+    "head": "Один из главных претендентов: Mixonline — «если бы мне нужно было выбр"
+   },
+   {
+    "plugin": "bx_refinement",
+    "field": "why",
+    "n": 41,
+    "head": "Стереть зуд: UAD-покупатели — «оркестровые семплы, струнные, перкуссия"
+   },
+   {
+    "plugin": "AMEK EQ 250",
+    "field": "why",
+    "n": 41,
+    "head": "Аналог в мастере: Lord Reverb (4.4/5) — THD выше 50 % на басу добавляе"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-Q",
+    "field": "why",
+    "n": 51,
+    "head": "Мост между аналогом и цифрой: Gearspace — «massive passive-esque звук "
+   },
+   {
+    "plugin": "bx_2098 EQ",
+    "field": "what",
+    "n": 37,
+    "head": "Консольный EQ Brainworx bx_2098 — модель Amek 9098 (дизайн Руперта Нив"
+   },
+   {
+    "plugin": "bx_2098 EQ",
+    "field": "why",
+    "n": 49,
+    "head": "Британская классика в деталях: midi-audio-expert — «ввод секции — трим"
+   },
+   {
+    "plugin": "bx_boom",
+    "field": "why",
+    "n": 41,
+    "head": "Спасение плохого кика: Sound On Sound — «спас плохо записанный кик без"
+   },
+   {
+    "plugin": "bx_boom V3",
+    "field": "why",
+    "n": 43,
+    "head": "Немедленные результаты: Gearspace — «очень хорошо: мгновенный результа"
+   },
+   {
+    "plugin": "bx_console AMEK 200",
+    "field": "why",
+    "n": 41,
+    "head": "Тайный соус сверху справа: Magnetic Magazine — «THD-модуль — электрост"
+   },
+   {
+    "plugin": "bx_digital V3 mix",
+    "field": "why",
+    "n": 33,
+    "head": "V2 был лучшим M/S-процессором: UAD-отзывы — «V3 — поезд в рай: нотч-фи"
+   },
+   {
+    "plugin": "bx_enhancer",
+    "field": "why",
+    "n": 35,
+    "head": "Улучшение любого источника: Mixonline — «полезен на басу, электро- и а"
+   },
+   {
+    "plugin": "bx_hybrid V2",
+    "field": "what",
+    "n": 35,
+    "head": "Чистый параметрический EQ Brainworx bx_hybrid V2: 11 полос (полки, HP/"
+   },
+   {
+    "plugin": "bx_hybrid V2 mix",
+    "field": "why",
+    "n": 34,
+    "head": "Канальный вариант: Equipboard — «посвящённые моно и стерео версии с M/"
+   },
+   {
+    "plugin": "bx_masterdesk",
+    "field": "why",
+    "n": 38,
+    "head": "Мгновенный мастеринг: MusicRadar — «высококачественная мастеринг-цепь "
+   },
+   {
+    "plugin": "bx_masterdesk Pro",
+    "field": "why",
+    "n": 43,
+    "head": "Без нейросетей: Mixonline — «Glue и Clipper добавляют впечатляющий ана"
+   },
+   {
+    "plugin": "bx_masterdesk True Peak",
+    "field": "why",
+    "n": 33,
+    "head": "Новый алгоритм от самого Дирка Ульриха: MusicMixPros — «M/S-секция одн"
+   },
+   {
+    "plugin": "bx_panEQ",
+    "field": "why",
+    "n": 34,
+    "head": "Не может ни один другой плагин: Production Expert — «представьте EQ кр"
+   },
+   {
+    "plugin": "elysia museq Master",
+    "field": "why",
+    "n": 37,
+    "head": "Сладость и естественность верха: SonicScoop — «верх очень лёгкий, но н"
+   },
+   {
+    "plugin": "elysia niveau filter",
+    "field": "why",
+    "n": 36,
+    "head": "Гениальная простота: Equipboard 4.2/5 — «когда нужен только tilt — это"
+   },
+   {
+    "plugin": "Harris Doyle Natalus DSCEQ",
+    "field": "why",
+    "n": 39,
+    "head": "Музыкальный характер-EQ: Willie Green — «хирургические EQ должны быть "
+   },
+   {
+    "plugin": "Knif Audio Soma",
+    "field": "why",
+    "n": 34,
+    "head": "Кусок железа в DAW: Thom Wettstein — «железо больше и добродушнее, пла"
+   },
+   {
+    "plugin": "Lindell EQ825",
+    "field": "why",
+    "n": 37,
+    "head": "Редкость в DAW: Plugin Alliance — «один из самых редких и желанных мас"
+   },
+   {
+    "plugin": "Lindell TE-100",
+    "field": "why",
+    "n": 36,
+    "head": "Немецкая винтажная лампа: KVR — «стереопара стоила бы $7000; очень муз"
+   },
+   {
+    "plugin": "LTL Chop Shop EQ",
+    "field": "why",
+    "n": 33,
+    "head": "Первый плагин сухого микса: покупатели PA (4.8/5) — «после уровней и п"
+   },
+   {
+    "plugin": "Maag EQ2",
+    "field": "what",
+    "n": 35,
+    "head": "Двухполосный EQ Maag EQ2: одна выбираемая мид-полоса (8 частот от 10 Г"
+   },
+   {
+    "plugin": "Millennia NSEQ-2",
+    "field": "why",
+    "n": 43,
+    "head": "Две личности одного агрегата: Soundprank — «если вы фанат Pultec — это"
+   },
+   {
+    "plugin": "NEOLD RZ062",
+    "field": "why",
+    "n": 42,
+    "head": "Sweetest EQ: KVR VELLTONE — «самый сладкий EQ: старый школьный hardwar"
+   },
+   {
+    "plugin": "Noveltech Character",
+    "field": "why",
+    "n": 36,
+    "head": "Авто-улучшение без нонсенса: Soundprank — «современный эксайтер и тон-"
+   },
+   {
+    "plugin": "Noveltech Vocal Enhancer",
+    "field": "why",
+    "n": 42,
+    "head": "Ближайшее к кнопке «сделать лучше»: Paul White (SOS) — «осветляет прия"
+   },
+   {
+    "plugin": "SPL EQ Ranger Plus",
+    "field": "why",
+    "n": 39,
+    "head": "181 модуль в стойке: Plugin Boutique — «как 181 разных 500-серии модул"
+   },
+   {
+    "plugin": "SPL Free Ranger",
+    "field": "why",
+    "n": 33,
+    "head": "Бесплатный вкус SPL: Audiofanzine — «SPL отдаёт плагин, чтобы показать"
+   },
+   {
+    "plugin": "SPL Passeq Single",
+    "field": "why",
+    "n": 52,
+    "head": "Пассивная мощь: Plugin Alliance — «самый мощный пассивный EQ на планет"
+   },
+   {
+    "plugin": "SPL Vitalizer MK2-T",
+    "field": "why",
+    "n": 34,
+    "head": "Voodoo-box стерео-шины: покупатели PA — «добавляет то, что трудно объя"
+   },
+   {
+    "plugin": "SPL Vitalizer MK3-T",
+    "field": "what",
+    "n": 34,
+    "head": "Следующее поколение Vitalizer — SPL Vitalizer MK3-T: свежее Brainworx-"
+   },
+   {
+    "plugin": "SPL Vitalizer MK3-T",
+    "field": "why",
+    "n": 38,
+    "head": "От кувалды к ювелиру: покупатели UAD — «предыдущий — кувалда, этот — ю"
+   },
+   {
+    "plugin": "Swivel Audio HitStrip",
+    "field": "why",
+    "n": 38,
+    "head": "Всё в одном окне: Sound On Sound — «24 полосы, динамический EQ, транзи"
+   },
+   {
+    "plugin": "TOMO Audiolabs LISA",
+    "field": "why",
+    "n": 49,
+    "head": "Оружие мастеринг-инженера: Michael Romanowski (Grammy) — «мощный динам"
+   },
+   {
+    "plugin": "bx_meter",
+    "field": "why",
+    "n": 33,
+    "head": "Жить без него не могу: Audiofanzine 5/5 — «использую на мастер-шине дл"
+   },
+   {
+    "plugin": "bx_tuner",
+    "field": "why",
+    "n": 39,
+    "head": "Тюн без нервной иглы: Integraudio — «полная хроматическая настройка, B"
+   },
+   {
+    "plugin": "bx_bluechorus2",
+    "field": "why",
+    "n": 38,
+    "head": "Лучшая модель иконки: KVR 5/5 — «десятилетия назад у меня была настоящ"
+   },
+   {
+    "plugin": "Swivel Audio Spread",
+    "field": "why",
+    "n": 33,
+    "head": "Мурашки от ширины: Gearspace — «стерео-соло с расширением на длинных н"
+   },
+   {
+    "plugin": "THX Spatial Creator",
+    "field": "why",
+    "n": 46,
+    "head": "Забудьте про авто-пан: Chris Liebing — «звуки летают сквозь и над, за "
+   },
+   {
+    "plugin": "bx_aura",
+    "field": "why",
+    "n": 38,
+    "head": "Гейт, который не звучит металлически: KVR — «драйв, гейт (лучший, что "
+   },
+   {
+    "plugin": "bx_rooMS",
+    "field": "why",
+    "n": 40,
+    "head": "Вокал просто шире: TapeOp — «150–200 % добавляют голосу фантастический"
+   },
+   {
+    "plugin": "elysia karacter mix",
+    "field": "why",
+    "n": 46,
+    "head": "Специи для ванильных треков: Review Revival — «значения 1–3 дают прекр"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-2MS",
+    "field": "why",
+    "n": 37,
+    "head": "Лучший ламповый сатуратор: Mix Online (Rich Tozzoli) — «лучший тюб-сат"
+   },
+   {
+    "plugin": "bx_bassdude",
+    "field": "why",
+    "n": 36,
+    "head": "Винтажный ответ для баса и гитары: Pluginerds — «откликается как насто"
+   },
+   {
+    "plugin": "bx_megadual",
+    "field": "why",
+    "n": 37,
+    "head": "Instant killer: Audiofanzine — «мгновенно для целевых звуков (рок/мета"
+   },
+   {
+    "plugin": "bx_megasingle",
+    "field": "why",
+    "n": 36,
+    "head": "Самая полная бесплатная дверь в Rectifier: midi-audio-expert — «массив"
+   },
+   {
+    "plugin": "bx_metal2",
+    "field": "why",
+    "n": 38,
+    "head": "Метал-зона в целом: Everything Recording — «точная эмуляция стандартно"
+   },
+   {
+    "plugin": "bx_rockergain100",
+    "field": "why",
+    "n": 51,
+    "head": "Самая естественная Orange: KVR 5/5 — «органично и естественно звучащие"
+   },
+   {
+    "plugin": "bx_rockrack V3 Player",
+    "field": "why",
+    "n": 43,
+    "head": "Соперник high-end DSP: Making a Scene — «восемь гитарных и басовых уси"
+   },
+   {
+    "plugin": "bx_subsynth",
+    "field": "why",
+    "n": 42,
+    "head": "Плагин лучше железа: vi-control — «у меня есть dbx 120XP в железе — вп"
+   },
+   {
+    "plugin": "bx_yellowdrive",
+    "field": "why",
+    "n": 41,
+    "head": "Лучшая версия любимца: KVR 5/5 — «лучшая плагинная версия одной из мои"
+   },
+   {
+    "plugin": "elysia karacter master",
+    "field": "why",
+    "n": 47,
+    "head": "Недооценённый заменитель лимитера: Lord Reverb — «Master заточен под п"
+   },
+   {
+    "plugin": "elysia phils cascade",
+    "field": "why",
+    "n": 51,
+    "head": "Culture vulture на стероидах: Gearspace — «между 5–25 % параллельно за"
+   },
+   {
+    "plugin": "Fuchs Overdrive Supreme 50",
+    "field": "why",
+    "n": 34,
+    "head": "Легенда D-стиля: покупатели PA — «естественно, органично, отлично реаг"
+   },
+   {
+    "plugin": "Gallien Krueger 800RB",
+    "field": "why",
+    "n": 35,
+    "head": "Классика чистого баса: TalkBass — «попробовал 14-дневный триал и купил"
+   },
+   {
+    "plugin": "Kiive Tape Face",
+    "field": "why",
+    "n": 34,
+    "head": "Последняя лента, которая понадобится: Gearspace — «для тёплого аналого"
+   },
+   {
+    "plugin": "Looptrotter SA2RATE2",
+    "field": "why",
+    "n": 33,
+    "head": "Магия тонкостей: Ludvig Cimbrelius — «для микс- или мастер-шины — ближ"
+   },
+   {
+    "plugin": "NEOLD BIG AL",
+    "field": "why",
+    "n": 42,
+    "head": "Радио-эра в кубе: покупатели PA — «дисторшн складывается сам в себя пр"
+   },
+   {
+    "plugin": "NEOLD WARBLE",
+    "field": "why",
+    "n": 45,
+    "head": "Вайб винтажной ленты: Mat Mainhard — «65 пресетов показывают, сколько "
+   },
+   {
+    "plugin": "SPL Machine Head",
+    "field": "what",
+    "n": 37,
+    "head": "Ленточная эмуляция SPL Machine Head: независимые Drive-сатурация и HF "
+   },
+   {
+    "plugin": "SPL Machine Head",
+    "field": "why",
+    "n": 36,
+    "head": "Лента невиданной высоты: Mixonline — «на первом же прослушивании: OMG,"
+   },
+   {
+    "plugin": "Suhr SE100",
+    "field": "what",
+    "n": 33,
+    "head": "Гитарный усилитель Suhr SE100: хот-род бутик-Marshall от Джона Сура — "
+   },
+   {
+    "plugin": "Suhr SE100",
+    "field": "why",
+    "n": 51,
+    "head": "Легендарный мод в DAW: Doug Aldrich (Whitesnake/DIO) — «пользуюсь этим"
+   },
+   {
+    "plugin": "THE OVEN",
+    "field": "what",
+    "n": 34,
+    "head": "Mojo-box Hendyamps THE OVEN от Маора Аппельбаума ($6500 железа) в плаг"
+   },
+   {
+    "plugin": "THE OVEN",
+    "field": "why",
+    "n": 40,
+    "head": "Лучший мастеринг-плагин 2022 по Mathew Vaughan (9/10) — «не ещё один E"
+   },
+   {
+    "plugin": "Unfiltered Audio Indent 2",
+    "field": "what",
+    "n": 35,
+    "head": "Стройная сатурация Unfiltered Audio Indent 2: десять алгоритмов клиппи"
+   },
+   {
+    "plugin": "Unfiltered Audio lo-fi-af",
+    "field": "why",
+    "n": 43,
+    "head": "Уникальная эстетика деградации: Databroth — «spectral-модуль сам по се"
+   },
+   {
+    "plugin": "VST Connect PRO",
+    "field": "why",
+    "n": 35,
+    "head": "Студийное качество на расстоянии: MusicRadar — главнейшее преимущество"
+   },
+   {
+    "plugin": "Black Valve",
+    "field": "why",
+    "n": 33,
+    "head": "Тепло в двух движениях: PCMag — новый Black Valve добавляет теплоту и "
+   },
+   {
+    "plugin": "Brickwall Limiter",
+    "field": "what",
+    "n": 34,
+    "head": "Кирпичный лимитер Cubase: быстрая атака срезает самые короткие пики бе"
+   },
+   {
+    "plugin": "Expander",
+    "field": "what",
+    "n": 35,
+    "head": "Широкополосный экспандер Cubase: снижает уровень сигнала ниже порога, "
+   },
+   {
+    "plugin": "Maximizer",
+    "field": "what",
+    "n": 38,
+    "head": "Громкостной инструмент Cubase: два режима Classic (легкая версия обычн"
+   },
+   {
+    "plugin": "MidiGate",
+    "field": "what",
+    "n": 34,
+    "head": "MIDI-управляемый гейт Cubase: открывается MIDI-нотами вместо уровня си"
+   },
+   {
+    "plugin": "Squasher",
+    "field": "what",
+    "n": 35,
+    "head": "Многополосный компрессор Cubase 11: до трёх полос с раздельными вверх-"
+   },
+   {
+    "plugin": "EQ-P1A",
+    "field": "why",
+    "n": 33,
+    "head": "Аналоговый цвет в стоке: MusicTech Cubase 13 — EQ-P1A и EQ-M5, пара па"
+   },
+   {
+    "plugin": "Frequency",
+    "field": "what",
+    "n": 40,
+    "head": "Флагманский EQ Cubase (Frequency 2): 8 полностью параметрических полос"
+   },
+   {
+    "plugin": "StudioEQ",
+    "field": "why",
+    "n": 33,
+    "head": "Простая четвёрка, которая работает: форум — StudioEQ для базовых резов"
+   },
+   {
+    "plugin": "VST Bass Amp",
+    "field": "what",
+    "n": 37,
+    "head": "Басовая стойка Cubase, зеркальная VST Amp Rack: страницы Pre-Effects, "
+   },
+   {
+    "plugin": "LF Max Punch",
+    "field": "why",
+    "n": 35,
+    "head": "Глубина и удар внизу спектра: Audiofanzine — заполняет нижний конец, т"
+   },
+   {
+    "plugin": "BMS",
+    "field": "what",
+    "n": 33,
+    "head": "Плагин бас-менеджмента Voxengo для surround: извлекает и обрабатывает "
+   },
+   {
+    "plugin": "PHA-979",
+    "field": "why",
+    "n": 37,
+    "head": "Фаза после тайминга: User Guide — фазовое выравнивание — второй шаг по"
+   },
+   {
+    "plugin": "OVC-128",
+    "field": "why",
+    "n": 33,
+    "head": "Чистые пики и громкость: KVR — клиппер, который рекомендуют всем, без "
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Stereo",
+    "field": "why",
+    "n": 35,
+    "head": "Вибе и винтаж: Mixonline — «впечатлён: гибкий порядок сигнала, режимы "
+   },
+   {
+    "plugin": "Maserati DRM Mono",
+    "field": "why",
+    "n": 44,
+    "head": "Замена цепей: Mixonline — «DRM великолепен в превращении скучных мёртв"
+   },
+   {
+    "plugin": "Vocal Rider Mono",
+    "field": "why",
+    "n": 39,
+    "head": "Классика, всё ещё стоит: Resoundsound — «Vocal Rider водит уровень вок"
+   },
+   {
+    "plugin": "Clarity Vx Mono",
+    "field": "why",
+    "n": 33,
+    "head": "Быстрое спасение: Gearspace — «убрал помеху на 95 % без серьёзных арте"
+   },
+   {
+    "plugin": "Abbey Road EMI TG12345 Ch Stereo",
+    "field": "why",
+    "n": 36,
+    "head": "Не могу писать барабаны без него: Sweetwater — «в байпасе барабанный м"
+   },
+   {
+    "plugin": "Abbey Road Studio 3 Stereo",
+    "field": "why",
+    "n": 38,
+    "head": "Лучше решения в банках: SuperHeroSamples — «значительно меньше усталос"
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Mono",
+    "field": "why",
+    "n": 34,
+    "head": "Параллельный подъём: Gearspace 3/5 — «отправил кики и снейры в AUX на "
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Stereo",
+    "field": "why",
+    "n": 37,
+    "head": "Ближе некуда к железу: KVR — «по моему слуху очень (!) близко к железн"
+   },
+   {
+    "plugin": "CLA Nx Stereo",
+    "field": "why",
+    "n": 42,
+    "head": "Надёжный перенос миксов: Mixonline — «хотите симулировать прослушивани"
+   },
+   {
+    "plugin": "Doppler Mono/Stereo",
+    "field": "why",
+    "n": 34,
+    "head": "Единственный в своём роде: Designing Sound — «основан на реальности и "
+   },
+   {
+    "plugin": "MannyM TripleD Mono",
+    "field": "why",
+    "n": 35,
+    "head": "Просто превосходен: Gearspace — «Triple D — просто superb; не видел мн"
+   },
+   {
+    "plugin": "Scheps Omni Channel 2 Mono",
+    "field": "why",
+    "n": 33,
+    "head": "Чанковый звук Шепса: Sweetwater — «PRE берёт торт: Saturation и Thump "
+   },
+   {
+    "plugin": "SSL EV2 Channel Mono",
+    "field": "why",
+    "n": 33,
+    "head": "Новая классика: Reddit — «EV2 — новейший и лучший (!), но у него 56 сэ"
+   },
+   {
+    "plugin": "Sub Align Mono",
+    "field": "why",
+    "n": 37,
+    "head": "Спаситель маленьких площадок: Waves — «компактные PA с раздельными саб"
+   },
+   {
+    "plugin": "Torque Mono",
+    "field": "why",
+    "n": 35,
+    "head": "Как крутить лаги: MusicRadar — «ретюнит барабаны с прозрачностью, недо"
+   },
+   {
+    "plugin": "Waves Gemstones Mono/Stereo",
+    "field": "why",
+    "n": 34,
+    "head": "Стомпбокс-простота: SOS — «Gems — стопка креативных эффектов со просто"
+   },
+   {
+    "plugin": "Waves Tune Real-Time Mono",
+    "field": "why",
+    "n": 35,
+    "head": "Быстрый и лёгкий: dxt3r — «низкий CPU — огромное преимущество при вока"
+   },
+   {
+    "plugin": "Abbey Road RS124 Mono",
+    "field": "why",
+    "n": 39,
+    "head": "Классика в каждом дубле: Sound On Sound — «оба режима добавляют телу и"
+   },
+   {
+    "plugin": "dbx-160 Stereo",
+    "field": "why",
+    "n": 33,
+    "head": "Барабанный король: SOS — «о нём говорят как о барабанном компрессоре —"
+   },
+   {
+    "plugin": "MV2 Mono",
+    "field": "why",
+    "n": 34,
+    "head": "Чистое волшебство: Sweetwater 5/5 — «не буду мастерить без него: кажды"
+   },
+   {
+    "plugin": "MV2 Stereo",
+    "field": "why",
+    "n": 33,
+    "head": "Гуманизация вокала и речи: Equipboard — «эффективен на шёпотном вокале"
+   },
+   {
+    "plugin": "Abbey Road RS56 Passive EQ Mono",
+    "field": "why",
+    "n": 34,
+    "head": "Маслянистая музыкальность: AudioDeluxe 5/5 — «на группах и шинах — but"
+   },
+   {
+    "plugin": "PuigTec EQP1A Mono",
+    "field": "why",
+    "n": 42,
+    "head": "Секретный соус низа: Audiofanzine — «уникальная функция ослабления и п"
+   },
+   {
+    "plugin": "VEQ3 Mono",
+    "field": "why",
+    "n": 37,
+    "head": "Сладкие низ-миды: Gearspace — «VEQ3 — Neve 1073/1081/1084 с чистым лин"
+   },
+   {
+    "plugin": "Bass Rider Live Mono",
+    "field": "why",
+    "n": 33,
+    "head": "Ровный бас без компрессии: Sweetwater 4.5/5 — «автоматически ведёт уро"
+   },
+   {
+    "plugin": "PRS Archon Mono",
+    "field": "why",
+    "n": 36,
+    "head": "Гнев и чистота: Guitar Interactive 5* — «Archon современнее прочих: чи"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Mono",
+    "field": "why",
+    "n": 33,
+    "head": "Больше, чем треск: Gearspace — «лучшая эмуляция винила из существующих"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Stereo",
+    "field": "why",
+    "n": 36,
+    "head": "Красивейшие верхние: KVR — «единственный плагин, дающий винил-звук, ко"
+   },
+   {
+    "plugin": "Doubler4 Mono",
+    "field": "why",
+    "n": 34,
+    "head": "Бэки и синты в объём: Pro Audio Files — «до четырёх копий, per-voice: "
+   },
+   {
+    "plugin": "IR1 Mono/Stereo",
+    "field": "why",
+    "n": 36,
+    "head": "Не роскошь, а инструмент: Sweetwater — «сотни, если не тысячи бесплатн"
+   },
+   {
+    "plugin": "Space Rider Mono/Stereo",
+    "field": "why",
+    "n": 37,
+    "head": "Расцвет на концах фраз: SOS — «Space Rider расширяет дакинг до полной "
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "why",
+    "n": 36,
+    "head": "Восторг пользователей: Waves 4.7/5 (989 отзывов) — «невероятно затягив"
+   },
+   {
+    "plugin": "Magma BB Tubes Stereo",
+    "field": "why",
+    "n": 37,
+    "head": "Шинный фаворит: Gearspace — «тонкие дозы творят чудеса на микс-шине, у"
+   },
+   {
+    "plugin": "Ozone 12 Stabilizer",
+    "field": "why",
+    "n": 39,
+    "head": "Тональная стабильность и клей: Visuals Producer — вместо выравнивания "
+   },
+   {
+    "plugin": "Ozone 12 Vintage EQ",
+    "field": "why",
+    "n": 34,
+    "head": "Винтажное тепло низа и верха без клиничности: macProVideo — фирменная "
+   },
+   {
+    "plugin": "Unfiltered Audio Dent 2",
+    "field": "why",
+    "n": 42,
+    "head": "Сжимать, расщеплять, уничтожать на уровне волнового цикла: KVR — «перв"
+   }
+  ],
+  "english_run": [
+   {
+    "plugin": "Busboy",
+    "field": "diff",
+    "run": "Mixdown Online Bus Ride"
+   },
+   {
+    "plugin": "bx_masterdesk / Classic",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Chain"
+   },
+   {
+    "plugin": "CLA MixDown",
+    "field": "what",
+    "run": "set it and forget it"
+   },
+   {
+    "plugin": "Ozone 12 suite",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Chain"
+   },
+   {
+    "plugin": "CLA Guitar",
+    "field": "diff",
+    "run": "Eddie Kramer Guitar Channel"
+   },
+   {
+    "plugin": "JJP Guitar",
+    "field": "diff",
+    "run": "Eddie Kramer Guitar Channel"
+   },
+   {
+    "plugin": "GilderVox",
+    "field": "diff",
+    "run": "Canvas Audio Double Dare"
+   },
+   {
+    "plugin": "HVX Chain",
+    "field": "what",
+    "run": "Hollywood Vocal FX Chain"
+   },
+   {
+    "plugin": "VxBx",
+    "field": "diff",
+    "run": "ive Audio HVX Chain"
+   },
+   {
+    "plugin": "Sssh",
+    "field": "what",
+    "run": "No Work On Monday"
+   },
+   {
+    "plugin": "Waves Clarity Vx",
+    "field": "diff",
+    "run": "iZotope RX Spectral De-noise"
+   },
+   {
+    "plugin": "Waves Clarity Vx",
+    "field": "diff",
+    "run": "Waves Clarity Vx DeReverb"
+   },
+   {
+    "plugin": "Waves DeBreath",
+    "field": "diff",
+    "run": "iZotope RX Spectral De-noise"
+   },
+   {
+    "plugin": "Waves W43",
+    "field": "diff",
+    "run": "iZotope RX Spectral De-noise"
+   },
+   {
+    "plugin": "Unfiltered Audio BYOME",
+    "field": "what",
+    "run": "Build Your Own Modular Effect"
+   },
+   {
+    "plugin": "Soundtoys PrimalTap",
+    "field": "what",
+    "run": "Lexicon Prime Time Model"
+   },
+   {
+    "plugin": "EchoBoy Jr",
+    "field": "why",
+    "run": "Tastes great and less filling"
+   },
+   {
+    "plugin": "Manny Marroquin Delay",
+    "field": "diff",
+    "run": "Manny Marroquin Triple D"
+   },
+   {
+    "plugin": "Kramer PIE Compressor",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Ozone Vintage Compressor",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Millennia TCL-2",
+    "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Waves CLA-2A",
+    "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Shadow Hills Mastering Compressor",
+    "field": "diff",
+    "run": "Shadow Hills Dual Vandergraph"
+   },
+   {
+    "plugin": "Dangerous Compressor",
+    "field": "hear",
+    "run": "True Stereo Dual Detector"
+   },
+   {
+    "plugin": "Lindell SBC",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Shadow Hills Dual Vandergraph",
+    "field": "diff",
+    "run": "Shadow Hills Mastering Compressor"
+   },
+   {
+    "plugin": "Ozone Match EQ",
+    "field": "diff",
+    "run": "Ozone Tonal Balance Control"
+   },
+   {
+    "plugin": "Abbey Road RS56",
+    "field": "what",
+    "run": "EQ Abbey Road RS"
+   },
+   {
+    "plugin": "Ozone Equalizer",
+    "field": "diff",
+    "run": "Waves Linear Phase EQ"
+   },
+   {
+    "plugin": "Tone King Imperial MKII",
+    "field": "what",
+    "run": "Tone King Imperial MKII"
+   },
+   {
+    "plugin": "Archetype: Tom Morello",
+    "field": "why",
+    "run": "Rage Against The Machine"
+   },
+   {
+    "plugin": "SubMass",
+    "field": "diff",
+    "run": "Ozone Low End Focus"
+   },
+   {
+    "plugin": "bx_boom / bx_boom V3",
+    "field": "diff",
+    "run": "JVAL Audio Kick Slammer"
+   },
+   {
+    "plugin": "Portable Mono Speaker Check",
+    "field": "diff",
+    "run": "Waves Abbey Road Studio"
+   },
+   {
+    "plugin": "Portable Mono Speaker Check",
+    "field": "diff",
+    "run": "Portable Mono Speaker Check"
+   },
+   {
+    "plugin": "Portable Mono Speaker Check",
+    "field": "diff",
+    "run": "WAVES Abbey Road Vinyl"
+   },
+   {
+    "plugin": "Soundtoys MicroShift",
+    "field": "diff",
+    "run": "Canvas Audio Double Dare"
+   },
+   {
+    "plugin": "Waves Renaissance Reverb",
+    "field": "diff",
+    "run": "Abbey Road Reverb Plates"
+   },
+   {
+    "plugin": "Abbey Road Chambers",
+    "field": "what",
+    "run": "Studio Two Abbey Road"
+   },
+   {
+    "plugin": "Abbey Road Chambers",
+    "field": "what",
+    "run": "Send Tape Echo Extension"
+   },
+   {
+    "plugin": "Greg Wells ToneCentric",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Maserati HMX",
+    "field": "diff",
+    "run": "Manny Marroquin Tone Shaper"
+   },
+   {
+    "plugin": "Soundtoys Radiator",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Monarch Tape Machine",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Overloud Gem Tapedesk",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "elysia karacter",
+    "field": "why",
+    "run": "icing on the cake"
+   },
+   {
+    "plugin": "Waves Abbey Road Saturator",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Bus FORCE",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Delay BRIGADE",
+    "field": "description",
+    "run": "EHX Deluxe Memory Man"
+   },
+   {
+    "plugin": "Comp DIODE-609",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Bus TRANSIENT",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "Tape J-37",
+    "field": "diff",
+    "run": "Waves Abbey Road J"
+   },
+   {
+    "plugin": "Zurich",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "REF SEND",
+    "field": "what",
+    "run": "Mastering the Mix REFERENCE"
+   },
+   {
+    "plugin": "Soldano SLO-100 X",
+    "field": "diff",
+    "run": "Fortin Nameless Suite X"
+   },
+   {
+    "plugin": "Archetype Nolly X",
+    "field": "diff",
+    "run": "Fortin Nameless Suite X"
+   },
+   {
+    "plugin": "Gem Comp G",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "fiedler audio stage",
+    "field": "why",
+    "run": "mono compatible stereo effects"
+   },
+   {
+    "plugin": "Lindell 69 Buss",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Mixland Vac Attack",
+    "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Mixland Vac Attack",
+    "field": "diff",
+    "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
+    "plugin": "Swivel Audio The Sauce",
+    "field": "what",
+    "run": "DJ Swivel The Sauce"
+   },
+   {
+    "plugin": "Unfiltered Audio Bass Mint",
+    "field": "what",
+    "run": "Unfiltered Audio Bass Mint"
+   },
+   {
+    "plugin": "Unfiltered Audio Tails",
+    "field": "what",
+    "run": "BT Unfiltered Audio TAILS"
+   },
+   {
+    "plugin": "bx_delay2500",
+    "field": "diff",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
+    "plugin": "bx_pulsar",
+    "field": "diff",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
+    "plugin": "Unfiltered Audio Instant Delay",
+    "field": "what",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
+    "plugin": "Unfiltered Audio Sandman",
+    "field": "diff",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
+    "plugin": "Acme Opticom XLA-3",
+    "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "AMEK Mastering Compressor",
+    "field": "diff",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
+    "plugin": "AMEK Mastering Compressor",
+    "field": "diff",
+    "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
+    "plugin": "Bettermaker Bus Compressor DSP",
+    "field": "diff",
+    "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
+    "plugin": "Bettermaker Bus Compressor DSP",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Bettermaker C502V DSP",
+    "field": "diff",
+    "run": "Bettermaker Bus Compressor DSP"
+   },
+   {
+    "plugin": "Bettermaker Mastering Compressor DS",
+    "field": "diff",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
+    "plugin": "bx_glue",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "elysia alpha compressor V2",
+    "field": "what",
+    "run": "elysia alpha compressor V"
+   },
+   {
+    "plugin": "elysia alpha master",
+    "field": "diff",
+    "run": "elysia alpha compressor V"
+   },
+   {
+    "plugin": "elysia alpha master",
+    "field": "diff",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
+    "plugin": "elysia alpha mix",
+    "field": "diff",
+    "run": "elysia alpha compressor V"
+   },
+   {
+    "plugin": "Lindell 254E",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Lindell 902 De-esser",
+    "field": "why",
+    "run": "Produce Like A Pro"
+   },
+   {
+    "plugin": "NEOLD U17",
+    "field": "diff",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
+    "plugin": "NEOLD U2A",
+    "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Pro Audio DSP DSM V3",
+    "field": "what",
+    "run": "Pro Audio DSP DSM V"
+   },
+   {
+    "plugin": "Shadow Hills OptoMax",
+    "field": "diff",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
+    "plugin": "SPL Attacker Plus",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL De-Verb Plus",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL DrumXchanger",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL Mo-Verb Plus",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL Transient Designer Plus",
+    "field": "what",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "Swivel Audio Click Boom",
+    "field": "what",
+    "run": "Swivel Audio Click Boom"
+   },
+   {
+    "plugin": "Swivel Audio Click Boom",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "Vertigo VSS-2",
+    "field": "diff",
+    "run": "Magma Channel Strip Mono"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-Q",
+    "field": "what",
+    "run": "EQ Black Box HG-Q"
+   },
+   {
+    "plugin": "bx_boom",
+    "field": "diff",
+    "run": "Unfiltered Audio Bass Mint"
+   },
+   {
+    "plugin": "bx_dynEQ V2 Mono",
+    "field": "why",
+    "run": "extremely flexible for track processing"
+   },
+   {
+    "plugin": "LTL Chop Shop EQ",
+    "field": "what",
+    "run": "EQ Louder Than Liftoff"
+   },
+   {
+    "plugin": "SPL EQ Ranger Plus",
+    "field": "what",
+    "run": "EQ SPL EQ Ranger Plus"
+   },
+   {
+    "plugin": "SPL Free Ranger",
+    "field": "what",
+    "run": "EQ SPL Free Ranger"
+   },
+   {
+    "plugin": "SPL Free Ranger",
+    "field": "diff",
+    "run": "SPL EQ Ranger Plus"
+   },
+   {
+    "plugin": "TOMO Audiolabs LISA",
+    "field": "what",
+    "run": "EQ TOMO Audiolabs LISA"
+   },
+   {
+    "plugin": "bx_crispytuner",
+    "field": "diff",
+    "run": "Swivel Audio The Sauce"
+   },
+   {
+    "plugin": "bx_meter",
+    "field": "why",
+    "run": "TT Dynamic Range Meter"
+   },
+   {
+    "plugin": "Bettermaker BM60",
+    "field": "diff",
+    "run": "Bettermaker Bus Compressor DSP"
+   },
+   {
+    "plugin": "Bettermaker BM60",
+    "field": "diff",
+    "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
+    "plugin": "bx_subsynth",
+    "field": "diff",
+    "run": "Unfiltered Audio Bass Mint"
+   },
+   {
+    "plugin": "elysia phils cascade",
+    "field": "diff",
+    "run": "Black Box Analog Design HG-Q"
+   },
+   {
+    "plugin": "Friedman DS40",
+    "field": "what",
+    "run": "Friedman Dirty Shirley DS"
+   },
+   {
+    "plugin": "LTL SILVER BULLET mk2",
+    "field": "what",
+    "run": "Louder Than Liftoff Silver Bullet mk"
+   },
+   {
+    "plugin": "Suhr SE100",
+    "field": "hear",
+    "run": "Mendel bij de Leij"
+   },
+   {
+    "plugin": "THE OVEN",
+    "field": "what",
+    "run": "Mojo-box Hendyamps THE OVEN"
+   },
+   {
+    "plugin": "THE OVEN",
+    "field": "diff",
+    "run": "Black Box Analog Design HG-Q"
+   },
+   {
+    "plugin": "VST Connect Monitor",
+    "field": "diff",
+    "run": "VST Connect CUE Mix"
+   },
+   {
+    "plugin": "VST Connect SE",
+    "field": "diff",
+    "run": "VST Connect CUE Mix"
+   },
+   {
+    "plugin": "EnvelopeShaper",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "MidiGate",
+    "field": "what",
+    "run": "Hold Mode Note On"
+   },
+   {
+    "plugin": "Tube Compressor",
+    "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "StudioEQ",
+    "field": "why",
+    "run": "Studio EQ is awesome"
+   },
+   {
+    "plugin": "StudioEQ",
+    "field": "why",
+    "run": "rd party most of the time"
+   },
+   {
+    "plugin": "AmbiConverter",
+    "field": "diff",
+    "run": "Renderer for Dolby Atmos"
+   },
+   {
+    "plugin": "Mix8To2",
+    "field": "diff",
+    "run": "Renderer for Dolby Atmos"
+   },
+   {
+    "plugin": "Renderer for Dolby Atmos",
+    "field": "why",
+    "run": "Renderer for Dolby Atmos"
+   },
+   {
+    "plugin": "Drumformer",
+    "field": "hear",
+    "run": "gluey with a ping"
+   },
+   {
+    "plugin": "CRTIV Tape Bus",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Live Mono",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Mono"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Live Mono",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Live Stereo"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Live Stereo",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Stereo"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Live Stereo",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Live Mono"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Live Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Mono",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Stereo"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Mono",
+    "field": "diff",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Stereo",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Mono"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Abbey Road TG Meter Bridge Mono",
+    "field": "diff",
+    "run": "Abbey Road TG Meter Bridge Stereo"
+   },
+   {
+    "plugin": "Abbey Road TG Meter Bridge Stereo",
+    "field": "diff",
+    "run": "Abbey Road TG Meter Bridge Mono"
+   },
+   {
+    "plugin": "Butch Vig Vocals Mono",
+    "field": "diff",
+    "run": "Butch Vig Vocals Stereo"
+   },
+   {
+    "plugin": "Butch Vig Vocals Stereo",
+    "field": "diff",
+    "run": "Butch Vig Vocals Mono"
+   },
+   {
+    "plugin": "CLA MixDown Mono",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "CLA MixDown Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "CLA Vocals Mono/Stereo",
+    "field": "diff",
+    "run": "Butch Vig Vocals Mono"
+   },
+   {
+    "plugin": "CLA Vocals Stereo",
+    "field": "why",
+    "run": "one size fits all"
+   },
+   {
+    "plugin": "CLA Vocals Stereo",
+    "field": "diff",
+    "run": "Butch Vig Vocals Stereo"
+   },
+   {
+    "plugin": "EKramer VC Mono/Stereo",
+    "field": "diff",
+    "run": "Butch Vig Vocals Mono"
+   },
+   {
+    "plugin": "GW VoiceCentric Stereo",
+    "field": "diff",
+    "run": "Butch Vig Vocals Stereo"
+   },
+   {
+    "plugin": "JJP-Cymb-Perc Stereo",
+    "field": "diff",
+    "run": "Aphex Vintage Exciter Stereo"
+   },
+   {
+    "plugin": "Maserati DRM Mono",
+    "field": "what",
+    "run": "Maserati DRM Drum Slammer"
+   },
+   {
+    "plugin": "Maserati GRP Mono",
+    "field": "what",
+    "run": "Maserati GRP Group Processor"
+   },
+   {
+    "plugin": "Maserati GRP Mono",
+    "field": "diff",
+    "run": "MannyM Tone Shaper Mono"
+   },
+   {
+    "plugin": "Maserati GRP Stereo",
+    "field": "diff",
+    "run": "MannyM Tone Shaper Stereo"
+   },
+   {
+    "plugin": "Sync Vx",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Vocal Rider Live Mono",
+    "field": "diff",
+    "run": "Vocal Rider Live Stereo"
+   },
+   {
+    "plugin": "Vocal Rider Live Stereo",
+    "field": "diff",
+    "run": "Vocal Rider Live Mono"
+   },
+   {
+    "plugin": "Vocal Rider Mono",
+    "field": "diff",
+    "run": "Vocal Rider Live Mono"
+   },
+   {
+    "plugin": "Vocal Rider Stereo",
+    "field": "diff",
+    "run": "Vocal Rider Live Stereo"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Mono",
+    "field": "what",
+    "run": "Clarity Vx DeReverb Pro"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Mono",
+    "field": "diff",
+    "run": "Clarity Vx Pro Mono"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Stereo",
+    "field": "what",
+    "run": "Clarity Vx DeReverb Pro"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Stereo",
+    "field": "diff",
+    "run": "Clarity Vx Pro Stereo"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Clarity Vx Mono",
+    "field": "diff",
+    "run": "Clarity Vx Pro Mono"
+   },
+   {
+    "plugin": "Clarity Vx Pro Stereo",
+    "field": "diff",
+    "run": "Clarity Vx Pro Mono"
+   },
+   {
+    "plugin": "Abbey Road EMI TG12345 Ch Mono",
+    "field": "diff",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Abbey Road EMI TG12345 Ch Stereo",
+    "field": "diff",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Abbey Road EMI TG12345 Ch Stereo",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Stereo"
+   },
+   {
+    "plugin": "Abbey Road REDD.17 Stereo",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Stereo"
+   },
+   {
+    "plugin": "Abbey Road REDD.37.51 Stereo",
+    "field": "diff",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Mono",
+    "field": "diff",
+    "run": "Aphex Vintage Exciter Stereo"
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Stereo",
+    "field": "diff",
+    "run": "Aphex Vintage Exciter Mono"
+   },
+   {
+    "plugin": "AudioTrack Stereo",
+    "field": "diff",
+    "run": "Magma Channel Strip Stereo"
+   },
+   {
+    "plugin": "CLA EchoSphere Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Plates Stereo"
+   },
+   {
+    "plugin": "CLA EchoSphere Stereo",
+    "field": "why",
+    "run": "in-one slap delay and plate reverb"
+   },
+   {
+    "plugin": "CLA EchoSphere Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "CLA Epic Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "CLA MixHub Lite Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "CLA MixHub Mono",
+    "field": "diff",
+    "run": "CLA MixHub Lite Mono"
+   },
+   {
+    "plugin": "CLA MixHub Mono",
+    "field": "diff",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "CLA MixHub Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "CLA Unplugged Mono/Stereo",
+    "field": "why",
+    "run": "great on a send"
+   },
+   {
+    "plugin": "CLA Unplugged Mono/Stereo",
+    "field": "diff",
+    "run": "Butch Vig Vocals Mono"
+   },
+   {
+    "plugin": "CLA Unplugged Stereo",
+    "field": "why",
+    "run": "great on a send"
+   },
+   {
+    "plugin": "CLA Unplugged Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "IDX Intelligent Dynamics Mono",
+    "field": "diff",
+    "run": "IDX Intelligent Dynamics Stereo"
+   },
+   {
+    "plugin": "IDX Intelligent Dynamics Mono",
+    "field": "diff",
+    "run": "IDX LIVE Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "IDX Intelligent Dynamics Stereo",
+    "field": "diff",
+    "run": "IDX Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "IDX Intelligent Dynamics Stereo",
+    "field": "diff",
+    "run": "IDX LIVE Intelligent Dynamics Stere"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Mono",
+    "field": "diff",
+    "run": "IDX Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Mono",
+    "field": "diff",
+    "run": "IDX LIVE Intelligent Dynamics Stere"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Stere",
+    "field": "diff",
+    "run": "IDX Intelligent Dynamics Stereo"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Stere",
+    "field": "diff",
+    "run": "IDX LIVE Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "Lofi Space Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Magma Channel Strip Mono",
+    "field": "what",
+    "run": "Magma Tube Channel Strip"
+   },
+   {
+    "plugin": "Magma Channel Strip Mono",
+    "field": "diff",
+    "run": "Magma Channel Strip Stereo"
+   },
+   {
+    "plugin": "Magma Channel Strip Stereo",
+    "field": "what",
+    "run": "Magma Tube Channel Strip"
+   },
+   {
+    "plugin": "Magma Channel Strip Stereo",
+    "field": "diff",
+    "run": "Magma Channel Strip Mono"
+   },
+   {
+    "plugin": "Magma Channel Strip Stereo",
+    "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "MannyM Tone Shaper Mono",
+    "field": "diff",
+    "run": "MannyM Tone Shaper Stereo"
+   },
+   {
+    "plugin": "MannyM Tone Shaper Stereo",
+    "field": "diff",
+    "run": "MannyM Tone Shaper Mono"
+   },
+   {
+    "plugin": "Maserati HMX Mono/Stereo",
+    "field": "what",
+    "run": "Maserati HMX Harmonics Generator"
+   },
+   {
+    "plugin": "Maserati HMX Mono/Stereo",
+    "field": "diff",
+    "run": "Aphex Vintage Exciter Mono"
+   },
+   {
+    "plugin": "NX 5.1/Stereo",
+    "field": "diff",
+    "run": "Nx Ocean Way Nashville Stereo"
+   },
+   {
+    "plugin": "NX 7.1/Stereo",
+    "field": "diff",
+    "run": "Nx Germano Studios Stereo"
+   },
+   {
+    "plugin": "Nx Germano Studios 5.1/Stereo",
+    "field": "diff",
+    "run": "Nx Germano Studios Stereo"
+   },
+   {
+    "plugin": "Nx Germano Studios 5.1/Stereo",
+    "field": "diff",
+    "run": "Nx Ocean Way Nashville Stereo"
+   },
+   {
+    "plugin": "Nx Germano Studios Stereo",
+    "field": "diff",
+    "run": "Nx Ocean Way Nashville Stereo"
+   },
+   {
+    "plugin": "NX Mono/Stereo",
+    "field": "diff",
+    "run": "Nx Ocean Way Nashville Stereo"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "what",
+    "run": "Nx Ocean Way Nashville"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "diff",
+    "run": "Nx Germano Studios Stereo"
+   },
+   {
+    "plugin": "NX Stereo",
+    "field": "diff",
+    "run": "Nx Germano Studios Stereo"
+   },
+   {
+    "plugin": "OneKnob Brighter Stereo",
+    "field": "diff",
+    "run": "Aphex Vintage Exciter Stereo"
+   },
+   {
+    "plugin": "OneKnob Driver Stereo",
+    "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "OneKnob Pressure Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Retro Fi Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Stereo"
+   },
+   {
+    "plugin": "Scheps Omni Channel 2 Stereo",
+    "field": "diff",
+    "run": "Magma Channel Strip Stereo"
+   },
+   {
+    "plugin": "SSLChannel Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "field": "diff",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "field": "diff",
+    "run": "StudioVerse Audio Effects Stereo"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono/Ster",
+    "field": "diff",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono/Ster",
+    "field": "diff",
+    "run": "StudioVerse Audio Effects Stereo"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "field": "why",
+    "run": "Young Guru's Vox Blueprint"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "field": "diff",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "field": "diff",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "Vocal Bender Mono",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Waves Stream Receive Mono",
+    "field": "diff",
+    "run": "Waves Stream Receive Stereo"
+   },
+   {
+    "plugin": "Waves Stream Receive Mono",
+    "field": "diff",
+    "run": "Waves Stream Send Mono"
+   },
+   {
+    "plugin": "Waves Stream Receive Stereo",
+    "field": "diff",
+    "run": "Waves Stream Receive Mono"
+   },
+   {
+    "plugin": "Waves Stream Receive Stereo",
+    "field": "diff",
+    "run": "Waves Stream Send Stereo"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "field": "diff",
+    "run": "Waves Stream Send Stereo"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "field": "diff",
+    "run": "Waves Stream Receive Mono"
+   },
+   {
+    "plugin": "Waves Stream Send Stereo",
+    "field": "diff",
+    "run": "Waves Stream Send Mono"
+   },
+   {
+    "plugin": "Waves Stream Send Stereo",
+    "field": "diff",
+    "run": "Waves Stream Receive Stereo"
+   },
+   {
+    "plugin": "Waves Tune LT Mono",
+    "field": "diff",
+    "run": "Waves Tune LT Stereo"
+   },
+   {
+    "plugin": "Waves Tune LT Mono",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Waves Tune LT Stereo",
+    "field": "diff",
+    "run": "Waves Tune LT Mono"
+   },
+   {
+    "plugin": "Waves Tune Mono",
+    "field": "diff",
+    "run": "Waves Tune LT Mono"
+   },
+   {
+    "plugin": "Waves Tune Mono",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Waves Tune Real-Time Mono",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Stereo"
+   },
+   {
+    "plugin": "Waves Tune Real-Time Stereo",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Waves Tune Stereo",
+    "field": "diff",
+    "run": "Waves Tune LT Stereo"
+   },
+   {
+    "plugin": "Waves Tune Stereo",
+    "field": "diff",
+    "run": "Waves Tune Real-Time Stereo"
+   },
+   {
+    "plugin": "CLA-2A Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Abbey Road RS124 Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "API-2500 Mono",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "API-2500 Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "C1 comp Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Curves Equator Live Mono",
+    "field": "diff",
+    "run": "Curves AQ Live Mono"
+   },
+   {
+    "plugin": "Curves Equator Live Stereo",
+    "field": "diff",
+    "run": "Curves Equator Live Mono"
+   },
+   {
+    "plugin": "Curves Equator Live Stereo",
+    "field": "diff",
+    "run": "Curves AQ Live Stereo"
+   },
+   {
+    "plugin": "Curves Resolve Live Mono",
+    "field": "diff",
+    "run": "Curves AQ Live Mono"
+   },
+   {
+    "plugin": "Curves Resolve Live Stereo",
+    "field": "diff",
+    "run": "Curves Resolve Live Mono"
+   },
+   {
+    "plugin": "dbx-160 Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "DPR-402 Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "H-Comp Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Magma StressBox Mono",
+    "field": "diff",
+    "run": "Magma BB Tubes Mono"
+   },
+   {
+    "plugin": "Magma StressBox Stereo",
+    "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "PuigChild 670 Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "RCompressor Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "RVox Stereo",
+    "field": "why",
+    "run": "RVox still gets a lot of use here"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Mono",
+    "field": "diff",
+    "run": "Scheps Parallel Particles Stereo"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Stereo",
+    "field": "diff",
+    "run": "Scheps Parallel Particles Mono"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Stereo",
+    "field": "diff",
+    "run": "MannyM Tone Shaper Stereo"
+   },
+   {
+    "plugin": "Sibilance-Live Stereo",
+    "field": "diff",
+    "run": "Silk Vocal Live Stereo"
+   },
+   {
+    "plugin": "Silk Vocal Live Mono",
+    "field": "diff",
+    "run": "Silk Vocal Live Stereo"
+   },
+   {
+    "plugin": "Silk Vocal Live Stereo",
+    "field": "diff",
+    "run": "Silk Vocal Live Mono"
+   },
+   {
+    "plugin": "Silk Vocal Mono",
+    "field": "diff",
+    "run": "Silk Vocal Live Mono"
+   },
+   {
+    "plugin": "Silk Vocal Stereo",
+    "field": "diff",
+    "run": "Silk Vocal Live Stereo"
+   },
+   {
+    "plugin": "SSLComp Mono",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Abbey Road The King's Microphones M",
+    "field": "diff",
+    "run": "Abbey Road The King's Microphones S"
+   },
+   {
+    "plugin": "Abbey Road The King's Microphones M",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Mono"
+   },
+   {
+    "plugin": "Abbey Road The King's Microphones S",
+    "field": "diff",
+    "run": "Abbey Road The King's Microphones M"
+   },
+   {
+    "plugin": "Curves AQ Live Mono",
+    "field": "diff",
+    "run": "Curves Equator Live Mono"
+   },
+   {
+    "plugin": "Curves AQ Live Stereo",
+    "field": "diff",
+    "run": "Curves AQ Live Mono"
+   },
+   {
+    "plugin": "Bass Rider Live Stereo",
+    "field": "diff",
+    "run": "Bass Rider Live Mono"
+   },
+   {
+    "plugin": "Bass Rider Mono",
+    "field": "diff",
+    "run": "Bass Rider Live Mono"
+   },
+   {
+    "plugin": "Bass Rider Stereo",
+    "field": "diff",
+    "run": "Bass Rider Live Stereo"
+   },
+   {
+    "plugin": "EKramer GT Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Amp Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Amp Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "what",
+    "run": "GTR Solo Tool Rack"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Solo Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "what",
+    "run": "GTR Solo Tool Rack"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "diff",
+    "run": "GTR Solo Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Tool Rack Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Tool Rack Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Solo Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Tool Rack Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Tuner Mono",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "JJP-Guitars Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "Maserati ACG Mono/Stereo",
+    "field": "what",
+    "run": "Maserati ACG Acoustic Guitar Designer"
+   },
+   {
+    "plugin": "Maserati ACG Mono/Stereo",
+    "field": "why",
+    "run": "ACG Acoustic Guitar Designer"
+   },
+   {
+    "plugin": "Maserati ACG Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "Maserati GTi Mono/Stereo",
+    "field": "what",
+    "run": "Maserati GTi Guitar Toner"
+   },
+   {
+    "plugin": "Maserati GTi Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "PRS Archon Mono",
+    "field": "what",
+    "run": "Paul Reed Smith Archon"
+   },
+   {
+    "plugin": "PRS Archon Mono",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "PRS Dallas Mono",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "PRS Dallas Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "PRS V9 Mono/Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono",
+    "field": "diff",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono/Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono/Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Bass Stereo"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono/Stereo",
+    "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Stereo"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Mono",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Mono",
+    "field": "diff",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Mono/Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Mono/Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Stereo"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
+    "plugin": "Voltage Amps Guitar Stereo",
+    "field": "diff",
+    "run": "Voltage Amps Bass Stereo"
+   },
+   {
+    "plugin": "InPhase Live Mono",
+    "field": "diff",
+    "run": "InPhase LT Live Mono"
+   },
+   {
+    "plugin": "InPhase Live Stereo",
+    "field": "diff",
+    "run": "InPhase LT Live Stereo"
+   },
+   {
+    "plugin": "InPhase LT Live Mono",
+    "field": "diff",
+    "run": "InPhase LT Live Stereo"
+   },
+   {
+    "plugin": "InPhase LT Live Stereo",
+    "field": "diff",
+    "run": "InPhase LT Live Mono"
+   },
+   {
+    "plugin": "InPhase LT Mono",
+    "field": "diff",
+    "run": "InPhase LT Live Mono"
+   },
+   {
+    "plugin": "InPhase LT Stereo",
+    "field": "diff",
+    "run": "InPhase LT Live Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Live Mono",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Mono"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Live Mono",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Live Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Live Mono/Stere",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Live Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Live Mono/Stere",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Mono"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Live Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Live Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Live Mono"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Mono",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Mono"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Live Mono/Ste",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Live Mono/Ste",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Live Mono"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Live Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Live Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Live Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Mono"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Stereo"
+   },
+   {
+    "plugin": "Abbey Road Reel ADT2V Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Light Mono",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Mono"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Light Stereo",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Stereo"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Mono",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Stereo"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Mono",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Light Mono"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Stereo",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Mono"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Stereo",
+    "field": "diff",
+    "run": "Abbey Road Vinyl Light Stereo"
+   },
+   {
+    "plugin": "C360 5.0",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Doubler2 Mono",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Mono"
+   },
+   {
+    "plugin": "Doubler2 Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT Stereo"
+   },
+   {
+    "plugin": "Doubler4 Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Reel ADT"
+   },
+   {
+    "plugin": "Abbey Road Chambers Mono",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Abbey Road Chambers Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Abbey Road Chambers Stereo",
+    "field": "what",
+    "run": "Abbey Road Studio Two"
+   },
+   {
+    "plugin": "Abbey Road Chambers Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Mono"
+   },
+   {
+    "plugin": "Abbey Road Plates Mono",
+    "field": "why",
+    "run": "Plate D Abbey Road Plates"
+   },
+   {
+    "plugin": "Abbey Road Plates Mono",
+    "field": "diff",
+    "run": "Abbey Road Plates Stereo"
+   },
+   {
+    "plugin": "Abbey Road Plates Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Plates Stereo"
+   },
+   {
+    "plugin": "Abbey Road Plates Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Abbey Road Plates Stereo",
+    "field": "diff",
+    "run": "Abbey Road Plates Mono"
+   },
+   {
+    "plugin": "IR1 Mono/Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Mono"
+   },
+   {
+    "plugin": "Magma Springs Stereo",
+    "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Abbey Road Saturator Mono",
+    "field": "diff",
+    "run": "Abbey Road Saturator Stereo"
+   },
+   {
+    "plugin": "Abbey Road Saturator Stereo",
+    "field": "diff",
+    "run": "Abbey Road Saturator Mono"
+   },
+   {
+    "plugin": "Berzerk Distortion Stereo",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "GW ToneCentric Mono",
+    "field": "diff",
+    "run": "Abbey Road Saturator Mono"
+   },
+   {
+    "plugin": "GW ToneCentric Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Kramer Tape Stereo",
+    "field": "why",
+    "run": "works fine on drum busses"
+   },
+   {
+    "plugin": "Kramer Tape Stereo",
+    "field": "why",
+    "run": "electric keys and bass guitar"
+   },
+   {
+    "plugin": "Kramer Tape Stereo",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "what",
+    "run": "Beauty and the Beast"
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "diff",
+    "run": "Magma Lil Tube Mono"
+   },
+   {
+    "plugin": "Magma BB Tubes Stereo",
+    "field": "diff",
+    "run": "Magma BB Tubes Mono"
+   },
+   {
+    "plugin": "Magma BB Tubes Stereo",
+    "field": "diff",
+    "run": "Magma Channel Strip Stereo"
+   },
+   {
+    "plugin": "Magma Lil Tube Mono",
+    "field": "diff",
+    "run": "Magma Lil Tube Stereo"
+   },
+   {
+    "plugin": "Magma Lil Tube Mono",
+    "field": "diff",
+    "run": "Magma BB Tubes Mono"
+   },
+   {
+    "plugin": "Magma Lil Tube Stereo",
+    "field": "diff",
+    "run": "Magma Lil Tube Mono"
+   },
+   {
+    "plugin": "Magma Lil Tube Stereo",
+    "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "MannyM Distortion Stereo",
+    "field": "diff",
+    "run": "MannyM Tone Shaper Stereo"
+   },
+   {
+    "plugin": "MDMX Fuzz Stereo",
+    "field": "why",
+    "run": "Produce Like A Pro"
+   },
+   {
+    "plugin": "NLS Buss Mono",
+    "field": "diff",
+    "run": "Magma BB Tubes Mono"
+   },
+   {
+    "plugin": "NLS Buss Stereo",
+    "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "Ozone 12",
+    "field": "diff",
+    "run": "Waves Abbey Road TG Mastering Chain"
+   },
+   {
+    "plugin": "Neutron 5 Transient Shaper",
+    "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "Ozone 12 Vintage Compressor",
+    "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Ozone 12 Vintage Tape",
+    "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   }
+  ],
+  "repeat_punct": [],
+  "empty_diff": []
+ },
+ "stats": {
+  "controls_total": 7373,
+  "sentences_long": 191,
+  "sentences_total": 12898
+ },
+ "thinnest": [
+  {
+   "plugin": "Q6 Stereo",
+   "score": 400
+  },
+  {
+   "plugin": "Q6 Mono",
+   "score": 437
+  },
+  {
+   "plugin": "REQ 2 Stereo",
+   "score": 439
+  },
+  {
+   "plugin": "Q8 Mono",
+   "score": 442
+  },
+  {
+   "plugin": "Q3 Stereo",
+   "score": 445
+  },
+  {
+   "plugin": "Q4 Mono",
+   "score": 447
+  },
+  {
+   "plugin": "Q4 Stereo",
+   "score": 448
+  },
+  {
+   "plugin": "Q3 Mono",
+   "score": 451
+  },
+  {
+   "plugin": "Torque-Live Stereo",
+   "score": 458
+  },
+  {
+   "plugin": "REQ 6 Mono",
+   "score": 464
+  },
+  {
+   "plugin": "Sibilance-Live Stereo",
+   "score": 464
+  },
+  {
+   "plugin": "OneKnob Phatter Stereo",
+   "score": 465
+  },
+  {
+   "plugin": "Q8 Stereo",
+   "score": 465
+  },
+  {
+   "plugin": "Q2 Mono",
+   "score": 467
+  },
+  {
+   "plugin": "Q1 Mono",
+   "score": 468
+  },
+  {
+   "plugin": "SSLGChannel Stereo",
+   "score": 468
+  },
+  {
+   "plugin": "REQ 4 Stereo",
+   "score": 469
+  },
+  {
+   "plugin": "WLM Meter Mono",
+   "score": 473
+  },
+  {
+   "plugin": "S360 Imager Mono/5.1",
+   "score": 474
+  },
+  {
+   "plugin": "SSLEQ Stereo",
+   "score": 475
+  },
+  {
+   "plugin": "OneKnob Filter Stereo",
+   "score": 477
+  },
+  {
+   "plugin": "Sibilance-Live Mono",
+   "score": 477
+  },
+  {
+   "plugin": "R360 Mono/5.1",
+   "score": 479
+  },
+  {
+   "plugin": "X-Noise Stereo",
+   "score": 479
+  },
+  {
+   "plugin": "SSLEQ Mono",
+   "score": 480
+  },
+  {
+   "plugin": "OneKnob Wetter Stereo",
+   "score": 483
+  },
+  {
+   "plugin": "Q1 Stereo",
+   "score": 484
+  },
+  {
+   "plugin": "TransX Wide Stereo",
+   "score": 486
+  },
+  {
+   "plugin": "OneKnob Wetter Mono",
+   "score": 489
+  },
+  {
+   "plugin": "TRACT Stereo",
+   "score": 493
+  },
+  {
+   "plugin": "S360 Panner Stereo/5.0",
+   "score": 494
+  },
+  {
+   "plugin": "S360 Panner Stereo/5.1",
+   "score": 495
+  },
+  {
+   "plugin": "Vocal Rider Live Stereo",
+   "score": 495
+  },
+  {
+   "plugin": "X-FDBK Stereo",
+   "score": 495
+  },
+  {
+   "plugin": "S360 Imager Mono/5.0",
+   "score": 496
+  },
+  {
+   "plugin": "RDeEsser Stereo",
+   "score": 497
+  },
+  {
+   "plugin": "Waves Tune LT Stereo",
+   "score": 498
+  },
+  {
+   "plugin": "Q2 Stereo",
+   "score": 499
+  },
+  {
+   "plugin": "Silk Vocal Live Stereo",
+   "score": 499
+  },
+  {
+   "plugin": "WLM Meter 5.1",
+   "score": 499
+  }
+ ]
+}
