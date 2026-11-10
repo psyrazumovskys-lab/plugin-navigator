@@ -79,6 +79,7 @@ QA-батарея: 0 ошибок (пойманы и исправлены 3 де
 - **HEARS Perfection: gem → workhorse** (нет следов репутации — честная лошадка).
 - Подтверждены: Curves (gem: «лучше Soothe» — слишком молодые для golden), Gem FUSE/OTD-2 (восторги), Knif Soma (SOS купил железо), TOMO LISA («не копия копии»), Natalus («рядом с SOMA»), OptoMax, KORG Gadget (нишевые), бутики.
 Все 45 флагов сняты. Финал: legend 197 / golden 194 / gem 566 / workhorse 586. QA: 0 ошибок.
+Сложность после сдвига BM60 (workhorse→legend, medium→simple): simple 787 / medium 630 / complex 126 — сверено с coverage.markerLevels собранного HTML (билдер считает сам, числа в продукте верные).
 
 ## РЕЛИЗ 3.5.0 — 31.10.2026
 
@@ -89,3 +90,4 @@ QA-батарея: 0 ошибок (пойманы и исправлены 3 де
 - README.md: версия, файлы, раздел «Новое в 3.5.0». README_RU.txt: версия + блок «НОВОЕ В 3.5.0». Отчёт Plugin_Navigator_v3.5.0_Local_AI_Report.md создан.
 - Сборка: build_and_test.py ПОЛНОСТЬЮ PASS (html 16 581 658 б, sha256 aa8128b0…; markers 1543); build_windows.py: Windows x64 zip + Download.zip (7 358 350 б) + CHECKSUMS (все суммы сверены по трём корням).
 - 3.4.0 архивирована git mv в versions/.
+- Выкладка Drive: папка «Актуальная версия (3.5.0)» с обоими зипами; 3.4.0 перенесена в «Архив версий (2.7.3–3.4.0)». Каталог диска обновлён до v46 (сверка экспортом байт-в-байт).
