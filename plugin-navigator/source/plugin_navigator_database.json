@@ -175361,7 +175361,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Soldano SLO-100 X — модель легендарного Soldano SLO-100: два канала (Normal и Overdrive) с общим эквалайзером, регулируемые гейн и мастер. Внутри кабинеты с IR, педали, дилей, реверб и тюнер. X-версия расширяет набор кабинетов и эффектов.",
+        "whyChoose": "Хай-гейн Soldano в плагине: два канала и полный тракт.",
+        "bestFor": [
+          "Рок и метал",
+          "Запись",
+          "Концерт"
+        ],
+        "notFor": [
+          "Чистый акустический звук",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Soldano SLO-100 X: Normal/Overdrive, Gain, Bass/Mid/Treble, Presence, Master, Cab/IR, Effects (pedals, delay, reverb), Tuner.",
+        "settings": [
+          {
+            "title": "Хай-гейн",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотный ритм.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Канал Overdrive и Gain выше: плотность и саг.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "Overdrive"
+              },
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Рок-основа.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Normal с Gain выше среднего: кранч для риффов.",
+            "values": [
+              {
+                "control": "Канал",
+                "value": "Normal"
+              },
+              {
+                "control": "Gain",
+                "value": "выше среднего"
+              },
+              {
+                "control": "Кранч",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кабинет",
+            "source": "Официальная страница продукта",
+            "task": "Окрас",
+            "goal": "Звук собран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Смените кабинет и поставьте микрофон по вкусу.",
+            "values": [
+              {
+                "control": "Cab",
+                "value": "смена"
+              },
+              {
+                "control": "Микрофон",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -175369,7 +175455,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/soldano-slo-100-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/soldano-slo-100-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Soldano SLO-100 X — модель усилителя Soldano SLO-100; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-archetype-rabea-x",
@@ -175448,7 +175544,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Archetype Rabea X — гитарная сюита Rabea Massaad: три усилителя (чистый, кранч и лид), кабинеты с IR, педали и эффекты. X-версия добавляет новые модели и расширенные настройки. Есть тюнер и пресеты.",
+        "whyChoose": "Три характера Rabea: от чистого до лида в одной сюите.",
+        "bestFor": [
+          "Рок и прогрессив",
+          "Запись",
+          "Эксперименты"
+        ],
+        "notFor": [
+          "Акустика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Archetype Rabea X: 3 усилителя (clean/crunch/lead), Gain, EQ, Cab/IR, педали, delay, reverb, tuner.",
+        "settings": [
+          {
+            "title": "Лид",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Соло поёт.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Лид-усилитель и Delay умеренно: соло вперёд.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "lead"
+              },
+              {
+                "control": "Delay",
+                "value": "умеренно"
+              },
+              {
+                "control": "Соло",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Риффы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кранч-усилитель и Gain средний: динамика игры.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "crunch"
+              },
+              {
+                "control": "Gain",
+                "value": "средний"
+              },
+              {
+                "control": "Динамика",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Педали слышны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Чистый канал и педаль овердрайва перед ним.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Педаль",
+                "value": "overdrive"
+              },
+              {
+                "control": "Педали",
+                "value": "слышны"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175456,7 +175638,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/archetype-rabea-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/archetype-rabea-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Archetype Rabea X — сюита Rabea Massaad: усилители, кабинеты и эффекты; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-parallax-x",
@@ -175535,7 +175727,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Parallax X — басовая сюита: чистый и искажённый тракты смешиваются, есть компрессор, эквалайзер и кабинеты с IR. Можно оставить низ чистым, а верх насытить дисторшном. X-версия расширяет набор кабинетов и пресетов.",
+        "whyChoose": "Два басовых тракта: чистый низ и грязный верх отдельно.",
+        "bestFor": [
+          "Бас",
+          "Рок и метал",
+          "Запись"
+        ],
+        "notFor": [
+          "Гитара",
+          "Мастеринг"
+        ],
+        "placement": "Insert на басовой дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Parallax X: Clean/Distorted paths, Blend, Compressor, EQ (low/mid/high), Cab/IR, Drive, Output.",
+        "settings": [
+          {
+            "title": "Чистый низ",
+            "source": "Официальная страница продукта",
+            "task": "Бас",
+            "goal": "Низ не грязнится.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Blend в сторону чистого и Distortion ниже: низ чистый.",
+            "values": [
+              {
+                "control": "Blend",
+                "value": "чистый"
+              },
+              {
+                "control": "Distortion",
+                "value": "ниже"
+              },
+              {
+                "control": "Низ",
+                "value": "чистый"
+              }
+            ]
+          },
+          {
+            "title": "Грязный верх",
+            "source": "Официальная страница продукта",
+            "task": "Бас",
+            "goal": "Бас читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Distortion выше и Blend 50%: гармоники для малых систем.",
+            "values": [
+              {
+                "control": "Distortion",
+                "value": "+"
+              },
+              {
+                "control": "Blend",
+                "value": "50%"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Компрессор",
+            "source": "Официальная страница продукта",
+            "task": "Бас",
+            "goal": "Уровень ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Компрессор держит ноты: бас не прыгает.",
+            "values": [
+              {
+                "control": "Compressor",
+                "value": "вкл"
+              },
+              {
+                "control": "Сжатие",
+                "value": "умеренно"
+              },
+              {
+                "control": "Ровность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175543,7 +175821,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/parallax-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/parallax-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Parallax X — басовая сюита с двумя трактами; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-archetype-misha-mansoor-x",
@@ -175629,7 +175917,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Archetype Misha Mansoor X — сюита Misha Mansoor из Periphery: три усилителя (чистый, кранч, лид), кабинеты с IR, педали и эффекты, тюнер и пресеты. X-версия расширяет модели и настройки.",
+        "whyChoose": "Прогрессивный метал: чистый, кранч и лид с эффектами.",
+        "bestFor": [
+          "Прогрессивный метал",
+          "Запись",
+          "Джент"
+        ],
+        "notFor": [
+          "Акустика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Misha Mansoor X: 3 усилителя, Gain, EQ, Presence, Cab/IR, педали, delay, reverb, tuner.",
+        "settings": [
+          {
+            "title": "Джент",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотный ритм.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Лид-канал и Gain высоко: плотность и чёткость.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "lead"
+              },
+              {
+                "control": "Gain",
+                "value": "высоко"
+              },
+              {
+                "control": "Чёткость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Простор.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Чистый канал и Chorus/Delay: атмосфера.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Chorus",
+                "value": "вкл"
+              },
+              {
+                "control": "Атмосфера",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кранч",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Риффы.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кранч и Gain средне: динамика.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "crunch"
+              },
+              {
+                "control": "Gain",
+                "value": "средне"
+              },
+              {
+                "control": "Динамика",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175637,7 +176011,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/archetype-misha-mansoor-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/archetype-misha-mansoor-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Archetype Misha Mansoor X — сюита Periphery: усилители, кабинеты и эффекты; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-archetype-nolly-x",
@@ -175723,7 +176107,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Archetype Nolly X — сюита Adam «Nolly» Getgood: четыре усилителя (чистый, кранч, ритм и лид), кабинеты с IR, педали и эффекты. Один из самых полных гитарных наборов Neural DSP. Есть тюнер и пресеты.",
+        "whyChoose": "Четыре усиления Nolly: от чистого до лида с полным трактом.",
+        "bestFor": [
+          "Метал и рок",
+          "Запись",
+          "Продакшн"
+        ],
+        "notFor": [
+          "Акустика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Nolly X: 4 усилителя (clean/crunch/rhythm/lead), Gain, EQ, Presence, Cab/IR, педали, delay, reverb, tuner.",
+        "settings": [
+          {
+            "title": "Ритм",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотность.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ритм-канал и Gain выше: плотный метал.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "rhythm"
+              },
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Лид",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Соло вперёд.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Лид-канал и Delay: соло читается.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "lead"
+              },
+              {
+                "control": "Delay",
+                "value": "умеренно"
+              },
+              {
+                "control": "Соло",
+                "value": "вперёд"
+              }
+            ]
+          },
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Педали и модуляция.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Чистый канал с Chorus: ширина.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Chorus",
+                "value": "вкл"
+              },
+              {
+                "control": "Ширина",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175731,7 +176201,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/archetype-nolly-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/archetype-nolly-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Archetype Nolly X — сюита Adam Nolly Getgood: четыре усилителя и кабинеты; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-archetype-petrucci-x",
@@ -175810,7 +176290,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Archetype Petrucci X — сюита John Petrucci: четыре усилителя (чистый, кранч, ритм и лид), кабинеты с IR, педали и эффекты, тюнер и пресеты. X-версия добавляет модели и расширенные настройки.",
+        "whyChoose": "Полный прогрессив-тракт Petrucci: четыре усилителя и эффекты.",
+        "bestFor": [
+          "Прогрессив-метал",
+          "Запись",
+          "Соло"
+        ],
+        "notFor": [
+          "Акустика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Petrucci X: 4 усилителя, Gain, EQ, Presence, Cab/IR, педали, delay, reverb, tuner.",
+        "settings": [
+          {
+            "title": "Ритм",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотный метал.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ритм-канал и Gain высоко: плотность.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "rhythm"
+              },
+              {
+                "control": "Gain",
+                "value": "высоко"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Соло",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Пение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Лид-канал и Delay: соло поёт.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "lead"
+              },
+              {
+                "control": "Delay",
+                "value": "умеренно"
+              },
+              {
+                "control": "Соло",
+                "value": "поёт"
+              }
+            ]
+          },
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Простор.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Чистый канал и Reverb: пространство.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Reverb",
+                "value": "умеренно"
+              },
+              {
+                "control": "Простор",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175818,7 +176384,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/archetype-petrucci-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/archetype-petrucci-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Archetype Petrucci X — сюита John Petrucci: усилители, кабинеты и эффекты; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-archetype-tim-henson-x",
@@ -175897,7 +176473,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Archetype Tim Henson X — сюита Tim Henson из Polyphia: три усилителя (чистый, кранч, лид), кабинеты с IR, педали и эффекты. Главная особенность — Multivoicer: гармонизатор, который строит аккорды по MIDI и добавляет голоса.",
+        "whyChoose": "Современный чистый звук и Multivoicer: гармонии из гитары.",
+        "bestFor": [
+          "Полифонический рок",
+          "Хип-хоп и поп",
+          "Запись"
+        ],
+        "notFor": [
+          "Тяжёлый метал",
+          "Мастеринг"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Tim Henson X: 3 усилителя, Cab/IR, Multivoicer (MIDI-вход, голоса), педали, delay, reverb, tuner.",
+        "settings": [
+          {
+            "title": "Чистый",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Современный тон.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Чистый канал и компрессор: ровная атака.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Компрессор",
+                "value": "вкл"
+              },
+              {
+                "control": "Атака",
+                "value": "ровная"
+              }
+            ]
+          },
+          {
+            "title": "Multivoicer",
+            "source": "Официальная страница продукта",
+            "task": "Гармония",
+            "goal": "Аккорды из нот.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Подайте MIDI и включите голоса: аккорд следует за клавишами.",
+            "values": [
+              {
+                "control": "MIDI",
+                "value": "вход"
+              },
+              {
+                "control": "Голоса",
+                "value": "вкл"
+              },
+              {
+                "control": "Аккорд",
+                "value": "следует"
+              }
+            ]
+          },
+          {
+            "title": "Лид",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Соло ярче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Лид-канал и Delay: соло вперёд.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "lead"
+              },
+              {
+                "control": "Delay",
+                "value": "умеренно"
+              },
+              {
+                "control": "Соло",
+                "value": "ярче"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175905,7 +176567,17 @@
         "chars": [
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/archetype-tim-henson-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/archetype-tim-henson-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Archetype Tim Henson X — сюита Polyphia с Multivoicer; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-fortin-nameless-suite-x",
@@ -175984,7 +176656,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Fortin Nameless Suite X — модель усилителя Fortin Nameless: один канал с высоким гейном, эквалайзер и мастер. Внутри кабинеты с IR, педали, дилей, реверб и тюнер. X-версия расширяет набор кабинетов.",
+        "whyChoose": "Злой хай-гейн Fortin: плотность и агрессия.",
+        "bestFor": [
+          "Метал",
+          "Ритм-гитара",
+          "Запись"
+        ],
+        "notFor": [
+          "Чистый звук",
+          "Акустика"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Fortin Nameless Suite X: Gain, Bass/Mid/Treble, Presence, Depth, Master, Cab/IR, педали, delay, reverb, tuner.",
+        "settings": [
+          {
+            "title": "Ритм",
+            "source": "Официальная страница продукта",
+            "task": "Усилитель",
+            "goal": "Плотность.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Gain выше и Presence средне: плотный ритм.",
+            "values": [
+              {
+                "control": "Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Presence",
+                "value": "средне"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Буст",
+            "source": "Официальная страница продукта",
+            "task": "Педали",
+            "goal": "Чёткость.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Педаль буста перед усилителем: середина и чёткость.",
+            "values": [
+              {
+                "control": "Педаль",
+                "value": "boost"
+              },
+              {
+                "control": "Середина",
+                "value": "+"
+              },
+              {
+                "control": "Чёткость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Кабинет",
+            "source": "Официальная страница продукта",
+            "task": "Окрас",
+            "goal": "Звук собран.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кабинет с IR и микрофон: баланс.",
+            "values": [
+              {
+                "control": "Cab",
+                "value": "IR"
+              },
+              {
+                "control": "Микрофон",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Баланс",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -175992,7 +176750,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/fortin-nameless-suite-x",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/fortin-nameless-suite-x",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Fortin Nameless Suite X — хай-гейн усилитель Fortin; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-neural-dsp-mantra",
@@ -176071,7 +176839,93 @@
               "tooFar": "Голос утонул — убавьте посылы."
             }
           ]
-        }
+        },
+        "fullDescription": "Mantra — вокальный плагин целиком: Correction (Tune, Gate, Sculpt, De-esser, EQ, Compressor, Saturation), Harmonies (4 стереопары, ±2 октавы, MIDI-управление) и Post FX (Delay, Reverb, Modulation, Doubler). Режимы Tracking и Mixing меняют задержку и качество.",
+        "whyChoose": "Вокальная цепочка в одном окне: коррекция, гармонии и эффекты.",
+        "bestFor": [
+          "Вокал",
+          "Подкасты",
+          "Продакшн"
+        ],
+        "notFor": [
+          "Гитара",
+          "Мастеринг"
+        ],
+        "placement": "Insert на вокальной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Модули Mantra: Tune, Gate, Sculpt, De-esser, EQ (8 полос), Compressor (Tube/Stress/Multi), Saturation; Harmonies; Delay (Analog/Circular/Tape/Dual), Reverb, Modulation, Doubler; Limiter.",
+        "settings": [
+          {
+            "title": "Запись",
+            "source": "Официальная страница продукта",
+            "task": "Tracking",
+            "goal": "Петь удобно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Tracking Mode и Tune с Humanize: низкая задержка.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Tracking"
+              },
+              {
+                "control": "Tune",
+                "value": "вкл"
+              },
+              {
+                "control": "Humanize",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Микс",
+            "source": "Официальная страница продукта",
+            "task": "Mixing",
+            "goal": "Финальная отделка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mixing Mode, Sculpt и Compressor: полное качество.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Mixing"
+              },
+              {
+                "control": "Sculpt",
+                "value": "вкл"
+              },
+              {
+                "control": "Compressor",
+                "value": "вкл"
+              }
+            ]
+          },
+          {
+            "title": "Гармонии",
+            "source": "Официальная страница продукта",
+            "task": "Harmonies",
+            "goal": "Бэки из голоса.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Harmonies с интервалами или MIDI: 4 пары голосов.",
+            "values": [
+              {
+                "control": "Harmonies",
+                "value": "вкл"
+              },
+              {
+                "control": "Голоса",
+                "value": "4 пары"
+              },
+              {
+                "control": "Управление",
+                "value": "MIDI"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -176079,7 +176933,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Neural DSP",
+        "productPage": "https://neuraldsp.com/plugins/mantra",
+        "vendorSite": "https://neuraldsp.com",
+        "manualHub": "https://neuraldsp.com/plugins/mantra",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Mantra — вокальный продакшн-плагин; параметры по официальной странице и руководству."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-fuse",
@@ -176143,13 +177007,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem FUSE — аналоговый шинный процессор: предусилитель с сатурацией, эквалайзер, динамика (компрессор/экспандер), HF Smoother, стерео-образ и трансформатор. Есть Mid/Side-матрица и калибровка уровня. Шесть секций работают как канал-стрип для шины.",
+        "whyChoose": "Аналоговый канал-стрип для шины: шесть секций и M/S.",
+        "bestFor": [
+          "Мастер и шины",
+          "Барабаны",
+          "Стемы"
+        ],
+        "notFor": [
+          "Хирургическая правка",
+          "Простой EQ"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Секции Gem FUSE: Preamp, EQ, Dynamics (comp/expander), HF Smoother, Stereo Image, Transformer; M/S, калибровка, Mix.",
+        "settings": [
+          {
+            "title": "Склейка микса",
+            "source": "Официальная страница продукта",
+            "task": "Шина",
+            "goal": "Плотность и блеск.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Preamp чуть выше, Dynamics 1–2 дБ, Transformer вкл.",
+            "values": [
+              {
+                "control": "Preamp",
+                "value": "+"
+              },
+              {
+                "control": "Dynamics",
+                "value": "1–2 дБ"
+              },
+              {
+                "control": "Transformer",
+                "value": "вкл"
+              }
+            ]
+          },
+          {
+            "title": "Мягкий верх",
+            "source": "Официальная страница продукта",
+            "task": "Шина",
+            "goal": "Верх не режет.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "HF Smoother срезает резкость.",
+            "values": [
+              {
+                "control": "HF Smoother",
+                "value": "вкл"
+              },
+              {
+                "control": "Верх",
+                "value": "мягче"
+              },
+              {
+                "control": "Резкость",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Ширина",
+            "source": "Официальная страница продукта",
+            "task": "Шина",
+            "goal": "Образ глубже.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Stereo Image вверх и M/S: центр не страдает.",
+            "values": [
+              {
+                "control": "Stereo Image",
+                "value": "+"
+              },
+              {
+                "control": "M/S",
+                "value": "вкл"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-fuse",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-fuse",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem FUSE — аналоговый шинный процессор из шести секций; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-sculptube",
@@ -176228,13 +177188,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem Sculptube добавляет ламповые гармоники: триод или пентод, Drive и Bias задают характер от мягкого прогрева до тяжёлого дисторшна. Overdrive добавляет 20 дБ, Low Pass убирает лишний верх, параллельный Mix сохраняет детали.",
+        "whyChoose": "Ламповая сатурация с управляемым характером: от прогрева до грязи.",
+        "bestFor": [
+          "Вокал и бас",
+          "Барабаны",
+          "Синты"
+        ],
+        "notFor": [
+          "Прозрачная динамика",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem Sculptube: Triode/Pentode, Drive, Bias, Overdrive (+20 дБ), Link, Low Pass (off/9k/6k), Mix, Output.",
+        "settings": [
+          {
+            "title": "Прогрев",
+            "source": "Официальная страница продукта",
+            "task": "Сатурация",
+            "goal": "Звук плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Bias средний и Drive малый: мягкие гармоники.",
+            "values": [
+              {
+                "control": "Bias",
+                "value": "средний"
+              },
+              {
+                "control": "Drive",
+                "value": "малый"
+              },
+              {
+                "control": "Гармоники",
+                "value": "мягкие"
+              }
+            ]
+          },
+          {
+            "title": "Грязь",
+            "source": "Официальная страница продукта",
+            "task": "Сатурация",
+            "goal": "Характер слышен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pentode и Overdrive вкл: заметное искажение.",
+            "values": [
+              {
+                "control": "Тип",
+                "value": "Pentode"
+              },
+              {
+                "control": "Overdrive",
+                "value": "вкл"
+              },
+              {
+                "control": "Искажение",
+                "value": "заметное"
+              }
+            ]
+          },
+          {
+            "title": "Мягкий верх",
+            "source": "Официальная страница продукта",
+            "task": "Сатурация",
+            "goal": "Верх не режет.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Low Pass 9 кГц: лишние гармоники срезаны.",
+            "values": [
+              {
+                "control": "Low Pass",
+                "value": "9 кГц"
+              },
+              {
+                "control": "Верх",
+                "value": "мягкий"
+              },
+              {
+                "control": "Уши",
+                "value": "комфорт"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-sculptube",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-sculptube",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem Sculptube — ламповая сатурация; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-echoson",
@@ -176313,7 +177369,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem ECHOSON — дилей на магнитном барабане: четыре головки включаются отдельно, Swell задаёт обратную связь, скорость диска меняет время задержки. Есть wow/flutter, электрический шум и двухполосный эквалайзер. Режимы dual-mono, stereo и reverb.",
+        "whyChoose": "Ленточный барабанный дилей: эфирный тон и независимые головки.",
+        "bestFor": [
+          "Гитары",
+          "Вокал",
+          "Психоделические текстуры"
+        ],
+        "notFor": [
+          "Чистый цифровой дилей",
+          "Точная синхронизация"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem ECHOSON: 4 головки (on/off), Swell, Speed (delay time, BPM sync), Wow/Flutter, Noise, Master EQ (2 полосы), Stereo/Dual-mono/Reverb, Mix.",
+        "settings": [
+          {
+            "title": "Лёгкое эхо",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Повторы слышны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Одна головка и Swell умеренно: редкие повторы.",
+            "values": [
+              {
+                "control": "Головки",
+                "value": "одна"
+              },
+              {
+                "control": "Swell",
+                "value": "умеренно"
+              },
+              {
+                "control": "Повторы",
+                "value": "редкие"
+              }
+            ]
+          },
+          {
+            "title": "Плотный хвост",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Пространство.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Две-три головки и Swell выше: плотное эхо.",
+            "values": [
+              {
+                "control": "Головки",
+                "value": "2–3"
+              },
+              {
+                "control": "Swell",
+                "value": "+"
+              },
+              {
+                "control": "Хвост",
+                "value": "плотный"
+              }
+            ]
+          },
+          {
+            "title": "Ретро-окрас",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Тон старый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Wow/Flutter и Noise чуть выше: характер ленты.",
+            "values": [
+              {
+                "control": "Wow/Flutter",
+                "value": "чуть"
+              },
+              {
+                "control": "Noise",
+                "value": "чуть"
+              },
+              {
+                "control": "Характер",
+                "value": "лента"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -176322,7 +177464,17 @@
           "color",
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-echoson",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-echoson",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem ECHOSON — дилей на магнитном барабане в духе Binson Echorec; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-otd-2",
@@ -176401,13 +177553,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem OTD-2 — аналоговый tapped delay: шесть bucket-brigade головок, каждая панорамируется отдельно. Dual LFO двигает повторы, режимы Cross и Verb дают реверб-подобный хвост. Время до 1600 мс, синхронизация с темпом, компандер для динамики.",
+        "whyChoose": "Шесть тапов и движение: широкие задержки и реверб-подобные хвосты.",
+        "bestFor": [
+          "Гитары и синты",
+          "Барабаны",
+          "Пространственные эффекты"
+        ],
+        "notFor": [
+          "Одиночный чистый дилей",
+          "Точная синхронизация"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem OTD-2: 6 тапов (on/off, pan), Delay Time (до 1600 мс, BPM sync), Regeneration, Dual LFO (rate), Compander, Cross/Verb режимы, Mix.",
+        "settings": [
+          {
+            "title": "Ритмичные тапы",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Рисунок в темп.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Тапы через равные доли и Sync: ритмичный узор.",
+            "values": [
+              {
+                "control": "Тапы",
+                "value": "равные"
+              },
+              {
+                "control": "Sync",
+                "value": "вкл"
+              },
+              {
+                "control": "Узор",
+                "value": "ритмичный"
+              }
+            ]
+          },
+          {
+            "title": "Реверб-хвост",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Пространство.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим Verb и Regeneration выше: хвост как реверб.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Verb"
+              },
+              {
+                "control": "Regeneration",
+                "value": "+"
+              },
+              {
+                "control": "Хвост",
+                "value": "реверб"
+              }
+            ]
+          },
+          {
+            "title": "Ширина",
+            "source": "Официальная страница продукта",
+            "task": "Дилей",
+            "goal": "Образ шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Тапы панорамируйте влево и вправо.",
+            "values": [
+              {
+                "control": "Панорама",
+                "value": "L/R"
+              },
+              {
+                "control": "Образ",
+                "value": "шире"
+              },
+              {
+                "control": "Моно",
+                "value": "проверка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-otd-2",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-otd-2",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem OTD-2 — ленточный tapped delay на bucket-brigade; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-comp-g",
@@ -176479,13 +177727,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem Comp G — компрессор для шины в стиле консольного SSL: Threshold, Ratio (2:1, 4:1, 10:1), Attack от 100 мкс до 30 мс, Release и Makeup. Есть боковая цепь, Mix и режим параллельной компрессии. Склеивает группу и добавляет панч.",
+        "whyChoose": "Консольная склейка: панч и плотность на шине.",
+        "bestFor": [
+          "Барабаны и группы",
+          "Мастер",
+          "Вокал"
+        ],
+        "notFor": [
+          "Прозрачное ограничение",
+          "Мастер-лимитирование"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem Comp G: Threshold (−15…+15 дБ), Ratio (2:1/4:1/10:1), Attack (100 мкс…30 мс), Release, Makeup, Sidechain HP, Mix.",
+        "settings": [
+          {
+            "title": "Склейка барабанов",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Группа плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 4:1, Attack 10–30 мс, Release средний: панч и склейка.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "4:1"
+              },
+              {
+                "control": "Attack",
+                "value": "10–30 мс"
+              },
+              {
+                "control": "Release",
+                "value": "средний"
+              }
+            ]
+          },
+          {
+            "title": "Мастер",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Прозрачная склейка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 2:1 и снятие 1–2 дБ: мягкая склейка.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "2:1"
+              },
+              {
+                "control": "Снятие",
+                "value": "1–2 дБ"
+              },
+              {
+                "control": "Прозрачность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Параллель",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Плотность без потери атаки.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Сжатие сильнее и Mix 30%: параллельный эффект.",
+            "values": [
+              {
+                "control": "Сжатие",
+                "value": "сильнее"
+              },
+              {
+                "control": "Mix",
+                "value": "30%"
+              },
+              {
+                "control": "Атака",
+                "value": "цела"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-comp-g",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-comp-g",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem Comp G — шинный компрессор в духе SSL; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-comp160",
@@ -176564,7 +177908,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem Comp160 — VCA-компрессор в духе dbx 160: Input, Threshold, Compression и Output. Реагирует быстро и плотно, хорошо держит бас и барабаны. Простая схема без лишних ручек.",
+        "whyChoose": "Плотный VCA-компрессор: быстрый и простой.",
+        "bestFor": [
+          "Бас и бочка",
+          "Барабаны",
+          "Вокал"
+        ],
+        "notFor": [
+          "Мягкая склейка",
+          "Мастер-шина"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem Comp160: Input, Threshold, Compression (ratio), Output, Mix.",
+        "settings": [
+          {
+            "title": "Бас",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Низ ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold ниже и Compression выше: бас стабилен.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "ниже"
+              },
+              {
+                "control": "Compression",
+                "value": "+"
+              },
+              {
+                "control": "Стабильность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Бочка",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Удар плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input выше: быстрый захват, Output компенсирует.",
+            "values": [
+              {
+                "control": "Input",
+                "value": "+"
+              },
+              {
+                "control": "Output",
+                "value": "компенсация"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Компрессия",
+            "goal": "Фразы ровные.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Мягкое сжатие 3–4 дБ: ровность без давки.",
+            "values": [
+              {
+                "control": "Сжатие",
+                "value": "3–4 дБ"
+              },
+              {
+                "control": "Давка",
+                "value": "нет"
+              },
+              {
+                "control": "Ровность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -176572,7 +178002,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-comp160",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-comp160",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem Comp160 — компрессор в духе dbx 160; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-eq495",
@@ -176643,7 +178083,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem EQ495 — эквалайзер по мотивам немецкого Neumann 495: низкая полка 50–400 Гц, средняя полоса 400 Гц–5 кГц с 11 точками и тремя вариантами ширины, высокая полка 5–15 кГц. Есть фильтры ВЧ/НЧ и входной каскад с трансформатором.",
+        "whyChoose": "Музыкальный эквалайзер для шины и мастеринга: мягкие полки и точная середина.",
+        "bestFor": [
+          "Мастеринг",
+          "Шины",
+          "Вокал"
+        ],
+        "notFor": [
+          "Хирургическая коррекция",
+          "Динамическая эквализация"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem EQ495: Bass 50–400 Гц ±12 дБ, Mid 400 Гц–5 кГц ±12 дБ (11 точек, narrow/mid/broad), High shelf 5–15 кГц ±12 дБ, HP 45–360 Гц, LP 6–18 кГц, Input/Output.",
+        "settings": [
+          {
+            "title": "Мастер",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Баланс ровнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Полки мягко, середина узко: прозрачная правка.",
+            "values": [
+              {
+                "control": "Bass",
+                "value": "мягко"
+              },
+              {
+                "control": "Mid",
+                "value": "узко"
+              },
+              {
+                "control": "Правка",
+                "value": "прозрачная"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Голос вперёд.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mid 2–3 кГц немного вверх: присутствие.",
+            "values": [
+              {
+                "control": "Mid",
+                "value": "2–3 кГц"
+              },
+              {
+                "control": "Присутствие",
+                "value": "есть"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          },
+          {
+            "title": "Гул",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Низ чистый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "HP 60–90 Гц срезает гул.",
+            "values": [
+              {
+                "control": "HP",
+                "value": "60–90 Гц"
+              },
+              {
+                "control": "Гул",
+                "value": "срезан"
+              },
+              {
+                "control": "Низ",
+                "value": "чистый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -176651,7 +178177,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-eq495",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-eq495",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem EQ495 — эквалайзер по мотивам Neumann 495; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-eqp",
@@ -176730,7 +178266,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem EQP — эквалайзер в духе Pultec EQP-1A: низкая полка с отдельными boost и cut, высокая полка с Bandwidth и срезом верха. Входной каскад добавляет трансформаторный окрас. Классический приём «boost и cut на одном диапазоне».",
+        "whyChoose": "Классический Pultec: тёплый низ и мягкий верх.",
+        "bestFor": [
+          "Бас и бочка",
+          "Вокал",
+          "Мастер"
+        ],
+        "notFor": [
+          "Хирургическая коррекция",
+          "Современный чистый звук"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem EQP: Low Boost (20–100 Гц), Low Cut, High Boost (3–16 кГц), Bandwidth, High Cut (5–20 кГц), Input/Output.",
+        "settings": [
+          {
+            "title": "Низ и верх",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Классический окрас.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Low Boost 60–100 Гц и High Boost 8–12 кГц: тёплый баланс.",
+            "values": [
+              {
+                "control": "Low Boost",
+                "value": "60–100 Гц"
+              },
+              {
+                "control": "High Boost",
+                "value": "8–12 кГц"
+              },
+              {
+                "control": "Окрас",
+                "value": "тёплый"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Низ плотный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Boost и Cut на низкой полке: плотность без гула.",
+            "values": [
+              {
+                "control": "Low Boost",
+                "value": "+"
+              },
+              {
+                "control": "Low Cut",
+                "value": "немного"
+              },
+              {
+                "control": "Гул",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Мягкий верх",
+            "source": "Официальная страница продукта",
+            "task": "Эквализация",
+            "goal": "Верх не шипит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "High Cut 10–12 кГц: мягкость.",
+            "values": [
+              {
+                "control": "High Cut",
+                "value": "10–12 кГц"
+              },
+              {
+                "control": "Верх",
+                "value": "мягкий"
+              },
+              {
+                "control": "Шипение",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -176738,7 +178360,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-eqp",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-eqp",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem EQP — эквалайзер в духе Pultec EQP-1A; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-th-u",
@@ -176810,7 +178442,93 @@
               "tooFar": "Лимит 15 слотов автоматизации — планируйте заранее."
             }
           ]
-        }
+        },
+        "fullDescription": "TH-U — гитарная сюита: модели усилителей и кабинетов, педали, эффекты, лупер и сцены. Rig-режим собирает тракт из модулей, а пресеты переключаются без пауз. IR-загрузчик подключает сторонние кабинеты.",
+        "whyChoose": "Гитарный тракт целиком: усилители, кабинеты, педали и эффекты.",
+        "bestFor": [
+          "Гитара и бас",
+          "Запись",
+          "Концерт"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Вокал"
+        ],
+        "placement": "Insert на гитарной дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры TH-U: Rig (amp, cab, pedals), IR loader, Effects, Looper, Scenes, Presets, Input/Output.",
+        "settings": [
+          {
+            "title": "Чистый тракт",
+            "source": "Официальная страница продукта",
+            "task": "Rig",
+            "goal": "Основа для педалей.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Усилитель с чистым каналом и педаль овердрайва перед ним.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "clean"
+              },
+              {
+                "control": "Педаль",
+                "value": "overdrive"
+              },
+              {
+                "control": "Основа",
+                "value": "чистая"
+              }
+            ]
+          },
+          {
+            "title": "Хай-гейн",
+            "source": "Официальная страница продукта",
+            "task": "Rig",
+            "goal": "Плотный ритм.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Усилитель high-gain и кабинет с IR: плотность.",
+            "values": [
+              {
+                "control": "Amp",
+                "value": "high-gain"
+              },
+              {
+                "control": "Cab",
+                "value": "IR"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Сцена",
+            "source": "Официальная страница продукта",
+            "task": "Концерт",
+            "goal": "Переключение без пауз.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Scenes переключают блоки, а не весь пресет.",
+            "values": [
+              {
+                "control": "Scenes",
+                "value": "вкл"
+              },
+              {
+                "control": "Пауза",
+                "value": "нет"
+              },
+              {
+                "control": "Концерт",
+                "value": "удобно"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "complex",
@@ -176818,7 +178536,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/th-u",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/th-u",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "TH-U — гитарная сюита усилителей и эффектов; параметры по официальной странице."
+      },
+      "unified": true
     },
     {
       "id": "auto-overloud-gem-modula",
@@ -176897,13 +178625,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Gem Modula — модулятор с тремя характерами: Dimension D, Solina Ensemble и SPX90. Dual Mode настраивает левый и правый каналы отдельно, LFO-формы и BPM-синхронизация меняют рисунок, входная сатурация добавляет окрас.",
+        "whyChoose": "Три классические модуляции в одном плагине: ширина и движение.",
+        "bestFor": [
+          "Гитары и синты",
+          "Пэды",
+          "Бэки"
+        ],
+        "notFor": [
+          "Статичный звук",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Gem Modula: Mode (Dimension D / Solina / SPX90), Rate, Depth, LFO Shape, Dual Mode, BPM Sync, Input Saturation, EQ, Mix.",
+        "settings": [
+          {
+            "title": "Ширина",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Стерео шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Dimension D и Depth умеренная: ширина без вращения.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Dimension D"
+              },
+              {
+                "control": "Depth",
+                "value": "умеренная"
+              },
+              {
+                "control": "Ширина",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Ансамбль",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Пэд живой.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Solina и Rate средний: хоровое движение.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "Solina"
+              },
+              {
+                "control": "Rate",
+                "value": "средний"
+              },
+              {
+                "control": "Движение",
+                "value": "хоровое"
+              }
+            ]
+          },
+          {
+            "title": "Ритм",
+            "source": "Официальная страница продукта",
+            "task": "Модуляция",
+            "goal": "Волна в темп.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "SPX90 и BPM Sync: модуляция по долям.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "SPX90"
+              },
+              {
+                "control": "Sync",
+                "value": "вкл"
+              },
+              {
+                "control": "Рисунок",
+                "value": "в темп"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Overloud",
+        "productPage": "https://www.overloud.com/products/gem-modula",
+        "vendorSite": "https://www.overloud.com",
+        "manualHub": "https://www.overloud.com/products/gem-modula",
+        "referenceType": "Official product page and user guide",
+        "verifiedOn": "2026-11-10",
+        "note": "Gem Modula — модуляция в духе Dimension D, Solina и SPX90; параметры по официальной странице и руководству Gems."
+      },
+      "unified": true
     },
     {
       "id": "auto-plugin-alliance-adptr-streamliner",
@@ -415441,7 +417265,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 1130,
+    "unifiedDepth": 1149,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -415462,6 +417286,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1130/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1149/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
