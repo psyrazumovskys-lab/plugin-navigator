@@ -151,9 +151,17 @@ print({
 # Авто-карточки (3.1.0-3.2.0): из отчёта Cubase пользователя.
 # 3.5.0: каждая получила полный гайд «простым языком» (guide.plain — what/why/hear/diff/
 # sources/controls), но НЕ курированные поля: авто-карточка не выдаёт себя за курированную.
+# Единая глубина (решение пользователя 10.11.2026): карта, прошедшая уравнивание
+# (unified=True), получает полный курированный гайд из unified_curation.json.
 known_categories = {p['category'] for p in curated}
+UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
+                  'placement', 'routing', 'controlStatus', 'controlNote', 'settings'}
 for plugin in auto:
-    assert set(plugin.get('guide', {}).keys()) == {'plain'}, plugin['name']
+    _gk = set(plugin.get('guide', {}).keys())
+    if plugin.get('unified'):
+        assert _gk == UNI_GUIDE_KEYS, plugin['name']
+    else:
+        assert _gk == {'plain'}, plugin['name']
     _pl = plugin['guide']['plain']
     for _k in ('what', 'why', 'hear', 'diff', 'sources', 'controls'):
         assert _pl.get(_k), (plugin['name'], _k)
@@ -185,3 +193,15 @@ assert DB['coverage']['autoDesc'] == len(with_desc)
 assert 'индивидуальными описаниями' in DB['coverage']['mode']
 print('auto descriptions OK:', len(with_desc), '(vendor:', vendor_n, ')')
 
+
+# Единая глубина (решение пользователя 10.11.2026): уравнивание всех 1543 плагинов.
+uni = [p for p in plugins if p.get('unified')]
+assert len(uni) == DB['coverage']['unifiedDepth'] >= 25
+for p in uni:
+    g = p['guide']
+    assert len(g['settings']) >= 3, p['name']
+    assert g['fullDescription'] and g['whyChoose'] and g['bestFor'] and g['notFor'], p['name']
+    assert p['official']['productPage'] and p['official']['manualHub'], p['name']
+    for s in g['settings']:
+        assert s['title'] and s['settingsText'] and s['values'], (p['name'], s['title'])
+print('unified depth OK:', len(uni))
