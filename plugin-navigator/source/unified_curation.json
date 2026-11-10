@@ -99653,6 +99653,5946 @@
      }
     ]
    }
+  },
+  "ADA Flanger": {
+   "official": {
+    "vendor": "ADA",
+    "productPage": "https://www.plugin-alliance.com/products/flanger",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "ADA Flanger — та самая аналоговая фленджер-машина. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "ADA Flanger — плагин легендарной аналоговой педали фленджера. Даёт густой, «струящийся» флендж с характером 70-х. От лёгкого шёпота до реактивного рёва.",
+    "whyChoose": "Тот самый тёплый аналоговый фленджер: жирное движение без цифровой стерильности.",
+    "bestFor": [
+     "Гитары и синты 70-х",
+     "Психоделические эффекты",
+     "Широкие стерео-пролёты"
+    ],
+    "notFor": [
+     "Современные точные модуляции (это характерная педаль)",
+     "Тонкая синхронизация с темпом"
+    ],
+    "placement": "Insert на дорожке или send на aux.",
+    "routing": "Insert/send.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице ADA Flanger (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Тёплый гитарный флендж",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фленджер",
+      "goal": "Движение без цифровой резкости.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Rate медленный, Depth средний: классическое «струящееся» движение.",
+      "values": [
+       {
+        "control": "Rate",
+        "value": "медленный"
+       },
+       {
+        "control": "Depth",
+        "value": "средний"
+       },
+       {
+        "control": "Тон",
+        "value": "тёплый"
+       }
+      ]
+     },
+     {
+      "title": "Реактивный рёв",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фленджер",
+      "goal": "Эффект на всю мощь.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Depth вверх, feedback умеренно: металлический вой на синтах и гитарах.",
+      "values": [
+       {
+        "control": "Depth",
+        "value": "высокий"
+       },
+       {
+        "control": "Feedback",
+        "value": "умеренный"
+       },
+       {
+        "control": "Источник",
+        "value": "синт/гитара"
+       }
+      ]
+     },
+     {
+      "title": "На aux-шине",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Фленджер",
+      "goal": "Эффект на группу источников.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Поставьте на aux, где есть и гитара, и синт: единый характер движения.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "aux"
+       },
+       {
+        "control": "Источники",
+        "value": "группа"
+       },
+       {
+        "control": "Характер",
+        "value": "единый"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ADA STD-1 Stereo Tapped Delay": {
+   "official": {
+    "vendor": "ADA",
+    "productPage": "https://www.plugin-alliance.com/products/std-1-stereo-tapped-delay",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "ADA STD-1 — стерео-дилей с отводами из 80-х. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "ADA STD-1 Stereo Tapped Delay — плагин стерео-дилея с несколькими «отводами» (taps): звук повторяется с разных позиций стерео-поля. Фирменные аналоговые дилей-модуляции 80-х.",
+    "whyChoose": "Аналоговый стерео-дилей с характером: повтор не точка, а объёмная фигура.",
+    "bestFor": [
+     "Гитарные соло 80-х",
+     "Широкие синт-линии",
+     "Стерео-оживление моно-источников"
+    ],
+    "notFor": [
+     "Простая чистая задержка (для этого цифровой дилей)",
+     "Плотная синхронизация в сложных ритмах"
+    ],
+    "placement": "Insert на дорожке или send на aux.",
+    "routing": "Insert/send.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице ADA STD-1 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Стерео-фигура из отводов",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Стерео-дилей",
+      "goal": "Повторы занимают поле.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Разведите отводы по времени и панораме: повтор читается как объём, не как эхо.",
+      "values": [
+       {
+        "control": "Отводы",
+        "value": "разнесены"
+       },
+       {
+        "control": "Панорама",
+        "value": "разная"
+       },
+       {
+        "control": "Фигура",
+        "value": "объёмная"
+       }
+      ]
+     },
+     {
+      "title": "Соло 80-х",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Стерео-дилей",
+      "goal": "Певучее широкое эхо.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Время по темпу, модуляция умеренная: характер эпохи без каши.",
+      "values": [
+       {
+        "control": "Время",
+        "value": "по темпу"
+       },
+       {
+        "control": "Модуляция",
+        "value": "умеренная"
+       },
+       {
+        "control": "Стиль",
+        "value": "80-е"
+       }
+      ]
+     },
+     {
+      "title": "Моно в стерео",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Стерео-дилей",
+      "goal": "Моно-источник оживает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На моно-синте: отводы в L/R превращают линию в стерео-картину.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "моно"
+       },
+       {
+        "control": "Отводы",
+        "value": "L/R"
+       },
+       {
+        "control": "Результат",
+        "value": "стерео"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "AMEK EQ 250": {
+   "official": {
+    "vendor": "AMEK",
+    "productPage": "https://www.plugin-alliance.com/products/eq-250",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "AMEK EQ 250 — цифровое переиздание параметрического Sontec EQ. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "AMEK EQ 250 — цифровое переиздание оригинального параметрического эквалайзера Sontec. Три полосы с чистым, музыкальным характером. Точная тональная работа для мастеринга и сведения.",
+    "whyChoose": "Параметрический EQ с репутацией «честного»: правки слышны, окраски почти нет.",
+    "bestFor": [
+     "Мастеринговая тональная доводка",
+     "Шины и вокал при точной работе",
+     "Чистые полки и колокола"
+    ],
+    "notFor": [
+     "Хирургическое подавление резонансов (для этого динамические EQ)",
+     "Винтажная окраска как эффект"
+    ],
+    "placement": "Insert на дорожке/шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице AMEK EQ 250 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастер-доводка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Мастер чист и сбалансирован.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полки ±0,5–1 дБ по краям спектра. Работайте крошечными шагами — EQ слышит каждый шаг.",
+      "values": [
+       {
+        "control": "Полки",
+        "value": "±0,5–1 дБ"
+       },
+       {
+        "control": "Шаги",
+        "value": "крошечные"
+       },
+       {
+        "control": "Критерий",
+        "value": "баланс"
+       }
+      ]
+     },
+     {
+      "title": "Вокал в центре",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос читаем и не режет.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Колокол на 2–4 кГц ±1 дБ, вырез мутности 300–500 Гц. Проверьте на громкости.",
+      "values": [
+       {
+        "control": "Колокол",
+        "value": "2–4 кГц ±1 дБ"
+       },
+       {
+        "control": "Мутность",
+        "value": "300–500 Гц"
+       },
+       {
+        "control": "Контроль",
+        "value": "громкостью"
+       }
+      ]
+     },
+     {
+      "title": "Три полосы на шине",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Шина села в микс.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Каждая полоса — на свою зону: низ, середина, верх. Не сваливайте всё в один колокол.",
+      "values": [
+       {
+        "control": "Полос",
+        "value": "3"
+       },
+       {
+        "control": "Зоны",
+        "value": "низ/сер/верх"
+       },
+       {
+        "control": "Ошибка",
+        "value": "один колокол"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "AMEK Mastering Compressor": {
+   "official": {
+    "vendor": "AMEK",
+    "productPage": "https://www.plugin-alliance.com/products/mastering-compressor-amek",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "AMEK Mastering Compressor — цифровое переиздание современного мастеринг-классика. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "AMEK Mastering Compressor — цифровое переиздание современного мастеринг-компрессора AMEK. Плавная музыкальная компрессия с контролем атаки и релиза, лампово-чистый характер.",
+    "whyChoose": "Мастеринговая компрессия, которая не «сжимает» музыку: клей и контроль без потери дыхания.",
+    "bestFor": [
+     "Мастер-компрессия перед лимитером",
+     "Шины при сведении",
+     "Акустические и джазовые записи"
+    ],
+    "notFor": [
+     "Жёсткая накачка для EDM (характер мягкий)",
+     "Канальная динамика отдельных дорожек"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert на мастере.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице AMEK Mastering Compressor (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастер-клей",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-компрессия",
+      "goal": "Микс собран, дыхание сохранено.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ratio 2:1, 1–2 дБ GR, атака средне-медленная, релиз по темпу. Слушайте бас.",
+      "values": [
+       {
+        "control": "Ratio",
+        "value": "2:1"
+       },
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       },
+       {
+        "control": "Attack",
+        "value": "средне-медленная"
+       }
+      ]
+     },
+     {
+      "title": "Прозрачный контроль пиков",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-компрессия",
+      "goal": "Редкие пики придержены.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Порог так, чтобы GR доходил до 2 дБ только на громких местах.",
+      "values": [
+       {
+        "control": "Порог",
+        "value": "по пикам"
+       },
+       {
+        "control": "GR",
+        "value": "≤2 дБ"
+       },
+       {
+        "control": "Места",
+        "value": "громкие"
+       }
+      ]
+     },
+     {
+      "title": "Шина сведёния",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-компрессия",
+      "goal": "Группа звучит цельно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На барабанной или вокальной шине: 2–3 дБ GR, атака быстрее.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "шина"
+       },
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Attack",
+        "value": "быстрее"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Acme Opticom XLA-3": {
+   "official": {
+    "vendor": "ACME Audio",
+    "productPage": "https://www.plugin-alliance.com/products/opticom-xla-3",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Acme Opticom XLA-3 — оптический компрессор с богатой гармонической окраской. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Acme Opticom XLA-3 — оптический компрессор с большим количеством гармонической окраски. Не просто контролирует динамику — добавляет плотность и цвет. Характер слышен сразу.",
+    "whyChoose": "Опто-компрессор с характером: динамика плюс окраска в одном действии.",
+    "bestFor": [
+     "Вокал и бас с плотностью",
+     "Гитарные шины с цветом",
+     "Ретро-рок и соул"
+    ],
+    "notFor": [
+     "Прозрачный мастеринг (окраска заметна)",
+     "Точный контроль транзиентов"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Acme Opticom XLA-3 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотный вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Голос гуще и ближе.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренная компрессия, окраска средняя: вокал получает вес и характер.",
+      "values": [
+       {
+        "control": "Компрессия",
+        "value": "умеренная"
+       },
+       {
+        "control": "Окраска",
+        "value": "средняя"
+       },
+       {
+        "control": "Результат",
+        "value": "вес"
+       }
+      ]
+     },
+     {
+      "title": "Цвет гитарной шины",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Гитары звучат «записанными».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На шине гитар: лёгкая компрессия, гармоники склеивают слой.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "гитары"
+       },
+       {
+        "control": "Глубина",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Эффект",
+        "value": "клей+цвет"
+       }
+      ]
+     },
+     {
+      "title": "Бас с телом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Бас держит низ и читается.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Атака мягкая, релиз средний: ноты не «клюют», низ стабилен.",
+      "values": [
+       {
+        "control": "Attack",
+        "value": "мягкий"
+       },
+       {
+        "control": "Release",
+        "value": "средний"
+       },
+       {
+        "control": "Низ",
+        "value": "стабилен"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Ampeg SVTVR": {
+   "official": {
+    "vendor": "Ampeg",
+    "productPage": "https://www.plugin-alliance.com/products/svt-vr",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Ampeg SVTVR — оригинальный гигант больших басовых усилителей. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Ampeg SVTVR — плагин легендарного лампового басового усилителя SVT. Тот самый «биг-блок» рок-баса: плотный, тёплый, с огромным запасом низа. Эталон басового тона с конца 60-х.",
+    "whyChoose": "Классика басового усиления: любой рок-бас узнаётся по этому характеру.",
+    "bestFor": [
+     "Рок и метал-бас",
+     "Плотный ламповый низ",
+     "Реамп бас-DI"
+    ],
+    "notFor": [
+     "Современный стерильный DI (для этого чистый канал)",
+     "Джазовый контрабас"
+    ],
+    "placement": "Insert на басовой дорожке.",
+    "routing": "Insert (басовая цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Ampeg SVTVR (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Рок-бас с телом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Низ плотный, середина читается.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн до лёгкого насыщения, середина вверх: бас проходит сквозь гитары.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "лёгкое насыщение"
+       },
+       {
+        "control": "Середина",
+        "value": "вверх"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Реамп DI",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Стерильный DI становится живым.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн умеренный, тон нейтрально: характер лампы без потери читаемости.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "DI"
+       },
+       {
+        "control": "Гейн",
+        "value": "умеренный"
+       },
+       {
+        "control": "Тон",
+        "value": "нейтрально"
+       }
+      ]
+     },
+     {
+      "title": "Дабл с чистым",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Плотность без потери низа.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Смешайте усиленный сигнал с чистым DI: тело от лампы, фундамент от DI.",
+      "values": [
+       {
+        "control": "Смесь",
+        "value": "amp+DI"
+       },
+       {
+        "control": "Низ",
+        "value": "от DI"
+       },
+       {
+        "control": "Тело",
+        "value": "от лампы"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Bettermaker BM60": {
+   "official": {
+    "vendor": "Bettermaker",
+    "productPage": "https://www.plugin-alliance.com/products/bm60",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Bettermaker BM60 — студийный звук цифрового реверба 80-х. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Bettermaker BM60 — ревербератор со звуком студийных цифровых машин 80-х. Тот характер: чистый, немного холодный, с узнаваемой плотностью хвоста. Классика поп-продакшна эпохи.",
+    "whyChoose": "Звук цифрового реверба 80-х без поиска железа: узнаваемый характер в плагине.",
+    "bestFor": [
+     "Поп и синти-поп 80-х",
+     "Барабаны с большим хвостом",
+     "Ретро-баллады"
+    ],
+    "notFor": [
+     "Естественные акустические пространства",
+     "Современные креативные алгоритмы"
+    ],
+    "placement": "Send на aux (или insert).",
+    "routing": "Send/insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Bettermaker BM60 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Барабанный хвост 80-х",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Узнаваемый большой звук.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Средний хвост, верх открыт: барабаны получают эпоху.",
+      "values": [
+       {
+        "control": "Хвост",
+        "value": "средний"
+       },
+       {
+        "control": "Верх",
+        "value": "открыт"
+       },
+       {
+        "control": "Стиль",
+        "value": "80-е"
+       }
+      ]
+     },
+     {
+      "title": "Балладный вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Голос в большом пространстве.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На aux с фильтрацией низа: хвост не мутнеет под голосом.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "aux"
+       },
+       {
+        "control": "НЧ",
+        "value": "фильтр"
+       },
+       {
+        "control": "Голос",
+        "value": "чистый"
+       }
+      ]
+     },
+     {
+      "title": "Синт-поп",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Реверберация",
+      "goal": "Пэды плывут в эпохе.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Длинный хвост на пэдах, средний на снейре: слои в одном пространстве.",
+      "values": [
+       {
+        "control": "Пэды",
+        "value": "длинно"
+       },
+       {
+        "control": "Снейр",
+        "value": "средне"
+       },
+       {
+        "control": "Пространство",
+        "value": "единое"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Bettermaker Bus Compressor DSP": {
+   "official": {
+    "vendor": "Bettermaker",
+    "productPage": "https://www.plugin-alliance.com/products/bus-compressor",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Bettermaker Bus Compressor — VCA-компрессор для инструментальных, вокальных и стерео-шин. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Bettermaker Bus Compressor — VCA-компрессор для шин: инструментальных, вокальных и стерео. Цифровое управление аналоговой схемой. Клей и контроль уровня без окраски.",
+    "whyChoose": "Современный VCA-клей для шин: собранно, предсказуемо, без лишнего цвета.",
+    "bestFor": [
+     "Шины барабанов и гитар",
+     "Стерео-шины микса",
+     "Вокальные группы"
+    ],
+    "notFor": [
+     "Сильная гармоническая окраска (характер чистый)",
+     "Канальная динамика"
+    ],
+    "placement": "Insert на шине.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Bettermaker Bus Compressor (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Барабанная шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "VCA-компрессия",
+      "goal": "Ударные как один инструмент.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ratio 4:1, 2–4 дБ GR, атака 10–30 мс: панч сохраняется.",
+      "values": [
+       {
+        "control": "Ratio",
+        "value": "4:1"
+       },
+       {
+        "control": "GR",
+        "value": "2–4 дБ"
+       },
+       {
+        "control": "Attack",
+        "value": "10–30 мс"
+       }
+      ]
+     },
+     {
+      "title": "Вокальная группа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "VCA-компрессия",
+      "goal": "Бэки не спорят с лидом.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Мягкий порог, 2 дБ GR: группа склеена, лид впереди.",
+      "values": [
+       {
+        "control": "Порог",
+        "value": "мягкий"
+       },
+       {
+        "control": "GR",
+        "value": "2 дБ"
+       },
+       {
+        "control": "Лид",
+        "value": "впереди"
+       }
+      ]
+     },
+     {
+      "title": "Микс-шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "VCA-компрессия",
+      "goal": "Микс собран перед лимитером.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "1–2 дБ GR, релиз по темпу: клей без прожатия.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       },
+       {
+        "control": "Release",
+        "value": "по темпу"
+       },
+       {
+        "control": "Место",
+        "value": "перед лимитером"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Bettermaker C502V DSP": {
+   "official": {
+    "vendor": "Bettermaker",
+    "productPage": "https://www.plugin-alliance.com/products/c502v",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Bettermaker C502V — контроль и комбинация трёх востребованных компрессоров. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Bettermaker C502V — плагин, объединяющий три востребованных типа компрессии в одном корпусе. Переключайте характер: от чистого VCA до ламповой мягкости. Одна вставка — три инструмента.",
+    "whyChoose": "Три компрессора в одном окне: характер меняется переключателем, а не плагином.",
+    "bestFor": [
+     "Разные характеры на одной сессии",
+     "Вокал, бас, шины",
+     "Экономия инсертов"
+    ],
+    "notFor": [
+     "Одновременная работа трёх типов (это переключение)",
+     "Уникальные эмуляции конкретных приборов"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Bettermaker C502V (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Переключение характера",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мульти-компрессия",
+      "goal": "Тон под задачу за секунды.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Начните с нейтрального типа, переключайте на характере: слушайте атаку и низ.",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "перебор"
+       },
+       {
+        "control": "Контроль",
+        "value": "атака/низ"
+       },
+       {
+        "control": "Выбор",
+        "value": "по задаче"
+       }
+      ]
+     },
+     {
+      "title": "Вокал: мягкий тип",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мульти-компрессия",
+      "goal": "Голос ровный и тёплый.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ламповый характер, 3–4 дБ GR: мягкая стабильность без «давления».",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "ламповый"
+       },
+       {
+        "control": "GR",
+        "value": "3–4 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "тепло"
+       }
+      ]
+     },
+     {
+      "title": "Шина: чистый тип",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мульти-компрессия",
+      "goal": "Группа собрана без окраски.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "VCA-характер, 2 дБ GR: прозрачный клей.",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "VCA"
+       },
+       {
+        "control": "GR",
+        "value": "2 дБ"
+       },
+       {
+        "control": "Результат",
+        "value": "прозрачность"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Bettermaker EQ232D": {
+   "official": {
+    "vendor": "Bettermaker",
+    "productPage": "https://www.plugin-alliance.com/products/eq232d",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Bettermaker EQ232D — «делает вашу музыку лучше». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Bettermaker EQ232D — аналоговый EQ Bettermaker в цифровом виде. Музыкальные полки и колокола, плавный характер. Быстрая тональная доводка с ощущением дорогого железа.",
+    "whyChoose": "Тональная доводка «дорогим» EQ: правки музыкальны, результат слышен как улучшение, не как вмешательство.",
+    "bestFor": [
+     "Тональная доводка микса",
+     "Вокал и инструменты",
+     "Мастеринговая полировка"
+    ],
+    "notFor": [
+     "Хирургия узкими Q",
+     "Креативные искажения"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Bettermaker EQ232D (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Полировка микса",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Микс звучит дороже.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полки ±1 дБ по краям, лёгкая середина: EQ работает как «лак».",
+      "values": [
+       {
+        "control": "Полки",
+        "value": "±1 дБ"
+       },
+       {
+        "control": "Середина",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Эффект",
+        "value": "лак"
+       }
+      ]
+     },
+     {
+      "title": "Вокал: воздух",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Верх открыт без резкости.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка +1–2 дБ: воздух музыкальный, не «песок».",
+      "values": [
+       {
+        "control": "ВЧ-полка",
+        "value": "+1–2 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "музыкальный"
+       },
+       {
+        "control": "Резкость",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Низ с контролем",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Плотность без гула.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1 дБ плюс лёгкий вырез 80–120 Гц, если гудит.",
+      "values": [
+       {
+        "control": "НЧ",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Вырез",
+        "value": "80–120 Гц"
+       },
+       {
+        "control": "Контроль",
+        "value": "гул"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Bettermaker Mastering Compressor DS": {
+   "official": {
+    "vendor": "Bettermaker",
+    "productPage": "https://www.plugin-alliance.com/products/bettermaker-mastering-compressor",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Bettermaker Mastering Compressor — ясность, панч и характер трёх аналоговых компрессоров. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Bettermaker Mastering Compressor — мастеринг-компрессор, собранный из характеров трёх высококлассных аналоговых схем. Ясность, панч и окраска под контролем. Создан для финальной стадии.",
+    "whyChoose": "Мастеринг-компрессия с выбором характера: от прозрачного контроля до мягкого лампового клея.",
+    "bestFor": [
+     "Финальная компрессия мастера",
+     "Стерео-шины",
+     "Акустика и поп-мастеринг"
+    ],
+    "notFor": [
+     "Канальная динамика",
+     "Жёсткая EDM-накачка"
+    ],
+    "placement": "Insert на мастере.",
+    "routing": "Insert на мастере.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Bettermaker Mastering Compressor (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Прозрачный мастер",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-компрессия",
+      "goal": "Динамика под контролем.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "1–2 дБ GR, чистый тип, атака средне-медленная: мастер не «дышит» слышимо.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       },
+       {
+        "control": "Тип",
+        "value": "чистый"
+       },
+       {
+        "control": "Attack",
+        "value": "средне-медленная"
+       }
+      ]
+     },
+     {
+      "title": "Панч мастера",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-компрессия",
+      "goal": "Атака ударных живая.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Атака медленнее, релиз быстрее: транзиенты проходят, тело держится.",
+      "values": [
+       {
+        "control": "Attack",
+        "value": "медленнее"
+       },
+       {
+        "control": "Release",
+        "value": "быстрее"
+       },
+       {
+        "control": "Транзиенты",
+        "value": "живые"
+       }
+      ]
+     },
+     {
+      "title": "Ламповый клей",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастеринг-компрессия",
+      "goal": "Тёплая цельность.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ламповый тип, 2–3 дБ GR: мягкая окраска объединяет микс.",
+      "values": [
+       {
+        "control": "Тип",
+        "value": "ламповый"
+       },
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Эффект",
+        "value": "тепло"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Bettermaker Passive Equalizer": {
+   "official": {
+    "vendor": "Bettermaker",
+    "productPage": "https://www.plugin-alliance.com/products/passive-equalizer",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Bettermaker Passive Equalizer — студийный ламповый EQ для современных продюсеров. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Bettermaker Passive Equalizer — пассивный ламповый эквалайзер. Мягкие широкие полки и музыкальные колокола. Классический характер пассивной схемы: плавный, округлый, приятный на слух.",
+    "whyChoose": "Пассивный ламповый EQ: правки не «режут», а округляют — идеально для вокала и тёплых инструментов.",
+    "bestFor": [
+     "Вокал и акустика",
+     "Тёплая тональная правка",
+     "Ретро-характер"
+    ],
+    "notFor": [
+     "Точная хирургия",
+     "Современная стерильная правка"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Bettermaker Passive Equalizer (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Тёплый вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос мягкий и полный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1 дБ, верх +1 дБ: пассивная схема сама округляет.",
+      "values": [
+       {
+        "control": "НЧ",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Верх",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "округлый"
+       }
+      ]
+     },
+     {
+      "title": "Акустическая гитара",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Тело и воздух одновременно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Широкая середина +1 дБ, верх мягкой полкой: инструмент дышит.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Верх",
+        "value": "полка"
+       },
+       {
+        "control": "Итог",
+        "value": "воздух"
+       }
+      ]
+     },
+     {
+      "title": "Ламповое тепло на шине",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Микс собран теплее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Осторожно: пассивная полка добавляет много при малом ходе. Шаги 0,5 дБ.",
+      "values": [
+       {
+        "control": "Шаг",
+        "value": "0,5 дБ"
+       },
+       {
+        "control": "Место",
+        "value": "шина"
+       },
+       {
+        "control": "Риск",
+        "value": "перебор"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Black Box Analog Design HG-2MS": {
+   "official": {
+    "vendor": "Black Box Analog Design",
+    "productPage": "https://www.plugin-alliance.com/products/hg-2ms",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "HG-2MS — частотно-избирательная ламповая сатурация с M/S-обработкой. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Black Box Analog Design HG-2MS — ламповая сатурация с выбором частотных зон и M/S-обработкой. Разные ламповые каскады добавляют гармоники в выбранные диапазоны. Плотность и цвет с точным контролем.",
+    "whyChoose": "Ламповая окраска по зонам и каналам: можно добавить плотность только низу или только краям.",
+    "bestFor": [
+     "Мастер-сатурация",
+     "Шины с характером",
+     "M/S-обработка цвета"
+    ],
+    "notFor": [
+     "Чистые прозрачные мастера",
+     "Точные цифровые правки"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert; M/S опционально.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице HG-2MS (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотность низа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Низ гуще без грязи.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ламповость в НЧ-зоне умеренно: низ получает вес, верх не мутнеет.",
+      "values": [
+       {
+        "control": "Зона",
+        "value": "НЧ"
+       },
+       {
+        "control": "Глубина",
+        "value": "умеренная"
+       },
+       {
+        "control": "Верх",
+        "value": "чистый"
+       }
+      ]
+     },
+     {
+      "title": "M/S-цвет краёв",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Края звучат объёмно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сатурацию в S-канале чуть больше, чем в M: ширина получает характер.",
+      "values": [
+       {
+        "control": "S",
+        "value": "больше"
+       },
+       {
+        "control": "M",
+        "value": "меньше"
+       },
+       {
+        "control": "Эффект",
+        "value": "объём"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-лак",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Финальный характер.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере — деликатно. Проверьте на громкости: лампы легко переборщить.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Глубина",
+        "value": "деликатно"
+       },
+       {
+        "control": "Контроль",
+        "value": "громкость"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Black Box Analog Design HG-Q": {
+   "official": {
+    "vendor": "Black Box Analog Design",
+    "productPage": "https://www.plugin-alliance.com/products/hg-q",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "HG-Q — точность в изготовлении, чистая звуковая мощь. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Black Box Analog Design HG-Q — EQ-секция с характером Black Box: чистая, мощная, точная. Рассчитан на работу вместе с ламповой сатурацией семейства. Музыкальные полки и колокола без цифровой резкости.",
+    "whyChoose": "EQ-партнёр ламповой сатурации: тональная точность, которая не спорит с цветом.",
+    "bestFor": [
+     "Тональная доводка после сатурации",
+     "Мастер-полки",
+     "Шины"
+    ],
+    "notFor": [
+     "Хирургия резонансов",
+     "Креативная окраска (это EQ)"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице HG-Q (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "После сатурации",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Баланс восстановлен.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сатурация добавила верх — подрежьте полкой, а не «успокаивайте» её.",
+      "values": [
+       {
+        "control": "Порядок",
+        "value": "sat→EQ"
+       },
+       {
+        "control": "Верх",
+        "value": "подрезать"
+       },
+       {
+        "control": "Цель",
+        "value": "баланс"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-полки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Края спектра на месте.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полки ±0,5–1 дБ: микрошаги на мастере дают больше, чем большие ходы.",
+      "values": [
+       {
+        "control": "Полки",
+        "value": "±0,5–1 дБ"
+       },
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Шаг",
+        "value": "микро"
+       }
+      ]
+     },
+     {
+      "title": "Мощь без резкости",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Правка слышна как сила.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Поднимайте широко и слушайте: EQ мощный, большие ходы не нужны.",
+      "values": [
+       {
+        "control": "Ширина",
+        "value": "широко"
+       },
+       {
+        "control": "Ходы",
+        "value": "малые"
+       },
+       {
+        "control": "Критерий",
+        "value": "сила"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Chandler GAV19T": {
+   "official": {
+    "vendor": "Chandler Limited",
+    "productPage": "https://www.plugin-alliance.com/products/gav19t",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Chandler GAV19T — взгляд Chandler на классический ламповый усилитель. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Chandler GAV19T — гитарный усилитель от Chandler Limited: их взгляд на классический ламповый тон. Плотная середина, характерная для британской школы, с собственным голосом.",
+    "whyChoose": "Британский ламповый характер с голосом Chandler: не копия, а авторская версия.",
+    "bestFor": [
+     "Классический рок и блюз",
+     "Плотные ритм-гитары",
+     "Записи с характером"
+    ],
+    "notFor": [
+     "Современный экстрим-метал",
+     "Стериально-чистые тона"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Chandler GAV19T (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Британский кранч",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотная середина, живой кранч.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн средний, середина вверх: классический рок-характер.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "средний"
+       },
+       {
+        "control": "Середина",
+        "value": "вверх"
+       },
+       {
+        "control": "Стиль",
+        "value": "классик-рок"
+       }
+      ]
+     },
+     {
+      "title": "Блюзовый подрыв",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Отзывается на атаку.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн на грани, играйте динамикой: лампа отвечает на руку.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "на грани"
+       },
+       {
+        "control": "Контроль",
+        "value": "динамика"
+       },
+       {
+        "control": "Отклик",
+        "value": "ламповый"
+       }
+      ]
+     },
+     {
+      "title": "Дабл-трек",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Стена из двух дублей.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Запишите два дубля с разным положением кабинета — шире и плотнее.",
+      "values": [
+       {
+        "control": "Дубли",
+        "value": "2"
+       },
+       {
+        "control": "Кабинет",
+        "value": "разный"
+       },
+       {
+        "control": "Итог",
+        "value": "стена"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Dangerous BAX EQ Master": {
+   "official": {
+    "vendor": "Dangerous Music",
+    "productPage": "https://www.plugin-alliance.com/products/bax-eq",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Dangerous BAX EQ — мастеринговый Baxandall-эквалайзер (master-компонент). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Dangerous BAX EQ — мастеринговый эквалайзер по схеме Baxandall: широкие, плавные полки. Master-компонент рассчитан на финальную стадию. Правки почти невозможно сделать «некрасиво».",
+    "whyChoose": "Мастеринговый EQ, с которым трудно ошибиться: полки всегда музыкальны.",
+    "bestFor": [
+     "Мастер-доводка",
+     "Тональный баланс микса",
+     "Быстрая финальная правка"
+    ],
+    "notFor": [
+     "Хирургические вырезы",
+     "Канальная тональная работа"
+    ],
+    "placement": "Insert на мастере.",
+    "routing": "Master insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Dangerous BAX EQ (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастер-полки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Мастер сбалансирован по краям.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "BAX-полки — широкие и музыкальные: ±0,5–1,5 дБ на мастере почти всегда достаточно.",
+      "values": [
+       {
+        "control": "Полки",
+        "value": "±0,5–1,5 дБ"
+       },
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Характер",
+        "value": "музыкальный"
+       }
+      ]
+     },
+     {
+      "title": "Низ без гула",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Плотный низ, чистый мид.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1 дБ; если гудит — вырез не нужен, уменьшите полку и почистите источник.",
+      "values": [
+       {
+        "control": "НЧ-полка",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Гул",
+        "value": "чистить источник"
+       },
+       {
+        "control": "Мид",
+        "value": "чистый"
+       }
+      ]
+     },
+     {
+      "title": "Воздух на верхе",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Открытый верх без резкости.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка +1 дБ: BAX даёт воздух, а не «шипение».",
+      "values": [
+       {
+        "control": "ВЧ-полка",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Результат",
+        "value": "воздух"
+       },
+       {
+        "control": "Резкость",
+        "value": "нет"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Dangerous BAX EQ Mix": {
+   "official": {
+    "vendor": "Dangerous Music",
+    "productPage": "https://www.plugin-alliance.com/products/bax-eq",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Dangerous BAX EQ — Baxandall-эквалайзер (mix-компонент). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Dangerous BAX EQ Mix — mix-компонент того же Baxandall-эквалайзера: широкие полки для сведения. Тот же музыкальный характер, рассчитанный на работу с шинами и группами.",
+    "whyChoose": "Тот же BAX для сведения: полки, которые держат микс вместе.",
+    "bestFor": [
+     "Шины и группы",
+     "Сведение с музыкальным тоном",
+     "Быстрые правки по ходу"
+    ],
+    "notFor": [
+     "Мастеринговая финальная стадия (для этого Master)",
+     "Хирургия"
+    ],
+    "placement": "Insert на шине.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Dangerous BAX EQ (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мастер-полки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Мастер сбалансирован по краям.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "BAX-полки — широкие и музыкальные: ±0,5–1,5 дБ на мастере почти всегда достаточно.",
+      "values": [
+       {
+        "control": "Полки",
+        "value": "±0,5–1,5 дБ"
+       },
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Характер",
+        "value": "музыкальный"
+       }
+      ]
+     },
+     {
+      "title": "Низ без гула",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Плотный низ, чистый мид.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1 дБ; если гудит — вырез не нужен, уменьшите полку и почистите источник.",
+      "values": [
+       {
+        "control": "НЧ-полка",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Гул",
+        "value": "чистить источник"
+       },
+       {
+        "control": "Мид",
+        "value": "чистый"
+       }
+      ]
+     },
+     {
+      "title": "Воздух на верхе",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Открытый верх без резкости.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка +1 дБ: BAX даёт воздух, а не «шипение».",
+      "values": [
+       {
+        "control": "ВЧ-полка",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Результат",
+        "value": "воздух"
+       },
+       {
+        "control": "Резкость",
+        "value": "нет"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ENGL E765 RT": {
+   "official": {
+    "vendor": "ENGL",
+    "productPage": "https://www.plugin-alliance.com/products/e765-rt",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "ENGL E765 RT — «как играть на настоящем усилителе» (Sound on Sound). Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "ENGL E765 RT — плагин лампового усилителя ENGL с репутацией «как настоящий». От чистого канала до безумного хай-гейна. Немецкая точность в передаче отклика.",
+    "whyChoose": "Один из самых «живых» ампсимов: отклик на игру ощущается как у железа.",
+    "bestFor": [
+     "Метал и хард-рок",
+     "Чистые каналы с запасом",
+     "Запись без микрофонов"
+    ],
+    "notFor": [
+     "Бюджетные слабые машины (тяжёлый)",
+     "Акустические жанры"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице ENGL E765 RT (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Кристальный клин",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистый канал с запасом.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин-канал с большим запасом головы: аккорды остаются читаемыми на любой громкости.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean"
+       },
+       {
+        "control": "Запас",
+        "value": "большой"
+       },
+       {
+        "control": "Читаемость",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Хай-гейн современного металла",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный агрессивный ритм.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Хай-гейн канал, presence под микс, HP 80–100 Гц на шине.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "hi-gain"
+       },
+       {
+        "control": "HP",
+        "value": "80–100 Гц"
+       },
+       {
+        "control": "Ритм",
+        "value": "плотный"
+       }
+      ]
+     },
+     {
+      "title": "Дабл-трек L/R",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Стена и читаемость.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Два дубля с одним пресетом: характер ENGL держит плотность без каши.",
+      "values": [
+       {
+        "control": "Дубли",
+        "value": "2"
+       },
+       {
+        "control": "Пресет",
+        "value": "единый"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ENGL Savage 120": {
+   "official": {
+    "vendor": "ENGL",
+    "productPage": "https://www.plugin-alliance.com/products/savage-120",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "ENGL Savage 120 — записывающий усилитель для хард-рок-музыканта. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "ENGL Savage 120 — плагин 120-ваттного усилителя ENGL. Записывающий характер для хард-рока: плотная середина, агрессивный хай-гейн, читаемость в плотном миксе.",
+    "whyChoose": "Хард-рок-стена с читаемостью: гитары пробиваются, не забивая микс.",
+    "bestFor": [
+     "Хард-рок и метал",
+     "Ритм-гитары с серединой",
+     "Концертные тона"
+    ],
+    "notFor": [
+     "Деликатные чистые тона",
+     "Джазовые кабинеты"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице ENGL Savage 120 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Кристальный клин",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистый канал с запасом.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин-канал с большим запасом головы: аккорды остаются читаемыми на любой громкости.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean"
+       },
+       {
+        "control": "Запас",
+        "value": "большой"
+       },
+       {
+        "control": "Читаемость",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Хай-гейн современного металла",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный агрессивный ритм.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Хай-гейн канал, presence под микс, HP 80–100 Гц на шине.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "hi-gain"
+       },
+       {
+        "control": "HP",
+        "value": "80–100 Гц"
+       },
+       {
+        "control": "Ритм",
+        "value": "плотный"
+       }
+      ]
+     },
+     {
+      "title": "Дабл-трек L/R",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Стена и читаемость.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Два дубля с одним пресетом: характер ENGL держит плотность без каши.",
+      "values": [
+       {
+        "control": "Дубли",
+        "value": "2"
+       },
+       {
+        "control": "Пресет",
+        "value": "единый"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Friedman DS40": {
+   "official": {
+    "vendor": "Friedman",
+    "productPage": "https://www.plugin-alliance.com/products/ds-40",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Friedman DS40 — «Dirty Shirley»: усилитель для винтажного классик-рока. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Friedman DS40 — плагин усилителя «Dirty Shirley»: винтажный классик-рок-тон. Британская школа с американской подачей, отличный кранч и певучий лид.",
+    "whyChoose": "Винтажный классик-рок-тон: тот самый кранч, который узнаётся с первой ноты.",
+    "bestFor": [
+     "Классик-рок и блюз-рок",
+     "Кранч-ритмы",
+     "Певучие лиды"
+    ],
+    "notFor": [
+     "Современный экстрим-метал",
+     "Кристально-чистый поп"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Friedman DS40 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Рок-ритм",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный ритм без каши.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн средний, середина вверх. Дабл-трек с разными кабинетами — шире.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "средний"
+       },
+       {
+        "control": "Середина",
+        "value": "вверх"
+       },
+       {
+        "control": "Трекинг",
+        "value": "двойной"
+       }
+      ]
+     },
+     {
+      "title": "Певучий лид",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Соло поёт.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн выше, верх чуть открыть; реверб на aux — по вкусу.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "выше"
+       },
+       {
+        "control": "Верх",
+        "value": "открыть"
+       },
+       {
+        "control": "Реверб",
+        "value": "на aux"
+       }
+      ]
+     },
+     {
+      "title": "Клин-база",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистый канал для педалей.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин с запасом: педальный борд поверх звучит как надо.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean"
+       },
+       {
+        "control": "Запас",
+        "value": "есть"
+       },
+       {
+        "control": "Педали",
+        "value": "поверх"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Fuchs Overdrive Supreme 50": {
+   "official": {
+    "vendor": "Fuchs",
+    "productPage": "https://www.plugin-alliance.com/products/overdrive-supreme-50",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Fuchs Overdrive Supreme 50 — «жемчужина» линейки Fuchs Amplifiers. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Fuchs Overdrive Supreme 50 — плагин усилителя, который Fuchs называют жемчужиной линейки. Гладкий овердрайв с певучим сустейном. Тон для соло и блюз-рока.",
+    "whyChoose": "Гладкий поющий овердрайв: сустейн и мягкость без потери характера.",
+    "bestFor": [
+     "Блюз и соул-гитара",
+     "Певучие соло",
+     "Гладкие кранчи"
+    ],
+    "notFor": [
+     "Жёсткий экстрим",
+     "Стерильный клин"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Fuchs Overdrive Supreme 50 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Рок-ритм",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный ритм без каши.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн средний, середина вверх. Дабл-трек с разными кабинетами — шире.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "средний"
+       },
+       {
+        "control": "Середина",
+        "value": "вверх"
+       },
+       {
+        "control": "Трекинг",
+        "value": "двойной"
+       }
+      ]
+     },
+     {
+      "title": "Певучий лид",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Соло поёт.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн выше, верх чуть открыть; реверб на aux — по вкусу.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "выше"
+       },
+       {
+        "control": "Верх",
+        "value": "открыть"
+       },
+       {
+        "control": "Реверб",
+        "value": "на aux"
+       }
+      ]
+     },
+     {
+      "title": "Клин-база",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистый канал для педалей.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин с запасом: педальный борд поверх звучит как надо.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean"
+       },
+       {
+        "control": "Запас",
+        "value": "есть"
+       },
+       {
+        "control": "Педали",
+        "value": "поверх"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Fuchs Train II": {
+   "official": {
+    "vendor": "Fuchs",
+    "productPage": "https://www.plugin-alliance.com/products/train-ii",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Fuchs Train II — агрессивный рок-н-ролльный усилитель. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Fuchs Train II — плагин агрессивного рок-н-ролльного усилителя. Жёстче и злее предыдущих моделей Fuchs: рок-н-ролл с грязью и напором.",
+    "whyChoose": "Агрессивный рок-н-ролл: когда нужен напор, а не гладкость.",
+    "bestFor": [
+     "Гараж-рок и панк",
+     "Агрессивные ритмы",
+     "Живые записи"
+    ],
+    "notFor": [
+     "Гладкий блюз (для этого Overdrive Supreme)",
+     "Чистые баллады"
+    ],
+    "placement": "Insert на гитарной дорожке.",
+    "routing": "Insert (гитарная цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Fuchs Train II (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Рок-ритм",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Плотный ритм без каши.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн средний, середина вверх. Дабл-трек с разными кабинетами — шире.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "средний"
+       },
+       {
+        "control": "Середина",
+        "value": "вверх"
+       },
+       {
+        "control": "Трекинг",
+        "value": "двойной"
+       }
+      ]
+     },
+     {
+      "title": "Певучий лид",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Соло поёт.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейн выше, верх чуть открыть; реверб на aux — по вкусу.",
+      "values": [
+       {
+        "control": "Гейн",
+        "value": "выше"
+       },
+       {
+        "control": "Верх",
+        "value": "открыть"
+       },
+       {
+        "control": "Реверб",
+        "value": "на aux"
+       }
+      ]
+     },
+     {
+      "title": "Клин-база",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Гитарное усиление",
+      "goal": "Чистый канал для педалей.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Клин с запасом: педальный борд поверх звучит как надо.",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "clean"
+       },
+       {
+        "control": "Запас",
+        "value": "есть"
+       },
+       {
+        "control": "Педали",
+        "value": "поверх"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Gallien Krueger 800RB": {
+   "official": {
+    "vendor": "Gallien-Krueger",
+    "productPage": "https://www.plugin-alliance.com/products/800rb",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Gallien Krueger 800RB — басовый усилитель для глубоких панчевых тонов. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Gallien Krueger 800RB — плагин культового басового усилителя. Глубокий, панчевый, «в лицо» тон. Двухканальная схема: би-амп для чистого низа и грязной середины.",
+    "whyChoose": "Панчевый бас «в лицо»: GK-характер для рока, фанка и металла.",
+    "bestFor": [
+     "Фанк и рок-бас",
+     "Панчевые партии",
+     "Реамп DI"
+    ],
+    "notFor": [
+     "Тёплый винтажный ламповый низ (для этого SVT)",
+     "Акустический джазовый бас"
+    ],
+    "placement": "Insert на басовой дорожке.",
+    "routing": "Insert (басовая цепь).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Gallien Krueger 800RB (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Фанк-панч",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Каждая нота щёлкает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Верх и середина вверх, гейн небольшой: палец слышен, низ держится.",
+      "values": [
+       {
+        "control": "Верх",
+        "value": "вверх"
+       },
+       {
+        "control": "Середина",
+        "value": "вверх"
+       },
+       {
+        "control": "Гейн",
+        "value": "небольшой"
+       }
+      ]
+     },
+     {
+      "title": "Би-амп",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "Чистый низ + грязная середина.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Разделите каналы: низ чистый, середина с драйвом — читаемость и грязь одновременно.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "чистый"
+       },
+       {
+        "control": "Середина",
+        "value": "с драйвом"
+       },
+       {
+        "control": "Итог",
+        "value": "би-амп"
+       }
+      ]
+     },
+     {
+      "title": "Реамп DI",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Бас-усиление",
+      "goal": "DI становится живым.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренный драйв и GK-середина: запись оживает без потери фундамента.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "DI"
+       },
+       {
+        "control": "Драйв",
+        "value": "умеренный"
+       },
+       {
+        "control": "Фундамент",
+        "value": "сохранён"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Harris Doyle Natalus DSCEQ": {
+   "official": {
+    "vendor": "Harris Doyle",
+    "productPage": "https://www.plugin-alliance.com/products/natalus-dsceq",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Natalus DSCEQ — пассивный EQ с магнитной пиковой сатурацией. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Harris Doyle Natalus DSCEQ — пассивный эквалайзер с магнитной пиковой сатурацией. Классическая пассивная полка плюс насыщение трансформатора. Музыкальный характер, округлые правки.",
+    "whyChoose": "Пассивный EQ с магнитным характером: правки приятны, добавка «железа» слышна.",
+    "bestFor": [
+     "Тёплая тональная правка",
+     "Вокал и шины",
+     "Винтажный характер"
+    ],
+    "notFor": [
+     "Стерильная цифровая правка",
+     "Хирургия"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Natalus DSCEQ (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Тёплая полка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Правка с характером.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1 дБ с лёгкой сатурацией: низ получает вес и мягкость.",
+      "values": [
+       {
+        "control": "НЧ",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Сатурация",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Вес",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Вокал через магнит",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос плотнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Небольшая сатурация на вокале: гармоники склеивают голос с миксом.",
+      "values": [
+       {
+        "control": "Сатурация",
+        "value": "небольшая"
+       },
+       {
+        "control": "Источник",
+        "value": "вокал"
+       },
+       {
+        "control": "Эффект",
+        "value": "плотность"
+       }
+      ]
+     },
+     {
+      "title": "Шина с железом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Группа звучит аналогово.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На шине: полки ±0,5–1 дБ, сатурация по вкусу — но не обе сразу сильно.",
+      "values": [
+       {
+        "control": "Полки",
+        "value": "±0,5–1 дБ"
+       },
+       {
+        "control": "Сатурация",
+        "value": "умеренно"
+       },
+       {
+        "control": "Риск",
+        "value": "перебор"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Knif Audio Soma": {
+   "official": {
+    "vendor": "Knif Audio",
+    "productPage": "https://www.plugin-alliance.com/products/soma",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Knif Audio Soma — мастеринговый пассивный ламповый EQ: гладкий, утончённый, точный. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Knif Audio Soma — мастеринговый пассивный ламповый EQ. Гладкий, утончённый и точный характер. Создан для финальной стадии, где важны микрошаги, а не большие ходы.",
+    "whyChoose": "Мастеринговый пассивный EQ: утончённость и точность вместо эффектности.",
+    "bestFor": [
+     "Мастеринговая доводка",
+     "Акустика и джаз",
+     "Дорогие микро-правки"
+    ],
+    "notFor": [
+     "Агрессивная окраска",
+     "Хирургические вырезы"
+    ],
+    "placement": "Insert на мастере.",
+    "routing": "Insert на мастере.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Knif Audio Soma (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Микро-шаги",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Мастер дышит точнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Шаги 0,25–0,5 дБ: Soma создан для тонкой настройки, не для «лечения».",
+      "values": [
+       {
+        "control": "Шаг",
+        "value": "0,25–0,5 дБ"
+       },
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Цель",
+        "value": "точность"
+       }
+      ]
+     },
+     {
+      "title": "Гладкий верх",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Воздух без резкости.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка +0,5 дБ: верх становится дороже, не ярче.",
+      "values": [
+       {
+        "control": "ВЧ",
+        "value": "+0,5 дБ"
+       },
+       {
+        "control": "Эффект",
+        "value": "дорого"
+       },
+       {
+        "control": "Резкость",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Плотность низа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Низ собран.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +0,5 дБ и контроль источника: Soma не прощает грязи на входе.",
+      "values": [
+       {
+        "control": "НЧ",
+        "value": "+0,5 дБ"
+       },
+       {
+        "control": "Источник",
+        "value": "чистый"
+       },
+       {
+        "control": "Результат",
+        "value": "собранность"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LTL Chop Shop EQ": {
+   "official": {
+    "vendor": "Louder Than Liftoff",
+    "productPage": "https://www.plugin-alliance.com/products/chop-shop",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "LTL Chop Shop — «супермузыкальный EQ, превращающий сложность в простоту». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "LTL Chop Shop EQ — музыкальный эквалайзер с философией «сложность в простоту». Пара ручек решает то, на что уходит стек параметрики. Быстрый тональный результат.",
+    "whyChoose": "Быстрый музыкальный EQ: меньше ручек — больше результата.",
+    "bestFor": [
+     "Быстрая тональная правка",
+     "Вокал и инструменты",
+     "Демо-скорость"
+    ],
+    "notFor": [
+     "Хирургическая точность",
+     "Много полос"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице LTL Chop Shop (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Быстрый тон",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Дорожка села за минуту.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Начните с одной музыкальной ручки: слушайте, как дорожка «встаёт» в микс.",
+      "values": [
+       {
+        "control": "Ручки",
+        "value": "минимум"
+       },
+       {
+        "control": "Слушание",
+        "value": "в миксе"
+       },
+       {
+        "control": "Скорость",
+        "value": "минута"
+       }
+      ]
+     },
+     {
+      "title": "Вокал вперёд",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос выходит на первый план.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Середина +: вокал получает присутствие без поднятия громкости.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "плюс"
+       },
+       {
+        "control": "Присутствие",
+        "value": "есть"
+       },
+       {
+        "control": "Громкость",
+        "value": "не тронута"
+       }
+      ]
+     },
+     {
+      "title": "Гитары с телом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Инструмент плотнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Лёгкий подъём низа и середины: гитара звучит крупнее.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "+"
+       },
+       {
+        "control": "Середина",
+        "value": "+"
+       },
+       {
+        "control": "Итог",
+        "value": "плотнее"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LTL SILVER BULLET mk2": {
+   "official": {
+    "vendor": "Louder Than Liftoff",
+    "productPage": "https://www.plugin-alliance.com/products/silver-bullet-mk2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SILVER BULLET mk2 — тональный скульптор и каскадная аналоговая «мощь» с DYNA REALISM. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "SILVER BULLET mk2 — тональный скульптор с каскадной аналоговой окраской и технологией DYNA REALISM. Одна вставка добавляет «записанный» характер: плотность, лак, живость.",
+    "whyChoose": "Аналоговый «лак» на дорожку или мастер: звук становится записанным, а не собранным в DAW.",
+    "bestFor": [
+     "Мастер-лак",
+     "Шины и группы",
+     "Оживление ITB-микса"
+    ],
+    "notFor": [
+     "Стериальные цифровые мастера",
+     "Точная измерительная работа"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SILVER BULLET mk2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Лак на мастере",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Аналоговая окраска",
+      "goal": "Микс звучит записанным.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренная окраска и DYNA REALISM: мастер получает плотность, транзиенты остаются.",
+      "values": [
+       {
+        "control": "Окраска",
+        "value": "умеренная"
+       },
+       {
+        "control": "DYNA",
+        "value": "вкл"
+       },
+       {
+        "control": "Транзиенты",
+        "value": "живые"
+       }
+      ]
+     },
+     {
+      "title": "Шина барабанов",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Аналоговая окраска",
+      "goal": "Ударные плотнее и злее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На барабанах: окраска чуть больше — характер слышен, каша не появляется.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "барабаны"
+       },
+       {
+        "control": "Окраска",
+        "value": "больше"
+       },
+       {
+        "control": "Читаемость",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Не пересолить",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Аналоговая окраска",
+      "goal": "Характер на грани.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сравнивайте bypass на равной громкости: аналоговый лак легко переборщить.",
+      "values": [
+       {
+        "control": "Контроль",
+        "value": "A/B"
+       },
+       {
+        "control": "Громкость",
+        "value": "равная"
+       },
+       {
+        "control": "Риск",
+        "value": "перебор"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 254E": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/254e",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 254E — точная эмуляция легендарного компрессора/лимитера. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 254E — точная эмуляция легендарного классического компрессора-лимитера. Лампово-прозрачный контроль пиков с музыкальным характером. Классика мастеринговой и шинной компрессии.",
+    "whyChoose": "Легендарный компрессор-лимитер в доступном исполнении: контроль пиков с характером.",
+    "bestFor": [
+     "Мастер и шины",
+     "Вокал и бас",
+     "Классическая динамика"
+    ],
+    "notFor": [
+     "Агрессивная окраска",
+     "Канальные творческие эффекты"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 254E (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Контроль пиков",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия-лимитирование",
+      "goal": "Пики придержены музыкально.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Порог по пикам, GR 1–3 дБ: лимитирование мягкое, транзиенты целы.",
+      "values": [
+       {
+        "control": "Порог",
+        "value": "по пикам"
+       },
+       {
+        "control": "GR",
+        "value": "1–3 дБ"
+       },
+       {
+        "control": "Транзиенты",
+        "value": "целы"
+       }
+      ]
+     },
+     {
+      "title": "Клей шины",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия-лимитирование",
+      "goal": "Группа собрана.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–4 дБ GR на шине: классический клей с лёгким характером.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "шина"
+       },
+       {
+        "control": "GR",
+        "value": "2–4 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "лёгкий"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-безопасность",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия-лимитирование",
+      "goal": "Финальная страховка.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "После основного лимитера: чуть-чуть, только против редких выбросов.",
+      "values": [
+       {
+        "control": "Порядок",
+        "value": "после лимитера"
+       },
+       {
+        "control": "Глубина",
+        "value": "чуть-чуть"
+       },
+       {
+        "control": "Задача",
+        "value": "страховка"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 354E": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/354e",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 354E — многополосный M/S-компрессор по мотивам британской диодно-мостиковой схемы. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 354E — многополосный M/S-компрессор, вдохновлённый британской диодно-мостиковой конструкцией. Раздельная компрессия полос и каналов: контроль микса без потери деталей.",
+    "whyChoose": "Многополосная M/S-компрессия: давление только там, где нужно.",
+    "bestFor": [
+     "Мастер-контроль полос",
+     "Проблемные полосы микса",
+     "M/S-сведение"
+    ],
+    "notFor": [
+     "Простая однофазная компрессия",
+     "Канальная динамика"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert; M/S.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 354E (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Только низ под контролем",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Многополосная компрессия",
+      "goal": "Низ стабилен, верх дышит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Компрессия в НЧ-полосе: бас держится, середина и верх не тронуты.",
+      "values": [
+       {
+        "control": "Полоса",
+        "value": "НЧ"
+       },
+       {
+        "control": "Остальное",
+        "value": "не тронуто"
+       },
+       {
+        "control": "Результат",
+        "value": "стабильность"
+       }
+      ]
+     },
+     {
+      "title": "M/S-баланс",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Многополосная компрессия",
+      "goal": "Центр собран, края живы.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "M-канал компрессим сильнее, S — легче: ширина сохраняется.",
+      "values": [
+       {
+        "control": "M",
+        "value": "сильнее"
+       },
+       {
+        "control": "S",
+        "value": "легче"
+       },
+       {
+        "control": "Ширина",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-контроль",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Многополосная компрессия",
+      "goal": "Микс ровный по полосам.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: по 1–2 дБ в каждой полосе. Слушайте переходы между полосами.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "1–2 дБ/полоса"
+       },
+       {
+        "control": "Переходы",
+        "value": "слушать"
+       },
+       {
+        "control": "Место",
+        "value": "мастер"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 50 Buss": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/50-series",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 50 Series — тон лучших американских консолей и ланчбоксов. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 50 Buss — шинный компонент серии 50: тон лучших американских консолей и ланчбоксов. Плотная середина и мягкий верх, характер API-школы.",
+    "whyChoose": "Американский консольный клей на шине: плотность и панч без окраски «в лоб».",
+    "bestFor": [
+     "Барабанные и гитарные шины",
+     "Микс-шина",
+     "Американский рок-тон"
+    ],
+    "notFor": [
+     "Британская окраска (для этого серия 80)",
+     "Стерильная шина"
+    ],
+    "placement": "Insert на шине.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 50 Series (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Барабанный клей",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Ударные плотные и панчевые.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–3 дБ GR: середина 50-й серии склеивает барабаны.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Панч",
+        "value": "есть"
+       },
+       {
+        "control": "Середина",
+        "value": "плотная"
+       }
+      ]
+     },
+     {
+      "title": "Гитарная шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Гитары как одна стена.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Порог мягкий, атака средняя: стена из даблов собирается.",
+      "values": [
+       {
+        "control": "Атака",
+        "value": "средняя"
+       },
+       {
+        "control": "Даблы",
+        "value": "стена"
+       },
+       {
+        "control": "Порог",
+        "value": "мягкий"
+       }
+      ]
+     },
+     {
+      "title": "Микс-шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Микс собран по-американски.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "1–2 дБ GR, лёгкий подъём верха консоли: финальный характер.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       },
+       {
+        "control": "Верх",
+        "value": "лёгкий подъём"
+       },
+       {
+        "control": "Место",
+        "value": "микс"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 50 Channel": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/50-series",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 50 Series — канальный стрип американской консольной школы. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 50 Channel — канальный компонент серии 50: преамп, EQ и фильтры американской консольной школы. Плотная середина и быстрый рабочий характер.",
+    "whyChoose": "Американский канальный стрип: дорожка собирается одной вставкой.",
+    "bestFor": [
+     "Дорожки барабанов и гитар",
+     "Плотная середина",
+     "Быстрое сведение"
+    ],
+    "notFor": [
+     "Прозрачные классические стрипы",
+     "Мастеринг"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 50 Series (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Барабанная дорожка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Снейр плотный и читаемый.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Фильтры + EQ середины: снейр получает тело, верх остаётся.",
+      "values": [
+       {
+        "control": "Фильтры",
+        "value": "по делу"
+       },
+       {
+        "control": "EQ",
+        "value": "середина"
+       },
+       {
+        "control": "Тело",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Гитара с характером",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Гитара звучит крупнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Лёгкий подъём середины и верха консоли: инструмент выходит вперёд.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "+"
+       },
+       {
+        "control": "Верх",
+        "value": "+"
+       },
+       {
+        "control": "Вперёд",
+        "value": "да"
+       }
+      ]
+     },
+     {
+      "title": "Бас через консоль",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Бас плотный и стабильный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Низ консоли + компрессия 2–3 дБ: фундамент держится.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "+"
+       },
+       {
+        "control": "Компрессия",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Стабильность",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 69 Buss": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/69-series",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 69 Series — тепло и богатство консоли, определившей классический рок. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 69 Buss — шинный компонент серии 69: тепло и богатство консоли, определившей классический рок. Лампово-мягкий верх и округлый низ, характер конца 60-х.",
+    "whyChoose": "Классик-рок-клей: тепло и округлость той самой консоли.",
+    "bestFor": [
+     "Классик-рок микс",
+     "Тёплые шины",
+     "Винтажная окраска"
+    ],
+    "notFor": [
+     "Современный стерильный тон",
+     "Электронная плотность"
+    ],
+    "placement": "Insert на шине.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 69 Series (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Рок-микс 60-х",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Тёплый округлый клей.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–3 дБ GR, верх мягкий: микс звучит как лента.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Верх",
+        "value": "мягкий"
+       },
+       {
+        "control": "Характер",
+        "value": "лента"
+       }
+      ]
+     },
+     {
+      "title": "Тёплые барабаны",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Ударные мягче и полнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Атака медленнее — транзиенты округляются, тело растёт.",
+      "values": [
+       {
+        "control": "Атака",
+        "value": "медленнее"
+       },
+       {
+        "control": "Тело",
+        "value": "растёт"
+       },
+       {
+        "control": "Округлость",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Гитарная стена",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Стена звучит vintage.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Даблы склеиваются, верх не режет: характер эпохи.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "гитары"
+       },
+       {
+        "control": "Верх",
+        "value": "не режет"
+       },
+       {
+        "control": "Эпоха",
+        "value": "60-е"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 69 Channel": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/69-series",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 69 Series — канальный стрип консоли классического рока. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 69 Channel — канальный компонент серии 69: тёплый преамп и музыкальный EQ консоли классического рока. Округлый низ и мягкий верх.",
+    "whyChoose": "Винтажный канальный характер: дорожка сразу звучит как старая запись.",
+    "bestFor": [
+     "Вокал в ретро-стиле",
+     "Гитары и барабаны классик-рока",
+     "Тёплое сведение"
+    ],
+    "notFor": [
+     "Современная стерильность",
+     "Экстрим-жанры"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 69 Series (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ретро-вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Голос тёплый и полный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Низ +, верх мягко: вокал звучит как на плёнке.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "+"
+       },
+       {
+        "control": "Верх",
+        "value": "мягко"
+       },
+       {
+        "control": "Характер",
+        "value": "плёнка"
+       }
+      ]
+     },
+     {
+      "title": "Гитары 60-х",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Инструмент округлый.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Середина +, верх не поднимать: характер эпохи.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "+"
+       },
+       {
+        "control": "Верх",
+        "value": "не поднимать"
+       },
+       {
+        "control": "Эпоха",
+        "value": "60-е"
+       }
+      ]
+     },
+     {
+      "title": "Барабаны с телом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Бочка и снейр полнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Лёгкая компрессия канала и низ +: тело без грязи.",
+      "values": [
+       {
+        "control": "Компрессия",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Низ",
+        "value": "+"
+       },
+       {
+        "control": "Грязь",
+        "value": "нет"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 80 Bus": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/80-series",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 80 Series — одна из самых любимых винтажных консолей, точно эмулированная. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 80 Bus — шинный компонент серии 80: эмуляция одной из самых любимых винтажных британских консолей. Тёплый верх, плотная середина, узнаваемый характер.",
+    "whyChoose": "Британский консольный клей: тепло и плотность на шине.",
+    "bestFor": [
+     "Рок и поп-шины",
+     "Микс-шина",
+     "Британский характер"
+    ],
+    "notFor": [
+     "Американская подача (серия 50)",
+     "Стерильность"
+    ],
+    "placement": "Insert на шине.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 80 Series (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Британский микс",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Микс звучит «как альбом».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "1–2 дБ GR: характер консоли слышен, прожатия нет.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "консоль"
+       },
+       {
+        "control": "Прожатие",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Барабанная шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Ударные плотные и тёплые.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–3 дБ GR, атака средняя: панч и тепло одновременно.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Панч",
+        "value": "есть"
+       },
+       {
+        "control": "Тепло",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Вокальная группа",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Шинная компрессия",
+      "goal": "Бэки слиты в один слой.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Мягкий порог: группа позади лида, но слышна.",
+      "values": [
+       {
+        "control": "Порог",
+        "value": "мягкий"
+       },
+       {
+        "control": "Позиция",
+        "value": "позади лида"
+       },
+       {
+        "control": "Слой",
+        "value": "единый"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 80 Channel": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/80-series",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 80 Series — канальный стрип британской винтажной консоли. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 80 Channel — канальный компонент серии 80: преамп, EQ и динамика британской винтажной консоли. Тёплая середина и знакомый характер на каждой дорожке.",
+    "whyChoose": "Британский канальный стрип: вся сессия звучит как одна консоль.",
+    "bestFor": [
+     "Массовые вставки на дорожки",
+     "Рок-сведение",
+     "Единый характер сессии"
+    ],
+    "notFor": [
+     "Стерильная работа",
+     "Креатив"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 80 Series (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Единый характер сессии",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Дорожки из одного мира.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Один и тот же стрип на всех дорожках: сессия звучит цельно.",
+      "values": [
+       {
+        "control": "Применение",
+        "value": "все дорожки"
+       },
+       {
+        "control": "Характер",
+        "value": "единый"
+       },
+       {
+        "control": "Цельность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Рок-вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Голос плотный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "EQ середины + компрессия 3 дБ: вокал пробивается.",
+      "values": [
+       {
+        "control": "EQ",
+        "value": "середина"
+       },
+       {
+        "control": "Компрессия",
+        "value": "3 дБ"
+       },
+       {
+        "control": "Пробивка",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Барабаны",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Комната «звучит».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Фильтры и лёгкая компрессия: комната оживает.",
+      "values": [
+       {
+        "control": "Фильтры",
+        "value": "по делу"
+       },
+       {
+        "control": "Компрессия",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Комната",
+        "value": "живая"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell 902 De-esser": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/902-de-esser",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell 902 De-Esser — «интеллектуальный де-эссер», сам адаптирующийся к сигналу. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell 902 De-Esser — «оригинальный интеллектуальный де-эссер»: сам адаптируется к сигналу. Не требует точной настройки частоты — находит сибилянты там, где они есть.",
+    "whyChoose": "Де-эссер, которому не нужно объяснять, где «с»: адаптируется сам.",
+    "bestFor": [
+     "Вокал без ручной охоты",
+     "Речь и подкасты",
+     "Быстрая обработка"
+    ],
+    "notFor": [
+     "Хирургическая многополосная работа",
+     "Креативные эффекты"
+    ],
+    "placement": "Insert на вокальной дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell 902 De-Esser (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Вокал без «с»",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-эссинг",
+      "goal": "Сибилянты уходят, воздух цел.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Глубина средняя: слушайте слова, а не отдельные «с».",
+      "values": [
+       {
+        "control": "Глубина",
+        "value": "средняя"
+       },
+       {
+        "control": "Воздух",
+        "value": "цел"
+       },
+       {
+        "control": "Контроль",
+        "value": "на словах"
+       }
+      ]
+     },
+     {
+      "title": "Речь и подкаст",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-эссинг",
+      "goal": "Речь комфортна на долгом слушании.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Чуть сильнее среднего: микрофонный «с» раздражает при долгом прослушивании.",
+      "values": [
+       {
+        "control": "Глубина",
+        "value": "выше средней"
+       },
+       {
+        "control": "Критерий",
+        "value": "усталость"
+       },
+       {
+        "control": "Источник",
+        "value": "речь"
+       }
+      ]
+     },
+     {
+      "title": "Не пересушить",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-эссинг",
+      "goal": "Голос не шепелявит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Перебор убирает не только «с», но и разборчивость. Проверьте согласные.",
+      "values": [
+       {
+        "control": "Риск",
+        "value": "шепелявость"
+       },
+       {
+        "control": "Проверка",
+        "value": "согласные"
+       },
+       {
+        "control": "Правило",
+        "value": "не пересушивать"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell ChannelX": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/channelx",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell ChannelX — «много больше, чем обычный канальный стрип». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell ChannelX — канальный стрип, который больше, чем стрип: преамп, EQ, динамика и дополнительные секции в одном окне. Быстрое сведение и характер Lindell.",
+    "whyChoose": "Полноценный канальный стрип с расширенными возможностями: одна вставка на дорожку.",
+    "bestFor": [
+     "Полное канальное сведение",
+     "Быстрые рабочие цепи",
+     "Единый характер"
+    ],
+    "notFor": [
+     "Минималистичный интерфейс (секций много)",
+     "Стерильная работа"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell ChannelX (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Вся дорожка в одном окне",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Меньше плагинов в цепи.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Настраивайте сверху вниз: фильтры → EQ → динамика. Не всё сразу.",
+      "values": [
+       {
+        "control": "Порядок",
+        "value": "сверху вниз"
+       },
+       {
+        "control": "Секции",
+        "value": "по одной"
+       },
+       {
+        "control": "Цепь",
+        "value": "короче"
+       }
+      ]
+     },
+     {
+      "title": "EQ под задачу",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Тон исправлен быстро.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Начните с одного колокола и одной полки: больше не нужно.",
+      "values": [
+       {
+        "control": "Колокол",
+        "value": "1"
+       },
+       {
+        "control": "Полка",
+        "value": "1"
+       },
+       {
+        "control": "Достаточно",
+        "value": "да"
+       }
+      ]
+     },
+     {
+      "title": "Динамика дорожки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Канальный стрип",
+      "goal": "Сигнал ровный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–4 дБ GR: контроль без потери атаки.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "2–4 дБ"
+       },
+       {
+        "control": "Атака",
+        "value": "сохранена"
+       },
+       {
+        "control": "Ровность",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell EQ825": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/lindell-audio-eq825",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell EQ825 — «ультра редкий, ультра гладкий, звуковое золото». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell EQ825 — эмуляция ультраредкого и ультрагладкого эквалайзера. «Звуковое золото»: плавный, дорогой характер правок, который слышно на дорогих записях.",
+    "whyChoose": "Редкий гладкий EQ: правки звучат как «дорого», без цифровой резкости.",
+    "bestFor": [
+     "Вокал и акустика",
+     "Мастер-доводка",
+     "Дорогой гладкий тон"
+    ],
+    "notFor": [
+     "Хирургия",
+     "Агрессивная окраска"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell EQ825 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Гладкий вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Правки незаметны, голос дороже.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Малые ходы (±1 дБ) на полках: EQ825 любит деликатность.",
+      "values": [
+       {
+        "control": "Ходы",
+        "value": "±1 дБ"
+       },
+       {
+        "control": "Полки",
+        "value": "деликатно"
+       },
+       {
+        "control": "Критерий",
+        "value": "гладкость"
+       }
+      ]
+     },
+     {
+      "title": "Акустика",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Инструмент дышит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Широкая середина ±1 дБ: корпус и воздух одновременно.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "±1 дБ"
+       },
+       {
+        "control": "Корпус",
+        "value": "есть"
+       },
+       {
+        "control": "Воздух",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-полировка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Финальный блеск.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: только малые шаги, EQ825 создан для полировки.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Шаги",
+        "value": "малые"
+       },
+       {
+        "control": "Задача",
+        "value": "полировка"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell MBC": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/mbc",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell MBC — эмуляция классического API-шинного компрессора с тремя частотными полосами. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell MBC — эмуляция классического API-шинного компрессора, теперь с тремя частотно-зависимыми полосами. Отдельный контроль низа, середины и верха в одном компрессоре.",
+    "whyChoose": "API-клей с многополосностью: классический панч плюс контроль полос.",
+    "bestFor": [
+     "Барабанные шины",
+     "Микс-шина с контролем низа",
+     "Плотный американский тон"
+    ],
+    "notFor": [
+     "Британская окраска",
+     "Прозрачная стерильность"
+    ],
+    "placement": "Insert на шине.",
+    "routing": "Insert на шине.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell MBC (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Панч барабанов",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Многополосная компрессия",
+      "goal": "Ударные плотные, низ не гудит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Низ держите отдельно: панч остаётся, гул не качается.",
+      "values": [
+       {
+        "control": "Полоса НЧ",
+        "value": "контроль"
+       },
+       {
+        "control": "Панч",
+        "value": "есть"
+       },
+       {
+        "control": "Гул",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Микс-шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Многополосная компрессия",
+      "goal": "Микс собран с контролем.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "По 1–2 дБ в полосах: цельный клей без провалов.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "1–2 дБ/полоса"
+       },
+       {
+        "control": "Клей",
+        "value": "цельный"
+       },
+       {
+        "control": "Провалы",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Середина вперёд",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Многополосная компрессия",
+      "goal": "Вокал и гитары читаются.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Середину компрессим чуть сильнее — плотность без громкости.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "сильнее"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       },
+       {
+        "control": "Громкость",
+        "value": "та же"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell PEX-500": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/pex-500",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell PEX-500 — невероятно музыкальный Pultec-стиль EQ. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell PEX-500 — Pultec-стиль эквалайзер с репутацией «невероятно музыкального». Та самая схема, где подъём и вырез низа работают вместе. Гладкий низ и мягкий верх.",
+    "whyChoose": "Pultec-характер в доступной форме: низ, который «обнимает», и верх без резкости.",
+    "bestFor": [
+     "Бас и бочка",
+     "Вокал",
+     "Мастер-низ"
+    ],
+    "notFor": [
+     "Современная хирургия",
+     "Стерильность"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell PEX-500 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Трюк Pultec с низом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Низ плотный без гула.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Подъём и вырез НЧ одновременно: классический приём даёт вес без бубна.",
+      "values": [
+       {
+        "control": "Подъём НЧ",
+        "value": "есть"
+       },
+       {
+        "control": "Вырез НЧ",
+        "value": "есть"
+       },
+       {
+        "control": "Результат",
+        "value": "вес без гула"
+       }
+      ]
+     },
+     {
+      "title": "Воздух вокала",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Верх мягкий и дорогой.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "ВЧ-полка +1–2 дБ: воздух, не «шипение».",
+      "values": [
+       {
+        "control": "ВЧ-полка",
+        "value": "+1–2 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "мягкий"
+       },
+       {
+        "control": "Шипение",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Бочка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Бочка большая и читаемая.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-приём Pultec на бочке: тело и щелчок одновременно.",
+      "values": [
+       {
+        "control": "Приём",
+        "value": "подъём+вырез"
+       },
+       {
+        "control": "Тело",
+        "value": "есть"
+       },
+       {
+        "control": "Щелчок",
+        "value": "сохранён"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Lindell TE-100": {
+   "official": {
+    "vendor": "Lindell Audio",
+    "productPage": "https://www.plugin-alliance.com/products/te-100",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Lindell TE-100 — дань Klein & Hummel UE-100: 14 ламп на один EQ. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Lindell TE-100 — эквалайзер, отдающий дань Klein & Hummel UE-100: четырнадцать ламп питают один EQ. Уникально мягкий, «тёплый ламповый» характер правок.",
+    "whyChoose": "14-ламповый EQ: предельно мягкий ламповый характер тональной правки.",
+    "bestFor": [
+     "Тёплая тональная правка",
+     "Вокал и струнные",
+     "Винтажный характер"
+    ],
+    "notFor": [
+     "Хирургия",
+     "Современная стерильность"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Lindell TE-100 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ламповое тепло",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Правка мягкая и объёмная.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Малые шаги: ламповая схема сама добавляет объём.",
+      "values": [
+       {
+        "control": "Шаги",
+        "value": "малые"
+       },
+       {
+        "control": "Объём",
+        "value": "сам"
+       },
+       {
+        "control": "Характер",
+        "value": "тёплый"
+       }
+      ]
+     },
+     {
+      "title": "Струнные",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Струнные звучат богаче.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Широкая середина +1 дБ: гармоники струнных раскрываются.",
+      "values": [
+       {
+        "control": "Середина",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Гармоники",
+        "value": "раскрыты"
+       },
+       {
+        "control": "Источник",
+        "value": "струнные"
+       }
+      ]
+     },
+     {
+      "title": "Винтажный микс",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Микс звучит старой записью.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На шине: небольшие подъёмы низа и верха, середина ровно.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "+"
+       },
+       {
+        "control": "Верх",
+        "value": "+"
+       },
+       {
+        "control": "Середина",
+        "value": "ровно"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Looptrotter SA2RATE2": {
+   "official": {
+    "vendor": "Looptrotter",
+    "productPage": "https://www.plugin-alliance.com/products/sa2rate-2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SA2RATE 2 — добавьте низкопорядковые гармоники и плавно выровняйте звук. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Looptrotter SA2RATE2 — сатуратор с низкопорядковыми гармониками, который одновременно мягко выравнивает сигнал. Плотность, тепло и контроль в одном действии.",
+    "whyChoose": "Сатурация плюс выравнивание: сигнал становится плотнее и ровнее одновременно.",
+    "bestFor": [
+     "Бас и барабаны",
+     "Шины и мастер",
+     "Тёплый аналоговый характер"
+    ],
+    "notFor": [
+     "Стерильная цифровая работа",
+     "Экстрим-дисторшн"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SA2RATE 2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотный бас",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Бас гуще и ровнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Низкие гармоники умеренно: бас получает тело, ноты выравниваются.",
+      "values": [
+       {
+        "control": "Гармоники",
+        "value": "умеренно"
+       },
+       {
+        "control": "Тело",
+        "value": "есть"
+       },
+       {
+        "control": "Ровность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Барабаны с клеем",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Ударные плотнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На барабанной шине: сатурация + лёгкое выравнивание = панч.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "барабаны"
+       },
+       {
+        "control": "Панч",
+        "value": "есть"
+       },
+       {
+        "control": "Клей",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-тепло",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Мастер звучит аналогово.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере — минимально: гармоники слышны, ничего не «горит».",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Глубина",
+        "value": "минимально"
+       },
+       {
+        "control": "Гарь",
+        "value": "нет"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Maag EQ2": {
+   "official": {
+    "vendor": "Mäag Audio",
+    "productPage": "https://www.plugin-alliance.com/products/eq2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Maag EQ2 — безупречная эмуляция EQ, номинированного на TEC Award. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Maag EQ2 — точная эмуляция эквалайзера, номинированного на TEC Award. Музыкальные полки и AIR BAND-характер в компактной форме. Быстрая тональная работа.",
+    "whyChoose": "Maag-характер в компактном EQ: музыкальные полки и узнаваемый воздух.",
+    "bestFor": [
+     "Вокал и акустика",
+     "Быстрая тональная правка",
+     "Воздух на дорожке"
+    ],
+    "notFor": [
+     "Хирургия",
+     "Много полос"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Maag EQ2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Воздух на вокале",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос открыт.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Верхняя полка умеренно: Maag-верх узнаётся сразу.",
+      "values": [
+       {
+        "control": "Верх",
+        "value": "умеренно"
+       },
+       {
+        "control": "Открытость",
+        "value": "есть"
+       },
+       {
+        "control": "Узнаваемость",
+        "value": "да"
+       }
+      ]
+     },
+     {
+      "title": "Низ с телом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Низ плотный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "НЧ-полка +1 дБ: тело без мутности.",
+      "values": [
+       {
+        "control": "НЧ",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Тело",
+        "value": "есть"
+       },
+       {
+        "control": "Мутность",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Быстрая правка",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Тон исправлен за секунды.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Две ручки — два движения: EQ2 создан для скорости.",
+      "values": [
+       {
+        "control": "Ручки",
+        "value": "2"
+       },
+       {
+        "control": "Скорость",
+        "value": "секунды"
+       },
+       {
+        "control": "Результат",
+        "value": "тон"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Maag EQ4 MS": {
+   "official": {
+    "vendor": "Mäag Audio",
+    "productPage": "https://www.plugin-alliance.com/products/eq4-ms",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Maag EQ4 MS — флагманский EQ Mäag с AIR BAND и M/S-управлением. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Maag EQ4 MS — флагманский эквалайзер Mäag с легендарным AIR BAND и M/S-управлением. Тот самый воздух, которым пользуются топ-продюсеры, теперь с раздельным контролем центра и краёв.",
+    "whyChoose": "Легендарный AIR BAND плюс M/S: воздух там, где он нужен.",
+    "bestFor": [
+     "Вокал с воздухом",
+     "M/S-мастеринг",
+     "Шины"
+    ],
+    "notFor": [
+     "Хирургия",
+     "Моно-дорожки (M/S не нужен)"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert; M/S.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Maag EQ4 MS (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "AIR BAND на вокале",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос дышит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "AIR BAND +2…3 дБ: верх становится «дорогим», не ярким.",
+      "values": [
+       {
+        "control": "AIR",
+        "value": "+2…3 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "дорогой"
+       },
+       {
+        "control": "Яркость",
+        "value": "не песок"
+       }
+      ]
+     },
+     {
+      "title": "Воздух только в краях",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Ширина блестит, центр собран.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "AIR в S-канале: края получают воздух, вокал в центре не «шипит».",
+      "values": [
+       {
+        "control": "Канал",
+        "value": "S"
+       },
+       {
+        "control": "AIR",
+        "value": "умеренно"
+       },
+       {
+        "control": "Центр",
+        "value": "чистый"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-воздух",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Мастер открыт.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: AIR минимально, M/S-баланс по вкусу.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "AIR",
+        "value": "минимально"
+       },
+       {
+        "control": "Баланс",
+        "value": "M/S"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Maag MAGNUM-K": {
+   "official": {
+    "vendor": "Mäag Audio",
+    "productPage": "https://www.plugin-alliance.com/products/magnum-k",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Maag MAGNUM-K — двойной компрессор с AIR BAND. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Maag MAGNUM-K — двойной компрессор с AIR BAND. Два каскада компрессии плюс фирменный воздух: плотность и открытость в одном приборе.",
+    "whyChoose": "Двойная компрессия с воздухом: плотность без потери открытости.",
+    "bestFor": [
+     "Вокал и бас",
+     "Шины",
+     "Плотный, но открытый тон"
+    ],
+    "notFor": [
+     "Прозрачная стерильность",
+     "Креативные эффекты"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Maag MAGNUM-K (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотный вокал с воздухом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия",
+      "goal": "Голос плотный и открытый.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Первый каскад умеренно, AIR BAND чуть-чуть: плотность не душит верх.",
+      "values": [
+       {
+        "control": "Каскад 1",
+        "value": "умеренно"
+       },
+       {
+        "control": "AIR",
+        "value": "чуть-чуть"
+       },
+       {
+        "control": "Верх",
+        "value": "открыт"
+       }
+      ]
+     },
+     {
+      "title": "Бас с контролем",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия",
+      "goal": "Низ стабилен.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Второй каскад на низ: контроль без «клювания».",
+      "values": [
+       {
+        "control": "Каскад",
+        "value": "2"
+       },
+       {
+        "control": "Низ",
+        "value": "стабилен"
+       },
+       {
+        "control": "Клювание",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия",
+      "goal": "Группа плотная.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–3 дБ GR плюс AIR: клей с блеском.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "AIR",
+        "value": "немного"
+       },
+       {
+        "control": "Клей",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Millennia NSEQ-2": {
+   "official": {
+    "vendor": "Millennia",
+    "productPage": "https://www.plugin-alliance.com/products/nseq-2",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Millennia NSEQ-2 — мастеринговый EQ с ламповым и дискретным JFET-режимами. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Millennia NSEQ-2 — мастеринговый эквалайзер с двумя режимами: вакуумно-ламповым и дискретным JFET. Два характера в одном приборе: от ламповой мягкости до кристальной чистоты.",
+    "whyChoose": "Два EQ в одном: ламповый и транзисторный характер переключателем.",
+    "bestFor": [
+     "Мастеринг",
+     "Акустика и джаз",
+     "Сравнение характеров"
+    ],
+    "notFor": [
+     "Хирургия резонансов",
+     "Креативные эффекты"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Millennia NSEQ-2 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ламповый мастер",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Мастер тёплый и гладкий.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ламповый режим, малые ходы: мягкость без потери деталей.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "ламповый"
+       },
+       {
+        "control": "Ходы",
+        "value": "малые"
+       },
+       {
+        "control": "Детали",
+        "value": "сохранены"
+       }
+      ]
+     },
+     {
+      "title": "JFET-чистота",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Прозрачная правка.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "JFET-режим: кристальная точность для акустики.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "JFET"
+       },
+       {
+        "control": "Прозрачность",
+        "value": "максимум"
+       },
+       {
+        "control": "Источник",
+        "value": "акустика"
+       }
+      ]
+     },
+     {
+      "title": "Сравнение режимов",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Выбор осознанный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Одни и те же настройки в двух режимах: разница характеров слышна сразу.",
+      "values": [
+       {
+        "control": "Метод",
+        "value": "A/B режимов"
+       },
+       {
+        "control": "Настройки",
+        "value": "те же"
+       },
+       {
+        "control": "Вывод",
+        "value": "по материалу"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Mixland Vac Attack": {
+   "official": {
+    "vendor": "Mixland",
+    "productPage": "https://www.plugin-alliance.com/products/vac-attack",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "Mixland Vac Attack — ламповый оптический лимитер с богатыми гармониками. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "Mixland Vac Attack — ламповый оптический лимитер с богатыми гармониками. Контролирует пики и одновременно добавляет ламповый цвет. Плотность и характер в одном каскаде.",
+    "whyChoose": "Ламповый лимитер с цветом: контроль и окраска одновременно.",
+    "bestFor": [
+     "Вокал и бас",
+     "Шины с характером",
+     "Ретро-плотность"
+    ],
+    "notFor": [
+     "Прозрачный мастеринг",
+     "Быстрый панч"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице Mixland Vac Attack (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Ламповый вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическое лимитирование",
+      "goal": "Голос плотный и тёплый.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Лёгкое лимитирование: гармоники добавляют вес, атака остаётся.",
+      "values": [
+       {
+        "control": "Лимитирование",
+        "value": "лёгкое"
+       },
+       {
+        "control": "Гармоники",
+        "value": "вес"
+       },
+       {
+        "control": "Атака",
+        "value": "остаётся"
+       }
+      ]
+     },
+     {
+      "title": "Бас с цветом",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическое лимитирование",
+      "goal": "Бас плотный и «ламповый».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На басу: цвет слышен, низ не размазывается.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Цвет",
+        "value": "слышен"
+       },
+       {
+        "control": "Низ",
+        "value": "собран"
+       }
+      ]
+     },
+     {
+      "title": "Шина с характером",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическое лимитирование",
+      "goal": "Группа звучит vintage.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На шине: лимитирование умеренно, характер — главный герой.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "шина"
+       },
+       {
+        "control": "Лимитирование",
+        "value": "умеренно"
+       },
+       {
+        "control": "Герой",
+        "value": "характер"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD BIG AL": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/big-al",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD BIG AL — «силовой сатуратор». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD BIG AL — силовой сатуратор с большим запасом характера. Добавляет плотность и агрессию, но сохраняет структуру сигнала. Для тех мест, где нужно «больше мяса».",
+    "whyChoose": "Мощный сатуратор: мяса много, структура цела.",
+    "bestFor": [
+     "Барабаны и бас",
+     "Гитарные шины",
+     "Плотный рок-микс"
+    ],
+    "notFor": [
+     "Деликатная полировка",
+     "Стерильность"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD BIG AL (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Мясо на барабанах",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Барабаны крупнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренно: сначала слышится плотность, потом уже окраска.",
+      "values": [
+       {
+        "control": "Глубина",
+        "value": "умеренно"
+       },
+       {
+        "control": "Плотность",
+        "value": "первая"
+       },
+       {
+        "control": "Окраска",
+        "value": "потом"
+       }
+      ]
+     },
+     {
+      "title": "Бас-агрессия",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Бас злее и плотнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На басу: больше характера, но проверьте низ — он не должен «пухнуть».",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Характер",
+        "value": "злее"
+       },
+       {
+        "control": "Низ",
+        "value": "без пуха"
+       }
+      ]
+     },
+     {
+      "title": "Не перегрузить",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Сатурация",
+      "goal": "Мясо без каши.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Bypass на равной громкости: BIG AL легко переборщить.",
+      "values": [
+       {
+        "control": "Контроль",
+        "value": "A/B"
+       },
+       {
+        "control": "Громкость",
+        "value": "равная"
+       },
+       {
+        "control": "Риск",
+        "value": "каша"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD OLDTIMER": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/oldtimer",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD OLDTIMER — смешайте две эпохи дилея для вневременных винтажных эхо. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD OLDTIMER — дилей, смешивающий две эпохи: две разные схемы задержки в одном приборе. Винтажные эхо с богатым, живым характером.",
+    "whyChoose": "Две эпохи дилея в одном: винтажное эхо с собственной жизнью.",
+    "bestFor": [
+     "Гитарные и вокальные эхо",
+     "Ретро-атмосфера",
+     "Креативные повторы"
+    ],
+    "notFor": [
+     "Цифровая точность",
+     "Сложная синхронизация"
+    ],
+    "placement": "Send на aux (или insert).",
+    "routing": "Send/insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD OLDTIMER (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Смесь эпох",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Эхо с уникальным характером.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Смешайте две схемы: результат не похож ни на одну по отдельности.",
+      "values": [
+       {
+        "control": "Смесь",
+        "value": "2 схемы"
+       },
+       {
+        "control": "Характер",
+        "value": "уникальный"
+       },
+       {
+        "control": "Результат",
+        "value": "живой"
+       }
+      ]
+     },
+     {
+      "title": "Вокальное эхо",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Повторы не мешают словам.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Фильтруйте хвост и умеренный feedback: эхо позади фраз.",
+      "values": [
+       {
+        "control": "Фильтр",
+        "value": "хвост"
+       },
+       {
+        "control": "Feedback",
+        "value": "умеренный"
+       },
+       {
+        "control": "Позиция",
+        "value": "позади"
+       }
+      ]
+     },
+     {
+      "title": "Ретро-атмосфера",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Дилей",
+      "goal": "Эпоха слышна.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Лёгкая модуляция и тёмный хвост: звук старой машины.",
+      "values": [
+       {
+        "control": "Модуляция",
+        "value": "лёгкая"
+       },
+       {
+        "control": "Хвост",
+        "value": "тёмный"
+       },
+       {
+        "control": "Эпоха",
+        "value": "слышна"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD RZ062": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/rz062",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD RZ062 — роскошный ламповый эквалайзер 1960-х. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD RZ062 — ламповый эквалайзер 1960-х с роскошным характером. Широкие музыкальные полки и мягкая середина. Тон, который принято называть «бархатным».",
+    "whyChoose": "Ламповый EQ 60-х: бархатная тональная правка без резкости.",
+    "bestFor": [
+     "Вокал и струнные",
+     "Тёплые шины",
+     "Винтажная роскошь"
+    ],
+    "notFor": [
+     "Хирургия",
+     "Современная стерильность"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD RZ062 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Бархатный вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Голос мягкий и полный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Лёгкий подъём низа и мягкой середины: бархат без мутности.",
+      "values": [
+       {
+        "control": "Низ",
+        "value": "+"
+       },
+       {
+        "control": "Середина",
+        "value": "мягко"
+       },
+       {
+        "control": "Мутность",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Струнные",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Струнные звучат богато.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Широкая полка +1 дБ: гармоники раскрываются.",
+      "values": [
+       {
+        "control": "Полка",
+        "value": "+1 дБ"
+       },
+       {
+        "control": "Гармоники",
+        "value": "раскрыты"
+       },
+       {
+        "control": "Ширина",
+        "value": "широкая"
+       }
+      ]
+     },
+     {
+      "title": "Ретро-шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Тональная правка",
+      "goal": "Группа звучит как старая запись.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На шине: малые ходы, характер лампы делает остальное.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "шина"
+       },
+       {
+        "control": "Ходы",
+        "value": "малые"
+       },
+       {
+        "control": "Характер",
+        "value": "лампа"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD U17": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/u17",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD U17 — классический компрессор золотой эпохи аналогового дизайна. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD U17 — классический компрессор золотой эпохи аналогового дизайна. Плотный, музыкальный, с характерным ламповым поведением. Компрессия, которую слышно как «дорогую».",
+    "whyChoose": "Компрессор золотой эпохи: плотность и характер без цифровой стерильности.",
+    "bestFor": [
+     "Вокал и бас",
+     "Шины",
+     "Плотный ретро-микс"
+    ],
+    "notFor": [
+     "Прозрачный мастеринг",
+     "Быстрые транзиенты"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD U17 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Плотный вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия",
+      "goal": "Голос густой и ровный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "3–4 дБ GR: вокал получает вес и стабильность.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "3–4 дБ"
+       },
+       {
+        "control": "Вес",
+        "value": "есть"
+       },
+       {
+        "control": "Стабильность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Бас",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия",
+      "goal": "Ноты ровные.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Атака мягкая, релиз средний: бас не «клюёт».",
+      "values": [
+       {
+        "control": "Attack",
+        "value": "мягкий"
+       },
+       {
+        "control": "Release",
+        "value": "средний"
+       },
+       {
+        "control": "Клювание",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Компрессия",
+      "goal": "Группа плотная.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "2–3 дБ GR: клей с ламповым характером.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Клей",
+        "value": "есть"
+       },
+       {
+        "control": "Характер",
+        "value": "лампа"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD U2A": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/u2a",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD U2A — оптический компрессор в стиле LA-2A с уникальными возможностями. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD U2A — оптический компрессор в стиле LA-2A с дополнительными возможностями. Мягкая музыкальная компрессия, знакомая по классике, плюс собственные фичи NEOLD.",
+    "whyChoose": "LA-2A-характер с современными дополнениями: мягкость классики без ограничений.",
+    "bestFor": [
+     "Вокал и бас",
+     "Мягкая компрессия шин",
+     "Классический опто-характер"
+    ],
+    "notFor": [
+     "Быстрая атака и панч",
+     "Стерильный мастеринг"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD U2A (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Классический вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Голос мягкий и стабильный.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "3–5 дБ GR: тот самый опто-характер, голос «садится» в микс.",
+      "values": [
+       {
+        "control": "GR",
+        "value": "3–5 дБ"
+       },
+       {
+        "control": "Характер",
+        "value": "опто"
+       },
+       {
+        "control": "Посадка",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Бас-округление",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Атака баса округлена.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Опто сглаживает щелчки: тон становится певучим.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "бас"
+       },
+       {
+        "control": "Атака",
+        "value": "округлена"
+       },
+       {
+        "control": "Тон",
+        "value": "певучий"
+       }
+      ]
+     },
+     {
+      "title": "Мягкая шина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Оптическая компрессия",
+      "goal": "Группа дышит вместе.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Медленная атака, 2 дБ GR: мягкий клей.",
+      "values": [
+       {
+        "control": "Атака",
+        "value": "медленная"
+       },
+       {
+        "control": "GR",
+        "value": "2 дБ"
+       },
+       {
+        "control": "Клей",
+        "value": "мягкий"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD V76U73": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/v76u73",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD V76U73 — легендарный немецкий преамп и компрессор 1950-х. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD V76U73 — легендарный немецкий ламповый преамп и компрессор 1950-х. Тот самый «немецкий звук»: плотная середина, гладкий верх, характерная стабильность. Классика студийной истории.",
+    "whyChoose": "Немецкий ламповый преамп-компрессор 50-х: исторический характер в DAW.",
+    "bestFor": [
+     "Вокал и акустика",
+     "Шины и мастер",
+     "Исторический ламповый тон"
+    ],
+    "notFor": [
+     "Современная стерильность",
+     "Экстрим-окраска"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD V76U73 (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Исторический вокал",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Преамп+компрессия",
+      "goal": "Голос звучит как на старых записях.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Небольшой драйв преампа плюс 2–3 дБ компрессии: характер 50-х.",
+      "values": [
+       {
+        "control": "Драйв",
+        "value": "небольшой"
+       },
+       {
+        "control": "GR",
+        "value": "2–3 дБ"
+       },
+       {
+        "control": "Эпоха",
+        "value": "50-е"
+       }
+      ]
+     },
+     {
+      "title": "Плотная середина",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Преамп+компрессия",
+      "goal": "Инструменты крупнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Драйв преампа добавляет середину: гитары и барабаны получают вес.",
+      "values": [
+       {
+        "control": "Драйв",
+        "value": "средний"
+       },
+       {
+        "control": "Середина",
+        "value": "+"
+       },
+       {
+        "control": "Вес",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Мастер-характер",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Преамп+компрессия",
+      "goal": "Мастер звучит дорого.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На мастере: минимальный драйв, компрессия 1–2 дБ.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Драйв",
+        "value": "минимальный"
+       },
+       {
+        "control": "GR",
+        "value": "1–2 дБ"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD WARBLE": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/warble",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD WARBLE — «ленточный модулятор». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD WARBLE — «ленточный модулятор»: капризы скорости ленты, детонация и дрожание в управляемом виде. Оживляет цифровые записи эффектом старой плёнки.",
+    "whyChoose": "Управляемая нестабильность ленты: живой винтажный характер без случайности.",
+    "bestFor": [
+     "Ретро-вокал и гитары",
+     "Лоу-фай атмосфера",
+     "Оживление сэмплов"
+    ],
+    "notFor": [
+     "Стерильная точность",
+     "Современный поп-мастеринг"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD WARBLE (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Лёгкая детонация",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Ленточная модуляция",
+      "goal": "Запись дышит.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Малые значения: слушайте на длинных нотах — нестабильность должна быть едва заметной.",
+      "values": [
+       {
+        "control": "Глубина",
+        "value": "малая"
+       },
+       {
+        "control": "Проверка",
+        "value": "длинные ноты"
+       },
+       {
+        "control": "Заметность",
+        "value": "едва"
+       }
+      ]
+     },
+     {
+      "title": "Лоу-фай атмосфера",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Ленточная модуляция",
+      "goal": "Звук старой кассеты.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Больше дрожания и фильтрация верха: характер повреждённой ленты.",
+      "values": [
+       {
+        "control": "Дрожание",
+        "value": "больше"
+       },
+       {
+        "control": "Верх",
+        "value": "фильтр"
+       },
+       {
+        "control": "Стиль",
+        "value": "кассета"
+       }
+      ]
+     },
+     {
+      "title": "Оживление сэмпла",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Ленточная модуляция",
+      "goal": "Сэмпл не звучит стерильно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На цифровых сэмплах: немного WARBLE делает их «записанными».",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "сэмпл"
+       },
+       {
+        "control": "Глубина",
+        "value": "немного"
+       },
+       {
+        "control": "Эффект",
+        "value": "записанность"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "NEOLD WUNDERLICH": {
+   "official": {
+    "vendor": "NEOLD",
+    "productPage": "https://www.plugin-alliance.com/products/wunderlich",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "NEOLD WUNDERLICH — «мощный аппарат для всего микса». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "NEOLD WUNDERLICH — мощный прибор для всего микса: характер и плотность на уровне мастера. Создан, чтобы объединять микс в единое целое.",
+    "whyChoose": "Мастер-«мощный аппарат»: цельность и характер всему миксу сразу.",
+    "bestFor": [
+     "Мастер-склейка",
+     "Шины",
+     "Финальный характер"
+    ],
+    "notFor": [
+     "Канальная работа (это мастер-инструмент)",
+     "Стерильность"
+    ],
+    "placement": "Insert на мастере.",
+    "routing": "Insert на мастере.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице NEOLD WUNDERLICH (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Цельность микса",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастер-обработка",
+      "goal": "Микс звучит как одно.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренные настройки: WUNDERLICH склеивает, не давит.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "мастер"
+       },
+       {
+        "control": "Глубина",
+        "value": "умеренно"
+       },
+       {
+        "control": "Давление",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Характер мастера",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастер-обработка",
+      "goal": "Финальный тон дороже.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Добавьте немного характера: микс получает «лицо».",
+      "values": [
+       {
+        "control": "Характер",
+        "value": "немного"
+       },
+       {
+        "control": "Лицо",
+        "value": "есть"
+       },
+       {
+        "control": "Перебор",
+        "value": "контроль"
+       }
+      ]
+     },
+     {
+      "title": "Сравнение с bypass",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Мастер-обработка",
+      "goal": "Решение по материалу.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "A/B на равной громкости: если без него лучше — не нужен.",
+      "values": [
+       {
+        "control": "Метод",
+        "value": "A/B"
+       },
+       {
+        "control": "Громкость",
+        "value": "равная"
+       },
+       {
+        "control": "Вывод",
+        "value": "по материалу"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "SPL Attacker Plus": {
+   "official": {
+    "vendor": "SPL",
+    "productPage": "https://www.plugin-alliance.com/products/attacker-plus",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SPL Attacker Plus — панч атак с технологией Transient Designer. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "SPL Attacker Plus — транзиент-дизайнер, усиливающий атаки. Технология SPL Transient Designer делает это независимо от уровня. Больше панча без компрессии.",
+    "whyChoose": "Панч без компрессии: атаки усиливаются, хвосты не трогаются.",
+    "bestFor": [
+     "Барабаны и перкуссия",
+     "Гитарные щипки",
+     "Быстрый панч"
+    ],
+    "notFor": [
+     "Подавление атак (для этого Transient Designer)",
+     "Тонкая компрессия"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SPL Attacker Plus (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Панч бочки",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Транзиент-дизайн",
+      "goal": "Бочка бьёт.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Attack вверх умеренно: слышен удар, тело не меняется.",
+      "values": [
+       {
+        "control": "Attack",
+        "value": "умеренно"
+       },
+       {
+        "control": "Тело",
+        "value": "не тронуто"
+       },
+       {
+        "control": "Удар",
+        "value": "слышен"
+       }
+      ]
+     },
+     {
+      "title": "Снейр острее",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Транзиент-дизайн",
+      "goal": "Снейр прорезает микс.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Attack +, Sustain не трогать: острый щелчок без изменения хвоста.",
+      "values": [
+       {
+        "control": "Attack",
+        "value": "+"
+       },
+       {
+        "control": "Sustain",
+        "value": "не трогать"
+       },
+       {
+        "control": "Щелчок",
+        "value": "острый"
+       }
+      ]
+     },
+     {
+      "title": "Гитарный щипок",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Транзиент-дизайн",
+      "goal": "Атака медиатора слышна.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На акустике: Attack чуть вверх, чтобы щипок читался.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "акустика"
+       },
+       {
+        "control": "Attack",
+        "value": "чуть вверх"
+       },
+       {
+        "control": "Читаемость",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "SPL BiG": {
+   "official": {
+    "vendor": "SPL",
+    "productPage": "https://www.plugin-alliance.com/products/spl-big",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SPL BiG — «делатель стерео-образа больше». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "SPL BiG — инструмент увеличения стерео-образа. Расширяет поле без потери центра. Простой и быстрый способ сделать микс «больше».",
+    "whyChoose": "Стерео-образ больше: ширина без развала центра.",
+    "bestFor": [
+     "Ширина микса",
+     "Стерео-сэмплы",
+     "Быстрое расширение"
+    ],
+    "notFor": [
+     "Моно-материал",
+     "Точная M/S-хирургия"
+    ],
+    "placement": "Insert на шине/мастере.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SPL BiG (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Больше ширины",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Стерео-расширение",
+      "goal": "Микс звучит крупнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренно: слушайте центр — вокал не должен провалиться.",
+      "values": [
+       {
+        "control": "Расширение",
+        "value": "умеренно"
+       },
+       {
+        "control": "Центр",
+        "value": "контроль"
+       },
+       {
+        "control": "Вокал",
+        "value": "не провален"
+       }
+      ]
+     },
+     {
+      "title": "Проверка в моно",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Стерео-расширение",
+      "goal": "Сумма не разваливается.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Расширение проверяйте в моно: если центр теряется, убавьте.",
+      "values": [
+       {
+        "control": "Проверка",
+        "value": "моно"
+       },
+       {
+        "control": "Центр",
+        "value": "не терять"
+       },
+       {
+        "control": "Правка",
+        "value": "убавить"
+       }
+      ]
+     },
+     {
+      "title": "Ширина на шине",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Стерео-расширение",
+      "goal": "Группа занимает поле.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На группе: расширение чуть больше, чем на мастере — безопаснее.",
+      "values": [
+       {
+        "control": "Место",
+        "value": "шина"
+       },
+       {
+        "control": "Глубина",
+        "value": "больше"
+       },
+       {
+        "control": "Безопасность",
+        "value": "выше"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "SPL De-Esser Dual-Band": {
+   "official": {
+    "vendor": "SPL",
+    "productPage": "https://www.plugin-alliance.com/products/de-esser-collection",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SPL De-Esser Collection — двухполосный де-эссер семейства SPL. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "SPL De-Esser Dual-Band — двухполосный де-эссер: раздельная работа с двумя зонами сибилянтов. Более точный контроль, чем у однополосных моделей.",
+    "whyChoose": "Два диапазона для «с»: точнее, чем один, и без потери воздуха.",
+    "bestFor": [
+     "Вокал с разными сибилянтами",
+     "Речь и подкаст",
+     "Точный контроль"
+    ],
+    "notFor": [
+     "Простая однополосная задача",
+     "Креативные эффекты"
+    ],
+    "placement": "Insert на вокальной дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SPL De-Esser Collection (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Две зоны",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-эссинг",
+      "goal": "Сибилянты уходят точнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Настройте обе полосы отдельно: разные «с» живут в разных диапазонах.",
+      "values": [
+       {
+        "control": "Полос",
+        "value": "2"
+       },
+       {
+        "control": "Настройка",
+        "value": "отдельно"
+       },
+       {
+        "control": "Точность",
+        "value": "выше"
+       }
+      ]
+     },
+     {
+      "title": "Воздух сохранён",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-эссинг",
+      "goal": "Верх не высушен.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Работайте только по сибилянтам: воздух должен остаться.",
+      "values": [
+       {
+        "control": "Воздух",
+        "value": "сохранить"
+       },
+       {
+        "control": "Работа",
+        "value": "по «с»"
+       },
+       {
+        "control": "Сушь",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Речь на долгом слушании",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-эссинг",
+      "goal": "Комфортно слушать долго.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Чуть сильнее на речи: усталость от «с» копится.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "речь"
+       },
+       {
+        "control": "Глубина",
+        "value": "выше"
+       },
+       {
+        "control": "Критерий",
+        "value": "комфорт"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "SPL De-Verb Plus": {
+   "official": {
+    "vendor": "SPL",
+    "productPage": "https://www.plugin-alliance.com/products/de-verb-plus",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SPL De-Verb Plus — быстрое уменьшение реверба и комнатного тона. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "SPL De-Verb Plus — уменьшает реверб и комнатный тон записи быстро и просто. Спасение записей, сделанных в неподходящем помещении.",
+    "whyChoose": "Меньше комнаты в записи: суше и ближе, без перезаписи.",
+    "bestFor": [
+     "Записи в комнате с эхом",
+     "Речь и подкасты",
+     "Быстрая сушка"
+    ],
+    "notFor": [
+     "Полное удаление реверба (это уменьшение)",
+     "Точная реставрация"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SPL De-Verb Plus (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Убрать комнату",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-реверб",
+      "goal": "Запись ближе к слушателю.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Умеренно: полностью сухой звук звучит неестественно.",
+      "values": [
+       {
+        "control": "Глубина",
+        "value": "умеренно"
+       },
+       {
+        "control": "Естественность",
+        "value": "сохранить"
+       },
+       {
+        "control": "Близость",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Речь из эха",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-реверб",
+      "goal": "Слова разборчивее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На речи чуть сильнее: эхо мешает разборчивости.",
+      "values": [
+       {
+        "control": "Источник",
+        "value": "речь"
+       },
+       {
+        "control": "Глубина",
+        "value": "сильнее"
+       },
+       {
+        "control": "Разборчивость",
+        "value": "выше"
+       }
+      ]
+     },
+     {
+      "title": "Не пересушить",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Де-реверб",
+      "goal": "Звук не «в вакууме».",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сравнивайте bypass: слишком сухой вокал звучит мёртво.",
+      "values": [
+       {
+        "control": "Контроль",
+        "value": "A/B"
+       },
+       {
+        "control": "Риск",
+        "value": "мёртвость"
+       },
+       {
+        "control": "Правило",
+        "value": "оставить жизнь"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "SPL DrumXchanger": {
+   "official": {
+    "vendor": "SPL",
+    "productPage": "https://www.plugin-alliance.com/products/drumxchanger",
+    "vendorSite": "https://www.plugin-alliance.com",
+    "manualHub": "https://www.plugin-alliance.com",
+    "referenceType": "Exact official product page",
+    "verifiedOn": "2026-11-10",
+    "note": "SPL DrumXchanger — лёгкая и точная замена барабанов в реальном времени. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
+   },
+   "guide": {
+    "fullDescription": "SPL DrumXchanger — замена барабанов в реальном времени: точно и просто. Подложите сэмпл под живой барабан — плагин сам совпадёт по атаке.",
+    "whyChoose": "Замена барабанов без ручной синхронизации: точность в реальном времени.",
+    "bestFor": [
+     "Усиление живых барабанов сэмплами",
+     "Замена слабых барабанов",
+     "Плотный современный звук"
+    ],
+    "notFor": [
+     "Творческий дизайн звука",
+     "Акустическая честность"
+    ],
+    "placement": "Insert на дорожке барабана.",
+    "routing": "Insert (сенсор+сэмплер).",
+    "controlStatus": "Product-informed curated map",
+    "controlNote": "По официальной странице SPL DrumXchanger (Plugin Alliance).",
+    "settings": [
+     {
+      "title": "Подложить сэмпл",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Замена барабанов",
+      "goal": "Живой барабан плотнее.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Смешайте сэмпл с живым сигналом: 30–50% — плотность без потери живости.",
+      "values": [
+       {
+        "control": "Смесь",
+        "value": "30–50%"
+       },
+       {
+        "control": "Живость",
+        "value": "сохранить"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Замена слабого",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Замена барабанов",
+      "goal": "Барабан звучит как надо.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полная замена с точной подстройкой атаки: проверьте фазу.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "замена"
+       },
+       {
+        "control": "Атака",
+        "value": "подстройка"
+       },
+       {
+        "control": "Фаза",
+        "value": "проверить"
+       }
+      ]
+     },
+     {
+      "title": "Синхронизация",
+      "source": "Официальная страница продукта Plugin Alliance",
+      "task": "Замена барабанов",
+      "goal": "Сэмпл совпадает.",
+      "status": "Curated starting point (family-informed)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Проверьте на быстрых пассажах: пропусков и двойных срабатываний быть не должно.",
+      "values": [
+       {
+        "control": "Тест",
+        "value": "быстрые пассажи"
+       },
+       {
+        "control": "Пропуски",
+        "value": "нет"
+       },
+       {
+        "control": "Двойные",
+        "value": "нет"
+       }
+      ]
+     }
+    ]
+   }
   }
  }
 }
