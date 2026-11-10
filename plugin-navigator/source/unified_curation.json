@@ -132247,6 +132247,2382 @@
      }
     ]
    }
+  },
+  "FinalLoud3": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/finalloud3",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/finalloud3",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "FinalLoud3 — финализатор громкости и True Peak. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "FinalLoud3 сводит метр громкости и True Peak-лимитер: Gain поднимает уровень до цели, лимитер держит потолок. Пять методов измерения — EBU IL/SL Max, RMS IL/SL Max и Dialog. Match подбирает Gain по текущему значению, Limit включает лимитер.",
+    "whyChoose": "Громкость под цель и потолок без ручных расчётов.",
+    "bestFor": [
+     "Стриминг и подкасты",
+     "Реклама и видео",
+     "Быстрый мастер"
+    ],
+    "notFor": [
+     "Творческий мастеринг",
+     "Многополосная динамика"
+    ],
+    "placement": "Insert на мастере последним.",
+    "routing": "Insert (master).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры FinalLoud3 по официальному мануалу: метод измерения (EBU IL/SL Max, RMS IL/SL Max, DIAL), Target Loudness, Target True Peak Max, Gain, Match, Limit.",
+    "settings": [
+     {
+      "title": "Стриминг −14 LUFS",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Финализация",
+      "goal": "Громкость в норме.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "EBU IL, цель −14 LUFS, True Peak −2 дБ, Match.",
+      "values": [
+       {
+        "control": "Метод",
+        "value": "EBU IL"
+       },
+       {
+        "control": "Цель",
+        "value": "−14 LUFS"
+       },
+       {
+        "control": "True Peak",
+        "value": "−2 дБ"
+       }
+      ]
+     },
+     {
+      "title": "Подкаст",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Финализация",
+      "goal": "Речь ровная.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "DIAL и цель по платформе: громкость диалога стабильна.",
+      "values": [
+       {
+        "control": "Метод",
+        "value": "DIAL"
+       },
+       {
+        "control": "Цель",
+        "value": "по платформе"
+       },
+       {
+        "control": "Речь",
+        "value": "ровная"
+       }
+      ]
+     },
+     {
+      "title": "Без лимитера",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Финализация",
+      "goal": "Только измерение.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Limit выключен: Gain подгоняет громкость, пики не ограничены.",
+      "values": [
+       {
+        "control": "Limit",
+        "value": "выкл"
+       },
+       {
+        "control": "Gain",
+        "value": "подгон"
+       },
+       {
+        "control": "Пики",
+        "value": "свободны"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "CS5501V2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/cs5501v2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/cs5501v2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "CS-5501V2 — канал-стрип с двойным EQ. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "CS-5501V2 собирает канал целиком: двойной EQ, гейт-экспандер, де-эссер, компрессор, лимитер и сатурация. Модули можно менять местами в цепи, параметры копируются между экземплярами. Один плагин заменяет длинную цепь.",
+    "whyChoose": "Канал-стрип целиком: EQ, динамика и сатурация с гибкой цепью.",
+    "bestFor": [
+     "Вокал и инструменты",
+     "Группы",
+     "Быстрый микс"
+    ],
+    "notFor": [
+     "Мастеринг",
+     "Точечная коррекция"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры CS-5501V2 по официальному мануалу: два EQ, гейт/экспандер, де-эссер, компрессор, лимитер, сатурация, порядок модулей.",
+    "settings": [
+     {
+      "title": "Вокал",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Канал-стрип",
+      "goal": "Голос собран.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "EQ срез низа, компрессор умеренно, де-эссер лёгкий.",
+      "values": [
+       {
+        "control": "EQ",
+        "value": "срез низа"
+       },
+       {
+        "control": "Компрессор",
+        "value": "умеренно"
+       },
+       {
+        "control": "Де-эссер",
+        "value": "лёгкий"
+       }
+      ]
+     },
+     {
+      "title": "Барабаны",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Канал-стрип",
+      "goal": "Удар плотный.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Гейт с малым порогом, компрессор быстрый, сатурация немного.",
+      "values": [
+       {
+        "control": "Гейт",
+        "value": "малый порог"
+       },
+       {
+        "control": "Компрессор",
+        "value": "быстрый"
+       },
+       {
+        "control": "Сатурация",
+        "value": "немного"
+       }
+      ]
+     },
+     {
+      "title": "Порядок цепи",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Канал-стрип",
+      "goal": "Характер меняется.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Переставьте сатурацию до компрессора: окраска влияет на детектор.",
+      "values": [
+       {
+        "control": "Сатурация",
+        "value": "до"
+       },
+       {
+        "control": "Детектор",
+        "value": "окрашен"
+       },
+       {
+        "control": "Характер",
+        "value": "другой"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "DynaRide2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/dynaride2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/dynaride2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "DynaRide2 — гейн-райдер. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "DynaRide2 автоматически выравнивает громкость: Target задаёт цель, Sensitivity — скорость, Pre-Delay — упреждение. Range Min и Max ограничивают подъём и срез, Noise Level отсекает тишину, Idle Gain задаёт уровень в паузах. Несколько программ детектора.",
+    "whyChoose": "Ровная громкость без компрессии: уровень ведёт плагин.",
+    "bestFor": [
+     "Вокал и диктор",
+     "Подкасты",
+     "Живые записи"
+    ],
+    "notFor": [
+     "Творческая динамика",
+     "Мастеринг"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры DynaRide2 по официальному мануалу: Target, Sensitivity, Pre-Delay, Range Min/Max, Noise Level, Idle Gain, детектор.",
+    "settings": [
+     {
+      "title": "Диктор",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Гейн-райд",
+      "goal": "Речь ровная.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Target по средней речи и Sensitivity средняя: уровень стабилен.",
+      "values": [
+       {
+        "control": "Target",
+        "value": "по речи"
+       },
+       {
+        "control": "Sensitivity",
+        "value": "средняя"
+       },
+       {
+        "control": "Уровень",
+        "value": "стабилен"
+       }
+      ]
+     },
+     {
+      "title": "Вокал",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Гейн-райд",
+      "goal": "Тихие фразы слышны.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Range Max выше и Pre-Delay 10–20 мс.",
+      "values": [
+       {
+        "control": "Range Max",
+        "value": "+"
+       },
+       {
+        "control": "Pre-Delay",
+        "value": "10–20 мс"
+       },
+       {
+        "control": "Фразы",
+        "value": "слышны"
+       }
+      ]
+     },
+     {
+      "title": "Без подъёма",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Гейн-райд",
+      "goal": "Только снижение.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Range Max 0 дБ: райдер не поднимает громкие места.",
+      "values": [
+       {
+        "control": "Range Max",
+        "value": "0 дБ"
+       },
+       {
+        "control": "Снижение",
+        "value": "только"
+       },
+       {
+        "control": "Пики",
+        "value": "целы"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "GainRider3": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/gainrider3",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/gainrider3",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "GainRider3 — райдер для вокала и речи. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "GainRider3 ведёт громкость вокала и речи к цели: Sensitivity задаёт скорость, Pre-Delay — упреждение до 3000 мс. NoiseLevel определяет, где начинать, RangeMin/Max ограничивают правку, IdleGain задаёт уровень в паузах. Есть детекция шума и удержание усиления.",
+    "whyChoose": "Вокальный райдер: громкость фраз ровная без компрессии.",
+    "bestFor": [
+     "Вокал",
+     "Диктор и подкаст",
+     "Живые дубли"
+    ],
+    "notFor": [
+     "Мастеринг",
+     "Инструментальные соло"
+    ],
+    "placement": "Insert на вокальной дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры GainRider3 по официальному мануалу: Target, Sensitivity, Pre-Delay, NoiseLevel, RangeMin/Max, IdleGain, Noise Detection, Gain Hold.",
+    "settings": [
+     {
+      "title": "Вокал",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Гейн-райд",
+      "goal": "Фразы ровные.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Target по среднему вокалу, Sensitivity 10–20 мс, Pre-Delay такой же.",
+      "values": [
+       {
+        "control": "Target",
+        "value": "по вокалу"
+       },
+       {
+        "control": "Sensitivity",
+        "value": "10–20 мс"
+       },
+       {
+        "control": "Pre-Delay",
+        "value": "равен"
+       }
+      ]
+     },
+     {
+      "title": "Паузы",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Гейн-райд",
+      "goal": "Тишина не усиливается.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "NoiseLevel выше шума: в паузах райдер стоит.",
+      "values": [
+       {
+        "control": "NoiseLevel",
+        "value": "выше шума"
+       },
+       {
+        "control": "Паузы",
+        "value": "тихие"
+       },
+       {
+        "control": "Шум",
+        "value": "не поднят"
+       }
+      ]
+     },
+     {
+      "title": "Только вниз",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Гейн-райд",
+      "goal": "Громкое не поднимается.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "RangeMax 0 дБ: райдер только снижает.",
+      "values": [
+       {
+        "control": "RangeMax",
+        "value": "0 дБ"
+       },
+       {
+        "control": "Снижение",
+        "value": "только"
+       },
+       {
+        "control": "Пики",
+        "value": "контроль"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Impress3": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/impress3",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/impress3",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "Impress3 — широкополосный компрессор. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "Impress3 — стерео-компрессор с сатурацией и настраиваемыми формами атаки и релиза. Threshold, Ratio, Attack, Release и Knee задают сжатие, Saturate добавляет характер, Mix — параллельную обработку. Подходит для треков, групп и мастера.",
+    "whyChoose": "Гибкий компрессор: точная динамика плюс сатурация.",
+    "bestFor": [
+     "Барабаны и бас",
+     "Вокал",
+     "Группы"
+    ],
+    "notFor": [
+     "Многополосная компрессия",
+     "Лимитирование"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры Impress3 по официальному мануалу: Threshold, Ratio, Attack, Release, Knee, Saturate, Mix, Sidechain, формы атаки/релиза.",
+    "settings": [
+     {
+      "title": "Плотный бас",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Компрессия",
+      "goal": "Низ стабилен.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ratio 3:1, Attack средний, Saturate немного.",
+      "values": [
+       {
+        "control": "Ratio",
+        "value": "3:1"
+       },
+       {
+        "control": "Attack",
+        "value": "средний"
+       },
+       {
+        "control": "Saturate",
+        "value": "немного"
+       }
+      ]
+     },
+     {
+      "title": "Вокал",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Компрессия",
+      "goal": "Фразы ровные.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Ratio 2:1 и Mix 80%: динамика живая.",
+      "values": [
+       {
+        "control": "Ratio",
+        "value": "2:1"
+       },
+       {
+        "control": "Mix",
+        "value": "80%"
+       },
+       {
+        "control": "Динамика",
+        "value": "живая"
+       }
+      ]
+     },
+     {
+      "title": "Барабаны",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Компрессия",
+      "goal": "Удар плотнее.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Attack выше и Release по темпу: атака сохранена.",
+      "values": [
+       {
+        "control": "Attack",
+        "value": "выше"
+       },
+       {
+        "control": "Release",
+        "value": "по темпу"
+       },
+       {
+        "control": "Атака",
+        "value": "цела"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "LAxLimit4": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/laxlimit4",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/laxlimit4",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "LAxLimit4 — широкополосный лимитер. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "LAxLimit4 — лимитер с look-ahead, True Peak и оверсэмплингом до 64x. Character настраивает упреждение, Transients пропускает атаки в клиппер, Release и Dynamics задают восстановление. Есть drive-режим, стерео-линк и Mid/Side.",
+    "whyChoose": "Точный лимитер мастера: характер, транзиенты и True Peak.",
+    "bestFor": [
+     "Мастеринг",
+     "Шины",
+     "Плотные жанры"
+    ],
+    "notFor": [
+     "Творческое искажение",
+     "Простая защита пиков"
+    ],
+    "placement": "Insert на мастере последним.",
+    "routing": "Insert (master).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры LAxLimit4 по официальному мануалу: Drive mode, Threshold/Drive, Ceiling, Character, Transients, Release, Adaptive Release, Dynamics, Stereo Link, True Peak, Oversampling.",
+    "settings": [
+     {
+      "title": "Прозрачный мастер",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Лимитирование",
+      "goal": "Громкость без артефактов.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Character 12%, Release адаптивный, True Peak вкл.",
+      "values": [
+       {
+        "control": "Character",
+        "value": "12%"
+       },
+       {
+        "control": "Release",
+        "value": "adaptive"
+       },
+       {
+        "control": "True Peak",
+        "value": "вкл"
+       }
+      ]
+     },
+     {
+      "title": "Плотный EDM",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Лимитирование",
+      "goal": "Громко и плотно.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Drive выше и Transients 30–50%: клиппер забирает пики.",
+      "values": [
+       {
+        "control": "Drive",
+        "value": "выше"
+       },
+       {
+        "control": "Transients",
+        "value": "30–50%"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Стерео-линк",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Лимитирование",
+      "goal": "Центр стабилен.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Stereo Link 100%: каналы лимитируются вместе.",
+      "values": [
+       {
+        "control": "Stereo Link",
+        "value": "100%"
+       },
+       {
+        "control": "Центр",
+        "value": "стабилен"
+       },
+       {
+        "control": "Образ",
+        "value": "цел"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "SLM2V2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/slm2v2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/slm2v2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "SLM2V2 — метр громкости EBU R128. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "SLM2V2 измеряет громкость по EBU R128: integrated, short-term, momentary, loudness range и True Peak. Цели задаются под платформу, есть графики и сброс. Служебный инструмент без обработки звука.",
+    "whyChoose": "Громкость по стандарту: LUFS, LRA и True Peak.",
+    "bestFor": [
+     "Мастеринг",
+     "Стриминг",
+     "Подкасты"
+    ],
+    "notFor": [
+     "Обработка звука",
+     "Творческая работа"
+    ],
+    "placement": "Insert на мастере (анализ).",
+    "routing": "Insert (analysis).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры SLM2V2 по официальному мануалу: EBU R128 (I, S, M), LRA, True Peak, цели, графики, сброс.",
+    "settings": [
+     {
+      "title": "Мастер",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение громкости",
+      "goal": "Цель достигнута.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Integrated по всему треку и True Peak не выше −1 дБ.",
+      "values": [
+       {
+        "control": "Integrated",
+        "value": "цель"
+       },
+       {
+        "control": "True Peak",
+        "value": "≤ −1 дБ"
+       },
+       {
+        "control": "Трек",
+        "value": "целиком"
+       }
+      ]
+     },
+     {
+      "title": "Подкаст",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение громкости",
+      "goal": "Речь в норме.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Short-term и Dialog: громкость речи стабильна.",
+      "values": [
+       {
+        "control": "Short-term",
+        "value": "контроль"
+       },
+       {
+        "control": "Dialog",
+        "value": "цель"
+       },
+       {
+        "control": "Речь",
+        "value": "ровная"
+       }
+      ]
+     },
+     {
+      "title": "LRA",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение громкости",
+      "goal": "Динамика видна.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Loudness Range показывает разброс громкости.",
+      "values": [
+       {
+        "control": "LRA",
+        "value": "контроль"
+       },
+       {
+        "control": "Разброс",
+        "value": "виден"
+       },
+       {
+        "control": "Решение",
+        "value": "осознанное"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "dEQ6V4": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/deq6v4",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/deq6v4",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "dEQ6V4 — шестиполосный динамический эквалайзер. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "dEQ6V4 — динамический EQ на шесть полос: Frequency, Gain, Q, Threshold, Ratio, Attack и Release. Полосы работают в стерео или M/S, есть оверсэмплинг и точный анализатор. Правка включается только тогда, когда полоса превышает порог.",
+    "whyChoose": "Динамическая эквализация: шесть полос и точный контроль.",
+    "bestFor": [
+     "Мастеринг",
+     "Вокал и бас",
+     "Проблемные частоты"
+    ],
+    "notFor": [
+     "Статичная правка",
+     "Графический EQ"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры dEQ6V4 по официальному мануалу: 6 полос (Frequency, Gain, Q, Threshold, Ratio, Attack, Release), Stereo/M-S, oversampling, анализатор.",
+    "settings": [
+     {
+      "title": "Гул баса",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Динамический EQ",
+      "goal": "Низ не гудит.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Полоса 60–120 Гц с порогом по пикам и быстрым Attack.",
+      "values": [
+       {
+        "control": "Частота",
+        "value": "60–120 Гц"
+       },
+       {
+        "control": "Threshold",
+        "value": "по пикам"
+       },
+       {
+        "control": "Attack",
+        "value": "быстрый"
+       }
+      ]
+     },
+     {
+      "title": "Пронзительность",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Динамический EQ",
+      "goal": "Середина мягче.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Срез 2–4 кГц включается только на громких нотах.",
+      "values": [
+       {
+        "control": "Частота",
+        "value": "2–4 кГц"
+       },
+       {
+        "control": "Срез",
+        "value": "динамический"
+       },
+       {
+        "control": "Ноты",
+        "value": "мягче"
+       }
+      ]
+     },
+     {
+      "title": "M/S",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Динамический EQ",
+      "goal": "Стороны отдельно.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "M/S вкл: правьте только стороны, центр не тронут.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "M/S"
+       },
+       {
+        "control": "Стороны",
+        "value": "отдельно"
+       },
+       {
+        "control": "Центр",
+        "value": "цел"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "DSEQ3": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/dseq3",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/dseq3",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "DSEQ3 — динамический спектральный эквалайзер. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "DSEQ3 управляет спектром тысячами динамических эквалайзеров: Threshold задаёт порог, Selectivity — связанность, Slope — наклон детектора. Двенадцать предфильтров ограничивают область, GR Strength и Max GR — силу и предел среза. Режимы качества от eco до ultra.",
+    "whyChoose": "Спектральная динамика: точечное гашение проблем по всему диапазону.",
+    "bestFor": [
+     "Мастеринг",
+     "Де-эссинг",
+     "Резонансы"
+    ],
+    "notFor": [
+     "Статичная эквализация",
+     "Простая компрессия"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры DSEQ3 по официальному мануалу: Threshold, Selectivity, Slope, Adaptive Slope, GR Strength, Max GR, Attack/Release, 12 предфильтров, quality mode.",
+    "settings": [
+     {
+      "title": "Де-эссинг",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Спектральная динамика",
+      "goal": "Свист приглушён.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Предфильтр 5–9 кГц и Threshold ниже: срезается только свист.",
+      "values": [
+       {
+        "control": "Предфильтр",
+        "value": "5–9 кГц"
+       },
+       {
+        "control": "Threshold",
+        "value": "ниже"
+       },
+       {
+        "control": "Свист",
+        "value": "тише"
+       }
+      ]
+     },
+     {
+      "title": "Резонанс",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Спектральная динамика",
+      "goal": "Пик убран.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Узкий предфильтр и Max GR ограничен: срез точный.",
+      "values": [
+       {
+        "control": "Предфильтр",
+        "value": "узкий"
+       },
+       {
+        "control": "Max GR",
+        "value": "−6 дБ"
+       },
+       {
+        "control": "Пик",
+        "value": "убран"
+       }
+      ]
+     },
+     {
+      "title": "Мягко",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Спектральная динамика",
+      "goal": "Только помощь.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "GR Strength малый и Slope 0: эффект деликатный.",
+      "values": [
+       {
+        "control": "GR Strength",
+        "value": "малый"
+       },
+       {
+        "control": "Slope",
+        "value": "0"
+       },
+       {
+        "control": "Эффект",
+        "value": "деликатный"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Euphonia3": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/euphonia3",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/euphonia3",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "Euphonia3 — спектральный балансировщик. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "Euphonia3 выравнивает спектр адаптивно: Amount задаёт силу, полосы — диапазон работы. Обработка мягкая и музыкальная, без ручной эквализации. Хорош для быстрого баланса трека или шины.",
+    "whyChoose": "Спектральный баланс без ручных полос: мягко и музыкально.",
+    "bestFor": [
+     "Быстрый баланс",
+     "Группы",
+     "Демо"
+    ],
+    "notFor": [
+     "Хирургическая правка",
+     "Мастеринг-контроль"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры Euphonia3 по официальному мануалу: Amount, полосы, Mix, выход.",
+    "settings": [
+     {
+      "title": "Мягкий баланс",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Спектральный баланс",
+      "goal": "Тон ровнее.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Amount умеренно: баланс выравнивается без окраски.",
+      "values": [
+       {
+        "control": "Amount",
+        "value": "умеренно"
+       },
+       {
+        "control": "Тон",
+        "value": "ровнее"
+       },
+       {
+        "control": "Окраска",
+        "value": "мягкая"
+       }
+      ]
+     },
+     {
+      "title": "Группа",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Спектральный баланс",
+      "goal": "Шина собрана.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "На группе Amount выше: инструменты выравниваются между собой.",
+      "values": [
+       {
+        "control": "Amount",
+        "value": "выше"
+       },
+       {
+        "control": "Инструменты",
+        "value": "ровно"
+       },
+       {
+        "control": "Шина",
+        "value": "собрана"
+       }
+      ]
+     },
+     {
+      "title": "Проверка",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Спектральный баланс",
+      "goal": "Не переборщить.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сравнивайте A/B: избыток звучит неестественно.",
+      "values": [
+       {
+        "control": "A/B",
+        "value": "сравнение"
+       },
+       {
+        "control": "Избыток",
+        "value": "неестественно"
+       },
+       {
+        "control": "Amount",
+        "value": "умеренно"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "gEQ12V4": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/geq12v4",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/geq12v4",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "gEQ12V4 — двенадцатиполосный графический EQ. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "gEQ12V4 — графический эквалайзер на 12 полос с диапазоном ±12 дБ. Полосы двигаются свободно или по шагам, есть сброс и инверсия кривой. Быстрый инструмент тональной формы без параметрики.",
+    "whyChoose": "Графическая форма из 12 полос: быстро и наглядно.",
+    "bestFor": [
+     "Быстрая тональная правка",
+     "Демо",
+     "Группы"
+    ],
+    "notFor": [
+     "Узкая хирургия",
+     "Динамическая эквализация"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры gEQ12V4 по официальному мануалу: 12 полос ±12 дБ, Reset, Inv, выход.",
+    "settings": [
+     {
+      "title": "Быстрая форма",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Графический EQ",
+      "goal": "Баланс выровнен.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Две-три полосы с малыми правками: остальное ровно.",
+      "values": [
+       {
+        "control": "Полосы",
+        "value": "2–3"
+       },
+       {
+        "control": "Правка",
+        "value": "малая"
+       },
+       {
+        "control": "Баланс",
+        "value": "ровный"
+       }
+      ]
+     },
+     {
+      "title": "Инверсия",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Графический EQ",
+      "goal": "Проверка кривой.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Inv переворачивает форму: сравните на слух.",
+      "values": [
+       {
+        "control": "Inv",
+        "value": "вкл"
+       },
+       {
+        "control": "Сравнение",
+        "value": "на слух"
+       },
+       {
+        "control": "Форма",
+        "value": "понятнее"
+       }
+      ]
+     },
+     {
+      "title": "Сброс",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Графический EQ",
+      "goal": "Чистый старт.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Reset возвращает полосы в ноль.",
+      "values": [
+       {
+        "control": "Reset",
+        "value": "нажать"
+       },
+       {
+        "control": "Полосы",
+        "value": "0"
+       },
+       {
+        "control": "Старт",
+        "value": "чистый"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ISOL8": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/isol8",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/isol8",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "ISOL8 — мониторинг по восьми полосам. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "ISOL8 делит сигнал на восемь полос и позволяет слушать каждую отдельно или в сумме. Solo и Mute по полосам помогают найти проблему, общий Gain — уровень прослушивания. Плагин не обрабатывает звук, а помогает слышать.",
+    "whyChoose": "Слышно каждую полосу: поиск проблем без эквализации.",
+    "bestFor": [
+     "Сведение",
+     "Поиск резонансов",
+     "Проверка низа"
+    ],
+    "notFor": [
+     "Обработка звука",
+     "Мастеринг"
+    ],
+    "placement": "Insert на шине (анализ).",
+    "routing": "Insert (monitoring).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры ISOL8 по официальному мануалу: 8 полос, Solo/Mute, кроссоверы, общий Gain.",
+    "settings": [
+     {
+      "title": "Поиск гула",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Мониторинг",
+      "goal": "Проблема найдена.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Солируйте низкие полосы по очереди: гул слышен сразу.",
+      "values": [
+       {
+        "control": "Полосы",
+        "value": "по очереди"
+       },
+       {
+        "control": "Solo",
+        "value": "вкл"
+       },
+       {
+        "control": "Гул",
+        "value": "найден"
+       }
+      ]
+     },
+     {
+      "title": "Проверка верха",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Мониторинг",
+      "goal": "Шипение слышно.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Solo на верхних полосах: свист и шум проявляются.",
+      "values": [
+       {
+        "control": "Полосы",
+        "value": "верх"
+       },
+       {
+        "control": "Шипение",
+        "value": "слышно"
+       },
+       {
+        "control": "Решение",
+        "value": "быстрее"
+       }
+      ]
+     },
+     {
+      "title": "Сумма",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Мониторинг",
+      "goal": "Всё на месте.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Верните все полосы и сравните с исходным.",
+      "values": [
+       {
+        "control": "Solo",
+        "value": "выкл"
+       },
+       {
+        "control": "Сумма",
+        "value": "полная"
+       },
+       {
+        "control": "Сравнение",
+        "value": "честное"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "sTiltV2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/stiltv2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/stiltv2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "sTiltV2 — tilt-эквалайзер. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "sTiltV2 наклоняет спектр вокруг выбранной частоты: низ и верх меняются в противоположных направлениях. Slope задаёт угол, центр — точку наклона. Быстрый способ сделать звук светлее или темнее без отдельных полос.",
+    "whyChoose": "Наклон спектра одним движением: светлее или темнее.",
+    "bestFor": [
+     "Быстрая тональная правка",
+     "Мастер-баланс",
+     "Демо"
+    ],
+    "notFor": [
+     "Точная параметрика",
+     "Хирургия"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры sTiltV2 по официальному мануалу: Slope, центральная частота, выход.",
+    "settings": [
+     {
+      "title": "Светлее",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Tilt EQ",
+      "goal": "Верх ярче, низ суше.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Slope в плюс: верх поднимается, низ опускается.",
+      "values": [
+       {
+        "control": "Slope",
+        "value": "+"
+       },
+       {
+        "control": "Верх",
+        "value": "ярче"
+       },
+       {
+        "control": "Низ",
+        "value": "суше"
+       }
+      ]
+     },
+     {
+      "title": "Темнее",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Tilt EQ",
+      "goal": "Теплее и мягче.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Slope в минус: низ выше, верх ниже.",
+      "values": [
+       {
+        "control": "Slope",
+        "value": "−"
+       },
+       {
+        "control": "Верх",
+        "value": "мягче"
+       },
+       {
+        "control": "Низ",
+        "value": "теплее"
+       }
+      ]
+     },
+     {
+      "title": "Центр",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Tilt EQ",
+      "goal": "Наклон вокруг нужной частоты.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Центр 1 кГц сохраняет середину на месте.",
+      "values": [
+       {
+        "control": "Центр",
+        "value": "1 кГц"
+       },
+       {
+        "control": "Середина",
+        "value": "на месте"
+       },
+       {
+        "control": "Наклон",
+        "value": "чистый"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ABLM2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/ablm2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/ablm2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "ABLM2 — сравнение A/B с выравниванием громкости. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "ABLM2 сравнивает два варианта на равной громкости: измеряет A и B и подгоняет уровень. Без выравнивания громкое всегда кажется лучше, а плагин убирает этот обман. Есть ручной offset и сброс.",
+    "whyChoose": "Честное A/B: громкость выровнена, решение надёжнее.",
+    "bestFor": [
+     "Сравнение версий",
+     "Мастеринг",
+     "Выбор настроек"
+    ],
+    "notFor": [
+     "Обработка звука",
+     "Творческая работа"
+    ],
+    "placement": "Insert на мастере (анализ).",
+    "routing": "Insert (analysis).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры ABLM2 по официальному мануалу: измерение A/B, Match, Offset, сброс.",
+    "settings": [
+     {
+      "title": "Сравнение версий",
+      "source": "Официальный мануал TBProAudio",
+      "task": "A/B-контроль",
+      "goal": "Выбор честный.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Измерьте A и B, Match выровняет громкость.",
+      "values": [
+       {
+        "control": "A",
+        "value": "измерить"
+       },
+       {
+        "control": "B",
+        "value": "измерить"
+       },
+       {
+        "control": "Match",
+        "value": "вкл"
+       }
+      ]
+     },
+     {
+      "title": "Ручной offset",
+      "source": "Официальный мануал TBProAudio",
+      "task": "A/B-контроль",
+      "goal": "Подстройка под вкус.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Offset вручную, если автоматика кажется неточной.",
+      "values": [
+       {
+        "control": "Offset",
+        "value": "вручную"
+       },
+       {
+        "control": "Громкость",
+        "value": "равная"
+       },
+       {
+        "control": "Слух",
+        "value": "критерий"
+       }
+      ]
+     },
+     {
+      "title": "Сброс",
+      "source": "Официальный мануал TBProAudio",
+      "task": "A/B-контроль",
+      "goal": "Новый старт.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сброс измерений перед новой парой.",
+      "values": [
+       {
+        "control": "Сброс",
+        "value": "нажать"
+       },
+       {
+        "control": "Измерения",
+        "value": "новые"
+       },
+       {
+        "control": "Сравнение",
+        "value": "чистое"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "AMM2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/amm2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/amm2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "AMM2 — автоматический микшер микрофонов. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "AMM2 сводит до 64 микрофонных каналов в два: автоматически поднимает активный источник и приглушает остальные. Порог и приоритеты настраиваются, чтобы микрофоны не открывались от шума зала. Классика конференций и подкастов.",
+    "whyChoose": "Автомикшер на 64 входа: открыт тот, кто говорит.",
+    "bestFor": [
+     "Конференции",
+     "Подкасты",
+     "Многомикрофонные записи"
+    ],
+    "notFor": [
+     "Музыкальный микс",
+     "Студийная обработка"
+    ],
+    "placement": "Insert на шине проекта.",
+    "routing": "Utility (mixer).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры AMM2 по официальному мануалу: до 64 каналов, порог, приоритет, автоматическое усиление, выход.",
+    "settings": [
+     {
+      "title": "Конференция",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Автомикшер",
+      "goal": "Слышен активный микрофон.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Порог выше шума зала: открывается только речь.",
+      "values": [
+       {
+        "control": "Каналы",
+        "value": "64"
+       },
+       {
+        "control": "Порог",
+        "value": "выше шума"
+       },
+       {
+        "control": "Речь",
+        "value": "слышна"
+       }
+      ]
+     },
+     {
+      "title": "Подкаст",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Автомикшер",
+      "goal": "Ведущие не перекрывают.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Приоритет ведущему и мягкое приглушение остальных.",
+      "values": [
+       {
+        "control": "Приоритет",
+        "value": "ведущий"
+       },
+       {
+        "control": "Приглушение",
+        "value": "мягкое"
+       },
+       {
+        "control": "Баланс",
+        "value": "стабилен"
+       }
+      ]
+     },
+     {
+      "title": "Шум зала",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Автомикшер",
+      "goal": "Микрофоны не открываются.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Порог выше и hold дольше: шум не активирует канал.",
+      "values": [
+       {
+        "control": "Порог",
+        "value": "выше"
+       },
+       {
+        "control": "Hold",
+        "value": "дольше"
+       },
+       {
+        "control": "Шум",
+        "value": "не открывает"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "dpMeter5": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/dpmeter5",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/dpmeter5",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "dpMeter5 — многофункциональный метр. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "dpMeter5 измеряет RMS, EBU R128, True Peak и корреляцию. Настраиваются окна, шкалы и режимы отображения. Служебный метр для контроля уровня и громкости без обработки.",
+    "whyChoose": "Уровни и громкость в одном окне: RMS, LUFS, True Peak.",
+    "bestFor": [
+     "Сведение",
+     "Мастеринг",
+     "Контроль записи"
+    ],
+    "notFor": [
+     "Обработка звука",
+     "Творческая работа"
+    ],
+    "placement": "Insert на шине (анализ).",
+    "routing": "Insert (analysis).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры dpMeter5 по официальному мануалу: RMS, EBU R128 (I/S/M), True Peak, корреляция, шкалы, сброс.",
+    "settings": [
+     {
+      "title": "Контроль микса",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Уровни под контролем.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "RMS и True Peak: пики не выше потолка.",
+      "values": [
+       {
+        "control": "RMS",
+        "value": "контроль"
+       },
+       {
+        "control": "True Peak",
+        "value": "потолок"
+       },
+       {
+        "control": "Пики",
+        "value": "видны"
+       }
+      ]
+     },
+     {
+      "title": "Громкость",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "LUFS в норме.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "EBU R128 integrated по треку.",
+      "values": [
+       {
+        "control": "EBU",
+        "value": "вкл"
+       },
+       {
+        "control": "Integrated",
+        "value": "цель"
+       },
+       {
+        "control": "Трек",
+        "value": "целиком"
+       }
+      ]
+     },
+     {
+      "title": "Корреляция",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Моно-совместимость.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Корреляция ниже нуля — сигнал развалится в моно.",
+      "values": [
+       {
+        "control": "Корреляция",
+        "value": "контроль"
+       },
+       {
+        "control": "Ноль",
+        "value": "граница"
+       },
+       {
+        "control": "Моно",
+        "value": "проверка"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "dpMeterXT3": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/dpmeterxt3",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/dpmeterxt3",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "dpMeterXT3 — метр для surround. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "dpMeterXT3 расширяет измерение на многоканальные форматы: уровни, громкость и True Peak по каналам. Нужен для surround- и immersive-проектов, где обычный стерео-метр не показывает картину.",
+    "whyChoose": "Многоканальный метр: уровни и громкость по каналам.",
+    "bestFor": [
+     "Surround и immersive",
+     "Кино и видео",
+     "Мастеринг"
+    ],
+    "notFor": [
+     "Стерео-трек",
+     "Обработка звука"
+    ],
+    "placement": "Insert на surround-шине (анализ).",
+    "routing": "Insert (analysis).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры dpMeterXT3 по официальному мануалу: многоканальные уровни, LUFS, True Peak, конфигурации каналов.",
+    "settings": [
+     {
+      "title": "Surround-микс",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Все каналы под контролем.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Проверьте уровни и True Peak по каждому каналу.",
+      "values": [
+       {
+        "control": "Каналы",
+        "value": "все"
+       },
+       {
+        "control": "True Peak",
+        "value": "контроль"
+       },
+       {
+        "control": "Уровни",
+        "value": "видны"
+       }
+      ]
+     },
+     {
+      "title": "Центр",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Диалог слышен.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Центральный канал измеряется отдельно: диалог не теряется.",
+      "values": [
+       {
+        "control": "Центр",
+        "value": "отдельно"
+       },
+       {
+        "control": "Диалог",
+        "value": "контроль"
+       },
+       {
+        "control": "Баланс",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "LFE",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Низ не превышает.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "LFE контролируется отдельно от основных каналов.",
+      "values": [
+       {
+        "control": "LFE",
+        "value": "отдельно"
+       },
+       {
+        "control": "Низ",
+        "value": "контроль"
+       },
+       {
+        "control": "Предел",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "mvMeter2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/mvmeter2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/mvmeter2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "mvMeter2 — винтажный VU-метр. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "mvMeter2 показывает уровень в стиле аналоговых VU и PPM: стрелка, баллистика, калибровка. Есть несколько шкал и режимов. Помогает оценивать громкость «на глаз», как на консоли.",
+    "whyChoose": "Аналоговая стрелка: уровень виден привычно.",
+    "bestFor": [
+     "Сведение",
+     "Запись",
+     "Контроль уровня"
+    ],
+    "notFor": [
+     "Точная громкость",
+     "Обработка звука"
+    ],
+    "placement": "Insert на шине (анализ).",
+    "routing": "Insert (analysis).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры mvMeter2 по официальному мануалу: VU/PPM, калибровка, шкалы, сброс.",
+    "settings": [
+     {
+      "title": "VU",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Уровень как на консоли.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Калибровка 0 VU = −18 dBFS: стрелка в середине.",
+      "values": [
+       {
+        "control": "Шкала",
+        "value": "VU"
+       },
+       {
+        "control": "Калибровка",
+        "value": "−18 dBFS"
+       },
+       {
+        "control": "Стрелка",
+        "value": "середина"
+       }
+      ]
+     },
+     {
+      "title": "PPM",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Пики видны.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "PPM быстрее реагирует на транзиенты.",
+      "values": [
+       {
+        "control": "Шкала",
+        "value": "PPM"
+       },
+       {
+        "control": "Пики",
+        "value": "видны"
+       },
+       {
+        "control": "Реакция",
+        "value": "быстрая"
+       }
+      ]
+     },
+     {
+      "title": "Калибровка",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Метр под систему.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Сверьте с цифровым метром и выставьте опорный уровень.",
+      "values": [
+       {
+        "control": "Калибровка",
+        "value": "сверка"
+       },
+       {
+        "control": "Опорный",
+        "value": "уровень"
+       },
+       {
+        "control": "Точность",
+        "value": "есть"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "TBPAMeter": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/tbpameter",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/tbpameter",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "TBPAMeter — метр с анализом. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "TBPAMeter объединяет уровни, громкость и спектр в одном окне. Настройки отображения гибкие, есть пиковые индикаторы и шкалы. Служебный инструмент для контроля микса.",
+    "whyChoose": "Уровни и спектр вместе: быстрый контроль микса.",
+    "bestFor": [
+     "Сведение",
+     "Мастеринг",
+     "Контроль"
+    ],
+    "notFor": [
+     "Обработка звука",
+     "Творческая работа"
+    ],
+    "placement": "Insert на шине (анализ).",
+    "routing": "Insert (analysis).",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры TBPAMeter по официальному мануалу: уровни, громкость, спектр, шкалы, пиковые индикаторы.",
+    "settings": [
+     {
+      "title": "Контроль",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Всё видно сразу.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Уровни и спектр в одном окне: баланс понятен.",
+      "values": [
+       {
+        "control": "Уровни",
+        "value": "видны"
+       },
+       {
+        "control": "Спектр",
+        "value": "виден"
+       },
+       {
+        "control": "Баланс",
+        "value": "понятен"
+       }
+      ]
+     },
+     {
+      "title": "Пики",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Перегруз не прошёл.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Пиковые индикаторы фиксируют превышения.",
+      "values": [
+       {
+        "control": "Пики",
+        "value": "индикация"
+       },
+       {
+        "control": "Перегруз",
+        "value": "виден"
+       },
+       {
+        "control": "Решение",
+        "value": "быстро"
+       }
+      ]
+     },
+     {
+      "title": "Спектр",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Измерение",
+      "goal": "Провал найден.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Спектр показывает провалы и подъёмы.",
+      "values": [
+       {
+        "control": "Спектр",
+        "value": "анализ"
+       },
+       {
+        "control": "Провал",
+        "value": "виден"
+       },
+       {
+        "control": "Правка",
+        "value": "точечная"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "TBPAVolume": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/tbpavolume",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/tbpavolume",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "TBPAVolume — громкость и панорама. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "TBPAVolume — служебный регулятор: громкость, панорама, mute и фаза. Простой инструмент для управления уровнем без обработки. Часто ставится перед анализатором или в конце цепи.",
+    "whyChoose": "Простое управление уровнем и панорамой.",
+    "bestFor": [
+     "Управление уровнем",
+     "Мониторинг",
+     "Коммутация"
+    ],
+    "notFor": [
+     "Обработка звука",
+     "Мастеринг"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Utility.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры TBPAVolume по официальному мануалу: Gain, Pan, Mute, инверсия фазы.",
+    "settings": [
+     {
+      "title": "Уровень",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Управление",
+      "goal": "Громкость под рукой.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Gain точно по метру: без окраски.",
+      "values": [
+       {
+        "control": "Gain",
+        "value": "по метру"
+       },
+       {
+        "control": "Окраска",
+        "value": "нет"
+       },
+       {
+        "control": "Контроль",
+        "value": "точный"
+       }
+      ]
+     },
+     {
+      "title": "Панорама",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Управление",
+      "goal": "Источник сдвинут.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Pan по месту в миксе.",
+      "values": [
+       {
+        "control": "Pan",
+        "value": "по месту"
+       },
+       {
+        "control": "Микс",
+        "value": "читается"
+       },
+       {
+        "control": "Центр",
+        "value": "осознанно"
+       }
+      ]
+     },
+     {
+      "title": "Фаза",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Управление",
+      "goal": "Полярность исправлена.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Инверсия фазы для проверки суммы.",
+      "values": [
+       {
+        "control": "Фаза",
+        "value": "инверсия"
+       },
+       {
+        "control": "Сумма",
+        "value": "проверка"
+       },
+       {
+        "control": "Результат",
+        "value": "плотнее"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ST1V2": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/st1v2",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/st1v2",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "ST1V2 — стерео-инструмент. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "ST1V2 управляет стерео: ширина, панорама, моно-сведение и баланс mid/side. Можно сузить или расширить образ, проверить моно-совместимость. Простой и предсказуемый инструмент для шин и треков.",
+    "whyChoose": "Стерео под контролем: ширина, панорама и моно.",
+    "bestFor": [
+     "Стерео-сведение",
+     "Шины",
+     "Моно-проверка"
+    ],
+    "notFor": [
+     "Моно-источники",
+     "Точная M/S-работа"
+    ],
+    "placement": "Insert на стерео-дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры ST1V2 по официальному мануалу: Width, Pan, Mono, M/S-баланс, Output.",
+    "settings": [
+     {
+      "title": "Ширина",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Стерео",
+      "goal": "Образ шире.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Width немного вверх: центр держится.",
+      "values": [
+       {
+        "control": "Width",
+        "value": "+"
+       },
+       {
+        "control": "Центр",
+        "value": "держится"
+       },
+       {
+        "control": "Образ",
+        "value": "шире"
+       }
+      ]
+     },
+     {
+      "title": "Моно",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Стерео",
+      "goal": "Сумма проверена.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Mono вкл: слышно, что исчезает.",
+      "values": [
+       {
+        "control": "Mono",
+        "value": "вкл"
+       },
+       {
+        "control": "Провал",
+        "value": "слышен"
+       },
+       {
+        "control": "Решение",
+        "value": "осознанное"
+       }
+      ]
+     },
+     {
+      "title": "Сужение",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Стерео",
+      "goal": "Центр плотнее.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Width вниз: образ собран, бас стабильнее.",
+      "values": [
+       {
+        "control": "Width",
+        "value": "−"
+       },
+       {
+        "control": "Центр",
+        "value": "плотнее"
+       },
+       {
+        "control": "Бас",
+        "value": "стабилен"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "TBPAMove": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/tbpamove",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/tbpamove",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "TBPAMove — ритмический фильтр с модуляторами. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "TBPAMove создаёт ритмичные фильтр-, громкостные и панорамные эффекты. Два независимых фильтра, параметры Cutoff, Resonance, Gain и Pan управляются автоматизацией и модуляторами: side-chain, LFO, step sequencer и MSEG. Есть осциллограф.",
+    "whyChoose": "Ритмичное движение: фильтры и модуляторы в одном.",
+    "bestFor": [
+     "Электроника",
+     "Синты и барабаны",
+     "Переходы"
+    ],
+    "notFor": [
+     "Статичная тональная правка",
+     "Мастеринг"
+    ],
+    "placement": "Insert на дорожке.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры TBPAMove по официальному мануалу: 2 фильтра, Cutoff, Resonance, Gain, Pan, модуляторы SC/LFO/STEP/MSEG, delay/smooth/mix автоматизации.",
+    "settings": [
+     {
+      "title": "Ритмичный фильтр",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Модуляция",
+      "goal": "Грув в тембре.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "STEP-модулятор на Cutoff, шаг 1/8: срез двигается по ритму.",
+      "values": [
+       {
+        "control": "Модулятор",
+        "value": "STEP"
+       },
+       {
+        "control": "Шаг",
+        "value": "1/8"
+       },
+       {
+        "control": "Параметр",
+        "value": "Cutoff"
+       }
+      ]
+     },
+     {
+      "title": "LFO",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Модуляция",
+      "goal": "Плавное движение.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "LFO на Pan с малой глубиной: образ качается.",
+      "values": [
+       {
+        "control": "Модулятор",
+        "value": "LFO"
+       },
+       {
+        "control": "Параметр",
+        "value": "Pan"
+       },
+       {
+        "control": "Глубина",
+        "value": "малая"
+       }
+      ]
+     },
+     {
+      "title": "Side-chain",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Модуляция",
+      "goal": "Фильтр открывается от бочки.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "SC-модулятор на Cutoff: срез реагирует на вход.",
+      "values": [
+       {
+        "control": "Модулятор",
+        "value": "SC"
+       },
+       {
+        "control": "Параметр",
+        "value": "Cutoff"
+       },
+       {
+        "control": "Реакция",
+        "value": "на бочку"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "GSatPlus": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/gsatplus",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/gsatplus",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "GSatPlus — бесплатная сатурация. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "GSatPlus добавляет насыщение с VU-метрами, защитой от клиппинга и оверсэмплингом. Drive задаёт силу, Mix — количество, выход компенсирует уровень. Простой способ добавить плотность и характер.",
+    "whyChoose": "Бесплатная сатурация: плотность без клиппинга.",
+    "bestFor": [
+     "Барабаны и бас",
+     "Вокал и гитары",
+     "Микс"
+    ],
+    "notFor": [
+     "Прозрачная динамика",
+     "Мастеринг"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры GSatPlus по официальному мануалу: Drive, Mix, Output, VU-метры, clip protection, oversampling.",
+    "settings": [
+     {
+      "title": "Лёгкая плотность",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Сатурация",
+      "goal": "Звук весомее.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Drive малый и Mix 100%: мягкая окраска.",
+      "values": [
+       {
+        "control": "Drive",
+        "value": "малый"
+       },
+       {
+        "control": "Mix",
+        "value": "100%"
+       },
+       {
+        "control": "Окраска",
+        "value": "мягкая"
+       }
+      ]
+     },
+     {
+      "title": "Барабаны",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Сатурация",
+      "goal": "Удар плотнее.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Drive выше и защита от клиппинга вкл.",
+      "values": [
+       {
+        "control": "Drive",
+        "value": "выше"
+       },
+       {
+        "control": "Clip Protection",
+        "value": "вкл"
+       },
+       {
+        "control": "Плотность",
+        "value": "есть"
+       }
+      ]
+     },
+     {
+      "title": "Параллельно",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Сатурация",
+      "goal": "Детали целы.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Mix 50%: насыщение добавляется к сухому.",
+      "values": [
+       {
+        "control": "Mix",
+        "value": "50%"
+       },
+       {
+        "control": "Детали",
+        "value": "целы"
+       },
+       {
+        "control": "Характер",
+        "value": "умеренный"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "TBPAClip": {
+   "official": {
+    "vendor": "TBProAudio",
+    "productPage": "https://www.tbproaudio.de/products/tbpaclip",
+    "vendorSite": "https://www.tbproaudio.de",
+    "manualHub": "https://www.tbproaudio.de/products/tbpaclip",
+    "referenceType": "Official product page and manual (PDF)",
+    "verifiedOn": "2026-11-10",
+    "note": "TBPAClip — клиппер и сатуратор. Параметры сверены с официальным мануалом TBProAudio."
+   },
+   "guide": {
+    "fullDescription": "TBPAClip ограничивает пики и добавляет сатурацию: однополосный или многополосный режим, режимы клиппинга Hard, Tanh, Sin и Quintic. Drive подталкивает сигнал, Ceiling задаёт потолок, оверсэмплинг убирает алиасинг.",
+    "whyChoose": "Клиппинг по полосам: громче и плотнее без грязи.",
+    "bestFor": [
+     "Барабаны и бас",
+     "Синты",
+     "Мастер-подготовка"
+    ],
+    "notFor": [
+     "Прозрачная динамика",
+     "Акустика"
+    ],
+    "placement": "Insert на дорожке/шине.",
+    "routing": "Insert.",
+    "controlStatus": "Documented parameter map",
+    "controlNote": "Параметры TBPAClip по официальному мануалу: Drive, Ceiling, режим клиппинга Hard/Tanh/Sin/Quintic, полосы, oversampling, Mix.",
+    "settings": [
+     {
+      "title": "Мягкий клип",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Клиппинг",
+      "goal": "Пики под контролем.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Режим Tanh и Drive умеренно: мягкое ограничение.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "Tanh"
+       },
+       {
+        "control": "Drive",
+        "value": "умеренно"
+       },
+       {
+        "control": "Пики",
+        "value": "контроль"
+       }
+      ]
+     },
+     {
+      "title": "Плотный мастер",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Клиппинг",
+      "goal": "Громче без грязи.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Многополосно и Quintic: пики срезаются по полосам.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "Quintic"
+       },
+       {
+        "control": "Полосы",
+        "value": ">1"
+       },
+       {
+        "control": "Грязь",
+        "value": "нет"
+       }
+      ]
+     },
+     {
+      "title": "Жёсткий клип",
+      "source": "Официальный мануал TBProAudio",
+      "task": "Клиппинг",
+      "goal": "Агрессивный характер.",
+      "status": "Curated starting point (documented parameters)",
+      "routing": "Insert на дорожке/шине.",
+      "settingsText": "Hard и Drive выше: эффект слышен как приём.",
+      "values": [
+       {
+        "control": "Режим",
+        "value": "Hard"
+       },
+       {
+        "control": "Drive",
+        "value": "выше"
+       },
+       {
+        "control": "Характер",
+        "value": "агрессивный"
+       }
+      ]
+     }
+    ]
+   }
   }
  }
 }
