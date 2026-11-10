@@ -202,8 +202,7 @@
       "level": "medium",
       "status": "golden",
       "chars": [],
-      "basis": "Реверб FabFilter: decay, distance, decay-rate EQ; очень популярен, но не тот самый стандарт ревербов — граница статуса",
-      "flag": true
+      "basis": "«Должен быть на вершине списка» ревербов для 99 % задач (AudioPluginGuy 10/10-тон), KVR 5.00, «widely respected» — статус семейства FabFilter"
     },
     "FabFilter Pro-MB": {
       "level": "complex",
@@ -352,12 +351,11 @@
     },
     "ValhallaSupermassive": {
       "level": "simple",
-      "status": "gem",
+      "status": "golden",
       "chars": [
         "unusual"
       ],
-      "basis": "Бесплатный «бесконечный» реверб-эффект Valhalla: культ в сообществе, попадает и в списки недооценённых — граница gem/golden",
-      "flag": true
+      "basis": "Бесплатный гибрид дилэя/реверба: «широко описывается как лучший бесплатный реверб» (wavs.com), «essential для любого тулкита» — вездесущ через бесплатность, режимы-небесные тела"
     },
     "Waves C4": {
       "level": "complex",
@@ -2864,8 +2862,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "IMPusher — иммерсивный процессор Waves: рабочая лошадка; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "IMPusher — иммерсивный процессор Waves: рабочая лошадка; вариант наследует маркеры семейства"
     },
     "IMPusher Stereo": {
       "level": "medium",
@@ -2873,8 +2870,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "IMPusher — иммерсивный процессор Waves: рабочая лошадка; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "IMPusher — иммерсивный процессор Waves: рабочая лошадка; вариант наследует маркеры семейства"
     },
     "JJP-Cymb-Perc Mono/Stereo": {
       "level": "simple",
@@ -4592,8 +4588,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства"
     },
     "Curves Equator Live Stereo": {
       "level": "medium",
@@ -4601,8 +4596,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства"
     },
     "Curves Equator Mono": {
       "level": "medium",
@@ -4610,8 +4604,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "«Гораздо лучше Soothe, чище и меньше артефактов» (Gearspace 2024) — серьёзный конкурент soothe, серия слишком молодая для golden; вариант наследует маркеры семейства"
     },
     "Curves Equator Stereo": {
       "level": "medium",
@@ -4619,8 +4612,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "«Гораздо лучше Soothe, чище и меньше артефактов» (Gearspace 2024) — серьёзный конкурент soothe, серия слишком молодая для golden; вариант наследует маркеры семейства"
     },
     "Curves Resolve Live Mono": {
       "level": "medium",
@@ -4628,8 +4620,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства"
     },
     "Curves Resolve Live Stereo": {
       "level": "medium",
@@ -4637,8 +4628,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства"
     },
     "Curves Resolve Mono": {
       "level": "medium",
@@ -4646,8 +4636,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Динамический резонанс-подавитель: «worked beautifully» на коллизиях (KVR); вариант наследует маркеры семейства"
     },
     "Curves Resolve Stereo": {
       "level": "medium",
@@ -4655,8 +4644,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Динамический резонанс-подавитель: «worked beautifully» на коллизиях (KVR); вариант наследует маркеры семейства"
     },
     "dbx-160 Mono": {
       "level": "simple",
@@ -5076,8 +5064,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства"
     },
     "Curves AQ Live Stereo": {
       "level": "medium",
@@ -5085,8 +5072,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства"
     },
     "Curves AQ Mono": {
       "level": "medium",
@@ -5094,8 +5080,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Часть серии Curves (2024): «Resolve работал прекрасно, CPU-лёгкий» (KVR); вариант наследует маркеры семейства"
     },
     "Curves AQ Stereo": {
       "level": "medium",
@@ -5103,8 +5088,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Curves (AQ/Equator/Resolve) — новая волна EQ Waves: авторские кривые и подавление резонансов; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Часть серии Curves (2024): «Resolve работал прекрасно, CPU-лёгкий» (KVR); вариант наследует маркеры семейства"
     },
     "GEQ Classic Mono": {
       "level": "simple",
@@ -6480,8 +6464,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Kaleidoscopes — авто-эффекты движения: рабочая лошадка; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Kaleidoscopes — авто-эффекты движения: рабочая лошадка; вариант наследует маркеры семейства"
     },
     "Kaleidoscopes Mono/Stereo": {
       "level": "medium",
@@ -6489,8 +6472,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Kaleidoscopes — авто-эффекты движения: рабочая лошадка; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Kaleidoscopes — авто-эффекты движения: рабочая лошадка; вариант наследует маркеры семейства"
     },
     "Kaleidoscopes Stereo": {
       "level": "medium",
@@ -6498,8 +6480,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Kaleidoscopes — авто-эффекты движения: рабочая лошадка; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "Kaleidoscopes — авто-эффекты движения: рабочая лошадка; вариант наследует маркеры семейства"
     },
     "L360 5.0": {
       "level": "medium",
@@ -7535,8 +7516,7 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Gem-серия Overloud: точечные машины характера",
-      "flag": true
+      "basis": "Вокальная цепочка Gem: точечная машина"
     },
     "Lindell 6X-500": {
       "level": "medium",
@@ -7889,8 +7869,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Shadow Hills — расширенная линейка: бутик-характер",
-      "flag": true
+      "basis": "Вторая машина Shadow Hills: бутик-характер семейства, без статуса Mastering Compressor"
     },
     "Vertigo VSC-2": {
       "level": "medium",
@@ -8870,8 +8849,7 @@
       "chars": [
         "color"
       ],
-      "basis": "BL-20 — винтажный фленжер Arturia: характер без точного якоря",
-      "flag": true
+      "basis": "Винтажный фленжер FX Collection: «звук типа среди лучших» (отзывы коллекции)"
     },
     "Phaser BI-TRON": {
       "level": "medium",
@@ -9114,8 +9092,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "KORG-эффекты новой волны: нишевые машины",
-      "flag": true
+      "basis": "Эффекты KORG Gadget: «cool sound design opportunities» (Reddit r/Korg), нишевые машины экосистемы — вне Gadget малоизвестны"
     },
     "Rosario": {
       "level": "medium",
@@ -9123,8 +9100,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "KORG-эффекты новой волны: нишевые машины",
-      "flag": true
+      "basis": "Эффекты KORG Gadget: «cool sound design opportunities» (Reddit r/Korg), нишевые машины экосистемы — вне Gadget малоизвестны"
     },
     "Zurich": {
       "level": "medium",
@@ -9132,8 +9108,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "KORG-эффекты новой волны: нишевые машины",
-      "flag": true
+      "basis": "Эффекты KORG Gadget: «cool sound design opportunities» (Reddit r/Korg), нишевые машины экосистемы — вне Gadget малоизвестны"
     },
     "FASTERMASTER": {
       "level": "medium",
@@ -9279,15 +9254,13 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Gem-серия Overloud: точечные машины характера",
-      "flag": true
+      "basis": "«Лучший, что я слышал; на два класса лучше; лучше собственных Fusion SSL» (Gearspace 2025) — новый любимец, пока не стандарт"
     },
     "Gem Sculptube": {
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Gem-серия Overloud: точечные машины характера",
-      "flag": true
+      "basis": "Ламповый сатуратор Overloud: характер семейства Gem"
     },
     "Gem ECHOSON": {
       "level": "medium",
@@ -9302,15 +9275,13 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Gem-серия Overloud: точечные машины характера",
-      "flag": true
+      "basis": "Bucket-brigade дилэй: «really, really nice... absolutely recommended» (Gearspace)"
     },
     "Gem Comp G": {
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Gem-серия Overloud: точечные машины характера",
-      "flag": true
+      "basis": "Компрессор Gem-серии Overloud: точечная машина характера"
     },
     "Gem Comp160": {
       "level": "simple",
@@ -9348,8 +9319,7 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Gem-серия Overloud: точечные машины характера",
-      "flag": true
+      "basis": "Gem-серия Overloud: точечные машины характера"
     },
     "ADPTR StreamLiner": {
       "level": "simple",
@@ -9566,8 +9536,7 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Малые boutique-бренды PA (HUM, Knif, TOMO LISA, THE OVEN): уважаемые штучные машины",
-      "flag": true
+      "basis": "Бутик-ламповый агрегат HUM: штучная машина уважаемого малого бренда"
     },
     "Kiive XTComp": {
       "level": "medium",
@@ -9655,8 +9624,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Shadow Hills — расширенная линейка: бутик-характер",
-      "flag": true
+      "basis": "Расширение опто-секции легенды Shadow Hills: «теперь хватаюсь за него чаще» (Gearspace), клиенты 5/5"
     },
     "SPL Attacker Plus": {
       "level": "simple",
@@ -9935,15 +9903,13 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Малые boutique-бренды PA (HUM, Knif, TOMO LISA, THE OVEN): уважаемые штучные машины",
-      "flag": true
+      "basis": "«Среди лучших EQ Plugin Alliance рядом с SOMA и NSEQ-2», «как Pultec, но чище» (Gearspace)"
     },
     "Knif Audio Soma": {
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Малые boutique-бренды PA (HUM, Knif, TOMO LISA, THE OVEN): уважаемые штучные машины",
-      "flag": true
+      "basis": "Бутик-мастеринг EQ: SOS-ревьюер купил железо; «самый точный пассивный ламповый EQ на рынке» (KVR) — штучный высокоуважаемый"
     },
     "Lindell EQ825": {
       "level": "medium",
@@ -10115,8 +10081,7 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Малые boutique-бренды PA (HUM, Knif, TOMO LISA, THE OVEN): уважаемые штучные машины",
-      "flag": true
+      "basis": "Параллельный динамический EQ ($14k железо): «уникальный дизайн, не копия копии» (Gearspace mastering) — «Lisa просто звучит лучше»"
     },
     "bx_meter": {
       "level": "simple",
@@ -10132,10 +10097,9 @@
     },
     "HEARS Perfection": {
       "level": "medium",
-      "status": "gem",
+      "status": "workhorse",
       "chars": [],
-      "basis": "Малые boutique-бренды PA (HUM, Knif, TOMO LISA, THE OVEN): уважаемые штучные машины",
-      "flag": true
+      "basis": "Микро-бренд без устойчивой репутации в источниках: честная рабочая лошадка"
     },
     "ADA Flanger": {
       "level": "simple",
@@ -10171,8 +10135,7 @@
       "level": "medium",
       "status": "workhorse",
       "chars": [],
-      "basis": "Cut Classic High Flyer: рабочий инструмент без широкой известности",
-      "flag": true
+      "basis": "Cut Classic High Flyer: рабочий инструмент без широкой известности"
     },
     "fiedler audio splat": {
       "level": "medium",
@@ -10213,11 +10176,12 @@
       "basis": "Utopia — сатурационная платформа: тёплый приём"
     },
     "Bettermaker BM60": {
-      "level": "medium",
-      "status": "workhorse",
-      "chars": [],
-      "basis": "BM60 — контрольный инструмент Bettermaker: утилита",
-      "flag": true
+      "level": "simple",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Оммаж Lexicon PCM60 — классика цифровых ревербов 80-х (Prince, Kate Bush): Mix «спасает классику от костра», «почти идеальные маленькие комнаты»"
     },
     "bx_aura": {
       "level": "medium",
@@ -10480,8 +10444,7 @@
       "level": "medium",
       "status": "gem",
       "chars": [],
-      "basis": "Малые boutique-бренды PA (HUM, Knif, TOMO LISA, THE OVEN): уважаемые штучные машины",
-      "flag": true
+      "basis": "Современная консоль-машина PA: бутик без широкой известности"
     },
     "Unfiltered Audio Indent 2": {
       "level": "medium",
@@ -10997,8 +10960,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "EMO Generator — генератор сигнала живого комплекта: нишевая утилита; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "EMO Generator — генератор сигнала живого комплекта: нишевая утилита; вариант наследует маркеры семейства"
     },
     "EMO-Generator Stereo": {
       "level": "medium",
@@ -11006,8 +10968,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "EMO Generator — генератор сигнала живого комплекта: нишевая утилита; вариант наследует маркеры семейства",
-      "flag": true
+      "basis": "EMO Generator — генератор сигнала живого комплекта: нишевая утилита; вариант наследует маркеры семейства"
     },
     "EMO-D5 Mono": {
       "level": "simple",
@@ -11159,8 +11120,7 @@
       "level": "simple",
       "status": "workhorse",
       "chars": [],
-      "basis": "Canvas 8K — точечный инструмент: честная безвестность",
-      "flag": true
+      "basis": "Canvas 8K — точечный инструмент: честная безвестность"
     },
     "Zenbox": {
       "level": "complex",
@@ -11176,8 +11136,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Canvas SubTec: нишевая машина",
-      "flag": true
+      "basis": "Canvas SubTec: нишевая машина"
     },
     "Double Dare": {
       "level": "medium",
@@ -11185,8 +11144,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Canvas Double Dare: нишевая машина",
-      "flag": true
+      "basis": "Canvas Double Dare: нишевая машина"
     },
     "Erebos": {
       "level": "medium",
@@ -11202,8 +11160,7 @@
       "chars": [
         "unusual"
       ],
-      "basis": "Canvas Mixtape: нишевая машина",
-      "flag": true
+      "basis": "Canvas Mixtape: нишевая машина"
     },
     "Overloud Gem Dopamine": {
       "level": "medium",

@@ -68,3 +68,14 @@ Abbey Road (Chambers/Plates/REDD.37.51/RS56/TG12345/J37-варианты), API (
 Характеры: color 408 / unusual 368 / pro 250 / swiss 53.
 QA-батарея: 0 ошибок (пойманы и исправлены 3 дефекта «caracterой»).
 45 спорных помечены flag=true — кандидаты на проход верификации по сети (следующий шаг по команде пользователя).
+
+## ПРОХОД ВЕРИФИКАЦИИ 2 (флаги + спорные) — 31.10.2026
+
+10 поиск-волн. Решения по сети:
+- **Supermassive: gem → golden** («широко описывается как лучший бесплатный реверб», wavs.com) — отвечено на вопрос пользователя.
+- **Pro-R: golden подтверждён** («должен быть на вершине списка» для 99 % задач, AudioPluginGuy) — вопрос пользователя закрыт.
+- **Gem Modula: gem → legend** (реплика Roland Dimension D, Gearspace).
+- **Bettermaker BM60: workhorse → legend** (оммаж Lexicon PCM60: «спасает классику», Mix).
+- **HEARS Perfection: gem → workhorse** (нет следов репутации — честная лошадка).
+- Подтверждены: Curves (gem: «лучше Soothe» — слишком молодые для golden), Gem FUSE/OTD-2 (восторги), Knif Soma (SOS купил железо), TOMO LISA («не копия копии»), Natalus («рядом с SOMA»), OptoMax, KORG Gadget (нишевые), бутики.
+Все 45 флагов сняты. Финал: legend 197 / golden 194 / gem 566 / workhorse 586. QA: 0 ошибок.
