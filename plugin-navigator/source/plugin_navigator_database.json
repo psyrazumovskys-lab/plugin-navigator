@@ -233789,13 +233789,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "PS22 Split — «квадратная волна» панорамирования: частотные компоненты моно-сигнала разделяются резко влево или вправо, с очень немногими полосами между — очень сильный стерео-эффект. Параметр Shape меняет форму от гладкой (как Spread) до жёсткой квадратной; вместо LFSpread — частота Freq, ниже которой разделение стремится к нулю; Sweeps 2–10.",
+        "whyChoose": "Максимальное разделение частот по каналам: когда Spread недостаточно радикален.",
+        "bestFor": [
+          "Креативные электронные текстуры",
+          "Жёсткое стерео для синтезаторов",
+          "Спец-эффекты ширины"
+        ],
+        "notFor": [
+          "Естественное акустическое расширение (слишком жёстко)",
+          "Материал с критичной моно-суммой"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты; моно-совместимость проверять обязательно.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 Split (wikisound — перевод официального описания).",
+        "settings": [
+          {
+            "title": "Жёсткое стерео",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Сильный, явный эффект ширины.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shape к «квадратной» волне: частоты делятся резко влево/вправо — максимум разделения для креатива.",
+            "values": [
+              {
+                "control": "Shape",
+                "value": "квадрат"
+              },
+              {
+                "control": "Эффект",
+                "value": "явный"
+              },
+              {
+                "control": "Задача",
+                "value": "креатив"
+              }
+            ]
+          },
+          {
+            "title": "Мягкая альтернатива",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Split как Spread.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shape к гладкой форме — поведение приближается к Spread; середина между — компромисс.",
+            "values": [
+              {
+                "control": "Shape",
+                "value": "гладкая"
+              },
+              {
+                "control": "Поведение",
+                "value": "≈Spread"
+              },
+              {
+                "control": "Градация",
+                "value": "по вкусу"
+              }
+            ]
+          },
+          {
+            "title": "Низ собран",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Ширина без развала баса.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Freq 100–200 Гц: ниже точки разделение стремится к нулю — бас остаётся в центре.",
+            "values": [
+              {
+                "control": "Freq",
+                "value": "100–200 Гц"
+              },
+              {
+                "control": "Низ",
+                "value": "в центре"
+              },
+              {
+                "control": "Sweeps",
+                "value": "2–10"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-split-stereo",
@@ -233858,13 +233954,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. PS22 Split — «квадратная волна» панорамирования: частотные компоненты моно-сигнала разделяются резко влево или вправо, с очень немногими полосами между — очень сильный стерео-эффект. Параметр Shape меняет форму от гладкой (как Spread) до жёсткой квадратной; вместо LFSpread — частота Freq, ниже которой разделение стремится к нулю; Sweeps 2–10.",
+        "whyChoose": "Максимальное разделение частот по каналам: когда Spread недостаточно радикален.",
+        "bestFor": [
+          "Креативные электронные текстуры",
+          "Жёсткое стерео для синтезаторов",
+          "Спец-эффекты ширины"
+        ],
+        "notFor": [
+          "Естественное акустическое расширение (слишком жёстко)",
+          "Материал с критичной моно-суммой"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты; моно-совместимость проверять обязательно.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 Split (wikisound — перевод официального описания).",
+        "settings": [
+          {
+            "title": "Жёсткое стерео",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Сильный, явный эффект ширины.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shape к «квадратной» волне: частоты делятся резко влево/вправо — максимум разделения для креатива.",
+            "values": [
+              {
+                "control": "Shape",
+                "value": "квадрат"
+              },
+              {
+                "control": "Эффект",
+                "value": "явный"
+              },
+              {
+                "control": "Задача",
+                "value": "креатив"
+              }
+            ]
+          },
+          {
+            "title": "Мягкая альтернатива",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Split как Spread.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Shape к гладкой форме — поведение приближается к Spread; середина между — компромисс.",
+            "values": [
+              {
+                "control": "Shape",
+                "value": "гладкая"
+              },
+              {
+                "control": "Поведение",
+                "value": "≈Spread"
+              },
+              {
+                "control": "Градация",
+                "value": "по вкусу"
+              }
+            ]
+          },
+          {
+            "title": "Низ собран",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Ширина без развала баса.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Freq 100–200 Гц: ниже точки разделение стремится к нулю — бас остаётся в центре.",
+            "values": [
+              {
+                "control": "Freq",
+                "value": "100–200 Гц"
+              },
+              {
+                "control": "Низ",
+                "value": "в центре"
+              },
+              {
+                "control": "Sweeps",
+                "value": "2–10"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-spread-mono-stereo",
@@ -233927,13 +234119,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "PS22 Spread — классический стерео-мейкер: раскидывает частоты по панораме «синусоидальной» волной (до 22 полос), не используя задержки или расстройку; LFSpread отдельно управляет шириной низа. Источник остаётся моно-совместимым при умеренных значениях.",
+        "whyChoose": "Стерео из моно без дилеев и детюнa: частотный разброс обманывает слух шириной, а бас держится собранным.",
+        "bestFor": [
+          "Оживление моно-дорожек и сэмплов",
+          "Стерео для моно-эффектов (дилеи, синт-лиды)",
+          "Работа, где важна моно-совместимость"
+        ],
+        "notFor": [
+          "Расширение уже широкого стерео (проверяйте фазу)",
+          "Глубокие фазовые эффекты — это ширина, не движение"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты; проверяйте сумму в моно.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 и обзору Production Expert (2019).",
+        "settings": [
+          {
+            "title": "Стерео из моно-дорожки",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Моно-сэмпл живёт в стерео-поле.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spread умеренно, LFSpread 0.2–0.4 — низ в центре, верх в ширине; проверьте сумму в моно.",
+            "values": [
+              {
+                "control": "Spread",
+                "value": "умеренно"
+              },
+              {
+                "control": "LFSpread",
+                "value": "0.2–0.4"
+              },
+              {
+                "control": "Контроль",
+                "value": "моно-сумма"
+              }
+            ]
+          },
+          {
+            "title": "Моно-дилей в стерео",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Возврат эффекта заполняет поле.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На моно-возврате дилея: Spread до заметной ширины — эффект уходит «из точки».",
+            "values": [
+              {
+                "control": "Место",
+                "value": "дилей-возврат"
+              },
+              {
+                "control": "Spread",
+                "value": "по вкусу"
+              },
+              {
+                "control": "LFSpread",
+                "value": "низкий"
+              }
+            ]
+          },
+          {
+            "title": "Ширина бэков",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Бэки шире вокала, не мешая ему.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Бэкинг-шину — Spread выше, чем на лиде; низ держите узким.",
+            "values": [
+              {
+                "control": "Источник",
+                "value": "бэки"
+              },
+              {
+                "control": "Spread",
+                "value": "выше лида"
+              },
+              {
+                "control": "Низ",
+                "value": "узкий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-spread-stereo",
@@ -233996,13 +234284,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. PS22 Spread — классический стерео-мейкер: раскидывает частоты по панораме «синусоидальной» волной (до 22 полос), не используя задержки или расстройку; LFSpread отдельно управляет шириной низа. Источник остаётся моно-совместимым при умеренных значениях.",
+        "whyChoose": "Стерео из моно без дилеев и детюнa: частотный разброс обманывает слух шириной, а бас держится собранным.",
+        "bestFor": [
+          "Оживление моно-дорожек и сэмплов",
+          "Стерео для моно-эффектов (дилеи, синт-лиды)",
+          "Работа, где важна моно-совместимость"
+        ],
+        "notFor": [
+          "Расширение уже широкого стерео (проверяйте фазу)",
+          "Глубокие фазовые эффекты — это ширина, не движение"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты; проверяйте сумму в моно.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 и обзору Production Expert (2019).",
+        "settings": [
+          {
+            "title": "Стерео из моно-дорожки",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Моно-сэмпл живёт в стерео-поле.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spread умеренно, LFSpread 0.2–0.4 — низ в центре, верх в ширине; проверьте сумму в моно.",
+            "values": [
+              {
+                "control": "Spread",
+                "value": "умеренно"
+              },
+              {
+                "control": "LFSpread",
+                "value": "0.2–0.4"
+              },
+              {
+                "control": "Контроль",
+                "value": "моно-сумма"
+              }
+            ]
+          },
+          {
+            "title": "Моно-дилей в стерео",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Возврат эффекта заполняет поле.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На моно-возврате дилея: Spread до заметной ширины — эффект уходит «из точки».",
+            "values": [
+              {
+                "control": "Место",
+                "value": "дилей-возврат"
+              },
+              {
+                "control": "Spread",
+                "value": "по вкусу"
+              },
+              {
+                "control": "LFSpread",
+                "value": "низкий"
+              }
+            ]
+          },
+          {
+            "title": "Ширина бэков",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Бэки шире вокала, не мешая ему.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Бэкинг-шину — Spread выше, чем на лиде; низ держите узким.",
+            "values": [
+              {
+                "control": "Источник",
+                "value": "бэки"
+              },
+              {
+                "control": "Spread",
+                "value": "выше лида"
+              },
+              {
+                "control": "Низ",
+                "value": "узкий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-spread-10-mono-stereo",
@@ -234065,13 +234449,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "PS22 Spread(10) — вариант Spread с числом полос разброса до 10: тот же «синусоидальный» частотный разброс по панораме, но более крупные, плавные группы частот — ширина мягче и естественнее.",
+        "whyChoose": "Мягкая ширина крупными мазками: когда полный 22-полосный Spread слишком мелко «пилит» картинку.",
+        "bestFor": [
+          "Деликатное расширение акустики и пэдов",
+          "Стерео для классики и живых инструментов",
+          "Фоновые слои без синтетичности"
+        ],
+        "notFor": [
+          "Плотная, выраженная ширина (для этого Spread с 22 полосами)",
+          "Жёсткое разделение (для этого Split)"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 (компонент Spread с 10 полосами).",
+        "settings": [
+          {
+            "title": "Мягкая ширина пэда",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Пэд дышит без синтетики.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spread(10): 10 полос дают плавную ширину — поднимайте, пока пэд не оживёт.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "до 10"
+              },
+              {
+                "control": "Spread",
+                "value": "по материалу"
+              },
+              {
+                "control": "LFSpread",
+                "value": "низкий"
+              }
+            ]
+          },
+          {
+            "title": "Акустика и эйр",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Реверб-хвосты и воздух — шире.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На струнных/ревер-возвратах: умеренный Spread, проверка моно обязательна.",
+            "values": [
+              {
+                "control": "Источник",
+                "value": "струнные/эйр"
+              },
+              {
+                "control": "Spread",
+                "value": "умеренно"
+              },
+              {
+                "control": "Контроль",
+                "value": "моно"
+              }
+            ]
+          },
+          {
+            "title": "Фоновый слой",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Фон объёмнее при меньшей заметности.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На тихих фоновых слоях: ширина заменяет громкость — слой читается, не мешая.",
+            "values": [
+              {
+                "control": "Слой",
+                "value": "фоновый"
+              },
+              {
+                "control": "Приём",
+                "value": "ширина вместо громкости"
+              },
+              {
+                "control": "Проверка",
+                "value": "в миксе"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-spread-10-stereo",
@@ -234134,13 +234614,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. PS22 Spread(10) — вариант Spread с числом полос разброса до 10: тот же «синусоидальный» частотный разброс по панораме, но более крупные, плавные группы частот — ширина мягче и естественнее.",
+        "whyChoose": "Мягкая ширина крупными мазками: когда полный 22-полосный Spread слишком мелко «пилит» картинку.",
+        "bestFor": [
+          "Деликатное расширение акустики и пэдов",
+          "Стерео для классики и живых инструментов",
+          "Фоновые слои без синтетичности"
+        ],
+        "notFor": [
+          "Плотная, выраженная ширина (для этого Spread с 22 полосами)",
+          "Жёсткое разделение (для этого Split)"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 (компонент Spread с 10 полосами).",
+        "settings": [
+          {
+            "title": "Мягкая ширина пэда",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Пэд дышит без синтетики.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spread(10): 10 полос дают плавную ширину — поднимайте, пока пэд не оживёт.",
+            "values": [
+              {
+                "control": "Полосы",
+                "value": "до 10"
+              },
+              {
+                "control": "Spread",
+                "value": "по материалу"
+              },
+              {
+                "control": "LFSpread",
+                "value": "низкий"
+              }
+            ]
+          },
+          {
+            "title": "Акустика и эйр",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Реверб-хвосты и воздух — шире.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На струнных/ревер-возвратах: умеренный Spread, проверка моно обязательна.",
+            "values": [
+              {
+                "control": "Источник",
+                "value": "струнные/эйр"
+              },
+              {
+                "control": "Spread",
+                "value": "умеренно"
+              },
+              {
+                "control": "Контроль",
+                "value": "моно"
+              }
+            ]
+          },
+          {
+            "title": "Фоновый слой",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Фон объёмнее при меньшей заметности.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "На тихих фоновых слоях: ширина заменяет громкость — слой читается, не мешая.",
+            "values": [
+              {
+                "control": "Слой",
+                "value": "фоновый"
+              },
+              {
+                "control": "Приём",
+                "value": "ширина вместо громкости"
+              },
+              {
+                "control": "Проверка",
+                "value": "в миксе"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-xsplit-mono-stereo",
@@ -234203,13 +234779,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "PS22 XSplit — Split со встроенным кроссфидом DLA-XL: задержки-перекрёстныеfeedы добавляют гребенчатую окраску. XFeed 0–1 компенсирует ширину Spread (рекомендуется 0.5; при 1.0 — полная компенсация), точка кроссовера и XFeed отслеживаются автоматически.",
+        "whyChoose": "Ширина плюс тембровая окраска: комб-эффекты и моно-компенсация в одном компоненте.",
+        "bestFor": [
+          "Креативные комб-текстуры",
+          "Точная компенсация ширины для моно-совместимости",
+          "Синт- и гитарные эффекты"
+        ],
+        "notFor": [
+          "Нейтральная ширина без окраски (для этого Spread)",
+          "Акустический материал — окраска заметна"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 (описание XSplit и DLA-XL).",
+        "settings": [
+          {
+            "title": "XFeed по рекомендации",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Баланс ширины и совместимости.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "XFeed 0.5 — рекомендованное значение: половинная компенсация текущего Spread.",
+            "values": [
+              {
+                "control": "XFeed",
+                "value": "0.5"
+              },
+              {
+                "control": "Компенсация",
+                "value": "половинная"
+              },
+              {
+                "control": "Автотрекинг",
+                "value": "включён"
+              }
+            ]
+          },
+          {
+            "title": "Полная моно-компенсация",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Сумма в моно не проваливается.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "XFeed 1.0: перекрёстная подача полностью компенсирует Spread — для критичных моно-проверок.",
+            "values": [
+              {
+                "control": "XFeed",
+                "value": "1.0"
+              },
+              {
+                "control": "Моно-сумма",
+                "value": "сохранена"
+              },
+              {
+                "control": "Задача",
+                "value": "моно-совместимость"
+              }
+            ]
+          },
+          {
+            "title": "Комб-окраска",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Тембр меняется вместе с шириной.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Меньший XFeed + больший Spread: кроссфидные задержки дают гребенчатый оттенок — контролируйте тембр.",
+            "values": [
+              {
+                "control": "XFeed",
+                "value": "< 0.5"
+              },
+              {
+                "control": "Spread",
+                "value": "больше"
+              },
+              {
+                "control": "Контроль",
+                "value": "тембр"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-ps22-xsplit-stereo",
@@ -234272,13 +234944,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. PS22 XSplit — Split со встроенным кроссфидом DLA-XL: задержки-перекрёстныеfeedы добавляют гребенчатую окраску. XFeed 0–1 компенсирует ширину Spread (рекомендуется 0.5; при 1.0 — полная компенсация), точка кроссовера и XFeed отслеживаются автоматически.",
+        "whyChoose": "Ширина плюс тембровая окраска: комб-эффекты и моно-компенсация в одном компоненте.",
+        "bestFor": [
+          "Креативные комб-текстуры",
+          "Точная компенсация ширины для моно-совместимости",
+          "Синт- и гитарные эффекты"
+        ],
+        "notFor": [
+          "Нейтральная ширина без окраски (для этого Spread)",
+          "Акустический материал — окраска заметна"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По руководству PS22 (описание XSplit и DLA-XL).",
+        "settings": [
+          {
+            "title": "XFeed по рекомендации",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Баланс ширины и совместимости.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "XFeed 0.5 — рекомендованное значение: половинная компенсация текущего Spread.",
+            "values": [
+              {
+                "control": "XFeed",
+                "value": "0.5"
+              },
+              {
+                "control": "Компенсация",
+                "value": "половинная"
+              },
+              {
+                "control": "Автотрекинг",
+                "value": "включён"
+              }
+            ]
+          },
+          {
+            "title": "Полная моно-компенсация",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Сумма в моно не проваливается.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "XFeed 1.0: перекрёстная подача полностью компенсирует Spread — для критичных моно-проверок.",
+            "values": [
+              {
+                "control": "XFeed",
+                "value": "1.0"
+              },
+              {
+                "control": "Моно-сумма",
+                "value": "сохранена"
+              },
+              {
+                "control": "Задача",
+                "value": "моно-совместимость"
+              }
+            ]
+          },
+          {
+            "title": "Комб-окраска",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Стерео-ширина",
+            "goal": "Тембр меняется вместе с шириной.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Меньший XFeed + больший Spread: кроссфидные задержки дают гребенчатый оттенок — контролируйте тембр.",
+            "values": [
+              {
+                "control": "XFeed",
+                "value": "< 0.5"
+              },
+              {
+                "control": "Spread",
+                "value": "больше"
+              },
+              {
+                "control": "Контроль",
+                "value": "тембр"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/ps22-stereo-maker",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "PS22 Stereo Maker — набор из трёх стерео-инструментов: Spread (до 22 полос), Spread(10) (до 10 полос), Split/XSplit. Слаг сверен с хабом руководств Waves; механика компонентов — по руководству и обзору Production Expert."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-rchannel-mono",
@@ -266790,7 +267558,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "The King's Microphones — три исторических микрофона королевской семьи из собрания EMI Archive Trust: угольный King George V (~1925) с узкой АЧХ и знаменитым звуком «радио 1920-х», динамические King George VI и Queen Elizabeth (~1936, чуть больше низа). Каждый — с тремя позициями съёмки (1 Close / 2 Ambient / 3 Natural); на сессиях «Короля говорит!» их ставили Decca-трианглом («Royal Tree»).",
+        "whyChoose": "Королевский винтаж с историей: голоса и оркестр с подлинным окрасом 1925/1936 годов в один клик.",
+        "bestFor": [
+          "Речь и дикторские в эстетике 20–30-х",
+          "Оркестровые и хоровые текстуры",
+          "Саунд-дизайн винтажного эфира"
+        ],
+        "notFor": [
+          "Естественная современная запись — это характерный окрас",
+          "Точная нейтральная АЧХ"
+        ],
+        "placement": "Insert на дорожке (или параллельной шине для подмешивания).",
+        "routing": "M = моно-компонент, S = стерео-пара.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству the-kings-microphones.pdf (manuals.plus — публикация руководства).",
+        "settings": [
+          {
+            "title": "Радио 1920-х",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Винтажный микрофон",
+            "goal": "Голос из старого эфира.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "King George V (угольный): узкая АЧХ даёт «радио 1920-х»; позиция 3 Natural для ровности.",
+            "values": [
+              {
+                "control": "Микрофон",
+                "value": "King George V"
+              },
+              {
+                "control": "Позиция",
+                "value": "3 Natural"
+              },
+              {
+                "control": "Характер",
+                "value": "эфир 20-х"
+              }
+            ]
+          },
+          {
+            "title": "Королевская пара",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Винтажный микрофон",
+            "goal": "Более полный винтажный тон.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Queen Elizabeth — чуть больше низа, чем King George VI; сравните обоих на одном дубле.",
+            "values": [
+              {
+                "control": "Сравнение",
+                "value": "KG VI vs QE"
+              },
+              {
+                "control": "Низ",
+                "value": "у QE больше"
+              },
+              {
+                "control": "Выбор",
+                "value": "по материалу"
+              }
+            ]
+          },
+          {
+            "title": "Royal Tree",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Винтажный микрофон",
+            "goal": "Оркестр в королевском триангле.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Стерео-компонент (S): эффект расстановки трианглом как на сессиях «Короля говорит!» — подмешайте к основным оркестровым микрофонам.",
+            "values": [
+              {
+                "control": "Компонент",
+                "value": "S (стерео)"
+              },
+              {
+                "control": "Приём",
+                "value": "подмешивание"
+              },
+              {
+                "control": "Референс",
+                "value": "The King’s Speech"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -266798,7 +267652,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/the-king-s-microphones",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "The King's Microphones: три исторических королевских микрофона из архива EMI (King George V ~1925 угольный; King George VI и Queen Elizabeth ~1936 динамические) — записывали музыку и речь для фильма «Король говорит!». Руководство: the-kings-microphones.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-abbey-road-the-king-s-microphones-s",
@@ -266862,7 +267726,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "The King's Microphones — три исторических микрофона королевской семьи из собрания EMI Archive Trust: угольный King George V (~1925) с узкой АЧХ и знаменитым звуком «радио 1920-х», динамические King George VI и Queen Elizabeth (~1936, чуть больше низа). Каждый — с тремя позициями съёмки (1 Close / 2 Ambient / 3 Natural); на сессиях «Короля говорит!» их ставили Decca-трианглом («Royal Tree»).",
+        "whyChoose": "Королевский винтаж с историей: голоса и оркестр с подлинным окрасом 1925/1936 годов в один клик.",
+        "bestFor": [
+          "Речь и дикторские в эстетике 20–30-х",
+          "Оркестровые и хоровые текстуры",
+          "Саунд-дизайн винтажного эфира"
+        ],
+        "notFor": [
+          "Естественная современная запись — это характерный окрас",
+          "Точная нейтральная АЧХ"
+        ],
+        "placement": "Insert на дорожке (или параллельной шине для подмешивания).",
+        "routing": "M = моно-компонент, S = стерео-пара.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству the-kings-microphones.pdf (manuals.plus — публикация руководства).",
+        "settings": [
+          {
+            "title": "Радио 1920-х",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Винтажный микрофон",
+            "goal": "Голос из старого эфира.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "King George V (угольный): узкая АЧХ даёт «радио 1920-х»; позиция 3 Natural для ровности.",
+            "values": [
+              {
+                "control": "Микрофон",
+                "value": "King George V"
+              },
+              {
+                "control": "Позиция",
+                "value": "3 Natural"
+              },
+              {
+                "control": "Характер",
+                "value": "эфир 20-х"
+              }
+            ]
+          },
+          {
+            "title": "Королевская пара",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Винтажный микрофон",
+            "goal": "Более полный винтажный тон.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Queen Elizabeth — чуть больше низа, чем King George VI; сравните обоих на одном дубле.",
+            "values": [
+              {
+                "control": "Сравнение",
+                "value": "KG VI vs QE"
+              },
+              {
+                "control": "Низ",
+                "value": "у QE больше"
+              },
+              {
+                "control": "Выбор",
+                "value": "по материалу"
+              }
+            ]
+          },
+          {
+            "title": "Royal Tree",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Винтажный микрофон",
+            "goal": "Оркестр в королевском триангле.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Стерео-компонент (S): эффект расстановки трианглом как на сессиях «Короля говорит!» — подмешайте к основным оркестровым микрофонам.",
+            "values": [
+              {
+                "control": "Компонент",
+                "value": "S (стерео)"
+              },
+              {
+                "control": "Приём",
+                "value": "подмешивание"
+              },
+              {
+                "control": "Референс",
+                "value": "The King’s Speech"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -266870,7 +267820,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/the-king-s-microphones",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "The King's Microphones: три исторических королевских микрофона из архива EMI (King George V ~1925 угольный; King George VI и Queen Elizabeth ~1936 динамические) — записывали музыку и речь для фильма «Король говорит!». Руководство: the-kings-microphones.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-api-550a-mono",
@@ -270196,13 +271156,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. GEQ Classic — классическая топология графического EQ: пропорциональные Q-фильтры, которые сужаются с ростом подъёма/среза, как в аналоговых графических эквалайзерах; 30 ISO-полос ±18 дБ, HP/LP-фильтры, плавающая параметрическая полоса, двухвходовой анализатор RTA, нулевая задержка.",
+        "whyChoose": "Аналоговое поведение «графика»: чем глубже правка, тем уже фильтр — музыкально и привычно для живого звука.",
+        "bestFor": [
+          "Мониторный мир и FOH-коррекция",
+          "Живой звук и инсталляции",
+          "Привычный workflow аналоговых графиков"
+        ],
+        "notFor": [
+          "Ступенчатые точные кривые без взаимодействия полос (для этого GEQ Modern)",
+          "Плавная параметрика (для этого Q10)"
+        ],
+        "placement": "Insert на шине/мониторном тракте.",
+        "routing": "Моно/стерео-компоненты; стерео/моно-линк.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По обзору Church Production и карточке продукта Waves GEQ.",
+        "settings": [
+          {
+            "title": "Комнатные резонансы",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Мониторы честнее в этой комнате.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Найдите резонанс по RTA, вытяните полосу вниз — пропорциональный Q сам сожмёт фильтр к проблемной частоте.",
+            "values": [
+              {
+                "control": "RTA",
+                "value": "включён"
+              },
+              {
+                "control": "Полоса",
+                "value": "вниз"
+              },
+              {
+                "control": "Q",
+                "value": "сужается сам"
+              }
+            ]
+          },
+          {
+            "title": "Музыкальные подъёмы",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Бродкаст-хаус стиль правок.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Мягкие полки подъёмами соседних полос: сначала широкие правки — пропорциональность удержит музыкальность.",
+            "values": [
+              {
+                "control": "Правки",
+                "value": "широкие"
+              },
+              {
+                "control": "Соседние полосы",
+                "value": "плавно"
+              },
+              {
+                "control": "Контроль",
+                "value": "на музыке"
+              }
+            ]
+          },
+          {
+            "title": "HP/LP + параметрика",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "График плюс один точный вырез.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "HP/LP обрежьте крайности, а плавающий колокол используйте для точечного выреза внутри полосы.",
+            "values": [
+              {
+                "control": "HP/LP",
+                "value": "по краям"
+              },
+              {
+                "control": "Bell",
+                "value": "точечный"
+              },
+              {
+                "control": "Комбо",
+                "value": "полный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/geq-graphic-equalizer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-geq-classic-stereo",
@@ -270265,13 +271321,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. GEQ Classic — классическая топология графического EQ: пропорциональные Q-фильтры, которые сужаются с ростом подъёма/среза, как в аналоговых графических эквалайзерах; 30 ISO-полос ±18 дБ, HP/LP-фильтры, плавающая параметрическая полоса, двухвходовой анализатор RTA, нулевая задержка.",
+        "whyChoose": "Аналоговое поведение «графика»: чем глубже правка, тем уже фильтр — музыкально и привычно для живого звука.",
+        "bestFor": [
+          "Мониторный мир и FOH-коррекция",
+          "Живой звук и инсталляции",
+          "Привычный workflow аналоговых графиков"
+        ],
+        "notFor": [
+          "Ступенчатые точные кривые без взаимодействия полос (для этого GEQ Modern)",
+          "Плавная параметрика (для этого Q10)"
+        ],
+        "placement": "Insert на шине/мониторном тракте.",
+        "routing": "Моно/стерео-компоненты; стерео/моно-линк.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По обзору Church Production и карточке продукта Waves GEQ.",
+        "settings": [
+          {
+            "title": "Комнатные резонансы",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Мониторы честнее в этой комнате.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Найдите резонанс по RTA, вытяните полосу вниз — пропорциональный Q сам сожмёт фильтр к проблемной частоте.",
+            "values": [
+              {
+                "control": "RTA",
+                "value": "включён"
+              },
+              {
+                "control": "Полоса",
+                "value": "вниз"
+              },
+              {
+                "control": "Q",
+                "value": "сужается сам"
+              }
+            ]
+          },
+          {
+            "title": "Музыкальные подъёмы",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Бродкаст-хаус стиль правок.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Мягкие полки подъёмами соседних полос: сначала широкие правки — пропорциональность удержит музыкальность.",
+            "values": [
+              {
+                "control": "Правки",
+                "value": "широкие"
+              },
+              {
+                "control": "Соседние полосы",
+                "value": "плавно"
+              },
+              {
+                "control": "Контроль",
+                "value": "на музыке"
+              }
+            ]
+          },
+          {
+            "title": "HP/LP + параметрика",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "График плюс один точный вырез.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "HP/LP обрежьте крайности, а плавающий колокол используйте для точечного выреза внутри полосы.",
+            "values": [
+              {
+                "control": "HP/LP",
+                "value": "по краям"
+              },
+              {
+                "control": "Bell",
+                "value": "точечный"
+              },
+              {
+                "control": "Комбо",
+                "value": "полный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/geq-graphic-equalizer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-geq-modern-mono",
@@ -270334,13 +271486,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. GEQ Modern — современная топология: Flat-Top фильтры с фиксированной шириной полосы не зависят от величины подъёма/среза, устраняя артефакты взаимодействия полос — идеальные «плато» и ступенчатые кривые; 30 ISO-полос ±18 дБ, HP/LP, параметрическая полоса, RTA, нулевая задержка.",
+        "whyChoose": "Ступенчатая точность без сюрпризов: полосы не мешают друг другу, кривая — ровно то, что нарисовано.",
+        "bestFor": [
+          "Точные графические кривые для доставки",
+          "Ступенчатые коррекции (радио, стриминг)",
+          "Работа, где важна предсказуемость суммы полос"
+        ],
+        "notFor": [
+          "Аналоговый характер пропорциональных Q (для этого Classic)",
+          "Креативный тембр-дизайн"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Моно/стерео-компоненты; стерео/моно-линк.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По обзору Church Production и карточке продукта Waves GEQ.",
+        "settings": [
+          {
+            "title": "Ступенчатая кривая",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Ровные плато без артефактов.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Рисуйте кривую сенсорным интерфейсом: Flat-Top гарантирует плато там, где вы их нарисовали.",
+            "values": [
+              {
+                "control": "Кривая",
+                "value": "рисование"
+              },
+              {
+                "control": "Плато",
+                "value": "идеальные"
+              },
+              {
+                "control": "Артефакты",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Правка под норму",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Кривая доставки предсказуема.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Для ровного спада ВЧ/НЧ по норме: фикс-ширина полос даёт точную суммарную кривую.",
+            "values": [
+              {
+                "control": "Спад",
+                "value": "по норме"
+              },
+              {
+                "control": "Ширина",
+                "value": "фиксирована"
+              },
+              {
+                "control": "Сумма",
+                "value": "предсказуема"
+              }
+            ]
+          },
+          {
+            "title": "RTA-верификация",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Видно и вход, и результат.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Двухвходовой анализатор: сравните спектр до/после; калибровка доступна для точных замеров.",
+            "values": [
+              {
+                "control": "RTA",
+                "value": "2 входа"
+              },
+              {
+                "control": "Калибровка",
+                "value": "доступна"
+              },
+              {
+                "control": "Сравнение",
+                "value": "до/после"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/geq-graphic-equalizer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-geq-modern-stereo",
@@ -270403,13 +271651,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. GEQ Modern — современная топология: Flat-Top фильтры с фиксированной шириной полосы не зависят от величины подъёма/среза, устраняя артефакты взаимодействия полос — идеальные «плато» и ступенчатые кривые; 30 ISO-полос ±18 дБ, HP/LP, параметрическая полоса, RTA, нулевая задержка.",
+        "whyChoose": "Ступенчатая точность без сюрпризов: полосы не мешают друг другу, кривая — ровно то, что нарисовано.",
+        "bestFor": [
+          "Точные графические кривые для доставки",
+          "Ступенчатые коррекции (радио, стриминг)",
+          "Работа, где важна предсказуемость суммы полос"
+        ],
+        "notFor": [
+          "Аналоговый характер пропорциональных Q (для этого Classic)",
+          "Креативный тембр-дизайн"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Моно/стерео-компоненты; стерео/моно-линк.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По обзору Church Production и карточке продукта Waves GEQ.",
+        "settings": [
+          {
+            "title": "Ступенчатая кривая",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Ровные плато без артефактов.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Рисуйте кривую сенсорным интерфейсом: Flat-Top гарантирует плато там, где вы их нарисовали.",
+            "values": [
+              {
+                "control": "Кривая",
+                "value": "рисование"
+              },
+              {
+                "control": "Плато",
+                "value": "идеальные"
+              },
+              {
+                "control": "Артефакты",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Правка под норму",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Кривая доставки предсказуема.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Для ровного спада ВЧ/НЧ по норме: фикс-ширина полос даёт точную суммарную кривую.",
+            "values": [
+              {
+                "control": "Спад",
+                "value": "по норме"
+              },
+              {
+                "control": "Ширина",
+                "value": "фиксирована"
+              },
+              {
+                "control": "Сумма",
+                "value": "предсказуема"
+              }
+            ]
+          },
+          {
+            "title": "RTA-верификация",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Графическая коррекция",
+            "goal": "Видно и вход, и результат.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Двухвходовой анализатор: сравните спектр до/после; калибровка доступна для точных замеров.",
+            "values": [
+              {
+                "control": "RTA",
+                "value": "2 входа"
+              },
+              {
+                "control": "Калибровка",
+                "value": "доступна"
+              },
+              {
+                "control": "Сравнение",
+                "value": "до/после"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/geq-graphic-equalizer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-h-eq-mono",
@@ -296692,7 +298036,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. Abbey Road Vinyl Light — экономичная по CPU версия винилового тракта Abbey Road: облегчённое прикосновение винтажа — шум, механика и тон пластинки без полной нагрузки полного Vinyl; для массовых вставок и больших сессий.",
+        "whyChoose": "Виниловый след десятками вставок: характер полного Vinyl на малой цене процессора.",
+        "bestFor": [
+          "Много виниловых дорожек в одной сессии",
+          "Лёгкий винтажный след на отдельных элементах",
+          "Слабые машины"
+        ],
+        "notFor": [
+          "Полный контроль всех стадий тракта (для этого полный Vinyl)",
+          "Глубокая работа с тонармом и латhe-механикой"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По описанию семейства Abbey Road Vinyl (waves.com) и данных db.",
+        "settings": [
+          {
+            "title": "Лёгкий след на дорожке",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Винтаж без нагрузки CPU.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Умеренный шум/треск, Print-поколение: дорожка получает характер без тяжёлого тракта.",
+            "values": [
+              {
+                "control": "Noise",
+                "value": "умеренно"
+              },
+              {
+                "control": "Generation",
+                "value": "Print"
+              },
+              {
+                "control": "Нагрузка",
+                "value": "минимальная"
+              }
+            ]
+          },
+          {
+            "title": "Массовые вставки",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Вся сессия в одной эстетике.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Одинаковые настройки на группе дорожек — согласованное «пластинковое» поле проекта.",
+            "values": [
+              {
+                "control": "Применение",
+                "value": "группа дорожек"
+              },
+              {
+                "control": "Согласованность",
+                "value": "настройки"
+              },
+              {
+                "control": "Результат",
+                "value": "единое поле"
+              }
+            ]
+          },
+          {
+            "title": "Экономия CPU",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Бюджет процессора цел.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Light вместо полного Vinyl там, где не нужен тонкий контроль стадий — скорость важнее глубины.",
+            "values": [
+              {
+                "control": "Замена",
+                "value": "полного Vinyl"
+              },
+              {
+                "control": "Критерий",
+                "value": "скорость"
+              },
+              {
+                "control": "Контроль",
+                "value": "базовый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -296700,7 +298130,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/abbey-road-vinyl",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Abbey Road Vinyl Light: экономичная версия винилового тракта Abbey Road — базовые стадии без тяжёлого CPU полной версии. Руководство общее: abbey-road-vinyl.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-abbey-road-vinyl-light-stereo",
@@ -296763,7 +298203,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. Abbey Road Vinyl Light — экономичная по CPU версия винилового тракта Abbey Road: облегчённое прикосновение винтажа — шум, механика и тон пластинки без полной нагрузки полного Vinyl; для массовых вставок и больших сессий.",
+        "whyChoose": "Виниловый след десятками вставок: характер полного Vinyl на малой цене процессора.",
+        "bestFor": [
+          "Много виниловых дорожек в одной сессии",
+          "Лёгкий винтажный след на отдельных элементах",
+          "Слабые машины"
+        ],
+        "notFor": [
+          "Полный контроль всех стадий тракта (для этого полный Vinyl)",
+          "Глубокая работа с тонармом и латhe-механикой"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По описанию семейства Abbey Road Vinyl (waves.com) и данных db.",
+        "settings": [
+          {
+            "title": "Лёгкий след на дорожке",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Винтаж без нагрузки CPU.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Умеренный шум/треск, Print-поколение: дорожка получает характер без тяжёлого тракта.",
+            "values": [
+              {
+                "control": "Noise",
+                "value": "умеренно"
+              },
+              {
+                "control": "Generation",
+                "value": "Print"
+              },
+              {
+                "control": "Нагрузка",
+                "value": "минимальная"
+              }
+            ]
+          },
+          {
+            "title": "Массовые вставки",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Вся сессия в одной эстетике.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Одинаковые настройки на группе дорожек — согласованное «пластинковое» поле проекта.",
+            "values": [
+              {
+                "control": "Применение",
+                "value": "группа дорожек"
+              },
+              {
+                "control": "Согласованность",
+                "value": "настройки"
+              },
+              {
+                "control": "Результат",
+                "value": "единое поле"
+              }
+            ]
+          },
+          {
+            "title": "Экономия CPU",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Бюджет процессора цел.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Light вместо полного Vinyl там, где не нужен тонкий контроль стадий — скорость важнее глубины.",
+            "values": [
+              {
+                "control": "Замена",
+                "value": "полного Vinyl"
+              },
+              {
+                "control": "Критерий",
+                "value": "скорость"
+              },
+              {
+                "control": "Контроль",
+                "value": "базовый"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -296771,7 +298297,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/abbey-road-vinyl",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Abbey Road Vinyl Light: экономичная версия винилового тракта Abbey Road — базовые стадии без тяжёлого CPU полной версии. Руководство общее: abbey-road-vinyl.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-abbey-road-vinyl-mono",
@@ -296835,7 +298371,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. Abbey Road Vinyl — точная модель полного винилового процесса студии Abbey Road: мастеринг-стол TG12410, режущий комплекс Neumann SAL-74 с де-эссером для защиты головки и RIAA-кодированием, lathe Neumann VMS-80 (борт «логистики ширины борозды» смотрит на 1.5 с вперёд), пресс-завод. Выбор поколения — лак (Lacquer) или тираж (Print); проигрыватели — вертак lathe или DJ-директдрайв, три картриджа; позиция тонарма управляет АЧХ/искажениями, есть вау-флаттер, фазовые искажения, шум/треск и механизм остановки/замедления.",
+        "whyChoose": "Весь путь винила от мастеринг-стола до тонарма в одном плагине — аутентичный виниловый звук, смоделированный вместе с Abbey Road.",
+        "bestFor": [
+          "Виниловый колорит для лупов и целых миксов",
+          "Ретро-переходы и эффекты остановки",
+          "Индастриал/хип-хоп текстуры пыли"
+        ],
+        "notFor": [
+          "Нейтральная обработка — это эффектный процессор",
+          "Дешёвый «виниловый пресет» без контроля стадий"
+        ],
+        "placement": "Insert на дорожке/шине (после EQ/динамики).",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству abbey-road-vinyl.pdf.",
+        "settings": [
+          {
+            "title": "Лёгкий виниловый след",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Тепло пластинки без грязи.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Print-поколение, шум и треск на минимум, тонарм у края; слушайте разницу на тихих фрагментах.",
+            "values": [
+              {
+                "control": "Generation",
+                "value": "Print"
+              },
+              {
+                "control": "Noise",
+                "value": "минимум"
+              },
+              {
+                "control": "Tone arm",
+                "value": "край диска"
+              }
+            ]
+          },
+          {
+            "title": "Ретро-грязь",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Пыльная старая пластинка.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "DJ-вертак, тонарм ближе к центру (меньше ВЧ, больше искажений), треск заметный; автоматизируйте позицию по длительности.",
+            "values": [
+              {
+                "control": "Turntable",
+                "value": "DJ"
+              },
+              {
+                "control": "Tone arm",
+                "value": "к центру"
+              },
+              {
+                "control": "Crackle",
+                "value": "заметный"
+              }
+            ]
+          },
+          {
+            "title": "Эффект остановки",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Пластинка останавливается в такт.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Механизм slowdown/stop: автоматизируйте на переходе — эффект «выключенного проигрывателя».",
+            "values": [
+              {
+                "control": "Механизм",
+                "value": "slowdown/stop"
+              },
+              {
+                "control": "Автоматизация",
+                "value": "на переходе"
+              },
+              {
+                "control": "Контроль",
+                "value": "стык"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -296843,7 +298465,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/abbey-road-vinyl",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Abbey Road Vinyl: полный виниловый тракт — стол TG12410 → режущий racks Neumann SAL-74 (де-эссер, RIAA) → lathe VMS-80 (борозда, lookahead 1.5 с) → пресс-завод. Руководство: assets.wavescdn.com/pdf/plugins/abbey-road-vinyl.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-abbey-road-vinyl-stereo",
@@ -296907,7 +298539,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. Abbey Road Vinyl — точная модель полного винилового процесса студии Abbey Road: мастеринг-стол TG12410, режущий комплекс Neumann SAL-74 с де-эссером для защиты головки и RIAA-кодированием, lathe Neumann VMS-80 (борт «логистики ширины борозды» смотрит на 1.5 с вперёд), пресс-завод. Выбор поколения — лак (Lacquer) или тираж (Print); проигрыватели — вертак lathe или DJ-директдрайв, три картриджа; позиция тонарма управляет АЧХ/искажениями, есть вау-флаттер, фазовые искажения, шум/треск и механизм остановки/замедления.",
+        "whyChoose": "Весь путь винила от мастеринг-стола до тонарма в одном плагине — аутентичный виниловый звук, смоделированный вместе с Abbey Road.",
+        "bestFor": [
+          "Виниловый колорит для лупов и целых миксов",
+          "Ретро-переходы и эффекты остановки",
+          "Индастриал/хип-хоп текстуры пыли"
+        ],
+        "notFor": [
+          "Нейтральная обработка — это эффектный процессор",
+          "Дешёвый «виниловый пресет» без контроля стадий"
+        ],
+        "placement": "Insert на дорожке/шине (после EQ/динамики).",
+        "routing": "Моно/стерео-компоненты.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству abbey-road-vinyl.pdf.",
+        "settings": [
+          {
+            "title": "Лёгкий виниловый след",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Тепло пластинки без грязи.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Print-поколение, шум и треск на минимум, тонарм у края; слушайте разницу на тихих фрагментах.",
+            "values": [
+              {
+                "control": "Generation",
+                "value": "Print"
+              },
+              {
+                "control": "Noise",
+                "value": "минимум"
+              },
+              {
+                "control": "Tone arm",
+                "value": "край диска"
+              }
+            ]
+          },
+          {
+            "title": "Ретро-грязь",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Пыльная старая пластинка.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "DJ-вертак, тонарм ближе к центру (меньше ВЧ, больше искажений), треск заметный; автоматизируйте позицию по длительности.",
+            "values": [
+              {
+                "control": "Turntable",
+                "value": "DJ"
+              },
+              {
+                "control": "Tone arm",
+                "value": "к центру"
+              },
+              {
+                "control": "Crackle",
+                "value": "заметный"
+              }
+            ]
+          },
+          {
+            "title": "Эффект остановки",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Виниловый эффект",
+            "goal": "Пластинка останавливается в такт.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Механизм slowdown/stop: автоматизируйте на переходе — эффект «выключенного проигрывателя».",
+            "values": [
+              {
+                "control": "Механизм",
+                "value": "slowdown/stop"
+              },
+              {
+                "control": "Автоматизация",
+                "value": "на переходе"
+              },
+              {
+                "control": "Контроль",
+                "value": "стык"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -296915,7 +298633,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/abbey-road-vinyl",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Abbey Road Vinyl: полный виниловый тракт — стол TG12410 → режущий racks Neumann SAL-74 (де-эссер, RIAA) → lathe VMS-80 (борозда, lookahead 1.5 с) → пресс-завод. Руководство: assets.wavescdn.com/pdf/plugins/abbey-road-vinyl.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-c360-5-0",
@@ -314196,7 +315924,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Spherix Compressor — компрессор, созданный с нуля для бэдов (фиксированных каналов) иммерсивных форматов 7.1.4/7.1.2 (Dolby Atmos): Channel Linking обрабатывает сгруппированные зоны колонок как шину, Control Linking меняет несколько каналов одним кликом, эксклюзивный Weight формирует сайдчейн, фронтальная стена линкуется как L+R / L+R+C / L+R+C+LFE.",
+        "whyChoose": "Динамика иммерсив-бэда без спагетти из многополосных мульти-моно: зоны — как одна шина.",
+        "bestFor": [
+          "Компрессия бэдов Dolby Atmos",
+          "Согласование зон фронт/сайдс/хейтс",
+          "Быстрая работа в фильмах/играх/музыке 7.1.x"
+        ],
+        "notFor": [
+          "Стерео-работа (это иммерсив-инструмент)",
+          "Внешний сайдчейн (входа нет — Weight вместо него)"
+        ],
+        "placement": "Insert на бэд-шине (7.1.2/7.1.4).",
+        "routing": "Форматы 7.1.2/7.1.4; быстрые ручки без свопа каналов.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По карточкам официальной дистрибуции (PluginBoutique/B&H) и описанию Waves.",
+        "settings": [
+          {
+            "title": "Зоны как шина",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-динамика",
+            "goal": "Связанная зона дышит как одно целое.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Channel Linking: сгруппируйте зону (например, хейтсы) и обрабатывайте её согласованно.",
+            "values": [
+              {
+                "control": "Channel Linking",
+                "value": "зона"
+              },
+              {
+                "control": "Согласование",
+                "value": "зоны"
+              },
+              {
+                "control": "Пример",
+                "value": "хейтсы"
+              }
+            ]
+          },
+          {
+            "title": "Weight сайдчена",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-динамика",
+            "goal": "Реакция компрессора — под сцену.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Weight балансирует содержимое сайдчена для линкованных групп: тяжелее — плотнее реакция.",
+            "values": [
+              {
+                "control": "Weight",
+                "value": "по сцене"
+              },
+              {
+                "control": "Влияние",
+                "value": "баланс сайдчена"
+              },
+              {
+                "control": "Контроль",
+                "value": "GR-метры"
+              }
+            ]
+          },
+          {
+            "title": "Фронтальная стена",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-динамика",
+            "goal": "Фронт связан по вкусу.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Выберите линк L+R / L+R+C / L+R+C+LFE — вся передняя стена как единый образ.",
+            "values": [
+              {
+                "control": "Линк",
+                "value": "L+R / +C / +LFE"
+              },
+              {
+                "control": "Фронт",
+                "value": "единый"
+              },
+              {
+                "control": "LFE",
+                "value": "включается опционально"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -314204,7 +316018,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/spherix-immersive-compressor-and-limiter",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Spherix Immersive Compressor & Limiter: компрессор + кирпичный лимитер для бэдов 7.1.4/7.1.2 (Dolby Atmos); Channel Linking зон, Control Linking, Weight-контроль сайдчена, выбор линков передней стены. Слаг сверен с хабом руководств."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-spherix-compressor-7-1-4",
@@ -314267,7 +316091,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Spherix Compressor — компрессор, созданный с нуля для бэдов (фиксированных каналов) иммерсивных форматов 7.1.4/7.1.2 (Dolby Atmos): Channel Linking обрабатывает сгруппированные зоны колонок как шину, Control Linking меняет несколько каналов одним кликом, эксклюзивный Weight формирует сайдчейн, фронтальная стена линкуется как L+R / L+R+C / L+R+C+LFE.",
+        "whyChoose": "Динамика иммерсив-бэда без спагетти из многополосных мульти-моно: зоны — как одна шина.",
+        "bestFor": [
+          "Компрессия бэдов Dolby Atmos",
+          "Согласование зон фронт/сайдс/хейтс",
+          "Быстрая работа в фильмах/играх/музыке 7.1.x"
+        ],
+        "notFor": [
+          "Стерео-работа (это иммерсив-инструмент)",
+          "Внешний сайдчейн (входа нет — Weight вместо него)"
+        ],
+        "placement": "Insert на бэд-шине (7.1.2/7.1.4).",
+        "routing": "Форматы 7.1.2/7.1.4; быстрые ручки без свопа каналов.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По карточкам официальной дистрибуции (PluginBoutique/B&H) и описанию Waves.",
+        "settings": [
+          {
+            "title": "Зоны как шина",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-динамика",
+            "goal": "Связанная зона дышит как одно целое.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Channel Linking: сгруппируйте зону (например, хейтсы) и обрабатывайте её согласованно.",
+            "values": [
+              {
+                "control": "Channel Linking",
+                "value": "зона"
+              },
+              {
+                "control": "Согласование",
+                "value": "зоны"
+              },
+              {
+                "control": "Пример",
+                "value": "хейтсы"
+              }
+            ]
+          },
+          {
+            "title": "Weight сайдчена",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-динамика",
+            "goal": "Реакция компрессора — под сцену.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Weight балансирует содержимое сайдчена для линкованных групп: тяжелее — плотнее реакция.",
+            "values": [
+              {
+                "control": "Weight",
+                "value": "по сцене"
+              },
+              {
+                "control": "Влияние",
+                "value": "баланс сайдчена"
+              },
+              {
+                "control": "Контроль",
+                "value": "GR-метры"
+              }
+            ]
+          },
+          {
+            "title": "Фронтальная стена",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-динамика",
+            "goal": "Фронт связан по вкусу.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Выберите линк L+R / L+R+C / L+R+C+LFE — вся передняя стена как единый образ.",
+            "values": [
+              {
+                "control": "Линк",
+                "value": "L+R / +C / +LFE"
+              },
+              {
+                "control": "Фронт",
+                "value": "единый"
+              },
+              {
+                "control": "LFE",
+                "value": "включается опционально"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -314275,7 +316185,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/spherix-immersive-compressor-and-limiter",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Spherix Immersive Compressor & Limiter: компрессор + кирпичный лимитер для бэдов 7.1.4/7.1.2 (Dolby Atmos); Channel Linking зон, Control Linking, Weight-контроль сайдчена, выбор линков передней стены. Слаг сверен с хабом руководств."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-spherix-limiter-7-1-2",
@@ -314338,7 +316258,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Spherix Limiter — кирпичный лимитер для бэдов 7.1.4/7.1.2 (Dolby Atmos): прозрачное ограничение пиков иммерсив-микса с теми же механизмами зон — Channel Linking и Control Linking, многоканальная индикация уровней и снижения гейна по всем каналам сразу.",
+        "whyChoose": "True-peak-дисциплина иммерсив-мастера без свопа каналов: весь бэд — один экран.",
+        "bestFor": [
+          "Лимитирование бэдов под нормы доставки",
+          "Финальная защита иммерсив-микса",
+          "Пост-продакшн фильмов и игр"
+        ],
+        "notFor": [
+          "Стерео-мастеринг (для этого L1/L2)",
+          "Креативная компрессия — это кирпич на пиках"
+        ],
+        "placement": "Последняя вставка на бэд-шине/иммерсив-мастере.",
+        "routing": "Форматы 7.1.2/7.1.4.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По карточкам официальной дистрибуции (PluginBoutique/B&H) и описанию Waves.",
+        "settings": [
+          {
+            "title": "Потолок бэда",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-лимитирование",
+            "goal": "Пики под контролем всех каналов.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Выставьте потолок по нормам доставки; многоканальные метры показывают запас по каждому каналу.",
+            "values": [
+              {
+                "control": "Ceiling",
+                "value": "по нормам"
+              },
+              {
+                "control": "Метры",
+                "value": "все каналы"
+              },
+              {
+                "control": "Контроль",
+                "value": "запас"
+              }
+            ]
+          },
+          {
+            "title": "Зоны при лимитировании",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-лимитирование",
+            "goal": "Линкованные зоны держатся вместе.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Channel Linking: связанная зона ограничивается согласованно, без разъезда баланса внутри зоны.",
+            "values": [
+              {
+                "control": "Channel Linking",
+                "value": "вкл"
+              },
+              {
+                "control": "Баланс зон",
+                "value": "сохранён"
+              },
+              {
+                "control": "GR",
+                "value": "согласованный"
+              }
+            ]
+          },
+          {
+            "title": "Финальная проверка",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-лимитирование",
+            "goal": "Микс готов к доставке.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Прогоните громкие фрагменты: GR должно быть минимальным; если нет — правьте компрессором до лимитера.",
+            "values": [
+              {
+                "control": "GR",
+                "value": "минимально"
+              },
+              {
+                "control": "Громкие фрагменты",
+                "value": "проверка"
+              },
+              {
+                "control": "Порядок",
+                "value": "comp → lim"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -314346,7 +316352,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/spherix-immersive-compressor-and-limiter",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Spherix Immersive Compressor & Limiter: компрессор + кирпичный лимитер для бэдов 7.1.4/7.1.2 (Dolby Atmos); Channel Linking зон, Control Linking, Weight-контроль сайдчена, выбор линков передней стены. Слаг сверен с хабом руководств."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-spherix-limiter-7-1-4",
@@ -314409,7 +316425,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Spherix Limiter — кирпичный лимитер для бэдов 7.1.4/7.1.2 (Dolby Atmos): прозрачное ограничение пиков иммерсив-микса с теми же механизмами зон — Channel Linking и Control Linking, многоканальная индикация уровней и снижения гейна по всем каналам сразу.",
+        "whyChoose": "True-peak-дисциплина иммерсив-мастера без свопа каналов: весь бэд — один экран.",
+        "bestFor": [
+          "Лимитирование бэдов под нормы доставки",
+          "Финальная защита иммерсив-микса",
+          "Пост-продакшн фильмов и игр"
+        ],
+        "notFor": [
+          "Стерео-мастеринг (для этого L1/L2)",
+          "Креативная компрессия — это кирпич на пиках"
+        ],
+        "placement": "Последняя вставка на бэд-шине/иммерсив-мастере.",
+        "routing": "Форматы 7.1.2/7.1.4.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По карточкам официальной дистрибуции (PluginBoutique/B&H) и описанию Waves.",
+        "settings": [
+          {
+            "title": "Потолок бэда",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-лимитирование",
+            "goal": "Пики под контролем всех каналов.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Выставьте потолок по нормам доставки; многоканальные метры показывают запас по каждому каналу.",
+            "values": [
+              {
+                "control": "Ceiling",
+                "value": "по нормам"
+              },
+              {
+                "control": "Метры",
+                "value": "все каналы"
+              },
+              {
+                "control": "Контроль",
+                "value": "запас"
+              }
+            ]
+          },
+          {
+            "title": "Зоны при лимитировании",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-лимитирование",
+            "goal": "Линкованные зоны держатся вместе.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Channel Linking: связанная зона ограничивается согласованно, без разъезда баланса внутри зоны.",
+            "values": [
+              {
+                "control": "Channel Linking",
+                "value": "вкл"
+              },
+              {
+                "control": "Баланс зон",
+                "value": "сохранён"
+              },
+              {
+                "control": "GR",
+                "value": "согласованный"
+              }
+            ]
+          },
+          {
+            "title": "Финальная проверка",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Иммерсив-лимитирование",
+            "goal": "Микс готов к доставке.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Прогоните громкие фрагменты: GR должно быть минимальным; если нет — правьте компрессором до лимитера.",
+            "values": [
+              {
+                "control": "GR",
+                "value": "минимально"
+              },
+              {
+                "control": "Громкие фрагменты",
+                "value": "проверка"
+              },
+              {
+                "control": "Порядок",
+                "value": "comp → lim"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -314417,7 +316519,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/spherix-immersive-compressor-and-limiter",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "Spherix Immersive Compressor & Limiter: компрессор + кирпичный лимитер для бэдов 7.1.4/7.1.2 (Dolby Atmos); Channel Linking зон, Control Linking, Weight-контроль сайдчена, выбор линков передней стены. Слаг сверен с хабом руководств."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-um225-stereo-5-0",
@@ -331774,7 +333886,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. NLS Buss — шинный модуль аналогового суммирования: те же три консоли (Spike/Mike/Nevo) для шин и мастеров; Drive (0…+12) — гармонические искажения суммирования, Trim (±12 дБ) — компенсация, назначение в VCA-группы 1–8 для глобального управления всеми NLS сессии.",
+        "whyChoose": "Окрас суммирования на шинах: то, ради чего инженеры выносят треки в аналоговый сумматор.",
+        "bestFor": [
+          "Микс-/групповые шины с характером",
+          "Мастер-шина в духе консоли",
+          "Координация всей NLS-системы через VCA"
+        ],
+        "notFor": [
+          "Канальная плотность (для этого NLS Channel)",
+          "Чистый прозрачный мастеринг"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Моно/стерео-компоненты; задержка 4 сэмпла.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству nls-non-linear-summer.pdf.",
+        "settings": [
+          {
+            "title": "Суммирование шины",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Шина получает окрас консоли.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive на шине — умеренный; Trim выравнивает уровень после окраски.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Trim",
+                "value": "выравнивание"
+              },
+              {
+                "control": "Место",
+                "value": "шина"
+              }
+            ]
+          },
+          {
+            "title": "VCA-группы",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Глобальный контроль всех вставок.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Присвойте NLS-инстансы группе 1–8; с консоли VCA задавайте Drive/Trim/Studio сразу для всей группы.",
+            "values": [
+              {
+                "control": "VCA",
+                "value": "группа 1–8"
+              },
+              {
+                "control": "Групповой Drive",
+                "value": "единый"
+              },
+              {
+                "control": "Studio",
+                "value": "группой"
+              }
+            ]
+          },
+          {
+            "title": "Микс консолей",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Каждая группа — своя консоль.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Group Studio = INDV: каналы сохраняют свои Spike/Mike/Nevo — разные консоли в одной шине.",
+            "values": [
+              {
+                "control": "Group Studio",
+                "value": "INDV"
+              },
+              {
+                "control": "Каналы",
+                "value": "разные студии"
+              },
+              {
+                "control": "Пример",
+                "value": "Mike+Nevo"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -331783,7 +333981,17 @@
           "color",
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/nls-non-linear-summer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "NLS Non-Linear Summer: три консоли — Spike (SSL 4000G Марка «Спайка» Стента), Mike (EMI TG12345 Mk 4 Майка Хеджса), Nevo (винтажная британская консоль Йоада Нево); 100+ промоделированных каналов. Руководство: assets.wavescdn.com/pdf/plugins/nls-non-linear-summer.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-nls-buss-stereo",
@@ -331846,7 +334054,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. NLS Buss — шинный модуль аналогового суммирования: те же три консоли (Spike/Mike/Nevo) для шин и мастеров; Drive (0…+12) — гармонические искажения суммирования, Trim (±12 дБ) — компенсация, назначение в VCA-группы 1–8 для глобального управления всеми NLS сессии.",
+        "whyChoose": "Окрас суммирования на шинах: то, ради чего инженеры выносят треки в аналоговый сумматор.",
+        "bestFor": [
+          "Микс-/групповые шины с характером",
+          "Мастер-шина в духе консоли",
+          "Координация всей NLS-системы через VCA"
+        ],
+        "notFor": [
+          "Канальная плотность (для этого NLS Channel)",
+          "Чистый прозрачный мастеринг"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Моно/стерео-компоненты; задержка 4 сэмпла.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству nls-non-linear-summer.pdf.",
+        "settings": [
+          {
+            "title": "Суммирование шины",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Шина получает окрас консоли.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive на шине — умеренный; Trim выравнивает уровень после окраски.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Trim",
+                "value": "выравнивание"
+              },
+              {
+                "control": "Место",
+                "value": "шина"
+              }
+            ]
+          },
+          {
+            "title": "VCA-группы",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Глобальный контроль всех вставок.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Присвойте NLS-инстансы группе 1–8; с консоли VCA задавайте Drive/Trim/Studio сразу для всей группы.",
+            "values": [
+              {
+                "control": "VCA",
+                "value": "группа 1–8"
+              },
+              {
+                "control": "Групповой Drive",
+                "value": "единый"
+              },
+              {
+                "control": "Studio",
+                "value": "группой"
+              }
+            ]
+          },
+          {
+            "title": "Микс консолей",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Каждая группа — своя консоль.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Group Studio = INDV: каналы сохраняют свои Spike/Mike/Nevo — разные консоли в одной шине.",
+            "values": [
+              {
+                "control": "Group Studio",
+                "value": "INDV"
+              },
+              {
+                "control": "Каналы",
+                "value": "разные студии"
+              },
+              {
+                "control": "Пример",
+                "value": "Mike+Nevo"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -331855,7 +334149,17 @@
           "color",
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/nls-non-linear-summer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "NLS Non-Linear Summer: три консоли — Spike (SSL 4000G Марка «Спайка» Стента), Mike (EMI TG12345 Mk 4 Майка Хеджса), Nevo (винтажная британская консоль Йоада Нево); 100+ промоделированных каналов. Руководство: assets.wavescdn.com/pdf/plugins/nls-non-linear-summer.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-nls-channel-mono",
@@ -331918,7 +334222,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Моно-компонент — обрабатывает один канал; в стерео-сессии по модулю на канал либо стерео-версия. NLS Channel — канальный модуль аналогового суммирования: три легендарные консоли в одном плагине — Spike (SSL 4000G Марка «Спайка» Стента: Björk, Muse, Madonna), Mike (EMI TG12345 Mk 4 Майка Хеджса: The Cure, «Dark Side of the Moon»), Nevo (кастомная винтажная британская консоль Йоада Нево). 100+ индивидуально промоделированных каналов и усилителей шин; Drive управляет гармоническими искажениями, есть ламповый «шёпот» преампов.",
+        "whyChoose": "Канал консоли на каждой дорожке: разные студии на разных треках, глобальное управление VCA-группами.",
+        "bestFor": [
+          "Аналоговая плотность отдельных каналов",
+          "Микс консолей внутри одного проекта",
+          "ITB-сведение с характером железа"
+        ],
+        "notFor": [
+          "Хирургическая точность — это окрас",
+          "Обработка без Drive (тогда смысл теряется)"
+        ],
+        "placement": "Insert на дорожке (последним или первым по вкусу).",
+        "routing": "Моно/стерео-компоненты; задержка 4 сэмпла.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству nls-non-linear-summer.pdf.",
+        "settings": [
+          {
+            "title": "Выбор консоли",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Окрас конкретной консоли.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spike (SSL 4000G Стента) — солид-стейт хиты; Mike (EMI TG12345, «Dark Side of the Moon») — винтаж; Nevo — британский кастом.",
+            "values": [
+              {
+                "control": "Spike",
+                "value": "SSL 4000G"
+              },
+              {
+                "control": "Mike",
+                "value": "EMI TG12345"
+              },
+              {
+                "control": "Nevo",
+                "value": "кастом British"
+              }
+            ]
+          },
+          {
+            "title": "Drive деликатно",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Тепло без поломки.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive 2–4: лёгкая гармоническая плотность; выше — интенсивная окраска с компенсацией гейна.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "2–4"
+              },
+              {
+                "control": "Характер",
+                "value": "subtle"
+              },
+              {
+                "control": "Контроль",
+                "value": "A/B"
+              }
+            ]
+          },
+          {
+            "title": "Микрофонный шум",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Правдоподобие консоли.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Включайте моделированный шум преампов только там, где он слышен и уместен — «шёпот» аналога.",
+            "values": [
+              {
+                "control": "Hiss",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Место",
+                "value": "там где слышно"
+              },
+              {
+                "control": "Философия",
+                "value": "правдоподобие"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -331927,7 +334317,17 @@
           "color",
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/nls-non-linear-summer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "NLS Non-Linear Summer: три консоли — Spike (SSL 4000G Марка «Спайка» Стента), Mike (EMI TG12345 Mk 4 Майка Хеджса), Nevo (винтажная британская консоль Йоада Нево); 100+ промоделированных каналов. Руководство: assets.wavescdn.com/pdf/plugins/nls-non-linear-summer.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-waves-nls-channel-stereo",
@@ -331990,7 +334390,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Стерео-компонент — одна вставка на пару каналов. NLS Channel — канальный модуль аналогового суммирования: три легендарные консоли в одном плагине — Spike (SSL 4000G Марка «Спайка» Стента: Björk, Muse, Madonna), Mike (EMI TG12345 Mk 4 Майка Хеджса: The Cure, «Dark Side of the Moon»), Nevo (кастомная винтажная британская консоль Йоада Нево). 100+ индивидуально промоделированных каналов и усилителей шин; Drive управляет гармоническими искажениями, есть ламповый «шёпот» преампов.",
+        "whyChoose": "Канал консоли на каждой дорожке: разные студии на разных треках, глобальное управление VCA-группами.",
+        "bestFor": [
+          "Аналоговая плотность отдельных каналов",
+          "Микс консолей внутри одного проекта",
+          "ITB-сведение с характером железа"
+        ],
+        "notFor": [
+          "Хирургическая точность — это окрас",
+          "Обработка без Drive (тогда смысл теряется)"
+        ],
+        "placement": "Insert на дорожке (последним или первым по вкусу).",
+        "routing": "Моно/стерео-компоненты; задержка 4 сэмпла.",
+        "controlStatus": "Product-informed curated map",
+        "controlNote": "По официальному руководству nls-non-linear-summer.pdf.",
+        "settings": [
+          {
+            "title": "Выбор консоли",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Окрас конкретной консоли.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spike (SSL 4000G Стента) — солид-стейт хиты; Mike (EMI TG12345, «Dark Side of the Moon») — винтаж; Nevo — британский кастом.",
+            "values": [
+              {
+                "control": "Spike",
+                "value": "SSL 4000G"
+              },
+              {
+                "control": "Mike",
+                "value": "EMI TG12345"
+              },
+              {
+                "control": "Nevo",
+                "value": "кастом British"
+              }
+            ]
+          },
+          {
+            "title": "Drive деликатно",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Тепло без поломки.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive 2–4: лёгкая гармоническая плотность; выше — интенсивная окраска с компенсацией гейна.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "2–4"
+              },
+              {
+                "control": "Характер",
+                "value": "subtle"
+              },
+              {
+                "control": "Контроль",
+                "value": "A/B"
+              }
+            ]
+          },
+          {
+            "title": "Микрофонный шум",
+            "source": "Официальное руководство Waves (см. карточку продукта)",
+            "task": "Аналоговое суммирование",
+            "goal": "Правдоподобие консоли.",
+            "status": "Curated starting point (family-informed)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Включайте моделированный шум преампов только там, где он слышен и уместен — «шёпот» аналога.",
+            "values": [
+              {
+                "control": "Hiss",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Место",
+                "value": "там где слышно"
+              },
+              {
+                "control": "Философия",
+                "value": "правдоподобие"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -331999,7 +334485,17 @@
           "color",
           "pro"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Waves",
+        "productPage": "https://www.waves.com/plugins/nls-non-linear-summer",
+        "vendorSite": "https://www.waves.com/plugins",
+        "manualHub": "https://www.waves.com/downloads/manuals",
+        "referenceType": "Exact official product page",
+        "verifiedOn": "2026-11-10",
+        "note": "NLS Non-Linear Summer: три консоли — Spike (SSL 4000G Марка «Спайка» Стента), Mike (EMI TG12345 Mk 4 Майка Хеджса), Nevo (винтажная британская консоль Йоада Нево); 100+ промоделированных каналов. Руководство: assets.wavescdn.com/pdf/plugins/nls-non-linear-summer.pdf."
+      },
+      "unified": true
     },
     {
       "id": "auto-xfer-records-serum-2-fx",
@@ -367034,7 +369530,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 626,
+    "unifiedDepth": 652,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -367055,6 +369551,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 626/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 652/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
