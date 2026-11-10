@@ -163897,7 +163897,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Bus FORCE собирает обработку шины в одном окне: компрессор, четырёхполосный EQ, фильтр и сатурацию. Секции можно включать по отдельности, а Mix управляет количеством обработки. Задуман для групп и микса, где важна цельность.",
+        "whyChoose": "Шинная обработка целиком: динамика, тон и характер вместе.",
+        "bestFor": [
+          "Барабанные и гитарные группы",
+          "Микс",
+          "Сабмиксы"
+        ],
+        "notFor": [
+          "Точечная правка одного параметра",
+          "Мастеринг-цепь"
+        ],
+        "placement": "Insert на шине.",
+        "routing": "Insert (bus).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Bus FORCE по официальному User Manual: секции Compressor, EQ, Filter, Saturation, Input/Output, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Склейка шины",
+            "source": "Официальный User Manual Arturia",
+            "task": "Шинная обработка",
+            "goal": "Группа собрана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Компрессор с малым сжатием, EQ ровно, сатурация чуть-чуть.",
+            "values": [
+              {
+                "control": "Compressor",
+                "value": "малое сжатие"
+              },
+              {
+                "control": "EQ",
+                "value": "ровно"
+              },
+              {
+                "control": "Saturation",
+                "value": "немного"
+              }
+            ]
+          },
+          {
+            "title": "Плотный микс",
+            "source": "Официальный User Manual Arturia",
+            "task": "Шинная обработка",
+            "goal": "Микс плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Сатурация выше, компрессор умеренно: плотность без потери деталей.",
+            "values": [
+              {
+                "control": "Saturation",
+                "value": "выше"
+              },
+              {
+                "control": "Compressor",
+                "value": "умеренно"
+              },
+              {
+                "control": "Детали",
+                "value": "целы"
+              }
+            ]
+          },
+          {
+            "title": "Только EQ",
+            "source": "Официальный User Manual Arturia",
+            "task": "Шинная обработка",
+            "goal": "Тон без динамики.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Компрессор выключен: остаётся EQ и фильтр.",
+            "values": [
+              {
+                "control": "Compressor",
+                "value": "выкл"
+              },
+              {
+                "control": "EQ",
+                "value": "вкл"
+              },
+              {
+                "control": "Тон",
+                "value": "правится"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -163905,7 +163991,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/bus-force/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Bus FORCE — шинный процессор: компрессор, EQ, фильтр и сатурация. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-filter-m12",
@@ -163998,7 +164094,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Filter M12 содержит два одинаковых фильтра по 15 режимов: можно ставить последовательно или параллельно. У каждого Cutoff, Resonance, Pan и Out, плюс общий Master Cutoff и Dry/Wet. При максимальной резонансе фильтры самовозбуждаются, если не включён Limit Resonance.",
+        "whyChoose": "Два аналоговых мультифильтра: гибкая маршрутизация и характер.",
+        "bestFor": [
+          "Саунд-дизайн",
+          "Синты и барабаны",
+          "Творческая фильтрация"
+        ],
+        "notFor": [
+          "Точная тональная правка",
+          "Прозрачная обработка"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Filter M12 по официальному User Manual: Filters A/B (15 режимов, Cutoff, Resonance, Pan, Out), Master Cutoff, serial/parallel, режим модуляции, Dry/Wet, Limit Resonance.",
+        "settings": [
+          {
+            "title": "Свип",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Движение в треке.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Cutoff автоматизируйте, Resonance умеренно: свип читается.",
+            "values": [
+              {
+                "control": "Cutoff",
+                "value": "автоматизация"
+              },
+              {
+                "control": "Resonance",
+                "value": "умеренно"
+              },
+              {
+                "control": "Свип",
+                "value": "слышен"
+              }
+            ]
+          },
+          {
+            "title": "Два фильтра",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Сложный тембр.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "A — low-pass, B — band-pass последовательно.",
+            "values": [
+              {
+                "control": "A",
+                "value": "low-pass"
+              },
+              {
+                "control": "B",
+                "value": "band-pass"
+              },
+              {
+                "control": "Режим",
+                "value": "serial"
+              }
+            ]
+          },
+          {
+            "title": "Самовозбуждение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Фильтр становится осциллятором.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Limit Resonance выкл и Resonance на максимум: тонкий писк как источник.",
+            "values": [
+              {
+                "control": "Limit Resonance",
+                "value": "выкл"
+              },
+              {
+                "control": "Resonance",
+                "value": "максимум"
+              },
+              {
+                "control": "Писк",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -164006,7 +164188,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/filter-m12/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Filter M12 — два мультимодовых фильтра Matrix-12. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-filter-mini",
@@ -164092,7 +164284,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Filter MINI моделирует лестничный 24 дБ low-pass фильтр: мягкий срез и характерный резонанс. Cutoff и Resonance — основа, Drive добавляет насыщение до фильтра. Простой инструмент для творческой фильтрации и свипов.",
+        "whyChoose": "Классический лестничный фильтр: мягкий срез и музыкальный резонанс.",
+        "bestFor": [
+          "Синты и пэды",
+          "Свипы и переходы",
+          "Барабаны"
+        ],
+        "notFor": [
+          "Точная тональная правка",
+          "Многополосная работа"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Filter MINI по официальной странице и User Manual: Cutoff, Resonance, Drive, Master Cutoff, Dry/Wet, Limit Resonance.",
+        "settings": [
+          {
+            "title": "Мягкий свип",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Переход плавный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Cutoff автоматизируйте, Resonance малый: срез без писка.",
+            "values": [
+              {
+                "control": "Cutoff",
+                "value": "автоматизация"
+              },
+              {
+                "control": "Resonance",
+                "value": "малый"
+              },
+              {
+                "control": "Переход",
+                "value": "плавный"
+              }
+            ]
+          },
+          {
+            "title": "Резонанс",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Характерный пик.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Resonance выше: на срезе появляется выраженная частота.",
+            "values": [
+              {
+                "control": "Resonance",
+                "value": "выше"
+              },
+              {
+                "control": "Пик",
+                "value": "слышен"
+              },
+              {
+                "control": "Характер",
+                "value": "аналоговый"
+              }
+            ]
+          },
+          {
+            "title": "Насыщение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Срез плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive до лёгкого перегруза: фильтр звучит агрессивнее.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "лёгкий"
+              },
+              {
+                "control": "Срез",
+                "value": "плотнее"
+              },
+              {
+                "control": "Агрессия",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -164100,7 +164378,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/filter-mini/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Filter MINI — лестничный low-pass фильтр. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-filter-ms-20",
@@ -164193,7 +164481,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Filter MS-20 повторяет связку high-pass и low-pass фильтров MS-20 с отдельными Cutoff и Peak. Добавлены дисторшн с Drive и фильтрами, три модулятора — Envelope Follower, Step Sequencer и Function Generator — и управление Mix/Movement/FX Level.",
+        "whyChoose": "Два фильтра MS-20 плюс модуляция и дисторшн в одном.",
+        "bestFor": [
+          "Саунд-дизайн",
+          "Барабаны и синты",
+          "Живые свипы"
+        ],
+        "notFor": [
+          "Простая тональная правка",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Filter MS-20 по официальному User Manual: HP/LP Cutoff 20 Гц–20 кГц, Peak, Master Cutoff, Distortion Drive/Dry-Wet/Lo-Hi Cut, Envelope Follower, Step Sequencer, Function Generator, Mix, Movement, FX Level.",
+        "settings": [
+          {
+            "title": "Полосовой звук",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Узкая полоса.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "HP и LP сближаются: остаётся середина, края срезаны.",
+            "values": [
+              {
+                "control": "HP",
+                "value": "выше"
+              },
+              {
+                "control": "LP",
+                "value": "ниже"
+              },
+              {
+                "control": "Полоса",
+                "value": "узкая"
+              }
+            ]
+          },
+          {
+            "title": "Envelope Follower",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Фильтр реагирует на игру.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Источник — вход, Amount умеренно: срез открывается от атаки.",
+            "values": [
+              {
+                "control": "Modulator",
+                "value": "Envelope"
+              },
+              {
+                "control": "Amount",
+                "value": "умеренно"
+              },
+              {
+                "control": "Реакция",
+                "value": "на игру"
+              }
+            ]
+          },
+          {
+            "title": "Дисторшн",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Грязь после фильтра.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Distortion Drive вверх, порядок Filter→Dist: срез окрашивается.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "вверх"
+              },
+              {
+                "control": "Порядок",
+                "value": "Filter→Dist"
+              },
+              {
+                "control": "Окраска",
+                "value": "грязнее"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -164201,7 +164575,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/filter-ms-20/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Filter MS-20 — фильтры Korg MS-20 с модуляторами. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-filter-sem",
@@ -164294,7 +164678,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Filter SEM моделирует 12 дБ state-variable фильтр: low-pass, band-pass, high-pass и notch переключаются без свипов. Cutoff, Resonance и Pan дают мягкий аналоговый характер. Простой и музыкальный фильтр для синтов, гитар и барабанов.",
+        "whyChoose": "Мягкий мультирежимный фильтр: LP, BP, HP и notch.",
+        "bestFor": [
+          "Синты и пэды",
+          "Гитары",
+          "Творческая фильтрация"
+        ],
+        "notFor": [
+          "Крутой 24 дБ срез",
+          "Точная хирургия"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Filter SEM по официальной странице и User Manual: режим LP/BP/HP/Notch, Cutoff, Resonance, Pan, Master Cutoff, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Мягкий low-pass",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Верх приглушён.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "LP и Cutoff по вкусу, Resonance малый: натуральный срез.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "LP"
+              },
+              {
+                "control": "Resonance",
+                "value": "малый"
+              },
+              {
+                "control": "Срез",
+                "value": "натуральный"
+              }
+            ]
+          },
+          {
+            "title": "Notch",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Одна полоса убрана.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Notch на резонансной частоте: узкий провал без изменения краёв.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Notch"
+              },
+              {
+                "control": "Частота",
+                "value": "резонанс"
+              },
+              {
+                "control": "Провал",
+                "value": "узкий"
+              }
+            ]
+          },
+          {
+            "title": "Band-pass",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фильтрация",
+            "goal": "Только середина.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "BP и Resonance выше: полоса сужается, характер становится телефонным.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "BP"
+              },
+              {
+                "control": "Resonance",
+                "value": "выше"
+              },
+              {
+                "control": "Характер",
+                "value": "телефон"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -164302,7 +164772,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/filter-sem/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Filter SEM — мультирежимный фильтр Oberheim SEM. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-delay-brigade",
@@ -164395,7 +164875,93 @@
               "tooFar": "Высота повторов поехала — уменьшите глубину."
             }
           ]
-        }
+        },
+        "fullDescription": "Delay BRIGADE воспроизводит BBD-дилей: тёплые повторы с ограниченной полосой и лёгким дрожанием. Time и Feedback задают рисунок, Tone затемняет хвост, модуляция добавляет плавание. Характер аналоговый, без идеальной цифровой чистоты.",
+        "whyChoose": "Тёплые аналоговые повторы: BBD-характер и лёгкое плавание.",
+        "bestFor": [
+          "Гитары и синты",
+          "Дуб-эффекты",
+          "Винтажные соло"
+        ],
+        "notFor": [
+          "Точный ритмичный дилей",
+          "Чистая, прозрачная обработка"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Delay BRIGADE по официальному User Manual: Time, Feedback, Tone (low-pass), Modulation Rate/Depth, Dry/Wet, Sync.",
+        "settings": [
+          {
+            "title": "Дуб-дилей",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дилей",
+            "goal": "Повторы тёмные и плавают.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Time средний, Feedback выше, Tone ниже: хвост уходит в тепло.",
+            "values": [
+              {
+                "control": "Feedback",
+                "value": "выше"
+              },
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Хвост",
+                "value": "тёплый"
+              }
+            ]
+          },
+          {
+            "title": "Синхрон с темпом",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дилей",
+            "goal": "Повторы в ритм.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Sync вкл и Time по ноте: рисунок совпадает с грувом.",
+            "values": [
+              {
+                "control": "Sync",
+                "value": "вкл"
+              },
+              {
+                "control": "Time",
+                "value": "нота"
+              },
+              {
+                "control": "Ритм",
+                "value": "совпадает"
+              }
+            ]
+          },
+          {
+            "title": "Лёгкая модуляция",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дилей",
+            "goal": "Живое плавание.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Modulation Depth малая: повторы дышат, строй не плывёт.",
+            "values": [
+              {
+                "control": "Modulation Depth",
+                "value": "малая"
+              },
+              {
+                "control": "Плавание",
+                "value": "есть"
+              },
+              {
+                "control": "Строй",
+                "value": "держит"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -164403,7 +164969,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/delay-brigade/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Delay BRIGADE — аналоговый bucket-brigade дилей. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-delay-eternity",
@@ -164496,13 +165072,109 @@
               "tooFar": "Эффект хаотичен — снизьте глубину модуляции."
             }
           ]
-        }
+        },
+        "fullDescription": "Delay ETERNITY — современный цифровой дилей: точное время, синхронизация с темпом и широкий контроль хвоста. Фильтры окрашивают повторы, модуляция добавляет движение, стерео-режимы строят пинг-понг. Подходит для чистых и ритмичных задержек.",
+        "whyChoose": "Чистый цифровой дилей: точное время и управляемый хвост.",
+        "bestFor": [
+          "Ритмичные партии",
+          "Вокал и гитары",
+          "Пинг-понг"
+        ],
+        "notFor": [
+          "Аналоговый лоу-фай",
+          "Реверберация"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Delay ETERNITY по официальному User Manual: Time/Sync, Feedback, Filters LP/HP, Modulation, Stereo/Ping-Pong, Ducking, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Пинг-понг",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дилей",
+            "goal": "Повторы ходят по каналам.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Стерео-режим Ping-Pong и Feedback умеренно: ровный рисунок.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Ping-Pong"
+              },
+              {
+                "control": "Sync",
+                "value": "вкл"
+              },
+              {
+                "control": "Feedback",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Чистый дилей",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дилей",
+            "goal": "Хвост без окраски.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Фильтры открыты, модуляция в ноль: точные повторы.",
+            "values": [
+              {
+                "control": "LP",
+                "value": "открыт"
+              },
+              {
+                "control": "Modulation",
+                "value": "0"
+              },
+              {
+                "control": "Повторы",
+                "value": "точные"
+              }
+            ]
+          },
+          {
+            "title": "Дакинг",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дилей",
+            "goal": "Хвост не мешает.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ducking вкл: повторы уступают сухому сигналу.",
+            "values": [
+              {
+                "control": "Ducking",
+                "value": "вкл"
+              },
+              {
+                "control": "Сухой",
+                "value": "вперёд"
+              },
+              {
+                "control": "Хвост",
+                "value": "тише"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/delay-eternity/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Delay ETERNITY — цифровой дилей с модуляцией и фильтрами. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-delay-tape-201",
@@ -164595,7 +165267,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Delay TAPE-201 повторяет ленточный эхо-процессор с тремя головками и пружинным ревербом. Mode Selector даёт 12 комбинаций головок, Intensity управляет обратной связью вплоть до самовозбуждения. Bass и Treble красят повторы, Flutter и Wow добавляют дрожание.",
+        "whyChoose": "Ленточное эхо с пружинным ревербом: живой, нестабильный характер.",
+        "bestFor": [
+          "Гитары и вокал",
+          "Дуб и регги",
+          "Психоделические текстуры"
+        ],
+        "notFor": [
+          "Точный цифровой дилей",
+          "Стериальный мастеринг"
+        ],
+        "placement": "Insert на дорожке (send).",
+        "routing": "Insert / send.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Delay TAPE-201 по официальному User Manual: Input Drive, Mode Selector (12 режимов), Repeat Rate L/R, Link, Sync, Intensity, Bass, Treble, Reverb Amount, Echo Amount, Input EQ (HP/LP/Peak), Flutter, Wow.",
+        "settings": [
+          {
+            "title": "Классическое эхо",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ленточный дилей",
+            "goal": "Повторы с характером.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode 1–4 (только эхо), Repeat Rate по ноте, Intensity умеренно.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "1–4"
+              },
+              {
+                "control": "Repeat Rate",
+                "value": "нота"
+              },
+              {
+                "control": "Intensity",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Эхо с ревербом",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ленточный дилей",
+            "goal": "Пространство вместе с повторами.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mode 5–11: эхо и пружина смешиваются, Reverb Amount по вкусу.",
+            "values": [
+              {
+                "control": "Mode",
+                "value": "5–11"
+              },
+              {
+                "control": "Reverb Amount",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Пространство",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Самовозбуждение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ленточный дилей",
+            "goal": "Текстура на грани.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Intensity высоко и Bass/Treble по вкусу: хвост живёт сам.",
+            "values": [
+              {
+                "control": "Intensity",
+                "value": "высоко"
+              },
+              {
+                "control": "Bass",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Panic",
+                "value": "под рукой"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -164603,7 +165361,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/delay-tape-201/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Delay TAPE-201 — ленточный эхо-дилей с ревербом. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-comp-fet-76",
@@ -164703,7 +165471,93 @@
               "tooFar": "Компрессор перестал реагировать на нужное — проверьте кривую сайдчейна через Listen."
             }
           ]
-        }
+        },
+        "fullDescription": "Comp FET-76 воспроизводит FET-компрессор с очень быстрой атакой. Вход и выход задают уровень, Attack и Release — от 1 (медленно) до 7 (быстро), Ratio — 4:1, 8:1, 12:1, 20:1 и All. Режим All даёт характерное искажение при быстрых атаках.",
+        "whyChoose": "Быстрый FET-компрессор: агрессивная атака и плотность.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Вокал вперёд",
+          "Плотные гитары"
+        ],
+        "notFor": [
+          "Прозрачная мастеринговая динамика",
+          "Медленная музыкальная склейка"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Comp FET-76 по официальному User Manual: Input, Output, Attack 1–7, Release 1–7, Ratio 4/8/12/20/All, Compression Range, Side-chain, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Бочка и снейр",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Удар плотный и быстрый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 8:1, Attack 5, Release 4, Input до 3–4 дБ снятия.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "8:1"
+              },
+              {
+                "control": "Attack",
+                "value": "5"
+              },
+              {
+                "control": "Release",
+                "value": "4"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Фразы ровные.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 4:1 и Attack 6: мягко, но быстро.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "4:1"
+              },
+              {
+                "control": "Attack",
+                "value": "6"
+              },
+              {
+                "control": "Фразы",
+                "value": "ровные"
+              }
+            ]
+          },
+          {
+            "title": "All-режим",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Характерное искажение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio All и быстрые Attack/Release: плотный «электрический» звук.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "All"
+              },
+              {
+                "control": "Attack",
+                "value": "7"
+              },
+              {
+                "control": "Release",
+                "value": "7"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -164711,7 +165565,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/comp-fet76/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Comp FET-76 — компрессор в духе UREI 1176. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-bus-peak",
@@ -164783,13 +165647,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Bus PEAK — кирпичный лимитер с простой настройкой: потолок, Release и oversampling. Работает на шинах и мастере, не меняя характер материала. Подходит для контроля пиков и поднятия громкости.",
+        "whyChoose": "Простой лимитер шины: потолок и Release без лишних ручек.",
+        "bestFor": [
+          "Шины и мастер",
+          "Контроль пиков",
+          "Громкость демо"
+        ],
+        "notFor": [
+          "Творческое искажение",
+          "Тонкая динамика"
+        ],
+        "placement": "Insert на шине/мастере последним.",
+        "routing": "Insert (bus/master).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Bus PEAK по официальному User Manual: Input, Peak/Ceiling, Release, Oversampling, Out Gain, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Защита пиков",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лимитирование",
+            "goal": "Пики не проскакивают.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Потолок −1 дБ и Release средний: прозрачная защита.",
+            "values": [
+              {
+                "control": "Ceiling",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Release",
+                "value": "средний"
+              },
+              {
+                "control": "Прозрачность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Громче демо",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лимитирование",
+            "goal": "Демо звучит громко.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input выше и Release короче: плотнее, но без клиппинга.",
+            "values": [
+              {
+                "control": "Input",
+                "value": "выше"
+              },
+              {
+                "control": "Release",
+                "value": "короче"
+              },
+              {
+                "control": "Клиппинг",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Oversampling",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лимитирование",
+            "goal": "Пики точные.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Oversampling вкл: междусэмпловые пики ловятся лучше.",
+            "values": [
+              {
+                "control": "Oversampling",
+                "value": "вкл"
+              },
+              {
+                "control": "Пики",
+                "value": "точнее"
+              },
+              {
+                "control": "Слух",
+                "value": "чище"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/bus-peak/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Bus PEAK — лимитер для шины и мастера. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-comp-diode-609",
@@ -164875,7 +165835,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Comp DIODE-609 основан на диодном мостовом компрессоре британской консоли: мягкая компрессия с характером и фиксированными временами. Threshold и Ratio задают сжатие, Makeup возвращает уровень. Подходит для склейки групп и треков.",
+        "whyChoose": "Диодная компрессия: мягкая склейка с консольным характером.",
+        "bestFor": [
+          "Барабанные и гитарные группы",
+          "Бас",
+          "Вокал"
+        ],
+        "notFor": [
+          "Быстрый агрессивный контроль пиков",
+          "Прозрачный мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Comp DIODE-609 по официальному User Manual: Input, Threshold, Ratio, Attack, Release, Makeup, Side-chain, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Склейка группы",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Группа звучит цельно.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 2:1 и средние времена: мягкая склейка.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "2:1"
+              },
+              {
+                "control": "Attack",
+                "value": "средний"
+              },
+              {
+                "control": "Release",
+                "value": "средний"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Низ ровный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold ниже и Attack быстрее: контроль низа без потери тела.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "ниже"
+              },
+              {
+                "control": "Attack",
+                "value": "быстрее"
+              },
+              {
+                "control": "Тело",
+                "value": "сохранено"
+              }
+            ]
+          },
+          {
+            "title": "Makeup",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Уровень возвращён.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Makeup поднимает выход после сжатия: сравнивайте на равной громкости.",
+            "values": [
+              {
+                "control": "Makeup",
+                "value": "по уровню"
+              },
+              {
+                "control": "Сравнение",
+                "value": "равная громкость"
+              },
+              {
+                "control": "Слух",
+                "value": "честный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -164883,7 +165929,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/comp-diode-609/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Comp DIODE-609 — диодный компрессор консольного типа. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-comp-tube-sta",
@@ -164962,7 +166018,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Comp TUBE-STA моделирует ламповый компрессор, у которого время восстановления зависит от сигнала. Input и Output задают уровень и степень сжатия, Recovery Time и три режима восстановления — характер. Настройка минимальна, звук плотный и музыкальный.",
+        "whyChoose": "Ламповая склейка: мало ручек, музыкальный результат.",
+        "bestFor": [
+          "Вокал и бас",
+          "Группы и микс",
+          "Плотные барабаны"
+        ],
+        "notFor": [
+          "Точный контроль атаки",
+          "Прозрачная динамика"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Comp TUBE-STA по официальному User Manual: Input, Output, Recovery Time, Recovery Mode, Side-chain, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Голос ровный и тёплый.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input до умеренного сжатия, Recovery средний: ламповая склейка.",
+            "values": [
+              {
+                "control": "Input",
+                "value": "умеренно"
+              },
+              {
+                "control": "Recovery Time",
+                "value": "средний"
+              },
+              {
+                "control": "Характер",
+                "value": "ламповый"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Низ плотный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input выше и Output вниз: сжатие с ламповым теплом.",
+            "values": [
+              {
+                "control": "Input",
+                "value": "выше"
+              },
+              {
+                "control": "Output",
+                "value": "−"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Режимы",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Разный характер восстановления.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Переключайте Recovery Mode на одном материале: слышна разница в теле.",
+            "values": [
+              {
+                "control": "Recovery Mode",
+                "value": "сравнение"
+              },
+              {
+                "control": "Материал",
+                "value": "один"
+              },
+              {
+                "control": "Разница",
+                "value": "слышна"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -164970,7 +166112,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/comp-tube-sta/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Comp TUBE-STA — ламповый компрессор с program-dependent поведением. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-comp-vca-65",
@@ -165063,7 +166215,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Comp VCA-65 — VCA-компрессор с переменным Ratio от 1:1 до бесконечности и Attack в дБ/мс. Auto подбирает времена, Limiter защищает выход от пиков. Есть боковая цепь и Dry/Wet. Универсальный инструмент для треков и групп.",
+        "whyChoose": "Гибкий VCA-компрессор: от мягкой склейки до лимитера.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Группы",
+          "Вокал"
+        ],
+        "notFor": [
+          "Ламповая окраска",
+          "Программно-зависимая динамика"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Comp VCA-65 по официальному User Manual: Threshold, Compression 1:1–∞, Attack 1–400 дБ/мс, Release, Auto, Limiter, Output, Side-chain.",
+        "settings": [
+          {
+            "title": "Плотная группа",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Группа ровная.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 4:1, Attack около 40 дБ/мс, Auto вкл.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "4:1"
+              },
+              {
+                "control": "Attack",
+                "value": "40 дБ/мс"
+              },
+              {
+                "control": "Auto",
+                "value": "вкл"
+              }
+            ]
+          },
+          {
+            "title": "Лимитер",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Пики не проходят.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Threshold около 0 дБ, Ratio ∞, Attack минимальный.",
+            "values": [
+              {
+                "control": "Threshold",
+                "value": "≈0 дБ"
+              },
+              {
+                "control": "Ratio",
+                "value": "∞"
+              },
+              {
+                "control": "Attack",
+                "value": "минимум"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Компрессия",
+            "goal": "Низ стабилен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Ratio 3:1 и Release медленнее: бас не качается.",
+            "values": [
+              {
+                "control": "Ratio",
+                "value": "3:1"
+              },
+              {
+                "control": "Release",
+                "value": "медленнее"
+              },
+              {
+                "control": "Стабильность",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -165071,7 +166309,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/comp-vca65/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Comp VCA-65 — VCA-компрессор в духе dbx 165. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-eq-sitral-295",
@@ -165157,7 +166405,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "EQ SITRAL-295 — модель вещательного эквалайзера с тремя полосами. Низ и верх — shelf с переключаемыми частотами 50/100/300 Гц и 5/10/30 кГц, середина — очень мягкий колокол 300 Гц–8 кГц. Есть ФНЧ от 1.4 кГц, Auto Gain и M/S.",
+        "whyChoose": "Мягкий музыкальный эквалайзер с редким характером.",
+        "bestFor": [
+          "Мастер-лак",
+          "Вокал и инструменты",
+          "Мягкая тональная правка"
+        ],
+        "notFor": [
+          "Узкая хирургия",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры EQ SITRAL-295 по официальному User Manual. Low Shelf 50/100/300 Гц ±15 дБ, Mid Bell 300 Гц–8 кГц ±15 дБ, High Shelf 5/10/30 кГц ±15 дБ. Плюс LPF 1.4–22 кГц, Auto Gain, M/S, Stereo Link, Stepped Controls.",
+        "settings": [
+          {
+            "title": "Мягкий мастер",
+            "source": "Официальный User Manual Arturia",
+            "task": "Эквалайзер",
+            "goal": "Баланс без резкости.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Low +1 дБ на 100 Гц, High +1 дБ на 10 кГц, середина ровно.",
+            "values": [
+              {
+                "control": "Low",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "High",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Mid",
+                "value": "0"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальный User Manual Arturia",
+            "task": "Эквалайзер",
+            "goal": "Голос мягче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Mid на 1–2 кГц чуть вниз: уходит жёсткость.",
+            "values": [
+              {
+                "control": "Mid",
+                "value": "−1 дБ"
+              },
+              {
+                "control": "Частота",
+                "value": "1–2 кГц"
+              },
+              {
+                "control": "Жёсткость",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Auto Gain",
+            "source": "Официальный User Manual Arturia",
+            "task": "Эквалайзер",
+            "goal": "Громкость не скачет.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Auto Gain компенсирует уровень после подъёмов.",
+            "values": [
+              {
+                "control": "Auto Gain",
+                "value": "вкл"
+              },
+              {
+                "control": "Уровень",
+                "value": "стабилен"
+              },
+              {
+                "control": "Сравнение",
+                "value": "честное"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -165165,7 +166499,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/eq-sitral-295/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "EQ SITRAL-295 — редкий восточногерманский эквалайзер. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-pre-1973",
@@ -165279,7 +166623,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Pre 1973 воспроизводит британский преамп с трансформаторным характером и трёхполосным EQ. Верх — фиксированный shelf, середина — колокол со свипом 360 Гц–7.2 кГц и ±18 дБ, низ — shelf. Input Gain задаёт насыщение: от чистого до плотного транзисторного драйва.",
+        "whyChoose": "Классический британский преамп: плотность и музыкальный EQ.",
+        "bestFor": [
+          "Вокал и барабаны",
+          "Гитарные шины",
+          "Тёплая тональная правка"
+        ],
+        "notFor": [
+          "Прозрачная цифровая работа",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Pre 1973 по официальному User Manual: Input Gain, High Shelf ±18 дБ, Mid Peak 360 Гц–7.2 кГц ±18 дБ, Low Shelf, HPF, Output Trim, инверсия фазы.",
+        "settings": [
+          {
+            "title": "Вокал вперёд",
+            "source": "Официальный User Manual Arturia",
+            "task": "Преамп и EQ",
+            "goal": "Голос плотный и ясный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input Gain до лёгкого насыщения, середина +2 дБ около 1.5 кГц.",
+            "values": [
+              {
+                "control": "Input Gain",
+                "value": "лёгкое насыщение"
+              },
+              {
+                "control": "Mid",
+                "value": "+2 дБ"
+              },
+              {
+                "control": "Частота",
+                "value": "1.5 кГц"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальный User Manual Arturia",
+            "task": "Преамп и EQ",
+            "goal": "Удар плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input Gain выше и низ чуть вверх: транзисторный характер.",
+            "values": [
+              {
+                "control": "Input Gain",
+                "value": "выше"
+              },
+              {
+                "control": "Low Shelf",
+                "value": "+1…2 дБ"
+              },
+              {
+                "control": "Характер",
+                "value": "транзистор"
+              }
+            ]
+          },
+          {
+            "title": "Чистый преамп",
+            "source": "Официальный User Manual Arturia",
+            "task": "Преамп и EQ",
+            "goal": "Только железо, без окраски.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input Gain вниз, EQ в ноль: остаётся характер цепи.",
+            "values": [
+              {
+                "control": "Input Gain",
+                "value": "низко"
+              },
+              {
+                "control": "EQ",
+                "value": "0"
+              },
+              {
+                "control": "Окраска",
+                "value": "мягкая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -165287,7 +166717,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/pre-1973/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Pre 1973 — преамп и EQ в духе Neve 1073. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-pre-trida",
@@ -165387,7 +166827,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Pre TridA воссоздаёт британский преамп с четырёхполосным EQ и характером консоли A-Range. Полосы дают музыкальную форму без хирургии: верх, две середины и низ. Input Gain добавляет насыщение, Output Trim возвращает уровень.",
+        "whyChoose": "Консольный характер: четыре полосы и мягкое насыщение.",
+        "bestFor": [
+          "Барабаны и гитары",
+          "Группы и микс",
+          "Вокал"
+        ],
+        "notFor": [
+          "Узкая хирургическая правка",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Pre TridA по официальному User Manual: Input Gain, четырёхполосный EQ (high, high-mid, low-mid, low), HPF, Output Trim, инверсия фазы.",
+        "settings": [
+          {
+            "title": "Барабанная шина",
+            "source": "Официальный User Manual Arturia",
+            "task": "Преамп и EQ",
+            "goal": "Ударные собраны.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Верх +1 дБ, низ +1 дБ, Input Gain умеренно.",
+            "values": [
+              {
+                "control": "High",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Low",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Input Gain",
+                "value": "умеренно"
+              }
+            ]
+          },
+          {
+            "title": "Гитары",
+            "source": "Официальный User Manual Arturia",
+            "task": "Преамп и EQ",
+            "goal": "Середина читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "High-mid чуть вверх, Input Gain до мягкого драйва.",
+            "values": [
+              {
+                "control": "High-mid",
+                "value": "+2 дБ"
+              },
+              {
+                "control": "Input Gain",
+                "value": "мягкий драйв"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Чистый тон",
+            "source": "Официальный User Manual Arturia",
+            "task": "Преамп и EQ",
+            "goal": "Только характер консоли.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "EQ в ноль, Input Gain низко: окраска без правки.",
+            "values": [
+              {
+                "control": "EQ",
+                "value": "0"
+              },
+              {
+                "control": "Input Gain",
+                "value": "низко"
+              },
+              {
+                "control": "Окраска",
+                "value": "консоль"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -165395,7 +166921,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/pre-trida/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Pre TridA — преамп и EQ в духе Trident A-Range. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-pre-v76",
@@ -165474,7 +167010,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Pre V76 моделирует ламповый преамп с огромным запасом усиления: Input Gain от +3 до +76 дБ. EQ простой — два shelf по 100 Гц и 5 кГц с диапазоном ±10 дБ, плюс ФВЧ 80 Гц. Чем выше Gain, тем больше лампового насыщения.",
+        "whyChoose": "Ламповый преамп с большим запасом усиления и мягким EQ.",
+        "bestFor": [
+          "Вокал и акустика",
+          "Бас и гитары",
+          "Тёплая окраска"
+        ],
+        "notFor": [
+          "Современный прозрачный звук",
+          "Хирургическая правка"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Pre V76 по официальному User Manual: Input Gain +3…+76 дБ, High Shelf 5 кГц ±10 дБ, Low Shelf 100 Гц ±10 дБ, HPF 80 Гц, Output Trim.",
+        "settings": [
+          {
+            "title": "Вокал с теплом",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ламповый преамп",
+            "goal": "Голос мягкий и плотный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Input Gain около +40 дБ и Output Trim вниз: насыщение без перегруза.",
+            "values": [
+              {
+                "control": "Input Gain",
+                "value": "+40 дБ"
+              },
+              {
+                "control": "Output Trim",
+                "value": "−"
+              },
+              {
+                "control": "Тепло",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Акустика",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ламповый преамп",
+            "goal": "Инструмент оживает.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Небольшой подъём верха и HPF 80 Гц: чисто и тепло.",
+            "values": [
+              {
+                "control": "High Shelf",
+                "value": "+2 дБ"
+              },
+              {
+                "control": "HPF",
+                "value": "80 Гц"
+              },
+              {
+                "control": "Характер",
+                "value": "тёплый"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ламповый преамп",
+            "goal": "Низ плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Low Shelf +2 дБ и умеренный Gain: тело без гула.",
+            "values": [
+              {
+                "control": "Low Shelf",
+                "value": "+2 дБ"
+              },
+              {
+                "control": "Gain",
+                "value": "умеренный"
+              },
+              {
+                "control": "Гул",
+                "value": "контроль"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -165482,7 +167104,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/pre-v76/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Pre V76 — ламповый преамп и EQ в духе Telefunken V76. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-bus-transient",
@@ -165554,13 +167186,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Bus TRANSIENT управляет атакой и телом отдельно и по полосам: Transient Gain и Body Gain до ±20 дБ, Sensitivity отсекает слабые удары. Есть Tone, пер-полосные Gain/Time, клиппер и Mix. Создан для барабанных шин и групп.",
+        "whyChoose": "Атака и тело по полосам: точный контроль удара и плотности.",
+        "bestFor": [
+          "Барабанные шины",
+          "Перкуссия",
+          "Группы"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Вокал без транзиентов"
+        ],
+        "placement": "Insert на барабанной шине.",
+        "routing": "Insert (drum bus).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Bus TRANSIENT по официальному User Manual: Sensitivity, Transient Gain ±20 дБ, Body Gain ±20 дБ, Transient Time, Body Time, Tone, пер-полосные Gain/Time, Clipper, Output, Mix.",
+        "settings": [
+          {
+            "title": "Плотная барабанная шина",
+            "source": "Официальный User Manual Arturia",
+            "task": "Транзиенты",
+            "goal": "Удар суше, тело плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Transient +2 дБ, Body +1 дБ, Sensitivity около 70%.",
+            "values": [
+              {
+                "control": "Transient Gain",
+                "value": "+2 дБ"
+              },
+              {
+                "control": "Body Gain",
+                "value": "+1 дБ"
+              },
+              {
+                "control": "Sensitivity",
+                "value": "70%"
+              }
+            ]
+          },
+          {
+            "title": "Меньше щелчка",
+            "source": "Официальный User Manual Arturia",
+            "task": "Транзиенты",
+            "goal": "Верх мягче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Transient Gain вниз на высоких полосах: щелчок уходит.",
+            "values": [
+              {
+                "control": "Transient Gain",
+                "value": "−"
+              },
+              {
+                "control": "Полоса",
+                "value": "верх"
+              },
+              {
+                "control": "Щелчок",
+                "value": "меньше"
+              }
+            ]
+          },
+          {
+            "title": "Клиппер",
+            "source": "Официальный User Manual Arturia",
+            "task": "Транзиенты",
+            "goal": "Пики под контролем.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Clipper On и Soft: пики сглаживаются без грязи.",
+            "values": [
+              {
+                "control": "Clipper",
+                "value": "On"
+              },
+              {
+                "control": "Тип",
+                "value": "Soft"
+              },
+              {
+                "control": "Пики",
+                "value": "сглажены"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/bus-transient/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Bus TRANSIENT — многополосный шейпер транзиентов. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-efx-fragments",
@@ -165646,7 +167374,93 @@
               "tooFar": "Хаос — сократите цели и глубины."
             }
           ]
-        }
+        },
+        "fullDescription": "Efx FRAGMENTS режет сигнал на гранулы и пересобирает их: Grain Size и Density задают зерно, Position — точку чтения, Spray — разброс, Pitch — высоту. На малых значениях это текстура, на больших — полностью новый звук.",
+        "whyChoose": "Гранулярная пересборка: из знакомого звука получается новый.",
+        "bestFor": [
+          "Саунд-дизайн",
+          "Эмбиент и глитч",
+          "Кино-текстуры"
+        ],
+        "notFor": [
+          "Прозрачная обработка",
+          "Ритмичная точность"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Efx FRAGMENTS по официальному User Manual: Grain Size, Density, Position, Spray, Pitch, Dry/Wet, Output.",
+        "settings": [
+          {
+            "title": "Мелкое зерно",
+            "source": "Официальный User Manual Arturia",
+            "task": "Грануляр",
+            "goal": "Текстура мерцает.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Grain Size малый и Density выше: звук становится облаком.",
+            "values": [
+              {
+                "control": "Grain Size",
+                "value": "малый"
+              },
+              {
+                "control": "Density",
+                "value": "выше"
+              },
+              {
+                "control": "Текстура",
+                "value": "облако"
+              }
+            ]
+          },
+          {
+            "title": "Крупные гранулы",
+            "source": "Официальный User Manual Arturia",
+            "task": "Грануляр",
+            "goal": "Слышны фрагменты.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Grain Size больше: узнаваемые куски исходника.",
+            "values": [
+              {
+                "control": "Grain Size",
+                "value": "больше"
+              },
+              {
+                "control": "Фрагменты",
+                "value": "слышны"
+              },
+              {
+                "control": "Материал",
+                "value": "узнаваем"
+              }
+            ]
+          },
+          {
+            "title": "Разброс",
+            "source": "Официальный User Manual Arturia",
+            "task": "Грануляр",
+            "goal": "Звук рассыпается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Spray выше: гранулы читаются вразнобой.",
+            "values": [
+              {
+                "control": "Spray",
+                "value": "выше"
+              },
+              {
+                "control": "Порядок",
+                "value": "рассыпан"
+              },
+              {
+                "control": "Хаос",
+                "value": "контроль"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -165654,7 +167468,17 @@
         "chars": [
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/efx-fragments/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Efx FRAGMENTS — гранулярный процессор. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-efx-motions",
@@ -165740,13 +167564,109 @@
               "tooFar": "Слышный шов на частоте кроссовера — подвиньте частоту."
             }
           ]
-        }
+        },
+        "fullDescription": "Efx MOTIONS двигает звук по шагам: модулирует фильтр, громкость, панораму, питч, дилей и реверб в ритме. Rate задаёт шаг, десять режимов драйва добавляют характер, фильтр и реверб работают внутри движения. Создан для электроники и живых текстур.",
+        "whyChoose": "Ритмическое движение: модуляция и эффекты по шагам.",
+        "bestFor": [
+          "Электроника",
+          "Синты и вокал",
+          "Переходы и грув"
+        ],
+        "notFor": [
+          "Спокойные акустические треки",
+          "Точный мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Efx MOTIONS по официальному User Manual: Rate 1/2–1/16, Motion-модули (фильтр, громкость, панорама, питч), Delay (Rate, Feedback, Pitch Shift), Reverb (Predelay, Size, Decay, Damping, Width), Drive-режимы, Input Gain, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Ритмичный фильтр",
+            "source": "Официальный User Manual Arturia",
+            "task": "Модуляция",
+            "goal": "Грув в тембре.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Rate 1/8 и модуляция фильтра: срез двигается по шагам.",
+            "values": [
+              {
+                "control": "Rate",
+                "value": "1/8"
+              },
+              {
+                "control": "Модуль",
+                "value": "фильтр"
+              },
+              {
+                "control": "Грув",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Питч-шаги",
+            "source": "Официальный User Manual Arturia",
+            "task": "Модуляция",
+            "goal": "Мелодия меняется.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pitch-модуль от 0 до −12 полутонов и Decay: шаги падают вниз.",
+            "values": [
+              {
+                "control": "Pitch",
+                "value": "0…−12"
+              },
+              {
+                "control": "Decay",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Шаги",
+                "value": "вниз"
+              }
+            ]
+          },
+          {
+            "title": "Реверб внутри",
+            "source": "Официальный User Manual Arturia",
+            "task": "Модуляция",
+            "goal": "Пространство ритмично.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Reverb Size и Decay средние: хвост пульсирует вместе с шагами.",
+            "values": [
+              {
+                "control": "Size",
+                "value": "средний"
+              },
+              {
+                "control": "Decay",
+                "value": "средний"
+              },
+              {
+                "control": "Хвост",
+                "value": "пульсирует"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/efx-motions/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Efx MOTIONS — ритмический мульти-эффект. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-mix-drums",
@@ -165825,13 +167745,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Mix DRUMS собирает барабанную шину из элементов: бочка, снейр, томы, оверхеды и комната. Для каждого элемента есть уровень, панорама и обработка, на шине — глей, компрессия и тон. Быстрый способ собрать барабаны без долгой ручной цепи.",
+        "whyChoose": "Барабанная шина целиком: баланс элементов и обработка.",
+        "bestFor": [
+          "Барабанные шины",
+          "Мультимикрофонные записи",
+          "Быстрый микс"
+        ],
+        "notFor": [
+          "Мастеринг",
+          "Отдельные треки без группы"
+        ],
+        "placement": "Insert на барабанной группе.",
+        "routing": "Insert (drum bus).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Mix DRUMS по официальному User Manual: уровни и панорама Kick/Snare/Toms/OH/Room, транзиенты, компрессия, EQ, выход.",
+        "settings": [
+          {
+            "title": "Баланс элементов",
+            "source": "Официальный User Manual Arturia",
+            "task": "Микшер барабанов",
+            "goal": "Бочка и снейр впереди.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Поднимите Kick и Snare, оверхеды чуть ниже: основа читается.",
+            "values": [
+              {
+                "control": "Kick",
+                "value": "+"
+              },
+              {
+                "control": "Snare",
+                "value": "+"
+              },
+              {
+                "control": "OH",
+                "value": "ниже"
+              }
+            ]
+          },
+          {
+            "title": "Плотность",
+            "source": "Официальный User Manual Arturia",
+            "task": "Микшер барабанов",
+            "goal": "Шина плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Компрессия умеренно и транзиенты вверх: удар живее.",
+            "values": [
+              {
+                "control": "Компрессия",
+                "value": "умеренно"
+              },
+              {
+                "control": "Транзиенты",
+                "value": "+"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Комната",
+            "source": "Официальный User Manual Arturia",
+            "task": "Микшер барабанов",
+            "goal": "Пространство вокруг.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Room повыше: шина звучит объёмнее.",
+            "values": [
+              {
+                "control": "Room",
+                "value": "+"
+              },
+              {
+                "control": "Объём",
+                "value": "есть"
+              },
+              {
+                "control": "Сухость",
+                "value": "меньше"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/mix-drums/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Mix DRUMS — микшер барабанной шины. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-pitch-shifter-910",
@@ -165924,7 +167940,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Pitch SHIFTER-910 сдвигает питч в пределах ±12 полутонов и управляет формантой. Внутри — задержка с обратной связью и питч-шифтом повторов, Tilt EQ на выходе и режимы Voice Mode для унисона. Вибрато добавляет нестабильность.",
+        "whyChoose": "Питч-шифтер с характером: гармонии, октавы и питч-дилей.",
+        "bestFor": [
+          "Гармонии и октавы",
+          "Питч-дилей",
+          "Творческие эффекты"
+        ],
+        "notFor": [
+          "Коррекция вокала",
+          "Точная настройка"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Pitch SHIFTER-910 по официальному User Manual: Pitch ±12 полутонов, Formant, Delay/Pitched Delay (Rate, Feedback, Pitch Shift, EQ LP/HP, Offset), Mix, Brightness, Voice Mode (Dual Mono/Unison, Detune, Spread), Vibrato (Amount, Speed, Humanizer).",
+        "settings": [
+          {
+            "title": "Октава сверху",
+            "source": "Официальный User Manual Arturia",
+            "task": "Питч",
+            "goal": "Слой ярче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pitch +12 и Mix около 30%: октава подмешивается к сухому.",
+            "values": [
+              {
+                "control": "Pitch",
+                "value": "+12"
+              },
+              {
+                "control": "Mix",
+                "value": "30%"
+              },
+              {
+                "control": "Слой",
+                "value": "ярче"
+              }
+            ]
+          },
+          {
+            "title": "Питч-дилей",
+            "source": "Официальный User Manual Arturia",
+            "task": "Питч",
+            "goal": "Повторы меняют высоту.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pitched Delay и Pitch Shift по шагам: каждый повтор ниже.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "Pitched Delay"
+              },
+              {
+                "control": "Pitch Shift",
+                "value": "шаг"
+              },
+              {
+                "control": "Повторы",
+                "value": "ниже"
+              }
+            ]
+          },
+          {
+            "title": "Унисон",
+            "source": "Официальный User Manual Arturia",
+            "task": "Питч",
+            "goal": "Плотный широкий слой.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Voice Mode Unison и Detune малый: три голоса, широкая картина.",
+            "values": [
+              {
+                "control": "Voice Mode",
+                "value": "Unison"
+              },
+              {
+                "control": "Detune",
+                "value": "малый"
+              },
+              {
+                "control": "Картина",
+                "value": "широкая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -165932,7 +168034,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/pitch-shifter-910/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Pitch SHIFTER-910 — питч-шифтер с задержкой и вибрато. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-tape-j-37",
@@ -166025,7 +168137,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Tape J-37 моделирует студийный магнитофон: Speed, Drive и Bias задают характер записи, Wow и Flutter — стабильность движения, Noise — фон. Есть Tone и Mix. На малых значениях это лёгкая склейка, на больших — заметная ленточная деградация.",
+        "whyChoose": "Студийная лента: склейка и характер без цифровой стерильности.",
+        "bestFor": [
+          "Мастер и группы",
+          "Барабаны и бас",
+          "Ретро-характер"
+        ],
+        "notFor": [
+          "Прозрачный цифровой мастеринг",
+          "Точные измерения"
+        ],
+        "placement": "Insert на дорожке/шине.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Tape J-37 по официальному User Manual: Speed, Drive, Bias, Wow, Flutter, Noise, Tone, Dry/Wet, Output.",
+        "settings": [
+          {
+            "title": "Лёгкая склейка",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лента",
+            "goal": "Микс плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive малый, Wow/Flutter низко: лента почти незаметна.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "малый"
+              },
+              {
+                "control": "Wow/Flutter",
+                "value": "низко"
+              },
+              {
+                "control": "Склейка",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Плотная лента",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лента",
+            "goal": "Характер слышен.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive выше и Bias по вкусу: насыщение и мягкий верх.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "выше"
+              },
+              {
+                "control": "Bias",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Характер",
+                "value": "слышен"
+              }
+            ]
+          },
+          {
+            "title": "Старая плёнка",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лента",
+            "goal": "Деградация как приём.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Wow/Flutter выше и Noise чуть слышно: эффект старой записи.",
+            "values": [
+              {
+                "control": "Wow/Flutter",
+                "value": "выше"
+              },
+              {
+                "control": "Noise",
+                "value": "чуть"
+              },
+              {
+                "control": "Эффект",
+                "value": "старая плёнка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -166033,7 +168231,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/tape-j-37/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Tape J-37 — студийная лента. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-chorus-dimension-d",
@@ -166119,7 +168327,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Chorus DIMENSION-D воспроизводит студийный стерео-хорус с четырьмя фиксированными режимами. Кнопки I–IV меняют ширину и характер модуляции, Dry/Wet балансирует эффект. Простой и предсказуемый способ сделать звук шире.",
+        "whyChoose": "Четыре режима стерео-хоруса: ширина без настройки.",
+        "bestFor": [
+          "Гитары и синты",
+          "Пэды и струнные",
+          "Широкий бэк-вокал"
+        ],
+        "notFor": [
+          "Глубокая ручная модуляция",
+          "Фленджер"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Chorus DIMENSION-D по официальному User Manual: режимы I/II/III/IV, Dry/Wet, Stereo.",
+        "settings": [
+          {
+            "title": "Режим I",
+            "source": "Официальный User Manual Arturia",
+            "task": "Хорус",
+            "goal": "Тонкая ширина.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Кнопка I и Dry/Wet около 50%: мягкое расширение.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "I"
+              },
+              {
+                "control": "Dry/Wet",
+                "value": "50%"
+              },
+              {
+                "control": "Ширина",
+                "value": "тонкая"
+              }
+            ]
+          },
+          {
+            "title": "Режим III",
+            "source": "Официальный User Manual Arturia",
+            "task": "Хорус",
+            "goal": "Широкий характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим III: более выраженная модуляция для пэдов.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "III"
+              },
+              {
+                "control": "Источник",
+                "value": "пэд"
+              },
+              {
+                "control": "Модуляция",
+                "value": "выраженная"
+              }
+            ]
+          },
+          {
+            "title": "Моно-проверка",
+            "source": "Официальный User Manual Arturia",
+            "task": "Хорус",
+            "goal": "Сумма не проваливается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Проверьте режим в моно: широкий хорус может терять центр.",
+            "values": [
+              {
+                "control": "Проверка",
+                "value": "моно"
+              },
+              {
+                "control": "Центр",
+                "value": "контроль"
+              },
+              {
+                "control": "Провал",
+                "value": "не допустить"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -166127,7 +168421,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/chorus-dimension-d/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Chorus DIMENSION-D — стерео-хорус с четырьмя режимами. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-chorus-jun-6",
@@ -166192,7 +168496,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Chorus JUN-6 — простой хорус с двумя режимами, как на знаменитом полифоническом синтезаторе. Режим I мягче и уже, режим II шире и заметнее. Dry/Wet управляет количеством эффекта, больше настроек нет.",
+        "whyChoose": "Два режима классического хоруса: мгновенная ширина.",
+        "bestFor": [
+          "Синты и пэды",
+          "Гитары",
+          "Бас"
+        ],
+        "notFor": [
+          "Точная модуляция",
+          "Фленджер"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Chorus JUN-6 по официальному User Manual: режимы I/II, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Мягкий режим",
+            "source": "Официальный User Manual Arturia",
+            "task": "Хорус",
+            "goal": "Тонкое удвоение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим I и Dry/Wet 40–50%: ширина без потери центра.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "I"
+              },
+              {
+                "control": "Dry/Wet",
+                "value": "40–50%"
+              },
+              {
+                "control": "Центр",
+                "value": "цел"
+              }
+            ]
+          },
+          {
+            "title": "Широкий режим",
+            "source": "Официальный User Manual Arturia",
+            "task": "Хорус",
+            "goal": "Звук заметно шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим II для пэдов и бэков: эффект слышен сразу.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "II"
+              },
+              {
+                "control": "Источник",
+                "value": "пэд"
+              },
+              {
+                "control": "Эффект",
+                "value": "слышен"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Хорус",
+            "goal": "Жирный бас.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Режим I и Dry/Wet около 30%: характер без мутности.",
+            "values": [
+              {
+                "control": "Режим",
+                "value": "I"
+              },
+              {
+                "control": "Dry/Wet",
+                "value": "30%"
+              },
+              {
+                "control": "Низ",
+                "value": "не мутный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -166200,7 +168590,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/chorus-jun-6/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Chorus JUN-6 — хорус в духе Juno. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-efx-refract",
@@ -166279,13 +168679,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Efx REFRACT создаёт до восьми пар расстроенных голосов вокруг исходного звука. Detune расширяет строй, Rate и Width добавляют движение и стерео. На малых значениях это плотный хорус, на больших — рассыпающийся обертоновый слой.",
+        "whyChoose": "Многоголосая расстройка: от плотного хоруса до обертонового облака.",
+        "bestFor": [
+          "Пэды и синты",
+          "Вокал",
+          "Творческие текстуры"
+        ],
+        "notFor": [
+          "Точная тональная правка",
+          "Моно-источники"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Efx REFRACT по официальному User Manual: Voices 1–8 пар, Detune, Rate, Width, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Плотный хорус",
+            "source": "Официальный User Manual Arturia",
+            "task": "Расстройка",
+            "goal": "Звук шире и плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "2–3 пары голосов и малый Detune: мягкое утолщение.",
+            "values": [
+              {
+                "control": "Voices",
+                "value": "2–3"
+              },
+              {
+                "control": "Detune",
+                "value": "малый"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Обертоновое облако",
+            "source": "Официальный User Manual Arturia",
+            "task": "Расстройка",
+            "goal": "Тембр рассыпается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "8 пар и Detune выше: звук теряет центр и становится текстурой.",
+            "values": [
+              {
+                "control": "Voices",
+                "value": "8"
+              },
+              {
+                "control": "Detune",
+                "value": "выше"
+              },
+              {
+                "control": "Текстура",
+                "value": "облако"
+              }
+            ]
+          },
+          {
+            "title": "Движение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Расстройка",
+            "goal": "Голоса плывут.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Rate умеренно и Width выше: расстройка живёт.",
+            "values": [
+              {
+                "control": "Rate",
+                "value": "умеренно"
+              },
+              {
+                "control": "Width",
+                "value": "выше"
+              },
+              {
+                "control": "Движение",
+                "value": "есть"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/efx-refract/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Efx REFRACT — многоголосый расстраивающий процессор. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-flanger-bl-20",
@@ -166371,7 +168867,93 @@
               "tooFar": "Перегруз на входе — снизьте уровень до плагина."
             }
           ]
-        }
+        },
+        "fullDescription": "Flanger BL-20 — модель аналогового фленджера с ручным управлением и модуляцией. Rate и Depth задают движение, Feedback — интенсивность свиста, Manual — положение рабочей точки. На малых значениях это мягкое движение, на больших — реактивный свист.",
+        "whyChoose": "Аналоговый фленджер: от мягкого движения до реактивного свиста.",
+        "bestFor": [
+          "Гитары и синты",
+          "Барабаны",
+          "Переходы"
+        ],
+        "notFor": [
+          "Спокойные фоны",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Flanger BL-20 по официальному User Manual: Rate, Depth, Feedback, Manual, Dry/Wet, Stereo.",
+        "settings": [
+          {
+            "title": "Лёгкий флендж",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фленджер",
+            "goal": "Мягкое движение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Depth малая и Feedback низкий: эффект едва заметен.",
+            "values": [
+              {
+                "control": "Depth",
+                "value": "малая"
+              },
+              {
+                "control": "Feedback",
+                "value": "низкий"
+              },
+              {
+                "control": "Движение",
+                "value": "мягкое"
+              }
+            ]
+          },
+          {
+            "title": "Реактивный свист",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фленджер",
+            "goal": "Акцент на переходе.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Depth и Feedback выше: классический «whoosh».",
+            "values": [
+              {
+                "control": "Depth",
+                "value": "выше"
+              },
+              {
+                "control": "Feedback",
+                "value": "выше"
+              },
+              {
+                "control": "Акцент",
+                "value": "whoosh"
+              }
+            ]
+          },
+          {
+            "title": "Ручной режим",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фленджер",
+            "goal": "Фиксированный характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Manual задаёт рабочую точку, модуляция малая.",
+            "values": [
+              {
+                "control": "Manual",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Rate",
+                "value": "минимум"
+              },
+              {
+                "control": "Характер",
+                "value": "фиксированный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -166379,7 +168961,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/flanger-bl-20/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Flanger BL-20 — классический фленджер. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-phaser-bi-tron",
@@ -166458,7 +169050,93 @@
               "tooFar": "Звук похудел — выключите фильтр."
             }
           ]
-        }
+        },
+        "fullDescription": "Phaser BI-TRON — модель двухкаскадного фэйзера: две фазы дают более сложное движение, чем обычный фэйзер. Rate и Depth управляют модуляцией, Feedback добавляет резкость, Mode меняет характер. Звук мягче фленджера и объёмнее простого фэйзера.",
+        "whyChoose": "Двухкаскадный фэйзер: объёмное движение без свиста.",
+        "bestFor": [
+          "Пэды и синты",
+          "Гитары",
+          "Бас"
+        ],
+        "notFor": [
+          "Агрессивный фленджер",
+          "Точная правка"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Phaser BI-TRON по официальному User Manual: Rate, Depth, Feedback, Mode, Dry/Wet, Stereo.",
+        "settings": [
+          {
+            "title": "Мягкий фэйз",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фэйзер",
+            "goal": "Тонкое движение.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Depth малая, Feedback низкий: воздух без эффекта.",
+            "values": [
+              {
+                "control": "Depth",
+                "value": "малая"
+              },
+              {
+                "control": "Feedback",
+                "value": "низкий"
+              },
+              {
+                "control": "Движение",
+                "value": "тонкое"
+              }
+            ]
+          },
+          {
+            "title": "Пэд",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фэйзер",
+            "goal": "Слой объёмный.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Rate медленный и Depth средняя: пространство живёт.",
+            "values": [
+              {
+                "control": "Rate",
+                "value": "медленный"
+              },
+              {
+                "control": "Depth",
+                "value": "средняя"
+              },
+              {
+                "control": "Объём",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Резкость",
+            "source": "Официальный User Manual Arturia",
+            "task": "Фэйзер",
+            "goal": "Заметный характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Feedback выше и Mode II: движение резче.",
+            "values": [
+              {
+                "control": "Feedback",
+                "value": "выше"
+              },
+              {
+                "control": "Mode",
+                "value": "II"
+              },
+              {
+                "control": "Характер",
+                "value": "резче"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -166466,7 +169144,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/phaser-bi-tron/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Phaser BI-TRON — двухфазный фэйзер. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-rotary-cls-222",
@@ -166545,7 +169233,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Rotary CLS-222 имитирует вращающийся динамик с отдельными роторами для низа и верха. Speed переключает медленное и быстрое вращение, Brake останавливает роторы, Drive добавляет насыщение. Классика органа, гитары и ретро-соула.",
+        "whyChoose": "Вращающийся динамик: медленно, быстро и с тормозом.",
+        "bestFor": [
+          "Орган и электропиано",
+          "Гитары",
+          "Ретро-соул"
+        ],
+        "notFor": [
+          "Современные чистые тона",
+          "Точная модуляция"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Rotary CLS-222 по официальному User Manual: Speed (Slow/Fast), Brake, Horn/Rotor balance, Drive, Mic Distance, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Медленное вращение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ротари",
+            "goal": "Широкий объёмный фон.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Speed Slow и баланс роторов по центру: плавное движение.",
+            "values": [
+              {
+                "control": "Speed",
+                "value": "Slow"
+              },
+              {
+                "control": "Баланс",
+                "value": "центр"
+              },
+              {
+                "control": "Движение",
+                "value": "плавное"
+              }
+            ]
+          },
+          {
+            "title": "Быстрое вращение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ротари",
+            "goal": "Энергичный характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Speed Fast: заметное «вууууш» для органа и гитары.",
+            "values": [
+              {
+                "control": "Speed",
+                "value": "Fast"
+              },
+              {
+                "control": "Энергия",
+                "value": "есть"
+              },
+              {
+                "control": "Характер",
+                "value": "живой"
+              }
+            ]
+          },
+          {
+            "title": "Тормоз",
+            "source": "Официальный User Manual Arturia",
+            "task": "Ротари",
+            "goal": "Плавная остановка.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Brake останавливает роторы: эффект замирает.",
+            "values": [
+              {
+                "control": "Brake",
+                "value": "вкл"
+              },
+              {
+                "control": "Роторы",
+                "value": "стоят"
+              },
+              {
+                "control": "Переход",
+                "value": "плавный"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -166553,7 +169327,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/rotary-cls-222/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Rotary CLS-222 — вращающийся динамик. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-efx-ambient",
@@ -166632,13 +169416,109 @@
               "tooFar": "Дакинг душит — ослабьте."
             }
           ]
-        }
+        },
+        "fullDescription": "Efx AMBIENT создаёт большие пространства: Size и Decay задают масштаб, Damping убирает верх, Width расширяет образ. Pre-delay отделяет источник от хвоста, модуляция оживляет пространство. Задуман для эмбиента, кино и пэдов.",
+        "whyChoose": "Большие пространства и атмосфера: реверб для текстур.",
+        "bestFor": [
+          "Эмбиент и кино",
+          "Пэды и гитары",
+          "Вокал в глубине"
+        ],
+        "notFor": [
+          "Сухой близкий звук",
+          "Точная эмуляция залов"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Efx AMBIENT по официальному User Manual: Pre-delay, Size, Decay, Damping, Width, Modulation, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Большое пространство",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Источник в глубине.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Size и Decay выше, Pre-delay 30–40 мс: хвост длинный и чистый.",
+            "values": [
+              {
+                "control": "Size",
+                "value": "выше"
+              },
+              {
+                "control": "Decay",
+                "value": "выше"
+              },
+              {
+                "control": "Pre-delay",
+                "value": "30–40 мс"
+              }
+            ]
+          },
+          {
+            "title": "Тёмный хвост",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Мягкая атмосфера.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Damping выше: верх хвоста гаснет, звук теплее.",
+            "values": [
+              {
+                "control": "Damping",
+                "value": "выше"
+              },
+              {
+                "control": "Верх",
+                "value": "гаснет"
+              },
+              {
+                "control": "Характер",
+                "value": "тёплый"
+              }
+            ]
+          },
+          {
+            "title": "Широкое стерео",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Пространство вокруг.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Width выше и Modulation малая: хвост широкий и живой.",
+            "values": [
+              {
+                "control": "Width",
+                "value": "выше"
+              },
+              {
+                "control": "Modulation",
+                "value": "малая"
+              },
+              {
+                "control": "Хвост",
+                "value": "живой"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/efx-ambient/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Efx AMBIENT — атмосферный реверб-процессор. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-rev-intensity",
@@ -166731,13 +169611,109 @@
               "tooFar": "Перегрев на выходе — убавьте уровень."
             }
           ]
-        }
+        },
+        "fullDescription": "Rev INTENSITY строит реверб вокруг одного макроса Intensity: он связывает размер, затухание и характер. Pre-delay, Tone и Modulation уточняют результат. Быстрый способ получить нужное пространство без долгой настройки.",
+        "whyChoose": "Один макрос — всё пространство: быстрый современный реверб.",
+        "bestFor": [
+          "Вокал и инструменты",
+          "Микс",
+          "Быстрый старт"
+        ],
+        "notFor": [
+          "Точная эмуляция помещений",
+          "Реверб без модуляции"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Rev INTENSITY по официальному User Manual: Intensity, Pre-delay, Size, Decay, Tone, Modulation, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Умеренное пространство",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Источник в комнате.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Intensity около 40% и Pre-delay 20 мс: ощутимо, но не залито.",
+            "values": [
+              {
+                "control": "Intensity",
+                "value": "40%"
+              },
+              {
+                "control": "Pre-delay",
+                "value": "20 мс"
+              },
+              {
+                "control": "Пространство",
+                "value": "умеренное"
+              }
+            ]
+          },
+          {
+            "title": "Длинный хвост",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Пространство большое.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Intensity выше: размер и затухание растут вместе.",
+            "values": [
+              {
+                "control": "Intensity",
+                "value": "выше"
+              },
+              {
+                "control": "Хвост",
+                "value": "длинный"
+              },
+              {
+                "control": "Размер",
+                "value": "большой"
+              }
+            ]
+          },
+          {
+            "title": "Тон",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Хвост под материал.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Tone ниже для тёплого микса, выше для воздуха.",
+            "values": [
+              {
+                "control": "Tone",
+                "value": "по материалу"
+              },
+              {
+                "control": "Хвост",
+                "value": "в балансе"
+              },
+              {
+                "control": "Слух",
+                "value": "критерий"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "gem",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/rev-intensity/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Rev INTENSITY — современный реверб с макроконтролем. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-rev-lx-24",
@@ -166830,7 +169806,93 @@
               "tooFar": "Дакинг душит пространство — ослабьте глубину."
             }
           ]
-        }
+        },
+        "fullDescription": "Rev LX-24 воспроизводит цифровой реверб начала 80-х: характерный плотный хвост и мягкий верх. Decay и Pre-delay задают пространство, Bass и Treble — тон, Width — стерео. Diffusion меняет плотность ранних отражений.",
+        "whyChoose": "Классический цифровой реверб 80-х: плотный и узнаваемый.",
+        "bestFor": [
+          "Вокал и барабаны",
+          "Синты",
+          "Ретро-микс"
+        ],
+        "notFor": [
+          "Естественные малые комнаты",
+          "Современный прозрачный реверб"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Rev LX-24 по официальному User Manual: Pre-delay, Decay, Bass, Treble, Width, Diffusion, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Вокал 80-х",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Плотный узнаваемый хвост.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay средний, Pre-delay 20 мс, Treble чуть ниже.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "средний"
+              },
+              {
+                "control": "Pre-delay",
+                "value": "20 мс"
+              },
+              {
+                "control": "Treble",
+                "value": "ниже"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Комната вокруг удара.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay короче и Diffusion выше: плотная комната.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "короче"
+              },
+              {
+                "control": "Diffusion",
+                "value": "выше"
+              },
+              {
+                "control": "Комната",
+                "value": "плотная"
+              }
+            ]
+          },
+          {
+            "title": "Ширина",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Хвост шире.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Width выше: стерео-образ реверба расширяется.",
+            "values": [
+              {
+                "control": "Width",
+                "value": "выше"
+              },
+              {
+                "control": "Образ",
+                "value": "шире"
+              },
+              {
+                "control": "Моно",
+                "value": "проверка"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -166838,7 +169900,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/rev-lx-24/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Rev LX-24 — реверб в духе Lexicon 224. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-rev-plate-140",
@@ -166924,7 +169996,93 @@
               "tooFar": "Ультра-ширина в моно схлопывается — умерьте."
             }
           ]
-        }
+        },
+        "fullDescription": "Rev PLATE-140 моделирует пластинчатый реверб: плотный яркий хвост без ранних отражений комнаты. Pre-delay отдаляет источник, Decay задаёт длину, Damping убирает жёсткость верха. Классика для вокала и барабанов.",
+        "whyChoose": "Плотная пластина: яркий хвост для вокала и ударных.",
+        "bestFor": [
+          "Вокал",
+          "Барабаны",
+          "Гитары"
+        ],
+        "notFor": [
+          "Естественные комнаты",
+          "Очень длинные хвосты"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Rev PLATE-140 по официальному User Manual: Pre-delay, Decay, Damping, Width, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Вокал",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Голос в плотном хвосте.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Pre-delay 20–30 мс и Decay средний: разборчивость сохраняется.",
+            "values": [
+              {
+                "control": "Pre-delay",
+                "value": "20–30 мс"
+              },
+              {
+                "control": "Decay",
+                "value": "средний"
+              },
+              {
+                "control": "Слова",
+                "value": "слышны"
+              }
+            ]
+          },
+          {
+            "title": "Барабаны",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Яркий хвост на удар.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay короче и Damping ниже: пластина подчёркивает атаку.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "короче"
+              },
+              {
+                "control": "Damping",
+                "value": "ниже"
+              },
+              {
+                "control": "Атака",
+                "value": "ярче"
+              }
+            ]
+          },
+          {
+            "title": "Мягкая пластина",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Без жёсткости.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Damping выше: верх хвоста мягче.",
+            "values": [
+              {
+                "control": "Damping",
+                "value": "выше"
+              },
+              {
+                "control": "Верх",
+                "value": "мягкий"
+              },
+              {
+                "control": "Слух",
+                "value": "комфорт"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -166932,7 +170090,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/rev-plate-140/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Rev PLATE-140 — пластинчатый реверб. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-rev-spring-636",
@@ -167011,7 +170179,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Rev SPRING-636 воспроизводит пружинный реверб с характерным «дзынь» и узкой полосой. Decay и Tone задают длину и окрас, Tension меняет натяжение пружин. Классика гитарных усилителей и ретро-записей.",
+        "whyChoose": "Пружинный реверб: узнаваемый характер и узкая полоса.",
+        "bestFor": [
+          "Гитары",
+          "Ретро-вокал",
+          "Серф и рокабилли"
+        ],
+        "notFor": [
+          "Естественные большие пространства",
+          "Современный прозрачный реверб"
+        ],
+        "placement": "Insert на send-шине.",
+        "routing": "Send / insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Rev SPRING-636 по официальному User Manual: Pre-delay, Decay, Tone, Tension, Dry/Wet.",
+        "settings": [
+          {
+            "title": "Гитарный реверб",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Классический пружинный звук.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay средний и Tone по вкусу: хвост с характером.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "средний"
+              },
+              {
+                "control": "Tone",
+                "value": "по вкусу"
+              },
+              {
+                "control": "Характер",
+                "value": "пружина"
+              }
+            ]
+          },
+          {
+            "title": "Короткий",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Лёгкое пространство.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Decay короче: намёк на пружину без длинного хвоста.",
+            "values": [
+              {
+                "control": "Decay",
+                "value": "короче"
+              },
+              {
+                "control": "Пространство",
+                "value": "лёгкое"
+              },
+              {
+                "control": "Хвост",
+                "value": "короткий"
+              }
+            ]
+          },
+          {
+            "title": "Натяжение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Реверб",
+            "goal": "Другой окрас.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Tension меняет характер пружины: сравнивайте на одном материале.",
+            "values": [
+              {
+                "control": "Tension",
+                "value": "сравнение"
+              },
+              {
+                "control": "Окрас",
+                "value": "меняется"
+              },
+              {
+                "control": "Материал",
+                "value": "один"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -167019,7 +170273,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/rev-spring-636/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Rev SPRING-636 — пружинный реверб. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-bus-exciter-104",
@@ -167091,13 +170355,109 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Bus EXCITER-104 — два параллельных процесса: Big Bass добавляет низ и панч, Exciter — гармоники и воздух. У каждого свои Drive, Frequency и Mix, на выходе Wet Mix, Level и двухполосный shelf EQ. Обработка идёт параллельно, сухой сигнал остаётся целым.",
+        "whyChoose": "Большой низ и воздух параллельно: эксайтер для шины и микса.",
+        "bestFor": [
+          "Микс и группы",
+          "Бас и барабаны",
+          "Вокал и гитары"
+        ],
+        "notFor": [
+          "Прозрачная работа",
+          "Мастеринг без окраски"
+        ],
+        "placement": "Insert на шине/мастере.",
+        "routing": "Insert (bus).",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Bus EXCITER-104 по официальному User Manual: Big Bass (Drive, Frequency, Mix), Exciter (Harmonics 1.0–10.0, Frequency, Mix), Wet Mix, Level, Output EQ ±12 дБ, Solo на секцию.",
+        "settings": [
+          {
+            "title": "Большой низ",
+            "source": "Официальный User Manual Arturia",
+            "task": "Эксайтер",
+            "goal": "Низ крупнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Big Bass Drive умеренно, Frequency около 80 Гц, Mix по вкусу.",
+            "values": [
+              {
+                "control": "Big Bass Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Frequency",
+                "value": "80 Гц"
+              },
+              {
+                "control": "Mix",
+                "value": "по вкусу"
+              }
+            ]
+          },
+          {
+            "title": "Воздух",
+            "source": "Официальный User Manual Arturia",
+            "task": "Эксайтер",
+            "goal": "Верх ярче.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Exciter Harmonics 1.0–2.0: гармоники без резкости.",
+            "values": [
+              {
+                "control": "Harmonics",
+                "value": "1.0–2.0"
+              },
+              {
+                "control": "Frequency",
+                "value": "верх"
+              },
+              {
+                "control": "Резкость",
+                "value": "нет"
+              }
+            ]
+          },
+          {
+            "title": "Только низ",
+            "source": "Официальный User Manual Arturia",
+            "task": "Эксайтер",
+            "goal": "Без изменения верха.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Exciter выключен: работает только Big Bass.",
+            "values": [
+              {
+                "control": "Exciter",
+                "value": "выкл"
+              },
+              {
+                "control": "Big Bass",
+                "value": "вкл"
+              },
+              {
+                "control": "Верх",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
         "status": "workhorse",
         "chars": []
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/bus-exciter-104/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Bus EXCITER-104 — эксайтер и большой низ. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-dist-coldfire",
@@ -167190,7 +170550,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Dist COLDFIRE — творческая дисторшн на волновых функциях: Drive, Bias и Fold меняют форму искажения. Bias уводит в асимметрию, Fold добавляет складывание волны, Tone правит спектр. Звук может быть от плотного драйва до полностью сломанного.",
+        "whyChoose": "Волновая дисторшн: от драйва до сломанной текстуры.",
+        "bestFor": [
+          "Синты и барабаны",
+          "Бас-грязь",
+          "Саунд-дизайн"
+        ],
+        "notFor": [
+          "Прозрачная сатурация",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Dist COLDFIRE по официальному User Manual: Drive, Bias, Fold, Tone, Dry/Wet, Output.",
+        "settings": [
+          {
+            "title": "Плотный драйв",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Звук агрессивнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренно и Fold низко: плотность без слома.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Fold",
+                "value": "низко"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Сломанная текстура",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Звук неузнаваем.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Fold выше и Bias сдвинут: форма волны складывается.",
+            "values": [
+              {
+                "control": "Fold",
+                "value": "выше"
+              },
+              {
+                "control": "Bias",
+                "value": "сдвиг"
+              },
+              {
+                "control": "Текстура",
+                "value": "сломанная"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Бас рычит.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive и Tone ниже: грязь в середине, низ сохраняется.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "средне"
+              },
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Низ",
+                "value": "сохранён"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "medium",
@@ -167198,7 +170644,17 @@
         "chars": [
           "swiss"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/dist-coldfire/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Dist COLDFIRE — агрессивная волновая дисторшн. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-dist-opamp-21",
@@ -167284,7 +170740,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Dist OPAMP-21 моделирует перегруз операционного усилителя: сухой, резкий и плотный характер. Drive задаёт степень искажения, Tone правит верх, Mix оставляет исходный сигнал. Хорошо работает на барабанах и басу.",
+        "whyChoose": "Плотный транзисторный перегруз: сухой и резкий.",
+        "bestFor": [
+          "Барабаны и бас",
+          "Гитары",
+          "Синты"
+        ],
+        "notFor": [
+          "Ламповое тепло",
+          "Мягкая сатурация"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Dist OPAMP-21 по официальному User Manual: Drive, Tone, Dry/Wet, Output.",
+        "settings": [
+          {
+            "title": "Бочка",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Удар плотнее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive средний и Mix около 30%: грязь добавляется параллельно.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "средний"
+              },
+              {
+                "control": "Mix",
+                "value": "30%"
+              },
+              {
+                "control": "Плотность",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Бас",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Середина читается.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive выше и Tone ниже: характер слышен на малых системах.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "выше"
+              },
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Читаемость",
+                "value": "есть"
+              }
+            ]
+          },
+          {
+            "title": "Мягкий драйв",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Только характер.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive низко и Mix малый: почти прозрачно.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "низко"
+              },
+              {
+                "control": "Mix",
+                "value": "малый"
+              },
+              {
+                "control": "Прозрачность",
+                "value": "высокая"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -167292,7 +170834,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/dist-opamp-21/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Dist OPAMP-21 — дисторшн на операционном усилителе. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-dist-tube-culture",
@@ -167378,7 +170930,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Dist TUBE-CULTURE моделирует ламповый перегруз с мягким ограничением: Drive добавляет насыщение, Bias управляет асимметрией, Tone — спектром. Характер тёплый и музыкальный, вплоть до плотного фузза на высоких значениях.",
+        "whyChoose": "Ламповый перегруз: тёплый и музыкальный.",
+        "bestFor": [
+          "Гитары и бас",
+          "Вокал",
+          "Синты"
+        ],
+        "notFor": [
+          "Транзисторная резкость",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Dist TUBE-CULTURE по официальному User Manual: Drive, Bias, Tone, Dry/Wet, Output.",
+        "settings": [
+          {
+            "title": "Тёплый драйв",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Звук теплее.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive небольшой и Bias в центр: мягкая окраска.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "небольшой"
+              },
+              {
+                "control": "Bias",
+                "value": "центр"
+              },
+              {
+                "control": "Окраска",
+                "value": "мягкая"
+              }
+            ]
+          },
+          {
+            "title": "Фузз",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Плотная грязь.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive высоко и Bias выше: асимметрия даёт фуззовый характер.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "высоко"
+              },
+              {
+                "control": "Bias",
+                "value": "выше"
+              },
+              {
+                "control": "Характер",
+                "value": "фузз"
+              }
+            ]
+          },
+          {
+            "title": "Вокал",
+            "source": "Официальный User Manual Arturia",
+            "task": "Дисторшн",
+            "goal": "Голос с надрывом.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренно, Mix 20–30%: эффект, не разрушение.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Mix",
+                "value": "20–30%"
+              },
+              {
+                "control": "Голос",
+                "value": "цел"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -167386,7 +171024,17 @@
         "chars": [
           "color"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/dist-tube-culture/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Dist TUBE-CULTURE — ламповая дисторшн. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-arturia-tape-mello-fi",
@@ -167479,7 +171127,93 @@
               "tooFar": "—"
             }
           ]
-        }
+        },
+        "fullDescription": "Tape MELLO-FI превращает звук в старую ленту: Drive и Tone создают тёплую деградацию, Wow и Flutter добавляют нестабильность, Noise — шипение. Есть фильтр и Mix. Быстрый способ получить ретро-характер без сложной цепи.",
+        "whyChoose": "Лоу-фай лента: тепло, дрожание и шум в одном.",
+        "bestFor": [
+          "Лоу-фай и ретро",
+          "Сэмплы и лупы",
+          "Интро и переходы"
+        ],
+        "notFor": [
+          "Чистая цифровая работа",
+          "Мастеринг"
+        ],
+        "placement": "Insert на дорожке.",
+        "routing": "Insert.",
+        "controlStatus": "Documented parameter map",
+        "controlNote": "Параметры Tape MELLO-FI по официальному User Manual: Drive, Tone, Wow, Flutter, Noise, Filter, Dry/Wet, Output.",
+        "settings": [
+          {
+            "title": "Старая кассета",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лоу-фай",
+            "goal": "Звук из прошлого.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Drive умеренно, Wow/Flutter небольшие, Noise тихо.",
+            "values": [
+              {
+                "control": "Drive",
+                "value": "умеренно"
+              },
+              {
+                "control": "Wow/Flutter",
+                "value": "небольшие"
+              },
+              {
+                "control": "Noise",
+                "value": "тихо"
+              }
+            ]
+          },
+          {
+            "title": "Тёплый луп",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лоу-фай",
+            "goal": "Сэмпл звучит аналогово.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Tone ниже и Drive до мягкого насыщения.",
+            "values": [
+              {
+                "control": "Tone",
+                "value": "ниже"
+              },
+              {
+                "control": "Drive",
+                "value": "мягкое"
+              },
+              {
+                "control": "Характер",
+                "value": "аналог"
+              }
+            ]
+          },
+          {
+            "title": "Шипение",
+            "source": "Официальный User Manual Arturia",
+            "task": "Лоу-фай",
+            "goal": "Атмосфера плёнки.",
+            "status": "Curated starting point (documented parameters)",
+            "routing": "Insert на дорожке/шине.",
+            "settingsText": "Noise чуть выше: слышно в паузах, в миксе почти нет.",
+            "values": [
+              {
+                "control": "Noise",
+                "value": "чуть выше"
+              },
+              {
+                "control": "Паузы",
+                "value": "слышно"
+              },
+              {
+                "control": "Микс",
+                "value": "чисто"
+              }
+            ]
+          }
+        ]
       },
       "markers": {
         "level": "simple",
@@ -167488,7 +171222,17 @@
           "color",
           "unusual"
         ]
-      }
+      },
+      "official": {
+        "vendor": "Arturia",
+        "productPage": "https://www.arturia.com/products/software-effects/tape-mello-fi/",
+        "vendorSite": "https://www.arturia.com",
+        "manualHub": "https://www.arturia.com/products/software-effects/fx-collection/resources",
+        "referenceType": "Official product page and user manual (PDF)",
+        "verifiedOn": "2026-11-10",
+        "note": "Tape MELLO-FI — лоу-фай лента. Параметры сверены с официальным User Manual Arturia."
+      },
+      "unified": true
     },
     {
       "id": "auto-atkinson-advanced-modeling-llc-gateway",
@@ -403345,7 +407089,7 @@
     "plainCards": 1543,
     "plainControls": 7373,
     "markers": 1543,
-    "unifiedDepth": 1004,
+    "unifiedDepth": 1043,
     "markerLevels": {
       "simple": 787,
       "medium": 630,
@@ -403366,6 +407110,6 @@
     "webAuditedChains": 99,
     "researchSources": 27,
     "conditionalStepGuides": 353,
-    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1004/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
+    "mode": "Полная база v3.5.1: 365 курированных записей + 1178 авто-карточек из отчёта Cubase Pro 15 (312 с индивидуальными описаниями; единая глубина: 1043/1178), 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех 1543 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и облачный Groq Cloud (бесплатный тариф, API-ключ)."
   }
 }
