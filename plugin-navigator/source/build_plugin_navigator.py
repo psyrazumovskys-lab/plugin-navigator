@@ -5,7 +5,7 @@ from openpyxl.utils.cell import range_boundaries
 import json, re, html
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.5.1'
+APP_VERSION='3.6.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
