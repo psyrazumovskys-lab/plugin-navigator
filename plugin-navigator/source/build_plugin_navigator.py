@@ -5,7 +5,7 @@ from openpyxl.utils.cell import range_boundaries
 import json, re, html
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.8.0'
+APP_VERSION='3.9.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -620,6 +620,9 @@ PLACEMENT_RU = {
  'Вне audio chain или как host.': 'Вне цепочки обработки или как хост-программа.',
  'В самом начале цепи после editing.': 'В самом начале цепочки, после редактирования.',
  'Creative insert или parallel layer.': 'Творческий эффект в разрыв или параллельный слой.',
+ 'Post-fader send на surround-return-шину либо insert.': 'Посылом после фейдера на шину возврата surround либо в разрыв.',
+ 'Insert в Main Mix (или Main в Control Room).': 'В разрыв главного микса (Main) либо Main в контрольной комнате (Control Room).',
+ 'Send на aux (wet only).': 'Посылом на вспомогательную шину (aux), только обработанный сигнал (wet).',
 }
 ROUTING_RU = {
  'После corrective EQ либо до character EQ.': 'После исправляющего эквалайзера либо до окрашивающего.',
@@ -1553,9 +1556,32 @@ const TERMS={
  compressor:'Компрессор: уменьшает разницу между тихим и громким.',
  limiter:'Лимитер: не пускает пики выше заданного потолка.',
  meters:'Измерители: показывают уровень, громкость и спектр.',
- bypass:'Обход: плагин выключен, сигнал идёт мимо.',
+ bypass:'Обход: плагин выключен, сигнал идёт мимо.', aux:'Вспомогательная шина (aux): отдельный канал для посыла и обработки.',
+ stereo:'Стерео: два канала, левый и правый.',
+ surround:'Многоканальный звук вокруг слушателя (5.1, 7.1 и т. п.).',
+ ambisonics:'Амбайсоникс: формат объёмного звука для 360°.',
+ standalone:'Отдельная программа, а не плагин в DAW.',
+ drive:'Перегруз: поданный на вход сигнал с усилением.',
+ attack:'Атака: как быстро компрессор реагирует на начало звука.',
+ release:'Восстановление: как быстро компрессор отпускает сигнал.',
+ amount:'Количество обработки, глубина эффекта.',
+ gain:'Усиление: уровень сигнала до или после обработки.',
+ headroom:'Запас по уровню до потолка.',
+ input:'Вход плагина, сигнал до обработки.',
+ output:'Выход плагина, сигнал после обработки.',
+ 'level-match':'Сравнение на равной громкости: включённый и выключенный плагин звучат одинаково громко.',
+ utility:'Служебный инструмент для работы, а не для окраски.',
+ amp:'Усилитель: усилитель гитары или баса.',
+ 'de-esser':'Де-эссер: смягчает резкие «с» и «ш».',
+ artifacts:'Артефакты: слышимые побочные звуки обработки.',
+ delay:'Дилей: повтор сигнала с задержкой.',
+ repeats:'Повторы: количество повторов дилея.',
+ compression:'Компрессия: выравнивание громкости.',
+ tone:'Тон: общий характер и окраска звука.',
+ quad:'Квадро: четыре канала звука.',
+ live:'Живой режим: обработка в реальном времени, без большой задержки.',
 };
-const TERM_RE=/(?<![A-Za-z])(insert|send|return|wet|dry|post-fader|pre-fader|parallel|bus|master|stem|sidechain|corrective|character|clipping|limiting|saturation|oversampling|lookahead|monitoring|export|mono|render|chain|dynamics|transient|phase|reverb|compressor|limiter|meters|bypass)(?![A-Za-z])/gi;
+const TERM_RE=/(?<![A-Za-z])(insert|send|return|wet|dry|post-fader|pre-fader|parallel|bus|master|stem|sidechain|corrective|character|clipping|limiting|saturation|oversampling|lookahead|monitoring|export|mono|render|chain|dynamics|transient|phase|reverb|compressor|limiter|meters|bypass|aux|stereo|surround|ambisonics|standalone|drive|attack|release|amount|gain|headroom|input|output|utility|amp|de-esser|artifacts|delay|repeats|compression|tone|quad|live)(?![A-Za-z])/gi;
 function termify(html){return String(html||'').replace(TERM_RE,m=>{const k=m.toLowerCase(),hint=TERMS[k];return hint?`<abbr class="term" title="${esc(hint)}">${m}</abbr>`:m})}
 function glossaryHTML(){return `<details class="glossary"><summary>Что значат термины в этих пояснениях</summary><dl>${Object.entries(TERMS).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>`}
 
