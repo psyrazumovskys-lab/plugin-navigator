@@ -195,6 +195,17 @@ for marker in (
     "console.groq.com/keys",
     "Groq Cloud · быстрый облачный, бесплатный тариф",
     "ИИ GROQ CLOUD",
+    # 3.9.1: четвёртый движок — Google Gemini и ключи нового формата AQ.
+    "aiGeminiChat",
+    "aiGeminiPing",
+    "aiGeminiError",
+    "aiGeminiPersist",
+    "aiGeminiKeyValue",
+    "generativelanguage.googleapis.com/v1beta/models",
+    "x-goog-api-key",
+    "aistudio.google.com/apikey",
+    "Google Gemini · бесплатный тариф, ключ AQ.",
+    "Ключ нового формата начинается с <b>AQ.</b>",
     # 3.3.1: длина «Авто» и чистка списка моделей Groq.
     "Авто · ИИ сам решает",
     "orpheus|allam",
@@ -223,7 +234,7 @@ assert "Ollama" in OLLAMA_REPORT and "3.9.0" in OLLAMA_REPORT
 
 print(
     json.dumps(
-        {"status": "PASS", "version": "3.9.0", "model": MODEL_ID, "ollama": True},
+        {"status": "PASS", "version": "3.9.1", "model": MODEL_ID, "ollama": True},
         ensure_ascii=False,
     )
 )

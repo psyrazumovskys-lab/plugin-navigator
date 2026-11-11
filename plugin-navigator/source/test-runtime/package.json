@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "node ui-test-v2.js && node picker-test.js",
+    "test": "node ui-test-v2.js && node picker-test.js && node gemini-test.js",
     "test:browser": "node browser-smoke-test.js"
   },
   "keywords": [],
