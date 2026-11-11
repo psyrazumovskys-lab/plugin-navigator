@@ -77,6 +77,16 @@ assert necessity=={'start':197,'conditional':110,'creative':34,'monitor':12}
 assert DB['coverage']['conditionalStepGuides']==353
 assert all(c.get('preflight') for c in DB['chains'])
 
+# «Чем заменить» в шагах цепочек: пул из карточек отчёта по роли и источнику.
+_alts=[s for c in DB['chains'] for s in c['steps'] if s.get('alt')]
+assert len(_alts)>=300, len(_alts)
+assert sum(len(s['alt']) for s in _alts)>=4000
+assert all(len(set(s['alt']))==len(s['alt']) for s in _alts), 'дубли в заменах'
+_auto_names={p['name'] for p in DB['plugins'] if p.get('autoCard')}
+assert all(n in _auto_names for s in _alts for n in s['alt'])
+assert all(n not in {x['name'] for c in DB['chains'] if s in c['steps'] for x in c['steps']} for s in _alts for n in s['alt']), 'замена уже стоит в этой цепочке'
+print({'alt_steps': len(_alts), 'alt_pairs': sum(len(s['alt']) for s in _alts), 'alt_cards': len({n for s in _alts for n in s['alt']})})
+
 # Readability: sufficient contrast for core text/muted text using WCAG formula.
 def rgb(h): return tuple(int(h[i:i+2],16)/255 for i in (1,3,5))
 def lum(h):
