@@ -5,6 +5,7 @@ from __future__ import annotations
 
 from html import escape
 from pathlib import Path
+import json
 import re
 
 ROOT = Path(__file__).resolve().parent
@@ -12,6 +13,24 @@ DIST = ROOT.parent / "current"  # готовые файлы: plugin-navigator/cu
 SOURCE = DIST / "Plugin_Navigator_User_Guide_RU.md"
 OUTPUT = DIST / "Plugin_Navigator_User_Guide_RU.html"
 GUIDE_VERSION = "3.9.1"
+
+
+def sync_versions(markdown: str, version: str) -> str:
+    """Подставляет текущую версию и имена файлов: инструкция не устаревает."""
+    markdown = re.sub(r"^# Plugin Navigator [\d.]+ — инструкция пользователя$",
+                      f"# Plugin Navigator {version} — инструкция пользователя", markdown, count=1, flags=re.M)
+    markdown = re.sub(r"Plugin_Navigator_Full_v[\d.]+\.(html|txt)",
+                      lambda m: f"Plugin_Navigator_Full_v{version}.{m.group(1)}", markdown)
+    markdown = re.sub(r"Plugin_Navigator_Full_v[\d.]+(_Windows_x64\.(?:zip|exe))",
+                      lambda m: f"Plugin_Navigator_Full_v{version}{m.group(1)}", markdown)
+    markdown = re.sub(r"версию [\d.]+ или новее", f"версию {version} или новее", markdown)
+    markdown = re.sub(r"(?<![\d.])([\d]+\.[\d]+\.[\d]+)(?= или новее)", version, markdown)
+    return markdown
+
+
+def current_version() -> str:
+    data = json.loads((ROOT / "plugin_navigator_database.json").read_text(encoding="utf-8"))
+    return str(data["version"])
 
 
 def inline(text: str) -> str:
@@ -106,7 +125,10 @@ def render(markdown: str) -> tuple[str, list[tuple[str, str]]]:
 
 
 def main() -> None:
-    content, toc = render(SOURCE.read_text(encoding="utf-8"))
+    version = current_version()
+    markdown = sync_versions(SOURCE.read_text(encoding="utf-8"), version)
+    SOURCE.write_text(markdown, encoding="utf-8")
+    content, toc = render(markdown)
     toc_html = "\n".join(
         f'<a href="#{ident}"><span>{index}</span>{inline(title)}</a>'
         for index, (ident, title) in enumerate(toc, 1)
