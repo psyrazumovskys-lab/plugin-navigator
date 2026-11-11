@@ -640,7 +640,7 @@ ROUTING_RU = {
  'Send, parallel или отдельный printed layer.': 'Посылом, параллельно или отдельной записанной дорожкой.',
  'После phase/EQ, до clipping/limiting.': 'После фазы и эквалайзера, до клиппинга и лимитера.',
  'До dynamics и tonal processing.': 'В начале цепочки, до работы с динамикой и тоном.',
- 'Не является VST/AU/AAX insert. Работает отдельно в Safari на macOS.': 'Это не плагин для дорожки: программа работает отдельно, в Safari на macOS.',
+ 'Не является VST/AU/AAX insert. Работает отдельно в Safari на macOS.': 'Не является VST/AU/AAX-плагином: это отдельная программа, работает в Safari на macOS.',
 }
 
 
@@ -1320,7 +1320,14 @@ for _p in plugins:
             if _s and _s not in _srcs: _srcs.append(_s)
         if _srcs:
             _p['where']='Чаще всего: '+', '.join(_srcs[:6])+('. ' if len(_srcs)>6 else '.')
-        _p['note']=''
+        _nt=_g.get('notFor') or ''
+        if isinstance(_nt,(list,tuple)): _nt='; '.join(str(x) for x in _nt if x)
+        _nt=str(_nt).strip()
+        if not _nt: _nt=(_g.get('controlNote') or '').strip()
+        if not _nt:
+            _tech=_g.get('techniques') or []
+            _nt=_tech[0] if _tech else ''
+        _p['note']=_nt or 'Названия ручек сверяйте с окном плагина.'
     _p['where']=_ru_where(_p.get('where'))
     for _k,_d in (('placement',PLACEMENT_RU),('routing',ROUTING_RU)):
         _v=(_g.get(_k) or '').strip()

@@ -21,9 +21,9 @@ soup = BeautifulSoup(first.decode("utf-8"), "html.parser")
 assert soup.html.get("lang") == "ru"
 assert f"Plugin Navigator {GUIDE_VERSION}" in soup.title.string
 assert not soup.select("script[src], link[rel=stylesheet]")
-assert len(soup.select("article h2")) == 24
-assert len(soup.select("nav a")) == 24
-assert len({h.get("id") for h in soup.select("article h2")}) == 24
+assert len(soup.select("article h2")) == 25
+assert len(soup.select("nav a")) == 25
+assert len({h.get("id") for h in soup.select("article h2")}) == 25
 assert all(soup.select_one(a.get("href")) for a in soup.select("nav a"))
 text = soup.get_text(" ", strip=True)
 for token in (
