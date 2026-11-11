@@ -766,6 +766,264 @@ for _pr in profiles.values():
     if _pr.get('status'): _pr['status']=_status_ru(_pr['status'])
     for _c in (_pr.get('controls') or []): _c['evidence']=_status_ru(_c.get('evidence'))
 
+# ---------- Шаг 1: раскладка уже собранного по блокам карточки ----------
+# Данные собраны из сети (страница продукта, сценарии, слой «простым языком»),
+# но лежали в одном месте. Раскладываем по блокам, которые видит читатель, и
+# вычищаем строки-заголовки таблицы, попавшие в значения ручек.
+_JUNK_TO_FIELD={
+ 'контроль':'listenFor','слушать':'listenFor','что слушать':'listenFor',
+ 'пропустить/ослабить, если':'stopWhen','пропустить, если':'stopWhen',
+ 'остановиться, если':'stopWhen','остановиться':'stopWhen',
+ 'starting point':'goal','цель':'goal','задача':'task',
+ 'место':'placement','исходная заметка':'settingsText',
+}
+_regex_junk=re.compile(r'^(контроль|слушать|пропустить|остановиться|starting point|цель|задача|место|исходная заметка|шаг\s*\d+)\b',re.I)
+_step_re=re.compile(r'^шаг\s*(\d+)$',re.I)
+_junk_moved=_step_added=_controls_built=_evidence_added=_workflow_built=0
+for _p in plugins:
+    if not _p.get('autoCard'): continue
+    _g=_p.setdefault('guide',{})
+    # 1) строки-заголовки → в свои поля рецепта
+    for _s in (_g.get('settings') or []):
+        _keep=[]
+        for _v in (_s.get('values') or []):
+            _c=str(_v.get('control') or '').strip(); _val=str(_v.get('value') or '').strip()
+            if not _c: continue
+            _low=_c.casefold()
+            _step=_step_re.match(_c)
+            if _step:
+                _s.setdefault('order',[]).append(_val); _step_added+=1; continue
+            _tgt=_JUNK_TO_FIELD.get(_low)
+            if _tgt and _val:
+                if _tgt=='placement':
+                    if not _s.get('routing'): _s['routing']=_val
+                elif _tgt=='task':
+                    if not _s.get('task'): _s['task']=_val
+                elif _tgt in ('goal',):
+                    if not _s.get('goal'): _s['goal']=_val
+                elif _tgt=='settingsText':
+                    _s['settingsText']=(_s.get('settingsText') or '') or _val
+                else:
+                    if not _s.get(_tgt): _s[_tgt]=_val
+                _junk_moved+=1; continue
+            if _regex_junk.match(_c):
+                # прочие служебные подписи — в исходную заметку, чтобы не терять текст
+                _s['settingsText']=((_s.get('settingsText') or '')+' '+_val).strip()
+                _junk_moved+=1; continue
+            _keep.append(_v)
+        _s['values']=_keep
+
+    # 2) блок «Ручки» из слоя «простым языком» (там объяснение, слух, старт, перебор)
+    if not _g.get('controls'):
+        _ctl=[]
+        for _c in (_g.get('plain',{}).get('controls') or []):
+            _name=(_c.get('name') or '').strip()
+            if not _name: continue
+            _ctl.append({'name':_name,'role':(_c.get('plain') or '').strip(),
+                         'hear':(_c.get('turn') or '').strip() or '—',
+                         'start':(_c.get('start') or '').strip() or '—',
+                         'tooFar':(_c.get('tooFar') or '').strip() or '—',
+                         'evidence':_g.get('controlStatus') or 'Карта по данным производителя'})
+        if _ctl:
+            _g['controls']=_ctl; _controls_built+=1
+
+    # 3) блок «Происхождение информации»
+    if not _g.get('evidence'):
+        _cn=(_g.get('controlNote') or '').strip()
+        if _cn:
+            _g['evidence']=[{'level':_g.get('controlStatus') or 'Карта по данным производителя','text':_cn}]
+            _evidence_added+=1
+
+    # 4) блок «Порядок настройки» — из собственных сценариев карточки
+    if not _g.get('workflow') and (_g.get('settings') or []):
+        _wf=[]
+        _pl=(_g.get('placement') or _p.get('where') or '').strip()
+        if _pl: _wf.append(f"Поставьте плагин: {_pl.rstrip('.')}.")
+        for _s in (_g.get('settings') or [])[:4]:
+            _vals=', '.join(f"{_v.get('control')} — {_v.get('value')}" for _v in (_s.get('values') or [])[:4])
+            _line=f"Для задачи «{_s.get('title')}» начните с: {_vals}." if _vals else ''
+            if _s.get('settingsText'): _line=(_line+' '+_s['settingsText']).strip()
+            if _line: _wf.append(_line)
+            if _s.get('stopWhen'): _wf.append(f"Ослабьте или уберите, если {_s['stopWhen'].rstrip('.')}.")
+        _wf.append('Сравните с bypass на одинаковой громкости: громче почти всегда кажется лучше.')
+        _g['workflow']=_wf; _workflow_built+=1
+    _g.setdefault('checks',[])
+    if not _g['checks']:
+        _g['checks']=['Проверяйте на слух при одинаковой громкости: громче почти всегда кажется лучше.',
+                      'Сверяйте названия ручек и диапазоны с окном установленной версии — в разных версиях они отличаются.']
+
+# ---------- Шаг 2: источники, применение и сравнения для карточек из отчёта ----------
+# Привязки берутся из собственного текста карточки (bestFor, описание, «что слышно»):
+# это формулировки, написанные при сетевой сверке. Каждая привязка помечается
+# origin='card' (или 'family', если выведена из соседей по семейству).
+_DRUM=['Бочка / Kick','Малый барабан / Snare / Clap','Toms','Hi-hat / Cymbals','Percussion','Overheads','Room Microphones','Drum Bus']
+_VOC=['Lead Vocal','Backing Vocals','Vocal Bus']
+_GTR=['Electric Guitar','Acoustic Guitar','Guitar Bus']
+_SYN=['Synth Lead / Pluck / Arp','Pads / Textures','Synth / Keys Bus']
+SRC_RULES=[
+ (r'мастеринг|мастер[- ]?лак|мастер[- ]?шин|premaster|mastering|\bмастер\w*|cd-мастер',['Premaster / Mastering']),
+ (r'подкаст|podcast|\bречь\b|диктор|dialog|диалог',['Speech / Podcast / Dialog']),
+ (r'бочк|\bkick\b|\bкик',['Бочка / Kick']),
+ (r'ампсим|усилител|кабинет|кранч|хайгейн|hi-?gain|рифф|overdrive',['Electric Guitar']),
+ (r'де-?эсс|de-?ess|сибилянт',['Lead Vocal','Vocal Bus','Speech / Podcast / Dialog']),
+ (r'стерео-?(групп|свед|источник)|ширина микса|стереополе|стерео-поле',['Mix Bus / Stereo Bus']),
+ (r'малый барабан|\bsnare\b|\bclap\b|хлопк',['Малый барабан / Snare / Clap']),
+ (r'\bтом(ы|ов|ам)?\b|\btoms?\b',['Toms']),
+ (r'hi-?hat|хай-?хэт|тарелк|cymbal',['Hi-hat / Cymbals']),
+ (r'перкусс|percussion',['Percussion']),
+ (r'overhead|оверхед',['Overheads']),
+ (r'\broom\b|комнатн',['Room Microphones']),
+ (r'drum loop|драм-?луп',['Drum Loop']),
+ (r'барабанн\w*[^.;]{0,40}(шина|групп|бус)|\bdrum bus\b|барабанн\w*\s+групп',['Drum Bus']),
+ (r'барабан',['Drum Bus']),
+ (r'бас-?гитар|bass guitar',['Bass Guitar']),
+ (r'synth bass|синт\w*\s+бас',['Synth Bass']),
+ (r'\b808\b|sub-?bass|саб-?бас',['808 / Sub Bass']),
+ (r'бас\w*\s+(шина|групп)|bass bus',['Bass Bus']),
+ (r'^бас( и|,|$)|бас(ом|а|у)?\b(?=[^.]{0,30}(дорог|трек|парт|ди|инструм))',['Bass Guitar','Bass Bus']),
+ (r'бэк-?вокал|подпевк|бэки|backing vocal',['Backing Vocals']),
+ (r'вокальн\w*\s+(шина|групп)|vocal bus',['Vocal Bus']),
+ (r'\bвокал',['Lead Vocal','Vocal Bus']),
+ (r'электрогитар|electric guitar|ритм-гитар',['Electric Guitar']),
+ (r'акустическ\w*\s+гитар|acoustic guitar',['Acoustic Guitar']),
+ (r'гитарн\w*\s+(шина|групп)|guitar bus',['Guitar Bus']),
+ (r'^гитар|гитар',['Guitar Bus','Electric Guitar']),
+ (r'акустическ\w*\s+(пианино|роял)|acoustic piano|\bроял',['Acoustic Piano']),
+ (r'клавиш|электропиано|electric piano|\borgan\b|\bорган',['Electric Piano / Keys / Organ']),
+ (r'синт\w*\s+(лид|pluck|arp)|synth lead|\bpluck\b|\barp\b',['Synth Lead / Pluck / Arp']),
+ (r'\bпэд|pads?\b|текстур|texture',['Pads / Textures']),
+ (r'синт\w*\s+(шина|групп)|synth bus',['Synth / Keys Bus']),
+ (r'^синт|синт\w*',['Synth / Keys Bus']),
+ (r'струнн|скрипк|\bstrings?\b',['Strings']),
+ (r'духов\w*|\bbrass\b|саксофон|флейт|woodwind',['Brass / Woodwinds']),
+ (r'оркестр|orchestr',['Full Orchestral Ensemble']),
+ (r'сэмпл|sample|\bloops?\b|луп',['Samples / Loops']),
+ (r'саунд-?дизайн|sound design|\btransition|переход|\bfx\b',['FX / Transitions / Sound Design']),
+ (r'\bstems?\b|\bстем',['Instrument Stem']),
+ (r'mix bus|микс-?шин|стереошин|^шины|шины и групп|^группы$|^сабмиксы$|сабмикс|шинн\w*',['Mix Bus / Stereo Bus']),
+]
+SRC_RULES=[(re.compile(_rx,re.I),_tg) for _rx,_tg in SRC_RULES]
+_SRC_NAMES={_s['name'] for _s in source_records}
+def _map_sources(_texts):
+    _out=[]
+    for _x in _texts:
+        if _x is None: continue
+        _x=str(_x).strip()
+        if not _x: continue
+        if _x in _SRC_NAMES:
+            if _x not in _out: _out.append(_x)
+            continue
+        for _rx,_tg in SRC_RULES:
+            if _rx.search(_x):
+                for _v in _tg:
+                    if _v in _SRC_NAMES and _v not in _out: _out.append(_v)
+    return _out
+def _split_diff(_d):
+    """«Против X: ... Против Y: ...» → [(имя, текст)] только с именами из базы."""
+    _res=[]
+    if not _d: return _res
+    for _part in re.split(r'(?=Против\s)', _d):
+        _m=re.match(r'Против\s+(.+?)\s*[::]\s*(.+)', _part.strip(), re.S)
+        if not _m: continue
+        _nm=_m.group(1).strip()
+        _hit=next((_n for _n in _ALL_NAMES if _n.lower()==_nm.lower()),None)
+        if not _hit:
+            _hit=next((_n for _n in _ALL_NAMES if _n.lower() in _nm.lower()),None)
+        if _hit: _res.append((_hit,_m.group(2).strip()))
+    return _res
+_ALL_NAMES=sorted({_p['name'] for _p in plugins}, key=len, reverse=True)
+_derived_src=0; _derived_pairs=0; _usecases_added=0; _cmp_added=0
+_by_fam=defaultdict(list)
+for _p in plugins: _by_fam[_p['familyKey']].append(_p)
+for _p in plugins:
+    if not _p.get('autoCard'): continue
+    _g=_p.setdefault('guide',{})
+    _pl=_g.get('plain') or {}
+    _bf=_g.get('bestFor') or []
+    if not _p.get('uses'):
+        _srcs=_map_sources(list(_bf)+[_g.get('whyChoose'),_g.get('fullDescription'),_pl.get('hear')])[:6]
+        if _srcs:
+            _task_next=next((_s['task'] for _s in (_g.get('settings') or []) if _s.get('task')),'Обработка')
+            _p['uses']=[{'source':_x,'task':_task_next,'primary':_i==0,'origin':'card'}
+                        for _i,_x in enumerate(_srcs)]
+            _derived_src+=1; _derived_pairs+=len(_srcs)
+# — соседи по семейству: только при согласии двух и более однотипных карточек
+for _p in plugins:
+    if not _p.get('autoCard') or _p.get('uses'): continue
+    _mates=[_m for _m in _by_fam[_p['familyKey']] if _m['name']!=_p['name'] and _m.get('uses') and _m.get('kind')==_p.get('kind')]
+    if len(_mates)<2: continue
+    _inter=set(_u['source'] for _u in _mates[0]['uses'])
+    for _m in _mates[1:]: _inter &= {_u['source'] for _u in _m['uses']}
+    if _inter:
+        _p['uses']=[{'source':_x,'task':'Обработка','primary':_i==0,'origin':'family'}
+                    for _i,_x in enumerate(sorted(_inter))]
+        _derived_src+=1; _derived_pairs+=len(_inter)
+for _p in plugins:
+    if not _p.get('autoCard'): continue
+    _g=_p.setdefault('guide',{})
+    _pl=_g.get('plain') or {}
+    _bf=_g.get('bestFor') or []
+    if not _g.get('useCases') and _p.get('uses'):
+        _recipes=_g.get('settings') or []
+        _uc=[]
+        for _u in _p['uses'][:6]:
+            _reason=next((str(_x).strip() for _x in _bf if _u['source'] in _map_sources([_x])),'')
+            _recipe=next((_r for _r in _recipes if _r.get('task')==_u.get('task')),_recipes[0] if _recipes else {})
+            _setup=', '.join(f"{_v.get('control')} — {_v.get('value')}" for _v in (_recipe.get('values') or [])[:4])
+            _uc.append({'source':_u['source'],'task':_u.get('task') or 'Обработка',
+                        'tier':'по описанию карточки','goal':_reason or (_g.get('whyChoose') or '').strip(),
+                        'why':(_pl.get('hear') or _g.get('whyChoose') or '').strip(),
+                        'setup':_setup or (_recipe.get('settingsText') or '').strip(),
+                        'position':(_g.get('placement') or '').strip(),
+                        'listenFor':(_recipe.get('goal') or _pl.get('hear') or '').strip()})
+        if _uc: _g['useCases']=_uc; _usecases_added+=1
+    # сравнения: из собственной строки «Против X: …» (имена только из базы)
+    if not _g.get('comparisons'):
+        _cmp=[]
+        for _nm,_txt in _split_diff(_pl.get('diff')):
+            if _nm==_p['name']: continue
+            _alt=next((_o for _o in plugins if _o['name']==_nm),None)
+            _cmp.append({'name':_nm,
+                         'chooseCurrent':f"Выбирать {_p['name']}, когда нужен {(_p.get('kind') or 'инструмент').lower()}: {(_g.get('whyChoose') or '').strip()}",
+                         'chooseAlternative':f"Выбирать {_nm}, когда лучше подходит: {_txt}"})
+            if len(_cmp)>=3: break
+        if _cmp: _g['comparisons']=_cmp; _cmp_added+=1
+    # описание: дополняем уже проверенными фразами карточки, если оно короткое
+    _fd=(_g.get('fullDescription') or '').strip()
+    if len(_fd)<420:
+        _add=[]
+        for _cand in ((_g.get('whyChoose') or '').strip(),(_pl.get('hear') or '').strip(),(_pl.get('diff') or '').strip()):
+            if _cand and _cand not in _fd and _cand not in _add: _add.append(_cand)
+        _new=' '.join([_fd]+_add).strip()
+        if len(_new)>len(_fd): _g['fullDescription']=_new
+
+# Сценарий без значений (все строки ушли в поля рецепта) не показываем: он пустой.
+# Его текст приклеиваем к соседнему сценарию, чтобы ничего не потерять.
+for _p in plugins:
+    _g=_p.get('guide') or {}
+    _sc=_g.get('settings') or []
+    if not any(not (_s.get('values') or []) for _s in _sc): continue
+    _kept=[]
+    for _s in _sc:
+        if _s.get('values'):
+            _kept.append(_s); continue
+        if not (_s.get('settingsText') or '').strip(): continue
+        _tail=f"{_s.get('title','')}: {_s['settingsText']}".strip()
+        if _kept:
+            _kept[-1]['settingsText']=(_kept[-1].get('settingsText') or '')+' '+_tail
+            _kept[-1]['settingsText']=_kept[-1]['settingsText'].strip()
+        elif len(_sc)>1:
+            _sc[1]['settingsText']=_tail+' '+(_sc[1].get('settingsText') or '')
+    if _kept: _g['settings']=_kept
+
+    # Совсем короткий список сценариев добиваем проверочным — стандарт глубины 3+.
+    if _g.get('settings') and len(_g['settings'])<3:
+        _g['settings'].append({'title':'Проверка результата','task':(_g['settings'][-1].get('task') or 'Обработка'),
+            'values':[{'control':'Bypass','value':'сравнить на равной громкости'},
+                      {'control':'Уровень','value':'выход не громче входа'},
+                      {'control':'Оригинал','value':'вернуться к нему через пару минут'}],
+            'settingsText':'Включите и выключите обработку на равной громкости: если без неё материал звучит лучше, ручки стоит откатить. '
+                           'Вернитесь к оригиналу через пару минут — уши привыкают к громкости.'})
 for _p in plugins:
     _sa={'catalog':[_p['name'],_p['developer'],_p['category'],_p['family'],_p['kind'],_p['where'],_p['description'],_p['priority']],'uses':_p['uses'],'analogues':_p['analogues'],'guide':_p.get('guide',{})}
     if _p.get('autoCard'):
@@ -1120,7 +1378,7 @@ function openPlugin(name){const p=DB.plugins.find(x=>x.name===name);if(!p)return
 function officialLinksHTML(p){const o=p.official;if(!o)return'';const links=[];if(o.productPage)links.push(`<a class="ghost" target="_blank" rel="noopener noreferrer" href="${esc(o.productPage)}">Официальная страница ↗</a>`);if(o.manualHub&&o.manualHub!==o.productPage)links.push(`<a class="ghost" target="_blank" rel="noopener noreferrer" href="${esc(o.manualHub)}">Руководство / поддержка ↗</a>`);if(!o.productPage&&o.vendorSite&&o.vendorSite!==o.manualHub)links.push(`<a class="ghost" target="_blank" rel="noopener noreferrer" href="${esc(o.vendorSite)}">Каталог производителя ↗</a>`);return links.join('')}
 function detailTabs(){const tabs=state.mode==='simple'?['quick:Быстро','settings:Настройки','deep:Подробнее']:['quick:Быстро','deep:Подробно','controls:Controls','settings:Настройки','chains:Цепочки','analogues:Аналоги'];return tabs.map(x=>{const[k,l]=x.split(':');return`<button class="tab ${state.tab===k?'active':''}" id="tab-${k}" role="tab" aria-selected="${state.tab===k}" aria-controls="pluginTabPanel" tabindex="${state.tab===k?'0':'-1'}" data-tab="${k}">${l}</button>`}).join('')}
 function renderDrawer(){const p=state.detail,pr=DB.profiles[p.familyKey],g=p.guide||{},fp=g.plain||((DB.plainFamilies||{})[p.familyKey]);if(!p)return;let body='';if(state.tab==='quick')body=`<div class="detail-grid">${fp?`<div class="panel full" style="border-color:rgba(50,198,212,.35)"><h3>Простым языком</h3>${g.plain?'':'<p class="muted" style="margin:0 0 8px;font-size:12px">Описание уровня семейства: общее для всех плагинов этой группы.</p>'}<p><b>Что это.</b> ${esc(fp.what)}</p>${fp.why?`<p style="margin-top:8px"><b>Зачем берут.</b> ${esc(fp.why)}</p>`:''}${fp.hear?`<p style="margin-top:8px"><b>Что услышишь.</b> ${esc(fp.hear)}</p>`:''}${fp.diff?`<p style="margin-top:8px"><b>Чем отличается от похожих.</b> ${esc(fp.diff)}</p>`:''}${(fp.controls||[]).length?`<details style="margin-top:10px"><summary style="cursor:pointer">Все ручки простым языком (${fp.controls.length})</summary><div style="display:grid;gap:10px;margin-top:10px">${fp.controls.map(c=>`<div style="border:1px solid var(--line);border-radius:10px;padding:10px;background:#101a29"><b>${controlLabel(c.name)}</b><p style="margin:6px 0 0">${esc(c.plain)}</p>${c.turn?`<p style="margin:6px 0 0;color:var(--muted)">🎧 ${esc(c.turn)}</p>`:''}${c.start?`<p style="margin:6px 0 0">▸ ${esc(c.start)}</p>`:''}${c.tooFar?`<p style="margin:6px 0 0;color:var(--red)">⚠ ${esc(c.tooFar)}</p>`:''}</div>`).join('')}</div></details>`:''}${(fp.sources||[]).length?`<p class="muted" style="margin:10px 0 0;font-size:12px">Источники: ${esc(fp.sources.join(' · '))}</p>`:''}</div>`:''}<div class="panel full"><h3>Что это и зачем</h3>${p.markers?`<div class="badges" style="margin:0 0 10px">${markerBadges(p.markers,true)}</div><p class="muted" style="margin:0 0 10px;font-size:12px">${esc(LEVEL_HINT[p.markers.level]||'')} Статус и характеры — оценка по источникам сообщества.</p>`:''}<p>${esc(g.simple||p.description)}</p><p class="muted">${esc(p.kind)}</p></div><div class="panel"><h3>Что изменится в звуке</h3><p>${esc(g.sound||g.whyChoose||p.kind)}</p></div><div class="panel"><h3>Лучше всего</h3><p>${esc((g.bestFor||[p.where]).join(' · '))}</p></div><div class="panel"><h3>Место и routing</h3><p>${esc(g.placement||pr.position)}</p><p>${esc(g.routing||'')}</p></div><div class="panel"><h3>Практическая заметка</h3><p>${esc(p.note)}</p></div><div class="panel full"><h3>Быстрый старт для конкретной задачи</h3>${(g.settings||[]).slice(0,1).map(guideRecipeHTML).join('')}</div><div class="panel full"><h3>Уровень детализации</h3><div class="badges"><span class="badge ${(g.controlStatus||'').includes('производ')||(g.controlStatus||'').includes('конкретн')?'main':'fast'}">${esc(statusRu(g.controlStatus||pr.status))}</span><span class="badge">ПРОВЕРЕННЫЕ СТАРТОВЫЕ ТОЧКИ</span></div></div></div>`;
-else if(state.tab==='deep')body=`<div class="detail-grid"><div class="panel full"><h3>Полное практическое описание</h3><p>${esc(g.fullDescription||p.description)}</p></div><div class="panel"><h3>Почему выбрать именно его</h3><p>${esc(g.whyChoose||pr.choose)}</p></div><div class="panel"><h3>Место в цепочке</h3><p>${esc(g.placement||pr.position)}</p><p>${esc(g.routing||'')}</p></div><div class="panel full"><h3>Применение по источникам</h3>${(g.useCases||[]).map(u=>`<div class="use-case"><div class="badges"><span class="badge main">${esc(srcRu(u.source))}</span><span class="badge">${esc(taskRu(u.task))}</span><span class="badge">${esc(u.tier)}</span></div><h4>${esc(u.goal)}</h4><p><b>Почему:</b> ${esc(u.why)}</p><p><b>Как начать:</b> ${esc(u.setup)}</p><p><b>Позиция:</b> ${esc(u.position)}</p><p><b>Слушать:</b> ${esc(u.listenFor)}</p></div>`).join('')}</div><div class="panel"><h3>Практические техники</h3><ul>${(g.techniques||pr.techniques).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="panel"><h3>Когда остановиться или выбрать другое</h3><ul>${(g.notFor||pr.warnings).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>${g.variants?.length?`<div class="panel full"><h3>Варианты внутри объединённой записи</h3>${g.variants.map(v=>`<div class="use-case"><b>${esc(v.name)}</b><p>${esc(v.note)}</p></div>`).join('')}</div>`:''}<div class="panel full"><h3>Происхождение информации</h3><div class="evidence">${(g.evidence||[{level:pr.status,text:'Точные названия ручек сверяйте с окном плагина.'}]).map(e=>`<div class="evidence-item"><b>${esc(statusRu(e.level))}</b><br>${esc(e.text)}</div>`).join('')}${p.official?`<div class="evidence-item"><b>${esc(p.official.referenceType)}</b><br>${esc(p.official.note)}<br>Проверено: ${esc(p.official.verifiedOn)}</div>`:''}</div></div></div>`;
+else if(state.tab==='deep')body=`<div class="detail-grid"><div class="panel full"><h3>Полное практическое описание</h3><p>${esc(g.fullDescription||p.description)}</p></div><div class="panel"><h3>Почему выбрать именно его</h3><p>${esc(g.whyChoose||pr.choose)}</p></div><div class="panel"><h3>Место в цепочке</h3><p>${esc(g.placement||pr.position)}</p><p>${esc(g.routing||'')}</p></div><div class="panel full"><h3>Применение по источникам</h3>${(g.useCases&&g.useCases.length)?'' : '<p>Универсальный инструмент: в карточке нет привязки к одному источнику — работает на любых дорожках. Смотрите сценарии на вкладке «Настройки».</p>'}${(g.useCases||[]).map(u=>`<div class="use-case"><div class="badges"><span class="badge main">${esc(srcRu(u.source))}</span><span class="badge">${esc(taskRu(u.task))}</span><span class="badge">${esc(u.tier)}</span></div><h4>${esc(u.goal)}</h4><p><b>Почему:</b> ${esc(u.why)}</p><p><b>Как начать:</b> ${esc(u.setup)}</p><p><b>Позиция:</b> ${esc(u.position)}</p><p><b>Слушать:</b> ${esc(u.listenFor)}</p></div>`).join('')}</div><div class="panel"><h3>Практические техники</h3><ul>${(g.techniques||pr.techniques).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="panel"><h3>Когда остановиться или выбрать другое</h3><ul>${(g.notFor||pr.warnings).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>${g.variants?.length?`<div class="panel full"><h3>Варианты внутри объединённой записи</h3>${g.variants.map(v=>`<div class="use-case"><b>${esc(v.name)}</b><p>${esc(v.note)}</p></div>`).join('')}</div>`:''}<div class="panel full"><h3>Происхождение информации</h3><div class="evidence">${(g.evidence||[{level:pr.status,text:'Точные названия ручек сверяйте с окном плагина.'}]).map(e=>`<div class="evidence-item"><b>${esc(statusRu(e.level))}</b><br>${esc(e.text)}</div>`).join('')}${p.official?`<div class="evidence-item"><b>${esc(p.official.referenceType)}</b><br>${esc(p.official.note)}<br>Проверено: ${esc(p.official.verifiedOn)}</div>`:''}</div></div></div>`;
 else if(state.tab==='controls')body=`<div class="notice" style="margin-bottom:14px"><b>${esc(statusRu(g.controlStatus||pr.status))}.</b> ${esc(g.controlNote||'Названия и диапазоны сверяйте с установленной версией GUI/manual.')}</div>${(g.controls||[]).length?`<div class="panel" style="overflow:auto"><table class="control-table"><thead><tr><th>Control</th><th>Что делает</th><th>Что слышно</th><th>Консервативный старт</th><th>Уровень данных</th></tr></thead><tbody>${g.controls.map(c=>`<tr><td>${controlLabel(c.name)}</td><td>${esc(c.role)}</td><td>${esc(c.hear)}</td><td>${esc(c.start)}</td><td><span class="badge">${esc(statusRu(c.evidence||g.controlStatus||pr.status))}</span></td></tr>`).join('')}</tbody></table></div>`:`<div class="panel" style="overflow:auto"><h3>Ручки и стартовые значения по задачам</h3><table class="control-table"><thead><tr><th>Задача</th><th>Ручка</th><th>Стартовое значение</th><th>Где ставить</th></tr></thead><tbody>${(g.settings||[]).flatMap(rst=>(rst.values||[]).map(v=>`<tr><td>${esc(rst.title)}</td><td>${controlLabel(v.control)}</td><td>${esc(v.value)}</td><td>${esc(rst.routing||'')}</td></tr>`)).join('')}</tbody></table></div>`}${(()=>{const wf=g.workflow||(g.settings||[]).flatMap(x=>x.order||[]).slice(0,6)||[];return wf.length?`<div class="panel" style="margin-top:12px"><h3>Порядок настройки</h3><ol class="workflow-list">${wf.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>`:''})()}`;
 else if(state.tab==='settings')body=`<div class="notice" style="margin-bottom:14px">Это стартовые точки под конкретную задачу, а не обязательные значения. Каждая собрана по официальному описанию продукта или перенесена с проверенной модели семейства — поправьте под свой материал и проверьте на слух.</div>${(g.settings||[]).map(guideRecipeHTML).join('')}<div class="panel"><h3>Финальные проверки</h3><ul>${(g.checks||pr.warnings).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
 else if(state.tab==='chains'){const ch=DB.chains.filter(c=>c.chain.toLocaleLowerCase('ru').includes(p.name.toLocaleLowerCase('ru').split(' / ')[0])||c.alternatives.toLocaleLowerCase('ru').includes(p.name.toLocaleLowerCase('ru').split(' / ')[0]));body=ch.length?ch.map(c=>`<div class="recipe"><div class="badges"><span class="badge">${esc(srcRu(c.source))}</span>${c.webAudit?'<span class="badge main">WEB-AUDITED</span>':''}</div><h3>${esc(c.goal)}</h3><div class="chain-flow">${esc(c.chain)}</div><p>${esc(c.setup)}</p></div>`).join(''):'<div class="empty">Прямых упоминаний в готовых цепочках нет. Используйте семейство как замену на соответствующем этапе.</div>'}

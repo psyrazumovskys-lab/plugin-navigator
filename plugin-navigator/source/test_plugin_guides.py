@@ -156,10 +156,15 @@ print({
 known_categories = {p['category'] for p in curated}
 UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
                   'placement', 'routing', 'controlStatus', 'controlNote', 'settings', 'techniques'}
+# 3.6.0, шаги 1+2: к гайду добавлены блоки карточки — ручки с ролями, порядок настройки,
+# проверки, происхождение, применение по источникам и сравнения. Они не обязательны
+# у каждой карточки (у универсальных инструментов нет привязки к источнику), но
+# других ключей быть не должно.
+UNI_EXTRA_KEYS = {'controls', 'workflow', 'evidence', 'checks', 'useCases', 'comparisons'}
 for plugin in auto:
     _gk = set(plugin.get('guide', {}).keys())
     if plugin.get('unified'):
-        assert _gk == UNI_GUIDE_KEYS, plugin['name']
+        assert UNI_GUIDE_KEYS <= _gk <= (UNI_GUIDE_KEYS | UNI_EXTRA_KEYS), plugin['name']
     else:
         assert _gk == {'plain'}, plugin['name']
     _pl = plugin['guide']['plain']
