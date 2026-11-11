@@ -267320,9 +267320,9 @@
             "chooseAlternative": "Выбирать LAxLimit4, когда лучше подходит: LAxLimit — чистый лимитер с ручным управлением, FinalLoud3 — автоматический привод к LUFS-цели."
           },
           {
-            "name": "Limiter",
+            "name": "LIMITER",
             "chooseCurrent": "Выбирать FinalLoud3, когда нужен мастеринг / bus: Громкость под цель и потолок без ручных расчётов.",
-            "chooseAlternative": "Выбирать Limiter, когда лучше подходит: LIMITER — мастеринг со вкусом (NRG/PCH), FinalLoud3 — метрологическая точность целей."
+            "chooseAlternative": "Выбирать LIMITER, когда лучше подходит: LIMITER — мастеринг со вкусом (NRG/PCH), FinalLoud3 — метрологическая точность целей."
           },
           {
             "name": "dpMeter5",
@@ -268857,9 +268857,9 @@
         ],
         "comparisons": [
           {
-            "name": "Limiter",
+            "name": "LIMITER",
             "chooseCurrent": "Выбирать LAxLimit4, когда нужен компрессор / лимитер / гейт: Точный лимитер мастера: характер, транзиенты и True Peak.",
-            "chooseAlternative": "Выбирать Limiter, когда лучше подходит: LIMITER — подсказки и NRG/PCH-энхансеры, LAxLimit4 — инженерный фокус на алиазинге и True-Peak."
+            "chooseAlternative": "Выбирать LIMITER, когда лучше подходит: LIMITER — подсказки и NRG/PCH-энхансеры, LAxLimit4 — инженерный фокус на алиазинге и True-Peak."
           },
           {
             "name": "Elephant",
