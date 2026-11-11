@@ -220,22 +220,22 @@ CATEGORY_SOUND = {
 }
 
 TASK_META = {
-    'Очистка / repair': ('Уменьшить техническую проблему без слышимой потери полезного сигнала.', 'Слушайте паузы, согласные и хвосты; остановитесь при metallic/watery artifacts.', 'Первым insert до EQ, saturation и upward compression.'),
-    'Фаза / стерео': ('Согласовать слои и сохранить устойчивый центр.', 'Проверяйте фундамент, transient и mono; не максимизируйте correlation вслепую.', 'До dynamics и tonal processing.'),
-    'Gate / expander': ('Ослабить bleed/noise, сохранив тихие полезные события.', 'Проверяйте ghost notes, начало и естественный хвост.', 'После грубой очистки, до тяжёлой compression.'),
-    'EQ / тон': ('Исправить конфликт или сформировать tonal balance.', 'Слушайте источник в полном миксе и делайте level-matched bypass.', 'Corrective EQ рано; character EQ после dynamics по задаче.'),
-    'Channel strip / macro': ('Быстро получить связный рабочий tone.', 'Проверяйте каждый модуль bypass и общий output.', 'Основная track/bus chain; не обязаны работать все modules.'),
-    'Компрессия / уровень': ('Стабилизировать envelope, громкость или punch.', 'Следите за transient, groove, дыханием и восстановлением GR.', 'После corrective EQ либо до character EQ.'),
-    'Транзиенты': ('Изменить соотношение attack и sustain.', 'Сравнивайте peak level и тело источника, не только click.', 'До/после compressor — выбрать лучший порядок.'),
-    'Низ / фундамент': ('Сделать low end стабильнее и переводимее.', 'Проверяйте phase, mono, headroom и маленькие speakers.', 'После phase/EQ, до clipping/limiting.'),
-    'Сатурация / цвет': ('Добавить harmonics, density или выраженный character.', 'Сравнивайте при одинаковом Output; слушайте low-mid и harsh верх.', 'До compressor для реакции, после для finishing density.'),
-    'Amp / cabinet / pedal': ('Сформировать amp/cab tone и articulation.', 'Проверяйте input calibration, gain, cab и low-end conflict.', 'Source/amp stage до corrective post-EQ.'),
-    'Модуляция / ширина': ('Добавить движение или stereo width.', 'Проверяйте mono, correlation и устойчивость центра.', 'Часто send/parallel, после основной tonal/dynamic обработки.'),
-    'Delay / echo': ('Добавить rhythmic repeats и глубину.', 'Слушайте groove, окончания фраз и feedback peaks.', 'Обычно post-fader send, 100% wet return.'),
-    'Reverb / пространство': ('Создать глубину и связать источник с пространством.', 'Слушайте diction, mud, длину хвоста и переход аккордов.', 'Обычно post-fader send, 100% wet return.'),
-    'Creative FX': ('Создать отдельный слышимый texture/effect.', 'Сохраняйте dry source и контролируйте feedback/peaks.', 'Send, parallel или отдельный printed layer.'),
-    'Limiter / clipper': ('Контролировать короткие пики или финальный ceiling.', 'Слушайте cymbals, consonants, snare и low end.', 'В конце processing chain; meter после limiter.'),
-    'Контроль / анализ': ('Проверить level, spectrum, stereo и translation.', 'Не гонитесь за одной цифрой; сравнивайте релевантные секции.', 'Последним в Monitoring; не печатать в export.'),
+    'Очистка / repair': ('Уменьшить техническую проблему без слышимой потери полезного сигнала.', 'Слушайте паузы, согласные и хвосты; остановитесь при metallic/watery artifacts.', 'Первым в разрыв дорожки (insert), до эквалайзера, сатурации и подтягивания тихих мест.'),
+    'Фаза / стерео': ('Согласовать слои и сохранить устойчивый центр.', 'Проверяйте фундамент, transient и mono; не максимизируйте correlation вслепую.', 'В начале цепочки, до работы с динамикой и тоном.'),
+    'Gate / expander': ('Ослабить bleed/noise, сохранив тихие полезные события.', 'Проверяйте ghost notes, начало и естественный хвост.', 'После грубой чистки, до сильной компрессии.'),
+    'EQ / тон': ('Исправить конфликт или сформировать tonal balance.', 'Слушайте источник в полном миксе и делайте level-matched bypass.', 'Исправляющий эквалайзер — в начале, окрашивающий — после динамики, по задаче.'),
+    'Channel strip / macro': ('Быстро получить связный рабочий tone.', 'Проверяйте каждый модуль bypass и общий output.', 'Основная цепочка дорожки или шины; не все модули обязаны работать.'),
+    'Компрессия / уровень': ('Стабилизировать envelope, громкость или punch.', 'Следите за transient, groove, дыханием и восстановлением GR.', 'После исправляющего эквалайзера либо до окрашивающего.'),
+    'Транзиенты': ('Изменить соотношение attack и sustain.', 'Сравнивайте peak level и тело источника, не только click.', 'До или после компрессора — выбрать лучший порядок на слух.'),
+    'Низ / фундамент': ('Сделать low end стабильнее и переводимее.', 'Проверяйте phase, mono, headroom и маленькие speakers.', 'После фазы и эквалайзера, до клиппинга и лимитера.'),
+    'Сатурация / цвет': ('Добавить harmonics, density или выраженный character.', 'Сравнивайте при одинаковом Output; слушайте low-mid и harsh верх.', 'До компрессора — чтобы она реагировала; после — для плотности на финише.'),
+    'Amp / cabinet / pedal': ('Сформировать amp/cab tone и articulation.', 'Проверяйте input calibration, gain, cab и low-end conflict.', 'Сначала усилитель и кабинет, потом исправляющий эквалайзер.'),
+    'Модуляция / ширина': ('Добавить движение или stereo width.', 'Проверяйте mono, correlation и устойчивость центра.', 'Часто посылом (send) или параллельно, после основной работы с тоном и динамикой.'),
+    'Delay / echo': ('Добавить rhythmic repeats и глубину.', 'Слушайте groove, окончания фраз и feedback peaks.', 'Обычно посылом (send) после фейдера; возврат на 100% обработанный (wet).'),
+    'Reverb / пространство': ('Создать глубину и связать источник с пространством.', 'Слушайте diction, mud, длину хвоста и переход аккордов.', 'Обычно посылом (send) после фейдера; возврат на 100% обработанный (wet).'),
+    'Creative FX': ('Создать отдельный слышимый texture/effect.', 'Сохраняйте dry source и контролируйте feedback/peaks.', 'Посылом, параллельно или отдельной записанной дорожкой.'),
+    'Limiter / clipper': ('Контролировать короткие пики или финальный ceiling.', 'Слушайте cymbals, consonants, snare и low end.', 'В самом конце цепочки; измеритель — после лимитера.'),
+    'Контроль / анализ': ('Проверить level, spectrum, stereo и translation.', 'Не гонитесь за одной цифрой; сравнивайте релевантные секции.', 'В конце, в режиме прослушивания; в экспорт не идёт.'),
 }
 
 
@@ -245,15 +245,16 @@ def _sentence(text):
 
 
 def _routing_for(task, category):
+    """Как плагин подключается к сигналу — обычными словами, термин в скобках."""
     if task in TASK_META:
         return TASK_META[task][2]
     if category in ('Delay', 'Reverb'):
-        return 'Post-fader Send/Return; return обычно 100% wet.'
+        return 'Обычно посылом (send) после фейдера; возврат на 100% обработанный (wet).'
     if category == 'Metering и utility':
-        return 'Monitoring после финального limiter; исключить из export.'
+        return 'Не в разрыв: в конце цепочки для контроля; в экспорт не идёт.'
     if category == 'Instruments':
-        return 'Source / Instrument перед audio inserts.'
-    return 'Insert на source track или bus по задаче.'
+        return 'Инструмент — в начале цепочки дорожки, до обработки звука.'
+    return 'В разрыв дорожки (insert) или шины — по задаче.'
 
 
 def _parse_settings(text, fallback_values):
