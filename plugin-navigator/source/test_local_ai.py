@@ -242,7 +242,7 @@ assert "Ollama" in OLLAMA_REPORT and "3.9.0" in OLLAMA_REPORT
 
 print(
     json.dumps(
-        {"status": "PASS", "version": "3.9.1", "model": MODEL_ID, "ollama": True},
+        {"status": "PASS", "version": "3.10.0", "model": MODEL_ID, "ollama": True},
         ensure_ascii=False,
     )
 )
