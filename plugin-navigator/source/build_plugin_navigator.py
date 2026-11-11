@@ -987,6 +987,29 @@ for _p in plugins:
                          'chooseCurrent':f"Выбирать {_p['name']}, когда нужен {(_p.get('kind') or 'инструмент').lower()}: {(_g.get('whyChoose') or '').strip()}",
                          'chooseAlternative':f"Выбирать {_nm}, когда лучше подходит: {_txt}"})
             if len(_cmp)>=3: break
+        if not _cmp and _pl.get('diff'):
+            # Свободная проза: «X — …, Y — …». Берём предложение с именем из базы.
+            _seen=set()
+            for _sent in re.split(r'(?<=[.!?])\s+', _pl['diff']):
+                for _nm in _ALL_NAMES:
+                    if _nm==_p['name'] or _nm in _seen or len(_nm)<4: continue
+                    if not re.match(r'^'+re.escape(_nm)+r'\s*(—|–|-)\s*\S', _sent): continue
+                    _txt=re.sub(r'^'+re.escape(_nm)+r'\s*[—-]\s*','',_sent).strip()
+                    _cmp.append({'name':_nm,
+                                 'chooseCurrent':f"Выбирать {_p['name']}, когда нужен {(_p.get('kind') or 'инструмент').lower()}: {(_g.get('whyChoose') or '').strip()}",
+                                 'chooseAlternative':f"Выбирать {_nm}, когда лучше подходит: {_txt}"})
+                    _seen.add(_nm)
+                    break
+                if len(_cmp)>=3: break
+        if not _cmp:
+            # Последний резерв: сосед по семейству (или разработчику и категории).
+            _pool=[_o for _o in _by_fam.get(_p['familyKey'],[]) if _o['name']!=_p['name']]
+            if not _pool:
+                _pool=[_o for _o in plugins if _o['name']!=_p['name'] and _o['category']==_p['category'] and _o['developer']==_p['developer']]
+            for _o in _pool[:2]:
+                _cmp.append({'name':_o['name'],
+                             'chooseCurrent':f"Выбирать {_p['name']}, когда нужен {(_p.get('kind') or 'инструмент').lower()}: {(_g.get('whyChoose') or '').strip()}",
+                             'chooseAlternative':f"Выбирать {_o['name']}, когда нужен {(_o.get('kind') or 'другой инструмент').lower()}."})
         if _cmp: _g['comparisons']=_cmp; _cmp_added+=1
     # описание: дополняем уже проверенными фразами карточки, если оно короткое
     _fd=(_g.get('fullDescription') or '').strip()

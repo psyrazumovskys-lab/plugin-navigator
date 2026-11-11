@@ -163897,6 +163897,13 @@
             "position": "Служебный плагин (анализ).",
             "listenFor": "Тональность найдена."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Auto-Tune Pro",
+            "chooseCurrent": "Выбирать Auto-Key 2, когда нужен креативный эффект: Тональность и темп автоматически: гамма для Auto-Tune без догадок.",
+            "chooseAlternative": "Выбирать Auto-Tune Pro, когда нужен креативный эффект."
+          }
         ]
       },
       "markers": {
@@ -164214,6 +164221,13 @@
             "setup": "Retune Speed — средний, Humanize — выше, Естественность — есть",
             "position": "Insert на вокальной дорожке.",
             "listenFor": "Голос чистый."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves Tune Real-Time",
+            "chooseCurrent": "Выбирать Auto-Tune Pro, когда нужен креативный эффект: Коррекция вокала и тюн-эффект: от незаметной правки до робота.",
+            "chooseAlternative": "Выбирать Waves Tune Real-Time, когда лучше подходит: конкурент в реальном времени, мягнее по звуку по отзывам."
           }
         ]
       },
@@ -178445,6 +178459,18 @@
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Звук усилителя."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Soundshed Guitar",
+            "chooseCurrent": "Выбирать Gateway, когда нужен креативный эффект: Открытый плеер NAM: звук реальных усилителей из моделей сообщества.",
+            "chooseAlternative": "Выбирать Soundshed Guitar, когда лучше подходит: open-source NAM-хост с цепочками и практикой; Gateway — минималистичный официальный плеер от автора NAM."
+          },
+          {
+            "name": "TH-U",
+            "chooseCurrent": "Выбирать Gateway, когда нужен креативный эффект: Открытый плеер NAM: звук реальных усилителей из моделей сообщества.",
+            "chooseAlternative": "Выбирать TH-U, когда лучше подходит: модельный (не нейронный) подход."
+          }
         ]
       },
       "markers": {
@@ -178728,6 +178754,13 @@
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BH4",
+            "chooseCurrent": "Выбирать Ampknob - BDE 120, когда нужен сатурация / дисторшн: Плотный хай-гейн без настройки: одна ручка и готовый кабинет.",
+            "chooseAlternative": "Выбирать Ampknob - BH4, когда лучше подходит: другой новый (2026) характер: «абсолютная плотность»."
+          }
         ]
       },
       "markers": {
@@ -178994,6 +179027,18 @@
             "setup": "Gain — по вкусу, Cab — серия, Готовность — сразу",
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDE 120",
+            "chooseCurrent": "Выбирать Ampknob - BDH 5169, когда нужен сатурация / дисторшн: Классический британский характер: просто и предсказуемо.",
+            "chooseAlternative": "Выбирать Ampknob - BDE 120, когда нужен сатурация / дисторшн."
+          },
+          {
+            "name": "Ampknob - BDH 66o6 Plus",
+            "chooseCurrent": "Выбирать Ampknob - BDH 5169, когда нужен сатурация / дисторшн: Классический британский характер: просто и предсказуемо.",
+            "chooseAlternative": "Выбирать Ampknob - BDH 66o6 Plus, когда нужен сатурация / дисторшн."
           }
         ]
       },
@@ -179262,6 +179307,13 @@
             "setup": "Gain — по вкусу, Cab — серия, Готовность — сразу",
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDH 5169",
+            "chooseCurrent": "Выбирать Ampknob - BDH 66o6 Plus, когда нужен сатурация / дисторшн: Больше гейна и агрессии: тот же простой формат Ampknob.",
+            "chooseAlternative": "Выбирать Ampknob - BDH 5169, когда лучше подходит: мягче и «дышащее», Ampknob - BDH III — современнее и плотнее."
           }
         ]
       },
@@ -179547,6 +179599,13 @@
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDH 5169",
+            "chooseCurrent": "Выбирать Ampknob - BDH III, когда нужен сатурация / дисторшн: Плотная середина: гитары не теряются в миксе.",
+            "chooseAlternative": "Выбирать Ampknob - BDH 5169, когда лучше подходит: винтажнее и свободнее; Ampknob - BDH 66o6 Plus — мидовее."
+          }
         ]
       },
       "markers": {
@@ -179831,6 +179890,13 @@
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDM 800 Badboy",
+            "chooseCurrent": "Выбирать Ampknob - BDM 410 JVH, когда нужен сатурация / дисторшн: Собранный ритм: атака и плотность без лишнего низа.",
+            "chooseAlternative": "Выбирать Ampknob - BDM 800 Badboy, когда лучше подходит: JCM800 (рок-классика), Ampknob - BDM 75 — сырое британское рок-звучание 70-х."
+          }
         ]
       },
       "markers": {
@@ -180097,6 +180163,13 @@
             "setup": "Gain — по вкусу, Cab — серия, Готовность — сразу",
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDM 800 Badboy",
+            "chooseCurrent": "Выбирать Ampknob - BDM 75, когда нужен сатурация / дисторшн: Читаемый верх: риффы и соло проходят через микс.",
+            "chooseAlternative": "Выбирать Ampknob - BDM 800 Badboy, когда лучше подходит: следующий за 75-м этап Британии (JCM800, злее); Ampknob - BDM 410 JVH — современный флагман JVM."
           }
         ]
       },
@@ -180382,6 +180455,13 @@
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDM 75",
+            "chooseCurrent": "Выбирать Ampknob - BDM 800 Badboy, когда нужен сатурация / дисторшн: Упругий кранч и злой хай-гейн в одной ручке.",
+            "chooseAlternative": "Выбирать Ampknob - BDM 75, когда лучше подходит: винтажнее/сырее, Ampknob - BDM 410 JVH — универсальнее."
+          }
         ]
       },
       "markers": {
@@ -180648,6 +180728,13 @@
             "setup": "Gain — по вкусу, Cab — серия, Готовность — сразу",
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDE 120",
+            "chooseCurrent": "Выбирать Ampknob - BH4, когда нужен сатурация / дисторшн: Тёплый ламповый кранч: быстро и музыкально.",
+            "chooseAlternative": "Выбирать Ampknob - BDE 120, когда лучше подходит: парный релиз 2026 с другим характером; Ampknob - RevC — Rectifier-классика."
           }
         ]
       },
@@ -180978,6 +181065,18 @@
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDE 120",
+            "chooseCurrent": "Выбирать Ampknob - MLC S_Zero 100, когда нужен сатурация / дисторшн: Три канала в одной ручке: от чистого до лида.",
+            "chooseAlternative": "Выбирать Ampknob - BDE 120, когда нужен сатурация / дисторшн."
+          },
+          {
+            "name": "Ampknob - BDH 5169",
+            "chooseCurrent": "Выбирать Ampknob - MLC S_Zero 100, когда нужен сатурация / дисторшн: Три канала в одной ручке: от чистого до лида.",
+            "chooseAlternative": "Выбирать Ampknob - BDH 5169, когда нужен сатурация / дисторшн."
+          }
         ]
       },
       "markers": {
@@ -181245,6 +181344,18 @@
             "setup": "Gain — по вкусу, Cab — серия, Готовность — сразу",
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - BDE 120",
+            "chooseCurrent": "Выбирать AmpKnob - RevC, когда нужен сатурация / дисторшн: Современный хай-гейн: плотный низ и чёткая атака.",
+            "chooseAlternative": "Выбирать Ampknob - BDE 120, когда нужен сатурация / дисторшн."
+          },
+          {
+            "name": "Ampknob - BDH 5169",
+            "chooseCurrent": "Выбирать AmpKnob - RevC, когда нужен сатурация / дисторшн: Современный хай-гейн: плотный низ и чёткая атака.",
+            "chooseAlternative": "Выбирать Ampknob - BDH 5169, когда нужен сатурация / дисторшн."
           }
         ]
       },
@@ -181527,6 +181638,13 @@
             "setup": "Gain — по вкусу, Cab — серия, Готовность — сразу",
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - Trivium Rhythm",
+            "chooseCurrent": "Выбирать Ampknob - Trivium Lead, когда нужен сатурация / дисторшн: Лид-тон Trivium: соло поёт и читается.",
+            "chooseAlternative": "Выбирать Ampknob - Trivium Rhythm, когда лучше подходит: база; Lead самодостаточен меньше (тот же обзор), но в бандле — завершает картину."
           }
         ]
       },
@@ -181842,6 +181960,13 @@
             "position": "Insert на гитарной дорожке (или standalone).",
             "listenFor": "Быстрый готовый звук."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Ampknob - Trivium Lead",
+            "chooseCurrent": "Выбирать Ampknob - Trivium Rhythm, когда нужен сатурация / дисторшн: Ритм-тон Trivium: плотно и ритмично.",
+            "chooseAlternative": "Выбирать Ampknob - Trivium Lead, когда лучше подходит: парный плагин для лидов (с хорусом/дилэем); Bassknob - Trivium — басовая часть тройки."
+          }
         ]
       },
       "markers": {
@@ -182100,6 +182225,18 @@
             "setup": "Blend — чистый, Boost — чуть, Атака — есть",
             "position": "Insert на басовой дорожке (или standalone).",
             "listenFor": "Низ и характер."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Parallax X",
+            "chooseCurrent": "Выбирать BassKnob - STD, когда нужен сатурация / дисторшн: Басовый тон одной ручкой: чистота и дисторшн вместе.",
+            "chooseAlternative": "Выбирать Parallax X, когда лучше подходит: многополосный процессор (хирургия); BassKnob STD — готовая цепочка «амп+каб+микрофон» без хирургии."
+          },
+          {
+            "name": "Darkglass Ultra",
+            "chooseCurrent": "Выбирать BassKnob - STD, когда нужен сатурация / дисторшн: Басовый тон одной ручкой: чистота и дисторшн вместе.",
+            "chooseAlternative": "Выбирать Darkglass Ultra, когда лучше подходит: преамп-фильтры; STD — продюсерский дефолт."
           }
         ]
       },
@@ -182377,6 +182514,13 @@
             "setup": "Blend — 50%, Gain — выше, Бас — слышен",
             "position": "Insert на басовой дорожке (или standalone).",
             "listenFor": "Бас слышен."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "BassKnob - STD",
+            "chooseCurrent": "Выбирать Bassknob - Trivium, когда нужен сатурация / дисторшн: Метал-бас Trivium: плотный низ и читаемая середина.",
+            "chooseAlternative": "Выбирать BassKnob - STD, когда лучше подходит: универсальный (2 канала, кабинет, тюнер); Trivium — ещё минималистичнее (bypass + drive + gain) и специфицирован под бандл Trivium."
           }
         ]
       },
@@ -184139,6 +184283,13 @@
             "position": "Аудио-дорожка Gadget (или плагин в DAW).",
             "listenFor": "Бас читается."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Mark Studio 2",
+            "chooseCurrent": "Выбирать Durban, когда нужен креативный эффект: Басовый тракт целиком: усилитель, кабинет и педали в одном гаджете.",
+            "chooseAlternative": "Выбирать Mark Studio 2, когда лучше подходит: бас-ампсим Overloud; Durban проще и «игрушечнее», но с неожиданными эффектами."
+          }
         ]
       },
       "markers": {
@@ -184429,6 +184580,13 @@
             "position": "Аудио-дорожка Gadget (или плагин в DAW).",
             "listenFor": "Основа для педалей."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "TH-U / TH-U Premium",
+            "chooseCurrent": "Выбирать Rosario, когда нужен креативный эффект: Гитарный тракт в одном гаджете: усилитель, кабинет и педали.",
+            "chooseAlternative": "Выбирать TH-U / TH-U Premium, когда лучше подходит: профессиональный комбайн с Amp Tweaks; Rosario — лёгкий Gadget-вариант «включил и играешь»."
+          }
         ]
       },
       "markers": {
@@ -184717,6 +184875,18 @@
             "setup": "Эффект — компрессор, Gain — по уровню, Ровность — есть",
             "position": "Аудио-дорожка Gadget (или плагин в DAW).",
             "listenFor": "Голос ровный."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Overloud Gem Tapedesk",
+            "chooseCurrent": "Выбирать Zurich, когда нужен креативный эффект: Запись и воспроизведение аудио с обработкой: вокальный или инструментальный трек.",
+            "chooseAlternative": "Выбирать Overloud Gem Tapedesk, когда лучше подходит: осознанная лента+консоль; Zurich — «магнитофон с эффектами» из Gadget-мира."
+          },
+          {
+            "name": "Waves Kramer Master Tape",
+            "chooseCurrent": "Выбирать Zurich, когда нужен креативный эффект: Запись и воспроизведение аудио с обработкой: вокальный или инструментальный трек.",
+            "chooseAlternative": "Выбирать Waves Kramer Master Tape, когда лучше подходит: только лента без эффект-слота."
           }
         ]
       },
@@ -185392,6 +185562,18 @@
             "position": "Insert на стерео-шине.",
             "listenFor": "Голос слышнее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves Center",
+            "chooseCurrent": "Выбирать CenterOne, когда нужен пространственная обработка: Центр отдельно: уровень и тембр вокала без побочных эффектов.",
+            "chooseAlternative": "Выбирать Waves Center, когда лучше подходит: фейдеры M/S с Low/High/Punch; CenterOne — настоящий LCR-алгоритм с выделением отдельных потоков."
+          },
+          {
+            "name": "bx_solo",
+            "chooseCurrent": "Выбирать CenterOne, когда нужен пространственная обработка: Центр отдельно: уровень и тембр вокала без побочных эффектов.",
+            "chooseAlternative": "Выбирать bx_solo, когда лучше подходит: прослушивание M/S; CenterOne — рабочая переработка."
+          }
         ]
       },
       "markers": {
@@ -185729,6 +185911,13 @@
             "setup": "Width — +, Центр — цел, Образ — шире",
             "position": "Insert на стерео-шине.",
             "listenFor": "Образ шире."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves S1 Stereo Imager",
+            "chooseCurrent": "Выбирать StageOne2, когда нужен пространственная обработка: Стерео-сцена под контролем: ширина, центр и стороны отдельно.",
+            "chooseAlternative": "Выбирать Waves S1 Stereo Imager, когда лучше подходит: классическая ширина; StageOne2 — частотно-умная."
           }
         ]
       },
@@ -186351,6 +186540,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Удар заметнее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves Vitamin",
+            "chooseCurrent": "Выбирать ANIMATE, когда нужен креативный эффект: Энергия и ширина без компрессорного качания: четыре точных режима.",
+            "chooseAlternative": "Выбирать Waves Vitamin, когда лучше подходит: многополосное возбуждение; ANIMATE — четыре разных машины в одном окне с частотным фокусом."
+          }
         ]
       },
       "markers": {
@@ -186607,6 +186803,13 @@
             "setup": "Пресет — жанр, Полоса — 40–80 Гц, Ровность — есть",
             "position": "Insert на мастере или шине.",
             "listenFor": "Низ ровный."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "MIXROOM",
+            "chooseCurrent": "Выбирать BASSROOM, когда нужен креативный эффект: Низ по полосам и цели: прозрачная правка баса на мастере.",
+            "chooseAlternative": "Выбирать MIXROOM, когда лучше подходит: то же для середины/верха (320 Гц+)."
           }
         ]
       },
@@ -187487,6 +187690,13 @@
             "position": "Последний плагин на мастере.",
             "listenFor": "Понятная разница."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "REF SEND",
+            "chooseCurrent": "Выбирать REFERENCE 3, когда нужен креативный эффект: Референсы с точными подсказками: что и на сколько поправить.",
+            "chooseAlternative": "Выбирать REF SEND, когда лучше подходит: 姊妹-плагин для A/B целых цепочек."
+          }
         ]
       },
       "markers": {
@@ -188095,6 +188305,13 @@
             "position": "Insert на подчинённом треке.",
             "listenFor": "Низ читается."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves C6",
+            "chooseCurrent": "Выбирать FUSER, когда нужен эквалайзер: Маскировка по факту: приглушает только конфликтующие частоты.",
+            "chooseAlternative": "Выбирать Waves C6, когда лучше подходит: сайдчейн — ручной дакинг полосой; FUSER — авто-детект + фаза."
+          }
         ]
       },
       "markers": {
@@ -188379,6 +188596,13 @@
             "setup": "Analyze — вкл, Smart Bands — вкл, Правка — по слуху",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Баланс ровнее."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "BASSROOM",
+            "chooseCurrent": "Выбирать MIXROOM, когда нужен эквалайзер: EQ с целью: подсказка, где баланс уходит от референса.",
+            "chooseAlternative": "Выбирать BASSROOM, когда лучше подходит: низ; MIXROOM — 320 Гц и выше, вместе закрывают спектр."
           }
         ]
       },
@@ -188685,6 +188909,13 @@
             "position": "Insert на дорожке/шине/мастере.",
             "listenFor": "Голос ровнее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves Sibilance",
+            "chooseCurrent": "Выбирать RESO, когда нужен эквалайзер: Резонансы под контролем: срез только когда проблема звучит.",
+            "chooseAlternative": "Выбирать Waves Sibilance, когда лучше подходит: только «эс», RESO — любой частоты."
+          }
         ]
       },
       "markers": {
@@ -188953,6 +189184,18 @@
             "setup": "TP — −1 дБ, Релиз — готов",
             "position": "Insert на мастере (анализ).",
             "listenFor": "Цель достигнута."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Youlean Loudness Meter 2",
+            "chooseCurrent": "Выбирать LEVELS, когда нужен анализатор: Полный метр: громкость, пики, динамика и стерео с целями.",
+            "chooseAlternative": "Выбирать Youlean Loudness Meter 2, когда лучше подходит: LUFS/True Peak; LEVELS — панель смеси: громкость+стерео+бас+динамика сразу."
+          },
+          {
+            "name": "Session Inspector",
+            "chooseCurrent": "Выбирать LEVELS, когда нужен анализатор: Полный метр: громкость, пики, динамика и стерео с целями.",
+            "chooseAlternative": "Выбирать Session Inspector, когда лучше подходит: аудит сессии, LEVELS — аудит звука на выходе."
           }
         ]
       },
@@ -189258,6 +189501,13 @@
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотный хай-гейн."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "TH-U / TH-U Premium",
+            "chooseCurrent": "Выбирать Ampbox, когда нужен сатурация / дисторшн: Модульный гитарный тракт с белым моделированием: собирается под задачу.",
+            "chooseAlternative": "Выбирать TH-U / TH-U Premium, когда лучше подходит: гигантский каталог моделей; Ampbox — меньше моделей, глубже отклик (по философии White Box)."
+          }
         ]
       },
       "markers": {
@@ -189548,6 +189798,18 @@
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотный ритм."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Archetype Rabea X",
+            "chooseCurrent": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт: Хай-гейн Soldano в плагине: два канала и полный тракт.",
+            "chooseAlternative": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Parallax X",
+            "chooseCurrent": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт: Хай-гейн Soldano в плагине: два канала и полный тракт.",
+            "chooseAlternative": "Выбирать Parallax X, когда нужен компрессор / лимитер / гейт."
+          }
         ]
       },
       "markers": {
@@ -189837,6 +190099,18 @@
             "setup": "Amp — lead, Delay — умеренно, Соло — вперёд",
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Соло поёт."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Soldano SLO-100 X",
+            "chooseCurrent": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт: Три характера Rabea: от чистого до лида в одной сюите.",
+            "chooseAlternative": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Parallax X",
+            "chooseCurrent": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт: Три характера Rabea: от чистого до лида в одной сюите.",
+            "chooseAlternative": "Выбирать Parallax X, когда нужен компрессор / лимитер / гейт."
           }
         ]
       },
@@ -190176,6 +190450,18 @@
             "position": "Insert на басовой дорожке.",
             "listenFor": "Низ не грязнится."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Darkglass Ultra",
+            "chooseCurrent": "Выбирать Parallax X, когда нужен компрессор / лимитер / гейт: Два басовых тракта: чистый низ и грязный верх отдельно.",
+            "chooseAlternative": "Выбирать Darkglass Ultra, когда лучше подходит: преамп-подход (Grunt/Drive); Parallax X — многополосная архитектура с хирургическим контролем."
+          },
+          {
+            "name": "Mark Studio 2",
+            "chooseCurrent": "Выбирать Parallax X, когда нужен компрессор / лимитер / гейт: Два басовых тракта: чистый низ и грязный верх отдельно.",
+            "chooseAlternative": "Выбирать Mark Studio 2, когда лучше подходит: классический бас-ампсим."
+          }
         ]
       },
       "markers": {
@@ -190464,6 +190750,18 @@
             "setup": "Amp — lead, Gain — высоко, Чёткость — есть",
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотный ритм."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Soldano SLO-100 X",
+            "chooseCurrent": "Выбирать Archetype Misha Mansoor X, когда нужен компрессор / лимитер / гейт: Прогрессивный метал: чистый, кранч и лид с эффектами.",
+            "chooseAlternative": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Archetype Rabea X",
+            "chooseCurrent": "Выбирать Archetype Misha Mansoor X, когда нужен компрессор / лимитер / гейт: Прогрессивный метал: чистый, кранч и лид с эффектами.",
+            "chooseAlternative": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт."
           }
         ]
       },
@@ -190770,6 +191068,18 @@
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотность."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Soldano SLO-100 X",
+            "chooseCurrent": "Выбирать Archetype Nolly X, когда нужен компрессор / лимитер / гейт: Четыре усиления Nolly: от чистого до лида с полным трактом.",
+            "chooseAlternative": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Archetype Rabea X",
+            "chooseCurrent": "Выбирать Archetype Nolly X, когда нужен компрессор / лимитер / гейт: Четыре усиления Nolly: от чистого до лида с полным трактом.",
+            "chooseAlternative": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт."
+          }
         ]
       },
       "markers": {
@@ -191043,6 +191353,18 @@
             "setup": "Amp — rhythm, Gain — высоко, Плотность — есть",
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотный метал."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Soldano SLO-100 X",
+            "chooseCurrent": "Выбирать Archetype Petrucci X, когда нужен компрессор / лимитер / гейт: Полный прогрессив-тракт Petrucci: четыре усилителя и эффекты.",
+            "chooseAlternative": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Archetype Rabea X",
+            "chooseCurrent": "Выбирать Archetype Petrucci X, когда нужен компрессор / лимитер / гейт: Полный прогрессив-тракт Petrucci: четыре усилителя и эффекты.",
+            "chooseAlternative": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт."
           }
         ]
       },
@@ -191350,6 +191672,18 @@
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Современный тон."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Soldano SLO-100 X",
+            "chooseCurrent": "Выбирать Archetype Tim Henson X, когда нужен компрессор / лимитер / гейт: Современный чистый звук и Multivoicer: гармонии из гитары.",
+            "chooseAlternative": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Archetype Rabea X",
+            "chooseCurrent": "Выбирать Archetype Tim Henson X, когда нужен компрессор / лимитер / гейт: Современный чистый звук и Multivoicer: гармонии из гитары.",
+            "chooseAlternative": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт."
+          }
         ]
       },
       "markers": {
@@ -191655,6 +191989,18 @@
             "setup": "Gain — выше, Presence — средне, Плотность — есть",
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотность."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Soldano SLO-100 X",
+            "chooseCurrent": "Выбирать Fortin Nameless Suite X, когда нужен компрессор / лимитер / гейт: Злой хай-гейн Fortin: плотность и агрессия.",
+            "chooseAlternative": "Выбирать Soldano SLO-100 X, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Archetype Rabea X",
+            "chooseCurrent": "Выбирать Fortin Nameless Suite X, когда нужен компрессор / лимитер / гейт: Злой хай-гейн Fortin: плотность и агрессия.",
+            "chooseAlternative": "Выбирать Archetype Rabea X, когда нужен компрессор / лимитер / гейт."
           }
         ]
       },
@@ -192318,6 +192664,13 @@
             "position": "Insert на шине/мастере.",
             "listenFor": "Плотность и блеск."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "SPL Vitalizer",
+            "chooseCurrent": "Выбирать Gem FUSE, когда нужен креативный эффект: Аналоговый канал-стрип для шины: шесть секций и M/S.",
+            "chooseAlternative": "Выбирать SPL Vitalizer, когда лучше подходит: семейство — психоакустическая обработка, FUSE — иной принцип."
+          }
         ]
       },
       "markers": {
@@ -192669,6 +193022,13 @@
             "setup": "Bias — средний, Drive — малый, Гармоники — мягкие",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Звук плотнее."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Soundtoys Decapitator",
+            "chooseCurrent": "Выбирать Gem Sculptube, когда нужен креативный эффект: Ламповая сатурация с управляемым характером: от прогрева до грязи.",
+            "chooseAlternative": "Выбирать Soundtoys Decapitator, когда лучше подходит: транзисторно-ламповая классика; Sculptube специфичнее."
           }
         ]
       },
@@ -193022,6 +193382,13 @@
             "position": "Insert на дорожке (send).",
             "listenFor": "Повторы слышны."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Gem OTD-2",
+            "chooseCurrent": "Выбирать Gem ECHOSON, когда нужен дилей: Ленточный барабанный дилей: эфирный тон и независимые головки.",
+            "chooseAlternative": "Выбирать Gem OTD-2, когда нужен дилей."
+          }
         ]
       },
       "markers": {
@@ -193345,6 +193712,13 @@
             "position": "Insert на дорожке (send).",
             "listenFor": "Рисунок в темп."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaUberMod",
+            "chooseCurrent": "Выбирать Gem OTD-2, когда нужен дилей: Шесть тапов и движение: широкие задержки и реверб-подобные хвосты.",
+            "chooseAlternative": "Выбирать ValhallaUberMod, когда лучше подходит: 32 тапа универсальные; OTD-2 — историческая точность под STD-1."
+          }
         ]
       },
       "markers": {
@@ -193665,6 +194039,13 @@
             "setup": "Ratio — 4:1, Attack — 10–30 мс, Release — средний",
             "position": "Insert на шине/мастере.",
             "listenFor": "Группа плотнее."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves SSL G-Master Buss Compressor",
+            "chooseCurrent": "Выбирать Gem Comp G, когда нужен компрессор / лимитер / гейт: Консольная склейка: панч и плотность на шине.",
+            "chooseAlternative": "Выбирать Waves SSL G-Master Buss Compressor, когда лучше подходит: прямая копия панели; Gem Comp G добавляет M/S и параллель."
           }
         ]
       },
@@ -194018,6 +194399,13 @@
             "position": "Insert на дорожке.",
             "listenFor": "Низ ровный."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Gem Comp G",
+            "chooseCurrent": "Выбирать Gem Comp160, когда нужен компрессор / лимитер / гейт: Плотный VCA-компрессор: быстрый и простой.",
+            "chooseAlternative": "Выбирать Gem Comp G, когда нужен компрессор / лимитер / гейт."
+          }
         ]
       },
       "markers": {
@@ -194323,6 +194711,13 @@
             "setup": "Bass — мягко, Mid — узко, Правка — прозрачная",
             "position": "Insert на шине/мастере.",
             "listenFor": "Баланс ровнее."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Gem EQP",
+            "chooseCurrent": "Выбирать Gem EQ495, когда нужен эквалайзер: Музыкальный эквалайзер для шины и мастеринга: мягкие полки и точная середина.",
+            "chooseAlternative": "Выбирать Gem EQP, когда нужен эквалайзер."
           }
         ]
       },
@@ -194677,6 +195072,13 @@
             "setup": "Low Boost — 60–100 Гц, High Boost — 8–12 кГц, Окрас — тёплый",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Классический окрас."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Gem EQ495",
+            "chooseCurrent": "Выбирать Gem EQP, когда нужен эквалайзер: Классический Pultec: тёплый низ и мягкий верх.",
+            "chooseAlternative": "Выбирать Gem EQ495, когда нужен эквалайзер."
           }
         ]
       },
@@ -195334,6 +195736,18 @@
             "setup": "Mode — Dimension D, Depth — умеренная, Ширина — есть",
             "position": "Insert на дорожке.",
             "listenFor": "Стерео шире."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves Doubler",
+            "chooseCurrent": "Выбирать Gem Modula, когда нужен модуляция: Три классические модуляции в одном плагине: ширина и движение.",
+            "chooseAlternative": "Выбирать Waves Doubler, когда лучше подходит: детюн-ширина; Modula — три исторических алгоритма."
+          },
+          {
+            "name": "ValhallaSpaceModulator",
+            "chooseCurrent": "Выбирать Gem Modula, когда нужен модуляция: Три классические модуляции в одном плагине: ширина и движение.",
+            "chooseAlternative": "Выбирать ValhallaSpaceModulator, когда лучше подходит: фленжер-семейство; Modula закрывает Dimension/Ensemble/Symphonic."
           }
         ]
       },
@@ -210379,6 +210793,13 @@
             "position": "Insert на дорожке/шине/мастере.",
             "listenFor": "Плотно и без артефактов."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "AMEK Mastering Compressor",
+            "chooseCurrent": "Выбирать TBTECH Cenozoix Compressor, когда нужен компрессор / лимитер / гейт: Чистая современная компрессия: агрессивная работа без цифровой грязи.",
+            "chooseAlternative": "Выбирать AMEK Mastering Compressor, когда лучше подходит: M/S-фокус; Cenozoix тоже умеет M/S."
+          }
         ]
       },
       "markers": {
@@ -210712,6 +211133,18 @@
             "setup": "Секция — атака, Пики — срез, Тело — сохранено",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Атака под контролем."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Acme Opticom XLA-3",
+            "chooseCurrent": "Выбирать TBTECH Trinity Shaper, когда нужен компрессор / лимитер / гейт: Три секции формы: транзиенты под полным контролем.",
+            "chooseAlternative": "Выбирать Acme Opticom XLA-3, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "ADPTR Hype",
+            "chooseCurrent": "Выбирать TBTECH Trinity Shaper, когда нужен компрессор / лимитер / гейт: Три секции формы: транзиенты под полным контролем.",
+            "chooseAlternative": "Выбирать ADPTR Hype, когда нужен компрессор / лимитер / гейт."
           }
         ]
       },
@@ -212146,6 +212579,18 @@
             "setup": "НЧ — +1 дБ, Верх — +1 дБ, Характер — округлый",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Голос мягкий и полный."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "bx_refinement",
+            "chooseCurrent": "Выбирать Bettermaker Passive Equalizer, когда нужен эквалайзер: Пассивный ламповый EQ: правки не «режут», а округляют — идеально для вокала и тёплых инструментов.",
+            "chooseAlternative": "Выбирать bx_refinement, когда нужен эквалайзер."
+          },
+          {
+            "name": "AMEK EQ 250",
+            "chooseCurrent": "Выбирать Bettermaker Passive Equalizer, когда нужен эквалайзер: Пассивный ламповый EQ: правки не «режут», а округляют — идеально для вокала и тёплых инструментов.",
+            "chooseAlternative": "Выбирать AMEK EQ 250, когда нужен эквалайзер."
           }
         ]
       },
@@ -218434,6 +218879,18 @@
             "setup": "НЧ — +1 дБ, Сатурация — лёгкая, Вес — есть",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Правка с характером."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "bx_refinement",
+            "chooseCurrent": "Выбирать Harris Doyle Natalus DSCEQ, когда нужен эквалайзер: Пассивный EQ с магнитным характером: правки приятны, добавка «железа» слышна.",
+            "chooseAlternative": "Выбирать bx_refinement, когда нужен эквалайзер."
+          },
+          {
+            "name": "AMEK EQ 250",
+            "chooseCurrent": "Выбирать Harris Doyle Natalus DSCEQ, когда нужен эквалайзер: Пассивный EQ с магнитным характером: правки приятны, добавка «железа» слышна.",
+            "chooseAlternative": "Выбирать AMEK EQ 250, когда нужен эквалайзер."
           }
         ]
       },
@@ -224770,6 +225227,13 @@
             "setup": "Полоса — динамическая, Q — узкий, Порог — по проблеме",
             "position": "Insert на дорожке/шине/мастере.",
             "listenFor": "Резонанс давится только когда есть."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "DSEQ3",
+            "chooseCurrent": "Выбирать TBTECH Kirchhoff-EQ, когда нужен эквалайзер: Всё в одном EQ: динамика, винтажные модели и фаза под контролем.",
+            "chooseAlternative": "Выбирать DSEQ3, когда лучше подходит: spectral-подавление; Kirchhoff — полноценный EQ с динамикой в каждой полосе."
           }
         ]
       },
@@ -240258,6 +240722,13 @@
             "position": "Insert на дорожке.",
             "listenFor": "Звук стерео."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves Doubler",
+            "chooseCurrent": "Выбирать LittleMicroShift, когда нужен креативный эффект: Широкое стерео из моно: микросдвиг в обе стороны.",
+            "chooseAlternative": "Выбирать Waves Doubler, когда лучше подходит: детюн-дубль с задержками; микрошифт — короче и незаметнее."
+          }
         ]
       },
       "markers": {
@@ -240596,6 +241067,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Голос плотнее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "LittleMicroShift",
+            "chooseCurrent": "Выбирать LittleRadiator, когда нужен креативный эффект: Тёплая сатурация с характером: драйв и тон в двух ручках.",
+            "chooseAlternative": "Выбирать LittleMicroShift, когда нужен креативный эффект."
+          }
         ]
       },
       "markers": {
@@ -240885,6 +241363,13 @@
             "setup": "Amp — clean, IR Cab — вкл, Гейт — чуть выше шума",
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Чистый звук для педалей."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Gateway",
+            "chooseCurrent": "Выбирать Soundshed Guitar, когда нужен креативный эффект: Бесплатный нейро-тракт: усилители, кабинеты и педали в одном окне.",
+            "chooseAlternative": "Выбирать Gateway, когда лучше подходит: минималистичный NAM-плеер; Soundshed — полноценная среда с цепочками и Tone3000-браузером."
           }
         ]
       },
@@ -255315,6 +255800,18 @@
         "checks": [
           "Проверяйте на слух при одинаковой громкости: громче почти всегда кажется лучше.",
           "Сверяйте названия ручек и диапазоны с окном установленной версии — в разных версиях они отличаются."
+        ],
+        "comparisons": [
+          {
+            "name": "AmbiConverter",
+            "chooseCurrent": "Выбирать TestGenerator, когда нужен утилита: Тестовые сигналы для калибровки: синус, шум, свип.",
+            "chooseAlternative": "Выбирать AmbiConverter, когда нужен утилита."
+          },
+          {
+            "name": "SMPTEGenerator",
+            "chooseCurrent": "Выбирать TestGenerator, когда нужен утилита: Тестовые сигналы для калибровки: синус, шум, свип.",
+            "chooseAlternative": "Выбирать SMPTEGenerator, когда нужен утилита."
+          }
         ]
       },
       "markers": {
@@ -268645,6 +269142,18 @@
             "position": "Insert на мастере (анализ).",
             "listenFor": "Цель достигнута."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "DynaRide2",
+            "chooseCurrent": "Выбирать SLM2V2, когда нужен компрессор / лимитер / гейт: Громкость по стандарту: LUFS, LRA и True Peak.",
+            "chooseAlternative": "Выбирать DynaRide2, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "GainRider3",
+            "chooseCurrent": "Выбирать SLM2V2, когда нужен компрессор / лимитер / гейт: Громкость по стандарту: LUFS, LRA и True Peak.",
+            "chooseAlternative": "Выбирать GainRider3, когда нужен компрессор / лимитер / гейт."
+          }
         ]
       },
       "markers": {
@@ -269281,6 +269790,18 @@
             "setup": "Предфильтр — 5–9 кГц, Threshold — ниже, Свист — тише",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Свист приглушён."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "dEQ6V4",
+            "chooseCurrent": "Выбирать DSEQ3, когда нужен эквалайзер: Спектральная динамика: точечное гашение проблем по всему диапазону.",
+            "chooseAlternative": "Выбирать dEQ6V4, когда нужен эквалайзер."
+          },
+          {
+            "name": "Euphonia3",
+            "chooseCurrent": "Выбирать DSEQ3, когда нужен эквалайзер: Спектральная динамика: точечное гашение проблем по всему диапазону.",
+            "chooseAlternative": "Выбирать Euphonia3, когда нужен эквалайзер."
           }
         ]
       },
@@ -270577,6 +271098,18 @@
             "position": "Insert на мастере (анализ).",
             "listenFor": "Выбор честный."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "AMM2",
+            "chooseCurrent": "Выбирать ABLM2, когда нужен утилита: Честное A/B: громкость выровнена, решение надёжнее.",
+            "chooseAlternative": "Выбирать AMM2, когда нужен утилита."
+          },
+          {
+            "name": "dpMeter5",
+            "chooseCurrent": "Выбирать ABLM2, когда нужен утилита: Честное A/B: громкость выровнена, решение надёжнее.",
+            "chooseAlternative": "Выбирать dpMeter5, когда нужен анализатор."
+          }
         ]
       },
       "markers": {
@@ -271097,6 +271630,13 @@
             "position": "Insert на шине (анализ).",
             "listenFor": "Уровни под контролем."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Youlean Loudness Meter 2",
+            "chooseCurrent": "Выбирать dpMeter5, когда нужен анализатор: Уровни и громкость в одном окне: RMS, LUFS, True Peak.",
+            "chooseAlternative": "Выбирать Youlean Loudness Meter 2, когда лучше подходит: пресеты платформ и история; dpMeter5 — запись измерений в автоматизацию (уникально) и DIAL-режим."
+          }
         ]
       },
       "markers": {
@@ -271337,6 +271877,18 @@
             "setup": "Каналы — все, True Peak — контроль, Уровни — видны",
             "position": "Insert на surround-шине (анализ).",
             "listenFor": "Все каналы под контролем."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "dpMeter5",
+            "chooseCurrent": "Выбирать dpMeterXT3, когда нужен анализатор: Многоканальный метр: уровни и громкость по каналам.",
+            "chooseAlternative": "Выбирать dpMeter5, когда лучше подходит: бесплатный базовый; dpMeterXT3 — расширенная индикация."
+          },
+          {
+            "name": "Youlean Loudness Meter 2",
+            "chooseCurrent": "Выбирать dpMeterXT3, когда нужен анализатор: Многоканальный метр: уровни и громкость по каналам.",
+            "chooseAlternative": "Выбирать Youlean Loudness Meter 2, когда лучше подходит: пресеты платформ; dpMeterXT3 — точность стандартов + запись."
           }
         ]
       },
@@ -271595,6 +272147,18 @@
             "position": "Insert на шине (анализ).",
             "listenFor": "Уровень как на консоли."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "TBPAMeter",
+            "chooseCurrent": "Выбирать mvMeter2, когда нужен анализатор: Аналоговая стрелка: уровень виден привычно.",
+            "chooseAlternative": "Выбирать TBPAMeter, когда лучше подходит: минимум; mvMeter2 — пять стандартов и скины."
+          },
+          {
+            "name": "dpMeter5",
+            "chooseCurrent": "Выбирать mvMeter2, когда нужен анализатор: Аналоговая стрелка: уровень виден привычно.",
+            "chooseAlternative": "Выбирать dpMeter5, когда лучше подходит: LUFS-фокус; mvMeter2 — VU/PPM-эстетика с цифрами."
+          }
         ]
       },
       "markers": {
@@ -271821,6 +272385,18 @@
             "position": "Insert на шине (анализ).",
             "listenFor": "Всё видно сразу."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "dpMeter5",
+            "chooseCurrent": "Выбирать TBPAMeter, когда нужен анализатор: Уровни и спектр вместе: быстрый контроль микса.",
+            "chooseAlternative": "Выбирать dpMeter5, когда лучше подходит: полный LUFS-комбайн; TBPAMeter — «глазок» уровня."
+          },
+          {
+            "name": "mvMeter2",
+            "chooseCurrent": "Выбирать TBPAMeter, когда нужен анализатор: Уровни и спектр вместе: быстрый контроль микса.",
+            "chooseAlternative": "Выбирать mvMeter2, когда лучше подходит: VU-эстетика; TBPAMeter — функциональный минимум."
+          }
         ]
       },
       "markers": {
@@ -272010,6 +272586,13 @@
         "checks": [
           "Проверяйте на слух при одинаковой громкости: громче почти всегда кажется лучше.",
           "Сверяйте названия ручек и диапазоны с окном установленной версии — в разных версиях они отличаются."
+        ],
+        "comparisons": [
+          {
+            "name": "ABLM2",
+            "chooseCurrent": "Выбирать TBPAVolume, когда нужен утилита: Простое управление уровнем и панорамой.",
+            "chooseAlternative": "Выбирать ABLM2, когда лучше подходит: выравнивание A/B; TBPAVolume — статический гейн."
+          }
         ]
       },
       "markers": {
@@ -272266,6 +272849,13 @@
             "setup": "Width — +, Центр — держится, Образ — шире",
             "position": "Insert на стерео-дорожке.",
             "listenFor": "Образ шире."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "bx_stereomaker",
+            "chooseCurrent": "Выбирать ST1V2, когда нужен пространственная обработка: Стерео под контролем: ширина, панорама и моно.",
+            "chooseAlternative": "Выбирать bx_stereomaker, когда лучше подходит: только синтез стерео; ST1V2 шире."
           }
         ]
       },
@@ -272541,6 +273131,13 @@
             "setup": "Модулятор — STEP, Шаг — 1/8, Параметр — Cutoff",
             "position": "Insert на дорожке.",
             "listenFor": "Грув в тембре."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "ST1V2",
+            "chooseCurrent": "Выбирать TBPAMove, когда нужен модуляция: Ритмичное движение: фильтры и модуляторы в одном.",
+            "chooseAlternative": "Выбирать ST1V2, когда нужен пространственная обработка."
           }
         ]
       },
@@ -272881,6 +273478,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Звук весомее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Gem Sculptube",
+            "chooseCurrent": "Выбирать GSatPlus, когда нужен сатурация / дисторшн: Бесплатная сатурация: плотность без клиппинга.",
+            "chooseAlternative": "Выбирать Gem Sculptube, когда лучше подходит: Culture Vulture-стиль с Bias; GSatPlus — нейтрально-инженерный подход."
+          }
         ]
       },
       "markers": {
@@ -273154,6 +273758,13 @@
             "setup": "Режим — Tanh, Drive — умеренно, Пики — контроль",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Пики под контролем."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "GSatPlus",
+            "chooseCurrent": "Выбирать TBPAClip, когда нужен сатурация / дисторшн: Клиппинг по полосам: громче и плотнее без грязи.",
+            "chooseAlternative": "Выбирать GSatPlus, когда нужен сатурация / дисторшн."
           }
         ]
       },
@@ -273760,6 +274371,18 @@
             "position": "Insert на send-шине.",
             "listenFor": "Голос в плотном хвосте."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaSupermassive",
+            "chooseCurrent": "Выбирать ValhallaPlate, когда нужен креативный эффект: Плотная пластина с характером: от короткой комнаты до длинного хвоста.",
+            "chooseAlternative": "Выбирать ValhallaSupermassive, когда нужен креативный эффект."
+          },
+          {
+            "name": "ValhallaUberMod",
+            "chooseCurrent": "Выбирать ValhallaPlate, когда нужен креативный эффект: Плотная пластина с характером: от короткой комнаты до длинного хвоста.",
+            "chooseAlternative": "Выбирать ValhallaUberMod, когда нужен креативный эффект."
+          }
         ]
       },
       "markers": {
@@ -274111,6 +274734,13 @@
             "position": "Insert на send-шине.",
             "listenFor": "Пространство не кончается."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Manny Marroquin Delay",
+            "chooseCurrent": "Выбирать ValhallaSupermassive, когда нужен креативный эффект: Космические пространства: бесконечные хвосты и плотные текстуры.",
+            "chooseAlternative": "Выбирать Manny Marroquin Delay, когда лучше подходит: рабочий дилэй для микса; Supermassive — генератор пространств."
+          }
         ]
       },
       "markers": {
@@ -274447,6 +275077,18 @@
             "setup": "Mode — Chorus, Rate — средний, Depth — умеренная",
             "position": "Insert на дорожке.",
             "listenFor": "Ширина и движение."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaPlate",
+            "chooseCurrent": "Выбирать ValhallaUberMod, когда нужен креативный эффект: Многомодовый модулятор: от хоруса до фленджера в одном окне.",
+            "chooseAlternative": "Выбирать ValhallaPlate, когда нужен креативный эффект."
+          },
+          {
+            "name": "ValhallaSupermassive",
+            "chooseCurrent": "Выбирать ValhallaUberMod, когда нужен креативный эффект: Многомодовый модулятор: от хоруса до фленджера в одном окне.",
+            "chooseAlternative": "Выбирать ValhallaSupermassive, когда нужен креативный эффект."
           }
         ]
       },
@@ -274816,6 +275458,13 @@
             "position": "Insert на дорожке (send).",
             "listenFor": "Точные повторы."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaFreqEcho",
+            "chooseCurrent": "Выбирать ValhallaDelay, когда нужен дилей: Дилей на все случаи: от чистого цифрового до ленточного.",
+            "chooseAlternative": "Выбирать ValhallaFreqEcho, когда нужен дилей."
+          }
         ]
       },
       "markers": {
@@ -275090,6 +275739,13 @@
             "setup": "Shift — малый, Mix — 30%, Оттенок — металл",
             "position": "Insert на дорожке.",
             "listenFor": "Металлический оттенок."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaDelay",
+            "chooseCurrent": "Выбирать ValhallaFreqEcho, когда нужен дилей: Частотный сдвиг в эхо: негармонические металлические текстуры.",
+            "chooseAlternative": "Выбирать ValhallaDelay, когда нужен дилей."
           }
         ]
       },
@@ -275413,6 +276069,13 @@
             "setup": "Mode — Chorus, Depth — малая, Свист — нет",
             "position": "Insert на дорожке.",
             "listenFor": "Тонкое движение."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves MetaFlanger",
+            "chooseCurrent": "Выбирать ValhallaSpaceModulator, когда нужен модуляция: Фленджер с характером: от мягкого движения до реактивного свиста.",
+            "chooseAlternative": "Выбирать Waves MetaFlanger, когда лучше подходит: классический флендж + сдвиг питча; SpaceModulator — 11 миров, включая TZF/barberpole."
           }
         ]
       },
@@ -275767,6 +276430,13 @@
             "position": "Insert на send-шине.",
             "listenFor": "Источник в комнате."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Pro-R 2",
+            "chooseCurrent": "Выбирать ValhallaRoom, когда нужен реверберация: Универсальный реверб: комнаты и залы с чистым хвостом.",
+            "chooseAlternative": "Выбирать Pro-R 2, когда лучше подходит: визуальный контроль хвоста; ValhallaRoom — режимы-характеры и Early/Late."
+          }
         ]
       },
       "markers": {
@@ -276117,6 +276787,18 @@
             "setup": "Shimmer — малый, Pitch — +12, Хвост — светлее",
             "position": "Insert на send-шине.",
             "listenFor": "Хвост светлее."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaRoom",
+            "chooseCurrent": "Выбирать ValhallaShimmer, когда нужен реверберация: Сияющий питч-реверб: октавы в хвосте и большие пространства.",
+            "chooseAlternative": "Выбирать ValhallaRoom, когда нужен реверберация."
+          },
+          {
+            "name": "ValhallaVintageVerb",
+            "chooseCurrent": "Выбирать ValhallaShimmer, когда нужен реверберация: Сияющий питч-реверб: октавы в хвосте и большие пространства.",
+            "chooseAlternative": "Выбирать ValhallaVintageVerb, когда нужен реверберация."
           }
         ]
       },
@@ -276487,6 +277169,13 @@
             "position": "Insert на send-шине.",
             "listenFor": "Узнаваемый хвост."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Pro-R 2",
+            "chooseCurrent": "Выбирать ValhallaVintageVerb, когда нужен реверберация: Ретро-реверб: характер цифровых залов и пластин прошлого.",
+            "chooseAlternative": "Выбирать Pro-R 2, когда лучше подходит: точный контроль; VintageVerb — характер и скорость."
+          }
         ]
       },
       "markers": {
@@ -276808,6 +277497,13 @@
             "setup": "Ceiling — −1 дБ, Release — средний, Артефакты — не слышны",
             "position": "Insert на мастере последним.",
             "listenFor": "Громкость выше без слышимых артефактов."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "SLM2V2",
+            "chooseCurrent": "Выбирать Elephant, когда нужен мастеринг / bus: Прозрачный лимитер для мастеринга: громкость без «фузза» и качания.",
+            "chooseAlternative": "Выбирать SLM2V2, когда лучше подходит: из той же ценовой лиги; Elephant — фокус на прозрачности и режимах."
           }
         ]
       },
@@ -277309,6 +278005,13 @@
             "position": "Insert на дорожке.",
             "listenFor": "Моно звучит шире."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Tempo Delay",
+            "chooseCurrent": "Выбирать Sound Delay, когда нужен дилей: Чистая задержка без эффектов: выравнивание и Haas-ширина.",
+            "chooseAlternative": "Выбирать Tempo Delay, когда лучше подходит: творческое эхо; Sound Delay — техническая точность."
+          }
         ]
       },
       "markers": {
@@ -277583,6 +278286,13 @@
             "setup": "Delay — 1/4, Rep Period — 1/4, Panning — L/R",
             "position": "Insert на дорожке (send).",
             "listenFor": "Повторы ходят по стерео."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Sound Delay",
+            "chooseCurrent": "Выбирать Tempo Delay, когда нужен дилей: Ритмичные повторы с фильтром и тремоло: ping-pong без перекосов.",
+            "chooseAlternative": "Выбирать Sound Delay, когда лучше подходит: техника; Tempo Delay — музыкальное эхо."
           }
         ]
       },
@@ -277907,6 +278617,18 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Плотный низ."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Deft Compressor",
+            "chooseCurrent": "Выбирать Crunchessor, когда нужен компрессор / лимитер / гейт: Один Драйв вместо порога и ratio: быстрый «вкусный» компрессор.",
+            "chooseAlternative": "Выбирать Deft Compressor, когда нужен компрессор / лимитер / гейт."
+          },
+          {
+            "name": "Drumformer",
+            "chooseCurrent": "Выбирать Crunchessor, когда нужен компрессор / лимитер / гейт: Один Драйв вместо порога и ratio: быстрый «вкусный» компрессор.",
+            "chooseAlternative": "Выбирать Drumformer, когда нужен компрессор / лимитер / гейт."
+          }
         ]
       },
       "markers": {
@@ -278228,6 +278950,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Группа звучит цельно."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Crunchessor",
+            "chooseCurrent": "Выбирать Deft Compressor, когда нужен компрессор / лимитер / гейт: Компрессор с музыкальной временной кривой: от мягкой склейки до удара.",
+            "chooseAlternative": "Выбирать Crunchessor, когда лучше подходит: та же фирма, окраска; Deft — «стройность» и Punch."
+          }
         ]
       },
       "markers": {
@@ -278533,6 +279262,13 @@
             "position": "Insert на барабанной шине.",
             "listenFor": "Барабаны ровные и плотные."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "DynOne3",
+            "chooseCurrent": "Выбирать Drumformer, когда нужен компрессор / лимитер / гейт: Полосная динамика для барабанов: компрессор, сатурация и гейт в одном.",
+            "chooseAlternative": "Выбирать DynOne3, когда лучше подходит: параллельная схема; Drumformer — последовательная классика."
+          }
         ]
       },
       "markers": {
@@ -278777,6 +279513,13 @@
             "setup": "Ceiling — −1 дБ, Вход — умеренный, R128 — по цели",
             "position": "Insert на мастере последним.",
             "listenFor": "Громкость в норме."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "SLM2V2",
+            "chooseCurrent": "Выбирать EBusLim, когда нужен компрессор / лимитер / гейт: Простой лимитер: громкость и потолок без долгой настройки.",
+            "chooseAlternative": "Выбирать SLM2V2, когда лучше подходит: тоже шинный; EBusLim — минимализм."
           }
         ]
       },
@@ -279694,6 +280437,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Верх мягче, ритм живее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "SPL Transient Designer",
+            "chooseCurrent": "Выбирать Peakbuster, когда нужен компрессор / лимитер / гейт: Транзиенты без ручной настройки: прозрачный «deharsher» и полировка.",
+            "chooseAlternative": "Выбирать SPL Transient Designer, когда лучше подходит: классика атаки/хвоста; Peakbuster — «полировка» транзиента с гармоникой."
+          }
         ]
       },
       "markers": {
@@ -279969,6 +280719,18 @@
             "position": "Insert на мастере.",
             "listenFor": "Микс ровнее, детали целы."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Crunchessor",
+            "chooseCurrent": "Выбирать Polysquasher 3, когда нужен компрессор / лимитер / гейт: Прозрачная склейка мастера: мало ручек, предсказуемый результат.",
+            "chooseAlternative": "Выбирать Crunchessor, когда лучше подходит: окраска; Polysquasher — чистота."
+          },
+          {
+            "name": "Gem Comp G",
+            "chooseCurrent": "Выбирать Polysquasher 3, когда нужен компрессор / лимитер / гейт: Прозрачная склейка мастера: мало ручек, предсказуемый результат.",
+            "chooseAlternative": "Выбирать Gem Comp G, когда лучше подходит: SSL-шина с характером; Polysquasher — противоположная философия «никаких трюков, только склейка»."
+          }
         ]
       },
       "markers": {
@@ -280225,6 +280987,18 @@
             "setup": "Threshold — ниже средней, Ratio — умеренный, Полосы — ровно",
             "position": "Insert на мастере.",
             "listenFor": "Полосы ровные."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves C6",
+            "chooseCurrent": "Выбирать Soniformer, когда нужен компрессор / лимитер / гейт: Спектральная динамика по нарисованным огибающим: тонкий контроль мастера.",
+            "chooseAlternative": "Выбирать Waves C6, когда лучше подходит: 4+1 полосы; Soniformer — 32 с кривыми."
+          },
+          {
+            "name": "DSEQ3",
+            "chooseCurrent": "Выбирать Soniformer, когда нужен компрессор / лимитер / гейт: Спектральная динамика по нарисованным огибающим: тонкий контроль мастера.",
+            "chooseAlternative": "Выбирать DSEQ3, когда лучше подходит: авто-подавление; Soniformer — полный ручной контроль каждой полосы."
           }
         ]
       },
@@ -280547,6 +281321,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Удар суше и чётче."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Peakbuster",
+            "chooseCurrent": "Выбирать TransGainer, когда нужен компрессор / лимитер / гейт: Атака и тело отдельно: точный транзиентный контроль.",
+            "chooseAlternative": "Выбирать Peakbuster, когда лучше подходит: автоматический «полировщик»; TransGainer — ручной контроль атаки/сустейна."
+          }
         ]
       },
       "markers": {
@@ -280854,6 +281635,13 @@
             "position": "Insert на вокальной дорожке.",
             "listenFor": "Голос ровный и разборчивый."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "CS5501V2",
+            "chooseCurrent": "Выбирать Voxformer, когда нужен компрессор / лимитер / гейт: Вокальная цепочка целиком: компрессия, де-эссер, EQ и Presence.",
+            "chooseAlternative": "Выбирать CS5501V2, когда лучше подходит: универсальный стрип; Voxformer — вокальная специализация."
+          }
         ]
       },
       "markers": {
@@ -281094,6 +281882,13 @@
         "checks": [
           "Проверяйте на слух при одинаковой громкости: громче почти всегда кажется лучше.",
           "Сверяйте названия ручек и диапазоны с окном установленной версии — в разных версиях они отличаются."
+        ],
+        "comparisons": [
+          {
+            "name": "MIXROOM",
+            "chooseCurrent": "Выбирать CurveEQ, когда нужен эквалайзер: Кривая вместо полос: матчинг референса и плавная тональная коррекция.",
+            "chooseAlternative": "Выбирать MIXROOM, когда лучше подходит: целеполагание по жанру; CurveEQ — точный перенос спектра референса."
+          }
         ]
       },
       "markers": {
@@ -281399,6 +282194,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Проблема гасится только на пиках."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "HarmoniEQ",
+            "chooseCurrent": "Выбирать GlissEQ, когда нужен эквалайзер: Полосы, которые сами уступают дорогу: динамическая эквализация.",
+            "chooseAlternative": "Выбирать HarmoniEQ, когда лучше подходит: гармонический акцент (другая динамика); GlissEQ — классический динамический EQ."
+          }
         ]
       },
       "markers": {
@@ -281655,6 +282457,18 @@
             "setup": "Shelf — >10 кГц, Подъём — небольшой, In Gain — умеренно",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Верх открыт без резкости."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "GlissEQ",
+            "chooseCurrent": "Выбирать HarmoniEQ, когда нужен эквалайзер: Эквалайзер с характером: гармоники и мягкая окраска вместе с EQ.",
+            "chooseAlternative": "Выбирать GlissEQ, когда лучше подходит: динамика фильтров; HarmoniEQ — гармоника+динамика вместе, звук «мягче стекла» (KVR-обзорщик)."
+          },
+          {
+            "name": "Overtone GEQ",
+            "chooseCurrent": "Выбирать HarmoniEQ, когда нужен эквалайзер: Эквалайзер с характером: гармоники и мягкая окраска вместе с EQ.",
+            "chooseAlternative": "Выбирать Overtone GEQ, когда лучше подходит: графический вариант обертонов."
           }
         ]
       },
@@ -282138,6 +282952,13 @@
             "position": "Insert на шине.",
             "listenFor": "Баланс быстро."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "HarmoniEQ",
+            "chooseCurrent": "Выбирать Overtone GEQ, когда нужен эквалайзер: Семь полос плюс гармоники: быстрая форма с характером.",
+            "chooseAlternative": "Выбирать HarmoniEQ, когда лучше подходит: параметрический вариант; здесь — слайдеры."
+          }
         ]
       },
       "markers": {
@@ -282376,6 +283197,13 @@
         "checks": [
           "Проверяйте на слух при одинаковой громкости: громче почти всегда кажется лучше.",
           "Сверяйте названия ручек и диапазоны с окном установленной версии — в разных версиях они отличаются."
+        ],
+        "comparisons": [
+          {
+            "name": "CurveEQ",
+            "chooseCurrent": "Выбирать PrimeEQ, когда нужен эквалайзер: Быстрый параметрический EQ: точки на кривой и вклад каждой полосы.",
+            "chooseAlternative": "Выбирать CurveEQ, когда лучше подходит: сплайн+матчинг; PrimeEQ — классические точки."
+          }
         ]
       },
       "markers": {
@@ -282664,6 +283492,18 @@
             "setup": "Slope — −4.5, FX — 50, Bands — 64",
             "position": "Insert на мастере.",
             "listenFor": "Микс собран по профилю."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "CurveEQ",
+            "chooseCurrent": "Выбирать TEOTE, когда нужен эквалайзер: Автоматический баланс спектра: профиль вместо ручной эквализации.",
+            "chooseAlternative": "Выбирать CurveEQ, когда нужен эквалайзер."
+          },
+          {
+            "name": "GlissEQ",
+            "chooseCurrent": "Выбирать TEOTE, когда нужен эквалайзер: Автоматический баланс спектра: профиль вместо ручной эквализации.",
+            "chooseAlternative": "Выбирать GlissEQ, когда нужен эквалайзер."
           }
         ]
       },
@@ -283201,6 +284041,18 @@
             "position": "Insert на шине (без обработки).",
             "listenFor": "Видно распределение энергии."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "SPAN",
+            "chooseCurrent": "Выбирать AnSpec, когда нужен анализатор: Аналоговый взгляд на спектр: третьоктавные полосы без настройки.",
+            "chooseAlternative": "Выбирать SPAN, когда лучше подходит: FFT с глубокими настройками; AnSpec — простой аналоговый взгляд."
+          },
+          {
+            "name": "Overtone GEQ",
+            "chooseCurrent": "Выбирать AnSpec, когда нужен анализатор: Аналоговый взгляд на спектр: третьоктавные полосы без настройки.",
+            "chooseAlternative": "Выбирать Overtone GEQ, когда лучше подходит: тоже «аналоговая» эстетика, но это EQ."
+          }
         ]
       },
       "markers": {
@@ -283442,6 +284294,18 @@
             "setup": "Signal — Beep, Period — 30 с, Gain — тихо",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Демо помечено."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "AnSpec",
+            "chooseCurrent": "Выбирать Beeper, когда нужен утилита: Защита демо и стемов: метки, шум и паузы по расписанию.",
+            "chooseAlternative": "Выбирать AnSpec, когда нужен анализатор."
+          },
+          {
+            "name": "BMS",
+            "chooseCurrent": "Выбирать Beeper, когда нужен утилита: Защита демо и стемов: метки, шум и паузы по расписанию.",
+            "chooseAlternative": "Выбирать BMS, когда нужен утилита."
           }
         ]
       },
@@ -283929,6 +284793,18 @@
             "setup": "Scale — Full, Низ — ≈1.0, Сумма — цела",
             "position": "Insert на шине (без обработки).",
             "listenFor": "Сумма не разваливается."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "AnSpec",
+            "chooseCurrent": "Выбирать Correlometer, когда нужен анализатор: Корреляция по полосам: видно, где стерео разваливается.",
+            "chooseAlternative": "Выбирать AnSpec, когда нужен анализатор."
+          },
+          {
+            "name": "Beeper",
+            "chooseCurrent": "Выбирать Correlometer, когда нужен анализатор: Корреляция по полосам: видно, где стерео разваливается.",
+            "chooseAlternative": "Выбирать Beeper, когда нужен утилита."
           }
         ]
       },
@@ -284478,6 +285354,18 @@
             "position": "Insert на шине (без обработки).",
             "listenFor": "Спектр читается."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "SPAN Plus",
+            "chooseCurrent": "Выбирать SPAN, когда нужен анализатор: Главный рабочий анализатор: спектр, уровни и корреляция в одном окне.",
+            "chooseAlternative": "Выбирать SPAN Plus, когда лучше подходит: платная версия с экспортом/статичными спектрами."
+          },
+          {
+            "name": "AnSpec",
+            "chooseCurrent": "Выбирать SPAN, когда нужен анализатор: Главный рабочий анализатор: спектр, уровни и корреляция в одном окне.",
+            "chooseAlternative": "Выбирать AnSpec, когда лучше подходит: аналоговая 1/3-октава; SPAN — FFT."
+          }
         ]
       },
       "markers": {
@@ -284735,6 +285623,13 @@
             "position": "Insert на шине (без обработки).",
             "listenFor": "Кратковременный свист виден."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Youlean Loudness Meter 2",
+            "chooseCurrent": "Выбирать SPAN Plus, когда нужен анализатор: Спектр во времени: спектрограмма плюс все возможности SPAN.",
+            "chooseAlternative": "Выбирать Youlean Loudness Meter 2, когда лучше подходит: громкость; SPAN Plus — спектр+громкость+корреляция вместе."
+          }
         ]
       },
       "markers": {
@@ -284991,6 +285886,18 @@
             "setup": "Mode — Inline, Mid Gain — по вкусу, Side Gain — по вкусу",
             "position": "Insert на стерео-дорожке.",
             "listenFor": "Стерео под контролем."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Shumovick",
+            "chooseCurrent": "Выбирать MSED, когда нужен пространственная обработка: Mid/side без двух плагинов: центр и стороны отдельно.",
+            "chooseAlternative": "Выбирать Shumovick, когда нужен модуляция."
+          },
+          {
+            "name": "Spatifier",
+            "chooseCurrent": "Выбирать MSED, когда нужен пространственная обработка: Mid/side без двух плагинов: центр и стороны отдельно.",
+            "chooseAlternative": "Выбирать Spatifier, когда нужен пространственная обработка."
           }
         ]
       },
@@ -285267,6 +286174,18 @@
             "setup": "Noise — малый, Attack — средний, Паузы — заполнены",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Паузы не пустые."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "MSED",
+            "chooseCurrent": "Выбирать Shumovick, когда нужен модуляция: Шум под сигнал: заполняет паузы и уплотняет текстуру.",
+            "chooseAlternative": "Выбирать MSED, когда нужен пространственная обработка."
+          },
+          {
+            "name": "Spatifier",
+            "chooseCurrent": "Выбирать Shumovick, когда нужен модуляция: Шум под сигнал: заполняет паузы и уплотняет текстуру.",
+            "chooseAlternative": "Выбирать Spatifier, когда нужен пространственная обработка."
           }
         ]
       },
@@ -285606,6 +286525,13 @@
             "setup": "Impression — по вкусу, Spatial Time — малый, Металл — нет",
             "position": "Insert на моно-дорожке (стерео-выход).",
             "listenFor": "Моно звучит стерео."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "StageOne2",
+            "chooseCurrent": "Выбирать Spatifier, когда нужен пространственная обработка: Моно становится объёмным: ширина с сохранением моно-совместимости.",
+            "chooseAlternative": "Выбирать StageOne2, когда лучше подходит: частотно-зависимое расширение стерео; Spatifier — из моно."
           }
         ]
       },
@@ -286255,6 +287181,18 @@
             "position": "Insert на дорожке.",
             "listenFor": "Мягкая ширина."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Waves MetaFlanger",
+            "chooseCurrent": "Выбирать Water Chorus, когда нужен модуляция: Плотный «водяной» хорус: четыре оператора на канал.",
+            "chooseAlternative": "Выбирать Waves MetaFlanger, когда лучше подходит: фленжер; Water Chorus — хорус с фленжер-возможностями."
+          },
+          {
+            "name": "Gem Modula",
+            "chooseCurrent": "Выбирать Water Chorus, когда нужен модуляция: Плотный «водяной» хорус: четыре оператора на канал.",
+            "chooseAlternative": "Выбирать Gem Modula, когда лучше подходит: три исторических юнита; Water Chorus — один, но плотный."
+          }
         ]
       },
       "markers": {
@@ -286579,6 +287517,13 @@
             "position": "Insert на send-шине.",
             "listenFor": "Вокал в пространстве."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "OldSkoolVerb Plus",
+            "chooseCurrent": "Выбирать OldSkoolVerb, когда нужен реверберация: Бесплатный реверб с честным характером: от пластины до холла.",
+            "chooseAlternative": "Выбирать OldSkoolVerb Plus, когда лучше подходит: платная версия с модулем пространственности; базовая — эталон бесплатных."
+          }
         ]
       },
       "markers": {
@@ -286836,6 +287781,13 @@
             "setup": "Pre-Delay — 20–30 мс, Width — по вкусу, Слова — слышны",
             "position": "Insert на send-шине.",
             "listenFor": "Голос в комнате."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "ValhallaVintageVerb",
+            "chooseCurrent": "Выбирать OldSkoolVerb Plus, когда нужен реверберация: Тот же характер, больше контроля: расширенная версия OldSkoolVerb.",
+            "chooseAlternative": "Выбирать ValhallaVintageVerb, когда лучше подходит: характерные эры; Plus — нейтральная классика."
           }
         ]
       },
@@ -287159,6 +288111,18 @@
             "position": "Insert на send-шине.",
             "listenFor": "Пространство вокруг микса."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "OldSkoolVerb",
+            "chooseCurrent": "Выбирать Sobor, когда нужен реверберация: Густой натуральный реверб: от кабинета до большого зала.",
+            "chooseAlternative": "Выбирать OldSkoolVerb, когда лучше подходит: простая классика; Sobor — плотный FDN-подход и true-stereo."
+          },
+          {
+            "name": "Pro-R 2",
+            "chooseCurrent": "Выбирать Sobor, когда нужен реверберация: Густой натуральный реверб: от кабинета до большого зала.",
+            "chooseAlternative": "Выбирать Pro-R 2, когда лучше подходит: визуальный контроль хвоста; Sobor хвалят за ER-плавность (KVR-сравнение)."
+          }
         ]
       },
       "markers": {
@@ -287418,6 +288382,13 @@
             "setup": "Mode — 2, Drive — средний, Кабинет — 4×12",
             "position": "Insert на гитарной дорожке.",
             "listenFor": "Плотный ритм-тон."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "TH-U",
+            "chooseCurrent": "Выбирать Boogex, когда нужен сатурация / дисторшн: Гитарный тракт с импульсами: усилитель, кабинет и реверб в одном.",
+            "chooseAlternative": "Выбирать TH-U, когда лучше подходит: платный комбайн; Boogex — бесплатная рабочая лошадка."
           }
         ]
       },
@@ -288269,6 +289240,13 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Звук ближе."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "VariSaturator",
+            "chooseCurrent": "Выбирать Powershaper, когда нужен сатурация / дисторшн: Сильная сатурация с управлением гармониками: от присутствия до драйва.",
+            "chooseAlternative": "Выбирать VariSaturator, когда лучше подходит: две фиксированные машины; Powershaper — многостадийный спектр одного характера."
+          }
         ]
       },
       "markers": {
@@ -288574,6 +289552,13 @@
             "setup": "Threshold — по среднему, 2nd — малый, 3rd — малый",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Инструмент полнее."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "HarmoniEQ",
+            "chooseCurrent": "Выбирать Shinechilla, когда нужен сатурация / дисторшн: Гармоническое обогащение без грязи: спектральные огибающие.",
+            "chooseAlternative": "Выбирать HarmoniEQ, когда лучше подходит: гармонический буст; Shinechilla — синтез гармоник."
           }
         ]
       },
@@ -288882,6 +289867,13 @@
             "position": "Insert на дорожке.",
             "listenFor": "Сигнал теплее."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "Warmifier",
+            "chooseCurrent": "Выбирать Tube Amp, когда нужен сатурация / дисторшн: Простой ламповый овердрайв: тепло и грязь без настройки цепи.",
+            "chooseAlternative": "Выбирать Warmifier, когда лучше подходит: консольная окраска (7 ламп); Tube Amp — триодный драйв."
+          }
         ]
       },
       "markers": {
@@ -289188,6 +290180,18 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Плотность и тепло."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "GSatPlus",
+            "chooseCurrent": "Выбирать VariSaturator, когда нужен сатурация / дисторшн: Два характера сатурации: лампа и цифра, вместе или по полосам.",
+            "chooseAlternative": "Выбирать GSatPlus, когда лучше подходит: контроль гармоник; VariSaturator — две машины (лампа+цифра) последовательно."
+          },
+          {
+            "name": "Gem Sculptube",
+            "chooseCurrent": "Выбирать VariSaturator, когда нужен сатурация / дисторшн: Два характера сатурации: лампа и цифра, вместе или по полосам.",
+            "chooseAlternative": "Выбирать Gem Sculptube, когда лучше подходит: Culture Vulture; VariSaturator — шире по палитре."
+          }
         ]
       },
       "markers": {
@@ -289445,6 +290449,13 @@
             "setup": "Нагрев — умеренный, Mix — полный, A/B — слышно",
             "position": "Insert на дорожке/шине.",
             "listenFor": "Микс плотнее и ярче."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Tube Amp",
+            "chooseCurrent": "Выбирать Warmifier, когда нужен сатурация / дисторшн: Незаметное, но слышимое тепло: консольный характер без драйва.",
+            "chooseAlternative": "Выбирать Tube Amp, когда лучше подходит: драйв-лампа; Warmifier — консольный тон."
           }
         ]
       },
@@ -536359,6 +537370,18 @@
             "position": "Insert на дорожке/шине.",
             "listenFor": "Фразы ровные."
           }
+        ],
+        "comparisons": [
+          {
+            "name": "FabFilter Pro-C 2",
+            "chooseCurrent": "Выбирать Pro-C 3, когда нужен чистый универсальный compressor: Компрессор на все задачи: восемь стилей и полный контроль.",
+            "chooseAlternative": "Выбирать FabFilter Pro-C 2, когда нужен чистый универсальный compressor."
+          },
+          {
+            "name": "Oak Dynamic Tone Shaper",
+            "chooseCurrent": "Выбирать Pro-C 3, когда нужен чистый универсальный compressor: Компрессор на все задачи: восемь стилей и полный контроль.",
+            "chooseAlternative": "Выбирать Oak Dynamic Tone Shaper, когда нужен компрессор, шейпер транзиентов, тон и сатурация."
+          }
         ]
       },
       "markers": {
@@ -536737,6 +537760,13 @@
             "setup": "Pre-delay — 20 мс, Brightness — +, Слова — слышны",
             "position": "Insert на send-шине.",
             "listenFor": "Голос в пространстве."
+          }
+        ],
+        "comparisons": [
+          {
+            "name": "Overloud Breverb 2",
+            "chooseCurrent": "Выбирать Pro-R 2, когда нужен современный алгоритмический ревербератор: Чистый алгоритмический реверб: пространство и тон под контролем.",
+            "chooseAlternative": "Выбирать Overloud Breverb 2, когда лучше подходит: «железный» характер; Pro-R 2 — современная прозрачность и контроль."
           }
         ]
       },
