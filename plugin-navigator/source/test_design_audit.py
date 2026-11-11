@@ -48,7 +48,7 @@ assert '.analysis-item.error{' in style and '.analysis-item.creative{' in style 
 # Honest language and progressive disclosure.
 assert 'ПРОВЕРЕННЫЙ PRESET' not in html
 assert 'Выберите проверенный preset' not in html
-for token in ['CURATED STARTING POINT','БАЗОВЫЙ СТАРТ — НЕ ОБЯЗАТЕЛЬНО','ЕСЛИ ТРЕБУЕТСЯ','CREATIVE — ПРОСЛУШАТЬ','MONITORING — НЕ EXPORT','Полное описание и порядок настройки','Включить, когда','Пропустить, когда','Что слушать','Сессия — до плагинов','Это чеклист подготовки','Типичная ошибка','Что сделать','Когда пропустить']:
+for token in ['ПРОВЕРЕННАЯ СТАРТОВАЯ ТОЧКА','БАЗОВЫЙ СТАРТ — НЕ ОБЯЗАТЕЛЬНО','ЕСЛИ ТРЕБУЕТСЯ','CREATIVE — ПРОСЛУШАТЬ','MONITORING — НЕ EXPORT','Полное описание и порядок настройки','Включить, когда','Пропустить, когда','Что слушать','Сессия — до плагинов','Это чеклист подготовки','Типичная ошибка','Что сделать','Когда пропустить']:
     assert token in html,token
 assert '<details' in html and '<summary' in html
 assert 'expandedChains:new Set()' in script and 'data-expand-chain' in script and 'data-collapse-chain' in script
