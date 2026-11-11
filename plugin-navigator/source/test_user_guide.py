@@ -48,7 +48,7 @@ for token in (
 style = soup.style.string
 assert "@media(max-width:900px)" in style and "@media print" in style
 assert "```" not in first.decode("utf-8")
-assert len(first) < 100_000
+assert len(first) < 400_000  # с встроенными SVG-схемами
 print({
     "status": "PASS",
     "sections": 24,

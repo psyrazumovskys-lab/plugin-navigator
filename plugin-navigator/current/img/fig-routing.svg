@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family='Inter, "Segoe UI", Arial, sans-serif' role="img" aria-label="Insert, send и parallel">
+<rect x="0" y="0" width="1200" height="470" rx="0" fill="#0c111b" stroke="none" stroke-width="1" />
+<text x="40" y="62" font-size="14" fill="#32c6d4" font-weight="700" text-anchor="start" >INSERT</text>
+<text x="40" y="84" font-size="12" fill="#9dadc3" font-weight="400" text-anchor="start" >Весь сигнал проходит через плагин</text>
+<rect x="430" y="42" width="96" height="44" rx="9" fill="#172235" stroke="#26344a" stroke-width="1" />
+<text x="478" y="69" font-size="12" fill="#eef4ff" font-weight="600" text-anchor="middle" >дорожка</text>
+<line x1="526" y1="64" x2="620" y2="64" stroke="#32c6d4" stroke-width="2"/>
+<rect x="586" y="42" width="168" height="44" rx="9" fill="#121a28" stroke="#32c6d4" stroke-width="1" />
+<text x="670" y="69" font-size="12" fill="#32c6d4" font-weight="700" text-anchor="middle" >плагин</text>
+<line x1="754" y1="64" x2="846" y2="64" stroke="#32c6d4" stroke-width="2"/>
+<rect x="846" y="42" width="96" height="44" rx="9" fill="#172235" stroke="#26344a" stroke-width="1" />
+<text x="894" y="69" font-size="12" fill="#eef4ff" font-weight="600" text-anchor="middle" >шина</text>
+<text x="40" y="202" font-size="14" fill="#b48cff" font-weight="700" text-anchor="start" >SEND / RETURN</text>
+<text x="40" y="224" font-size="12" fill="#9dadc3" font-weight="400" text-anchor="start" >Копия уходит на обработку</text>
+<rect x="430" y="182" width="96" height="44" rx="9" fill="#172235" stroke="#26344a" stroke-width="1" />
+<text x="478" y="209" font-size="12" fill="#eef4ff" font-weight="600" text-anchor="middle" >дорожка</text>
+<line x1="526" y1="204" x2="620" y2="204" stroke="#b48cff" stroke-width="2"/>
+<rect x="586" y="182" width="168" height="44" rx="9" fill="#121a28" stroke="#b48cff" stroke-width="1" />
+<text x="670" y="209" font-size="12" fill="#b48cff" font-weight="700" text-anchor="middle" >плагин на возврате</text>
+<line x1="754" y1="204" x2="846" y2="204" stroke="#b48cff" stroke-width="2"/>
+<rect x="846" y="182" width="96" height="44" rx="9" fill="#172235" stroke="#26344a" stroke-width="1" />
+<text x="894" y="209" font-size="12" fill="#eef4ff" font-weight="600" text-anchor="middle" >шина</text>
+<path d="M500 204 C530 268, 790 268, 900 238" fill="none" stroke="#b48cff" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="700" y="278" font-size="12" fill="#b48cff" font-weight="400" text-anchor="start" >посыл с копией возвращается в шину</text>
+<text x="40" y="342" font-size="14" fill="#59d68b" font-weight="700" text-anchor="start" >PARALLEL</text>
+<text x="40" y="364" font-size="12" fill="#9dadc3" font-weight="400" text-anchor="start" >Обработанная копия подмешивается</text>
+<rect x="430" y="322" width="96" height="44" rx="9" fill="#172235" stroke="#26344a" stroke-width="1" />
+<text x="478" y="349" font-size="12" fill="#eef4ff" font-weight="600" text-anchor="middle" >дорожка</text>
+<line x1="526" y1="344" x2="620" y2="344" stroke="#59d68b" stroke-width="2"/>
+<rect x="586" y="322" width="168" height="44" rx="9" fill="#121a28" stroke="#59d68b" stroke-width="1" />
+<text x="670" y="349" font-size="12" fill="#59d68b" font-weight="700" text-anchor="middle" >плагин на копии</text>
+<line x1="754" y1="344" x2="846" y2="344" stroke="#59d68b" stroke-width="2"/>
+<rect x="846" y="322" width="96" height="44" rx="9" fill="#172235" stroke="#26344a" stroke-width="1" />
+<text x="894" y="349" font-size="12" fill="#eef4ff" font-weight="600" text-anchor="middle" >шина</text>
+<path d="M560 344 C600 408, 760 408, 860 378" fill="none" stroke="#59d68b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="710" y="418" font-size="12" fill="#59d68b" font-weight="400" text-anchor="start" >копия обрабатывается параллельно</text>
+<text x="40" y="448" font-size="12" fill="#7f91a8" font-weight="400" text-anchor="start" >Один и тот же плагин звучит по-разному в зависимости от маршрута.</text>
+</svg>
