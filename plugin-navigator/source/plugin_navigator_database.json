@@ -172197,7 +172197,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Pitch SHIFTER-910 — питч-шифтер с задержкой и вибрато. Параметры сверены с официальным User Manual Arturia."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-arturia-tape-j-37",
@@ -197992,7 +197993,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Lindell ChannelX — «много больше, чем обычный канальный стрип». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-mixland-vac-attack",
@@ -207645,7 +207647,8 @@
         "verifiedOn": "2026-11-10",
         "note": "DSM V3 — многополосное сопоставление звука, но не как вы привыкли. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-shadow-hills-class-a-mastering-comp",
@@ -213906,7 +213909,8 @@
         "verifiedOn": "2026-11-10",
         "note": "bx_cleansweep Pro — фильтры HP/LP для чистых миксов. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-bx-cleansweep-v2",
@@ -214137,7 +214141,8 @@
         "verifiedOn": "2026-11-10",
         "note": "bx_cleansweep V2 — бюджетная версия фильтров HP/LP. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-bx-console-amek-200",
@@ -215490,7 +215495,8 @@
         "verifiedOn": "2026-11-10",
         "note": "bx_enhancer — жизнь и характер инструментов за минуты. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-bx-hybrid-v2",
@@ -217027,7 +217033,8 @@
         "verifiedOn": "2026-11-10",
         "note": "bx_panEQ — дискретный EQ в стерео-панораме. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-bx-shredspread",
@@ -223073,7 +223080,8 @@
         "verifiedOn": "2026-11-10",
         "note": "SPL EQ Ranger Plus — 181 жанровый и инструментальный EQ-модуль плюс пресеты. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-spl-free-ranger",
@@ -223312,7 +223320,8 @@
         "verifiedOn": "2026-11-10",
         "note": "SPL Free Ranger — «просто и звучит отлично». Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-spl-passeq-single",
@@ -230157,7 +230166,8 @@
         "verifiedOn": "2026-11-10",
         "note": "bx_aura — мир ревербераций: пространства и время под контролем. Слаг и описание сверены с каталогом Plugin Alliance (collections/all)."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-plugin-alliance-bx-rooms",
@@ -243829,7 +243839,8 @@
         "verifiedOn": "2026-11-10",
         "note": "PitchShifter — сдвиг высоты тона. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-stepfilter",
@@ -247084,7 +247095,8 @@
         "verifiedOn": "2026-11-10",
         "note": "MultiTap Delay — дилей с несколькими отводами и характерами. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-pingpongdelay",
@@ -250147,7 +250159,8 @@
         "verifiedOn": "2026-11-10",
         "note": "MidiGate — гейт, управляемый MIDI-нотами. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-multibandcompressor",
@@ -251481,7 +251494,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Squasher — последовательная компрессия с фильтром сайдчейна. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-tube-compressor",
@@ -254389,7 +254403,8 @@
         "verifiedOn": "2026-11-10",
         "note": "GEQ-10 — 10-полосный графический эквалайзер. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-geq-30",
@@ -254626,7 +254641,8 @@
         "verifiedOn": "2026-11-10",
         "note": "GEQ-30 — 30-полосный графический эквалайзер. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-studioeq",
@@ -254862,7 +254878,8 @@
         "verifiedOn": "2026-11-10",
         "note": "StudioEQ — четырёхполосный параметрический эквалайзер с фильтрами. Параметры сверены с официальной Cubase Pro Plug-in Reference 15.0."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-steinberg-media-technologies-ambiconverter",
@@ -267303,9 +267320,9 @@
             "chooseAlternative": "Выбирать LAxLimit4, когда лучше подходит: LAxLimit — чистый лимитер с ручным управлением, FinalLoud3 — автоматический привод к LUFS-цели."
           },
           {
-            "name": "Limiter",
+            "name": "LIMITER",
             "chooseCurrent": "Выбирать FinalLoud3, когда нужен мастеринг / bus: Громкость под цель и потолок без ручных расчётов.",
-            "chooseAlternative": "Выбирать Limiter, когда лучше подходит: LIMITER — мастеринг со вкусом (NRG/PCH), FinalLoud3 — метрологическая точность целей."
+            "chooseAlternative": "Выбирать LIMITER, когда лучше подходит: LIMITER — мастеринг со вкусом (NRG/PCH), FinalLoud3 — метрологическая точность целей."
           },
           {
             "name": "dpMeter5",
@@ -268840,9 +268857,9 @@
         ],
         "comparisons": [
           {
-            "name": "Limiter",
+            "name": "LIMITER",
             "chooseCurrent": "Выбирать LAxLimit4, когда нужен компрессор / лимитер / гейт: Точный лимитер мастера: характер, транзиенты и True Peak.",
-            "chooseAlternative": "Выбирать Limiter, когда лучше подходит: LIMITER — подсказки и NRG/PCH-энхансеры, LAxLimit4 — инженерный фокус на алиазинге и True-Peak."
+            "chooseAlternative": "Выбирать LIMITER, когда лучше подходит: LIMITER — подсказки и NRG/PCH-энхансеры, LAxLimit4 — инженерный фокус на алиазинге и True-Peak."
           },
           {
             "name": "Elephant",
@@ -270583,7 +270600,8 @@
         "verifiedOn": "2026-11-10",
         "note": "ISOL8 — мониторинг по восьми полосам. Параметры сверены с официальным мануалом TBProAudio."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-tbproaudio-stiltv2",
@@ -281905,7 +281923,8 @@
         "verifiedOn": "2026-11-10",
         "note": "CurveEQ — линейно-фазный сплайн-эквалайзер со спектральным матчингом. Параметры сверены с официальным User Guide Voxengo."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-voxengo-glisseq",
@@ -282726,7 +282745,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Marvel GEQ — линейно-фазный 16-полосный графический EQ. Параметры сверены с официальным User Guide Voxengo."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-voxengo-overtone-geq",
@@ -283220,7 +283240,8 @@
         "verifiedOn": "2026-11-10",
         "note": "PrimeEQ — параметрический EQ с 32 полосами. Параметры сверены с официальным User Guide Voxengo."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-voxengo-teote",
@@ -312972,7 +312993,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-click-stereo",
@@ -313192,7 +313214,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-crackle-mono",
@@ -313412,7 +313435,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-crackle-stereo",
@@ -313632,7 +313656,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-hum-mono",
@@ -313859,7 +313884,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-hum-stereo",
@@ -314086,7 +314112,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-noise-mono",
@@ -314317,7 +314344,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-x-noise-stereo",
@@ -314548,7 +314576,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-z-noise-mono",
@@ -314772,7 +314801,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Из набора Waves Restoration — пять инструментов восстановления записей."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-z-noise-stereo",
@@ -316799,7 +316829,8 @@
         "verifiedOn": "2026-11-10",
         "note": "REDD.37/.51 — утончённые редды с преампами REDD.47."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-abbey-road-redd-37-51-stereo",
@@ -317031,7 +317062,8 @@
         "verifiedOn": "2026-11-10",
         "note": "REDD.37/.51 — утончённые редды с преампами REDD.47."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-abbey-road-studio-3-5-1-stereo",
@@ -319010,7 +319042,8 @@
         "verifiedOn": "2026-11-10",
         "note": "AudioTrack: три процессора — EQ, компрессия, гейтинг — как канал микшерного пульта. Руководство: assets.wavescdn.com/pdf/plugins/audiotrack.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-audiotrack-stereo",
@@ -319245,7 +319278,8 @@
         "verifiedOn": "2026-11-10",
         "note": "AudioTrack: три процессора — EQ, компрессия, гейтинг — как канал микшерного пульта. Руководство: assets.wavescdn.com/pdf/plugins/audiotrack.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-b360-5-0-quad",
@@ -326730,7 +326764,8 @@
         "verifiedOn": "2026-11-10",
         "note": "CLA MixHub Lite: компоненты с пониженным потреблением CPU для массовых вставок. Руководство общее: cla-mixhub.pdf."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-cla-mixhub-lite-stereo",
@@ -326968,7 +327003,8 @@
         "verifiedOn": "2026-11-10",
         "note": "CLA MixHub Lite: компоненты с пониженным потреблением CPU для массовых вставок. Руководство общее: cla-mixhub.pdf."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-cla-mixhub-mono",
@@ -327209,7 +327245,8 @@
         "verifiedOn": "2026-11-10",
         "note": "CLA MixHub (2019): консольные стрипы по личному пульту Криса Лорд-Алджа; до 64 каналов из одного окна (бакеты 8×8); EQ/компрессия/гейт/сатурация; insert-слот; 250+ пресетов. Руководство: cla-mixhub.pdf."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-cla-mixhub-stereo",
@@ -327450,7 +327487,8 @@
         "verifiedOn": "2026-11-10",
         "note": "CLA MixHub (2019): консольные стрипы по личному пульту Криса Лорд-Алджа; до 64 каналов из одного окна (бакеты 8×8); EQ/компрессия/гейт/сатурация; insert-слот; 250+ пресетов. Руководство: cla-mixhub.pdf."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-cla-nx-stereo",
@@ -332663,7 +332701,8 @@
         "verifiedOn": "2026-11-10",
         "note": "IDX LIVE: низколатентная версия IDX Intelligent Dynamics — сцена, трекинг, стриминг. Руководство: idx-intelligent-dynamics.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-idx-live-intelligent-dynamics-stere",
@@ -332898,7 +332937,8 @@
         "verifiedOn": "2026-11-10",
         "note": "IDX LIVE: низколатентная версия IDX Intelligent Dynamics — сцена, трекинг, стриминг. Руководство: idx-intelligent-dynamics.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-intrigger-live-mono",
@@ -398403,7 +398443,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Magma StressBox: «стресс-бокс» серии Magma — однокнопочный экспандер/компрессор. Руководство: magma-stressbox.pdf. Продукт снят с индивидуальной продажи Waves."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-magma-stressbox-stereo",
@@ -398640,7 +398681,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Magma StressBox: «стресс-бокс» серии Magma — однокнопочный экспандер/компрессор. Руководство: magma-stressbox.pdf. Продукт снят с индивидуальной продажи Waves."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-maxxvolume-mono",
@@ -417253,7 +417295,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Вторая в серии Curves: автономный EQ на генеративном ИИ."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-curves-aq-live-stereo",
@@ -417481,7 +417524,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Вторая в серии Curves: автономный EQ на генеративном ИИ."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-curves-aq-mono",
@@ -417714,7 +417758,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Вторая в серии Curves: автономный EQ на генеративном ИИ."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-curves-aq-stereo",
@@ -417942,7 +417987,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Вторая в серии Curves: автономный EQ на генеративном ИИ."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-emo-f2-mono",
@@ -418172,7 +418218,8 @@
         "verifiedOn": "2026-11-10",
         "note": "eMo F2: HP/LP-фильтр 18 дБ/окт для live; часть экосистемы eMotion LV1. Руководство: assets.wavescdn.com/pdf/plugins/emo-f2-filter.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-emo-f2-stereo",
@@ -418407,7 +418454,8 @@
         "verifiedOn": "2026-11-10",
         "note": "eMo F2: HP/LP-фильтр 18 дБ/окт для live; часть экосистемы eMotion LV1. Руководство: assets.wavescdn.com/pdf/plugins/emo-f2-filter.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-emo-q4-mono",
@@ -418641,7 +418689,8 @@
         "verifiedOn": "2026-11-10",
         "note": "eMo Q4: четырёхполосный paragraphic EQ с нулевой задержкой; часть экосистемы eMotion LV1. Руководство: assets.wavescdn.com/pdf/plugins/emo-q4-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-emo-q4-stereo",
@@ -418875,7 +418924,8 @@
         "verifiedOn": "2026-11-10",
         "note": "eMo Q4: четырёхполосный paragraphic EQ с нулевой задержкой; часть экосистемы eMotion LV1. Руководство: assets.wavescdn.com/pdf/plugins/emo-q4-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-f6-mono",
@@ -420234,7 +420284,8 @@
         "verifiedOn": "2026-11-10",
         "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-geq-classic-stereo",
@@ -420469,7 +420520,8 @@
         "verifiedOn": "2026-11-10",
         "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-geq-modern-mono",
@@ -420707,7 +420759,8 @@
         "verifiedOn": "2026-11-10",
         "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-geq-modern-stereo",
@@ -420945,7 +420998,8 @@
         "verifiedOn": "2026-11-10",
         "note": "GEQ Graphic Equalizer: 30 ISO-полос ±18 дБ, HP/LP, плавающая параметрическая полоса, двухвходовой RTA, нулевая задержка. Classic — пропорциональные Q; Modern — Flat-Top фильтры. Слаг сверен с хабом руководств; факты — обзор Church Production (2022) и карточка Waves."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-h-eq-mono",
@@ -421180,7 +421234,8 @@
         "verifiedOn": "2026-11-10",
         "note": "H-EQ Hybrid Equalizer: винтажные и современные EQ, 7 типов фильтров на полосу, анализатор, MS, клавиатура нот. Руководство: assets.wavescdn.com/pdf/plugins/h-eq-hybrid-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-h-eq-stereo",
@@ -421663,7 +421718,8 @@
         "verifiedOn": "2026-11-10",
         "note": "H-EQ-Light: экономичная версия H-EQ — те же семь типов фильтров на полосу, без тяжёлого анализатора. Руководство общее: h-eq-hybrid-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-h-eq-light-stereo",
@@ -426493,7 +426549,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q-Capture — измерительный модуль системы Q-Clone."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q-clone-mono",
@@ -426722,7 +426779,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q-Clone — система переноса кривых железного EQ: захват через Q-Capture."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q-clone-stereo",
@@ -426951,7 +427009,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q-Clone — система переноса кривых железного EQ: захват через Q-Capture."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q1-mono",
@@ -427189,7 +427248,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q1-stereo",
@@ -427427,7 +427487,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q10-mono",
@@ -427665,7 +427726,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q10-stereo",
@@ -428155,7 +428217,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q2-stereo",
@@ -428393,7 +428456,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q3-mono",
@@ -428631,7 +428695,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q3-stereo",
@@ -428869,7 +428934,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q4-mono",
@@ -429107,7 +429173,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q4-stereo",
@@ -429345,7 +429412,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q6-mono",
@@ -429583,7 +429651,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q6-stereo",
@@ -429821,7 +429890,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q8-mono",
@@ -430059,7 +430129,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-q8-stereo",
@@ -430297,7 +430368,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Q1–Q10 — модули одного продукта Q10 с разным числом активных полос. Официальное руководство: waves.com/1lib/pdf/plugins/q10-equalizer.pdf"
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-req-2-mono",
@@ -465813,7 +465885,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Abbey Road Vinyl Light: экономичная версия винилового тракта Abbey Road — базовые стадии без тяжёлого CPU полной версии. Руководство общее: abbey-road-vinyl.pdf."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-abbey-road-vinyl-light-stereo",
@@ -466050,7 +466123,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Abbey Road Vinyl Light: экономичная версия винилового тракта Abbey Road — базовые стадии без тяжёлого CPU полной версии. Руководство общее: abbey-road-vinyl.pdf."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-waves-abbey-road-vinyl-mono",
@@ -532442,7 +532516,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Neutron 5 — канал-стрип и хост модулей. Параметры сверены с официальной документацией Neutron 5."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-izotope-neutron-5-equalizer",
@@ -533640,7 +533715,8 @@
         "verifiedOn": "2026-11-10",
         "note": "Neutron 5 Visual Mixer — визуальный микшер. Параметры сверены с официальной документацией Neutron 5."
       },
-      "unified": true
+      "unified": true,
+      "anySource": true
     },
     {
       "id": "auto-izotope-ozone-12-bass-control",

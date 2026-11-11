@@ -210,3 +210,15 @@ for p in uni:
     for s in g['settings']:
         assert s['title'] and s['settingsText'] and s['values'], (p['name'], s['title'])
 print('unified depth OK:', len(uni))
+
+# Универсальные инструменты (3.6.0): EQ, канальные стрипы, чистка и
+# кросс-источниковые эффекты работают на любой дорожке, поэтому у них стоит
+# anySource вместо выдуманной привязки. Многоканальные и служебные остаются
+# без привязки — их источник не «вокал» и не «бочка».
+_any_src = [p for p in auto if p.get('anySource')]
+_service = [p for p in auto if not p.get('uses') and not p.get('anySource')]
+assert len(_any_src) >= 70, len(_any_src)
+assert not any(p.get('uses') for p in _any_src), 'anySource не совмещается с привязкой'
+assert all(p.get('uses') or p.get('anySource') or p['category'] in ('Modulation и stereo','Creative FX и sound design','Metering и utility') for p in auto)
+assert len(_service) >= 50, len(_service)
+print('source routing OK: anySource', len(_any_src), '| service/no-source', len(_service))
