@@ -226,6 +226,31 @@ def _sentence(text):
     return text if text.endswith(('.', '!', '?')) else text + '.'
 
 
+def _content_words(text):
+    return {w for w in re.findall(r'[а-яёa-z0-9]{3,}', (text or '').casefold())}
+
+
+def _repeats_fragment(a, b, min_len=18):
+    """True when предложение повторяет длинный кусок уже сказанного."""
+    na = re.sub(r'[^а-яёa-z0-9]+', ' ', (a or '').casefold()).strip()
+    nb = re.sub(r'[^а-яёa-z0-9]+', ' ', (b or '').casefold()).strip()
+    if not na or not nb:
+        return False
+    for size in range(min(len(na), len(nb)), min_len - 1, -1):
+        for start in range(len(na) - size + 1):
+            if na[start:start + size] in nb:
+                return True
+    return False
+
+
+def _redundant(a, b, threshold=0.34):
+    """True when two sentences say почти одно и то же (общая лексика)."""
+    wa, wb = _content_words(a), _content_words(b)
+    if not wa or not wb:
+        return False
+    return len(wa & wb) / len(wa | wb) >= threshold
+
+
 def _keyword_hint(plugin):
     blob = f'{plugin.get("name", "")} {plugin.get("kind", "")}'.casefold()
     for pattern, hint in KEYWORD_HINTS:
@@ -371,7 +396,7 @@ def beginner_copy(plugin, profile, sources):
     simple = ' '.join(filter(None, [
         _sentence(f'{name} — {cat["tool"]}'),
         _sentence(does[0].upper() + does[1:] if does and does[0].islower() else does),
-        _sentence(family_hint) if family_hint and family_hint[:24].casefold() not in does.casefold() else '',
+        _sentence(family_hint) if family_hint and family_hint[:24].casefold() not in does.casefold() and not _redundant(family_hint, does) and not _repeats_fragment(family_hint, does) else '',
         _sentence(catalog_line),
     ]))
 
@@ -397,7 +422,7 @@ def beginner_copy(plugin, profile, sources):
         _sentence(f'{name} разработан {dev}. Это {cat["tool"]}'),
         _sentence(cat['what']),
         _sentence(f'Чем этот экземпляр отличается в каталоге: {does}'),
-        _sentence(family_hint),
+        _sentence(family_hint) if family_hint and not _redundant(family_hint, does) and not _redundant(family_hint, cat['what']) and not _repeats_fragment(family_hint, does) else '',
         _sentence('В Plugin Navigator это standalone utility: она не участвует в plugin chains и не загружается как insert') if plugin.get('standalone') else _sentence(f'В картах этой базы он встречается в том числе на {src}. Это порядок каталога, не официальное типичное применение'),
         _sentence(cat['hear']),
         _sentence(cat['start']),

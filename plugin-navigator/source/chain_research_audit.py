@@ -57,58 +57,58 @@ def _source_keys(source):
 
 
 STEP_GUIDANCE = {
-    'Очистка / repair': ('Удаляет или ослабляет конкретную проблему записи до того, как её усилят следующие stages.', 'Слышны noise, room, breaths, sibilance или harshness.', 'Исходник уже чистый либо появляются lisp, watery/metallic artifacts и потеря деталей.', 'Паузы, согласные, атака и естественная ambience.'),
-    'Фаза / стерео': ('Согласует polarity/time/phase нескольких microphones или layers и проверяет устойчивость stereo.', 'Есть несколько mic/layers одного события либо слышна cancellation.', 'Один чистый mono source или изменение не улучшает body/transient в mono.', 'Фундамент, центр, transient и mono correlation.'),
-    'Gate / expander': ('Ослабляет bleed, noise и слишком длинный хвост между полезными событиями.', 'Close mic содержит bleed/noise либо хвост мешает groove.', 'Чистый sample, полезная room ambience или пропадают тихие удары/ghost notes.', 'Начало удара, тихие события, sustain и chatter на закрытии.'),
-    'EQ / тон': ('Исправляет слышимый частотный конфликт или задаёт аккуратный tonal balance.', 'Есть rumble, resonance, masking или осознанная tonal-задача.', 'Коррекция основана только на analyzer либо source уже занимает нужное место.', 'Тон в полном миксе, headroom и реакция следующего compressor.'),
-    'Channel strip / macro': ('Объединяет несколько базовых stages для быстрого связного результата.', 'Нужен быстрый workflow и понятна задача каждого включённого module.', 'Отдельные проблемы требуют точного repair либо macro дублирует уже работающие stages.', 'Input, вклад каждого module и Output при level-matched bypass.'),
-    'Компрессия / уровень': ('Контролирует envelope/уровень либо добавляет punch, density или glue.', 'Динамика нестабильна или нужен определённый envelope/character.', 'Уровень уже стабилен либо compression уменьшает punch, groove и natural dynamics.', 'Gain reduction, transient, recovery до следующего события и breaths/noise.'),
-    'Транзиенты': ('Меняет соотношение attack и sustain без обязательного broadband compression.', 'Нужно больше/меньше attack, body, room или длины хвоста.', 'Envelope уже правильная либо усиливаются click, bleed и sub.', 'Peak level, attack, body и хвост в полном миксе.'),
-    'Низ / фундамент': ('Фокусирует fundamental или добавляет слышимые harmonics для переводимости.', 'Низу не хватает определённости после balance и phase-check.', 'Проблема вызвана arrangement/phase либо растут mud и headroom demand.', 'Нота, kick/bass separation, mono и маленькие speakers.'),
-    'Сатурация / цвет': ('Добавляет harmonics, density, мягкое peak rounding или выраженный характер.', 'Нужны color, presence или переводимость на небольших системах.', 'Source уже достаточно плотный либо накапливаются harshness и low-mid mud.', 'Output-matched tone, transient, sibilance и low end.'),
-    'Amp / cabinet / pedal': ('Формирует amp/cab/pedal tone и основную артикуляцию DI-сигнала.', 'Исходник является DI или нужен намеренный amp character.', 'Уже записан законченный amp tone либо stage дублирует другой rig.', 'Input calibration, gain, cab/IR, fizz и конфликт с bass/vocal.'),
-    'Модуляция / ширина': ('Добавляет движение, doubling или stereo width через time/pitch/level различия.', 'Нужна ширина или движение и dry center остаётся устойчивым.', 'Mono теряет источник, correlation ухудшается или low end становится нестабильным.', 'Центр, mono compatibility, low band и perceived level.'),
-    'Delay / echo': ('Создаёт slap, rhythmic repeats, depth или автоматизированные throws.', 'Аранжировке нужны repeats/depth, которые не закрывают новые события.', 'Delay размывает groove, diction или заполняет ненужные паузы.', 'Feedback peaks, tempo, фильтрация return и окончания фраз.'),
-    'Reverb / пространство': ('Создаёт перспективу, общий room или характерный хвост на отдельном return.', 'Источнику нужна глубина/связь с пространством.', 'Запись уже содержит нужную ambience либо теряется clarity.', 'Pre-delay, decay, mud, diction и переходы аккордов.'),
-    'Creative FX': ('Создаёт отдельную слышимую трансформацию, texture или transition.', 'Creative-результат является частью аранжировки и сохранён dry source.', 'Эффект отвлекает, непредсказуем по level или не переживает mono/render.', 'Feedback, peaks, repeatability и место эффекта в arrangement.'),
-    'Limiter / clipper': ('Срезает редкие пики или задаёт финальный delivery ceiling.', 'Пики мешают headroom либо это последняя mastering stage.', 'Используется вместо исправления balance/dynamics или заметно портит transient.', 'Снятый сигнал/delta, cymbals, consonants, snare и True Peak.'),
-    'Контроль / анализ': ('Проверяет loudness, peaks, spectrum, stereo и references без изменения export.', 'Нужна техническая или сравнительная проверка.', 'Никогда не пропускать финальную проверку, но monitoring processors не печатать.', 'LUFS, True Peak, mono, correlation и level-matched references.'),
+    'Очистка / repair': ('Убирает или ослабляет конкретную проблему записи до того, как её усилят следующие этапы.', 'Слышны шум, комната, дыхание, шипящие или жёсткость.', 'Исходник уже чистый либо появляются шепелявость, водянистые или металлические призвуки и теряются детали.', 'Паузы, согласные, атака и естественная атмосфера записи.'),
+    'Фаза / стерео': ('Согласует полярность, время и фазу нескольких микрофонов или слоёв и проверяет устойчивость стерео.', 'Есть несколько микрофонов или слоёв одного события либо слышно вычитание.', 'Один чистый моно-источник или изменение не улучшает тело и атаку в моно.', 'Низ, центр, атака и совместимость с моно.'),
+    'Gate / expander': ('Ослабляет пролезание соседних инструментов, шум и слишком длинный хвост между полезными событиями.', 'Ближний микрофон ловит лишнее или хвост мешает груву.', 'Чистый сэмпл, полезная атмосфера комнаты или пропадают тихие удары.', 'Начало удара, тихие события, сустейн и дребезг на закрытии.'),
+    'EQ / тон': ('Исправляет слышимый частотный конфликт или задаёт аккуратный тональный баланс.', 'Есть гул, резонанс, маскировка или осознанная задача по тону.', 'Правка основана только на анализаторе либо источник уже занимает нужное место.', 'Тон в полном миксе, запас громкости и реакция следующего компрессора.'),
+    'Channel strip / macro': ('Объединяет несколько базовых этапов для быстрого связного результата.', 'Нужен быстрый рабочий ход и понятна задача каждого включённого модуля.', 'Отдельные проблемы требуют точной починки либо макрос дублирует уже работающие этапы.', 'Вход, вклад каждого модуля и выход при сравнении с одинаковой громкостью.'),
+    'Компрессия / уровень': ('Управляет огибающей и уровнем либо добавляет удар, плотность или склейку.', 'Динамика нестабильна или нужен определённый характер огибающей.', 'Уровень уже стабилен либо компрессия съедает удар, грув и естественную динамику.', 'Степень сжатия, атака, восстановление до следующего события, дыхание и шум.'),
+    'Транзиенты': ('Меняет соотношение атаки и сустейна без обязательной компрессии всего диапазона.', 'Нужно больше или меньше атаки, тела, комнаты или длины хвоста.', 'Огибающая уже правильная либо усиливаются щелчки, пролезание и низ.', 'Пиковый уровень, атака, тело и хвост в полном миксе.'),
+    'Низ / фундамент': ('Собирает основной тон или добавляет слышимые гармоники, чтобы низ читался.', 'Низу не хватает определённости после баланса и проверки фазы.', 'Проблема от аранжировки или фазы либо растёт грязь и расход запаса громкости.', 'Нота, разделение бочки и баса, моно и маленькие колонки.'),
+    'Сатурация / цвет': ('Добавляет гармоники, плотность, мягкое округление пиков или выраженный характер.', 'Нужны цвет, присутствие или читаемость на небольших системах.', 'Источник уже достаточно плотный либо накапливаются жёсткость и грязь в нижней середине.', 'Тон при сравнении с одинаковой громкостью, атака, шипящие и низ.'),
+    'Amp / cabinet / pedal': ('Формирует тон усилителя, кабинета и педалей и основную артикуляцию DI-сигнала.', 'Исходник идёт как DI или нужен намеренный характер усилителя.', 'Уже записан готовый тон усилителя либо этап дублирует другой тракт.', 'Согласование входа, гейн, кабинет и импульс, шипение и конфликт с басом и вокалом.'),
+    'Модуляция / ширина': ('Добавляет движение, удвоение или стерео-ширину за счёт разницы по времени, высоте и уровню.', 'Нужна ширина или движение, а центр без эффекта остаётся устойчивым.', 'В моно теряется источник, ухудшается корреляция или нестабилен низ.', 'Центр, совместимость с моно, нижний диапазон и воспринимаемая громкость.'),
+    'Delay / echo': ('Создаёт короткое эхо, ритмичные повторы, глубину или автоматизированные вбросы.', 'Аранжировке нужны повторы или глубина, которые не закрывают новые события.', 'Задержка размывает грув и дикцию или заполняет ненужные паузы.', 'Пики обратной связи, темп, фильтрация возврата и окончания фраз.'),
+    'Reverb / пространство': ('Создаёт перспективу, общее помещение или характерный хвост на отдельном возврате.', 'Источнику нужна глубина и связь с пространством.', 'Запись уже содержит нужную атмосферу либо теряется разборчивость.', 'Предзадержка, затухание, грязь, дикция и смена аккордов.'),
+    'Creative FX': ('Создаёт отдельное слышимое превращение, фактуру или переход.', 'Творческий результат — часть аранжировки, а сухой источник сохранён.', 'Эффект отвлекает, непредсказуем по уровню или не выживает в моно и на рендере.', 'Обратная связь, пики, повторяемость и место эффекта в аранжировке.'),
+    'Limiter / clipper': ('Срезает редкие пики или задаёт финальный потолок громкости для сдачи.', 'Пики мешают запасу громкости либо это последний этап мастеринга.', 'Используется вместо правки баланса и динамики или заметно портит атаку.', 'Снятый сигнал (разница), тарелки, согласные, малый барабан и истинный пик.'),
+    'Контроль / анализ': ('Проверяет громкость, пики, спектр, стерео и референсы, не меняя экспорт.', 'Нужна техническая или сравнительная проверка.', 'Финальную проверку не пропускать; приборы контроля не печатать в экспорт.', 'Громкость по LUFS, истинный пик, моно, корреляция и референсы с выровненной громкостью.'),
 }
 
 
 def _step_meta(chain, step):
-    purpose,condition,skip,listen=STEP_GUIDANCE.get(step['task'],('Выполняет указанную задачу обработки.','Есть слышимая задача.','Stage не улучшает материал.','Сравнение в контексте.'))
+    purpose,condition,skip,listen=STEP_GUIDANCE.get(step['task'],('Выполняет указанную задачу обработки.','Есть слышимая задача.','Этап не улучшает материал.','Сравнение в контексте. Задача слышна? Обработка не портит звук?'))
     goal=(chain.get('style','')+' '+chain.get('goal','')).casefold()
     creative_chain=any(x in goal for x in ['creative','character','dark','lo-fi','ambient','crush','cinematic'])
     conditional_tasks={'Очистка / repair','Фаза / стерео','Gate / expander','Транзиенты','Низ / фундамент','Модуляция / ширина','Delay / echo','Reverb / пространство','Creative FX'}
-    if step['lane']=='monitor': necessity,label='monitor','MONITORING — НЕ EXPORT'
+    if step['lane']=='monitor': necessity,label='monitor','КОНТРОЛЬ — НЕ В ЭКСПОРТ'
     elif creative_chain and step['task'] in {'Сатурация / цвет','Модуляция / ширина','Delay / echo','Reverb / пространство','Creative FX'}: necessity,label='creative','CREATIVE — ПРОСЛУШАТЬ'
     elif step['task'] in conditional_tasks or (step['task']=='Limiter / clipper' and chain['source']!='Premaster / Mastering'):
         necessity,label='conditional','ЕСЛИ ТРЕБУЕТСЯ'
     else: necessity,label='start','БАЗОВЫЙ СТАРТ — НЕ ОБЯЗАТЕЛЬНО'
     if step['task']=='Limiter / clipper' and chain['source']=='Premaster / Mastering':
         audible=[x for x in chain['steps'] if x['lane']!='monitor']
-        if audible and step is audible[-1]: necessity,label='start','ФИНАЛЬНАЯ LIMITER-STAGE'
-        else: necessity,label='conditional','ЕСЛИ ТРЕБУЕТСЯ — PEAK SHAPING'
+        if audible and step is audible[-1]: necessity,label='start','ФИНАЛЬНЫЙ ЛИМИТЕР'
+        else: necessity,label='conditional','ЕСЛИ ТРЕБУЕТСЯ — РАБОТА С ПИКАМИ'
     if step['name']=='Celemony Melodyne':
-        necessity,label='conditional','ЕСЛИ НУЖЕН TUNING'
-        purpose='Редактирует pitch и timing отдельных нот до основной обработки, сохраняя удачные части исполнения.'
-        condition='После comping слышны конкретные неточные ноты, timing-проблемы или неровные переходы.'
-        skip='Исполнение уже музыкально точное либо коррекция начинает стирать phrasing, vibrato и естественные transitions.'
-        listen='Интонация, timing, согласные, vibrato и окончания нот без robotic или phasey artifacts.'
+        necessity,label='conditional','ЕСЛИ НУЖНА ПРАВКА ВЫСОТЫ'
+        purpose='Правит высоту и время отдельных нот до основной обработки, сохраняя удачные части исполнения.'
+        condition='После склейки дублей слышны конкретные неточные ноты, сбитое время или неровные переходы.'
+        skip='Исполнение уже музыкально точное либо коррекция начинает стирать фразировку, вибрато и естественные переходы.'
+        listen='Интонация, время, согласные, вибрато и окончания нот без роботизированных и фазовых призвуков.'
     return {'necessity':necessity,'necessityLabel':label,'purpose':purpose,'condition':condition,'skipWhen':skip,'listenFor':listen,'how':step.get('settings','')}
 
 
 def _preflight(chain):
-    s=chain['source'].casefold();items=['Сначала выставить balance/Input и сформулировать одну слышимую задачу для каждого stage.']
+    s=chain['source'].casefold();items=['Сначала выставить баланс и уровень входа и сформулировать одну слышимую задачу для каждого этапа.']
     if any(x in s for x in ['kick','snare','tom','overhead','room microphone','drum']):
-        items.append('Если используются несколько microphones/layers, проверить polarity, time alignment и mono до Gate/EQ/Compression.')
-    if any(x in s for x in ['bass','808','sub']): items.append('Проверить роль kick и bass, tuning/phase и headroom до sidechain или усиления sub.')
-    if any(x in s for x in ['vocal','speech','podcast','dialog']): items.append('Сделать clip gain/editing и убрать явные clicks/noise до dynamics; оставить естественные breaths по задаче.')
-    if 'vocal' in s: items.append('Завершить comping; если нужен tuning, Melodyne/ARA получает чистый dry-сигнал и идёт до EQ, compression, de-essing и time effects.')
-    if any(x in s for x in ['piano','acoustic','strings','brass','woodwind','orchestral']): items.append('Сначала оценить естественную динамику и перспективу; broad/subtle moves предпочтительнее обработки по analyzer.')
-    if chain['source']=='Mix Bus / Stereo Bus': items.append('Собрать статический mix и headroom до bus processing; сохранить clean pre-master без peak trim.')
-    if chain['source']=='Premaster / Mastering': items.append('Сначала прослушать весь mix, сделать notes и определить delivery; limiter оставить последней слышимой stage.')
+        items.append('Если микрофонов или слоёв несколько — проверить полярность, совмещение по времени и моно до гейта, эквалайзера и компрессии.')
+    if any(x in s for x in ['bass','808','sub']): items.append('Проверить роль бочки и баса, настройку, фазу и запас громкости до сайдчейна или усиления низа.')
+    if any(x in s for x in ['vocal','speech','podcast','dialog']): items.append('Выровнять громкость клипов и убрать явные щелчки и шум до динамики; дыхание оставить естественным — по задаче.')
+    if 'vocal' in s: items.append('Завершить склейку дублей; если нужна правка высоты, Melodyne через ARA получает чистый сухой сигнал и идёт до эквалайзера, компрессии, де-эссинга и эффектов времени.')
+    if any(x in s for x in ['piano','acoustic','strings','brass','woodwind','orchestral']): items.append('Сначала оценить естественную динамику и глубину; широкие и мягкие движения предпочтительнее правок по анализатору.')
+    if chain['source']=='Mix Bus / Stereo Bus': items.append('Собрать статический баланс и запас громкости до обработки шин; сохранить чистый премастер без среза пиков.')
+    if chain['source']=='Premaster / Mastering': items.append('Сначала прослушать весь микс, записать замечания и определить формат сдачи; лимитер оставить последним слышимым этапом.')
     return items
 
 
@@ -140,10 +140,10 @@ def audit_chains(chains):
         parallel='parallel' in goal
         if parallel and sends:
             for step in sends:
-                if step.get('bus')!='Parallel A': changes.append('Parallel processors grouped into one serial return.')
+                if step.get('bus')!='Parallel A': changes.append('Параллельные обработчики сведены в один последовательный возврат.')
                 step['bus']='Parallel A'
                 if 'parallel return' not in step.get('settings','').casefold():
-                    step['settings']=(step.get('settings','').rstrip(' .')+'; serial stage on the same Parallel A return.').strip('; ')
+                    step['settings']=(step.get('settings','').rstrip(' .')+'; последовательно на том же возврате Parallel A.').strip('; ')
         else:
             send_n=0
             for step in sends:
@@ -155,17 +155,17 @@ def audit_chains(chains):
             if step['lane']=='send' and step['task'] in {'Delay / echo','Reverb / пространство'}:
                 additions=[]
                 if '100% wet' not in low: additions.append('return 100% wet')
-                if 'post-fader' not in low: additions.append('обычно post-fader send')
+                if 'post-fader' not in low: additions.append('обычно посыл после фейдера')
                 if additions:
-                    step['settings']=text.rstrip(' .')+'; '+', '.join(additions)+'.';changes.append('Time effect routing normalized to post-fader/100% wet.')
+                    step['settings']=text.rstrip(' .')+'; '+', '.join(additions)+'.';changes.append('Маршрут эффектов времени приведён к посылу после фейдера и 100% эффекта.')
             if step['lane']=='monitor' and 'не экспорт' not in low:
-                step['settings']=text.rstrip(' .')+'; Monitoring после final processing, не экспортировать.';changes.append('Monitoring exclusion from export made explicit.')
+                step['settings']=text.rstrip(' .')+'; не экспорт — контроль после финальной обработки.';changes.append('Исключение контроля из экспорта прописано в стартовых настройках.')
             if step['task']=='Фаза / стерео' and 'только' not in low and 'несколь' not in low:
-                step['settings']=text.rstrip(' .')+'; применять только при нескольких mic/layers и подтвердить в mono.';changes.append('Phase stage made conditional.')
+                step['settings']=text.rstrip(' .')+'; применять только при нескольких микрофонах или слоях и подтвердить в моно.';changes.append('Этап фазы помечен как условный.')
         if chain['source']=='Mix Bus / Stereo Bus':
             for step in chain['steps']:
                 if step['task']=='Limiter / clipper' and 'optional' not in step['settings'].casefold() and 'не замен' not in step['settings'].casefold():
-                    step['settings']=step['settings'].rstrip(' .')+'; optional peak trim, сохранить clean pre-master с headroom.';changes.append('Mix-bus clipping marked optional.')
+                    step['settings']=step['settings'].rstrip(' .')+'; срез пиков необязателен, сохранить чистый премастер с запасом громкости.';changes.append('Срез пиков на шине микса помечен как необязательный.')
 
         keys=['signal-order','eq-compression','compression-controls']+_source_keys(chain['source'])
         if sends: keys += ['send-return','send-routing','reverb-filter']
@@ -173,14 +173,14 @@ def audit_chains(chains):
         if any('sidechain' in s.get('settings','').casefold() or s.get('sidechain') for s in chain['steps']): keys += ['sidechain']
         keys=list(dict.fromkeys(k for k in keys if k in source_ids))
 
-        checks=['Удалить любой stage, который не решает слышимую задачу; сравнивать при одинаковом уровне.']
-        if sends: checks.append('Проверить wet return отдельно: фильтры, peak level, post-fader behavior и 100% wet для delay/reverb.')
-        if parallel: checks.append('Проверить delay compensation/phase и не принимать прибавку громкости за улучшение.')
-        if any(x in chain['source'].casefold() for x in ['kick','bass','808','sub']): checks.append('Сначала balance/tuning/phase, затем EQ или sidechain; проверить low end в mono и на маленькой системе.')
-        if any(x in chain['source'].casefold() for x in ['vocal','speech','podcast','dialog']): checks.append('Проверить breaths, sibilance и intelligibility после compression и bright EQ.')
-        if any(x in chain['source'].casefold() for x in ['orchestral','strings','brass','woodwind','piano','acoustic']): checks.append('Сохранить natural dynamics и timbre; broad/subtle processing предпочтительнее обработки по анализатору.')
-        if chain['source']=='Mix Bus / Stereo Bus': checks.append('Не использовать clipper/limiter как замену исправлению peaks внутри mix; сохранить clean pre-master.')
-        if chain['source']=='Premaster / Mastering': checks.append('Limiter должен завершать слышимую processing-chain; meters/references находятся только после него в Monitoring.')
+        checks=['Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.']
+        if sends: checks.append('Проверить возврат эффекта отдельно: фильтры, пиковый уровень, работу после фейдера и режим «только эффект» у задержки и реверберации.')
+        if parallel: checks.append('Проверить компенсацию задержки и фазу и не принимать прибавку громкости за улучшение.')
+        if any(x in chain['source'].casefold() for x in ['kick','bass','808','sub']): checks.append('Сначала баланс, настройка и фаза, затем эквалайзер или сайдчейн; проверить низ в моно и на маленькой системе.')
+        if any(x in chain['source'].casefold() for x in ['vocal','speech','podcast','dialog']): checks.append('Проверить дыхание, шипящие и разборчивость после компрессии и яркого эквалайзера.')
+        if any(x in chain['source'].casefold() for x in ['orchestral','strings','brass','woodwind','piano','acoustic']): checks.append('Сохранить естественную динамику и тембр; широкие и мягкие правки предпочтительнее обработки по анализатору.')
+        if chain['source']=='Mix Bus / Stereo Bus': checks.append('Не использовать клиппер и лимитер как замену правке пиков внутри микса; сохранить чистый премастер.')
+        if chain['source']=='Premaster / Mastering': checks.append('Лимитер должен завершать слышимую цепочку обработки; измерители и референсы стоят только после него, в контроле.')
 
         chain['preflight']=_preflight(chain)
         for step in chain['steps']:

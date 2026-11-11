@@ -4,7 +4,7 @@ from pathlib import Path
 
 DB=json.loads(Path(__file__).resolve().parent.joinpath('plugin_navigator_database.json').read_text())
 chains=DB['chains'];sources=DB['researchSources']
-assert DB['version']=='3.7.0'
+assert DB['version']=='3.7.1'
 assert len(chains)==99 and len(sources)>=20
 assert len({s['id'] for s in sources})==len(sources)
 assert {'iZotope','FabFilter','Waves','Sound On Sound','Celemony'} <= {s['publisher'] for s in sources}
@@ -27,8 +27,8 @@ necessity=Counter(s['necessity'] for s in steps)
 assert necessity=={'start':197,'conditional':110,'creative':34,'monitor':12}
 kick_rock=next(c for c in chains if c['id']=='curated-kick-rock')
 pro_g=next(s for s in kick_rock['steps'] if s['name']=='FabFilter Pro-G')
-assert pro_g['necessity']=='conditional' and 'bleed' in pro_g['condition'] and 'Чистый sample' in pro_g['skipWhen']
-assert any('polarity' in x for x in kick_rock['preflight'])
+assert pro_g['necessity']=='conditional' and 'лишнее' in pro_g['condition'] and 'Чистый сэмпл' in pro_g['skipWhen']
+assert any('полярность' in x for x in kick_rock['preflight'])
 known={s['id'] for s in sources}
 assert all(set(c['webAudit']['sourceKeys'])<=known for c in chains)
 
@@ -38,14 +38,14 @@ assert len(melodyne_occurrences)==2
 assert {c['source'] for c,_,_ in melodyne_occurrences}=={'Lead Vocal','Backing Vocals'}
 for chain,index,step in melodyne_occurrences:
     assert index==next(i for i,s in enumerate(chain['steps']) if s['lane']=='insert')
-    assert step['necessity']=='conditional' and 'TUNING' in step['necessityLabel']
+    assert step['necessity']=='conditional' and 'ПРАВКА ВЫСОТЫ' in step['necessityLabel']
     assert 'ara' in step['settings'].casefold() and 'dry' in step['settings'].casefold()
     assert 'melodyne-workflow' in chain['webAudit']['sourceKeys']
 
 # Time effects are explicit send returns.
 time_sends=[s for s in steps if s['lane']=='send' and s['task'] in {'Delay / echo','Reverb / пространство'}]
 assert time_sends
-assert all('100% wet' in s['settings'] and 'post-fader' in s['settings'].casefold() for s in time_sends)
+assert all('100% wet' in s['settings'] and ('post-fader' in s['settings'].casefold() or 'после фейдера' in s['settings'].casefold()) for s in time_sends)
 
 # Monitoring cannot accidentally print.
 monitor=[s for s in steps if s['lane']=='monitor']
@@ -74,7 +74,7 @@ assert len(mixbus)==3
 for c in mixbus:
     for s in c['steps']:
         if s['task']=='Limiter / clipper':
-            assert 'optional peak trim' in s['settings'] and 'clean pre-master' in s['settings']
+            assert 'срез пиков необязателен' in s['settings'] and 'чистый премастер' in s['settings']
 
 by_risk=Counter(c['webAudit']['risk'] for c in chains)
 by_publisher=Counter()
