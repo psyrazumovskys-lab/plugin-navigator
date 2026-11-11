@@ -48,7 +48,7 @@ for plugin in curated:
     assert len(guide['notFor']) >= 3, plugin['name']
     assert guide['useCases'], plugin['name']
     assert guide['evidence'], plugin['name']
-    assert guide['controlStatus'] in {'Product-specific curated map', 'Product-informed curated map', 'Family-level control model'}
+    assert guide['controlStatus'] in {'Карта по конкретному продукту', 'Карта по данным производителя', 'Модель уровня семейства'}
     status[guide['controlStatus']] += 1
     if ' / ' in plugin['name']:
         assert len(guide['variants']) >= 2, plugin['name']
@@ -59,7 +59,7 @@ for plugin in curated:
         assert len(recipe['values']) >= 3, (plugin['name'], recipe['title'])
         assert len(recipe['order']) >= 4, (plugin['name'], recipe['title'])
         settings_status[recipe['status']] += 1
-        curated_occurrences += recipe['status'] == 'Curated preset occurrence'
+        curated_occurrences += recipe['status'] == 'Встречается в проверенных пресетах'
 
 by_name = {p['name']: p for p in plugins}
 assert 'держит пики у потолка' not in by_name['Busboy']['guide']['simple']
@@ -85,18 +85,18 @@ assert {'Input','SC-HP','Mix','Noise','Stereo / Duo / MS'} <= {c['name'] for c i
 assert not any('Over Easy' in c['name'] for c in dbx['guide']['controls'])
 assert by_name['Waves H-Reverb']['official']['productPage'].endswith('/h-reverb-hybrid-reverb')
 for name in ['bx_control V2','bx_solo','The Util','Waves Center','Waves MS Matrix','Waves S1 Stereo Imager']:
-    assert by_name[name]['guide']['controlStatus']=='Product-specific curated map'
+    assert by_name[name]['guide']['controlStatus']=='Карта по конкретному продукту'
     assert not {'Rate','Depth','Delay / Detune','Feedback'} & {c['name'] for c in by_name[name]['guide']['controls']}
 standalone=by_name['Session Inspector']
 assert standalone['standalone'] and not standalone['uses'] and 'не является vst' in standalone['guide']['routing'].casefold()
 assert {'Mode: Sharp / Balanced / Smooth','Detection Filter','Gain / Auto Gain'} <= {c['name'] for c in by_name['Ozone Vintage Compressor']['guide']['controls']}
 assert {'Chakra','Tone EQ','THD','Delta'} <= {c['name'] for c in by_name['Chakra']['guide']['controls']}
 assert {'Heat','Body','Crack','Air','Punch','Plate','Bomb'} == {c['name'] for c in by_name['Ultimate Snare']['guide']['controls']}
-assert by_name['Archetype: Gojira']['guide']['controlStatus']=='Product-informed curated map'
-assert by_name['bx_console AMEK 9099']['guide']['controlStatus']=='Product-informed curated map'
+assert by_name['Archetype: Gojira']['guide']['controlStatus']=='Карта по данным производителя'
+assert by_name['bx_console AMEK 9099']['guide']['controlStatus']=='Карта по данным производителя'
 melodyne=by_name['Celemony Melodyne']
 assert melodyne['developer']=='Celemony' and melodyne['family']=='Pitch correction'
-assert melodyne['guide']['controlStatus']=='Product-specific curated map'
+assert melodyne['guide']['controlStatus']=='Карта по конкретному продукту'
 assert {'ARA / Transfer','Algorithm / Note Assignment','Correct Pitch Macro','Quantize Time Macro'} <= {c['name'] for c in melodyne['guide']['controls']}
 assert {'Lead Vocal','Backing Vocals'} <= {u['source'] for u in melodyne['uses']}
 assert {'Waves Tune','Waves Tune Real-Time'} <= set(melodyne['analogues'])
@@ -128,9 +128,9 @@ assert 'кабинета' not in by_name['Waves H-Reverb']['guide']['simple']
 assert 'классическая редакция' in (by_name['bx_masterdesk / Classic']['guide']['variants'][1]['note'] if by_name['bx_masterdesk / Classic']['guide']['variants'] else '')
 
 assert curated_occurrences > 200
-assert status['Product-specific curated map'] == DB['coverage']['productSpecificControlMaps']
-assert status['Product-informed curated map'] == DB['coverage']['productInformedControlMaps']
-assert status['Product-specific curated map'] >= 80
+assert status['Карта по конкретному продукту'] == DB['coverage']['productSpecificControlMaps']
+assert status['Карта по данным производителя'] == DB['coverage']['productInformedControlMaps']
+assert status['Карта по конкретному продукту'] >= 80
 assert all(p.get('official', {}).get('manualHub') and p['official'].get('verifiedOn') for p in curated)
 assert sum(bool(p['official']['productPage']) for p in curated) >= 250
 assert sum(bool(p['official']['productPage']) for p in curated) == DB['coverage']['officialExactProductPages']
@@ -155,7 +155,7 @@ print({
 # (unified=True), получает полный курированный гайд из unified_curation.json.
 known_categories = {p['category'] for p in curated}
 UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
-                  'placement', 'routing', 'controlStatus', 'controlNote', 'settings'}
+                  'placement', 'routing', 'controlStatus', 'controlNote', 'settings', 'techniques'}
 for plugin in auto:
     _gk = set(plugin.get('guide', {}).keys())
     if plugin.get('unified'):
@@ -170,7 +170,7 @@ for plugin in auto:
     assert len(_pl['controls']) >= 2, plugin['name']
     assert len(_pl['sources']) >= 1, plugin['name']
     assert plugin['description'] and len(plugin['description']) >= (40 if plugin.get('descSource') else 60), plugin['name']
-    assert 'авто' in plugin['note'].lower(), plugin['name']
+    assert plugin['note'] and 'авто-карточка' not in plugin['note'].lower(), plugin['name']
     assert plugin['category'] in known_categories, plugin['name']
     assert plugin['familyKey'] in {f['key'] for f in DB['families']}, plugin['name']
     assert plugin['kind'] and plugin['search'], plugin['name']
@@ -190,7 +190,7 @@ assert len(set(descs)) == len(descs), 'описания должны быть у
 vendor_n = sum(1 for p in auto if p.get('descSource') == 'vendor')
 assert vendor_n >= 130, vendor_n
 assert DB['coverage']['autoDesc'] == len(with_desc)
-assert 'индивидуальными описаниями' in DB['coverage']['mode']
+assert 'индивидуальным описанием' in DB['coverage']['mode'], DB['coverage']['mode'][:200]
 print('auto descriptions OK:', len(with_desc), '(vendor:', vendor_n, ')')
 
 

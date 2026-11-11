@@ -504,12 +504,22 @@
    },
    {
     "plugin": "Swivel Audio The Sauce",
+    "field": "description",
+    "run": "Swivel Audio The Sauce"
+   },
+   {
+    "plugin": "Swivel Audio The Sauce",
     "field": "fullDescription",
     "run": "Swivel Audio The Sauce"
    },
    {
     "plugin": "Unfiltered Audio Bass Mint",
     "field": "what",
+    "run": "Unfiltered Audio Bass Mint"
+   },
+   {
+    "plugin": "Unfiltered Audio Bass Mint",
+    "field": "description",
     "run": "Unfiltered Audio Bass Mint"
    },
    {
@@ -535,6 +545,11 @@
    {
     "plugin": "Unfiltered Audio Instant Delay",
     "field": "what",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
+    "plugin": "Unfiltered Audio Instant Delay",
+    "field": "description",
     "run": "Unfiltered Audio Instant Delay"
    },
    {
@@ -594,6 +609,11 @@
    },
    {
     "plugin": "elysia alpha compressor V2",
+    "field": "description",
+    "run": "elysia alpha compressor V"
+   },
+   {
+    "plugin": "elysia alpha compressor V2",
     "field": "fullDescription",
     "run": "elysia alpha compressor V"
    },
@@ -611,6 +631,11 @@
     "plugin": "elysia alpha mix",
     "field": "diff",
     "run": "elysia alpha compressor V"
+   },
+   {
+    "plugin": "HUM Audio Devices LAAL",
+    "field": "description",
+    "run": "HUM Audio Devices LAAL"
    },
    {
     "plugin": "HUM Audio Devices LAAL",
@@ -644,8 +669,18 @@
    },
    {
     "plugin": "Pro Audio DSP DSM V3",
+    "field": "description",
+    "run": "Pro Audio DSP DSM V"
+   },
+   {
+    "plugin": "Pro Audio DSP DSM V3",
     "field": "fullDescription",
     "run": "Pro Audio DSP DSM V"
+   },
+   {
+    "plugin": "Shadow Hills Class A Mastering Comp",
+    "field": "description",
+    "run": "Shadow Hills Mastering Compressor Class A"
    },
    {
     "plugin": "Shadow Hills Class A Mastering Comp",
@@ -684,6 +719,11 @@
    },
    {
     "plugin": "SPL Transient Designer Plus",
+    "field": "description",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL Transient Designer Plus",
     "field": "fullDescription",
     "run": "SPL Transient Designer Plus"
    },
@@ -696,6 +736,11 @@
     "plugin": "Swivel Audio Click Boom",
     "field": "diff",
     "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "Swivel Audio Click Boom",
+    "field": "description",
+    "run": "Swivel Audio Click Boom"
    },
    {
     "plugin": "Swivel Audio Click Boom",
@@ -714,6 +759,11 @@
    },
    {
     "plugin": "Black Box Analog Design HG-Q",
+    "field": "description",
+    "run": "Black Box Analog Design HG-Q"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-Q",
     "field": "fullDescription",
     "run": "Black Box Analog Design HG-Q"
    },
@@ -729,8 +779,18 @@
    },
    {
     "plugin": "Dangerous BAX EQ Mix",
+    "field": "description",
+    "run": "Dangerous BAX EQ Mix"
+   },
+   {
+    "plugin": "Dangerous BAX EQ Mix",
     "field": "fullDescription",
     "run": "Dangerous BAX EQ Mix"
+   },
+   {
+    "plugin": "Harris Doyle Natalus DSCEQ",
+    "field": "description",
+    "run": "Harris Doyle Natalus DSCEQ"
    },
    {
     "plugin": "Harris Doyle Natalus DSCEQ",
@@ -744,6 +804,11 @@
    },
    {
     "plugin": "LTL Chop Shop EQ",
+    "field": "description",
+    "run": "LTL Chop Shop EQ"
+   },
+   {
+    "plugin": "LTL Chop Shop EQ",
     "field": "fullDescription",
     "run": "LTL Chop Shop EQ"
    },
@@ -751,6 +816,11 @@
     "plugin": "SPL EQ Ranger Plus",
     "field": "what",
     "run": "EQ SPL EQ Ranger Plus"
+   },
+   {
+    "plugin": "SPL EQ Ranger Plus",
+    "field": "description",
+    "run": "SPL EQ Ranger Plus"
    },
    {
     "plugin": "SPL EQ Ranger Plus",
@@ -784,6 +854,11 @@
    },
    {
     "plugin": "Cut Classic High Flyer",
+    "field": "description",
+    "run": "Cut Classic High Flyer"
+   },
+   {
+    "plugin": "Cut Classic High Flyer",
     "field": "fullDescription",
     "run": "Cut Classic High Flyer"
    },
@@ -796,6 +871,11 @@
     "plugin": "Bettermaker BM60",
     "field": "diff",
     "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-2MS",
+    "field": "description",
+    "run": "Black Box Analog Design HG"
    },
    {
     "plugin": "Black Box Analog Design HG-2MS",
@@ -969,6 +1049,11 @@
    },
    {
     "plugin": "Abbey Road TG Mastering Stereo",
+    "field": "description",
+    "run": "Abbey Road TG Mastering Chain"
+   },
+   {
+    "plugin": "Abbey Road TG Mastering Stereo",
     "field": "fullDescription",
     "run": "Abbey Road TG Mastering Chain"
    },
@@ -991,6 +1076,16 @@
     "plugin": "Abbey Road TG Meter Bridge Stereo",
     "field": "diff",
     "run": "Abbey Road TG Meter Bridge Mono"
+   },
+   {
+    "plugin": "Abbey Road TG Meter Bridge Stereo",
+    "field": "description",
+    "run": "Abbey Road TG Meter Bridge"
+   },
+   {
+    "plugin": "Abbey Road TG Meter Bridge Stereo",
+    "field": "description",
+    "run": "Abbey Road TG Mastering Chain"
    },
    {
     "plugin": "Abbey Road TG Meter Bridge Stereo",
@@ -1044,6 +1139,11 @@
    },
    {
     "plugin": "EKramer DR Stereo",
+    "field": "description",
+    "run": "Eddie Kramer Drum Channel"
+   },
+   {
+    "plugin": "EKramer DR Stereo",
     "field": "fullDescription",
     "run": "Eddie Kramer Drum Channel"
    },
@@ -1055,6 +1155,11 @@
    {
     "plugin": "EKramer VC Mono/Stereo",
     "field": "fullDescription",
+    "run": "Eddie Kramer Vocal Channel"
+   },
+   {
+    "plugin": "EKramer VC Stereo",
+    "field": "description",
     "run": "Eddie Kramer Vocal Channel"
    },
    {
@@ -1134,6 +1239,11 @@
    },
    {
     "plugin": "Clarity Vx - DeReverb Pro Mono",
+    "field": "description",
+    "run": "Waves Clarity Vx DeReverb"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Mono",
     "field": "fullDescription",
     "run": "Waves Clarity Vx DeReverb"
    },
@@ -1149,6 +1259,11 @@
    },
    {
     "plugin": "Clarity Vx - DeReverb Pro Stereo",
+    "field": "description",
+    "run": "Waves Clarity Vx DeReverb"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Stereo",
     "field": "fullDescription",
     "run": "Waves Clarity Vx DeReverb"
    },
@@ -1156,6 +1271,11 @@
     "plugin": "Clarity Vx - DeReverb Stereo",
     "field": "diff",
     "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Stereo",
+    "field": "description",
+    "run": "Waves Clarity Vx DeReverb"
    },
    {
     "plugin": "Clarity Vx - DeReverb Stereo",
@@ -1194,6 +1314,11 @@
    },
    {
     "plugin": "Abbey Road EMI TG12345 Ch Stereo",
+    "field": "description",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Abbey Road EMI TG12345 Ch Stereo",
     "field": "fullDescription",
     "run": "Abbey Road EMI TG"
    },
@@ -1206,6 +1331,11 @@
     "plugin": "Abbey Road REDD.17 Stereo",
     "field": "diff",
     "run": "Abbey Road TG Mastering Stereo"
+   },
+   {
+    "plugin": "Abbey Road REDD.17 Stereo",
+    "field": "description",
+    "run": "Record Engineering Development Department"
    },
    {
     "plugin": "Abbey Road REDD.17 Stereo",
@@ -1231,6 +1361,11 @@
     "plugin": "Aphex Vintage Exciter Stereo",
     "field": "diff",
     "run": "Aphex Vintage Exciter Mono"
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Stereo",
+    "field": "description",
+    "run": "Aphex Vintage Aural Exciter"
    },
    {
     "plugin": "Aphex Vintage Exciter Stereo",
@@ -1304,7 +1439,17 @@
    },
    {
     "plugin": "EKramer FX Mono/Stereo",
+    "field": "description",
+    "run": "Eddie Kramer Effects Channel"
+   },
+   {
+    "plugin": "EKramer FX Mono/Stereo",
     "field": "fullDescription",
+    "run": "Eddie Kramer Effects Channel"
+   },
+   {
+    "plugin": "EKramer FX Stereo",
+    "field": "description",
     "run": "Eddie Kramer Effects Channel"
    },
    {
@@ -1399,6 +1544,11 @@
    },
    {
     "plugin": "Magma Channel Strip Stereo",
+    "field": "description",
+    "run": "Magma Tube Channel Strip"
+   },
+   {
+    "plugin": "Magma Channel Strip Stereo",
     "field": "fullDescription",
     "run": "Magma Tube Channel Strip"
    },
@@ -1419,12 +1569,22 @@
    },
    {
     "plugin": "MannyM Tone Shaper Stereo",
+    "field": "description",
+    "run": "Manny Marroquin Tone Shaper"
+   },
+   {
+    "plugin": "MannyM Tone Shaper Stereo",
     "field": "fullDescription",
     "run": "Manny Marroquin Tone Shaper"
    },
    {
     "plugin": "MannyM TripleD Mono",
     "field": "fullDescription",
+    "run": "Manny Marroquin Triple D"
+   },
+   {
+    "plugin": "MannyM TripleD Stereo",
+    "field": "description",
     "run": "Manny Marroquin Triple D"
    },
    {
@@ -1464,6 +1624,11 @@
    },
    {
     "plugin": "Nx Germano Studios 5.1/Stereo",
+    "field": "description",
+    "run": "Nx Germano Studios New York"
+   },
+   {
+    "plugin": "Nx Germano Studios 5.1/Stereo",
     "field": "fullDescription",
     "run": "Nx Germano Studios New York"
    },
@@ -1471,6 +1636,11 @@
     "plugin": "Nx Germano Studios Stereo",
     "field": "diff",
     "run": "Nx Ocean Way Nashville Stereo"
+   },
+   {
+    "plugin": "Nx Germano Studios Stereo",
+    "field": "description",
+    "run": "Nx Germano Studios New York"
    },
    {
     "plugin": "Nx Germano Studios Stereo",
@@ -1491,6 +1661,16 @@
     "plugin": "Nx Ocean Way Nashville Stereo",
     "field": "diff",
     "run": "Nx Germano Studios Stereo"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "description",
+    "run": "Nx Ocean Way Nashville"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "description",
+    "run": "Ocean Way Audio HR"
    },
    {
     "plugin": "Nx Ocean Way Nashville Stereo",
@@ -1779,6 +1959,11 @@
    },
    {
     "plugin": "Scheps Parallel Particles Stereo",
+    "field": "description",
+    "run": "Waves Scheps Parallel Particles"
+   },
+   {
+    "plugin": "Scheps Parallel Particles Stereo",
     "field": "fullDescription",
     "run": "Waves Scheps Parallel Particles"
    },
@@ -1889,6 +2074,11 @@
    },
    {
     "plugin": "EKramer BA Stereo",
+    "field": "description",
+    "run": "Eddie Kramer Bass Channel"
+   },
+   {
+    "plugin": "EKramer BA Stereo",
     "field": "fullDescription",
     "run": "Eddie Kramer Bass Channel"
    },
@@ -1901,6 +2091,11 @@
     "plugin": "EKramer GT Stereo",
     "field": "diff",
     "run": "GTR Tool Rack Stereo"
+   },
+   {
+    "plugin": "EKramer GT Stereo",
+    "field": "description",
+    "run": "Eddie Kramer Guitar Channel"
    },
    {
     "plugin": "EKramer GT Stereo",
@@ -1951,6 +2146,11 @@
     "plugin": "GTR Solo Tool Rack Stereo",
     "field": "diff",
     "run": "GTR Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "description",
+    "run": "GTR Solo Tool Rack"
    },
    {
     "plugin": "GTR Solo Tool Rack Stereo",
@@ -2239,6 +2439,11 @@
    },
    {
     "plugin": "Abbey Road Vinyl Light Stereo",
+    "field": "description",
+    "run": "Abbey Road Vinyl Light"
+   },
+   {
+    "plugin": "Abbey Road Vinyl Light Stereo",
     "field": "fullDescription",
     "run": "Abbey Road Vinyl Light"
    },
@@ -2349,6 +2554,11 @@
    },
    {
     "plugin": "Abbey Road Plates Stereo",
+    "field": "description",
+    "run": "Abbey Road Reverb Plates"
+   },
+   {
+    "plugin": "Abbey Road Plates Stereo",
     "field": "fullDescription",
     "run": "Abbey Road Reverb Plates"
    },
@@ -2381,6 +2591,11 @@
     "plugin": "Abbey Road Saturator Stereo",
     "field": "diff",
     "run": "Abbey Road Saturator Mono"
+   },
+   {
+    "plugin": "Abbey Road Saturator Stereo",
+    "field": "description",
+    "run": "Waves Abbey Road Saturator"
    },
    {
     "plugin": "Abbey Road Saturator Stereo",
@@ -2424,6 +2639,11 @@
    },
    {
     "plugin": "Kramer Tape Stereo",
+    "field": "description",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Kramer Tape Stereo",
     "field": "fullDescription",
     "run": "Waves Kramer Master Tape"
    },
@@ -2456,6 +2676,11 @@
     "plugin": "Magma BB Tubes Stereo",
     "field": "diff",
     "run": "Magma Channel Strip Stereo"
+   },
+   {
+    "plugin": "Magma BB Tubes Stereo",
+    "field": "description",
+    "run": "Beauty and the Beast"
    },
    {
     "plugin": "Magma BB Tubes Stereo",
@@ -2539,7 +2764,7 @@
  "stats": {
   "controls_total": 7373,
   "sentences_long": 0,
-  "sentences_total": 26778
+  "sentences_total": 25310
  },
  "thinnest": [
   {
