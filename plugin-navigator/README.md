@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.7.2** — 11 ноября 2026.
+**Актуальная версия: 3.8.0** — 11 ноября 2026.
 
 ## Структура папки
 
@@ -13,10 +13,10 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.7.2_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.8.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.7.2.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.7.2_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.8.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.8.0_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -24,7 +24,27 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-## Новое в 3.7.2 — весь служебный текст цепочек по-русски
+## Новое в 3.8.0 — карточки плагинов по-русски
+
+Описания и «характер» карточек были наполовину английскими: «Полный finisher для
+instrument buses и master с analog drive, точной compression и musical EQ»,
+«High/low shelves, HP/LP filters, smooth compression и финальный limiter для
+polished bus sound», «Мастеринг / bus». Переведено около 920 фраз в
+`source/plugin_text_ru.py`. Замена идёт не по словам, а по целым отрезкам — строка
+режется по точкам, запятым и тире, и отрезок меняется только при полном совпадении,
+поэтому падежи согласованы: «Полки высоких и низких, фильтры ВЧ и НЧ, плавная
+компрессия и финальный лимитер для отполированного звучания шины».
+
+Латиницей осознанно оставлены названия продуктов и производителей (bx_console
+AMEK 200, elysia alpha, dbx 160, Waves SSL E strip), ручки и шкалы (Input, Output,
+Mix, Ratio, Attack, Release, Threshold, Drive, Amount, Feedback, Pre-delay, Decay,
+Range, Hold, Sustain, GR), единицы (dB, ms, Hz, kHz) и форматные термины (surround,
+M/S, mid/side, LUFS, True Peak, ISP, DI, IR, BBD, vari-mu, FFT, freeze, wow/flutter).
+Из 637 полей с латиницей осталось 98 — почти все это такие термины и названия моделей.
+
+Данные не менялись: 1543 плагина, 99 цепочек, 353 шага.
+
+## Что было в 3.7.2 — весь служебный текст цепочек по-русски
 
 В шагах цепочек оставались английские фразы внутри русских предложений:
 «Broad tonal moves», «Post-fader send, 100% wet», «level-matched references»,

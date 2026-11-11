@@ -5,7 +5,7 @@ from openpyxl.utils.cell import range_boundaries
 import json, re, html
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.7.2'
+APP_VERSION='3.8.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -517,6 +517,7 @@ for p in plugins:
     p['standalone']=p['name']=='Session Inspector'
     _ru_display(p)
 plugins=enrich_plugins(plugins,profiles,source_records,chains)
+from plugin_text_ru import to_russian_card as _ru_card
 plugins=apply_official_references(plugins)
 
 # Search is built after guide enrichment so Russian explanations, Controls,
@@ -1137,6 +1138,11 @@ for _p in plugins:
                       {'control':'Оригинал','value':'вернуться к нему через пару минут'}],
             'settingsText':'Включите и выключите обработку на равной громкости: если без неё материал звучит лучше, ручки стоит откатить. '
                            'Вернитесь к оригиналу через пару минут — уши привыкают к громкости.'})
+for _p in plugins:
+    for _k in ('description','kind'):
+        if isinstance(_p.get(_k),str):
+            _p[_k]=_ru_card(_p[_k])
+
 for _p in plugins:
     _sa={'catalog':[_p['name'],_p['developer'],_p['category'],_p['family'],_p['kind'],_p['where'],_p['description'],_p['priority']],'uses':_p['uses'],'analogues':_p['analogues'],'guide':_p.get('guide',{})}
     if _p.get('autoCard'):

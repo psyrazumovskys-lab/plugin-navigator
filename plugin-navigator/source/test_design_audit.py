@@ -3,10 +3,12 @@ from collections import Counter
 from pathlib import Path
 from bs4 import BeautifulSoup
 
+import re as _re
+VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent.joinpath('build_plugin_navigator.py').read_text(encoding='utf-8')).group(1)
 html=Path(__file__).resolve().parent.parent.joinpath('current','Plugin_Navigator_Full.html').read_text()
 soup=BeautifulSoup(html,'html.parser')
 DB=json.loads(soup.select_one('#db').string)
-assert DB['version']=='3.7.2'
+assert DB['version']==VERSION
 
 # Autonomous/offline shell and static accessibility.
 assert not soup.select('script[src],link[rel="stylesheet"]')

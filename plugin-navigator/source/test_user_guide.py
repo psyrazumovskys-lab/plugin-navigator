@@ -4,7 +4,10 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+import re as _re
+VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent.joinpath('build_plugin_navigator.py').read_text(encoding='utf-8')).group(1)
 ROOT = Path(__file__).resolve().parent
+GUIDE_VERSION = _re.search(r'GUIDE_VERSION = "([0-9.]+)"', ROOT.joinpath('build_user_guide.py').read_text(encoding='utf-8')).group(1)
 SOURCE = ROOT.parent / "current" / "Plugin_Navigator_User_Guide_RU.md"
 OUTPUT = ROOT.parent / "current" / "Plugin_Navigator_User_Guide_RU.html"
 
@@ -16,7 +19,7 @@ assert first == second
 
 soup = BeautifulSoup(first.decode("utf-8"), "html.parser")
 assert soup.html.get("lang") == "ru"
-assert "Plugin Navigator 3.7.2" in soup.title.string
+assert f"Plugin Navigator {GUIDE_VERSION}" in soup.title.string
 assert not soup.select("script[src], link[rel=stylesheet]")
 assert len(soup.select("article h2")) == 24
 assert len(soup.select("nav a")) == 24

@@ -2,9 +2,11 @@ import json
 from collections import Counter
 from pathlib import Path
 
+import re as _re
+VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent.joinpath('build_plugin_navigator.py').read_text(encoding='utf-8')).group(1)
 DB=json.loads(Path(__file__).resolve().parent.joinpath('plugin_navigator_database.json').read_text())
 chains=DB['chains'];sources=DB['researchSources']
-assert DB['version']=='3.7.2'
+assert DB['version']==VERSION
 assert len(chains)==99 and len(sources)>=20
 assert len({s['id'] for s in sources})==len(sources)
 assert {'iZotope','FabFilter','Waves','Sound On Sound','Celemony'} <= {s['publisher'] for s in sources}

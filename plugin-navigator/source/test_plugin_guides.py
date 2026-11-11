@@ -2,10 +2,12 @@ import json
 from collections import Counter
 from pathlib import Path
 
+import re as _re
+VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent.joinpath('build_plugin_navigator.py').read_text(encoding='utf-8')).group(1)
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB["version"] == "3.7.2"
+assert DB["version"] == VERSION
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
