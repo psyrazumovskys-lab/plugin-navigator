@@ -190,7 +190,7 @@ KEYWORD_HINTS = [
     (r'clipper|клиппер', 'срезает самые короткие пики и добавляет плотность'),
     (r'(?<!не )(?<!not a )transient shap|attack/sustain|attack и sustain', 'меняет удар начала и длину хвоста'),
     (r'gate/expander|\bexpander\b|(?<![/])\bgate\b', 'тише делает то, что ниже порога'),
-    (r'EQP-1A|\bpultec\b(?! midrange)(?!-style)', 'широкие музыкальные полки и характерный трюк boost+cut низа'),
+    (r'EQP-1A|\bpultec\b(?! midrange)(?!-style)', 'широкие музыкальные полки и характерный трюк с подъёмом и срезом низа'),
     (r'proportional-Q|API 55', 'напористый API-тон: узкий boost звучит острее'),
     (r'linear phase', 'минимальный сдвиг фазы; на транзиентах возможен pre-ringing'),
     (r'dynamic eq', 'трогает частоту только когда она вылезает'),
@@ -243,7 +243,7 @@ def _family_hint_for(plugin):
     if 'rockrack' in name:
         return 'Восемь amp от clean до metal плюс кабинеты; не один high-gain пресет.'
     if 'meq-5' in name or 'meq 5' in name:
-        return 'Pultec для середины: peak и dip в mid, не классический low boost+cut.'
+        return 'Pultec для середины: peak и dip в mid, а не классический подъём и срез низа.'
     if 'dopamine' in name:
         return 'Оживляет уже существующие гармоники как tape encoder, не рисует новые и не делает transient shaping.'
     if 'oneknob pressure' in name:
