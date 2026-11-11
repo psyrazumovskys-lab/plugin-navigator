@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 html=Path(__file__).resolve().parent.parent.joinpath('current','Plugin_Navigator_Full.html').read_text()
 soup=BeautifulSoup(html,'html.parser')
 DB=json.loads(soup.select_one('#db').string)
-assert DB['version']=='3.7.1'
+assert DB['version']=='3.7.2'
 
 # Autonomous/offline shell and static accessibility.
 assert not soup.select('script[src],link[rel="stylesheet"]')
@@ -56,7 +56,7 @@ assert 'function sessionView' in script and 'SESSION_CHECKS' in script and 'data
 assert "kind:'base'" in script and "kind:'conditional'" in script and 'sessionProgressLabel' in script and 'baseDone' in script
 assert 'SESSION_LEADS' in script and 'sessionLead' in script and 'Главный элемент' in script and "title:'Панорама'" in script
 assert "id:'setup'" in script and 'Рабочий уровень — Clip Gain' in script and 'Clip Gain внутри источника' in script
-# 3.7.1: окно выбора плагина — весь каталог, фильтры каталога, замены в шаге и в визарде
+# 3.7.2: окно выбора плагина — весь каталог, фильтры каталога, замены в шаге и в визарде
 assert 'function pickerHTML' in script and 'function pluginStages' in script and 'function attachPicker' in script
 assert 'data-pick-apply' in script and 'data-pick-swap' in script and 'data-wizard-swap' in script
 assert 'data-picker-scope' in script and 'data-picker-flag' in script and 'pickerMore' in script

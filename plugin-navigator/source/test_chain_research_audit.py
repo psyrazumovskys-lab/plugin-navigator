@@ -4,7 +4,7 @@ from pathlib import Path
 
 DB=json.loads(Path(__file__).resolve().parent.joinpath('plugin_navigator_database.json').read_text())
 chains=DB['chains'];sources=DB['researchSources']
-assert DB['version']=='3.7.1'
+assert DB['version']=='3.7.2'
 assert len(chains)==99 and len(sources)>=20
 assert len({s['id'] for s in sources})==len(sources)
 assert {'iZotope','FabFilter','Waves','Sound On Sound','Celemony'} <= {s['publisher'] for s in sources}
@@ -39,7 +39,7 @@ assert {c['source'] for c,_,_ in melodyne_occurrences}=={'Lead Vocal','Backing V
 for chain,index,step in melodyne_occurrences:
     assert index==next(i for i,s in enumerate(chain['steps']) if s['lane']=='insert')
     assert step['necessity']=='conditional' and 'ПРАВКА ВЫСОТЫ' in step['necessityLabel']
-    assert 'ara' in step['settings'].casefold() and 'dry' in step['settings'].casefold()
+    assert 'ara' in step['settings'].casefold() and ('dry' in step['settings'].casefold() or 'сух' in step['settings'].casefold())
     assert 'melodyne-workflow' in chain['webAudit']['sourceKeys']
 
 # Time effects are explicit send returns.
@@ -52,7 +52,7 @@ monitor=[s for s in steps if s['lane']=='monitor']
 assert monitor and all('не экспорт' in s['settings'].casefold() for s in monitor)
 
 # Three parallel chains are one serial return, not three unrelated sends.
-parallel=[c for c in chains if 'parallel' in (c['style']+' '+c['goal']).casefold()]
+parallel=[c for c in chains if 'parallel' in (c['style']+' '+c['goal']).casefold() or 'параллел' in (c['style']+' '+c['goal']).casefold()]
 assert len(parallel)==3
 for c in parallel:
     sends=[s for s in c['steps'] if s['lane']=='send']

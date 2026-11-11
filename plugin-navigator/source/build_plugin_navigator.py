@@ -5,7 +5,7 @@ from openpyxl.utils.cell import range_boundaries
 import json, re, html
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.7.1'
+APP_VERSION='3.7.2'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -487,6 +487,23 @@ chains.extend(quick)
 # evidence trail visible in the offline application.
 from chain_research_audit import audit_chains, RESEARCH_SOURCES
 chains=audit_chains(chains)
+from chain_text_ru import to_russian as _ru
+def _ru_chain(c):
+    for k in ('goal','style','setup','alternatives'):
+        if isinstance(c.get(k),str): c[k]=_ru(c[k])
+    c['preflight']=[_ru(x) for x in c.get('preflight',[])]
+    wa=c.get('webAudit') or {}
+    if wa:
+        wa['checks']=[_ru(x) for x in wa.get('checks',[])]
+        if isinstance(wa.get('summary'),str): wa['summary']=_ru(wa['summary'])
+        if isinstance(wa.get('risk'),str): wa['risk']=_ru(wa['risk'])
+        if isinstance(wa.get('status'),str): wa['status']=_ru(wa['status'])
+        wa['normalizations']=[_ru(x) for x in wa.get('normalizations',[])]
+    for st in c.get('steps',[]):
+        for k in ('settings','how','purpose','condition','skipWhen','listenFor'):
+            if isinstance(st.get(k),str): st[k]=_ru(st[k])
+    return c
+chains=[_ru_chain(c) for c in chains]
 routing=[]
 for row in wb['Маршрутизация'].iter_rows(min_row=5,values_only=True):
     if row[0]: routing.append({'scenario':str(row[0]),'source':str(row[1] or ''),'route':str(row[2] or ''),'practice':str(row[3] or '')})

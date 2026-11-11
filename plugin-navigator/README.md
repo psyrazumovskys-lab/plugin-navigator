@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.7.1** — 11 ноября 2026.
+**Актуальная версия: 3.7.2** — 11 ноября 2026.
 
 ## Структура папки
 
@@ -13,10 +13,10 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.7.1_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.7.2_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.7.1.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.7.1_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.7.2.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.7.2_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -24,7 +24,23 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-## Новое в 3.7.1 — текст на экране ровный
+## Новое в 3.7.2 — весь служебный текст цепочек по-русски
+
+В шагах цепочек оставались английские фразы внутри русских предложений:
+«Broad tonal moves», «Post-fader send, 100% wet», «level-matched references»,
+«HPF/LPF return против mud/harshness». Добавлен словарь `source/chain_text_ru.py`
+(около 260 фраз), он применяется при сборке ко всем текстам цепочек: название,
+стиль, описание, «До цепочки», проверки, стартовые настройки, «что делает»,
+«включить когда», «пропустить когда», «что слушать», «как начать».
+
+Латиницей осознанно оставлены только ручки и шкалы с самого прибора (Input, Output,
+Mix, Ratio, Attack, Release, Threshold, Drive, Amount, Feedback, Pre-delay, Decay,
+GR, Range, Hold, Sustain, HPF/LPF, Air Band, M/S), единицы (dB, ms, Hz), названия
+продуктов (Melodyne, ARA) и форматные термины (LUFS, True Peak, DI, IR).
+
+Данные не менялись: 1543 плагина, 99 цепочек, 353 шага.
+
+## Что было в 3.7.1 — текст на экране ровный
 
 - Блок «До цепочки», который открывается первым на каждом готовом пресете,
   переписан по-русски: «Сначала выставить баланс и уровень входа…»,
