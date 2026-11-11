@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
-assert DB["version"] == "3.6.0"
+assert DB["version"] == "3.6.1"
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
@@ -156,7 +156,7 @@ print({
 known_categories = {p['category'] for p in curated}
 UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
                   'placement', 'routing', 'controlStatus', 'controlNote', 'settings', 'techniques'}
-# 3.6.0, шаги 1+2: к гайду добавлены блоки карточки — ручки с ролями, порядок настройки,
+# 3.6.1, шаги 1+2: к гайду добавлены блоки карточки — ручки с ролями, порядок настройки,
 # проверки, происхождение, применение по источникам и сравнения. Они не обязательны
 # у каждой карточки (у универсальных инструментов нет привязки к источнику), но
 # других ключей быть не должно.
@@ -211,7 +211,7 @@ for p in uni:
         assert s['title'] and s['settingsText'] and s['values'], (p['name'], s['title'])
 print('unified depth OK:', len(uni))
 
-# Универсальные инструменты (3.6.0): EQ, канальные стрипы, чистка и
+# Универсальные инструменты (3.6.1): EQ, канальные стрипы, чистка и
 # кросс-источниковые эффекты работают на любой дорожке, поэтому у них стоит
 # anySource вместо выдуманной привязки. Многоканальные и служебные остаются
 # без привязки — их источник не «вокал» и не «бочка».
