@@ -83,8 +83,9 @@ CreateCoreWebView2EnvironmentWithOptions(..., (APPDATA + "\\" + currentExeName).
 
 ### 7. Безопасность
 
-- нативный API включён с узким allowlist: `app.*`, `filesystem.*`, `os.execCommand`, `os.spawnProcess`, `os.getPath`, `os.getEnv`, `os.open`;
-- `commandAllowList`: `curl.exe`, `tar.exe`, `cmd.exe`, `Plugin_Navigator_Full.exe`;
+- нативный API включён с узким `nativeAllowList`: `app.*`, `filesystem.*`, `os.execCommand`, `os.spawnProcess`, `os.getPath`, `os.getEnv`, `os.open` — проверяется самим рантаймом 6.9.0, который лежит в базовом EXE;
+- `commandAllowList` (`curl.exe`, `tar.exe`, `cmd.exe`, `Plugin_Navigator_Full.exe`) прописан в `neutralino.config.json`, но базовый рантайм 6.9.0 его ещё не читает: фильтрация команд появилась в 6.10.0. Настройка оставлена для совместимости с будущей заменой оболочки; до тех пор защиту дают HTTPS-загрузка, сверка размера и SHA-256, установка только по кнопке и запуск внешних программ из фиксированных строк рантайма;
+- URL загрузки попадает в `cmd.exe /c` в кавычках, поэтому `&` в ссылке Google Drive не разрывает команду; если `curl.exe` не сработал, используется PowerShell с одинарными кавычками;
 - обновление ставится только по кнопке, никакой фоновой подмены файлов;
 - в браузерной версии рантайм неактивен: `Neutralino` определяется по `NL_TOKEN`/`NL_PORT`, поэтому standalone HTML работает как раньше.
 
