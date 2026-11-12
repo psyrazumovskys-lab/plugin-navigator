@@ -894,7 +894,8 @@
     parts.push('<p class="muted">Установлено: <b>' + escapeHTML(currentVersion()) + '</b>' +
       (RT.nl ? ' · Windows-приложение' : ' · браузерная версия') + '</p>');
     if (!RT.nl) {
-      parts.push('<p class="muted">Обновление изнутри работает в Windows-версии. Здесь можно проверить версию и сделать резервную копию данных.</p>');
+      parts.push('<p class="muted">Это браузерная версия: обновление ставится вручную. Скачайте новый HTML или Windows-сборку по кнопке ниже, данные и цепочки останутся в браузере.</p>');
+      parts.push('<div class="toolbar"><button class="primary" id="updateOpenPage">Скачать новую версию</button></div>');
     } else if (!manifestUrl()) {
       parts.push('<p class="muted">Канал обновлений не настроен в этой сборке.</p>');
     }

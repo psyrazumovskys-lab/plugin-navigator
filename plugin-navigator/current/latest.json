@@ -1,24 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.13.1",
-  "released": "2026-11-19",
+  "version": "3.13.2",
+  "released": "2026-11-20",
   "notes": [
-    "окно выбора показывает, сколько плагинов видно из 1543 и почему не все",
-    "кнопка «Показать весь каталог» снимает фильтры этапа и категорий",
-    "поиск по названию находит плагин вне выбранного этапа и помечает его «вне этапа»",
-    "22 этапа: «Очистка» разделена на шумодав, де-эссер, убрать резкость и тюнинг",
-    "пустые шаблоны: 33 источника × 3 варианта, без плагинов и настроек",
-    "сохранены обновление изнутри, перенос данных и 14 гайдов «Основы сведения»"
+    "исправлено: в экспертном конструкторе кнопка «＋ Плагин» не открывала список",
+    "после открытия список сам прокручивается к себе и ставит курсор в поиск",
+    "кнопка «⟳ Обновления» появилась в верхней панели рядом с режимом",
+    "в браузерной версии «О программе» показывает кнопку «Скачать новую версию»",
+    "окно выбора: «N из 1543» и кнопка «Показать весь каталог»",
+    "сохранены 22 этапа, пустые шаблоны и 14 гайдов «Основы сведения»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.13.1_Windows_x64.zip",
-      "size": 6914286,
-      "sha256": "bfecf4cb3fe4ab1fed97e13e65d7782d5709157c5d930395011bfa012253fc3b",
-      "url": "https://drive.google.com/uc?export=download&id=1T_cGxQ00jG69NUB-pOXBp0vJBiJPGLdQ"
+      "name": "Plugin_Navigator_Full_v3.13.2_Windows_x64.zip",
+      "size": 6914497,
+      "sha256": "b36cf9b1b25bc1e43d25296b21ebfd46aec127f8ec7626219942120d75b9a01f",
+      "url": "https://drive.google.com/uc?export=download&id=1LwL3RgyxBYhWCLhSVYzqWt2qBFJ3Zguj"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1uhN1Eya_jIqbbjioq0M-f4yXsfQSLp7n"
+  "downloadPage": "https://drive.google.com/drive/folders/1ESsfVSHICn8DoBkPaq6qXUhpqIitYhzl"
 }
