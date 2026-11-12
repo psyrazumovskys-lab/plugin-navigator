@@ -43,6 +43,8 @@ def check_windows_config() -> dict:
             fail(f"neutralino.config.json: в commandAllowList нет {needed}")
     if config.get("version") != APP_VERSION:
         fail(f"neutralino.config.json: версия {config.get('version')}, ожидалась {APP_VERSION}")
+    if not (config.get("modes", {}).get("window", {}).get("injectGlobals")):
+        fail("neutralino.config.json: выключен modes.window.injectGlobals — Windows-режим снова станет браузерным")
     return config
 
 
@@ -64,6 +66,8 @@ def check_runtime_source() -> None:
             fail(f"app_runtime.js: нет {marker}")
     if "NL_TOKEN" not in source:
         fail("app_runtime.js: нет определения, что приложение запущено внутри Neutralino")
+    if "hasNativeToken" not in source or "sessionStorage.getItem('NL_TOKEN')" not in source:
+        fail("app_runtime.js: не учитывается токен Neutralino из sessionStorage")
 
 
 def check_html() -> None:
@@ -71,7 +75,7 @@ def check_html() -> None:
     if not html_path.exists():
         fail("нет собранного HTML — сначала build_plugin_navigator.py")
     html = html_path.read_text(encoding="utf-8")
-    for marker in ("function aboutView", "attachAbout()", "PN_CHECK_UPDATES", "userdata.json"):
+    for marker in ("function aboutView", "attachAbout()", "PN_CHECK_UPDATES", "userdata.json", "function hasNativeToken"):
         if marker not in html:
             fail(f"в HTML нет {marker}")
     for placeholder in ("__APP_RUNTIME__", "__NEUTRALINO_LIB__", "__UPDATE_MANIFEST_URL__", "__UPDATE_PAGE_URL__", "__DATA__"):

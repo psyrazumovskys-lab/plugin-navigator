@@ -1,24 +1,22 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.14.0",
-  "released": "2026-11-20",
+  "version": "3.14.1",
+  "released": "2026-11-21",
   "notes": [
-    "конструктор цепочки стал компактным: этапы собраны в одну ленту, лишние блоки убраны",
-    "шапка с сохранением и «＋ Плагин» остаётся на виду, справа — итог цепочки",
-    "этапы сворачиваются: открыт только тот, с которым вы работаете",
-    "список плагинов открывается сбоку и больше не растягивает страницу",
-    "карта этапов показывает всю структуру и где вы находитесь",
-    "сохранены 22 этапа, пустые шаблоны и 14 гайдов «Основы сведения»"
+    "исправлен запуск Windows-версии: программа снова видит, что работает как приложение, а не в браузере",
+    "снова работают файл данных, резервные копии, откат и обновление изнутри",
+    "если у вас 3.14.0 — скачайте 3.14.1 вручную: кнопка обновления в 3.14.0 не работала",
+    "все данные, сохранённые в браузерном режиме, остаются на месте"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.14.0_Windows_x64.zip",
-      "size": 6917616,
-      "sha256": "1f7bab4f4c27338f6f77a94a449ca9bd476eb75f475cbfd69b82daa68bffbebc",
-      "url": "https://drive.google.com/uc?export=download&id=1BAjZX0I5qzULz0A_M8FvsDgLPizZ6Ank"
+      "name": "Plugin_Navigator_Full_v3.14.1_Windows_x64.zip",
+      "size": 6917774,
+      "sha256": "55ec883795f6643e3ca936d91b5ddf1e7daa826ff84c36412f7c1a053e1eb1fd",
+      "url": "https://drive.google.com/uc?export=download&id=1JzLruXl7dHjejV0DZ05-uvdT1yjjv-KN"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/13-gKXZ3hi_-c-xL5sF7vF02P86MxdGZG"
+  "downloadPage": "https://drive.google.com/drive/folders/1_I041BhRJYYTXLlhdxJPGkXIzz5Z1PDA"
 }

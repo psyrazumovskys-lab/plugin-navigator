@@ -6,8 +6,16 @@
 (function () {
   'use strict';
 
+  function hasNativeToken() {
+    try {
+      if (typeof window.NL_TOKEN === 'string' && window.NL_TOKEN.length > 0) return true;
+      // tokenSecurity: one-time — после перезагрузки окна сервер отдаёт пустой
+      // NL_TOKEN, а рабочий токен лежит в sessionStorage клиента Neutralino.
+      return !!(window.sessionStorage && window.sessionStorage.getItem('NL_TOKEN'));
+    } catch (e) { return false; }
+  }
   const NL = (typeof Neutralino !== 'undefined' && Neutralino && typeof Neutralino.init === 'function' &&
-    typeof window.NL_TOKEN === 'string' && window.NL_TOKEN.length > 0 && typeof window.NL_PORT === 'number') ? Neutralino : null;
+    typeof window.NL_PORT === 'number' && hasNativeToken()) ? Neutralino : null;
   const APP_EXE_NAME = 'Plugin_Navigator_Full.exe';
   const DATA_FOLDER = 'PluginNavigator';
   const USER_FILE = 'userdata.json';
