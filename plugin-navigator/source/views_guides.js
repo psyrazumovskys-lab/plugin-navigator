@@ -28,7 +28,7 @@ function guidesView(){
   const topics=['',...GUIDE_TOPICS].map(t=>`<button class="chip${state.guideTopic===t?' on':''}" data-guide-topic="${esc(t)}">${t?esc(t):'Все темы'}</button>`).join('');
   const route=[['Вечер 1','eq','Эквалайзер и чистка'],['Вечер 2','compression','Динамика'],['Вечер 3','space','Пространство'],['Вечер 4','bass','Бас и вокал'],['Вечер 5','finishing','Финиш и референсы']];
   return `<div class="section-head"><div><h2>Основы сведения</h2><p>Четырнадцать коротких гайдов по одному шаблону: зачем, что слушать, как делать, где ошибаются и как проверить себя. Без привязки к конкретным плагинам — только роли и порядок.</p></div><div class="section-head-side"><span class="badge main">${read} / ${total} прочитано</span></div></div>
-  <div class="guide-toolbar"><input id="guideSearch" type="search" placeholder="Поиск: компрессия, низа, реверб, автоматизация…" value="${esc(state.guideQuery)}" aria-label="Поиск по основам сведения"><div class="chip-row">${levels}</div><div class="chip-row">${topics}</div></div>
+  <div class="guide-toolbar"><input id="guideSearch" type="search" placeholder="Поиск: компрессия, бас, реверб, автоматизация…" value="${esc(state.guideQuery)}" aria-label="Поиск по основам сведения"><div class="chip-row">${levels}</div><div class="chip-row">${topics}</div></div>
   <section class="guide-route"><h3>Маршрут на пять вечеров</h3><p class="muted">Если не знаете, с чего начать: по одному вечеру на тему, от простого к финишу.</p><div class="route-row">${route.map(([day,id,label])=>{const g=guideById(id);return g?`<button class="route-step" data-open-guide="${esc(id)}"><span class="route-day">${day}</span><span>${esc(label)}</span><span class="muted">${g.minutes} мин</span></button>`:''}).join('')}</div></section>
   <div class="guide-grid">${items.map(guideCard).join('')||'<p class="empty">Ничего не найдено — измените запрос или сбросьте фильтр.</p>'}</div>`
 }
@@ -51,6 +51,7 @@ function guideView(){
   const quiz=g.quiz.map((q,i)=>`<details class="quiz"><summary>${i+1}. ${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join('');
   return `<div class="guide-head"><button class="btn ghost" id="guideBack">← Основы сведения</button><div class="badges"><span class="badge lv-${g.level==='Новичок'?'simple':g.level==='Средний'?'medium':'complex'}">${esc(g.level)}</span><span class="badge">${esc(g.topic)}</span><span class="badge">${g.minutes} мин</span>${guideRead(g)?'<span class="badge st-main">прочитано</span>':''}</div></div>
   <h2 class="guide-title">${esc(g.title)}</h2><p class="guide-lead">${esc(g.summary)}</p>
+  <p class="guide-howto">Как читать: включите дорожку в миксе, сравните с выключенным плагином и отметьте, что изменилось. Частоты, уровни и время — отправные точки, а не правила: проверяйте на своём материале.</p>
   <section class="guide-block"><h3>Зачем это нужно</h3><p>${esc(g.why)}</p></section>
   <section class="guide-block"><h3>Что слушать</h3><ul class="listen">${g.hear.map(h=>`<li>${esc(h)}</li>`).join('')}</ul></section>
   <section class="guide-block"><h3>Порядок действий</h3><ol class="steps">${steps}</ol></section>

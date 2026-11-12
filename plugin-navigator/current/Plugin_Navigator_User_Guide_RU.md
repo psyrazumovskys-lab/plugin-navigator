@@ -1,4 +1,4 @@
-# Plugin Navigator 3.10.0 — инструкция пользователя
+# Plugin Navigator 3.10.1 — инструкция пользователя
 
 ## 1. Что это за программа
 
@@ -40,7 +40,7 @@ Plugin Navigator — автономный русскоязычный справ�
 2. Найдите файл:
 
 ```text
-Plugin_Navigator_Full_v3.10.0.html
+Plugin_Navigator_Full_v3.10.1.html
 ```
 
 3. Дважды нажмите на него.
@@ -51,21 +51,21 @@ Plugin_Navigator_Full_v3.10.0.html
 Если Windows сохранил файл как `.txt`, включите отображение расширений файлов и переименуйте:
 
 ```text
-Plugin_Navigator_Full_v3.10.0.txt
+Plugin_Navigator_Full_v3.10.1.txt
 ```
 
 в:
 
 ```text
-Plugin_Navigator_Full_v3.10.0.html
+Plugin_Navigator_Full_v3.10.1.html
 ```
 
 ### Windows-версия
 
-Используйте только исправленную версию **3.10.0 или новее**.
+Используйте только исправленную версию **3.10.1 или новее**.
 
-1. Распакуйте `Plugin_Navigator_Full_v3.10.0_Windows_x64.zip`.
-2. Запустите `Plugin_Navigator_Full_v3.10.0_Windows_x64.exe`.
+1. Распакуйте `Plugin_Navigator_Full_v3.10.1_Windows_x64.zip`.
+2. Запустите `Plugin_Navigator_Full_v3.10.1_Windows_x64.exe`.
 3. Если Windows SmartScreen покажет предупреждение, нажмите:
 
 ```text
@@ -993,7 +993,7 @@ Plugin Navigator:
 
 ### EXE открыл страницу Neutralinojs
 
-Используется старая ошибочная Windows-сборка 2.5.6. Удалите её и скачайте версию 3.10.0 или новее.
+Используется старая ошибочная Windows-сборка 2.5.6. Удалите её и скачайте версию 3.10.1 или новее.
 
 ### EXE не запускается
 
