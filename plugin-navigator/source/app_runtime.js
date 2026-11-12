@@ -1,0 +1,801 @@
+/* Plugin Navigator — Windows runtime.
+ * Хранит пользовательские данные в файле, делает резервные копии и обновляет
+ * приложение изнутри. В обычном браузере модуль неактивен: всё работает как
+ * раньше на localStorage, экран «О программе» просто сообщает об этом.
+ */
+(function () {
+  'use strict';
+
+  const NL = (typeof Neutralino !== 'undefined' && Neutralino && typeof Neutralino.init === 'function' &&
+    typeof window.NL_TOKEN === 'string' && window.NL_TOKEN.length > 0 && typeof window.NL_PORT === 'number') ? Neutralino : null;
+  const APP_EXE_NAME = 'Plugin_Navigator_Full.exe';
+  const DATA_FOLDER = 'PluginNavigator';
+  const USER_FILE = 'userdata.json';
+  const BACKUP_LIMIT = 10;
+  const USER_SCHEMA = 2;
+  const CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
+  const UPDATE_MANIFEST_URL = '__UPDATE_MANIFEST_URL__';
+  const UPDATE_PAGE_URL = '__UPDATE_PAGE_URL__';
+
+  const RT = {
+    nl: !!NL,
+    ready: false,
+    error: '',
+    dir: '',
+    file: '',
+    portable: false,
+    size: 0,
+    savedAt: '',
+    saving: false,
+    saveTimer: 0,
+    backups: [],
+    lastBackup: '',
+    update: {
+      state: 'idle', // idle | checking | none | available | downloading | ready | installing | error
+      info: null,
+      error: '',
+      progress: 0,
+      message: '',
+      checkedAt: '',
+      skipped: ''
+    },
+    pending: null
+  };
+
+  window.PN_RUNTIME = RT;
+
+  /* ---------------------------------------------------------------- utils */
+
+  function safeName(value) {
+    return String(value == null ? '' : value);
+  }
+
+  function today() {
+    const d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+
+  function stamp() {
+    const d = new Date();
+    return today() + '_' + String(d.getHours()).padStart(2, '0') + '-' + String(d.getMinutes()).padStart(2, '0') + '-' + String(d.getSeconds()).padStart(2, '0');
+  }
+
+  function bytes(n) {
+    const v = Number(n) || 0;
+    if (v < 1024) return v + ' Б';
+    if (v < 1024 * 1024) return (v / 1024).toFixed(1).replace('.0', '') + ' КБ';
+    return (v / 1024 / 1024).toFixed(1).replace('.0', '') + ' МБ';
+  }
+
+  function parseVersion(value) {
+    return safeName(value).split('-')[0].split('.').map(function (part) { return parseInt(part, 10) || 0; });
+  }
+
+  function compareVersions(a, b) {
+    const left = parseVersion(a);
+    const right = parseVersion(b);
+    for (let i = 0; i < 3; i += 1) {
+      if ((left[i] || 0) > (right[i] || 0)) return 1;
+      if ((left[i] || 0) < (right[i] || 0)) return -1;
+    }
+    return 0;
+  }
+
+  function currentVersion() {
+    try { return safeName(DB && DB.version); } catch (e) { return '0.0.0'; }
+  }
+
+  function showToast(text) {
+    try { if (typeof toast === 'function') toast(text); } catch (e) { /* noop */ }
+  }
+
+  async function joinPath() {
+    const parts = Array.prototype.slice.call(arguments);
+    try { return await NL.filesystem.getJoinedPath.apply(null, parts); } catch (e) { return parts.join('\\'); }
+  }
+
+  function execOptions() {
+    return { background: false };
+  }
+
+  async function run(command) {
+    return NL.os.execCommand(command, execOptions());
+  }
+
+  /* ------------------------------------------------------------ file store */
+
+  function buildPayload() {
+    try {
+      return {
+        schema: 'plugin-navigator-user-data',
+        schemaVersion: USER_SCHEMA,
+        appVersion: currentVersion(),
+        savedAt: new Date().toISOString(),
+        data: {
+          favorites: Array.from(state.favorites || []),
+          owned: Array.from(state.owned || []),
+          notes: state.notes || {},
+          builder: state.builder || [],
+          builderContext: { source: state.builderSource || '', preset: state.builderPreset || '' },
+          savedChains: state.savedChains || [],
+          mode: state.mode || 'simple',
+          sessionChecks: state.sessionChecks || {},
+          sessionLead: state.sessionLead || '',
+          aiBackend: state.aiBackend || 'webllm',
+          aiOllamaModel: state.aiOllamaModel || ''
+        }
+      };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function looksLikeUserData(doc) {
+    const data = doc && typeof doc === 'object' ? (doc.data && typeof doc.data === 'object' ? doc.data : doc) : null;
+    if (!data) return false;
+    return ['favorites', 'owned', 'notes', 'builder', 'savedChains', 'sessionChecks'].some(function (key) {
+      return Object.prototype.hasOwnProperty.call(data, key);
+    });
+  }
+
+  function applyPayload(doc, silent) {
+    const raw = doc && typeof doc === 'object' ? (doc.data && typeof doc.data === 'object' ? doc.data : doc) : null;
+    if (!raw) return false;
+    const has = function (key) { return Object.prototype.hasOwnProperty.call(raw, key); };
+    try {
+      if (has('favorites')) state.favorites = new Set((Array.isArray(raw.favorites) ? raw.favorites : []).filter(function (n) { return plugin_names_ui.has(n); }));
+      if (has('owned')) state.owned = new Set((Array.isArray(raw.owned) ? raw.owned : []).filter(function (n) { return plugin_names_ui.has(n); }));
+      if (has('notes')) state.notes = normalizeNotes(raw.notes || {});
+      if (has('builder')) state.builder = normalizeBuilder(raw.builder || []);
+      if (has('savedChains')) state.savedChains = normalizeSavedChains(raw.savedChains || []);
+      if (has('mode')) state.mode = ['simple', 'expert'].includes(raw.mode) ? raw.mode : 'simple';
+      if (has('sessionChecks')) state.sessionChecks = normalizeSessionChecks(raw.sessionChecks || {});
+      if (has('sessionLead')) state.sessionLead = validSourceName(raw.sessionLead) ? raw.sessionLead : '';
+      if (typeof raw.aiBackend === 'string') state.aiBackend = raw.aiBackend === 'ollama' ? 'ollama' : 'webllm';
+      if (typeof raw.aiOllamaModel === 'string') state.aiOllamaModel = raw.aiOllamaModel;
+      const context = (raw.builderContext && typeof raw.builderContext === 'object') ? raw.builderContext : {};
+      const inferred = state.builder.find(function (x) { return validSourceName(x.source); });
+      state.builderSource = validSourceName(context.source) ? context.source : (inferred ? inferred.source : '');
+      state.builderPreset = (typeof context.preset === 'string' && DB.chains.some(function (c) { return c.id === context.preset; })) ? context.preset : '';
+    } catch (e) {
+      return false;
+    }
+    mirrorToLocalStorage();
+    if (!silent) {
+      try { render(); } catch (e) { /* noop */ }
+    }
+    return true;
+  }
+
+  function mirrorToLocalStorage() {
+    const payload = buildPayload();
+    if (!payload) return;
+    const data = payload.data;
+    try {
+      localStorage.setItem('pn-favorites', JSON.stringify(data.favorites));
+      localStorage.setItem('pn-owned', JSON.stringify(data.owned));
+      localStorage.setItem('pn-notes', JSON.stringify(data.notes));
+      localStorage.setItem('pn-builder', JSON.stringify(data.builder));
+      localStorage.setItem('pn-builder-context', JSON.stringify(data.builderContext));
+      localStorage.setItem('pn-saved-chains', JSON.stringify(data.savedChains));
+      localStorage.setItem('pn-mode', JSON.stringify(data.mode));
+      localStorage.setItem('pn-session-checks', JSON.stringify(data.sessionChecks));
+      localStorage.setItem('pn-session-lead', JSON.stringify(data.sessionLead));
+      localStorage.setItem('pn-ai-backend', JSON.stringify(data.aiBackend));
+      localStorage.setItem('pn-ai-ollama-model', JSON.stringify(data.aiOllamaModel));
+      localStorage.setItem('pn-mirror-saved-at', JSON.stringify(payload.savedAt));
+    } catch (e) { /* noop */ }
+  }
+
+  function readLocalMirror() {
+    return {
+      savedAt: safeName(safeStore.get('pn-mirror-saved-at', '')),
+      favorites: safeStore.get('pn-favorites', []),
+      owned: safeStore.get('pn-owned', []),
+      notes: safeStore.get('pn-notes', {}),
+      builder: safeStore.get('pn-builder', []),
+      builderContext: safeStore.get('pn-builder-context', {}),
+      savedChains: safeStore.get('pn-saved-chains', []),
+      mode: safeStore.get('pn-mode', 'simple'),
+      sessionChecks: safeStore.get('pn-session-checks', {}),
+      sessionLead: safeStore.get('pn-session-lead', ''),
+      aiBackend: safeStore.get('pn-ai-backend', 'webllm'),
+      aiOllamaModel: safeStore.get('pn-ai-ollama-model', '')
+    };
+  }
+
+  function scheduleSave() {
+    if (!RT.ready) return;
+    if (RT.saveTimer) clearTimeout(RT.saveTimer);
+    RT.saveTimer = setTimeout(function () { saveNow(); }, 600);
+  }
+
+  async function saveNow(force) {
+    if (!RT.ready) return false;
+    if (RT.saving && !force) return false;
+    const payload = buildPayload();
+    if (!payload) return false;
+    RT.saving = true;
+    const next = RT.file + '.next';
+    try {
+      await NL.filesystem.writeFile(next, JSON.stringify(payload, null, 2));
+      const backupName = RT.file + '.bak';
+      try { await NL.filesystem.remove(backupName); } catch (e) { /* нет файла */ }
+      try { await NL.filesystem.move(RT.file, backupName); } catch (e) { /* первый запуск */ }
+      await NL.filesystem.move(next, RT.file);
+      RT.savedAt = payload.savedAt;
+      try {
+        const stats = await NL.filesystem.getStats(RT.file);
+        RT.size = stats.size || 0;
+      } catch (e) { /* noop */ }
+      return true;
+    } catch (e) {
+      RT.error = 'Не удалось сохранить данные: ' + (e && e.message ? e.message : e);
+      return false;
+    } finally {
+      RT.saving = false;
+    }
+  }
+
+  async function listBackups() {
+    try {
+      const entries = await NL.filesystem.readDirectory(RT.dir);
+      RT.backups = entries
+        .filter(function (entry) { return entry.type === 'FILE' && /^userdata-.*\.json$/.test(entry.entry); })
+        .map(function (entry) { return entry.entry; })
+        .sort()
+        .reverse();
+    } catch (e) {
+      RT.backups = [];
+    }
+    return RT.backups;
+  }
+
+  async function backupNow(reason) {
+    if (!RT.ready) return '';
+    try {
+      await saveNow(true);
+      const target = await joinPath(RT.dir, 'userdata-' + stamp() + '.json');
+      await NL.filesystem.copy(RT.file, target, { overwrite: true });
+      await listBackups();
+      while (RT.backups.length > BACKUP_LIMIT) {
+        const oldest = RT.backups.pop();
+        try { await NL.filesystem.remove(await joinPath(RT.dir, oldest)); } catch (e) { /* noop */ }
+      }
+      RT.lastBackup = today();
+      safeStore.set('pn-backup-date', RT.lastBackup);
+      if (reason) showToast('Резервная копия: ' + reason);
+      return target;
+    } catch (e) {
+      RT.error = 'Резервная копия не создана: ' + (e && e.message ? e.message : e);
+      return '';
+    }
+  }
+
+  async function maybeDailyBackup() {
+    const last = safeName(safeStore.get('pn-backup-date', ''));
+    if (last === today()) return;
+    if (!RT.size) return;
+    await backupNow('');
+  }
+
+  function exeDir() {
+    try {
+      const args = window.NL_ARGS || [];
+      if (args.length && typeof args[0] === 'string' && /\.exe$/i.test(args[0])) {
+        return args[0].replace(/[\\/][^\\/]+$/, '');
+      }
+    } catch (e) { /* noop */ }
+    return window.NL_PATH || '';
+  }
+
+  function exePath() {
+    try {
+      const args = window.NL_ARGS || [];
+      if (args.length && typeof args[0] === 'string' && /\.exe$/i.test(args[0])) return args[0];
+    } catch (e) { /* noop */ }
+    return (window.NL_PATH || '') + '\\' + APP_EXE_NAME;
+  }
+
+  async function initStore() {
+    if (!NL) return;
+    let base = '';
+    try {
+      const dataRoot = await NL.os.getPath('data');
+      base = await joinPath(dataRoot, DATA_FOLDER);
+    } catch (e) {
+      RT.error = 'Не удалось определить папку данных: ' + (e && e.message ? e.message : e);
+      return;
+    }
+    RT.portable = false;
+    try {
+      const portableFlag = await joinPath(exeDir(), 'portable.txt');
+      const stats = await NL.filesystem.getStats(portableFlag);
+      if (stats && stats.isFile) {
+        RT.portable = true;
+        base = await joinPath(exeDir(), 'data');
+      }
+    } catch (e) { /* обычный режим */ }
+    try { await NL.filesystem.createDirectory(base); } catch (e) { /* уже есть */ }
+    RT.dir = base;
+    RT.file = await joinPath(base, USER_FILE);
+
+    let loaded = null;
+    try {
+      const text = await NL.filesystem.readFile(RT.file);
+      if (text && text.trim()) loaded = JSON.parse(text);
+    } catch (e) { loaded = null; }
+
+    if (loaded && looksLikeUserData(loaded)) {
+      const fileSavedAt = safeName(loaded.savedAt);
+      const mirrorSavedAt = safeName(safeStore.get('pn-mirror-saved-at', ''));
+      if (fileSavedAt && mirrorSavedAt && fileSavedAt < mirrorSavedAt) {
+        await saveNow(true);
+      } else {
+        applyPayload(loaded, true);
+      }
+      RT.savedAt = fileSavedAt;
+    } else {
+      const mirror = readLocalMirror();
+      const hasData = (mirror.favorites && mirror.favorites.length) || (mirror.owned && mirror.owned.length) ||
+        (mirror.notes && Object.keys(mirror.notes).length) || (mirror.savedChains && mirror.savedChains.length) ||
+        (mirror.builder && mirror.builder.length);
+      if (hasData) {
+        applyPayload(mirror, true);
+        await saveNow(true);
+      } else if (loaded) {
+        applyPayload(loaded, true);
+      }
+    }
+
+    try {
+      const stats = await NL.filesystem.getStats(RT.file);
+      RT.size = stats.size || 0;
+    } catch (e) { RT.size = 0; }
+
+    await listBackups();
+    RT.ready = true;
+    const originalSet = safeStore.set.bind(safeStore);
+    safeStore.set = function (key, value) {
+      const result = originalSet(key, value);
+      scheduleSave();
+      return result;
+    };
+    await maybeDailyBackup();
+  }
+
+  /* -------------------------------------------------------------- updater */
+
+  function manifestUrl() {
+    return safeName(UPDATE_MANIFEST_URL);
+  }
+
+  function skippedVersion() {
+    return safeName(safeStore.get('pn-update-skip', ''));
+  }
+
+  function setUpdate(patch) {
+    Object.assign(RT.update, patch);
+    try { if (typeof renderContent === 'function') renderContent(); } catch (e) { /* noop */ }
+  }
+
+  async function ensureUpdatesDir() {
+    const dir = await joinPath(RT.dir, 'updates');
+    try { await NL.filesystem.createDirectory(dir); } catch (e) { /* уже есть */ }
+    return dir;
+  }
+
+  async function runDownload(url, target, timeoutSeconds) {
+    const limit = timeoutSeconds || 900;
+    const curl = 'curl.exe -L --fail --silent --show-error --retry 2 --max-time ' + limit + ' -o "' + target + '" "' + url + '"';
+    let result = await run(curl);
+    if (result.exitCode === 0) return result;
+    const ps = `powershell.exe -NoProfile -NonInteractive -Command "Invoke-WebRequest -UseBasicParsing -Uri '${url}' -OutFile '${target}'"`;
+    const fallback = await run(ps);
+    if (fallback.exitCode === 0) return fallback;
+    const detail = (result.stdErr || '').trim().split('\n').pop() || ('код ' + result.exitCode);
+    throw new Error('загрузка не удалась: ' + detail);
+  }
+
+  async function downloadTo(url, target, expectedSize) {
+    await ensureUpdatesDir();
+    try { await NL.filesystem.remove(target); } catch (e) { /* нет файла */ }
+    await runDownload(url, target, 900);
+    const stats = await NL.filesystem.getStats(target);
+    if (!stats || !stats.isFile) throw new Error('файл не скачался');
+    if (expectedSize && stats.size !== expectedSize) {
+      throw new Error('размер не совпадает: ' + stats.size + ' вместо ' + expectedSize);
+    }
+    return stats.size;
+  }
+
+  async function sha256File(path) {
+    const buffer = await NL.filesystem.readBinaryFile(path);
+    const digest = await crypto.subtle.digest('SHA-256', buffer);
+    return Array.from(new Uint8Array(digest)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+  }
+
+  async function fetchManifest() {
+    const url = manifestUrl();
+    if (!url) throw new Error('канал обновлений не настроен');
+    const target = await joinPath(RT.dir, 'updates', 'latest.json');
+    await ensureUpdatesDir();
+    try {
+      await runDownload(url, target, 120);
+    } catch (e) {
+      throw new Error('нет связи с сервером обновлений');
+    }
+    const text = await NL.filesystem.readFile(target);
+    const doc = JSON.parse(text);
+    if (!doc || !doc.version) throw new Error('манифест обновления повреждён');
+    return doc;
+  }
+
+  async function checkForUpdates(manual) {
+    if (!NL) {
+      if (manual) showToast('Обновление доступно в Windows-версии');
+      return null;
+    }
+    if (!RT.ready) {
+      RT.update.state = 'error';
+      RT.update.error = 'Хранилище данных ещё не готово';
+      if (manual) setUpdate({});
+      return null;
+    }
+    RT.update.state = 'checking';
+    RT.update.error = '';
+    if (manual) setUpdate({ message: 'Проверяем обновления…' });
+    try {
+      const doc = await fetchManifest();
+      const version = safeName(doc.version);
+      RT.update.checkedAt = new Date().toISOString();
+      safeStore.set('pn-update-checked', RT.update.checkedAt);
+      if (compareVersions(version, currentVersion()) <= 0) {
+        RT.update.state = 'none';
+        RT.update.info = null;
+        setUpdate({ message: 'Установлена последняя версия' });
+        return null;
+      }
+      RT.update.state = 'available';
+      RT.update.info = doc;
+      if (skippedVersion() === version) {
+        RT.update.state = 'available';
+      }
+      setUpdate({ message: 'Доступна версия ' + version });
+      return doc;
+    } catch (e) {
+      RT.update.state = 'error';
+      RT.update.error = e && e.message ? e.message : String(e);
+      setUpdate({ message: 'Не удалось проверить обновления' });
+      return null;
+    }
+  }
+
+  async function maybeAutoCheck() {
+    const last = safeName(safeStore.get('pn-update-checked', ''));
+    if (last) {
+      const age = Date.now() - Date.parse(last);
+      if (Number.isFinite(age) && age < CHECK_INTERVAL_MS) return;
+    }
+    const doc = await checkForUpdates(false);
+    if (doc && safeName(doc.version) !== skippedVersion()) {
+      showToast('Доступно обновление ' + doc.version + ' — «Ещё → О программе»');
+    }
+  }
+
+  function windowsAsset(info) {
+    if (!info || !info.windows || !info.windows.zip) return null;
+    return info.windows.zip;
+  }
+
+  async function installUpdate() {
+    const info = RT.update.info;
+    const asset = windowsAsset(info);
+    if (!info || !asset) {
+      RT.update.state = 'error';
+      RT.update.error = 'В манифесте нет данных для Windows';
+      setUpdate({});
+      return false;
+    }
+    const updatesDir = await joinPath(RT.dir, 'updates');
+    const zipPath = await joinPath(updatesDir, asset.name || ('Plugin_Navigator_Full_v' + info.version + '_Windows_x64.zip'));
+    const exeTarget = exePath();
+    RT.update.state = 'downloading';
+    RT.update.progress = 0;
+    setUpdate({ message: 'Скачиваем ' + info.version + '…' });
+    try {
+      await downloadTo(asset.url, zipPath, asset.size);
+      RT.update.progress = 60;
+      RT.update.message = 'Проверяем файл…';
+      setUpdate({});
+      const hash = await sha256File(zipPath);
+      if (safeName(asset.sha256).toLowerCase() !== hash) {
+        throw new Error('контрольная сумма не совпала');
+      }
+      RT.update.progress = 75;
+      const extractDir = await joinPath(updatesDir, 'unpacked');
+      try { await NL.filesystem.remove(extractDir); } catch (e) { /* нет папки */ }
+      await NL.filesystem.createDirectory(extractDir);
+      const exeName = safeName((info.windows && info.windows.exe) || APP_EXE_NAME);
+      const tar = await run('tar.exe -xf "' + zipPath + '" -C "' + extractDir + '" "' + exeName + '"');
+      if (tar.exitCode !== 0) {
+        throw new Error('не удалось распаковать архив: ' + ((tar.stdErr || '').trim().split('\n').pop() || 'tar'));
+      }
+      const newExe = await joinPath(extractDir, exeName);
+      await backupNow('перед обновлением на ' + info.version);
+      RT.update.progress = 90;
+      RT.update.state = 'installing';
+      setUpdate({ message: 'Устанавливаем ' + info.version + '…' });
+      safeStore.set('pn-update-pending', { version: safeName(info.version), from: currentVersion(), startedAt: new Date().toISOString() });
+      const swapped = await swapExecutable(exeTarget, newExe, zipPath);
+      if (!swapped) throw new Error('не удалось заменить файл программы');
+      RT.update.progress = 100;
+      RT.update.state = 'ready';
+      setUpdate({ message: 'Готово, перезапускаем…' });
+      setTimeout(function () { restartApp(); }, 900);
+      return true;
+    } catch (e) {
+      RT.update.state = 'error';
+      RT.update.error = e && e.message ? e.message : String(e);
+      setUpdate({ message: 'Обновление не установлено' });
+      return false;
+    }
+  }
+
+  async function swapExecutable(target, newExe, zipPath) {
+    const previous = target + '.previous';
+    try {
+      try { await NL.filesystem.remove(previous); } catch (e) { /* нет файла */ }
+      await NL.filesystem.move(target, previous);
+      await NL.filesystem.copy(newExe, target, { overwrite: true });
+      return true;
+    } catch (e) {
+      return await swapWithScript(target, newExe, previous);
+    }
+  }
+
+  async function swapWithScript(target, newExe, previous) {
+    try {
+      const scriptPath = await joinPath(RT.dir, 'updates', 'apply-update.cmd');
+      const pid = await NL.app.getProcessId();
+      const lines = [
+        '@echo off',
+        'setlocal',
+        'set "TARGET=' + target + '"',
+        'set "NEW=' + newExe + '"',
+        'set "PREV=' + previous + '"',
+        'set "PID=' + pid + '"',
+        ':wait',
+        'tasklist /FI "PID eq %PID%" 2>nul | find "%PID%" >nul',
+        'if not errorlevel 1 (',
+        '  timeout /t 1 /nobreak >nul',
+        '  goto wait',
+        ')',
+        'if exist "%PREV%" del /f /q "%PREV%" >nul 2>nul',
+        'move /y "%TARGET%" "%PREV%" >nul 2>nul',
+        'copy /y "%NEW%" "%TARGET%" >nul 2>nul',
+        'start "" "%TARGET%"',
+        '(goto) 2>nul & del "%~f0"'
+      ];
+      await NL.filesystem.writeFile(scriptPath, lines.join('\r\n'));
+      await NL.os.spawnProcess('cmd.exe /c "' + scriptPath + '"', {});
+      setTimeout(function () { NL.app.exit(); }, 800);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function restartApp() {
+    try {
+      if (NL && typeof NL.app.restartProcess === 'function') {
+        NL.app.restartProcess();
+        return;
+      }
+    } catch (e) { /* noop */ }
+    try { if (NL) NL.app.exit(); } catch (e) { /* noop */ }
+  }
+
+  async function previousExists() {
+    try {
+      const stats = await NL.filesystem.getStats(exePath() + '.previous');
+      return !!(stats && stats.isFile);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  async function rollback() {
+    try {
+      const target = exePath();
+      const previous = target + '.previous';
+      const failed = target + '.failed';
+      try { await NL.filesystem.remove(failed); } catch (e) { /* нет файла */ }
+      await NL.filesystem.move(target, failed);
+      await NL.filesystem.move(previous, target);
+      safeStore.set('pn-update-pending', {});
+      showToast('Возвращаемся на предыдущую версию…');
+      setTimeout(restartApp, 600);
+      return true;
+    } catch (e) {
+      showToast('Не удалось вернуться: ' + (e && e.message ? e.message : e));
+      return false;
+    }
+  }
+
+  function pendingInfo() {
+    const raw = safeStore.get('pn-update-pending', null);
+    if (!raw || typeof raw !== 'object') return null;
+    return raw;
+  }
+
+  async function bootCheck() {
+    const pending = pendingInfo();
+    if (!pending || !pending.version) return;
+    if (safeName(pending.version) === currentVersion()) {
+      // Обновление применилось: отмечаем успех и чистим маркер.
+      setTimeout(function () { safeStore.set('pn-update-pending', {}); }, 20000);
+      return;
+    }
+    RT.pending = pending;
+    showToast('Обновление до ' + pending.version + ' не применилось');
+  }
+
+  /* ------------------------------------------------------------------ ui */
+
+  function updateCard() {
+    const u = RT.update;
+    const parts = [];
+    parts.push('<div class="panel"><h3>Версия и обновления</h3>');
+    parts.push('<p class="muted">Установлено: <b>' + escapeHTML(currentVersion()) + '</b>' +
+      (RT.nl ? ' · Windows-приложение' : ' · браузерная версия') + '</p>');
+    if (!RT.nl) {
+      parts.push('<p class="muted">Обновление изнутри работает в Windows-версии. Здесь можно проверить версию и сделать резервную копию данных.</p>');
+    } else if (!manifestUrl()) {
+      parts.push('<p class="muted">Канал обновлений не настроен в этой сборке.</p>');
+    }
+    if (u.state === 'checking') {
+      parts.push('<p>Проверяем обновления…</p>');
+    } else if (u.state === 'available' && u.info) {
+      const notes = Array.isArray(u.info.notes) ? u.info.notes : [];
+      parts.push('<div class="notice"><b>Доступна версия ' + escapeHTML(u.info.version) + '</b>' +
+        (u.info.released ? ' · ' + escapeHTML(u.info.released) : '') +
+        (windowsAsset(u.info) && windowsAsset(u.info).size ? ' · ' + bytes(windowsAsset(u.info).size) : '') + '</div>');
+      if (notes.length) {
+        parts.push('<ul>' + notes.map(function (n) { return '<li>' + escapeHTML(n) + '</li>'; }).join('') + '</ul>');
+      }
+      parts.push('<div class="toolbar"><button class="primary" id="updateInstall">Обновить и перезапустить</button>' +
+        '<button class="ghost" id="updateSkip">Пропустить эту версию</button></div>');
+    } else if (u.state === 'downloading' || u.state === 'installing' || u.state === 'ready') {
+      parts.push('<p>' + escapeHTML(u.message || 'Обновляемся…') + '</p>');
+      parts.push('<div class="notice">Данные сохраняются в отдельную папку и не затрагиваются.</div>');
+    } else if (u.state === 'none') {
+      parts.push('<p class="muted">Установлена последняя версия.</p>');
+    } else if (u.state === 'error') {
+      parts.push('<p class="muted">Не удалось проверить обновления: ' + escapeHTML(u.error || 'нет связи') + '</p>');
+    }
+    if (RT.nl) {
+      parts.push('<div class="toolbar"><button class="ghost" id="updateCheck">Проверить обновления</button>' +
+        (u.state === 'available' ? '<button class="ghost" id="updateOpenPage">Скачать вручную</button>' : '') +
+        ((u.info && u.info.version === skippedVersion()) ? '<button class="ghost" id="updateUnskip">Вернуть пропущенную</button>' : '') + '</div>');
+      if (RT.update.checkedAt) parts.push('<p class="muted" style="font-size:12px">Проверено: ' + escapeHTML(new Date(RT.update.checkedAt).toLocaleString('ru')) + '</p>');
+    }
+    if (RT.pending && RT.pending.version) {
+      parts.push('<div class="notice">Предыдущее обновление до ' + escapeHTML(RT.pending.version) + ' не применилось. Можно вернуть предыдущую версию.</div>');
+    }
+    parts.push('</div>');
+    return parts.join('');
+  }
+
+  function dataCard() {
+    const parts = [];
+    parts.push('<div class="panel"><h3>Ваши данные</h3>');
+    if (!RT.nl) {
+      parts.push('<p class="muted">В браузере данные хранятся в localStorage этого браузера. Резервная копия — кнопка «Резервная копия» в разделе «Ещё».</p>');
+      parts.push('</div>');
+      return parts.join('');
+    }
+    parts.push('<p class="muted">Заметки, цепочки, избранное и «у меня есть» лежат отдельным файлом и не зависят от версии программы.</p>');
+    parts.push('<p class="muted">Папка: <b>' + escapeHTML(RT.dir || '—') + '</b><br>Файл: ' + escapeHTML(USER_FILE) +
+      (RT.size ? ' · ' + bytes(RT.size) : '') + (RT.portable ? ' · портативный режим' : '') + '</p>');
+    if (RT.savedAt) parts.push('<p class="muted" style="font-size:12px">Последнее сохранение: ' + escapeHTML(new Date(RT.savedAt).toLocaleString('ru')) + '</p>');
+    parts.push('<p class="muted" style="font-size:12px">Резервных копий: ' + RT.backups.length + (RT.lastBackup ? ' · сегодня сделана' : '') + '</p>');
+    parts.push('<div class="toolbar"><button class="ghost" id="dataBackup">Сделать резервную копию</button>' +
+      '<button class="ghost" id="dataExport">Скачать JSON</button>' +
+      '<button class="ghost" id="dataImport">Восстановить из JSON</button>' +
+      '<button class="ghost" id="dataFolder">Открыть папку</button>' +
+      '<button class="ghost" id="dataRollback"' + (RT.pending ? '' : ' hidden') + '>Вернуть предыдущую версию</button></div>');
+    parts.push('<input type="file" id="dataImportFile" accept="application/json,.json" hidden>');
+    if (RT.error) parts.push('<p class="muted">' + escapeHTML(RT.error) + '</p>');
+    parts.push('</div>');
+    return parts.join('');
+  }
+
+  function escapeHTML(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch];
+    });
+  }
+
+  function aboutView() {
+    return '<div class="section-head"><div><h2>О программе</h2><p>Версия, обновление изнутри и хранение ваших данных.</p></div></div>' +
+      '<div class="grid">' + updateCard() + dataCard() + '</div>' +
+      '<div class="panel" style="margin-top:14px"><h3>Что нового</h3>' +
+      '<p class="muted">Версия ' + escapeHTML(currentVersion()) + ': обновление изнутри, данные в отдельном файле, автоматические резервные копии перед обновлением.</p>' +
+      '<p class="muted" style="font-size:12px">Обновления ставятся только по кнопке. Программа не подписана сертификатом, поэтому SmartScreen может предупредить при первом запуске.</p></div>';
+  }
+
+  async function attachAbout() {
+    if (!RT.ready && NL) return;
+    const check = document.getElementById('updateCheck');
+    if (check) check.onclick = function () { checkForUpdates(true); };
+    const install = document.getElementById('updateInstall');
+    if (install) install.onclick = function () { installUpdate(); };
+    const skip = document.getElementById('updateSkip');
+    if (skip) skip.onclick = function () {
+      if (!RT.update.info) return;
+      safeStore.set('pn-update-skip', safeName(RT.update.info.version));
+      showToast('Версия ' + RT.update.info.version + ' пропущена');
+      renderContent();
+    };
+    const unskip = document.getElementById('updateUnskip');
+    if (unskip) unskip.onclick = function () { safeStore.set('pn-update-skip', ''); renderContent(); };
+    const openPage = document.getElementById('updateOpenPage');
+    if (openPage) openPage.onclick = function () {
+      const url = (RT.update.info && RT.update.info.downloadPage) || UPDATE_PAGE_URL;
+      if (!url) return;
+      if (NL) NL.os.open(url); else window.open(url, '_blank');
+    };
+    const backup = document.getElementById('dataBackup');
+    if (backup) backup.onclick = function () { backupNow('вручную'); renderContent(); };
+    const exportBtn = document.getElementById('dataExport');
+    if (exportBtn) exportBtn.onclick = function () { try { exportUserData(); } catch (e) { showToast('Экспорт недоступен'); } };
+    const importBtn = document.getElementById('dataImport');
+    const importFile = document.getElementById('dataImportFile');
+    if (importBtn && importFile) {
+      importBtn.onclick = function () { importFile.click(); };
+      importFile.onchange = function () {
+        try { importUserDataFile(importFile.files && importFile.files[0]); } catch (e) { showToast('Файл не подошёл'); }
+        importFile.value = '';
+      };
+    }
+    const folder = document.getElementById('dataFolder');
+    if (folder) folder.onclick = function () { if (NL && RT.dir) NL.os.open(RT.dir); };
+    const rollbackBtn = document.getElementById('dataRollback');
+    if (rollbackBtn) rollbackBtn.onclick = function () { rollback(); };
+    if (RT.nl) {
+      const hasPrevious = await previousExists();
+      if (!hasPrevious && rollbackBtn && !rollbackBtn.hidden) rollbackBtn.hidden = true;
+    }
+  }
+
+  /* ---------------------------------------------------------------- boot */
+
+  async function boot() {
+    if (!NL) {
+      RT.ready = true;
+      return;
+    }
+    try {
+      NL.init();
+      await initStore();
+      await bootCheck();
+      setTimeout(function () { maybeAutoCheck(); }, 4000);
+    } catch (e) {
+      RT.error = e && e.message ? e.message : String(e);
+      RT.ready = true;
+    }
+  }
+
+  window.aboutView = aboutView;
+  window.attachAbout = attachAbout;
+  window.PN_CHECK_UPDATES = checkForUpdates;
+  window.PN_INSTALL_UPDATE = installUpdate;
+  window.PN_BACKUP_NOW = backupNow;
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();

@@ -2,14 +2,14 @@
   "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
   "applicationId": "app.pluginnavigator.full",
   "applicationName": "Plugin Navigator",
-  "version": "3.10.1",
+  "version": "3.11.0",
   "description": "Автономный справочник и конструктор цепочек аудиоплагинов",
   "defaultMode": "window",
   "port": 49491,
   "documentRoot": "/resources/",
   "url": "/",
   "enableServer": true,
-  "enableNativeAPI": false,
+  "enableNativeAPI": true,
   "tokenSecurity": "one-time",
   "singlePageServe": false,
   "dataLocation": "system",
@@ -45,5 +45,20 @@
     "resourcesExclude": ".*\\.map$",
     "binaryVersion": "6.9.0",
     "clientVersion": "6.9.0"
-  }
+  },
+  "nativeAllowList": [
+    "app.*",
+    "filesystem.*",
+    "os.execCommand",
+    "os.spawnProcess",
+    "os.getPath",
+    "os.getEnv",
+    "os.open"
+  ],
+  "commandAllowList": [
+    "curl.exe",
+    "tar.exe",
+    "cmd.exe",
+    "Plugin_Navigator_Full.exe"
+  ]
 }

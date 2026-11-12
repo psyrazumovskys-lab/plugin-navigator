@@ -1,0 +1,317 @@
+/* Проверка рантайма Windows-версии: файловое хранилище данных, резервные копии
+ * и обновление изнутри. Запускается в Node с подставным Neutralino.
+ *   node test_runtime.js
+ */
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const crypto = require('crypto');
+
+const SCRIPT = path.join(__dirname, 'app_runtime.js');
+const MANIFEST_URL = 'https://example.invalid/latest.json';
+const EXE = 'C:\\Apps\\Plugin Navigator\\Plugin_Navigator_Full.exe';
+
+function memoryFileSystem(seed) {
+  const files = new Map(Object.entries(seed || {}));
+  return {
+    files,
+    api: {
+      getJoinedPath: async (...parts) => parts.join('\\'),
+      createDirectory: async () => ({}),
+      writeFile: async (p, data) => { files.set(p, String(data)); return {}; },
+      readFile: async (p) => {
+        if (!files.has(p)) throw new Error('ENOENT: ' + p);
+        return files.get(p);
+      },
+      readBinaryFile: async (p) => {
+        if (!files.has(p)) throw new Error('ENOENT: ' + p);
+        const value = files.get(p);
+        return Buffer.isBuffer(value) ? value.buffer.slice(value.byteOffset, value.byteOffset + value.byteLength) : new TextEncoder().encode(String(value)).buffer;
+      },
+      remove: async (p) => {
+        if (!files.has(p)) throw new Error('ENOENT: ' + p);
+        files.delete(p);
+        return {};
+      },
+      move: async (from, to) => {
+        if (!files.has(from)) throw new Error('ENOENT: ' + from);
+        files.set(to, files.get(from));
+        files.delete(from);
+        return {};
+      },
+      copy: async (from, to) => {
+        if (!files.has(from)) throw new Error('ENOENT: ' + from);
+        files.set(to, files.get(from));
+        return {};
+      },
+      getStats: async (p) => {
+        if (!files.has(p)) throw new Error('ENOENT: ' + p);
+        const value = files.get(p);
+        const size = Buffer.isBuffer(value) ? value.length : Buffer.byteLength(String(value));
+        return { isFile: true, isDirectory: false, size };
+      },
+      readDirectory: async (dir) => {
+        const prefix = dir + '\\';
+        return [...files.keys()]
+          .filter((key) => key.startsWith(prefix) && !key.slice(prefix.length).includes('\\'))
+          .map((key) => ({ entry: key.slice(prefix.length), type: 'FILE', path: key }));
+      },
+    },
+  };
+}
+
+function baseState() {
+  return {
+    view: 'dashboard',
+    favorites: new Set(),
+    owned: new Set(),
+    notes: {},
+    builder: [],
+    builderSource: '',
+    builderPreset: '',
+    savedChains: [],
+    mode: 'simple',
+    sessionChecks: {},
+    sessionLead: '',
+    aiBackend: 'webllm',
+    aiOllamaModel: '',
+  };
+}
+
+function buildWorld(options) {
+  const opts = options || {};
+  const store = memoryFileSystem(opts.seed);
+  const commands = [];
+  const downloads = opts.downloads || {};
+  const localStorageMap = new Map();
+  const toasts = [];
+  const state = baseState();
+  const db = { version: opts.version || '3.11.0', chains: [], plugins: [] };
+
+  const localStorage = {
+    getItem: (k) => (localStorageMap.has(k) ? localStorageMap.get(k) : null),
+    setItem: (k, v) => localStorageMap.set(k, String(v)),
+    removeItem: (k) => localStorageMap.delete(k),
+  };
+
+  const Neutralino = {
+    init() {},
+    filesystem: store.api,
+    os: {
+      getPath: async () => 'C:\\Users\\tester\\AppData\\Roaming',
+      getEnv: async () => '',
+      open: async () => ({}),
+      execCommand: async (command) => {
+        commands.push(command);
+        const out = /-o "([^"]+)"/.exec(command);
+        if (out) {
+          const target = out[1];
+          if (target.endsWith('latest.json') && downloads.manifest) {
+            store.files.set(target, JSON.stringify(downloads.manifest));
+            return { exitCode: 0, stdOut: '', stdErr: '' };
+          }
+          if (downloads.zip) {
+            store.files.set(target, downloads.zip);
+            return { exitCode: 0, stdOut: '', stdErr: '' };
+          }
+        }
+        return { exitCode: 7, stdOut: '', stdErr: 'curl: (7) Failed to connect' };
+      },
+      spawnProcess: async () => ({ id: 1 }),
+    },
+    app: {
+      getProcessId: async () => 4242,
+      exit: async () => ({ success: true }),
+      restartProcess: async () => ({ success: true }),
+    },
+  };
+
+  const sandbox = {
+    console,
+    setTimeout,
+    clearTimeout,
+    crypto: { subtle: crypto.webcrypto.subtle },
+    Uint8Array,
+    ArrayBuffer,
+    TextEncoder,
+    JSON,
+    Date,
+    Promise,
+    Set,
+    Map,
+    Object,
+    Number,
+    String,
+    Math,
+    RegExp,
+    Error,
+    Buffer,
+    Neutralino,
+    NL_TOKEN: 'token-1',
+    NL_PORT: 49491,
+    NL_PATH: 'C:\\Apps\\Plugin Navigator',
+    NL_ARGS: [EXE],
+    localStorage,
+    document: {
+      readyState: 'complete',
+      addEventListener() {},
+      getElementById() { return null; },
+      querySelector() { return null; },
+      querySelectorAll() { return []; },
+    },
+    DB: db,
+    state,
+    safeStore: {
+      get(key, fallback) {
+        const raw = localStorage.getItem(key);
+        if (raw == null) return fallback;
+        try { return JSON.parse(raw); } catch (e) { return fallback; }
+      },
+      set(key, value) {
+        localStorage.setItem(key, JSON.stringify(value));
+        return true;
+      },
+    },
+    plugin_names_ui: new Set(['Pro-Q 4', 'Pro-C 2']),
+    normalizeNotes: (raw) => Object.assign({}, raw),
+    normalizeBuilder: (raw) => (Array.isArray(raw) ? raw : []),
+    normalizeSavedChains: (raw) => (Array.isArray(raw) ? raw : []),
+    normalizeSessionChecks: (raw) => Object.assign({}, raw),
+    validSourceName: () => false,
+    toast: (text) => toasts.push(text),
+    render: () => {},
+    renderContent: () => {},
+    exportUserData: () => {},
+    importUserDataFile: () => {},
+  };
+  sandbox.window = sandbox;
+  sandbox.globalThis = sandbox;
+
+  return { sandbox, store, commands, toasts, state, localStorageMap, db };
+}
+
+function load(world) {
+  const source = fs.readFileSync(SCRIPT, 'utf8')
+    .replace(/__UPDATE_MANIFEST_URL__/g, MANIFEST_URL)
+    .replace(/__UPDATE_PAGE_URL__/g, 'https://example.invalid/download');
+  vm.createContext(world.sandbox);
+  new vm.Script(source, { filename: 'app_runtime.js' }).runInContext(world.sandbox);
+  return world.sandbox.PN_RUNTIME;
+}
+
+const tick = (ms) => new Promise((resolve) => setTimeout(resolve, ms || 0));
+
+async function scenarioStoreAndRestore() {
+  const world = buildWorld({ seed: {} });
+  world.state.notes = { 'Pro-Q 4': 'ставлю 2 дБ на 3 кГц' };
+  world.state.favorites = new Set(['Pro-Q 4']);
+  const runtime = load(world);
+  await tick(50);
+  if (!runtime.ready) throw new Error('хранилище не инициализировалось');
+  world.state.notes = { 'Pro-Q 4': 'ставлю 2 дБ на 3 кГц', 'Pro-C 2': 'быстрый' };
+  world.sandbox.safeStore.set('pn-notes', world.state.notes);
+  await tick(800);
+  const dataFile = [...world.store.files.keys()].find((k) => k.endsWith('userdata.json'));
+  if (!dataFile) throw new Error('userdata.json не создан');
+  const saved = JSON.parse(world.store.files.get(dataFile));
+  if (!saved.data.notes['Pro-C 2']) throw new Error('заметка не попала в файл');
+  if (saved.schemaVersion !== 2) throw new Error('неверная версия схемы: ' + saved.schemaVersion);
+
+  // Второй запуск: данные читаются из файла, даже если localStorage пуст.
+  const second = buildWorld({ seed: { [dataFile]: world.store.files.get(dataFile) } });
+  const runtime2 = load(second);
+  await tick(50);
+  if (runtime2.error) throw new Error('ошибка второго запуска: ' + runtime2.error);
+  if (!second.state.notes['Pro-C 2']) throw new Error('данные не восстановились из файла');
+  if (!second.state.favorites.has('Pro-Q 4')) throw new Error('избранное не восстановилось из файла');
+  return 'store/restore ok';
+}
+
+async function scenarioBackup() {
+  const world = buildWorld({ seed: {} });
+  const runtime = load(world);
+  await tick(50);
+  world.state.notes = { 'Pro-Q 4': 'x' };
+  await world.sandbox.PN_BACKUP_NOW('тест');
+  const backups = [...world.store.files.keys()].filter((k) => /userdata-\d{4}-\d{2}-\d{2}_/.test(k));
+  if (!backups.length) throw new Error('резервная копия не создана');
+  return 'backup ok (' + backups.length + ')';
+}
+
+async function scenarioUpdateAvailable() {
+  const world = buildWorld({
+    seed: {},
+    downloads: {
+      manifest: {
+        version: '3.12.0',
+        notes: ['обновление изнутри'],
+        windows: { exe: 'Plugin_Navigator_Full.exe', zip: { name: 'Plugin_Navigator_Full_v3.12.0_Windows_x64.zip', size: 4, sha256: 'x', url: 'https://example.invalid/app.zip' } },
+      },
+    },
+  });
+  const runtime = load(world);
+  await tick(50);
+  await world.sandbox.PN_CHECK_UPDATES(true);
+  if (runtime.update.state !== 'available') throw new Error('обновление не найдено: ' + runtime.update.state + ' ' + runtime.update.error);
+  if (runtime.update.info.version !== '3.12.0') throw new Error('неверная версия в манифесте');
+  return 'update check ok';
+}
+
+async function scenarioUpdateSame() {
+  const world = buildWorld({
+    seed: {},
+    downloads: { manifest: { version: '3.11.0', windows: { zip: { name: 'z.zip', size: 1, sha256: 'x', url: 'u' } } } },
+  });
+  const runtime = load(world);
+  await tick(50);
+  await world.sandbox.PN_CHECK_UPDATES(true);
+  if (runtime.update.state !== 'none') throw new Error('должна быть «последняя версия», а не ' + runtime.update.state);
+  return 'same version ok';
+}
+
+async function scenarioUpdateOffline() {
+  const world = buildWorld({ seed: {}, downloads: {} });
+  const runtime = load(world);
+  await tick(50);
+  await world.sandbox.PN_CHECK_UPDATES(true);
+  if (runtime.update.state !== 'error') throw new Error('офлайн должен давать error, а не ' + runtime.update.state);
+  return 'offline ok';
+}
+
+async function scenarioBadChecksum() {
+  const world = buildWorld({
+    seed: {},
+    downloads: {
+      manifest: {
+        version: '3.12.0',
+        windows: { exe: 'Plugin_Navigator_Full.exe', zip: { name: 'app.zip', size: 4, sha256: 'deadbeef', url: 'https://example.invalid/app.zip' } },
+      },
+      zip: 'ZIP!',
+    },
+  });
+  const runtime = load(world);
+  await tick(50);
+  await world.sandbox.PN_CHECK_UPDATES(true);
+  if (runtime.update.state !== 'available') throw new Error('манифест не прочитан');
+  const ok = await world.sandbox.PN_INSTALL_UPDATE();
+  if (ok) throw new Error('установка должна была отменить себя');
+  if (runtime.update.state !== 'error') throw new Error('нет состояния ошибки: ' + runtime.update.state);
+  const swapped = [...world.store.files.keys()].some((k) => k.endsWith('.previous'));
+  if (swapped) throw new Error('файл программы не должен меняться при плохой сумме');
+  return 'checksum guard ok';
+}
+
+(async () => {
+  const results = [];
+  results.push(await scenarioStoreAndRestore());
+  results.push(await scenarioBackup());
+  results.push(await scenarioUpdateAvailable());
+  results.push(await scenarioUpdateSame());
+  results.push(await scenarioUpdateOffline());
+  results.push(await scenarioBadChecksum());
+  console.log(JSON.stringify({ status: 'PASS', checks: results }));
+  process.exit(0);
+})().catch((e) => {
+  console.error('FAIL:', e && e.stack ? e.stack : e);
+  process.exit(1);
+});

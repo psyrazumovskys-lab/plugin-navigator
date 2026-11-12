@@ -27,7 +27,7 @@ assert 'rel="noopener noreferrer"' in html and 'function trapDrawerFocus' in htm
 style='\n'.join(x.get_text() for x in soup.select('style'))
 for token in ['@media(max-width:900px)','@media(max-width:560px)','@media(max-width:600px)','@media(prefers-reduced-motion:reduce)','focus-visible','.topbar #modeToggle{display:block']:
     assert token in style,token
-script=soup.find_all('script')[-1].string
+script=max((x for x in soup.find_all('script') if x.get('type')!='application/json' and x.string),key=lambda x:len(x.string)).string
 assert "['more','⋯','Ещё']" in script
 # 3.5.1: фильтры по всем оценкам (сложность + статус + характеры) в панели каталога.
 for sel,label in [('levelFilter','Сложность'),('statusFilter','Статус'),('charFilter','Характер')]:
@@ -38,7 +38,7 @@ assert 'function navGroups' in script and 'Подготовка' in script and '
 assert 'id="sideSources"' not in html
 assert "['Enter',' ']" in script and 'function activate(' in script
 assert 'tabindex="0"' in script
-assert 'USER_DATA_SCHEMA=1' in script and 'normalizeBuilder' in script and 'builder-context' in script
+assert 'USER_DATA_SCHEMA=2' in script and 'normalizeBuilder' in script and 'builder-context' in script
 assert 'moreExportData' in script and 'moreImportData' in script and 'confirmReplaceBuilder' in script
 assert 'devFilter' in script and "p.developer!==state.developer" in script
 assert 'role="tablist"' in script and 'aria-selected' in script

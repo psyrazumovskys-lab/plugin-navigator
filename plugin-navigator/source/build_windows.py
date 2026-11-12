@@ -46,13 +46,62 @@ def find_base_zip(current: str) -> Path:
     return max(choices)[1]
 
 
+UPDATE_NOTES = [
+    "обновление изнутри: проверка версии, скачивание и перезапуск по кнопке",
+    "заметки, цепочки, избранное и «у меня есть» хранятся отдельным файлом в %APPDATA%",
+    "автоматическая резервная копия перед обновлением, история из 10 копий",
+    "постоянное имя EXE: профиль WebView2 и кэш локальной модели больше не сбрасываются",
+    "возврат на предыдущую версию из раздела «О программе»",
+    "сохранены 14 гайдов «Основы сведения» и вычитка 3.10.1",
+]
+
+
+def make_manifest(version: str, exe_name: str, zip_path: Path, update_url: str, download_page: str) -> dict:
+    return {
+        "schema": "plugin-navigator-update",
+        "schemaVersion": 1,
+        "version": version,
+        "released": "2026-11-12",
+        "notes": UPDATE_NOTES,
+        "windows": {
+            "exe": exe_name,
+            "zip": {
+                "name": zip_path.name,
+                "size": zip_path.stat().st_size,
+                "sha256": sha256(zip_path),
+                "url": update_url,
+            },
+        },
+        "downloadPage": download_page,
+    }
+
+
+def write_manifest(manifest: dict) -> Path:
+    target = DIST / "latest.json"
+    target.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Manifest: {target.name} v{manifest['version']} "
+          f"{manifest['windows']['zip']['size']} bytes {manifest['windows']['zip']['sha256'][:16]}…")
+    return target
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-exe", type=Path, help="Neutralino Windows x64 EXE from a previous release")
+    parser.add_argument("--update-url", type=str, default="", help="Direct download URL of the release ZIP for the in-app updater")
+    parser.add_argument("--download-page", type=str, default="", help="Human download page shown in the About screen")
+    parser.add_argument("--manifest-only", action="store_true",
+                        help="Пересобрать latest.json для уже готового Windows ZIP, не трогая EXE")
     args = parser.parse_args()
 
     data = json.loads((ROOT / "plugin_navigator_database.json").read_text(encoding="utf-8"))
     version = data["version"]
+    if args.manifest_only:
+        zip_path = DIST / f"Plugin_Navigator_Full_v{version}_Windows_x64.zip"
+        if not zip_path.exists():
+            raise SystemExit(f"Не найден Windows ZIP: {zip_path.name}")
+        write_manifest(make_manifest(version, "Plugin_Navigator_Full.exe", zip_path,
+                                     args.update_url, args.download_page))
+        return 0
     html = DIST / f"Plugin_Navigator_Full_v{version}.html"
     generic_html = DIST / "Plugin_Navigator_Full.html"
     database = ROOT / "plugin_navigator_database.json"
@@ -85,7 +134,9 @@ def main() -> int:
         raise SystemExit("Не найден значок: resources/icons/appIcon.png/.ico (python3 make_app_icon.py)")
 
     output_zip = DIST / f"Plugin_Navigator_Full_v{version}_Windows_x64.zip"
-    exe_name = f"Plugin_Navigator_Full_v{version}_Windows_x64.exe"
+    # Имя EXE постоянное: от него зависит папка профиля WebView2, а значит и
+    # пользовательские данные (заметки, цепочки, кэш локальной модели).
+    exe_name = "Plugin_Navigator_Full.exe"
     with tempfile.TemporaryDirectory(prefix="plugin-navigator-win-") as temp_raw:
         temp = Path(temp_raw)
         base_exe = args.base_exe
@@ -122,7 +173,15 @@ def main() -> int:
 
         exe_hash = sha256(versioned_exe)
         html_hash = sha256(html)
-        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- из 3.10.1: вычитка 14 гайдов, расшифровка жаргона и 58 терминов со ссылкой на глоссарий;\n- раздел «Основы сведения»: 14 гайдов по 10 блоков, сетка с фильтрами по уровню и теме, маршрут на пять вечеров;\n- гайды связаны с каталогом: кнопки категорий открывают плагины, ИИ получает подходящий гайд в контекст (get_guide);\n- инструкция пользователя: 8 векторных схем экранов и маршрутов, встроенных в HTML; новый раздел 9;\n- из 3.9.1: Google Gemini, ключи AQ./AIza, нативный generateContent;\n- из 3.9.0: «Куда ставить» и «Как подключить», «Совет» у курируемых карточек, глоссарий терминов.\n\n"""
+        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:
+- обновление изнутри: «Ещё → О программе» → «Проверить обновления» → «Обновить и перезапустить»;
+- перед обновлением автоматически создаётся резервная копия, предыдущая версия сохраняется рядом;
+- заметки, цепочки, избранное и «у меня есть» лежат в %APPDATA%\\PluginNavigator\\userdata.json и не сбрасываются;
+- имя EXE постоянное (Plugin_Navigator_Full.exe), поэтому профиль WebView2 и кэш локальной модели сохраняются;
+- в разделе «О программе» видно версию, папку данных и кнопку возврата на предыдущую версию;
+- если рядом с EXE лежит portable.txt, данные хранятся в папке data рядом с программой;
+- сохранены 14 гайдов «Основы сведения» и вычитка 3.10.1.
+"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()
@@ -136,12 +195,16 @@ def main() -> int:
             "CHECKSUMS_SHA256.txt": inner_checks.encode(),
             "THIRD_PARTY_LICENSES.txt": third_party_licenses,
         }
+
         with zipfile.ZipFile(output_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
             for name, content in files.items():
                 info = zipfile.ZipInfo(name, date_time=(2026, 8, 15, 16, 15, 0))
                 info.compress_type = zipfile.ZIP_DEFLATED
                 info.external_attr = 0o644 << 16
                 archive.writestr(info, content, compresslevel=9)
+
+    write_manifest(make_manifest(version, exe_name, output_zip,
+                                 args.update_url, args.download_page))
 
     checksums = (
         f"{sha256(generic_html)}  {generic_html.name}\n"

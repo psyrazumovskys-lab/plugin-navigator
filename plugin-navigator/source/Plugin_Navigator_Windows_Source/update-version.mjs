@@ -20,7 +20,7 @@ info.setStringValues(
     FileDescription: 'Автономный справочник и конструктор цепочек аудиоплагинов',
     ProductName: 'Plugin Navigator',
     InternalName: 'Plugin_Navigator_Full',
-    OriginalFilename: `Plugin_Navigator_Full_v${version}_Windows_x64.exe`,
+    OriginalFilename: 'Plugin_Navigator_Full.exe',
     SpecialBuild: `Plugin_Navigator_Full v${version}`,
   },
 );

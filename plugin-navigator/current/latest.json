@@ -1,0 +1,24 @@
+{
+  "schema": "plugin-navigator-update",
+  "schemaVersion": 1,
+  "version": "3.11.0",
+  "released": "2026-11-12",
+  "notes": [
+    "обновление изнутри: проверка версии, скачивание и перезапуск по кнопке",
+    "заметки, цепочки, избранное и «у меня есть» хранятся отдельным файлом в %APPDATA%",
+    "автоматическая резервная копия перед обновлением, история из 10 копий",
+    "постоянное имя EXE: профиль WebView2 и кэш локальной модели больше не сбрасываются",
+    "возврат на предыдущую версию из раздела «О программе»",
+    "сохранены 14 гайдов «Основы сведения» и вычитка 3.10.1"
+  ],
+  "windows": {
+    "exe": "Plugin_Navigator_Full.exe",
+    "zip": {
+      "name": "Plugin_Navigator_Full_v3.11.0_Windows_x64.zip",
+      "size": 6873762,
+      "sha256": "ee1e20f12f2b1806285c19d917bae7f9081e03b80a99084d77103bde0ecf9522",
+      "url": ""
+    }
+  },
+  "downloadPage": "https://drive.google.com/drive/folders/1BjxyFr8xTQ5B57yzjZTfPzQZ6fG93V1I"
+}
