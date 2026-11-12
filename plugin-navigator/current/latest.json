@@ -1,22 +1,22 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.14.2",
-  "released": "2026-11-21",
+  "version": "3.14.3",
+  "released": "2026-11-22",
   "notes": [
-    "этап «Выставить уровни» больше не требует плагина: программа объясняет, как сделать его в DAW",
-    "в конструкторе цепочек этот этап сразу отмечен как выполненный — без пустого поиска плагинов",
-    "пояснение простое: фейдеры канала, Clip Gain / trim, meters и запас уровня до следующего этапа",
-    "остальные этапы и подбор плагинов не изменились; старые цепочки и данные остаются на месте"
+    "кнопка «Зачем эти этапы» показывает компактный план: зачем нужен каждый этап и что слушать",
+    "кнопка «Почему такой порядок» раскрывает объяснение, прокручивает к нему и меняется на «Скрыть объяснение порядка»",
+    "в объяснении порядка у каждого плагина видна пометка: рекомендуемый, гибкий или творческий",
+    "тексты кнопок и подсказок согласованы; старые цепочки и данные не затронуты"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.14.2_Windows_x64.zip",
-      "size": 6919357,
-      "sha256": "44e00ee156e8a736ee8a2800332da3c9a8a0c2ee14f38240133197291f5cd506",
-      "url": "https://drive.google.com/uc?export=download&id=1y0LrxEysHYv5scXnGkAI2Fzb9E3OfXTA"
+      "name": "Plugin_Navigator_Full_v3.14.3_Windows_x64.zip",
+      "size": 6920300,
+      "sha256": "82f080fb5535ce8f1c6fa778056b478aabae31a00f300832899314c514bb1417",
+      "url": "https://drive.google.com/uc?export=download&id=1h0WALwfe9iKDQ7Ui_xFenD7bsQ_kTMeP"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1LInvwUA49Wn06kQ6TXaVkF3J0n0bigj_"
+  "downloadPage": "https://drive.google.com/drive/folders/13VCsuqSqbYE1Yg00djiK2Lf3ylJlEMIA"
 }

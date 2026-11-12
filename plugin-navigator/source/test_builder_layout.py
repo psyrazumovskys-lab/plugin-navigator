@@ -47,6 +47,10 @@ if "simpleBuilderView(){const items=builderEntryList()" not in SOURCE:
     problems.append("simpleBuilderView не переведён на builderEntryList")
 
 for token in (
+    "builderPlanWhyHTML",
+    "plan-why-row",
+    "Скрыть объяснение порядка",
+    'id="orderAssistant"',
     ".builder-head{position:sticky",
     ".builder-shell{display:grid",
     "#pluginPicker{position:fixed",
@@ -62,6 +66,13 @@ if f'"version": "{version}"' not in (ROOT / "plugin_navigator_database.json").re
     problems.append("версия базы не совпадает с APP_VERSION")
 if version not in HTML:
     problems.append("версии нет в собранном HTML")
+for stale in ("Почему так<", "Скрыть пояснения<"):
+    if stale in SOURCE:
+        problems.append(f"остался старый текст кнопки {stale}")
+if 'data-skeleton-why' not in simple:
+    problems.append("в шапке этапов нет кнопки «Зачем эти этапы»")
+if 'id="planWhy"' not in SOURCE:
+    problems.append("нет панели плана этапов")
 
 print({"status": "PASS" if not problems else "FAIL", "version": version, "problems": problems})
 raise SystemExit(0 if not problems else 1)
