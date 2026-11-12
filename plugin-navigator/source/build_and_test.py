@@ -21,6 +21,7 @@ def main() -> int:
         "test_user_guide.py",
         "test_design_audit.py",
         "test_chain_research_audit.py",
+        "test_chain_skeletons.py",
         "test_plugin_guides.py",
         "test_plain_language.py",
         "test_local_ai.py",

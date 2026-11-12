@@ -552872,6 +552872,4668 @@
     }
   },
   "plainFamilies": {},
+  "skeletons": {
+    "note": "Скелет — только этапы и их порядок, без названий плагинов. Проверено по внешним источникам; ссылки и спорные места указаны у каждого источника.",
+    "refs": {
+      "abletonic": {
+        "title": "Abletonic: EDM mixing chain order",
+        "url": "https://www.abletonic.eu/en/blog/professional-mixing-chains-electronic-music",
+        "what": "Коррекция → компрессия → сатурация → креативный EQ → посылы."
+      },
+      "audiospectra-bass": {
+        "title": "AudioSpectra: How to mix bass guitar",
+        "url": "https://audiospectra.net/how-to-mix-bass-guitar/",
+        "what": "EQ → компрессия → сатурация → моно; низ в центре."
+      },
+      "audiospectra-bus": {
+        "title": "AudioSpectra: Mix bus processing",
+        "url": "https://audiospectra.net/mix-bus-processing/",
+        "what": "EQ → компрессия 2:1 → сатурация → лимитер."
+      },
+      "audiospectra-master": {
+        "title": "AudioSpectra: Mastering chain order",
+        "url": "https://audiospectra.net/mastering-chain-order/",
+        "what": "Коррекция → компрессия → тональный EQ → сатурация → клиппер → лимитер."
+      },
+      "bradford": {
+        "title": "Bradford College: Mixing orchestral instruments",
+        "url": "https://digitalspace.bradfordcollege.ac.uk/10626277/mixing-orchestral-instruments/",
+        "what": "Струнные 1,5–2,5:1; медь 3:1 с атакой 5–10 мс."
+      },
+      "drumloop": {
+        "title": "Sounds of Revolution: Drum loop programming",
+        "url": "https://www.sounds-of-revolution.com/drumloop-beat-programming/",
+        "what": "Параллельная компрессия лупа, сатурация, затем EQ."
+      },
+      "gearspace-congas": {
+        "title": "Gearspace: Tips on mixing congas",
+        "url": "https://gearspace.com/board/so-much-gear-so-little-time/1199994-tips-mixing-congas.html",
+        "what": "Срез 200–500 Гц, лёгкая компрессия, короткая комната."
+      },
+      "hardwave-fx": {
+        "title": "Hardwave: Introduction to FX chains",
+        "url": "https://hardwavestudios.com/learn/effects/introduction-to-fx-chains",
+        "what": "Тон → динамика → модуляция → дилэй → реверб → лимитер."
+      },
+      "izotope-drums": {
+        "title": "iZotope: Drum compression guide",
+        "url": "https://www.izotope.com/en/learn/drum-compression.html",
+        "what": "Компрессия и склейка барабанов, порядок обработки."
+      },
+      "izotope-eq-comp": {
+        "title": "iZotope: Which comes first — EQ or compressor",
+        "url": "https://www.izotope.com/en/learn/eq-before-or-after-compression.html",
+        "what": "EQ до компрессии, если нужно убрать лишнее до срабатывания компрессора."
+      },
+      "izotope-order": {
+        "title": "iZotope: Signal chain: order of operations",
+        "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+        "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+      },
+      "izotope-piano": {
+        "title": "iZotope: How to mix piano",
+        "url": "https://izotope.com/en/learn/how-to-mix-piano",
+        "what": "EQ, компрессия и пространство для фортепиано."
+      },
+      "izotope-podcast": {
+        "title": "iZotope: How to edit podcasts",
+        "url": "https://www.izotope.com/community/blog/how-to-edit-podcasts",
+        "what": "Шумодав → EQ → компрессия → де-эссер → лимитер → замер."
+      },
+      "izotope-vocal": {
+        "title": "iZotope: Basic vocal chain",
+        "url": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain",
+        "what": "Очистка → EQ → компрессия → де-эссер → пространство."
+      },
+      "lordreverb-bus": {
+        "title": "LordReverb: Bus processing guide",
+        "url": "https://lordreverb.com/mixing/bus-processing-mixing-guide/",
+        "what": "EQ → компрессия → сатурация на шине; 1–2 дБ."
+      },
+      "masteringbox-bus": {
+        "title": "MasteringBOX: Mix bus processing",
+        "url": "https://www.masteringbox.com/learn/mix-bus-mixing",
+        "what": "EQ → компрессия 1,5–2:1 → сатурация."
+      },
+      "mpw-chain": {
+        "title": "MusicProductionWiki: How to build a plugin chain",
+        "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+        "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+      },
+      "mpw-chorus": {
+        "title": "MusicProductionWiki: Chorus plugins",
+        "url": "https://musicproductionwiki.com/articles/best-chorus-plugins",
+        "what": "EQ → модуляция → компрессия; модуляция до реверба."
+      },
+      "mpw-drums": {
+        "title": "MusicProductionWiki: How to mix drums",
+        "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+        "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+      },
+      "mpw-strings": {
+        "title": "MusicProductionWiki: How to mix strings",
+        "url": "https://musicproductionwiki.com/articles/how-to-mix-strings",
+        "what": "HPF, срез резкости, лёгкая компрессия, холл на посыле."
+      },
+      "myloops-pads": {
+        "title": "Myloops: Wide trance pads",
+        "url": "https://www.myloops.net/creating-wide-trance-pads-that-leave-space-for-the-mix",
+        "what": "Ширина от источника, сайдчейн 2–4 дБ, реверб как глубина."
+      },
+      "peasy": {
+        "title": "Peasy Design: Effects chain order",
+        "url": "https://peasydesign.com/guides/audio-effects-chain-order-guide/",
+        "what": "HPF → чистящий EQ → компрессия → тональный EQ → де-эссер → сатурация → пространство."
+      },
+      "produceperform-perc": {
+        "title": "ProducePerform: Percussion in the mix",
+        "url": "https://www.produceperform.com/blog/Percussion:%20How%20to%20get%20it%20to%20sit%20just%20right%20in%20the%20mix",
+        "what": "EQ тона/атаки, короткий реверб, аккуратный уровень."
+      },
+      "recordingmag": {
+        "title": "Recording Magazine: Mixing basics",
+        "url": "https://www.recordingmag.com/resources/recording-info/on-mixing/mixing-basics/",
+        "what": "Перкуссия: срез ниже 240 Гц, подъём 5–7 кГц, лёгкая компрессия."
+      },
+      "reddit-bass": {
+        "title": "Reddit r/audioengineering: EQ before/after compression for bass",
+        "url": "https://www.reddit.com/r/audioengineering/comments/1jtn92k/",
+        "what": "Срез → компрессия → буст; amp sim до или после компрессора."
+      },
+      "reddit-edm": {
+        "title": "Reddit r/edmproduction: effect chain order",
+        "url": "https://www.reddit.com/r/edmproduction/comments/q151ee/in_what_order_should_my_effects_be_in_an_effect/",
+        "what": "EQ → компрессия → характер → дилэй → реверб; сайдчейн после группы."
+      },
+      "reddit-overheads": {
+        "title": "Reddit r/audioengineering: overheads",
+        "url": "https://www.reddit.com/r/audioengineering/comments/18j57v1/",
+        "what": "EQ обязателен; компрессия 1–2 дБ, сатурация по желанию."
+      },
+      "reddit-vocal": {
+        "title": "Reddit r/mixingmastering: vocal chain order",
+        "url": "https://www.reddit.com/r/mixingmastering/comments/kj55u2/how_do_you_guys_organize_your_vocal_chain_ive/",
+        "what": "Разные порядки EQ/компрессии; де-эссер до или после."
+      },
+      "saucemastering": {
+        "title": "Sauce Mastering: Mastering plugin order",
+        "url": "https://saucemastering.com/blog/mastering-chain-plugin-order",
+        "what": "EQ → компрессия → тональный EQ → стерео → лимитер."
+      },
+      "seimix-pads": {
+        "title": "Seimix: How to mix pads",
+        "url": "https://seimix.com/rehber/how-to-mix-pads/",
+        "what": "HPF → EQ → ширина/сайдчейн → реверб последним."
+      },
+      "sos-latin": {
+        "title": "Sound On Sound: Recording Latin percussion",
+        "url": "https://www.soundonsound.com/techniques/recording-latin-percussion",
+        "what": "Лёгкая компрессия, срез 200 Гц, пластина до 800 мс."
+      },
+      "sos-orchestral": {
+        "title": "Sound On Sound: Compressing orchestral recordings",
+        "url": "https://www.soundonsound.com/sound-advice/q-how-do-compress-my-orchestral-recordings",
+        "what": "Компрессия оркестра очень экономно, чаще на группах."
+      },
+      "soundslikeyou-master": {
+        "title": "SoundsLikeYou: How to build a mastering chain",
+        "url": "https://soundslikeyoumusic.com/learn/mastering-chain",
+        "what": "EQ → компрессор → сатурация/клиппер → лимитер → dither."
+      },
+      "touchdaw-drums": {
+        "title": "TouchDAW: How to mix drums",
+        "url": "https://touchdaw.com/blog/how-to-mix-drums/",
+        "what": "Частоты и компрессия для кика, малого, оверхедов и комнаты."
+      },
+      "twisby-master": {
+        "title": "Twisby: Mastering chain order",
+        "url": "https://twisbyrecords.com/post/mastering-chain-order/",
+        "what": "Коррекция → компрессия → тональный EQ → сатурация → лимитер."
+      },
+      "vector-bus": {
+        "title": "Vector DSP: Bus processing workflow",
+        "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+        "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+      },
+      "vector-lofi": {
+        "title": "Vector DSP: Lo-fi production tools",
+        "url": "https://vector-dsp.com/blog/lo-fi-music-production-tools-list/",
+        "what": "Сатурация → снижение разрядности → фильтрация → реверб."
+      },
+      "vi-orchestra": {
+        "title": "VI-Control: Mixing the orchestra",
+        "url": "https://vi-control.net/community/threads/ways-of-mixing-the-orchestra.87945/",
+        "what": "EQ и компрессия на группах, глубина через разные ревербы."
+      },
+      "vocalpresets": {
+        "title": "VocalPresets: Vocal chain order",
+        "url": "https://vocalpresets.com/blog/vocal-chain-order",
+        "what": "HPF → компрессия → EQ → сатурация → де-эссер → посылы."
+      }
+    },
+    "schema": "plugin-navigator-chain-skeletons",
+    "schemaVersion": 1,
+    "sources": {
+      "808 / Sub Bass": {
+        "disputes": [
+          "Компрессия 808 не обязательна: часто важнее сайдчейн от бочки и контроль низа.",
+          "Сатурация до или после компрессии — зависит от того, нужен ли характер."
+        ],
+        "refs": [
+          {
+            "id": "audiospectra-bass",
+            "title": "AudioSpectra: How to mix bass guitar",
+            "url": "https://audiospectra.net/how-to-mix-bass-guitar/",
+            "what": "EQ → компрессия → сатурация → моно; низ в центре."
+          },
+          {
+            "id": "reddit-bass",
+            "title": "Reddit r/audioengineering: EQ before/after compression for bass",
+            "url": "https://www.reddit.com/r/audioengineering/comments/1jtn92k/",
+            "what": "Срез → компрессия → буст; amp sim до или после компрессора."
+          },
+          {
+            "id": "abletonic",
+            "title": "Abletonic: EDM mixing chain order",
+            "url": "https://www.abletonic.eu/en/blog/professional-mixing-chains-electronic-music",
+            "what": "Коррекция → компрессия → сатурация → креативный EQ → посылы."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 25–30 Гц, убрать 200–400 Гц, подчеркнуть 60–100 Гц и 2–3 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "3:1–4:1, 2–4 дБ; можно заменить сайдчейном от бочки.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для слышимости на малых динамиках; клиппер тоже работает.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Если 808 — сэмпл с несколькими слоями, проверить фазу.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 25–30 Гц, убрать 200–400 Гц, подчеркнуть 60–100 Гц и 2–3 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "3:1–4:1, 2–4 дБ; можно заменить сайдчейном от бочки.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно; проверить, что 808 не «качает» сабвуфер.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для слышимости на малых динамиках; клиппер тоже работает.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "conditional",
+                "note": "Страховка от пиков, не громкость.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Если 808 — сэмпл с несколькими слоями, проверить фазу.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 25–30 Гц, убрать 200–400 Гц, подчеркнуть 60–100 Гц и 2–3 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "3:1–4:1, 2–4 дБ; можно заменить сайдчейном от бочки.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно; проверить, что 808 не «качает» сабвуфер.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для слышимости на малых динамиках; клиппер тоже работает.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "conditional",
+                "note": "Страховка от пиков, не громкость.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Бочка и 808 не должны занимать один и тот же диапазон.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Acoustic Guitar": {
+        "disputes": [
+          "Компрессия акустики: для пальцевой игры 1,5–2:1, для боя часто достаточно EQ и автоматизации."
+        ],
+        "refs": [
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          },
+          {
+            "id": "mpw-chain",
+            "title": "MusicProductionWiki: How to build a plugin chain",
+            "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+            "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+          },
+          {
+            "id": "izotope-eq-comp",
+            "title": "iZotope: Which comes first — EQ or compressor",
+            "url": "https://www.izotope.com/en/learn/eq-before-or-after-compression.html",
+            "what": "EQ до компрессии, если нужно убрать лишнее до срабатывания компрессора."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез «коробки» 200–400 Гц, верх 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ, атака 20–30 мс — ровность боя.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез «коробки» 200–400 Гц, верх 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ, атака 20–30 мс — ровность боя.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер, если щипок слишком резкий.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Очень лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина/комната на посыле; HPF 150–200 Гц.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез «коробки» 200–400 Гц, верх 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ, атака 20–30 мс — ровность боя.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер, если щипок слишком резкий.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Очень лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Лёгкий хорус для ширины — осторожно с фазой.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Короткий дилэй для пространства.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина/комната на посыле; HPF 150–200 Гц.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Acoustic Piano": {
+        "disputes": [
+          "Компрессия фортепиано не обязательна: в классике её часто заменяют автоматизацией."
+        ],
+        "refs": [
+          {
+            "id": "izotope-piano",
+            "title": "iZotope: How to mix piano",
+            "url": "https://izotope.com/en/learn/how-to-mix-piano",
+            "what": "EQ, компрессия и пространство для фортепиано."
+          },
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          },
+          {
+            "id": "mpw-chain",
+            "title": "MusicProductionWiki: How to build a plugin chain",
+            "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+            "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 40–60 Гц, срез 200–400 Гц, «дерево» 1–3 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ; для классики лучше автоматизация.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 40–60 Гц, срез 200–400 Гц, «дерево» 1–3 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ; для классики лучше автоматизация.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Холл 1,8–3 с на посыле; pre-delay 15–30 мс.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 40–60 Гц, срез 200–400 Гц, «дерево» 1–3 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ; для классики лучше автоматизация.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер/де-нойзер, если запись шумная.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности в поп-миксе.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Очень лёгкий хорус для ширины.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Холл 1,8–3 с на посыле; pre-delay 15–30 мс.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Backing Vocals": {
+        "disputes": [
+          "Тюнинг бэков: для плотного стека часто нужен, для живой записи — не всегда."
+        ],
+        "refs": [
+          {
+            "id": "izotope-vocal",
+            "title": "iZotope: Basic vocal chain",
+            "url": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain",
+            "what": "Очистка → EQ → компрессия → де-эссер → пространство."
+          },
+          {
+            "id": "vocalpresets",
+            "title": "VocalPresets: Vocal chain order",
+            "url": "https://vocalpresets.com/blog/vocal-chain-order",
+            "what": "HPF → компрессия → EQ → сатурация → де-эссер → посылы."
+          },
+          {
+            "id": "reddit-vocal",
+            "title": "Reddit r/mixingmastering: vocal chain order",
+            "url": "https://www.reddit.com/r/mixingmastering/comments/kj55u2/how_do_you_guys_organize_your_vocal_chain_ive/",
+            "what": "Разные порядки EQ/компрессии; де-эссер до или после."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Срез низа 150–250 Гц, чтобы не спорить с лидом.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3–6 дБ, ровный стек.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "required",
+                "note": "Де-эссер на стеке; шипящие складываются.",
+                "task": "Очистка / repair"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Шумодав",
+                "need": "conditional",
+                "note": "Шумодав на каждом дубле; иначе шум складывается.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Срез низа 150–250 Гц, чтобы не спорить с лидом.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3–6 дБ, ровный стек.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "required",
+                "note": "Де-эссер на стеке; шипящие складываются.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Лёгкий хорус для ширины, но проверить моно.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Один посыл на весь стек — так он звучит единым.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Тюнинг",
+                "need": "conditional",
+                "note": "Тюнинг стека — до компрессии, иначе разъезжается строй.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Шумодав",
+                "need": "conditional",
+                "note": "Шумодав на каждом дубле; иначе шум складывается.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Срез низа 150–250 Гц, чтобы не спорить с лидом.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3–6 дБ, ровный стек.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "required",
+                "note": "Де-эссер на стеке; шипящие складываются.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Лёгкий хорус для ширины, но проверить моно.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности в рок-хеш-вокале.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Один посыл на весь стек — так он звучит единым.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Bass Bus": {
+        "disputes": [
+          "Компрессия бас-шины 2:1 и 1–2 дБ; больше — и бас теряет динамику."
+        ],
+        "refs": [
+          {
+            "id": "vector-bus",
+            "title": "Vector DSP: Bus processing workflow",
+            "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+            "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+          },
+          {
+            "id": "lordreverb-bus",
+            "title": "LordReverb: Bus processing guide",
+            "url": "https://lordreverb.com/mixing/bus-processing-mixing-guide/",
+            "what": "EQ → компрессия → сатурация на шине; 1–2 дБ."
+          },
+          {
+            "id": "masteringbox-bus",
+            "title": "MasteringBOX: Mix bus processing",
+            "url": "https://www.masteringbox.com/learn/mix-bus-mixing",
+            "what": "EQ → компрессия 1,5–2:1 → сатурация."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 25–30 Гц, срез 300–400 Гц, верх 1–2 кГц для читаемости.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 1–2 дБ — склейка баса и 808.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 25–30 Гц, срез 300–400 Гц, верх 1–2 кГц для читаемости.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 1–2 дБ — склейка баса и 808.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно; проверить сумму.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 25–30 Гц, срез 300–400 Гц, верх 1–2 кГц для читаемости.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 1–2 дБ — склейка баса и 808.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно; проверить сумму.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сверить с бочкой и киком.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Bass Guitar": {
+        "disputes": [
+          "Amp sim до или после компрессора — оба варианта рабочие; до компрессора она реагирует на характер, после — ровнее."
+        ],
+        "refs": [
+          {
+            "id": "audiospectra-bass",
+            "title": "AudioSpectra: How to mix bass guitar",
+            "url": "https://audiospectra.net/how-to-mix-bass-guitar/",
+            "what": "EQ → компрессия → сатурация → моно; низ в центре."
+          },
+          {
+            "id": "reddit-bass",
+            "title": "Reddit r/audioengineering: EQ before/after compression for bass",
+            "url": "https://www.reddit.com/r/audioengineering/comments/1jtn92k/",
+            "what": "Срез → компрессия → буст; amp sim до или после компрессора."
+          },
+          {
+            "id": "izotope-eq-comp",
+            "title": "iZotope: Which comes first — EQ or compressor",
+            "url": "https://www.izotope.com/en/learn/eq-before-or-after-compression.html",
+            "what": "EQ до компрессии, если нужно убрать лишнее до срабатывания компрессора."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, срез 250–400 Гц, определение 700 Гц–2 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "4:1, атака 20–30 мс, 3–6 дБ — ровность.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Помогает басу читаться на телефоне и ноутбуке.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Если бас записан DI + микрофон, свести фазу до обработки.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "Amp",
+                "need": "conditional",
+                "note": "Для живого баса — основа характера; для синтезированного не нужен.",
+                "task": "Amp / cabinet / pedal"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, срез 250–400 Гц, определение 700 Гц–2 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "4:1, атака 20–30 мс, 3–6 дБ — ровность.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно ниже 100–120 Гц; проверить на малых динамиках.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Помогает басу читаться на телефоне и ноутбуке.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Если бас записан DI + микрофон, свести фазу до обработки.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "Amp",
+                "need": "conditional",
+                "note": "Для живого баса — основа характера; для синтезированного не нужен.",
+                "task": "Amp / cabinet / pedal"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, срез 250–400 Гц, определение 700 Гц–2 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "4:1, атака 20–30 мс, 3–6 дБ — ровность.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно ниже 100–120 Гц; проверить на малых динамиках.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Помогает басу читаться на телефоне и ноутбуке.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "conditional",
+                "note": "Если бас идёт отдельной шиной.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сверить с бочкой: кто держит низ, кто — панч.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Brass / Woodwinds": {
+        "disputes": [
+          "Компрессия меди: 3:1 с атакой 5–10 мс для плотности; в классике — минимально."
+        ],
+        "refs": [
+          {
+            "id": "mpw-strings",
+            "title": "MusicProductionWiki: How to mix strings",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-strings",
+            "what": "HPF, срез резкости, лёгкая компрессия, холл на посыле."
+          },
+          {
+            "id": "sos-orchestral",
+            "title": "Sound On Sound: Compressing orchestral recordings",
+            "url": "https://www.soundonsound.com/sound-advice/q-how-do-compress-my-orchestral-recordings",
+            "what": "Компрессия оркестра очень экономно, чаще на группах."
+          },
+          {
+            "id": "bradford",
+            "title": "Bradford College: Mixing orchestral instruments",
+            "url": "https://digitalspace.bradfordcollege.ac.uk/10626277/mixing-orchestral-instruments/",
+            "what": "Струнные 1,5–2,5:1; медь 3:1 с атакой 5–10 мс."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 400–600 Гц, «медь» 2–5 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, атака 5–10 мс, 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 400–600 Гц, «медь» 2–5 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер/де-харшер, если труба «пилит».",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, атака 5–10 мс, 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Холл/комната на посыле.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 400–600 Гц, «медь» 2–5 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер/де-харшер, если труба «пилит».",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, атака 5–10 мс, 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности и агрессии.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Очень лёгкий хорус для ширины группы.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Холл/комната на посыле.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что медь не перекрывает вокал.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Drum Bus": {
+        "disputes": [
+          "Лимитер на барабанной шине: нужен для плотности, но легко съедает атаку — 1–2 дБ максимум."
+        ],
+        "refs": [
+          {
+            "id": "izotope-drums",
+            "title": "iZotope: Drum compression guide",
+            "url": "https://www.izotope.com/en/learn/drum-compression.html",
+            "what": "Компрессия и склейка барабанов, порядок обработки."
+          },
+          {
+            "id": "vector-bus",
+            "title": "Vector DSP: Bus processing workflow",
+            "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+            "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+          },
+          {
+            "id": "audiospectra-bus",
+            "title": "AudioSpectra: Mix bus processing",
+            "url": "https://audiospectra.net/mix-bus-processing/",
+            "what": "EQ → компрессия 2:1 → сатурация → лимитер."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Срез 250–400 Гц, верх 8–12 кГц; не поднимать низ, если кик уже большой.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, медленная атака 10–30 мс, 1–2 дБ — склейка.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, снятие 1–3 дБ; не заменяет мастер-лимитер.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Срез 250–400 Гц, верх 8–12 кГц; не поднимать низ, если кик уже большой.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, медленная атака 10–30 мс, 1–2 дБ — склейка.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы шина звучала как один инструмент.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, снятие 1–3 дБ; не заменяет мастер-лимитер.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Срез 250–400 Гц, верх 8–12 кГц; не поднимать низ, если кик уже большой.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, медленная атака 10–30 мс, 1–2 дБ — склейка.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы шина звучала как один инструмент.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Вернуть атаку, если компрессор её съел.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, снятие 1–3 дБ; не заменяет мастер-лимитер.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сравнить с несжатой шиной по громкости.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Drum Loop": {
+        "disputes": [
+          "Луп уже сведён: компрессия и сатурация могут сделать его «пластиковым»; начинать с EQ."
+        ],
+        "refs": [
+          {
+            "id": "drumloop",
+            "title": "Sounds of Revolution: Drum loop programming",
+            "url": "https://www.sounds-of-revolution.com/drumloop-beat-programming/",
+            "what": "Параллельная компрессия лупа, сатурация, затем EQ."
+          },
+          {
+            "id": "vector-lofi",
+            "title": "Vector DSP: Lo-fi production tools",
+            "url": "https://vector-dsp.com/blog/lo-fi-music-production-tools-list/",
+            "what": "Сатурация → снижение разрядности → фильтрация → реверб."
+          },
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, убрать 300–500 Гц, подчеркнуть 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–3 дБ; параллельная компрессия — хороший вариант.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, страховка от пиков.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, убрать 300–500 Гц, подчеркнуть 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–3 дБ; параллельная компрессия — хороший вариант.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Вернуть атаку, если луп сжался.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности; не перегружать уже обработанный луп.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, страховка от пиков.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, убрать 300–500 Гц, подчеркнуть 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–3 дБ; параллельная компрессия — хороший вариант.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Вернуть атаку, если луп сжался.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности; не перегружать уже обработанный луп.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Creative FX",
+                "need": "optional",
+                "note": "Фильтр/кранчер для перехода.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая комната, если луп звучит сухо.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сверить с оригиналом по громкости.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Electric Guitar": {
+        "disputes": [
+          "Перегруженную гитару часто можно вообще без компрессии: динамика уже сжата усилителем.",
+          "EQ до или после амп-симулятора — зависит от того, что вы правите: вход или характер."
+        ],
+        "refs": [
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          },
+          {
+            "id": "mpw-chain",
+            "title": "MusicProductionWiki: How to build a plugin chain",
+            "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+            "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+          },
+          {
+            "id": "peasy",
+            "title": "Peasy Design: Effects chain order",
+            "url": "https://peasydesign.com/guides/audio-effects-chain-order-guide/",
+            "what": "HPF → чистящий EQ → компрессия → тональный EQ → де-эссер → сатурация → пространство."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "Amp",
+                "need": "required",
+                "note": "Основа звука: усилитель/кабинет или амп-симулятор.",
+                "task": "Amp / cabinet / pedal"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 500–800 Гц, презенс 2–4 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 2–3 дБ; для чистого звука полезнее, чем для перегруза.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Amp",
+                "need": "required",
+                "note": "Основа звука: усилитель/кабинет или амп-симулятор.",
+                "task": "Amp / cabinet / pedal"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 500–800 Гц, презенс 2–4 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 2–3 дБ; для чистого звука полезнее, чем для перегруза.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер/де-физзер, если шипит или «песочит».",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Слэпбэк 80–140 мс для чистого звука.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая комната/пластина на посыле.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Gate",
+                "need": "conditional",
+                "note": "Только для шумного перегруза; порог по хвосту.",
+                "task": "Gate / expander"
+              },
+              {
+                "label": "Amp",
+                "need": "required",
+                "note": "Основа звука: усилитель/кабинет или амп-симулятор.",
+                "task": "Amp / cabinet / pedal"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 500–800 Гц, презенс 2–4 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 2–3 дБ; для чистого звука полезнее, чем для перегруза.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер/де-физзер, если шипит или «песочит».",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности в миксе.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Слэпбэк 80–140 мс для чистого звука.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая комната/пластина на посыле.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Electric Piano / Keys / Organ": {
+        "disputes": [
+          "Chorus/phaser до или после компрессии: до — характер, после — ширина; оба варианта рабочие."
+        ],
+        "refs": [
+          {
+            "id": "mpw-chorus",
+            "title": "MusicProductionWiki: Chorus plugins",
+            "url": "https://musicproductionwiki.com/articles/best-chorus-plugins",
+            "what": "EQ → модуляция → компрессия; модуляция до реверба."
+          },
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          },
+          {
+            "id": "mpw-chain",
+            "title": "MusicProductionWiki: How to build a plugin chain",
+            "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+            "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 300–500 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — ровность.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 300–500 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — ровность.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Chorus/phaser после EQ, до реверба.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина/комната на посыле.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 300–500 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — ровность.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкий драйв для характера.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Chorus/phaser после EQ, до реверба.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Короткий дилэй для пространства.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина/комната на посыле.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить моно: модуляция может «съесть» центр.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "FX / Transitions / Sound Design": {
+        "disputes": [
+          "Лимитер на FX-шине — страховка, а не громкость; райзеры часто клиппуют намеренно."
+        ],
+        "refs": [
+          {
+            "id": "hardwave-fx",
+            "title": "Hardwave: Introduction to FX chains",
+            "url": "https://hardwavestudios.com/learn/effects/introduction-to-fx-chains",
+            "what": "Тон → динамика → модуляция → дилэй → реверб → лимитер."
+          },
+          {
+            "id": "reddit-edm",
+            "title": "Reddit r/edmproduction: effect chain order",
+            "url": "https://www.reddit.com/r/edmproduction/comments/q151ee/in_what_order_should_my_effects_be_in_an_effect/",
+            "what": "EQ → компрессия → характер → дилэй → реверб; сайдчейн после группы."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "Creative FX",
+                "need": "required",
+                "note": "Основа: райзер, свип, крашер, глитч.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Убрать низ, если эффект не басовый; подчеркнуть движение.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, чтобы не клипповать шину.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Creative FX",
+                "need": "required",
+                "note": "Основа: райзер, свип, крашер, глитч.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Убрать низ, если эффект не басовый; подчеркнуть движение.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Фейзер/хорус для движения.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Дилэй для хвоста и перехода.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Большой реверб для атмосферы.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, чтобы не клипповать шину.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Creative FX",
+                "need": "required",
+                "note": "Основа: райзер, свип, крашер, глитч.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Убрать низ, если эффект не басовый; подчеркнуть движение.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "Только если эффект «выпрыгивает»; 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Фейзер/хорус для движения.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Дилэй для хвоста и перехода.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Большой реверб для атмосферы.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 дБ, чтобы не клипповать шину.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что эффект не маскирует вокал/лид.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Full Orchestral Ensemble": {
+        "disputes": [
+          "Компрессия оркестра: чаще на группах, а не на всей шине; 1,5–2:1 и 0,5–1 дБ.",
+          "Глубина — разными ревербами на группах, а не одним холлом на всё."
+        ],
+        "refs": [
+          {
+            "id": "mpw-strings",
+            "title": "MusicProductionWiki: How to mix strings",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-strings",
+            "what": "HPF, срез резкости, лёгкая компрессия, холл на посыле."
+          },
+          {
+            "id": "sos-orchestral",
+            "title": "Sound On Sound: Compressing orchestral recordings",
+            "url": "https://www.soundonsound.com/sound-advice/q-how-do-compress-my-orchestral-recordings",
+            "what": "Компрессия оркестра очень экономно, чаще на группах."
+          },
+          {
+            "id": "vi-orchestra",
+            "title": "VI-Control: Mixing the orchestra",
+            "url": "https://vi-control.net/community/threads/ways-of-mixing-the-orchestra.87945/",
+            "what": "EQ и компрессия на группах, глубина через разные ревербы."
+          },
+          {
+            "id": "bradford",
+            "title": "Bradford College: Mixing orchestral instruments",
+            "url": "https://digitalspace.bradfordcollege.ac.uk/10626277/mixing-orchestral-instruments/",
+            "what": "Струнные 1,5–2,5:1; медь 3:1 с атакой 5–10 мс."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, мягкий срез 200–400 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 0,5–1 дБ — очень аккуратно.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Холл 2,5–4 с; pre-delay 20–40 мс; разные посылы для групп.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, мягкий срез 200–400 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 0,5–1 дБ — очень аккуратно.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Холл 2,5–4 с; pre-delay 20–40 мс; разные посылы для групп.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить моно и «грязь» в 200–400 Гц.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, мягкий срез 200–400 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 0,5–1 дБ — очень аккуратно.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Минимальная, для плотности в гибридной музыке.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Для ширины струнных/духовых групп.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Creative FX",
+                "need": "optional",
+                "note": "Гибридные эффекты поверх оркестра.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Холл 2,5–4 с; pre-delay 20–40 мс; разные посылы для групп.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить моно и «грязь» в 200–400 Гц.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Guitar Bus": {
+        "disputes": [
+          "Компрессия гитарной шины: 2:1 и 1–2 дБ для склейки; для чистых гитар можно больше."
+        ],
+        "refs": [
+          {
+            "id": "vector-bus",
+            "title": "Vector DSP: Bus processing workflow",
+            "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+            "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+          },
+          {
+            "id": "lordreverb-bus",
+            "title": "LordReverb: Bus processing guide",
+            "url": "https://lordreverb.com/mixing/bus-processing-mixing-guide/",
+            "what": "EQ → компрессия → сатурация на шине; 1–2 дБ."
+          },
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 400–800 Гц, презенс 2–4 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 1–2 дБ — склейка ритм-гитар.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 400–800 Гц, презенс 2–4 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 1–2 дБ — склейка ритм-гитар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 400–800 Гц, презенс 2–4 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 1–2 дБ — склейка ритм-гитар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Ширина для чистых гитар.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что гитары не маскируют вокал.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Hi-hat / Cymbals": {
+        "disputes": [
+          "Компрессия хэтов часто не нужна: главное — уровень и EQ."
+        ],
+        "refs": [
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          },
+          {
+            "id": "touchdaw-drums",
+            "title": "TouchDAW: How to mix drums",
+            "url": "https://touchdaw.com/blog/how-to-mix-drums/",
+            "what": "Частоты и компрессия для кика, малого, оверхедов и комнаты."
+          },
+          {
+            "id": "reddit-overheads",
+            "title": "Reddit r/audioengineering: overheads",
+            "url": "https://www.reddit.com/r/audioengineering/comments/18j57v1/",
+            "what": "EQ обязателен; компрессия 1–2 дБ, сатурация по желанию."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 300–500 Гц, убрать «жёсткость» 6–10 кГц, воздух 12–16 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "optional",
+                "note": "2:1, 1–2 дБ, быстрая атака.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 300–500 Гц, убрать «жёсткость» 6–10 кГц, воздух 12–16 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер, если хэт шипит; обычно хватает EQ.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Компрессия",
+                "need": "optional",
+                "note": "2:1, 1–2 дБ, быстрая атака.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы хэт читался в плотном миксе.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 300–500 Гц, убрать «жёсткость» 6–10 кГц, воздух 12–16 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер, если хэт шипит; обычно хватает EQ.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы хэт читался в плотном миксе.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Фаза",
+                "need": "optional",
+                "note": "Проверить с оверхедами.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Хэт не должен перекрывать малый.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Instrument Stem": {
+        "disputes": [
+          "Стем-мастеринг: клиппер до лимитера или вместо него — оба варианта встречаются."
+        ],
+        "refs": [
+          {
+            "id": "soundslikeyou-master",
+            "title": "SoundsLikeYou: How to build a mastering chain",
+            "url": "https://soundslikeyoumusic.com/learn/mastering-chain",
+            "what": "EQ → компрессор → сатурация/клиппер → лимитер → dither."
+          },
+          {
+            "id": "twisby-master",
+            "title": "Twisby: Mastering chain order",
+            "url": "https://twisbyrecords.com/post/mastering-chain-order/",
+            "what": "Коррекция → компрессия → тональный EQ → сатурация → лимитер."
+          },
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Коррекция тона и срез низа, если стем не басовый.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ — склейка стема.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 dBTP, 2–4 дБ.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Коррекция тона и срез низа, если стем не басовый.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ — склейка стема.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 dBTP, 2–4 дБ.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сравнить с другими стемами по громкости.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Коррекция тона и срез низа, если стем не басовый.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ — склейка стема.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Вернуть атаку, если стем сжался.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 dBTP, 2–4 дБ.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сравнить с другими стемами по громкости.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Lead Vocal": {
+        "disputes": [
+          "Де-эссер до или после компрессии — практика расходится; после подъёма верха он обязателен.",
+          "Тюнинг до или после чистки: сначала шумодав, потом тюнинг, иначе тюнер тянет шум."
+        ],
+        "refs": [
+          {
+            "id": "izotope-vocal",
+            "title": "iZotope: Basic vocal chain",
+            "url": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain",
+            "what": "Очистка → EQ → компрессия → де-эссер → пространство."
+          },
+          {
+            "id": "vocalpresets",
+            "title": "VocalPresets: Vocal chain order",
+            "url": "https://vocalpresets.com/blog/vocal-chain-order",
+            "what": "HPF → компрессия → EQ → сатурация → де-эссер → посылы."
+          },
+          {
+            "id": "reddit-vocal",
+            "title": "Reddit r/mixingmastering: vocal chain order",
+            "url": "https://www.reddit.com/r/mixingmastering/comments/kj55u2/how_do_you_guys_organize_your_vocal_chain_ive/",
+            "what": "Разные порядки EQ/компрессии; де-эссер до или после."
+          },
+          {
+            "id": "mpw-chain",
+            "title": "MusicProductionWiki: How to build a plugin chain",
+            "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+            "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 200–400 Гц, присутствие 2–4 кГц, воздух 10–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3–6 дБ; два компрессора последовательно — норма.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "required",
+                "note": "Де-эссер 5–9 кГц; после подъёма верха — обязательно.",
+                "task": "Очистка / repair"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Шумодав",
+                "need": "conditional",
+                "note": "Шумодав/чистка: убрать фон и дыхание до компрессии.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 200–400 Гц, присутствие 2–4 кГц, воздух 10–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3–6 дБ; два компрессора последовательно — норма.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "required",
+                "note": "Де-эссер 5–9 кГц; после подъёма верха — обязательно.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы вокал не «стеклянился».",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "1/4 или 1/8 на посыле, HPF/LPF на возврате.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина 1,5–2,5 с на посыле; не на самом треке.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Шумодав",
+                "need": "conditional",
+                "note": "Шумодав/чистка: убрать фон и дыхание до компрессии.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Тюнинг",
+                "need": "conditional",
+                "note": "Тюнинг — только на сухом сигнале, до EQ и компрессии.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–120 Гц, срез 200–400 Гц, присутствие 2–4 кГц, воздух 10–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3–6 дБ; два компрессора последовательно — норма.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "required",
+                "note": "Де-эссер 5–9 кГц; после подъёма верха — обязательно.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы вокал не «стеклянился».",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "1/4 или 1/8 на посыле, HPF/LPF на возврате.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина 1,5–2,5 с на посыле; не на самом треке.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить в моно и на телефоне.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Mix Bus / Stereo Bus": {
+        "disputes": [
+          "Компрессия на миксе: 1,5–2:1 и 1–2 дБ — склейка; больше — уже мастеринг."
+        ],
+        "refs": [
+          {
+            "id": "audiospectra-bus",
+            "title": "AudioSpectra: Mix bus processing",
+            "url": "https://audiospectra.net/mix-bus-processing/",
+            "what": "EQ → компрессия 2:1 → сатурация → лимитер."
+          },
+          {
+            "id": "vector-bus",
+            "title": "Vector DSP: Bus processing workflow",
+            "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+            "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+          },
+          {
+            "id": "masteringbox-bus",
+            "title": "MasteringBOX: Mix bus processing",
+            "url": "https://www.masteringbox.com/learn/mix-bus-mixing",
+            "what": "EQ → компрессия 1,5–2:1 → сатурация."
+          },
+          {
+            "id": "lordreverb-bus",
+            "title": "LordReverb: Bus processing guide",
+            "url": "https://lordreverb.com/mixing/bus-processing-mixing-guide/",
+            "what": "EQ → компрессия → сатурация на шине; 1–2 дБ."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Очень мягкая коррекция ±1–2 дБ; сначала исправить каналы.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ, медленная атака 30 мс, авто-релиз.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сравнить с референсом по громкости; проверить моно.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Очень мягкая коррекция ±1–2 дБ; сначала исправить каналы.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ, медленная атака 30 мс, авто-релиз.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности и «аналогового» клея.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков, не громкость.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сравнить с референсом по громкости; проверить моно.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Очень мягкая коррекция ±1–2 дБ; сначала исправить каналы.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ, медленная атака 30 мс, авто-релиз.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности и «аналогового» клея.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Только для ширины; проверить моно.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков, не громкость.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сравнить с референсом по громкости; проверить моно.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Overheads": {
+        "disputes": [
+          "Компрессия оверхедов: одни жмут 1–2 дБ для склейки, другие не жмут вообще, чтобы сохранить динамику."
+        ],
+        "refs": [
+          {
+            "id": "reddit-overheads",
+            "title": "Reddit r/audioengineering: overheads",
+            "url": "https://www.reddit.com/r/audioengineering/comments/18j57v1/",
+            "what": "EQ обязателен; компрессия 1–2 дБ, сатурация по желанию."
+          },
+          {
+            "id": "touchdaw-drums",
+            "title": "TouchDAW: How to mix drums",
+            "url": "https://touchdaw.com/blog/how-to-mix-drums/",
+            "what": "Частоты и компрессия для кика, малого, оверхедов и комнаты."
+          },
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–300 Гц, убрать «жёсткость» 3–6 кГц, тарелки 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ — склейка, а не громкость.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Сверить с близкими микрофонами; часто важнее любого EQ.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер только если тарелки шипят; обычно хватает EQ.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–300 Гц, убрать «жёсткость» 3–6 кГц, тарелки 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ — склейка, а не громкость.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Сверить с близкими микрофонами; часто важнее любого EQ.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер только если тарелки шипят; обычно хватает EQ.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–300 Гц, убрать «жёсткость» 3–6 кГц, тарелки 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ — склейка, а не громкость.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы барабаны не звучали стерильно.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что вместе с близкими микрофонами нет фазовой «бочки».",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Pads / Textures": {
+        "disputes": [
+          "Ширина: одни делают её модуляцией, другие — ревербом; в моно должно оставаться слышно."
+        ],
+        "refs": [
+          {
+            "id": "seimix-pads",
+            "title": "Seimix: How to mix pads",
+            "url": "https://seimix.com/rehber/how-to-mix-pads/",
+            "what": "HPF → EQ → ширина/сайдчейн → реверб последним."
+          },
+          {
+            "id": "myloops-pads",
+            "title": "Myloops: Wide trance pads",
+            "url": "https://www.myloops.net/creating-wide-trance-pads-that-leave-space-for-the-mix",
+            "what": "Ширина от источника, сайдчейн 2–4 дБ, реверб как глубина."
+          },
+          {
+            "id": "izotope-order",
+            "title": "iZotope: Signal chain: order of operations",
+            "url": "https://www.izotope.com/community/blog/signal-chain-order-of-operations",
+            "what": "Порядок плагинов меняет результат; чистящий EQ обычно до компрессии."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–300 Гц, срез 300–500 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — ровный фон.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Большой холл на посыле; HPF возврата 200–300 Гц.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–300 Гц, срез 300–500 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — ровный фон.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы пэд не терялся.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Хорус/фейзер до реверба; проверить моно.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Большой холл на посыле; HPF возврата 200–300 Гц.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–300 Гц, срез 300–500 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — ровный фон.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы пэд не терялся.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Хорус/фейзер до реверба; проверить моно.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Дилэй на посыле, не на самом пэде.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Большой холл на посыле; HPF возврата 200–300 Гц.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Пэд не должен спорить с лидом и вокалом в 1–4 кГц.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Percussion": {
+        "disputes": [
+          "Реверб на перкуссии: короткая пластина 0,8–1,5 с; при темпе выше 125 BPM реверба почти нет."
+        ],
+        "refs": [
+          {
+            "id": "produceperform-perc",
+            "title": "ProducePerform: Percussion in the mix",
+            "url": "https://www.produceperform.com/blog/Percussion:%20How%20to%20get%20it%20to%20sit%20just%20right%20in%20the%20mix",
+            "what": "EQ тона/атаки, короткий реверб, аккуратный уровень."
+          },
+          {
+            "id": "sos-latin",
+            "title": "Sound On Sound: Recording Latin percussion",
+            "url": "https://www.soundonsound.com/techniques/recording-latin-percussion",
+            "what": "Лёгкая компрессия, срез 200 Гц, пластина до 800 мс."
+          },
+          {
+            "id": "gearspace-congas",
+            "title": "Gearspace: Tips on mixing congas",
+            "url": "https://gearspace.com/board/so-much-gear-so-little-time/1199994-tips-mixing-congas.html",
+            "what": "Срез 200–500 Гц, лёгкая компрессия, короткая комната."
+          },
+          {
+            "id": "recordingmag",
+            "title": "Recording Magazine: Mixing basics",
+            "url": "https://www.recordingmag.com/resources/recording-info/on-mixing/mixing-basics/",
+            "what": "Перкуссия: срез ниже 240 Гц, подъём 5–7 кГц, лёгкая компрессия."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 200–240 Гц, акцент 5–7 кГц (шейкеры — 10 кГц), срез 6 кГц при резкости.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, медленная атака, быстрый релиз, 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 200–240 Гц, акцент 5–7 кГц (шейкеры — 10 кГц), срез 6 кГц при резкости.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Подчеркнуть атаку вместо подъёма верха.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, медленная атака, быстрый релиз, 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая пластина 0,8–1,5 с на посыле, HPF возврата.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 200–240 Гц, акцент 5–7 кГц (шейкеры — 10 кГц), срез 6 кГц при резкости.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Подчеркнуть атаку вместо подъёма верха.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, медленная атака, быстрый релиз, 2–3 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности и характера.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Только как ритмический эффект.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая пластина 0,8–1,5 с на посыле, HPF возврата.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что перкуссия не спорит с хэтами.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Premaster / Mastering": {
+        "disputes": [
+          "Dither — только при экспорте в 16 бит и всегда последним; отдельного этапа в конструкторе пока нет.",
+          "Клиппер до лимитера или вместо него — зависит от жанра и требуемой громкости."
+        ],
+        "refs": [
+          {
+            "id": "audiospectra-master",
+            "title": "AudioSpectra: Mastering chain order",
+            "url": "https://audiospectra.net/mastering-chain-order/",
+            "what": "Коррекция → компрессия → тональный EQ → сатурация → клиппер → лимитер."
+          },
+          {
+            "id": "soundslikeyou-master",
+            "title": "SoundsLikeYou: How to build a mastering chain",
+            "url": "https://soundslikeyoumusic.com/learn/mastering-chain",
+            "what": "EQ → компрессор → сатурация/клиппер → лимитер → dither."
+          },
+          {
+            "id": "saucemastering",
+            "title": "Sauce Mastering: Mastering plugin order",
+            "url": "https://saucemastering.com/blog/mastering-chain-plugin-order",
+            "what": "EQ → компрессия → тональный EQ → стерео → лимитер."
+          },
+          {
+            "id": "twisby-master",
+            "title": "Twisby: Mastering chain order",
+            "url": "https://twisbyrecords.com/post/mastering-chain-order/",
+            "what": "Коррекция → компрессия → тональный EQ → сатурация → лимитер."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Коррекция тона; широкие полки, ±1–2 дБ.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 dBTP, снятие 2–6 дБ.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Замер: LUFS, true peak, моно-совместимость. Dither — последним при 16 бит.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Коррекция тона; широкие полки, ±1–2 дБ.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ; часто не нужна, если микс уже плотный.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности; клиппер — как вариант.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 dBTP, снятие 2–6 дБ.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Замер: LUFS, true peak, моно-совместимость. Dither — последним при 16 бит.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Коррекция тона; широкие полки, ±1–2 дБ.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 1–2 дБ; часто не нужна, если микс уже плотный.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности; клиппер — как вариант.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "required",
+                "note": "Потолок −1 dBTP, снятие 2–6 дБ.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Замер: LUFS, true peak, моно-совместимость. Dither — последним при 16 бит.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Room Microphones": {
+        "disputes": [
+          "Комнату можно жать заметно сильнее близких микрофонов — это её задача.",
+          "Реверб на комнате часто не нужен: она уже реверб."
+        ],
+        "refs": [
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          },
+          {
+            "id": "izotope-drums",
+            "title": "iZotope: Drum compression guide",
+            "url": "https://www.izotope.com/en/learn/drum-compression.html",
+            "what": "Компрессия и склейка барабанов, порядок обработки."
+          },
+          {
+            "id": "touchdaw-drums",
+            "title": "TouchDAW: How to mix drums",
+            "url": "https://touchdaw.com/blog/how-to-mix-drums/",
+            "what": "Частоты и компрессия для кика, малого, оверхедов и комнаты."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 200–400 Гц, убрать boom 100–200 Гц, оставить воздух 6–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "4:1, быстрый релиз, 3–6 дБ — комната становится плотной и управляемой.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 200–400 Гц, убрать boom 100–200 Гц, оставить воздух 6–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "4:1, быстрый релиз, 3–6 дБ — комната становится плотной и управляемой.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Добавляет «грязи» и характера, особенно в роке.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 200–400 Гц, убрать boom 100–200 Гц, оставить воздух 6–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "4:1, быстрый релиз, 3–6 дБ — комната становится плотной и управляемой.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Добавляет «грязи» и характера, особенно в роке.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Если комната съедает удар — вернуть атаку.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Creative FX",
+                "need": "optional",
+                "note": "Фильтр или дистошн на комнате — приём для перехода/брейка.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Свести уровень комнаты после компрессии: она легко вылезает вперёд.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Samples / Loops": {
+        "disputes": [
+          "Лупы и сэмплы уже обработаны: чем меньше обработки, тем лучше; начинать с EQ и гейна."
+        ],
+        "refs": [
+          {
+            "id": "vector-lofi",
+            "title": "Vector DSP: Lo-fi production tools",
+            "url": "https://vector-dsp.com/blog/lo-fi-music-production-tools-list/",
+            "what": "Сатурация → снижение разрядности → фильтрация → реверб."
+          },
+          {
+            "id": "drumloop",
+            "title": "Sounds of Revolution: Drum loop programming",
+            "url": "https://www.sounds-of-revolution.com/drumloop-beat-programming/",
+            "what": "Параллельная компрессия лупа, сатурация, затем EQ."
+          },
+          {
+            "id": "hardwave-fx",
+            "title": "Hardwave: Introduction to FX chains",
+            "url": "https://hardwavestudios.com/learn/effects/introduction-to-fx-chains",
+            "what": "Тон → динамика → модуляция → дилэй → реверб → лимитер."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, убрать 300–500 Гц, подчеркнуть 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–3 дБ; параллельная компрессия для плотности.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, убрать 300–500 Гц, подчеркнуть 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–3 дБ; параллельная компрессия для плотности.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Вернуть атаку, если сэмпл сжался.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для характера; не перегружать уже обработанное.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, убрать 300–500 Гц, подчеркнуть 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–3 дБ; параллельная компрессия для плотности.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Вернуть атаку, если сэмпл сжался.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для характера; не перегружать уже обработанное.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Creative FX",
+                "need": "optional",
+                "note": "Кранчер/фильтр для ло-фая.",
+                "task": "Creative FX"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Для пространства и перехода.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая комната, если сэмпл сухой.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сверить с оригиналом по громкости.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Speech / Podcast / Dialog": {
+        "disputes": [
+          "Де-эссер в речи нужен не всегда; лимитер и замер громкости — почти всегда."
+        ],
+        "refs": [
+          {
+            "id": "izotope-podcast",
+            "title": "iZotope: How to edit podcasts",
+            "url": "https://www.izotope.com/community/blog/how-to-edit-podcasts",
+            "what": "Шумодав → EQ → компрессия → де-эссер → лимитер → замер."
+          },
+          {
+            "id": "izotope-vocal",
+            "title": "iZotope: Basic vocal chain",
+            "url": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain",
+            "what": "Очистка → EQ → компрессия → де-эссер → пространство."
+          },
+          {
+            "id": "peasy",
+            "title": "Peasy Design: Effects chain order",
+            "url": "https://peasydesign.com/guides/audio-effects-chain-order-guide/",
+            "what": "HPF → чистящий EQ → компрессия → тональный EQ → де-эссер → сатурация → пространство."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "Шумодав",
+                "need": "required",
+                "note": "Шумодав и удаление щелчков — до компрессии.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 200–400 Гц, разборчивость 2–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, 3–6 дБ — ровная речь.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Шумодав",
+                "need": "required",
+                "note": "Шумодав и удаление щелчков — до компрессии.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 200–400 Гц, разборчивость 2–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, 3–6 дБ — ровная речь.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер 5–8 кГц, если шипит.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Потолок −1 dBTP.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Громкость подкаста около −16 LUFS, пики −1 dBTP.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Шумодав",
+                "need": "required",
+                "note": "Шумодав и удаление щелчков — до компрессии.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 200–400 Гц, разборчивость 2–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, 3–6 дБ — ровная речь.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер 5–8 кГц, если шипит.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Очень лёгкая, для «телефонного» характера.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Потолок −1 dBTP.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Громкость подкаста около −16 LUFS, пики −1 dBTP.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Strings": {
+        "disputes": [
+          "Компрессия струнных: 1,5–2:1 для склейки, но в классике её часто не используют."
+        ],
+        "refs": [
+          {
+            "id": "mpw-strings",
+            "title": "MusicProductionWiki: How to mix strings",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-strings",
+            "what": "HPF, срез резкости, лёгкая компрессия, холл на посыле."
+          },
+          {
+            "id": "sos-orchestral",
+            "title": "Sound On Sound: Compressing orchestral recordings",
+            "url": "https://www.soundonsound.com/sound-advice/q-how-do-compress-my-orchestral-recordings",
+            "what": "Компрессия оркестра очень экономно, чаще на группах."
+          },
+          {
+            "id": "vi-orchestra",
+            "title": "VI-Control: Mixing the orchestra",
+            "url": "https://vi-control.net/community/threads/ways-of-mixing-the-orchestra.87945/",
+            "what": "EQ и компрессия на группах, глубина через разные ревербы."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 40–80 Гц, срез 200–400 Гц, «шёлк» 2–5 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ, атака 30–80 мс.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Холл 2–3,5 с на посыле; pre-delay 20–40 мс.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 40–80 Гц, срез 200–400 Гц, «шёлк» 2–5 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Убрать резкость",
+                "need": "optional",
+                "note": "Убрать резкость 2–4 кГц де-эссером, если смычок «пилит».",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ, атака 30–80 мс.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Холл 2–3,5 с на посыле; pre-delay 20–40 мс.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 40–80 Гц, срез 200–400 Гц, «шёлк» 2–5 кГц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Убрать резкость",
+                "need": "optional",
+                "note": "Убрать резкость 2–4 кГц де-эссером, если смычок «пилит».",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "1,5–2:1, 1–2 дБ, атака 30–80 мс.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности в поп-аранжировке.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Хорус для ширины струнной группы.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "required",
+                "note": "Холл 2–3,5 с на посыле; pre-delay 20–40 мс.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что струнные не «залили» микс ревербом.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Synth / Keys Bus": {
+        "disputes": [
+          "Сатурация на шине синтов: лёгкая — клей, сильная — каша; 1–2 дБ достаточно."
+        ],
+        "refs": [
+          {
+            "id": "vector-bus",
+            "title": "Vector DSP: Bus processing workflow",
+            "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+            "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+          },
+          {
+            "id": "lordreverb-bus",
+            "title": "LordReverb: Bus processing guide",
+            "url": "https://lordreverb.com/mixing/bus-processing-mixing-guide/",
+            "what": "EQ → компрессия → сатурация на шине; 1–2 дБ."
+          },
+          {
+            "id": "abletonic",
+            "title": "Abletonic: EDM mixing chain order",
+            "url": "https://www.abletonic.eu/en/blog/professional-mixing-chains-electronic-music",
+            "what": "Коррекция → компрессия → сатурация → креативный EQ → посылы."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 100–150 Гц, срез 400–600 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — склейка.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 100–150 Гц, срез 400–600 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — склейка.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что шина не маскирует вокал.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 100–150 Гц, срез 400–600 Гц, воздух 8–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — склейка.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Ширина для пэдов/арпов.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить, что шина не маскирует вокал.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Synth Bass": {
+        "disputes": [
+          "Сайдчейн от бочки: 2–4 дБ, максимум 6 — иначе бас «дышит» слишком заметно."
+        ],
+        "refs": [
+          {
+            "id": "reddit-bass",
+            "title": "Reddit r/audioengineering: EQ before/after compression for bass",
+            "url": "https://www.reddit.com/r/audioengineering/comments/1jtn92k/",
+            "what": "Срез → компрессия → буст; amp sim до или после компрессора."
+          },
+          {
+            "id": "audiospectra-bass",
+            "title": "AudioSpectra: How to mix bass guitar",
+            "url": "https://audiospectra.net/how-to-mix-bass-guitar/",
+            "what": "EQ → компрессия → сатурация → моно; низ в центре."
+          },
+          {
+            "id": "abletonic",
+            "title": "Abletonic: EDM mixing chain order",
+            "url": "https://www.abletonic.eu/en/blog/professional-mixing-chains-electronic-music",
+            "what": "Коррекция → компрессия → сатурация → креативный EQ → посылы."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, срез 200–400 Гц, определение 700 Гц–2 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1–4:1, атака 20–30 мс, 3–4 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "required",
+                "note": "Для слышимости на малых динамиках.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, срез 200–400 Гц, определение 700 Гц–2 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1–4:1, атака 20–30 мс, 3–4 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно ниже 100–120 Гц.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "required",
+                "note": "Для слышимости на малых динамиках.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "optional",
+                "note": "Для слоёного баса (саб + середина) проверить фазу.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 30–40 Гц, срез 200–400 Гц, определение 700 Гц–2 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1–4:1, атака 20–30 мс, 3–4 дБ.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Низ",
+                "need": "optional",
+                "note": "Низ в моно ниже 100–120 Гц.",
+                "task": "Низ / фундамент"
+              },
+              {
+                "label": "Сатурация",
+                "need": "required",
+                "note": "Для слышимости на малых динамиках.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить с бочкой: сайдчейн 2–4 дБ.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Synth Lead / Pluck / Arp": {
+        "disputes": [
+          "Дилэй до или после реверба: дилэй до реверба — чище, после — более «размыто»."
+        ],
+        "refs": [
+          {
+            "id": "reddit-edm",
+            "title": "Reddit r/edmproduction: effect chain order",
+            "url": "https://www.reddit.com/r/edmproduction/comments/q151ee/in_what_order_should_my_effects_be_in_an_effect/",
+            "what": "EQ → компрессия → характер → дилэй → реверб; сайдчейн после группы."
+          },
+          {
+            "id": "mpw-chain",
+            "title": "MusicProductionWiki: How to build a plugin chain",
+            "url": "https://musicproductionwiki.com/articles/how-to-build-a-plugin-chain",
+            "what": "Гейт → чистящий EQ → де-эссер → компрессия → тональный EQ → сатурация → пространство."
+          },
+          {
+            "id": "hardwave-fx",
+            "title": "Hardwave: Introduction to FX chains",
+            "url": "https://hardwavestudios.com/learn/effects/introduction-to-fx-chains",
+            "what": "Тон → динамика → модуляция → дилэй → реверб → лимитер."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–250 Гц, срез 500–800 Гц, презенс 2–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, 3–4 дБ — ровный лид.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Delay",
+                "need": "required",
+                "note": "1/4 или 1/8 на посыле; HPF/LPF на возврате.",
+                "task": "Delay / echo"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–250 Гц, срез 500–800 Гц, презенс 2–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, 3–4 дБ — ровный лид.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности и агрессии.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Delay",
+                "need": "required",
+                "note": "1/4 или 1/8 на посыле; HPF/LPF на возврате.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина на посыле.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 150–250 Гц, срез 500–800 Гц, презенс 2–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "3:1, 3–4 дБ — ровный лид.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности и агрессии.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Хорус/фейзер для движения.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Delay",
+                "need": "required",
+                "note": "1/4 или 1/8 на посыле; HPF/LPF на возврате.",
+                "task": "Delay / echo"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Пластина на посыле.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Limiter",
+                "need": "optional",
+                "note": "Страховка от пиков.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Проверить моно и конфликт с вокалом.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Toms": {
+        "disputes": [
+          "Гейт на том-томах — вопрос вкуса: на живой записи он часто съедает естественный хвост."
+        ],
+        "refs": [
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          },
+          {
+            "id": "touchdaw-drums",
+            "title": "TouchDAW: How to mix drums",
+            "url": "https://touchdaw.com/blog/how-to-mix-drums/",
+            "what": "Частоты и компрессия для кика, малого, оверхедов и комнаты."
+          },
+          {
+            "id": "reddit-overheads",
+            "title": "Reddit r/audioengineering: overheads",
+            "url": "https://www.reddit.com/r/audioengineering/comments/18j57v1/",
+            "what": "EQ обязателен; компрессия 1–2 дБ, сатурация по желанию."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "Gate",
+                "need": "conditional",
+                "note": "Убирает протечку тарелок; для джаза и мягкой музыки лучше без него.",
+                "task": "Gate / expander"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Низ 80–120 Гц, «картон» 300–500 Гц, атака 3–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 2–3 дБ; часто достаточно EQ и автоматизации.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Gate",
+                "need": "conditional",
+                "note": "Убирает протечку тарелок; для джаза и мягкой музыки лучше без него.",
+                "task": "Gate / expander"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Низ 80–120 Гц, «картон» 300–500 Гц, атака 3–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Если том «резиновый» — подчеркнуть атаку.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 2–3 дБ; часто достаточно EQ и автоматизации.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Та же комната, что у малого, чтобы барабаны звучали одним комплектом.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Низ 80–120 Гц, «картон» 300–500 Гц, атака 3–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Если том «резиновый» — подчеркнуть атаку.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "conditional",
+                "note": "1,5–2:1, 2–3 дБ; часто достаточно EQ и автоматизации.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Для плотности в рок-миксе.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Та же комната, что у малого, чтобы барабаны звучали одним комплектом.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Delay",
+                "need": "optional",
+                "note": "Только как спецэффект на переходе.",
+                "task": "Delay / echo"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Vocal Bus": {
+        "disputes": [
+          "Де-эссер на вокальной шине часто ставят после компрессии, хотя на отдельном треке — до."
+        ],
+        "refs": [
+          {
+            "id": "izotope-vocal",
+            "title": "iZotope: Basic vocal chain",
+            "url": "https://www.izotope.com/en/learn/crafting-a-basic-vocal-chain",
+            "what": "Очистка → EQ → компрессия → де-эссер → пространство."
+          },
+          {
+            "id": "vocalpresets",
+            "title": "VocalPresets: Vocal chain order",
+            "url": "https://vocalpresets.com/blog/vocal-chain-order",
+            "what": "HPF → компрессия → EQ → сатурация → де-эссер → посылы."
+          },
+          {
+            "id": "vector-bus",
+            "title": "Vector DSP: Bus processing workflow",
+            "url": "https://vector-dsp.com/blog/bus-processing-music-production-workflow-a-mixing-guide/",
+            "what": "Шинная склейка 2:1, 2–4 дБ; порядок компрессор → EQ → сатурация → лимитер."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 250–400 Гц, воздух 10–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — склейка лида и бэков.",
+                "task": "Компрессия / уровень"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 250–400 Гц, воздух 10–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — склейка лида и бэков.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер на шине: шипящие складываются.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "HPF 80–100 Гц, срез 250–400 Гц, воздух 10–12 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1, 2–3 дБ — склейка лида и бэков.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Де-эссер",
+                "need": "optional",
+                "note": "Де-эссер на шине: шипящие складываются.",
+                "task": "Очистка / repair"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, для плотности.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Модуляция",
+                "need": "optional",
+                "note": "Ширина бэков, но проверить моно.",
+                "task": "Модуляция / ширина"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Один общий посыл на всю вокальную группу.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Лид должен оставаться впереди бэков.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Бочка / Kick": {
+        "disputes": [
+          "Компрессор или клиппер первым — зависит от жанра: в электронике чаще клиппер, в живом кике — компрессор.",
+          "Низ (60–100 Гц) поднимать не всегда: иногда достаточно убрать 250–400 Гц."
+        ],
+        "refs": [
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          },
+          {
+            "id": "izotope-drums",
+            "title": "iZotope: Drum compression guide",
+            "url": "https://www.izotope.com/en/learn/drum-compression.html",
+            "what": "Компрессия и склейка барабанов, порядок обработки."
+          },
+          {
+            "id": "peasy",
+            "title": "Peasy Design: Effects chain order",
+            "url": "https://peasydesign.com/guides/audio-effects-chain-order-guide/",
+            "what": "HPF → чистящий EQ → компрессия → тональный EQ → де-эссер → сатурация → пространство."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Тело 60–100 Гц, «коробка» 250–400 Гц, клик 3–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 1–3 дБ; медленная атака 20–30 мс сохраняет удар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Добавляет плотность и слышимость на малых динамиках; клиппер — тоже рабочий вариант.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Проверить, что кик не теряет низ при сумме с бочкой-сэмплом или вторым микрофоном.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Тело 60–100 Гц, «коробка» 250–400 Гц, клик 3–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Если кик вялый: усилить атаку, а не поднимать верх эквалайзером.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 1–3 дБ; медленная атака 20–30 мс сохраняет удар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Добавляет плотность и слышимость на малых динамиках; клиппер — тоже рабочий вариант.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "conditional",
+                "note": "Страховка от пиков внутри инструментальной шины, не для громкости.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Фаза",
+                "need": "conditional",
+                "note": "Проверить, что кик не теряет низ при сумме с бочкой-сэмплом или вторым микрофоном.",
+                "task": "Фаза / стерео"
+              },
+              {
+                "label": "Gate",
+                "need": "conditional",
+                "note": "Только для живого кика с протечкой малого и тарелок; не пересушивать хвост.",
+                "task": "Gate / expander"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Тело 60–100 Гц, «коробка» 250–400 Гц, клик 3–5 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Если кик вялый: усилить атаку, а не поднимать верх эквалайзером.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 1–3 дБ; медленная атака 20–30 мс сохраняет удар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Добавляет плотность и слышимость на малых динамиках; клиппер — тоже рабочий вариант.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Limiter",
+                "need": "conditional",
+                "note": "Страховка от пиков внутри инструментальной шины, не для громкости.",
+                "task": "Limiter / clipper"
+              },
+              {
+                "label": "Контроль",
+                "need": "optional",
+                "note": "Сверить с басом: если низ спорят — сначала сайдчейн, потом EQ.",
+                "task": "Контроль / анализ"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      },
+      "Малый барабан / Snare / Clap": {
+        "disputes": [
+          "Гейт на малом помогает от протечки, но убивает хвост — для джаза и живой записи часто не нужен."
+        ],
+        "refs": [
+          {
+            "id": "mpw-drums",
+            "title": "MusicProductionWiki: How to mix drums",
+            "url": "https://musicproductionwiki.com/articles/how-to-mix-drums-in-a-daw",
+            "what": "Gain staging → EQ → компрессия → сатурация → реверб → склейка."
+          },
+          {
+            "id": "touchdaw-drums",
+            "title": "TouchDAW: How to mix drums",
+            "url": "https://touchdaw.com/blog/how-to-mix-drums/",
+            "what": "Частоты и компрессия для кика, малого, оверхедов и комнаты."
+          },
+          {
+            "id": "izotope-drums",
+            "title": "iZotope: Drum compression guide",
+            "url": "https://www.izotope.com/en/learn/drum-compression.html",
+            "what": "Компрессия и склейка барабанов, порядок обработки."
+          }
+        ],
+        "variants": [
+          {
+            "id": "min",
+            "name": "Минимум",
+            "stages": [
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Тело 150–250 Гц, «коробка» 400–600 Гц, треск 2–5 кГц, атака 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–4 дБ; быстрая атака подчёркивает удар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы малый пробивался через гитары.",
+                "task": "Сатурация / цвет"
+              }
+            ],
+            "summary": "Короткий каркас: только обязательное, без лишней обработки"
+          },
+          {
+            "id": "normal",
+            "name": "Обычный",
+            "stages": [
+              {
+                "label": "Gate",
+                "need": "conditional",
+                "note": "Только при сильной протечке; порог ставить по хвосту, а не по удару.",
+                "task": "Gate / expander"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Тело 150–250 Гц, «коробка» 400–600 Гц, треск 2–5 кГц, атака 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Усилить атаку вместо подъёма 5–10 кГц — меньше шипения.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–4 дБ; быстрая атака подчёркивает удар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы малый пробивался через гитары.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая комната 0,8–1,5 с на посыле; HPF на возврате 200–300 Гц.",
+                "task": "Reverb / пространство"
+              }
+            ],
+            "summary": "Рабочий набор для большинства случаев"
+          },
+          {
+            "id": "character",
+            "name": "С характером",
+            "stages": [
+              {
+                "label": "Gate",
+                "need": "conditional",
+                "note": "Только при сильной протечке; порог ставить по хвосту, а не по удару.",
+                "task": "Gate / expander"
+              },
+              {
+                "label": "EQ",
+                "need": "required",
+                "note": "Тело 150–250 Гц, «коробка» 400–600 Гц, треск 2–5 кГц, атака 5–10 кГц.",
+                "task": "EQ / тон"
+              },
+              {
+                "label": "Транзиенты",
+                "need": "optional",
+                "note": "Усилить атаку вместо подъёма 5–10 кГц — меньше шипения.",
+                "task": "Транзиенты"
+              },
+              {
+                "label": "Компрессия",
+                "need": "required",
+                "note": "2:1–4:1, 2–4 дБ; быстрая атака подчёркивает удар.",
+                "task": "Компрессия / уровень"
+              },
+              {
+                "label": "Сатурация",
+                "need": "optional",
+                "note": "Лёгкая, чтобы малый пробивался через гитары.",
+                "task": "Сатурация / цвет"
+              },
+              {
+                "label": "Reverb",
+                "need": "optional",
+                "note": "Короткая комната 0,8–1,5 с на посыле; HPF на возврате 200–300 Гц.",
+                "task": "Reverb / пространство"
+              },
+              {
+                "label": "Limiter",
+                "need": "conditional",
+                "note": "Только если малый идёт отдельной шиной.",
+                "task": "Limiter / clipper"
+              }
+            ],
+            "summary": "Больше обработки и окраски, если нужен плотный и яркий результат"
+          }
+        ]
+      }
+    },
+    "variantOrder": [
+      "min",
+      "normal",
+      "character"
+    ]
+  },
   "markerLabels": {
     "level": {
       "simple": "Простой",

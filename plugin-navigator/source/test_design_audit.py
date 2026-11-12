@@ -43,7 +43,7 @@ assert 'moreExportData' in script and 'moreImportData' in script and 'confirmRep
 assert 'devFilter' in script and "p.developer!==state.developer" in script
 assert 'role="tablist"' in script and 'aria-selected' in script
 # Improvement 1: deterministic order assistant remains available without AI.
-for token in ['function orderSpec','function orderDiagnostics','function autoOrderBuilder','function orderAssistantHTML','Расставить автоматически','Почему такой порядок','Pitch и timing корректируют','Sends являются параллельными ветками']:
+for token in ['function orderSpec','function orderDiagnostics','function autoOrderBuilder','function orderAssistantHTML','Расставить автоматически','Почему такой порядок','Pitch и timing корректируют','Sends являются параллельными ветками','ПУСТОЙ ШАБЛОН','function skeletonHTML','data-skeleton-add','data-skeleton-variant']:
     assert token in script,token
 assert '.analysis-item.error{' in style and '.analysis-item.creative{' in style and '.order-flow{' in style
 
