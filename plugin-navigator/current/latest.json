@@ -1,25 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.13.0",
-  "released": "2026-11-18",
+  "version": "3.13.1",
+  "released": "2026-11-19",
   "notes": [
-    "пустой шаблон: 33 источника × 3 варианта этапов, без плагинов и настроек",
-    "«Очистка» разделена на шумодав, де-эссер, убрать резкость и тюнинг",
-    "добавлены этапы gain staging, dither и параллельная компрессия с отдельной send-веткой",
-    "списки плагинов под этап разделены: «Точно подходит» и «Может подойти, но это не компрессор»",
-    "автосортировка сохраняет маршрут и не переносит плагины между inserts и send",
-    "проверка цепи: два лимитера, обработка после лимитера, нет эквалайзера, контроль пиков и финальный замер",
+    "окно выбора показывает, сколько плагинов видно из 1543 и почему не все",
+    "кнопка «Показать весь каталог» снимает фильтры этапа и категорий",
+    "поиск по названию находит плагин вне выбранного этапа и помечает его «вне этапа»",
+    "22 этапа: «Очистка» разделена на шумодав, де-эссер, убрать резкость и тюнинг",
+    "пустые шаблоны: 33 источника × 3 варианта, без плагинов и настроек",
     "сохранены обновление изнутри, перенос данных и 14 гайдов «Основы сведения»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.13.0_Windows_x64.zip",
-      "size": 6914064,
-      "sha256": "c0c3de7b480991eddd68ca903a33343f2e3be6cc183a46931a3e361c76973272",
-      "url": "https://drive.google.com/uc?export=download&id=1Vj_4N157H3KGqr06BXWx5WA8N0vO0yPS"
+      "name": "Plugin_Navigator_Full_v3.13.1_Windows_x64.zip",
+      "size": 6914286,
+      "sha256": "bfecf4cb3fe4ab1fed97e13e65d7782d5709157c5d930395011bfa012253fc3b",
+      "url": "https://drive.google.com/uc?export=download&id=1T_cGxQ00jG69NUB-pOXBp0vJBiJPGLdQ"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1S4f8EqyDGOCxPAVrZjXiQhkaUGvAQNOs"
+  "downloadPage": "https://drive.google.com/drive/folders/1uhN1Eya_jIqbbjioq0M-f4yXsfQSLp7n"
 }
