@@ -26777,6 +26777,50 @@
    "autoCard": true,
    "cubaseType": "Fx|Distortion",
    "cubaseVersion": "2.4.1"
+  },
+  {
+   "id": "auto-landr-mastering-plugin",
+   "category": "Channel strips и macros",
+   "family": "Bus и mastering finishers",
+   "name": "LANDR Mastering Plugin",
+   "developer": "LANDR",
+   "kind": "Мастеринг-плагин (AI-ассистент)",
+   "where": "Мастер-шина, pre-master и шины стемов: финальная обработка микса и проверка идей.",
+   "description": "Мастеринг-плагин LANDR: ИИ слушает трек и предлагает стартовую цепочку, а тон, динамика, стерео и громкость дальше правятся в одном окне. Обработка идёт локально в DAW, лицензия проверяется онлайн.",
+   "analoguesText": "bx_masterdesk / Classic; Ozone 12 suite; Abbey Road TG Mastering Chain",
+   "priority": "Альтернатива / характер",
+   "note": "ИИ-анализ — стартовая точка, а не готовый мастер: финальные решения принимайте на слух при выровненной громкости.",
+   "link": "https://www.landr.com/plugins/mastering-plugin",
+   "familyKey": "Channel strips и macros||Bus и mastering finishers",
+   "uses": [
+    {
+     "source": "Mix Bus / Stereo Bus",
+     "task": "Limiter / clipper",
+     "primary": false
+    },
+    {
+     "source": "Premaster / Mastering",
+     "task": "Limiter / clipper",
+     "primary": false
+    },
+    {
+     "source": "Premaster / Mastering",
+     "task": "Контроль / анализ",
+     "primary": false
+    }
+   ],
+   "analogues": [
+    "bx_masterdesk / Classic",
+    "Ozone 12 suite",
+    "Abbey Road TG Mastering Chain",
+    "Busboy"
+   ],
+   "search": "landr mastering plugin мастеринг mastering ии ai анализ стиль warm balanced open громкость lufs eq presence de-esser dynamics stereo width gain match лимитер мастер шина",
+   "standalone": false,
+   "autoCard": true,
+   "cubaseType": "Fx|Mastering",
+   "cubaseVersion": "",
+   "descSource": "vendor"
   }
  ],
  "families": [
@@ -31360,6 +31404,9 @@
   ],
   "Creative FX и sound design||Modular и multi-FX": [
    "Unfiltered Audio Dent 2"
+  ],
+  "Channel strips и macros||Bus и mastering finishers": [
+   "LANDR Mastering Plugin"
   ]
  }
 }

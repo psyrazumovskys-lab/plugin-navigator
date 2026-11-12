@@ -11,16 +11,16 @@ assert DB["version"] == VERSION
 curated = [p for p in plugins if not p.get('autoCard')]
 auto = [p for p in plugins if p.get('autoCard')]
 assert len(curated) == 365
-assert len(auto) == DB['coverage']['autoCards'] == 1178
-# 3.5.0: карточки-гайды есть у всех 1543 плагинов (кампания «простым языком» завершена).
-assert DB['coverage']['pluginGuides'] == 1543
+assert len(auto) == DB['coverage']['autoCards'] == 1179
+# 3.5.0: карточки-гайды есть у всех 1544 плагинов (кампания «простым языком» завершена).
+assert DB['coverage']['pluginGuides'] == 1544
 assert DB['coverage']['productSpecificControlMaps'] >= 80
-# 3.5.0: маркеры (сложность/статус/характеры) есть у всех 1543 плагинов.
+# 3.5.0: маркеры (сложность/статус/характеры) есть у всех 1544 плагинов.
 MARKERS = json.loads((ROOT / 'plugin_markers.json').read_text(encoding='utf-8'))
 mp = MARKERS['plugins']
-assert len(mp) == 1543
+assert len(mp) == 1544
 assert set(mp) == {p['name'] for p in plugins}
-assert DB['coverage']['markers'] == 1543
+assert DB['coverage']['markers'] == 1544
 LEVELS = {'simple', 'medium', 'complex'}
 STATUS = {'legend', 'golden', 'gem', 'workhorse'}
 CHARS = {'pro', 'unusual', 'color', 'swiss'}
@@ -201,7 +201,7 @@ assert 'индивидуальным описанием' in DB['coverage']['mode
 print('auto descriptions OK:', len(with_desc), '(vendor:', vendor_n, ')')
 
 
-# Единая глубина (решение пользователя 10.11.2026): уравнивание всех 1543 плагинов.
+# Единая глубина (решение пользователя 10.11.2026): уравнивание всех 1544 плагинов.
 uni = [p for p in plugins if p.get('unified')]
 assert len(uni) == DB['coverage']['unifiedDepth'] >= 25
 for p in uni:

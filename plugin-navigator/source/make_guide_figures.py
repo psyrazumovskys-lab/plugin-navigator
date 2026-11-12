@@ -113,7 +113,7 @@ def frame(name, title, subtitle, body, note=None, height=760):
 
 def screen_dashboard():
     cards = [("Сессия", "порядок, фаза, уровни", CYAN), ("Подобрать цепочку", "99 готовых цепочек", BLUE),
-             ("Каталог", "1543 плагина", PURPLE), ("ИИ-помощник", "разбор и советы", GREEN)]
+             ("Каталог", "1544 плагина", PURPLE), ("ИИ-помощник", "разбор и советы", GREEN)]
     out = []
     for i, (title, sub, color) in enumerate(cards):
         x = 264 + (i % 2) * 462

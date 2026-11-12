@@ -38,7 +38,7 @@ async function run(){
   await wait(40);
   const picker=q('#pluginPicker');
   ok(picker.textContent.includes('Плагины не нужны'),'picker has no plugin-free notice');
-  ok(picker.textContent.includes('Плагин не требуется'),'picker count still says 0 из 1543');
+  ok(picker.textContent.includes('Плагин не требуется'),'picker count still says 0 из 1544');
   ok(picker.textContent.includes('Для этого этапа плагин не нужен')||picker.querySelectorAll('[data-pick-apply]').length>0,'picker empty state does not explain DAW step');
   click('#pickerClose');
   await wait(20);

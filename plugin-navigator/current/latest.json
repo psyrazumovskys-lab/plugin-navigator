@@ -1,22 +1,22 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.14.3",
+  "version": "3.14.4",
   "released": "2026-11-22",
   "notes": [
-    "кнопка «Зачем эти этапы» показывает компактный план: зачем нужен каждый этап и что слушать",
-    "кнопка «Почему такой порядок» раскрывает объяснение, прокручивает к нему и меняется на «Скрыть объяснение порядка»",
-    "в объяснении порядка у каждого плагина видна пометка: рекомендуемый, гибкий или творческий",
-    "тексты кнопок и подсказок согласованы; старые цепочки и данные не затронуты"
+    "в каталог добавлен LANDR Mastering Plugin — полноценная карточка, семейство Bus и mastering finishers",
+    "у карточки 11 ручек с простыми объяснениями, три стартовые настройки и официальная страница продукта",
+    "каталог вырос до 1544 плагинов: 365 курированных и 1179 авто-карточек; счётчики обновлены",
+    "данные, цепочки и сохранённые пользовательские настройки не затронуты"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.14.3_Windows_x64.zip",
-      "size": 6920300,
-      "sha256": "82f080fb5535ce8f1c6fa778056b478aabae31a00f300832899314c514bb1417",
-      "url": "https://drive.google.com/uc?export=download&id=1h0WALwfe9iKDQ7Ui_xFenD7bsQ_kTMeP"
+      "name": "Plugin_Navigator_Full_v3.14.4_Windows_x64.zip",
+      "size": 6926874,
+      "sha256": "7c5b0471404e6a507f8c9d065cadb53d10c260d048e570d104ed0e7757e6af04",
+      "url": "https://drive.google.com/uc?export=download&id=1lOaymf5OLOiWV42OnygCvetEDAumZUnQ"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/13VCsuqSqbYE1Yg00djiK2Lf3ylJlEMIA"
+  "downloadPage": "https://drive.google.com/drive/folders/1SNmJm9kQwRF3O3piOIHfH0Vm4g6r2bsQ"
 }
