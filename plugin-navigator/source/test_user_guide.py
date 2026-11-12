@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 import re as _re
 VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent.joinpath('build_plugin_navigator.py').read_text(encoding='utf-8')).group(1)
 ROOT = Path(__file__).resolve().parent
-GUIDE_VERSION = _re.search(r'GUIDE_VERSION = "([0-9.]+)"', ROOT.joinpath('build_user_guide.py').read_text(encoding='utf-8')).group(1)
+GUIDE_VERSION = VERSION
 SOURCE = ROOT.parent / "current" / "Plugin_Navigator_User_Guide_RU.md"
 OUTPUT = ROOT.parent / "current" / "Plugin_Navigator_User_Guide_RU.html"
 
@@ -51,7 +51,7 @@ assert "```" not in first.decode("utf-8")
 assert len(first) < 400_000  # с встроенными SVG-схемами
 print({
     "status": "PASS",
-    "sections": 24,
+    "sections": 26,
     "html_bytes": len(first),
     "sha256": hashlib.sha256(first).hexdigest(),
     "source_lines": len(SOURCE.read_text(encoding="utf-8").splitlines()),

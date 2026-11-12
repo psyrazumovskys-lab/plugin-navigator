@@ -13,7 +13,7 @@ async function run(){
   await wait(200);
   const total=w.eval('DB.plugins.length'),version=w.eval('DB.version');ok(total===1543,'каталог 1543');
   // ---- 1. Полный охват: каждый плагин достижим через окно ----
-  ok(w.eval('[...new Set(DB.plugins.flatMap(p=>pluginStages(p)))].sort().length')===16,'16 канонических этапов');
+  ok(w.eval('[...new Set(DB.plugins.flatMap(p=>pluginStages(p)))].sort().length')===21,'21 канонический этап');
   const unreachable=w.eval("DB.plugins.filter(p=>!pluginStages(p).length).map(p=>p.name)");
   ok(unreachable.length===0,'у каждой карточки есть этап: '+unreachable.slice(0,5).join(', '));
   // ---- 2. Открытие окна в экспертной цепочке ----
@@ -85,6 +85,6 @@ async function run(){
   q('[data-pick-apply]').click();await wait(150);
   ok(w.eval('state.wizardSwaps[0]')===wizPick,'замена визарда сохранена');
   ok(!errors.length,'ошибки JS: '+errors.slice(0,2).join(' | '));
-  console.log(JSON.stringify({status:'PASS',version:version,catalog:total,stages:16,scopeOnSource:onSource,roleCompressors:comp}));
+  console.log(JSON.stringify({status:'PASS',version:version,catalog:total,stages:21,scopeOnSource:onSource,roleCompressors:comp}));
 }
 run().catch(e=>{console.error('FAIL',e.stack||e);if(errors.length)console.error(errors);process.exitCode=1}).finally(()=>setTimeout(()=>dom.window.close(),20));
