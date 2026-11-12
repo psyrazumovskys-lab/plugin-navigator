@@ -708,7 +708,8 @@ function guideContext(question){
       checkedAt: '',
       skipped: ''
     },
-    pending: null
+    pending: null,
+    legacy: null
   };
 
   window.PN_RUNTIME = RT;
@@ -948,6 +949,242 @@ function guideContext(question){
     await backupNow('');
   }
 
+  /* -------------------------------------------- перенос из прежних версий */
+
+  // До 3.11.0 данные лежали в localStorage, а профиль WebView2 создавался
+  // по имени EXE: у каждого релиза была своя папка. Здесь читаем leveldb
+  // старых профилей и переносим найденное в userdata.json.
+  const LEGACY_KEYS = {
+    'pn-builder-context': 'builderContext',
+    'pn-ai-ollama-model': 'aiOllamaModel',
+    'pn-session-checks': 'sessionChecks',
+    'pn-session-lead': 'sessionLead',
+    'pn-saved-chains': 'savedChains',
+    'pn-favorites': 'favorites',
+    'pn-ai-backend': 'aiBackend',
+    'pn-owned': 'owned',
+    'pn-notes': 'notes',
+    'pn-builder': 'builder',
+    'pn-mode': 'mode'
+  };
+  const LEGACY_STORAGE_DIRS = [
+    ['EBWebView', 'Default', 'Local Storage', 'leveldb'],
+    ['Default', 'Local Storage', 'leveldb'],
+    ['Local Storage', 'leveldb']
+  ];
+
+  function sliceJSONValue(text, start) {
+    const first = text.charAt(start);
+    if (first === '{' || first === '[') {
+      const stack = [];
+      let inString = false, escaped = false;
+      for (let i = start; i < text.length; i += 1) {
+        const ch = text.charAt(i);
+        if (inString) {
+          if (escaped) escaped = false;
+          else if (ch === '\\') escaped = true;
+          else if (ch === '"') inString = false;
+          continue;
+        }
+        if (ch === '"') inString = true;
+        else if (ch === '{') stack.push('}');
+        else if (ch === '[') stack.push(']');
+        else if (ch === '}' || ch === ']') {
+          if (stack.pop() !== ch) return null;
+          if (!stack.length) return text.slice(start, i + 1);
+        }
+      }
+      return null;
+    }
+    if (first === '"') {
+      let escaped = false;
+      for (let i = start + 1; i < text.length; i += 1) {
+        const ch = text.charAt(i);
+        if (escaped) escaped = false;
+        else if (ch === '\\') escaped = true;
+        else if (ch === '"') return text.slice(start, i + 1);
+      }
+      return null;
+    }
+    if (/[-0-9]/.test(first)) {
+      const match = /^-?[0-9]+(?:\.[0-9]+)?/.exec(text.slice(start, start + 24));
+      return match ? match[0] : null;
+    }
+    if (/[tfn]/.test(first)) {
+      const match = /^(true|false|null)/.exec(text.slice(start, start + 8));
+      return match ? match[0] : null;
+    }
+    return null;
+  }
+
+  function extractLegacyValue(text, key) {
+    let index = text.lastIndexOf(key);
+    while (index >= 0) {
+      let i = index + key.length;
+      while (i < text.length && text.charCodeAt(i) < 32) i += 1;
+      if (i < text.length && !/[-0-9A-Za-z_$]/.test(text.charAt(i))) {
+        const slice = sliceJSONValue(text, i);
+        if (slice) {
+          try { return JSON.parse(slice); } catch (e) { /* пробуем следующее вхождение */ }
+        }
+      }
+      if (index === 0) break;
+      index = text.lastIndexOf(key, index - 1);
+    }
+    return undefined;
+  }
+
+  function decodeLegacyBytes(buffer) {
+    if (!buffer) return '';
+    let bytes = buffer;
+    if (typeof bytes === 'string') return bytes;
+    if (bytes instanceof ArrayBuffer) bytes = new Uint8Array(bytes);
+    try {
+      const utf16 = new TextDecoder('utf-16le').decode(bytes);
+      const utf8 = new TextDecoder('utf-8').decode(bytes);
+      const score = function (value) {
+        return Object.keys(LEGACY_KEYS).filter(function (key) { return value.indexOf(key) >= 0; }).length;
+      };
+      return score(utf16) >= score(utf8) ? utf16 : utf8;
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function readLegacyValues(text) {
+    const values = {};
+    if (!text) return values;
+    Object.keys(LEGACY_KEYS).forEach(function (key) {
+      const value = extractLegacyValue(text, key);
+      if (value !== undefined) values[LEGACY_KEYS[key]] = value;
+    });
+    return values;
+  }
+
+  async function legacyProfileDirs() {
+    let root = '';
+    try { root = await NL.os.getPath('data'); } catch (e) { return []; }
+    const mine = APP_EXE_NAME.toLowerCase();
+    let entries = [];
+    try { entries = await NL.filesystem.readDirectory(root); } catch (e) { return []; }
+    const dirs = [];
+    for (const entry of entries) {
+      const name = safeName(entry.entry);
+      if (!/^Plugin_Navigator_Full.*\.exe$/i.test(name)) continue;
+      if (name.toLowerCase() === mine) continue;
+      const path = await joinPath(root, name);
+      try {
+        const stats = await NL.filesystem.getStats(path);
+        if (stats && stats.isDirectory) dirs.push(path);
+      } catch (e) { /* пропускаем */ }
+    }
+    return dirs.sort().reverse();
+  }
+
+  async function legacyValuesFrom(dir) {
+    for (const rel of LEGACY_STORAGE_DIRS) {
+      const storage = await joinPath.apply(null, [dir].concat(rel));
+      let entries = [];
+      try {
+        const stats = await NL.filesystem.getStats(storage);
+        if (!stats || !stats.isDirectory) continue;
+        entries = await NL.filesystem.readDirectory(storage);
+      } catch (e) { continue; }
+      const values = {};
+      for (const entry of entries) {
+        if (entry.type !== 'FILE' || !/\.(ldb|log|sst)$/i.test(entry.entry)) continue;
+        const file = await joinPath(storage, entry.entry);
+        try {
+          const buffer = await NL.filesystem.readBinaryFile(file);
+          const parsed = readLegacyValues(decodeLegacyBytes(buffer));
+          Object.keys(parsed).forEach(function (key) {
+            if (!Object.prototype.hasOwnProperty.call(values, key)) values[key] = parsed[key];
+          });
+        } catch (e) { /* файл занят или пуст */ }
+      }
+      if (Object.keys(values).length) return values;
+    }
+    return {};
+  }
+
+  function legacyIsEmpty(values) {
+    if (!values) return true;
+    const counts = [
+      Array.isArray(values.favorites) ? values.favorites.length : 0,
+      Array.isArray(values.owned) ? values.owned.length : 0,
+      Array.isArray(values.savedChains) ? values.savedChains.length : 0,
+      Array.isArray(values.builder) ? values.builder.length : 0,
+      values.notes && typeof values.notes === 'object' ? Object.keys(values.notes).length : 0
+    ];
+    return counts.reduce(function (sum, n) { return sum + n; }, 0) === 0;
+  }
+
+  function mergeUserValues(current, legacy) {
+    const merged = Object.assign({}, legacy);
+    if (!current) return merged;
+    const union = function (a, b) { return Array.from(new Set([].concat(a || [], b || []))); };
+    if (current.favorites || legacy.favorites) merged.favorites = union(legacy.favorites, current.favorites);
+    if (current.owned || legacy.owned) merged.owned = union(legacy.owned, current.owned);
+    if (current.notes || legacy.notes) merged.notes = Object.assign({}, legacy.notes || {}, current.notes || {});
+    if (current.savedChains || legacy.savedChains) {
+      const seen = new Set();
+      merged.savedChains = [].concat(current.savedChains || [], legacy.savedChains || []).filter(function (chain) {
+        const id = chain && (chain.id || chain.name);
+        if (!id) return true;
+        if (seen.has(id)) return false;
+        seen.add(id);
+        return true;
+      });
+    }
+    if (Array.isArray(current.builder) && current.builder.length) merged.builder = current.builder;
+    if (current.builderContext && (current.builderContext.source || current.builderContext.preset)) {
+      merged.builderContext = current.builderContext;
+    }
+    // Значения по умолчанию не должны перекрывать перенесённые настройки.
+    if (current.mode && current.mode !== 'simple') merged.mode = current.mode;
+    if (current.sessionChecks && Object.keys(current.sessionChecks).length) merged.sessionChecks = current.sessionChecks;
+    if (current.sessionLead) merged.sessionLead = current.sessionLead;
+    if (current.aiBackend && current.aiBackend !== 'webllm') merged.aiBackend = current.aiBackend;
+    if (current.aiOllamaModel) merged.aiOllamaModel = current.aiOllamaModel;
+    return merged;
+  }
+
+  function legacyLabel(dir) {
+    const name = safeName(dir).split(/[\\/]/).pop() || '';
+    const match = /v([0-9]+\.[0-9]+\.[0-9]+)/i.exec(name);
+    return match ? match[1] : name;
+  }
+
+  async function importLegacy(options) {
+    const opts = options || {};
+    if (!NL) return 0;
+    const dirs = await legacyProfileDirs();
+    for (const dir of dirs) {
+      const values = await legacyValuesFrom(dir);
+      if (legacyIsEmpty(values)) continue;
+      const current = buildPayload();
+      const merged = mergeUserValues(current ? current.data : null, values);
+      if (!applyPayload(merged)) continue;
+      if (RT.ready || opts.save !== false) await saveNow(true);
+      RT.legacy = {
+        at: new Date().toISOString(),
+        from: legacyLabel(dir),
+        notes: Object.keys(merged.notes || {}).length,
+        chains: (merged.savedChains || []).length,
+        favorites: (merged.favorites || []).length
+      };
+      try {
+        const stats = await NL.filesystem.getStats(RT.file);
+        RT.size = stats.size || 0;
+      } catch (e) { /* noop */ }
+      if (opts.toast !== false) {
+        showToast('Данные перенесены из ' + RT.legacy.from + ': заметок ' + RT.legacy.notes + ', цепочек ' + RT.legacy.chains);
+      }
+      return 1 + Object.keys(merged).length * 0;
+    }
+    return 0;
+  }
+
   function exeDir() {
     try {
       const args = window.NL_ARGS || [];
@@ -990,6 +1227,7 @@ function guideContext(question){
     RT.file = await joinPath(base, USER_FILE);
 
     let loaded = null;
+    let legacyImported = false;
     try {
       const text = await NL.filesystem.readFile(RT.file);
       if (text && text.trim()) loaded = JSON.parse(text);
@@ -1014,6 +1252,11 @@ function guideContext(question){
         await saveNow(true);
       } else if (loaded) {
         applyPayload(loaded, true);
+      } else {
+        // Первый запуск после смены имени EXE: данные могли остаться
+        // в профиле прежней версии — переносим их сами.
+        try { await importLegacy({ toast: true }); } catch (e) { /* профиль недоступен */ }
+        legacyImported = !!RT.legacy;
       }
     }
 
@@ -1024,6 +1267,7 @@ function guideContext(question){
 
     await listBackups();
     RT.ready = true;
+    if (legacyImported) await saveNow(true);
     const originalSet = safeStore.set.bind(safeStore);
     safeStore.set = function (key, value) {
       const result = originalSet(key, value);
@@ -1369,10 +1613,15 @@ function guideContext(question){
       (RT.size ? ' · ' + bytes(RT.size) : '') + (RT.portable ? ' · портативный режим' : '') + '</p>');
     if (RT.savedAt) parts.push('<p class="muted" style="font-size:12px">Последнее сохранение: ' + escapeHTML(new Date(RT.savedAt).toLocaleString('ru')) + '</p>');
     parts.push('<p class="muted" style="font-size:12px">Резервных копий: ' + RT.backups.length + (RT.lastBackup ? ' · сегодня сделана' : '') + '</p>');
+    if (RT.legacy) {
+      parts.push('<p class="muted" style="font-size:12px">Перенесено из версии ' + escapeHTML(RT.legacy.from) + ': заметок ' +
+        RT.legacy.notes + ', цепочек ' + RT.legacy.chains + ', избранного ' + RT.legacy.favorites + '.</p>');
+    }
     parts.push('<div class="toolbar"><button class="ghost" id="dataBackup">Сделать резервную копию</button>' +
       '<button class="ghost" id="dataExport">Скачать JSON</button>' +
       '<button class="ghost" id="dataImport">Восстановить из JSON</button>' +
       '<button class="ghost" id="dataFolder">Открыть папку</button>' +
+      '<button class="ghost" id="dataLegacy">Перенести из прежней версии</button>' +
       '<button class="ghost" id="dataRollback"' + (RT.pending ? '' : ' hidden') + '>Вернуть предыдущую версию</button></div>');
     parts.push('<input type="file" id="dataImportFile" accept="application/json,.json" hidden>');
     if (RT.error) parts.push('<p class="muted">' + escapeHTML(RT.error) + '</p>');
@@ -1428,6 +1677,14 @@ function guideContext(question){
         importFile.value = '';
       };
     }
+    const legacyBtn = document.getElementById('dataLegacy');
+    if (legacyBtn) legacyBtn.onclick = async function () {
+      legacyBtn.disabled = true;
+      const found = await importLegacy({ toast: true });
+      legacyBtn.disabled = false;
+      if (!found) showToast('Профилей прежних версий с данными не найдено');
+      setUpdate({});
+    };
     const folder = document.getElementById('dataFolder');
     if (folder) folder.onclick = function () { if (NL && RT.dir) NL.os.open(RT.dir); };
     const rollbackBtn = document.getElementById('dataRollback');
@@ -1461,6 +1718,7 @@ function guideContext(question){
   window.PN_CHECK_UPDATES = checkForUpdates;
   window.PN_INSTALL_UPDATE = installUpdate;
   window.PN_BACKUP_NOW = backupNow;
+  window.PN_IMPORT_LEGACY = importLegacy;
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', boot);

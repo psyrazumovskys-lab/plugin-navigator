@@ -60,11 +60,22 @@ CreateCoreWebView2EnvironmentWithOptions(..., (APPDATA + "\\" + currentExeName).
 
 Защита от «кирпича»: маркер `pn-update-pending` хранит версию, на которую обновлялись. Если после старта версия не совпала, экран «О программе» предлагает откат, а предыдущий EXE уже лежит рядом.
 
-### 5. Данные при смене базы
+### 5. Перенос данных из прежних версий
+
+Смена имени EXE решает проблему на будущее, но создаёт переходную: у 3.10.1 был свой профиль `%APPDATA%\Plugin_Navigator_Full_v3.10.1_Windows_x64.exe`, и новый EXE видит пустой `localStorage`. Поэтому при первом запуске рантайм сам ищет профили прежних выпусков:
+
+1. читает `%APPDATA%` и отбирает папки `Plugin_Navigator_Full*_Windows_x64.exe`, кроме текущей;
+2. в каждой открывает `EBWebView\Default\Local Storage\leveldb` (плюс резервные варианты без `EBWebView`);
+3. декодирует `.log`/`.ldb` как UTF-16LE (при неудаче — UTF-8), находит ключи `pn-notes`, `pn-saved-chains`, `pn-favorites`, `pn-owned`, `pn-builder*`, `pn-mode`, `pn-session-checks`, `pn-session-lead`, `pn-ai-*` и вырезает их JSON;
+4. объединяет найденное с текущим состоянием без дублей (заметки — по плагинам, цепочки — по `id`/имени), сохраняет в `userdata.json` и показывает, откуда и что перенесено.
+
+Перенос выполняется один раз, только если в новом профиле ещё нет данных; повторить его можно кнопкой **«Перенести из прежней версии»** в блоке «Ваши данные». Профили прежних версий не изменяются.
+
+### 6. Данные при смене базы
 
 `normalizeNotes`, `normalizeSavedChains` и `normalizeBuilder` раньше отбрасывали всё, чего нет в текущем `plugin_names_ui`. После смены базы (или при открытии сборки с другим каталогом) заметки и цепочки обрезались, а сохранение закрепляло потерю. Теперь фильтрация мягкая: неизвестные имена сохраняются как есть, карточка помечается «нет в текущем каталоге» и остаётся доступной в списке. `USER_DATA_SCHEMA` поднята до 2; данные схемы 1 читаются без миграции.
 
-### 6. Канал обновлений
+### 7. Канал обновлений
 
 - `source/update_config.json` — `manifestUrl` (прямая ссылка на `latest.json`), `manifestFileId`, `downloadPage`; значения подставляются в HTML при сборке (`__UPDATE_MANIFEST_URL__`, `__UPDATE_PAGE_URL__`);
 - `build_windows.py --update-url <ZIP> --download-page <страница>` пишет `current/latest.json`: версия, дата, 6 пунктов изменений, имя EXE, имя/размер/SHA-256/ссылка ZIP;
@@ -81,7 +92,7 @@ CreateCoreWebView2EnvironmentWithOptions(..., (APPDATA + "\\" + currentExeName).
 
 Найдена и исправлена ошибка прошлого выпуска: в `update_config.json` ID папки загрузки был записан с опечаткой (`…ma1Zve…` вместо `…maq1Zve…`), поэтому кнопка «Скачать вручную» вела в 404.
 
-### 7. Безопасность
+### 8. Безопасность
 
 - нативный API включён с узким `nativeAllowList`: `app.*`, `filesystem.*`, `os.execCommand`, `os.spawnProcess`, `os.getPath`, `os.getEnv`, `os.open` — проверяется самим рантаймом 6.9.0, который лежит в базовом EXE;
 - `commandAllowList` (`curl.exe`, `tar.exe`, `cmd.exe`, `Plugin_Navigator_Full.exe`) прописан в `neutralino.config.json`, но базовый рантайм 6.9.0 его ещё не читает: фильтрация команд появилась в 6.10.0. Настройка оставлена для совместимости с будущей заменой оболочки; до тех пор защиту дают HTTPS-загрузка, сверка размера и SHA-256, установка только по кнопке и запуск внешних программ из фиксированных строк рантайма;
@@ -100,22 +111,23 @@ CreateCoreWebView2EnvironmentWithOptions(..., (APPDATA + "\\" + currentExeName).
 
 | Проверка | Результат |
 |---|---|
-| `test_runtime.js` (Node, подставной Neutralino и файловая система в памяти) | PASS: store/restore, backup, update check, same version, offline, checksum guard |
+| `test_runtime.js` (Node, подставной Neutralino и файловая система в памяти) | PASS, 7 сценариев: store/restore, backup, update check, same version, offline, checksum guard, legacy import |
 | `test_update_channel.py` | PASS: nativeAPI, постоянное имя EXE, версия 3.11.0, манифест и `manifestUrl` заполнены, sha256/размер совпадают с ZIP |
-| `test_deterministic_build.py` | PASS: `cb767920…ef71`, 35 360 488 байт — две сборки совпали |
+| `test_deterministic_build.py` | PASS: `58fe149c…f29737`, 35 371 242 байт — две сборки совпали |
 | `test_design_audit.py` | PASS: 353 шага, 99 цепочек, контраст 17.11 / 7.64, 16 статических id без дублей |
-| `test_user_guide.py` | PASS: 24 раздела, `b55a33b5…75bdff`, 165 271 байт |
+| `test_user_guide.py` | PASS: 24 раздела, `7e010336…4dfa34`, 165 849 байт |
 | `test_local_ai.py` | PASS: 3.11.0, Qwen3.5-2B-q4f16_1-MLC |
 | `test_plugin_guides.py` | PASS: 1543 плагина, 1178 авто-карточек, 349 точных страниц продукта |
 | `test_chain_research_audit.py` | PASS: 99 цепочек, 353 шага, 27 источников, 46 отправок |
+| перенос из прежней версии (синтетический leveldb-профиль 3.10.1) | PASS: заметки, избранное, цепочки, режим, чеклист; повторный запуск не дублирует цепочки |
 | jsdom-прогон собранного HTML | PASS: «О программе» открывается, карточка в «Ещё» на месте, `PN_RUNTIME.nl === false`, ошибок нет |
-| `verify-windows.mjs` внутри сборки | PASS: конфиг и WebLLM встроены, documentRoot `/resources/`, 35 360 488 байт |
+| `verify-windows.mjs` внутри сборки | PASS: конфиг и WebLLM встроены, documentRoot `/resources/`, 35 371 242 байт |
 
 Артефакты 3.11.0:
 
 ```text
-Plugin_Navigator_Full.html                      35 360 488  cb767920c0ecef8ff375ea594bb7678cf8f464d08c9e789dab8c89acaf90ef71
-Plugin_Navigator_User_Guide_RU.html                165 271  b55a33b556269ede98f698c7fd4a5d083a25b8ab4fd021daefac99868975bdff
+Plugin_Navigator_Full.html                      35 371 242  58fe149c4a4cda902cce33f5827e3e767979657225b72b4bcc6e076edf29737c
+Plugin_Navigator_User_Guide_RU.html                165 849  7e010336a4f1d086e78f666ce298acb7da89aa9ced1137cf43123a5c4dfa346a
 ```
 
 Размер и SHA-256 Windows-ZIP, Download-архива и EXE — в `current/CHECKSUMS_SHA256.txt` и в `latest.json`: этот отчёт лежит внутри ZIP, поэтому его собственные хеши сюда не вписываются (иначе они устаревают при каждой пересборке).

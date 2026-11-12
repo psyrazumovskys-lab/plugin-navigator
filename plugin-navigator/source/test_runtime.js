@@ -45,16 +45,29 @@ function memoryFileSystem(seed) {
         return {};
       },
       getStats: async (p) => {
-        if (!files.has(p)) throw new Error('ENOENT: ' + p);
+        if (!files.has(p)) {
+          const prefix = p + '\\';
+          const isDir = [...files.keys()].some((key) => key.startsWith(prefix));
+          if (isDir) return { isFile: false, isDirectory: true, size: 0 };
+          throw new Error('ENOENT: ' + p);
+        }
         const value = files.get(p);
         const size = Buffer.isBuffer(value) ? value.length : Buffer.byteLength(String(value));
         return { isFile: true, isDirectory: false, size };
       },
       readDirectory: async (dir) => {
         const prefix = dir + '\\';
-        return [...files.keys()]
-          .filter((key) => key.startsWith(prefix) && !key.slice(prefix.length).includes('\\'))
-          .map((key) => ({ entry: key.slice(prefix.length), type: 'FILE', path: key }));
+        const entries = new Map();
+        for (const key of files.keys()) {
+          if (!key.startsWith(prefix)) continue;
+          const rest = key.slice(prefix.length);
+          const slash = rest.indexOf('\\');
+          const name = slash < 0 ? rest : rest.slice(0, slash);
+          if (!name) continue;
+          const type = slash < 0 ? 'FILE' : 'DIRECTORY';
+          if (entries.get(name) !== 'DIRECTORY') entries.set(name, type);
+        }
+        return [...entries].map(([entry, type]) => ({ entry, type, path: prefix + entry }));
       },
     },
   };
@@ -134,6 +147,7 @@ function buildWorld(options) {
     Uint8Array,
     ArrayBuffer,
     TextEncoder,
+    TextDecoder,
     JSON,
     Date,
     Promise,
@@ -301,6 +315,52 @@ async function scenarioBadChecksum() {
   return 'checksum guard ok';
 }
 
+
+function legacyLevelDb(entries) {
+  // Приблизительный формат leveldb-лога: ключ и значение лежат рядом,
+  // localStorage хранит строки в UTF-16LE с байтом 0x01 перед значением.
+  const parts = [];
+  for (const [key, value] of Object.entries(entries)) {
+    parts.push('_https://neutralino.js.org\u0000\u0001' + key + '\u0001' + JSON.stringify(value) + '\u0000');
+  }
+  return Buffer.from(parts.join(''), 'utf16le');
+}
+
+async function scenarioLegacyImport() {
+  const profile = 'C:\\Users\\tester\\AppData\\Roaming\\Plugin_Navigator_Full_v3.10.1_Windows_x64.exe';
+  const leveldb = profile + '\\EBWebView\\Default\\Local Storage\\leveldb\\000003.log';
+  const seed = {
+    [leveldb]: legacyLevelDb({
+      'pn-notes': { 'Pro-Q 4': '2 дБ на 3 кГц', 'Pro-C 2': 'быстрый' },
+      'pn-favorites': ['Pro-Q 4'],
+      'pn-saved-chains': [{ id: 'chain-1', name: 'Вокал', steps: [] }],
+      'pn-mode': 'expert',
+      'pn-session-checks': { clipGain: true },
+    }),
+  };
+  const world = buildWorld({ seed });
+  const runtime = load(world);
+  await tick(80);
+  if (!runtime.legacy) throw new Error('перенос из прежней версии не сработал');
+  if (runtime.legacy.from !== '3.10.1') throw new Error('неверная версия источника: ' + runtime.legacy.from);
+  if (!world.state.notes['Pro-C 2']) throw new Error('заметки не перенеслись');
+  if (!world.state.favorites.has('Pro-Q 4')) throw new Error('избранное не перенеслось');
+  if (!world.state.savedChains.length) throw new Error('цепочки не перенеслись');
+  if (world.state.mode !== 'expert') throw new Error('режим не перенёсся');
+  const dataFile = [...world.store.files.keys()].find((k) => k.endsWith('userdata.json'));
+  if (!dataFile) throw new Error('userdata.json не создан после переноса');
+  const saved = JSON.parse(world.store.files.get(dataFile));
+  if (saved.data.notes['Pro-Q 4'] !== '2 дБ на 3 кГц') throw new Error('перенос не сохранён в файл');
+
+  // Повторный запуск не должен дублировать цепочки.
+  const second = buildWorld({ seed: { ...seed, [dataFile]: world.store.files.get(dataFile) } });
+  const runtime2 = load(second);
+  await tick(80);
+  if (second.state.savedChains.length !== 1) throw new Error('цепочки продублировались: ' + second.state.savedChains.length);
+  if (runtime2.legacy) throw new Error('повторный импорт не нужен: данные уже в файле');
+  return 'legacy import ok';
+}
+
 (async () => {
   const results = [];
   results.push(await scenarioStoreAndRestore());
@@ -309,6 +369,7 @@ async function scenarioBadChecksum() {
   results.push(await scenarioUpdateSame());
   results.push(await scenarioUpdateOffline());
   results.push(await scenarioBadChecksum());
+  results.push(await scenarioLegacyImport());
   console.log(JSON.stringify({ status: 'PASS', checks: results }));
   process.exit(0);
 })().catch((e) => {
