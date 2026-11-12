@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 DIST = ROOT.parent / "current"  # готовые файлы: plugin-navigator/current
 SOURCE = DIST / "Plugin_Navigator_User_Guide_RU.md"
 OUTPUT = DIST / "Plugin_Navigator_User_Guide_RU.html"
-GUIDE_VERSION = "3.11.0"
+GUIDE_VERSION = "3.12.0"
 
 
 def sync_versions(markdown: str, version: str) -> str:

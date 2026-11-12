@@ -1,24 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.11.0",
-  "released": "2026-11-12",
+  "version": "3.12.0",
+  "released": "2026-11-17",
   "notes": [
-    "обновление изнутри: проверка версии, скачивание и перезапуск по кнопке",
-    "заметки, цепочки, избранное и «у меня есть» хранятся отдельным файлом в %APPDATA%",
-    "автоматическая резервная копия перед обновлением, история из 10 копий",
-    "постоянное имя EXE: профиль WebView2 и кэш локальной модели больше не сбрасываются",
-    "возврат на предыдущую версию из раздела «О программе»",
-    "сохранены 14 гайдов «Основы сведения» и вычитка 3.10.1"
+    "пояснения к этапу прямо в окне выбора плагина: зачем нужен, что слушать, типичная ошибка",
+    "уточнения под каждый из 33 источников и расшифровка меток «Основной / Чистый / Характер / Быстрый / Ещё»",
+    "при замене видно, чем кандидат отличается от текущего плагина",
+    "понятные формулировки без сокращений: «снижение 3–5 дБ» вместо «GR»",
+    "тексты сверены с внешними источниками по порядку обработки и частотам",
+    "сохранены обновление изнутри, перенос данных и 14 гайдов «Основы сведения»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.11.0_Windows_x64.zip",
-      "size": 6876470,
-      "sha256": "d3825d69e530514ba185538740e1bf706af9be3345b15bf29543f8ecbda46c7e",
-      "url": "https://drive.google.com/uc?export=download&id=1PiuRWtXdOtyGtgaPNWRGrmDByGA0t-hW"
+      "name": "Plugin_Navigator_Full_v3.12.0_Windows_x64.zip",
+      "size": 6889614,
+      "sha256": "1ac27731c40250c92aa877a7e44b467723433d24e78bb5c53c0e6c121b945443",
+      "url": "https://drive.google.com/uc?export=download&id=1i6f8xqGor2-OzpAdGDY_t5b-YqWPHweQ"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1BjxyFr8xTQ5B57yzjZTfPzQZ6fG93V1I"
+  "downloadPage": "https://drive.google.com/drive/folders/1sqvyXpZM_1A9tb0rfQpbAal7IT45WRQW"
 }

@@ -99,7 +99,7 @@ function buildWorld(options) {
   const localStorageMap = new Map();
   const toasts = [];
   const state = baseState();
-  const db = { version: opts.version || '3.11.0', chains: [], plugins: [] };
+  const db = { version: opts.version || '3.12.0', chains: [], plugins: [] };
 
   const localStorage = {
     getItem: (k) => (localStorageMap.has(k) ? localStorageMap.get(k) : null),
@@ -257,9 +257,9 @@ async function scenarioUpdateAvailable() {
     seed: {},
     downloads: {
       manifest: {
-        version: '3.12.0',
+        version: '3.12.1',
         notes: ['обновление изнутри'],
-        windows: { exe: 'Plugin_Navigator_Full.exe', zip: { name: 'Plugin_Navigator_Full_v3.12.0_Windows_x64.zip', size: 4, sha256: 'x', url: 'https://example.invalid/app.zip' } },
+        windows: { exe: 'Plugin_Navigator_Full.exe', zip: { name: 'Plugin_Navigator_Full_v3.12.1_Windows_x64.zip', size: 4, sha256: 'x', url: 'https://example.invalid/app.zip' } },
       },
     },
   });
@@ -267,14 +267,14 @@ async function scenarioUpdateAvailable() {
   await tick(50);
   await world.sandbox.PN_CHECK_UPDATES(true);
   if (runtime.update.state !== 'available') throw new Error('обновление не найдено: ' + runtime.update.state + ' ' + runtime.update.error);
-  if (runtime.update.info.version !== '3.12.0') throw new Error('неверная версия в манифесте');
+  if (runtime.update.info.version !== '3.12.1') throw new Error('неверная версия в манифесте');
   return 'update check ok';
 }
 
 async function scenarioUpdateSame() {
   const world = buildWorld({
     seed: {},
-    downloads: { manifest: { version: '3.11.0', windows: { zip: { name: 'z.zip', size: 1, sha256: 'x', url: 'u' } } } },
+    downloads: { manifest: { version: '3.12.0', windows: { zip: { name: 'z.zip', size: 1, sha256: 'x', url: 'u' } } } },
   });
   const runtime = load(world);
   await tick(50);
@@ -297,7 +297,7 @@ async function scenarioBadChecksum() {
     seed: {},
     downloads: {
       manifest: {
-        version: '3.12.0',
+        version: '3.12.1',
         windows: { exe: 'Plugin_Navigator_Full.exe', zip: { name: 'app.zip', size: 4, sha256: 'deadbeef', url: 'https://example.invalid/app.zip' } },
       },
       zip: 'ZIP!',
