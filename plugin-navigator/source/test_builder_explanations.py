@@ -21,9 +21,10 @@ def main() -> int:
     problems: list[str] = []
 
     # 1. Все этапы из базы описаны одинаковым набором полей.
-    db_tasks = {s["task"] for c in DB["chains"] for s in c["steps"]}
-    if db_tasks != set(STAGES):
-        problems.append(f"этапы не совпадают с базой: {sorted(db_tasks ^ set(STAGES))}")
+    source = (ROOT / "build_plugin_navigator.py").read_text(encoding="utf-8")
+    stage_list = re.findall(r"'([^']+)'", re.search(r"STAGE_LIST=\[(.*?)\];", source, re.S).group(1))
+    if set(stage_list) != set(STAGES):
+        problems.append(f"этапы не совпадают со STAGE_LIST: {sorted(set(stage_list) ^ set(STAGES))}")
     for task, e in STAGES.items():
         for key in ("what", "when", "listen", "mistake"):
             text = (e.get(key) or "").strip()

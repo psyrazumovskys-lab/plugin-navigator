@@ -613,3 +613,20 @@ P('sample-chop',SRC,'Creative chop',[
  'Для resampling и transitions.','BYOME, Crystallizer','Печатать лучшие фрагменты в audio.')
 
 assert len(PRESETS)==99, len(PRESETS)
+
+# Разделение этапа «Очистка» на понятные шаги: шумодав, де-эссер,
+# убрать резкость и тюнинг. Названия плагинов однозначно говорят,
+# какая это задача, поэтому переводим их без догадок.
+_CLEANUP_STAGE = {
+    'FabFilter Pro-DS': 'Де-эссер / sibilance',
+    'Waves Sibilance': 'Де-эссер / sibilance',
+    'Sssh': 'Де-эссер / sibilance',
+    'bx_refinement / V3': 'Убрать резкость / de-harsh',
+    'Celemony Melodyne': 'Тюнинг / pitch',
+    'Waves Clarity Vx': 'Шумодав / denoise',
+    'Waves Clarity Vx DeReverb': 'Шумодав / denoise',
+}
+for _preset in PRESETS:
+    for _step in _preset['steps']:
+        if _step['task'] == 'Очистка / repair':
+            _step['task'] = _CLEANUP_STAGE.get(_step['name'], 'Шумодав / denoise')

@@ -36,8 +36,8 @@ def stage_list() -> list[str]:
 
 def main() -> int:
     stages = stage_list()
-    if len(stages) != 16:
-        fail(f"STAGE_LIST: ожидалось 16 этапов, найдено {len(stages)}")
+    if len(stages) != 22:
+        fail(f"STAGE_LIST: ожидалось 22 этапа, найдено {len(stages)}")
 
     data = SKELETONS.get("sources") or {}
     names = [s["name"] for s in DB["sources"]]
@@ -92,7 +92,7 @@ def main() -> int:
                     fail(f"{name}/{variant['id']}/{task}: в скелете упомянут плагин {sorted(set(hits))[:3]}")
                 if variant["id"] == "min":
                     stage_counts[task] += 1
-        if not (2 <= counts[0] < counts[1] <= counts[2] <= 10):
+        if not (2 <= counts[0] < counts[1] <= counts[2] <= 11):
             fail(f"{name}: варианты должны расти: {counts}")
         if "EQ / тон" not in {s["task"] for s in variants[0]["stages"]}:
             fail(f"{name}: в минимальном варианте нет этапа EQ")
