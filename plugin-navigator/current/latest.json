@@ -1,24 +1,25 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.12.0",
-  "released": "2026-11-17",
+  "version": "3.13.0",
+  "released": "2026-11-18",
   "notes": [
-    "пояснения к этапу прямо в окне выбора плагина: зачем нужен, что слушать, типичная ошибка",
-    "уточнения под каждый из 33 источников и расшифровка меток «Основной / Чистый / Характер / Быстрый / Ещё»",
-    "при замене видно, чем кандидат отличается от текущего плагина",
-    "понятные формулировки без сокращений: «снижение 3–5 дБ» вместо «GR»",
-    "тексты сверены с внешними источниками по порядку обработки и частотам",
+    "пустой шаблон: 33 источника × 3 варианта этапов, без плагинов и настроек",
+    "«Очистка» разделена на шумодав, де-эссер, убрать резкость и тюнинг",
+    "добавлены этапы gain staging, dither и параллельная компрессия с отдельной send-веткой",
+    "списки плагинов под этап разделены: «Точно подходит» и «Может подойти, но это не компрессор»",
+    "автосортировка сохраняет маршрут и не переносит плагины между inserts и send",
+    "проверка цепи: два лимитера, обработка после лимитера, нет эквалайзера, контроль пиков и финальный замер",
     "сохранены обновление изнутри, перенос данных и 14 гайдов «Основы сведения»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.12.0_Windows_x64.zip",
-      "size": 6889614,
-      "sha256": "1ac27731c40250c92aa877a7e44b467723433d24e78bb5c53c0e6c121b945443",
-      "url": "https://drive.google.com/uc?export=download&id=1i6f8xqGor2-OzpAdGDY_t5b-YqWPHweQ"
+      "name": "Plugin_Navigator_Full_v3.13.0_Windows_x64.zip",
+      "size": 6914064,
+      "sha256": "c0c3de7b480991eddd68ca903a33343f2e3be6cc183a46931a3e361c76973272",
+      "url": "https://drive.google.com/uc?export=download&id=1Vj_4N157H3KGqr06BXWx5WA8N0vO0yPS"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1sqvyXpZM_1A9tb0rfQpbAal7IT45WRQW"
+  "downloadPage": "https://drive.google.com/drive/folders/1S4f8EqyDGOCxPAVrZjXiQhkaUGvAQNOs"
 }
