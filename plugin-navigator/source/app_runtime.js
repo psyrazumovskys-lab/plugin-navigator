@@ -45,7 +45,8 @@
       progress: 0,
       message: '',
       checkedAt: '',
-      skipped: ''
+      skipped: '',
+      channelVersion: ''
     },
     pending: null,
     legacy: null
@@ -654,12 +655,22 @@
     return dir;
   }
 
+  function directDownloadUrl(url) {
+    const value = safeName(url);
+    // Google Drive отдаёт большие файлы через страницу подтверждения. Прямой
+    // usercontent-адрес с confirm=t отдаёт сам файл и не зависит от cookie.
+    let match = /drive\.google\.com\/(?:uc\?[^#]*?id=|file\/d\/)([A-Za-z0-9_-]{10,})/.exec(value);
+    if (!match) return value;
+    return 'https://drive.usercontent.google.com/download?id=' + match[1] + '&export=download&confirm=t';
+  }
+
   async function runDownload(url, target, timeoutSeconds) {
     const limit = timeoutSeconds || 900;
-    const curl = 'curl.exe -L --fail --silent --show-error --retry 2 --max-time ' + limit + ' -o "' + target + '" "' + url + '"';
+    const direct = directDownloadUrl(url);
+    const curl = 'curl.exe -L --fail --silent --show-error --retry 2 --max-time ' + limit + ' -o "' + target + '" "' + direct + '"';
     let result = await run(curl);
     if (result.exitCode === 0) return result;
-    const ps = `powershell.exe -NoProfile -NonInteractive -Command "Invoke-WebRequest -UseBasicParsing -Uri '${url}' -OutFile '${target}'"`;
+    const ps = `powershell.exe -NoProfile -NonInteractive -Command "Invoke-WebRequest -UseBasicParsing -Uri '${direct}' -OutFile '${target}'"`;
     const fallback = await run(ps);
     if (fallback.exitCode === 0) return fallback;
     const detail = (result.stdErr || '').trim().split('\n').pop() || ('код ' + result.exitCode);
@@ -718,11 +729,13 @@
       const doc = await fetchManifest();
       const version = safeName(doc.version);
       RT.update.checkedAt = new Date().toISOString();
+      RT.update.channelVersion = version;
       safeStore.set('pn-update-checked', RT.update.checkedAt);
       if (compareVersions(version, currentVersion()) <= 0) {
         RT.update.state = 'none';
         RT.update.info = null;
-        setUpdate({ message: 'Установлена последняя версия' });
+        setUpdate({ message: 'Установлена последняя версия ' + currentVersion() });
+        if (manual) showToast('Установлена последняя версия ' + currentVersion() + '. В канале: ' + version + '.');
         return null;
       }
       RT.update.state = 'available';
@@ -917,7 +930,8 @@
     const parts = [];
     parts.push('<div class="panel"><h3>Версия и обновления</h3>');
     parts.push('<p class="muted">Установлено: <b>' + escapeHTML(currentVersion()) + '</b>' +
-      (RT.nl ? ' · Windows-приложение' : ' · браузерная версия') + '</p>');
+      (RT.nl ? ' · Windows-приложение' : ' · браузерная версия') +
+      (u.channelVersion ? ' · в канале: <b>' + escapeHTML(u.channelVersion) + '</b>' : '') + '</p>');
     if (!RT.nl) {
       parts.push('<p class="muted">Это браузерная версия: обновление ставится вручную. Скачайте новый HTML или Windows-сборку по кнопке ниже, данные и цепочки останутся в браузере.</p>');
       parts.push('<div class="toolbar"><button class="primary" id="updateOpenPage">Скачать новую версию</button></div>');
@@ -940,13 +954,13 @@
       parts.push('<p>' + escapeHTML(u.message || 'Обновляемся…') + '</p>');
       parts.push('<div class="notice">Данные сохраняются в отдельную папку и не затрагиваются.</div>');
     } else if (u.state === 'none') {
-      parts.push('<p class="muted">Установлена последняя версия.</p>');
+      parts.push('<p class="muted">Установлена последняя версия' + (u.channelVersion ? ' (' + escapeHTML(u.channelVersion) + ')' : '') + '.</p>');
     } else if (u.state === 'error') {
       parts.push('<p class="muted">Не удалось проверить обновления: ' + escapeHTML(u.error || 'нет связи') + '</p>');
     }
     if (RT.nl) {
       parts.push('<div class="toolbar"><button class="ghost" id="updateCheck">Проверить обновления</button>' +
-        (u.state === 'available' ? '<button class="ghost" id="updateOpenPage">Скачать вручную</button>' : '') +
+        '<button class="ghost" id="updateOpenPage">Скачать вручную</button>' +
         ((u.info && u.info.version === skippedVersion()) ? '<button class="ghost" id="updateUnskip">Вернуть пропущенную</button>' : '') + '</div>');
       if (RT.update.checkedAt) parts.push('<p class="muted" style="font-size:12px">Проверено: ' + escapeHTML(new Date(RT.update.checkedAt).toLocaleString('ru')) + '</p>');
     }
@@ -986,7 +1000,7 @@
       '<button class="ghost" id="dataFolder">Открыть папку</button>' +
       '<button class="ghost" id="dataLegacy">Перенести из прежней версии</button>' +
       '<button class="ghost" id="dataRollback"' + (RT.pending ? '' : ' hidden') + '>Вернуть предыдущую версию</button></div>');
-    parts.push('<p class="muted" style="font-size:12px">Кнопка возврата меняет EXE на сохранённый перед последним обновлением (например, 3.15.0 → 3.14.4). Ваши данные при этом не откатываются.</p>');
+    parts.push('<p class="muted" style="font-size:12px">Кнопка возврата меняет EXE на сохранённый перед последним обновлением (например, 3.15.1 → 3.15.0). Ваши данные при этом не откатываются.</p>');
     parts.push('<input type="file" id="dataImportFile" accept="application/json,.json" hidden>');
     if (RT.error) parts.push('<p class="muted">' + escapeHTML(RT.error) + '</p>');
     parts.push('</div>');

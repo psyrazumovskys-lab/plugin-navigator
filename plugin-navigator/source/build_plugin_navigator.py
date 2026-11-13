@@ -6,7 +6,7 @@ import json, re, html
 from guide_content import GUIDES as GUIDE_DATA
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.15.0'
+APP_VERSION='3.15.1'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'

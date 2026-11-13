@@ -204,9 +204,9 @@ function buildWorld(options) {
   return { sandbox, store, commands, toasts, state, localStorageMap, db };
 }
 
-function load(world) {
+function load(world, manifestUrl) {
   const source = fs.readFileSync(SCRIPT, 'utf8')
-    .replace(/__UPDATE_MANIFEST_URL__/g, MANIFEST_URL)
+    .replace(/__UPDATE_MANIFEST_URL__/g, manifestUrl || MANIFEST_URL)
     .replace(/__UPDATE_PAGE_URL__/g, 'https://example.invalid/download');
   vm.createContext(world.sandbox);
   new vm.Script(source, { filename: 'app_runtime.js' }).runInContext(world.sandbox);
@@ -285,7 +285,31 @@ async function scenarioUpdateSame() {
   await tick(50);
   await world.sandbox.PN_CHECK_UPDATES(true);
   if (runtime.update.state !== 'none') throw new Error('должна быть «последняя версия», а не ' + runtime.update.state);
+  if (runtime.update.channelVersion !== '3.12.0') throw new Error('версия канала не сохранилась');
   return 'same version ok';
+}
+
+async function scenarioDriveUrl() {
+  const manifestId = '1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3';
+  const world = buildWorld({
+    seed: {},
+    downloads: {
+      manifest: {
+        version: '3.12.1',
+        windows: { exe: 'Plugin_Navigator_Full.exe', zip: { name: 'app.zip', size: 4, sha256: 'x', url: 'https://drive.google.com/uc?export=download&id=1oEsQc4AIR0LhhdpwHhrNCL4tBArYZmfC' } },
+      },
+    },
+  });
+  const runtime = load(world, 'https://drive.google.com/uc?export=download&id=' + manifestId);
+  await tick(50);
+  await world.sandbox.PN_CHECK_UPDATES(true);
+  const command = world.commands.find((line) => line.includes('latest.json'));
+  if (!command) throw new Error('команда загрузки манифеста не найдена');
+  if (!command.includes('drive.usercontent.google.com/download?id=' + manifestId)) {
+    throw new Error('Google Drive не переведён на прямой адрес: ' + command);
+  }
+  if (command.includes('drive.google.com/uc?')) throw new Error('остался старый адрес Drive');
+  return 'drive direct url ok';
 }
 
 async function scenarioUpdateOffline() {
@@ -372,6 +396,7 @@ async function scenarioLegacyImport() {
   results.push(await scenarioBackup());
   results.push(await scenarioUpdateAvailable());
   results.push(await scenarioUpdateSame());
+  results.push(await scenarioDriveUrl());
   results.push(await scenarioUpdateOffline());
   results.push(await scenarioBadChecksum());
   results.push(await scenarioLegacyImport());
