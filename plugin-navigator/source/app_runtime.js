@@ -127,7 +127,6 @@
           builder: state.builder || [],
           builderContext: { source: state.builderSource || '', preset: state.builderPreset || '' },
           savedChains: state.savedChains || [],
-          mode: state.mode || 'simple',
           sessionChecks: state.sessionChecks || {},
           sessionLead: state.sessionLead || '',
           aiBackend: state.aiBackend || 'webllm',
@@ -157,7 +156,6 @@
       if (has('notes')) state.notes = normalizeNotes(raw.notes || {});
       if (has('builder')) state.builder = normalizeBuilder(raw.builder || []);
       if (has('savedChains')) state.savedChains = normalizeSavedChains(raw.savedChains || []);
-      if (has('mode')) state.mode = ['simple', 'expert'].includes(raw.mode) ? raw.mode : 'simple';
       if (has('sessionChecks')) state.sessionChecks = normalizeSessionChecks(raw.sessionChecks || {});
       if (has('sessionLead')) state.sessionLead = validSourceName(raw.sessionLead) ? raw.sessionLead : '';
       if (typeof raw.aiBackend === 'string') state.aiBackend = raw.aiBackend === 'ollama' ? 'ollama' : 'webllm';
@@ -187,7 +185,6 @@
       localStorage.setItem('pn-builder', JSON.stringify(data.builder));
       localStorage.setItem('pn-builder-context', JSON.stringify(data.builderContext));
       localStorage.setItem('pn-saved-chains', JSON.stringify(data.savedChains));
-      localStorage.setItem('pn-mode', JSON.stringify(data.mode));
       localStorage.setItem('pn-session-checks', JSON.stringify(data.sessionChecks));
       localStorage.setItem('pn-session-lead', JSON.stringify(data.sessionLead));
       localStorage.setItem('pn-ai-backend', JSON.stringify(data.aiBackend));
@@ -205,7 +202,6 @@
       builder: safeStore.get('pn-builder', []),
       builderContext: safeStore.get('pn-builder-context', {}),
       savedChains: safeStore.get('pn-saved-chains', []),
-      mode: safeStore.get('pn-mode', 'simple'),
       sessionChecks: safeStore.get('pn-session-checks', {}),
       sessionLead: safeStore.get('pn-session-lead', ''),
       aiBackend: safeStore.get('pn-ai-backend', 'webllm'),
@@ -281,6 +277,28 @@
     }
   }
 
+  async function restoreBackup(name) {
+    if (!RT.ready || !/^userdata-[A-Za-z0-9._-]+\.json$/.test(name)) return false;
+    try {
+      const path = await joinPath(RT.dir, name);
+      const text = await NL.filesystem.readFile(path);
+      const doc = JSON.parse(text);
+      if (!looksLikeUserData(doc)) {
+        showToast('В файле нет данных Plugin Navigator');
+        return false;
+      }
+      if (!applyPayload(doc, true)) return false;
+      await saveNow(true);
+      showToast('Данные восстановлены из ' + name);
+      try { render(); } catch (e) { /* noop */ }
+      return true;
+    } catch (e) {
+      RT.error = 'Не удалось восстановить копию: ' + (e && e.message ? e.message : e);
+      showToast(RT.error);
+      return false;
+    }
+  }
+
   async function maybeDailyBackup() {
     const last = safeName(safeStore.get('pn-backup-date', ''));
     if (last === today()) return;
@@ -304,7 +322,6 @@
     'pn-owned': 'owned',
     'pn-notes': 'notes',
     'pn-builder': 'builder',
-    'pn-mode': 'mode'
   };
   const LEGACY_STORAGE_DIRS = [
     ['EBWebView', 'Default', 'Local Storage', 'leveldb'],
@@ -953,6 +970,12 @@
       (RT.size ? ' · ' + bytes(RT.size) : '') + (RT.portable ? ' · портативный режим' : '') + '</p>');
     if (RT.savedAt) parts.push('<p class="muted" style="font-size:12px">Последнее сохранение: ' + escapeHTML(new Date(RT.savedAt).toLocaleString('ru')) + '</p>');
     parts.push('<p class="muted" style="font-size:12px">Резервных копий: ' + RT.backups.length + (RT.lastBackup ? ' · сегодня сделана' : '') + '</p>');
+    if (RT.backups.length) {
+      parts.push('<div style="margin:8px 0 10px"><b style="font-size:13px">Сохранённые копии</b><div style="display:grid;gap:6px;margin-top:7px">' +
+        RT.backups.slice(0, 8).map(function (name) {
+          return '<div class="toolbar" style="margin:0;gap:8px;align-items:center"><button class="ghost" data-restore-backup="' + escapeHTML(name) + '" style="padding:4px 9px">Восстановить</button><span class="muted" style="font-size:12px">' + escapeHTML(name.replace(/^userdata-/, '').replace(/\.json$/, '')) + '</span></div>';
+        }).join('') + '</div><p class="muted" style="font-size:12px;margin:7px 0 0">Восстановление заменит текущие избранное, заметки и цепочки данными из копии. Сначала будет создана ещё одна копия текущего состояния.</p></div>');
+    }
     if (RT.legacy) {
       parts.push('<p class="muted" style="font-size:12px">Перенесено из версии ' + escapeHTML(RT.legacy.from) + ': заметок ' +
         RT.legacy.notes + ', цепочек ' + RT.legacy.chains + ', избранного ' + RT.legacy.favorites + '.</p>');
@@ -963,6 +986,7 @@
       '<button class="ghost" id="dataFolder">Открыть папку</button>' +
       '<button class="ghost" id="dataLegacy">Перенести из прежней версии</button>' +
       '<button class="ghost" id="dataRollback"' + (RT.pending ? '' : ' hidden') + '>Вернуть предыдущую версию</button></div>');
+    parts.push('<p class="muted" style="font-size:12px">Кнопка возврата меняет EXE на сохранённый перед последним обновлением (например, 3.15.0 → 3.14.4). Ваши данные при этом не откатываются.</p>');
     parts.push('<input type="file" id="dataImportFile" accept="application/json,.json" hidden>');
     if (RT.error) parts.push('<p class="muted">' + escapeHTML(RT.error) + '</p>');
     parts.push('</div>');
@@ -979,7 +1003,7 @@
     return '<div class="section-head"><div><h2>О программе</h2><p>Версия, обновление изнутри и хранение ваших данных.</p></div></div>' +
       '<div class="grid">' + updateCard() + dataCard() + '</div>' +
       '<div class="panel" style="margin-top:14px"><h3>Что нового</h3>' +
-      '<p class="muted">Версия ' + escapeHTML(currentVersion()) + ': обновление изнутри, данные в отдельном файле, автоматические резервные копии перед обновлением.</p>' +
+      '<p class="muted">Версия ' + escapeHTML(currentVersion()) + ': один интерфейс без режимов, один конструктор, каталог порциями по 24, вкладки карточки Быстро / Настройки / Controls / Подробнее, восстановление из резервных копий и возврат на предыдущую версию.</p>' +
       '<p class="muted" style="font-size:12px">Обновления ставятся только по кнопке. Программа не подписана сертификатом, поэтому SmartScreen может предупредить при первом запуске.</p></div>';
   }
 
@@ -1027,6 +1051,18 @@
     };
     const folder = document.getElementById('dataFolder');
     if (folder) folder.onclick = function () { if (NL && RT.dir) NL.os.open(RT.dir); };
+    const restoreButtons = document.querySelectorAll('[data-restore-backup]');
+    Array.prototype.forEach.call(restoreButtons, function (btn) {
+      btn.onclick = async function () {
+        const name = btn.getAttribute('data-restore-backup') || '';
+        if (!confirm('Восстановить данные из копии ' + name + '? Текущие данные будут заменены.')) return;
+        btn.disabled = true;
+        await backupNow('перед восстановлением');
+        const ok = await restoreBackup(name);
+        if (ok) renderContent();
+        btn.disabled = false;
+      };
+    });
     const rollbackBtn = document.getElementById('dataRollback');
     if (rollbackBtn) rollbackBtn.onclick = function () { rollback(); };
     if (RT.nl) {
@@ -1058,6 +1094,7 @@
   window.PN_CHECK_UPDATES = checkForUpdates;
   window.PN_INSTALL_UPDATE = installUpdate;
   window.PN_BACKUP_NOW = backupNow;
+  window.PN_RESTORE_BACKUP = restoreBackup;
   window.PN_IMPORT_LEGACY = importLegacy;
 
   if (document.readyState === 'loading') {

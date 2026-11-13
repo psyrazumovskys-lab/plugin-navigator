@@ -249,7 +249,12 @@ async function scenarioBackup() {
   await world.sandbox.PN_BACKUP_NOW('тест');
   const backups = [...world.store.files.keys()].filter((k) => /userdata-\d{4}-\d{2}-\d{2}_/.test(k));
   if (!backups.length) throw new Error('резервная копия не создана');
-  return 'backup ok (' + backups.length + ')';
+  const name = backups[0].split('\\').pop();
+  world.state.notes = { 'Pro-Q 4': 'изменено после копии' };
+  const restored = await world.sandbox.PN_RESTORE_BACKUP(name);
+  if (!restored) throw new Error('восстановление из копии не сработало');
+  if (world.state.notes['Pro-Q 4'] !== 'x') throw new Error('данные из копии не применились');
+  return 'backup/restore ok (' + backups.length + ')';
 }
 
 async function scenarioUpdateAvailable() {
@@ -334,7 +339,7 @@ async function scenarioLegacyImport() {
       'pn-notes': { 'Pro-Q 4': '2 дБ на 3 кГц', 'Pro-C 2': 'быстрый' },
       'pn-favorites': ['Pro-Q 4'],
       'pn-saved-chains': [{ id: 'chain-1', name: 'Вокал', steps: [] }],
-      'pn-mode': 'expert',
+      'pn-owned': ['Pro-C 2'],
       'pn-session-checks': { clipGain: true },
     }),
   };
@@ -346,7 +351,7 @@ async function scenarioLegacyImport() {
   if (!world.state.notes['Pro-C 2']) throw new Error('заметки не перенеслись');
   if (!world.state.favorites.has('Pro-Q 4')) throw new Error('избранное не перенеслось');
   if (!world.state.savedChains.length) throw new Error('цепочки не перенеслись');
-  if (world.state.mode !== 'expert') throw new Error('режим не перенёсся');
+  if (!world.state.owned.has('Pro-C 2')) throw new Error('«у меня есть» не перенеслось');
   const dataFile = [...world.store.files.keys()].find((k) => k.endsWith('userdata.json'));
   if (!dataFile) throw new Error('userdata.json не создан после переноса');
   const saved = JSON.parse(world.store.files.get(dataFile));

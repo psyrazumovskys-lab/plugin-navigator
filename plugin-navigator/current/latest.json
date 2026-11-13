@@ -1,22 +1,23 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.14.4",
-  "released": "2026-11-22",
+  "version": "3.15.0",
+  "released": "2026-10-17",
   "notes": [
-    "в каталог добавлен LANDR Mastering Plugin — полноценная карточка, семейство Bus и mastering finishers",
-    "у карточки 11 ручек с простыми объяснениями, три стартовые настройки и официальная страница продукта",
-    "каталог вырос до 1544 плагинов: 365 курированных и 1179 авто-карточек; счётчики обновлены",
-    "данные, цепочки и сохранённые пользовательские настройки не затронуты"
+    "один интерфейс без простого и экспертного режимов: все разделы и фильтры доступны сразу",
+    "каталог показывает 24 карточки и честное «показано N из M», дальше — «Показать ещё 48»",
+    "одна карточка плагина с вкладками Быстро / Настройки / Controls / Подробнее; цепочки и аналоги внутри «Подробнее»",
+    "один конструктор цепочки: «＋ Плагин», «Собрать базовую» и продвинутые поля в «Дополнительно» у звена",
+    "исправлены скрытые фильтры, импорт вложенных резервных копий, восстановление из копий и возврат на 3.14.4"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.14.4_Windows_x64.zip",
-      "size": 6926874,
-      "sha256": "7c5b0471404e6a507f8c9d065cadb53d10c260d048e570d104ed0e7757e6af04",
-      "url": "https://drive.google.com/uc?export=download&id=1lOaymf5OLOiWV42OnygCvetEDAumZUnQ"
+      "name": "Plugin_Navigator_Full_v3.15.0_Windows_x64.zip",
+      "size": 6928796,
+      "sha256": "c3255827c5c46e470946095ecdcc82513b436354bae5b4cd04c8f54367d02b35",
+      "url": "https://drive.google.com/uc?export=download&id=1oEsQc4AIR0LhhdpwHhrNCL4tBArYZmfC"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1SNmJm9kQwRF3O3piOIHfH0Vm4g6r2bsQ"
+  "downloadPage": "https://drive.google.com/drive/folders/1K3RmD7V1un0IMSYufl8zD4eKI63TYO4C"
 }

@@ -18,6 +18,7 @@ DIST = ROOT.parent / "current"      # готовые файлы: plugin-navigato
 VERSIONS = ROOT.parent / "versions"  # архивные версии: plugin-navigator/versions
 REPORTS = ROOT.parent / "reports"    # отчёты: plugin-navigator/reports
 WIN = ROOT / "Plugin_Navigator_Windows_Source"
+RELEASE_DATE = "2026-10-17"
 
 
 def sha256(path: Path) -> str:
@@ -47,10 +48,11 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "в каталог добавлен LANDR Mastering Plugin — полноценная карточка, семейство Bus и mastering finishers",
-    "у карточки 11 ручек с простыми объяснениями, три стартовые настройки и официальная страница продукта",
-    "каталог вырос до 1544 плагинов: 365 курированных и 1179 авто-карточек; счётчики обновлены",
-    "данные, цепочки и сохранённые пользовательские настройки не затронуты",
+    "один интерфейс без простого и экспертного режимов: все разделы и фильтры доступны сразу",
+    "каталог показывает 24 карточки и честное «показано N из M», дальше — «Показать ещё 48»",
+    "одна карточка плагина с вкладками Быстро / Настройки / Controls / Подробнее; цепочки и аналоги внутри «Подробнее»",
+    "один конструктор цепочки: «＋ Плагин», «Собрать базовую» и продвинутые поля в «Дополнительно» у звена",
+    "исправлены скрытые фильтры, импорт вложенных резервных копий, восстановление из копий и возврат на 3.14.4",
 ]
 
 
@@ -59,7 +61,7 @@ def make_manifest(version: str, exe_name: str, zip_path: Path, update_url: str, 
         "schema": "plugin-navigator-update",
         "schemaVersion": 1,
         "version": version,
-        "released": "2026-11-22",
+        "released": RELEASE_DATE,
         "notes": UPDATE_NOTES,
         "windows": {
             "exe": exe_name,

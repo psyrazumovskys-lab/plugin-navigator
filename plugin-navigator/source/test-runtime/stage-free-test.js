@@ -43,12 +43,7 @@ async function run(){
   click('#pickerClose');
   await wait(20);
 
-  click('#modeToggle');
-  await wait(30);
-  const row=d.querySelector('.skeleton-step');
-  ok(row&&row.textContent.includes('Плагины не нужны'),'expert skeleton row is not plugin-free');
-  ok(row.querySelector('.daw-note.compact'),'expert skeleton row has no DAW explanation');
-  ok(!row.querySelector('.skeleton-act [data-skeleton-add]'),'expert skeleton row still asks for a plugin');
+  ok(q('#simpleAddToggle')&&q('#autoBuilder'),'unified builder actions');
 
   if(errors.length)throw new Error(errors.join(' | '));
   console.log(JSON.stringify({status:'PASS',stage:'Gain staging',stages:cards.length,progress:headCount,dawSteps:body.querySelectorAll('.daw-steps li').length}));

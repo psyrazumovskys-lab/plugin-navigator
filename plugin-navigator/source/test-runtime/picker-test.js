@@ -17,8 +17,8 @@ async function run(){
   const unreachable=w.eval("DB.plugins.filter(p=>!pluginStages(p).length).map(p=>p.name)");
   ok(unreachable.length===0,'у каждой карточки есть этап: '+unreachable.slice(0,5).join(', '));
   // ---- 2. Открытие окна в экспертной цепочке ----
-  w.eval("state.mode='expert';state.view='builder';render()");await wait(120);
-  click('#pickerAdd');await wait(120);
+  w.eval("state.view='builder';render()");await wait(120);
+  click('#simpleAddToggle');await wait(120);
   ok(q('#pluginPicker'),'окно открылось');
   ok(found()===total,'без фильтров видно весь каталог: '+found());
   ok(d.querySelectorAll('.pick-row').length===24,'первая порция 24');
@@ -45,7 +45,7 @@ async function run(){
   ok(built[0].task==='Reverb / пространство','этап подставлен по карточке: '+built[0].task);
   ok(built[0].lane==='send','реверб ушёл в send: '+built[0].lane);
   // ---- 5. Инструмент и охват ----
-  change('#builderSource','Lead Vocal');await wait(150);
+  change('#skeletonSource','Lead Vocal');await wait(120);click('#simpleAddToggle');await wait(120);
   const scopes=[...d.querySelectorAll('[data-picker-scope]')].map(b=>b.textContent.trim());
   ok(scopes.length===3&&/На этом инструменте · \d+/.test(scopes[0]),'ступени охвата: '+scopes.join(' / '));
   const onSource=+scopes[0].match(/(\d+)$/)[1];ok(onSource>100,'на Lead Vocal проверено много плагинов: '+onSource);
@@ -56,7 +56,7 @@ async function run(){
   click('[data-picker-scope="all"]');await wait(120);
   ok(found()===total,'«весь каталог» не режет список');
   // ---- 6. Замена в шаге ----
-  w.eval("state.mode='expert';render()");await wait(120);
+  w.eval("state.view='builder';render()");await wait(120);
   const swapBtn=q('[data-pick-swap]');ok(swapBtn,'кнопка замены в шаге');
   ok(swapBtn.textContent.includes('Заменить плагин'),'подпись кнопки замены');
   swapBtn.click();await wait(150);

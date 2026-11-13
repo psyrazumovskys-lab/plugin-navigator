@@ -14,7 +14,7 @@ assert DB['version']==VERSION
 assert not soup.select('script[src],link[rel="stylesheet"]')
 ids=[x['id'] for x in soup.select('[id]')]
 assert len(ids)==len(set(ids)), 'duplicate static ids'
-for ident in ['menuBtn','modeToggle','clearBtn','compareClear']:
+for ident in ['menuBtn','clearBtn','compareClear']:
     el=soup.select_one('#'+ident);assert el and el.get('aria-label'),ident
 assert 'aria-label="Закрыть карточку"' in html
 assert 'aria-label="Добавить ${esc(p.name)} в избранное"' in html
@@ -25,7 +25,7 @@ assert 'rel="noopener noreferrer"' in html and 'function trapDrawerFocus' in htm
 
 # Responsive design and keyboard/focus behavior.
 style='\n'.join(x.get_text() for x in soup.select('style'))
-for token in ['@media(max-width:900px)','@media(max-width:560px)','@media(max-width:600px)','@media(prefers-reduced-motion:reduce)','focus-visible','.topbar #modeToggle{display:block']:
+for token in ['@media(max-width:900px)','@media(max-width:560px)','@media(max-width:600px)','@media(prefers-reduced-motion:reduce)','focus-visible','.builder-head{position:sticky']:
     assert token in style,token
 script=max((x for x in soup.find_all('script') if x.get('type')!='application/json' and x.string),key=lambda x:len(x.string)).string
 assert "['more','⋯','Ещё']" in script
