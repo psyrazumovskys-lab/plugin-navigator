@@ -2,5 +2,12 @@
   "manifestUrl": "https://drive.google.com/uc?export=download&id=1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3",
   "manifestFileId": "1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3",
   "downloadPage": "https://drive.google.com/drive/folders/1txMLTUjRCuoFGDE5k2iMQa6E5NiaDWWO",
-  "notes": "manifestUrl — прямая ссылка на latest.json (Google Drive: https://drive.google.com/uc?export=download&id=FILE_ID). downloadPage — папка для ручного скачивания."
+  "notes": "manifestUrl — прямая ссылка на latest.json (Google Drive: https://drive.google.com/uc?export=download&id=FILE_ID). downloadPage — папка для ручного скачивания.",
+  "legacyManifestIds": {
+    "3.11.0-3.12.0": "1Twl557-nSxGQlv67dc8R80hMJdAQgaFk",
+    "3.13.0": "1FLj3KZW2gJoCNsLf-4X_TTh0zARfiMFk",
+    "3.13.1": "1YrsGxrKo8DPZD6xlQ8c88CPi5KqAjgxI",
+    "3.13.2-3.14.3": "1WBzqypW8Xk1lH0Z3wu6qEP5AnQhNVoFI",
+    "3.14.4+": "1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3"
+  }
 }
