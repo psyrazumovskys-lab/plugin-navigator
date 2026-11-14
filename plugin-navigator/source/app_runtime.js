@@ -1000,7 +1000,7 @@
       '<button class="ghost" id="dataFolder">Открыть папку</button>' +
       '<button class="ghost" id="dataLegacy">Перенести из прежней версии</button>' +
       '<button class="ghost" id="dataRollback"' + (RT.pending ? '' : ' hidden') + '>Вернуть предыдущую версию</button></div>');
-    parts.push('<p class="muted" style="font-size:12px">Кнопка возврата меняет EXE на сохранённый перед последним обновлением (например, 3.15.1 → 3.15.0). Ваши данные при этом не откатываются.</p>');
+    parts.push('<p class="muted" style="font-size:12px">Кнопка возврата меняет EXE на сохранённый перед последним обновлением (например, 3.15.2 → 3.15.1). Ваши данные при этом не откатываются.</p>');
     parts.push('<input type="file" id="dataImportFile" accept="application/json,.json" hidden>');
     if (RT.error) parts.push('<p class="muted">' + escapeHTML(RT.error) + '</p>');
     parts.push('</div>');

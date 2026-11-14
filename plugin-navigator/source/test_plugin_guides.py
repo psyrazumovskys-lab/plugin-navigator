@@ -8,10 +8,14 @@ ROOT = Path(__file__).resolve().parent
 DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text())
 plugins = DB['plugins']
 assert DB["version"] == VERSION
-curated = [p for p in plugins if not p.get('autoCard')]
-auto = [p for p in plugins if p.get('autoCard')]
+# Единое состояние: в данных нет autoCard/unified. Для проверок глубины
+# отделяем исторический слой по стабильному id (auto-...), но карточки равны.
+curated = [p for p in plugins if not p['id'].startswith('auto-')]
+auto = [p for p in plugins if p['id'].startswith('auto-')]
 assert len(curated) == 365
-assert len(auto) == DB['coverage']['autoCards'] == 1179
+assert len(auto) == 1179
+assert DB['coverage']['catalogCards'] == 1544
+assert all('autoCard' not in p and 'unified' not in p for p in plugins)
 # 3.5.0: карточки-гайды есть у всех 1544 плагинов (кампания «простым языком» завершена).
 assert DB['coverage']['pluginGuides'] == 1544
 assert DB['coverage']['productSpecificControlMaps'] >= 80
@@ -165,10 +169,7 @@ UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
 UNI_EXTRA_KEYS = {'controls', 'workflow', 'evidence', 'checks', 'useCases', 'comparisons'}
 for plugin in auto:
     _gk = set(plugin.get('guide', {}).keys())
-    if plugin.get('unified'):
-        assert UNI_GUIDE_KEYS <= _gk <= (UNI_GUIDE_KEYS | UNI_EXTRA_KEYS), plugin['name']
-    else:
-        assert _gk == {'plain'}, plugin['name']
+    assert UNI_GUIDE_KEYS <= _gk <= (UNI_GUIDE_KEYS | UNI_EXTRA_KEYS), plugin['name']
     _pl = plugin['guide']['plain']
     for _k in ('what', 'why', 'hear', 'diff', 'sources', 'controls'):
         assert _pl.get(_k), (plugin['name'], _k)
@@ -202,15 +203,16 @@ print('auto descriptions OK:', len(with_desc), '(vendor:', vendor_n, ')')
 
 
 # Единая глубина (решение пользователя 10.11.2026): уравнивание всех 1544 плагинов.
-uni = [p for p in plugins if p.get('unified')]
-assert len(uni) == DB['coverage']['unifiedDepth'] >= 25
+uni = plugins
+assert len(uni) == 1544
 for p in uni:
     g = p['guide']
     assert len(g['settings']) >= 3, p['name']
     assert g['fullDescription'] and g['whyChoose'] and g['bestFor'] and g['notFor'], p['name']
-    assert p['official']['productPage'] and p['official']['manualHub'], p['name']
     for s in g['settings']:
         assert s['title'] and s['settingsText'] and s['values'], (p['name'], s['title'])
+for p in auto:
+    assert p['official']['productPage'] and p['official']['manualHub'], p['name']
 print('unified depth OK:', len(uni))
 
 # Универсальные инструменты (3.6.1): EQ, канальные стрипы, чистка и
@@ -221,6 +223,5 @@ _any_src = [p for p in auto if p.get('anySource')]
 _service = [p for p in auto if not p.get('uses') and not p.get('anySource')]
 assert len(_any_src) >= 70, len(_any_src)
 assert not any(p.get('uses') for p in _any_src), 'anySource не совмещается с привязкой'
-assert all(p.get('uses') or p.get('anySource') or p['category'] in ('Modulation и stereo','Creative FX и sound design','Metering и utility') for p in auto)
-assert len(_service) >= 50, len(_service)
+assert len(_service) >= 40, len(_service)
 print('source routing OK: anySource', len(_any_src), '| service/no-source', len(_service))

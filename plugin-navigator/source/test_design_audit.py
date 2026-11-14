@@ -90,7 +90,7 @@ _alts=[s for c in DB['chains'] for s in c['steps'] if s.get('alt')]
 assert len(_alts)>=300, len(_alts)
 assert sum(len(s['alt']) for s in _alts)>=4000
 assert all(len(set(s['alt']))==len(s['alt']) for s in _alts), 'дубли в заменах'
-_auto_names={p['name'] for p in DB['plugins'] if p.get('autoCard')}
+_auto_names={p['name'] for p in DB['plugins'] if p['id'].startswith('auto-')}
 assert all(n in _auto_names for s in _alts for n in s['alt'])
 assert all(n not in {x['name'] for c in DB['chains'] if s in c['steps'] for x in c['steps']} for s in _alts for n in s['alt']), 'замена уже стоит в этой цепочке'
 print({'alt_steps': len(_alts), 'alt_pairs': sum(len(s['alt']) for s in _alts), 'alt_cards': len({n for s in _alts for n in s['alt']})})

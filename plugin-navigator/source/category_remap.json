@@ -1,0 +1,2770 @@
+[
+ {
+  "name": "Auto-Key 2",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Antares — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Antares — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Auto-Tune Pro",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Antares — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Antares — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Filter M12",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Arturia — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Arturia — эквалайзеры",
+  "confidence": "medium"
+ },
+ {
+  "name": "Filter MINI",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Arturia — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Arturia — эквалайзеры",
+  "confidence": "medium"
+ },
+ {
+  "name": "Filter MS-20",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Arturia — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Arturia — эквалайзеры",
+  "confidence": "medium"
+ },
+ {
+  "name": "Filter SEM",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Arturia — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Arturia — эквалайзеры",
+  "confidence": "medium"
+ },
+ {
+  "name": "Bus TRANSIENT",
+  "from_category": "Metering и utility",
+  "from_family": "Arturia — измерители и утилиты",
+  "to_category": "Dynamics",
+  "to_family": "Arturia — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Efx FRAGMENTS",
+  "from_category": "Metering и utility",
+  "from_family": "Arturia — измерители и утилиты",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Arturia — креативные FX",
+  "confidence": "high"
+ },
+ {
+  "name": "Efx MOTIONS",
+  "from_category": "Metering и utility",
+  "from_family": "Arturia — измерители и утилиты",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Arturia — креативные FX",
+  "confidence": "high"
+ },
+ {
+  "name": "Mix DRUMS",
+  "from_category": "Metering и utility",
+  "from_family": "Arturia — измерители и утилиты",
+  "to_category": "Channel strips и macros",
+  "to_family": "Arturia — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Pitch SHIFTER-910",
+  "from_category": "Metering и utility",
+  "from_family": "Arturia — измерители и утилиты",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Arturia — креативные FX",
+  "confidence": "high"
+ },
+ {
+  "name": "Tape J-37",
+  "from_category": "Metering и utility",
+  "from_family": "Arturia — измерители и утилиты",
+  "to_category": "Saturation и color",
+  "to_family": "Arturia — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Gateway",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Atkinson Advanced Modeling, LLC — креативные FX",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Atkinson Advanced Modeling, LLC — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDE 120",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDH 5169",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDH 66o6 Plus",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDH III",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDM 410 JVH",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDM 75",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BDM 800 Badboy",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - BH4",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - MLC S_Zero 100",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "AmpKnob - RevC",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - Trivium Lead",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampknob - Trivium Rhythm",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "BassKnob - STD",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Bassknob - Trivium",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "IRDX Core",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "IRDX Studio",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "MLC S_Zero 100",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "MLC S_Zero 93",
+  "from_category": "Saturation и color",
+  "from_family": "Bogren Digital — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Bogren Digital — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Cymatics Voxity",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Cymatics — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Cymatics — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Durban",
+  "from_category": "Creative FX и sound design",
+  "from_family": "KORG — креативные FX",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "KORG — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Rosario",
+  "from_category": "Creative FX и sound design",
+  "from_family": "KORG — креативные FX",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "KORG — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "BASSROOM",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Mastering the Mix — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Mastering the Mix — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "LIMITER",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Mastering the Mix — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Mastering the Mix — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "REF SEND",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Mastering the Mix — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Mastering the Mix — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "REFERENCE 3",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Mastering the Mix — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Mastering the Mix — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "STEREOVAULT",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Mastering the Mix — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Mastering the Mix — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampbox",
+  "from_category": "Saturation и color",
+  "from_family": "Mercuriall — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Mercuriall — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Soldano SLO-100 X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Archetype Rabea X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Parallax X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Archetype Misha Mansoor X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Archetype Nolly X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Archetype Petrucci X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Archetype Tim Henson X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Fortin Nameless Suite X",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Neural DSP — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Mantra",
+  "from_category": "Dynamics",
+  "from_family": "Neural DSP — динамика",
+  "to_category": "Channel strips и macros",
+  "to_family": "Neural DSP — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Gem FUSE",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Overloud — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Overloud — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Gem Sculptube",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Overloud — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Overloud — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "ADPTR StreamLiner",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Plugin Alliance — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "fiedler audio stage",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Plugin Alliance — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Lindell 50 Channel",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Plugin Alliance — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Lindell 69 Buss",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Plugin Alliance — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Lindell 69 Channel",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Plugin Alliance — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Lindell 80 Channel",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Plugin Alliance — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Lindell ChannelX",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Plugin Alliance — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Mixland Vac Attack",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Plugin Alliance — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Swivel Audio The Sauce",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Plugin Alliance — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Unfiltered Audio Bass Mint",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Plugin Alliance — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Unfiltered Audio Needlepoint",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Plugin Alliance — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Unfiltered Audio Tails",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Plugin Alliance — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Plugin Alliance — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "Ampeg SVTVR",
+  "from_category": "Saturation и color",
+  "from_family": "Plugin Alliance — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Plugin Alliance — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_bassdude",
+  "from_category": "Saturation и color",
+  "from_family": "Plugin Alliance — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Plugin Alliance — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_megadual",
+  "from_category": "Saturation и color",
+  "from_family": "Plugin Alliance — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Plugin Alliance — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_megasingle",
+  "from_category": "Saturation и color",
+  "from_family": "Plugin Alliance — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Plugin Alliance — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_rockrack V3 Player",
+  "from_category": "Saturation и color",
+  "from_family": "Plugin Alliance — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Plugin Alliance — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Scaler 3 Audio",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Scaler Music — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Scaler Music — измерители и утилиты",
+  "confidence": "medium"
+ },
+ {
+  "name": "LittleMicroShift",
+  "from_category": "Creative FX и sound design",
+  "from_family": "SoundToys — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "SoundToys — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Soundshed Guitar",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Soundshed — креативные FX",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Soundshed — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "AutoFilter",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "DualFilter",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "MorphFilter",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "Pitch Correct",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Steinberg Media Technologies — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "StepFilter",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "ToneBooster",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "Underwater",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "VST Connect CUE Mix",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "VST Connect Monitor",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "VST Connect PRO",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "VST Connect SE",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "WahWah",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Steinberg Media Technologies — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Steinberg Media Technologies — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "Mix6To2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Steinberg Media Technologies — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Mix8To2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Steinberg Media Technologies — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "MixerDelay",
+  "from_category": "Modulation и stereo",
+  "from_family": "Steinberg Media Technologies — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Steinberg Media Technologies — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "AmpSimulator",
+  "from_category": "Saturation и color",
+  "from_family": "Steinberg Media Technologies — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Steinberg Media Technologies — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "VST Amp Rack",
+  "from_category": "Saturation и color",
+  "from_family": "Steinberg Media Technologies — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Steinberg Media Technologies — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "VST Bass Amp",
+  "from_category": "Saturation и color",
+  "from_family": "Steinberg Media Technologies — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Steinberg Media Technologies — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "CS5501V2",
+  "from_category": "Creative FX и sound design",
+  "from_family": "TBProAudio — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "TBProAudio — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "ValhallaPlate",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Valhalla DSP, LLC — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Valhalla DSP, LLC — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "ValhallaSupermassive",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Valhalla DSP, LLC — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Valhalla DSP, LLC — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "ValhallaUberMod",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Valhalla DSP, LLC — креативные FX",
+  "to_category": "Delay",
+  "to_family": "Valhalla DSP, LLC — дилеи",
+  "confidence": "medium"
+ },
+ {
+  "name": "Elephant",
+  "from_category": "Channel strips и macros",
+  "from_family": "Voxengo — канальные и мастер-макросы",
+  "to_category": "Dynamics",
+  "to_family": "Voxengo — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Boogex",
+  "from_category": "Saturation и color",
+  "from_family": "Voxengo — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Voxengo — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Tube Amp",
+  "from_category": "Saturation и color",
+  "from_family": "Voxengo — сатурация и характер",
+  "to_category": "Guitar и bass rigs",
+  "to_family": "Voxengo — гитара и бас",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road TG Meter Bridge Mono",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road TG Meter Bridge Stereo",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "S1 Imager Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road EMI TG12345 Ch Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road EMI TG12345 Ch Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road REDD.17 Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road REDD.17 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road REDD.37.51 Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road REDD.37.51 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road Studio 3 5.1/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road Studio 3 7.1/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Abbey Road Studio 3 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Aphex Vintage Exciter Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Aphex Vintage Exciter Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "AudioTrack Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "AudioTrack Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 5.0/Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 5.1/Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 7.1/Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 AmbiX-FuMa Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 FuMa-AmbiX Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 Mono/Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "B360 Stereo/Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Brauer Motion Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Brauer Motion Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "C4 Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "C4 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "C6 Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "C6 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "C6-SideChain Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "C6-SideChain Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Center Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA EchoSphere Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Delay",
+  "to_family": "Waves — дилеи",
+  "confidence": "medium"
+ },
+ {
+  "name": "CLA EchoSphere Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Delay",
+  "to_family": "Waves — дилеи",
+  "confidence": "medium"
+ },
+ {
+  "name": "CLA Epic Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "medium"
+ },
+ {
+  "name": "CLA Epic Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "medium"
+ },
+ {
+  "name": "CLA MixHub Lite Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA MixHub Lite Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA MixHub Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA MixHub Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Nx Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Unplugged Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Unplugged Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Doppler Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Doppler Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Feedback Hunter Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Feedback Hunter Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "GW PianoCentric Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "GW PianoCentric Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "GW PianoCentric Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "IDX Intelligent Dynamics Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "IDX Intelligent Dynamics Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "IDX LIVE Intelligent Dynamics Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "IDX LIVE Intelligent Dynamics Stere",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "InTrigger Live Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "InTrigger Live Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "InTrigger Live Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "InTrigger Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "InTrigger Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "InTrigger Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Strings-Keys Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Strings-Keys Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Key Detector Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Key Detector Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "L3 MultiMaximizer Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3 MultiMaximizer Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3 UltraMaximizer Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3 UltraMaximizer Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3-LL Multi Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3-LL Multi Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3-LL Ultra Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L3-LL Ultra Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L316 Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L316 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "LinMB Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "LinMB Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "LoAir Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "LoAir Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Lofi Space Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "medium"
+ },
+ {
+  "name": "Lofi Space Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "medium"
+ },
+ {
+  "name": "Lofi Space Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "medium"
+ },
+ {
+  "name": "Magma Channel Strip Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Magma Channel Strip Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "MannyM Tone Shaper Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "medium"
+ },
+ {
+  "name": "MannyM Tone Shaper Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "medium"
+ },
+ {
+  "name": "MannyM TripleD Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "MannyM TripleD Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati HMX Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati HMX Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "NX 5.0",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX 5.0/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX 5.1",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX 5.1/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX 7.1",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX 7.1/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX Ambisonics Quad",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Nx Ambisonics Quad/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Nx Germano Studios 5.1/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Nx Germano Studios Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Nx Ocean Way Nashville Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "NX Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Brighter Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Waves — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Brighter Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Waves — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Driver Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Driver Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Filter Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Waves — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Filter Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "EQ и tone shaping",
+  "to_family": "Waves — эквалайзеры",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Louder Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Louder Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Pressure Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Pressure Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Wetter Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Wetter Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Wetter Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 Split Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 Split Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 Spread Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 Spread Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 Spread(10) Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 Spread(10) Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 XSplit Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "PS22 XSplit Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "RChannel Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "RChannel Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "RChannel Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Retro Fi Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Retro Fi Mono/Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Retro Fi Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "S1 MS Matrix Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "S1 Shuffler Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Modulation и stereo",
+  "to_family": "Waves — модуляция и стерео",
+  "confidence": "high"
+ },
+ {
+  "name": "Scheps Omni Channel 2 Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Scheps Omni Channel 2 Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "SSL EV2 Channel Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "SSL EV2 Channel Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "SSLChannel Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "SSLChannel Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "SSLGChannel Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "SSLGChannel Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "StudioVerse Audio Effects Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "medium"
+ },
+ {
+  "name": "StudioVerse Audio Effects Mono/Ster",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "medium"
+ },
+ {
+  "name": "StudioVerse Audio Effects Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "medium"
+ },
+ {
+  "name": "Sub Align Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Sub Align Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Submarine Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Submarine Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Torque Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Torque Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Torque-Live Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "Torque-Live Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "TransX Multi Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "TransX Multi Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Vitamin Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Vitamin Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Saturation и color",
+  "to_family": "Waves — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Stream Receive Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Stream Receive Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Stream Send Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Stream Send Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Tune LT Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Tune LT Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Tune Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Tune Real-Time Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Tune Real-Time Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "Waves Tune Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Waves — очистка и реставрация",
+  "confidence": "high"
+ },
+ {
+  "name": "X-FDBK Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "X-FDBK Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Bass Rider Live Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Bass Rider Live Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Bass Rider Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Bass Rider Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Bass Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Bass Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati ACG Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati ACG Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati B72 Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati B72 Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Maserati B72 Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Waves — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "C360 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "C360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Dorrough360 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Dorrough360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "IDR360 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "IDR360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 5.0.2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 5.0.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 5.1.2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 5.1.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 6.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 6.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.0.2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.0.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.0.6",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.1.2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.1.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 7.1.6",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 9.0.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 9.0.6",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 9.1.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper 9.1.6",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper LCR",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper Mono",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper Quad",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Immersive Wrapper Stereo",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 discrete Mono/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 eff discrete 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 eff discrete 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 eff discrete Stereo/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 eff s.field Stereo/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 sound field 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 sound field 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 sound field Mono/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "IR360 sound field Stereo/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "L360 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "L360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "LFE360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "LFE360 Mono",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "LoAir 5.0/5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "LoAir 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Low-end processing",
+  "to_family": "Waves — низ и фундамент",
+  "confidence": "high"
+ },
+ {
+  "name": "M360 Manager 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "M360 Manager 5.0/5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "M360 Manager 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "M360 Mixdown 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "M360 Mixdown 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "MV360 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "MV360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "R360 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "R360 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "R360 Mono/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "R360 Mono/5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "R360 Stereo/5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "R360 Stereo/5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Reverb",
+  "to_family": "Waves — реверберация",
+  "confidence": "high"
+ },
+ {
+  "name": "Spherix Compressor 7.1.2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Spherix Compressor 7.1.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Spherix Limiter 7.1.2",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Spherix Limiter 7.1.4",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Dynamics",
+  "to_family": "Waves — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "WLM Meter 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "WLM Meter 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "WLM Plus 5.0",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "WLM Plus 5.1",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Metering и utility",
+  "to_family": "Waves — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Neutron 5 Clipper",
+  "from_category": "Cleanup и restoration",
+  "from_family": "iZotope — очистка и реставрация",
+  "to_category": "Dynamics",
+  "to_family": "iZotope — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Neutron 5 Density",
+  "from_category": "Cleanup и restoration",
+  "from_family": "iZotope — очистка и реставрация",
+  "to_category": "Dynamics",
+  "to_family": "iZotope — динамика",
+  "confidence": "high"
+ },
+ {
+  "name": "Ozone 12 Vintage Tape",
+  "from_category": "Dynamics",
+  "from_family": "iZotope — динамика",
+  "to_category": "Saturation и color",
+  "to_family": "iZotope — сатурация и характер",
+  "confidence": "high"
+ },
+ {
+  "name": "Tonal Balance Control 3",
+  "from_category": "EQ и tone shaping",
+  "from_family": "iZotope — эквалайзеры",
+  "to_category": "Metering и utility",
+  "to_family": "iZotope — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Neutron 5",
+  "from_category": "EQ и tone shaping",
+  "from_family": "iZotope — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "iZotope — канальные и мастер-макросы",
+  "confidence": "high"
+ },
+ {
+  "name": "Neutron 5 Visual Mixer",
+  "from_category": "EQ и tone shaping",
+  "from_family": "iZotope — эквалайзеры",
+  "to_category": "Metering и utility",
+  "to_family": "iZotope — измерители и утилиты",
+  "confidence": "high"
+ },
+ {
+  "name": "Ozone 12 Low End Focus",
+  "from_category": "EQ и tone shaping",
+  "from_family": "iZotope — эквалайзеры",
+  "to_category": "Low-end processing",
+  "to_family": "iZotope — низ и фундамент",
+  "confidence": "high"
+ }
+]

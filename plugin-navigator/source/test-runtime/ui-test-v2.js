@@ -6,7 +6,7 @@ function ok(v,m){if(!v)throw new Error(m)}function q(s){const x=d.querySelector(
 async function run(){
   await wait(200);ok(d.title.includes('Plugin Navigator'),'title');
   const appDB=JSON.parse(q('#db').textContent);ok(/^\d+\.\d+\.\d+$/.test(appDB.version),'version');
-  ok(appDB.plugins.length===1544&&appDB.families.length===155&&appDB.sources.length===33&&appDB.chains.length===99,'catalog size');
+  ok(appDB.plugins.length===1544&&appDB.families.length===166&&appDB.sources.length===33&&appDB.chains.length===99,'catalog size');
   ok(appDB.markerLabels&&appDB.coverage.markers===1544&&appDB.plugins.every(p=>p.markers&&['simple','medium','complex'].includes(p.markers.level)&&['legend','golden','gem','workhorse'].includes(p.markers.status)),'markers 1544');
   ok(appDB.chains.every(c=>c.webAudit&&c.preflight&&c.steps.every(s=>s.settings.trim()&&s.necessity&&s.purpose&&s.condition&&s.skipWhen&&s.listenFor)),'web-audited chains');
   ok(!d.querySelector('#modeToggle')&&!d.querySelector('#moreModeToggle'),'no mode toggle');
