@@ -2766,5 +2766,517 @@
   "to_category": "Low-end processing",
   "to_family": "iZotope — низ и фундамент",
   "confidence": "high"
+ },
+ {
+  "name": "InPhase Live Mono",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase Live Stereo",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase LT Live Mono",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase LT Live Stereo",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase LT Mono",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase LT Stereo",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase Mono",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "InPhase Stereo",
+  "from_category": "Metering и utility",
+  "from_family": "Waves — измерители и утилиты",
+  "to_category": "Modulation и stereo",
+  "to_family": "Phase и time alignment",
+  "confidence": "high"
+ },
+ {
+  "name": "Sibilance Mono",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "Sibilance Stereo",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "Sibilance-Live Mono",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "Sibilance-Live Stereo",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "DeEsser Mono",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "DeEsser Stereo",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "RDeEsser Mono",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "RDeEsser Stereo",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "DeBreath Mono",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Cleanup и restoration",
+  "to_family": "Noise, breath и de-reverb",
+  "confidence": "high"
+ },
+ {
+  "name": "SPL De-Esser Dual-Band",
+  "from_category": "Dynamics",
+  "from_family": "Plugin Alliance — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-essers",
+  "confidence": "high"
+ },
+ {
+  "name": "Ozone 12 Spectral Shaper",
+  "from_category": "Dynamics",
+  "from_family": "iZotope — динамика",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-harsh и spectral repair",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_refinement",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Cleanup и restoration",
+  "to_family": "De-harsh и spectral repair",
+  "confidence": "high"
+ },
+ {
+  "name": "Vocal Rider Live Mono",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Dynamics",
+  "to_family": "Leveling, riders и upward compression",
+  "confidence": "high"
+ },
+ {
+  "name": "Vocal Rider Live Stereo",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Dynamics",
+  "to_family": "Leveling, riders и upward compression",
+  "confidence": "high"
+ },
+ {
+  "name": "Vocal Rider Mono",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Dynamics",
+  "to_family": "Leveling, riders и upward compression",
+  "confidence": "high"
+ },
+ {
+  "name": "Vocal Rider Stereo",
+  "from_category": "Channel strips и macros",
+  "from_family": "Waves — канальные и мастер-макросы",
+  "to_category": "Dynamics",
+  "to_family": "Leveling, riders и upward compression",
+  "confidence": "high"
+ },
+ {
+  "name": "Scheps Parallel Particles Mono",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Low-end processing",
+  "to_family": "Kick, bass и body processors",
+  "confidence": "high"
+ },
+ {
+  "name": "Scheps Parallel Particles Stereo",
+  "from_category": "Dynamics",
+  "from_family": "Waves — динамика",
+  "to_category": "Low-end processing",
+  "to_family": "Kick, bass и body processors",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Bass Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Bass Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Bass Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Guitars Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "JJP-Guitars Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Guitars Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "CLA Guitars Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "EKramer BA Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "EKramer BA Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "EKramer GT Mono/Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "EKramer GT Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Channel strips и macros",
+  "to_family": "Instrument-specific macros",
+  "confidence": "high"
+ },
+ {
+  "name": "Kramer HLS Mono",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Waves — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Современные универсальные strips",
+  "confidence": "high"
+ },
+ {
+  "name": "Kramer HLS Stereo",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Waves — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Современные универсальные strips",
+  "confidence": "high"
+ },
+ {
+  "name": "MaxxBass Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Low-end processing",
+  "to_family": "Subharmonic и psychoacoustic bass",
+  "confidence": "high"
+ },
+ {
+  "name": "MaxxBass Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Low-end processing",
+  "to_family": "Subharmonic и psychoacoustic bass",
+  "confidence": "high"
+ },
+ {
+  "name": "RBass Mono",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Low-end processing",
+  "to_family": "Subharmonic и psychoacoustic bass",
+  "confidence": "high"
+ },
+ {
+  "name": "RBass Stereo",
+  "from_category": "Guitar и bass rigs",
+  "from_family": "Waves — гитара и бас",
+  "to_category": "Low-end processing",
+  "to_family": "Subharmonic и psychoacoustic bass",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Phatter Mono",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Kick, bass и body processors",
+  "confidence": "high"
+ },
+ {
+  "name": "OneKnob Phatter Stereo",
+  "from_category": "Creative FX и sound design",
+  "from_family": "Waves — креативные FX",
+  "to_category": "Low-end processing",
+  "to_family": "Kick, bass и body processors",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_boom",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Low-end processing",
+  "to_family": "Kick, bass и body processors",
+  "confidence": "high"
+ },
+ {
+  "name": "Morphoder Mono",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Vocal pitch, formant и resynthesis",
+  "confidence": "high"
+ },
+ {
+  "name": "Morphoder Mono/Stereo",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Vocal pitch, formant и resynthesis",
+  "confidence": "high"
+ },
+ {
+  "name": "Morphoder Stereo",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Vocal pitch, formant и resynthesis",
+  "confidence": "high"
+ },
+ {
+  "name": "OVox Mono/Stereo",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Vocal pitch, formant и resynthesis",
+  "confidence": "high"
+ },
+ {
+  "name": "OVox Stereo",
+  "from_category": "Modulation и stereo",
+  "from_family": "Waves — модуляция и стерео",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Vocal pitch, formant и resynthesis",
+  "confidence": "high"
+ },
+ {
+  "name": "Berzerk Distortion Mono",
+  "from_category": "Saturation и color",
+  "from_family": "Waves — сатурация и характер",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Modular и multi-FX",
+  "confidence": "high"
+ },
+ {
+  "name": "Berzerk Distortion Stereo",
+  "from_category": "Saturation и color",
+  "from_family": "Waves — сатурация и характер",
+  "to_category": "Creative FX и sound design",
+  "to_family": "Modular и multi-FX",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_masterdesk",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Bus и mastering finishers",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_masterdesk Pro",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Bus и mastering finishers",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_masterdesk True Peak",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Bus и mastering finishers",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_boom V3",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Low-end processing",
+  "to_family": "Kick, bass и body processors",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_console AMEK 200",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Console channel strips",
+  "confidence": "high"
+ },
+ {
+  "name": "Swivel Audio HitStrip",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Console channel strips",
+  "confidence": "high"
+ },
+ {
+  "name": "Noveltech Vocal Enhancer",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Vocal chains",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_enhancer",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Channel strips и macros",
+  "to_family": "Современные универсальные strips",
+  "confidence": "high"
+ },
+ {
+  "name": "SPL BiG",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Modulation и stereo",
+  "to_family": "Doubling и widening",
+  "confidence": "high"
+ },
+ {
+  "name": "bx_shredspread",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Modulation и stereo",
+  "to_family": "M/S, stereo matrix и mono control",
+  "confidence": "high"
+ },
+ {
+  "name": "Noveltech Character",
+  "from_category": "EQ и tone shaping",
+  "from_family": "Plugin Alliance — эквалайзеры",
+  "to_category": "Saturation и color",
+  "to_family": "Harmonic enhancers",
+  "confidence": "high"
  }
 ]

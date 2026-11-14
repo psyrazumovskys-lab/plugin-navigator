@@ -1,23 +1,23 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.15.2",
+  "version": "3.15.3",
   "released": "2026-10-17",
   "notes": [
-    "единая база: все 1544 карточки в одном состоянии, без деления на «авто» и «курируемые»",
-    "346 карточек перенесены в свои категории: Waves creative, surround-блок, гитарные усилители и точечные ошибки",
-    "исправлены семейства: 30 затронуто, 24 новых, всего 166; категория Creative FX больше не свалка",
+    "64 карточки перенесены: 54 компонента Mono/Stereo/Live вернулись к своим базовым продуктам, 10 не-эквалайзеров убраны из EQ",
+    "категории после правки: Dynamics 300, EQ 214, Channel 173, Metering 143, Cleanup 65, Low-end 38, Guitar 121",
+    "все 1544 карточки сохранены, 166 семейств, ни одно семейство не лежит в двух категориях",
     "сохранены 22 этапа, 99 цепочек, единый интерфейс и откат на предыдущую версию",
-    "обновление с 3.15.1 срабатывает: версия канала 3.15.2 выше установленной"
+    "обновление с 3.15.2 срабатывает: версия канала 3.15.3 выше установленной"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.15.2_Windows_x64.zip",
-      "size": 6937145,
-      "sha256": "b2550865895b3cf79f6186a5ef6b46f072aba6a42cc9abfcc7ced2e6d83408ac",
-      "url": "https://drive.google.com/uc?export=download&id=10mRJkhAQUdeQ4R_3CLjKhbfTlhADmjA5"
+      "name": "Plugin_Navigator_Full_v3.15.3_Windows_x64.zip",
+      "size": 6939566,
+      "sha256": "2eb01dbff20cd48fa8d31ebbf63705b6fcb42e9f0a5cacf22646e1bfe76b790d",
+      "url": "https://drive.google.com/uc?export=download&id=1-tbwmUNKORz5wfy4_JNWIGu1Hvv47mEe"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1o_jDm76QvpXDuRaLaeYqEL6yuXB5toYb"
+  "downloadPage": "https://drive.google.com/drive/folders/1pHAPS91XXHdy4_ToJc87Z5HBCMEtWFU2"
 }
