@@ -56,7 +56,7 @@ assert '<details' in html and '<summary' in html
 assert 'expandedChains:new Set()' in script and 'data-expand-chain' in script and 'data-collapse-chain' in script
 assert 'function sessionView' in script and 'SESSION_CHECKS' in script and 'data-check' in script and 'pn-session-checks' in script
 assert "kind:'base'" in script and "kind:'conditional'" in script and 'sessionProgressLabel' in script and 'baseDone' in script
-assert 'SESSION_LEADS' in script and 'sessionLead' in script and 'Главный элемент' in script and "title:'Панорама: универсальная карта'" in script
+assert 'SESSION_LEADS' in script and 'sessionLead' in script and 'Главный элемент' in script and "title:'Панорама и Imager: универсальная карта'" in script
 # 3.18.0: универсальная панорама — 10 сценариев, 20 инструментов, гитары 2/3/4.
 assert 'function panMemoHTML' in script and 'const PAN_GENRES' in script
 for genre in ['universal','rock','metal','pop','hiphop','electronic','jazz','latin','country','speech']:
@@ -66,9 +66,13 @@ assert 'id="panGenre"' in script and 'data-pan-role=' in script and "pn-pan-styl
 assert 'data-pan-view="audience"' in script and 'data-pan-view="drummer"' in script
 assert 'data-pan-gtr=' in script and "pn-pan-gtr" in script and "panHideOff" in script
 assert '20 инструментов' in script and 'pan-rules' in script and '6 красных флагов' in script
+assert 'IMAGER_MODES' in script and 'data-imager-mode' in script and 'pn-imager-mode' in script
+assert 'Stereoize' in script and 'Mode II' in script and 'Ниже 120 Гц' in script
+assert 'трек > +0.3, микс > +0.5' in script and '.imager-table{' in style
 assert 'data-open-guide="pan"' in script and '.pan-map{' in style and '.pan-dot{' in style and '.pan-rules{' in style
 assert '.pan-group{' in style and '.pan-genre{' in style and '.pan-row.off{' in style
 assert '.pan-reaper{' in style and '.pan-hide{' in style and 'Project settings → Advanced' in script
+assert '.pan-imager{' in style and '.imager-table{' in style and '.imager-rules{' in style
 assert "id:'setup'" in script and 'Рабочий уровень — Clip Gain' in script and 'Clip Gain внутри источника' in script
 # 3.7.2: окно выбора плагина — весь каталог, фильтры каталога, замены в шаге и в визарде
 assert 'function pickerHTML' in script and 'function pluginStages' in script and 'function attachPicker' in script

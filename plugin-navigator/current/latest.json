@@ -1,24 +1,25 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.18.0",
+  "version": "3.19.0",
   "released": "2026-10-17",
   "notes": [
-    "10 сценариев панорамы: универсальный, рок, металл, поп, хип-хоп/R&B, электроника, джаз, Latin/reggaeton, кантри/фолк, речь/подкаст",
-    "20 инструментов и групп: барабаны, перкуссия, бас/808, гитары, клавиши, струнные, духовые, лид, бэки, ад-либы и FX",
-    "ритм-гитары: 2 дубля, 3 дорожки L/C/R или 4 дубля; центральная дорожка — отдельная партия, а не копия",
-    "для речи и других сценариев лишние инструменты можно скрыть кнопкой «Скрыть неиспользуемые»",
-    "памятка REAPER: pan law, stereo/dual pan, mono и width; 6 правил, 6 флагов, гайд и источники",
-    "22 этапа, 99 цепочек и 1544 карточки не изменены; откат на 3.17.0 остаётся в «О программе»"
+    "Imager рядом с панорамой: 4 режима ширины — выключен, естественно, широко, очень широко",
+    "таблица ширины по источникам: оверхэды, room, гитары, клавиши, пэды, струнные, бэки, ад-либы и FX",
+    "kick, snare, bass, 808 и лид-вокал — только mono; ниже 120 Гц ширина не поднимается",
+    "Stereoize только для моно-источника: Mode II, Width 50–60%; master 0–5% и без Stereoize",
+    "проверка корреляции: трек > +0.3, микс > +0.5; после каждого шага — mono",
+    "сверка с источниками уточнила цифры: ритм-гитары 80, акустика 50, перкуссия 45, томы уже",
+    "10 сценариев, 20 инструментов, 22 этапа, 99 цепочек и 1544 карточки не изменены; откат на 3.18.0 остаётся в «О программе»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.18.0_Windows_x64.zip",
-      "size": 6947357,
-      "sha256": "5eb5a60474e6d028bf8906969032d51126d36fa83808016311068a7cade34775",
-      "url": "https://drive.google.com/uc?export=download&id=1MHZtaiRMjDKNRAnhtJOkXBJ6aWCHwrTx"
+      "name": "Plugin_Navigator_Full_v3.19.0_Windows_x64.zip",
+      "size": 6949496,
+      "sha256": "6a9abb4feb7f845d6ca8279a2122ce6017553bc6d3760079abd01f07e9a4f2ca",
+      "url": "https://drive.google.com/uc?export=download&id=141xNYG_UAimgkQ7iM2yM_B_ibkpwKPHk"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/14qTTV_qFOCF0tdujaRW8IU0JPygzYb65"
+  "downloadPage": "https://drive.google.com/drive/folders/1xJYvxEIT0wl6oZzsa_gzlKy4vI9AxbuB"
 }
