@@ -21,10 +21,12 @@ async function run(){
   q('[data-check="setup"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).setup==='done','session setup persisted');
   q('[data-check="song"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).song==='done','session done persisted');
   change('#sessionLead','Lead Vocal');ok(JSON.parse(w.localStorage.getItem('pn-session-lead'))==='Lead Vocal','session lead persisted');
-  // 3.16.0: панорама — карта, два тумблера, дефолты металл/от зрителя.
-  has('Панорама: рок и металл');ok(d.querySelectorAll('.pan-dot').length===20,'pan map dots');
-  ok(q('[data-pan-style="metal"]').getAttribute('aria-pressed')==='true','metal is default');ok(q('[data-pan-view="audience"]').getAttribute('aria-pressed')==='true','audience is default');
-  q('[data-pan-style="rock"]').click();await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-style'))==='rock','pan style persisted');ok(q('[data-pan-style="rock"]').getAttribute('aria-pressed')==='true','rock pressed');has('Рок · 80');
+  // 3.17.0: универсальная панорама — 9 жанров, 20 инструментов, дефолт «Универсальная».
+  has('Панорама: универсальная карта');ok(d.querySelectorAll('.pan-row').length===20,'20 instrument rows');ok(d.querySelectorAll('.pan-dot').length===33,'universal map dots');
+  ok(q('#panGenre').value==='universal','universal is default');ok(q('[data-pan-view="audience"]').getAttribute('aria-pressed')==='true','audience is default');
+  change('#panGenre','metal');await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-style'))==='metal','pan genre persisted');has('Металл:');ok(d.querySelectorAll('.pan-row.off').length===1,'metal hides sub');
+  change('#panGenre','speech');await wait(40);has('Речь / подкаст');ok(d.querySelectorAll('.pan-row.off').length===16,'speech hides drums and melodic tools');
+  change('#panGenre','orchestral');await wait(40);has('Оркестр / кино');has('Посадка важнее пар');
   q('[data-pan-view="drummer"]').click();await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-view'))==='drummer','pan view persisted');ok(q('[data-pan-view="drummer"]').getAttribute('aria-pressed')==='true','drummer pressed');has('От барабанщика: хэт слева');
   q('[data-open-guide="pan"]').click();await wait(40);has('Панорама и стерео');click('[data-view="session"]');
 
