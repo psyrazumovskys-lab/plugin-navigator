@@ -1,24 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.17.0",
+  "version": "3.18.0",
   "released": "2026-10-17",
   "notes": [
-    "пункт «Панорама» стал универсальной картой: 9 сценариев — от рока и металла до попа, хип-хопа, электроники, джаза, оркестра и речи",
+    "10 сценариев панорамы: универсальный, рок, металл, поп, хип-хоп/R&B, электроника, джаз, Latin/reggaeton, кантри/фолк, речь/подкаст",
     "20 инструментов и групп: барабаны, перкуссия, бас/808, гитары, клавиши, струнные, духовые, лид, бэки, ад-либы и FX",
-    "центр общий для всех жанров: kick, snare, bass, 808 и lead vocal; жанр меняет ширину, перспектива — сторону хэта и тома",
-    "лишние для выбранного жанра инструменты честно помечены «не используется», а не спрятаны",
-    "6 правил, 6 красных флагов, гайд «Панорама и стерео» и ссылки на источники; выбор сохраняется в резервной копии",
-    "22 этапа, 99 цепочек и 1544 карточки не изменены; откат на 3.16.0 остаётся в «О программе»"
+    "ритм-гитары: 2 дубля, 3 дорожки L/C/R или 4 дубля; центральная дорожка — отдельная партия, а не копия",
+    "для речи и других сценариев лишние инструменты можно скрыть кнопкой «Скрыть неиспользуемые»",
+    "памятка REAPER: pan law, stereo/dual pan, mono и width; 6 правил, 6 флагов, гайд и источники",
+    "22 этапа, 99 цепочек и 1544 карточки не изменены; откат на 3.17.0 остаётся в «О программе»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.17.0_Windows_x64.zip",
-      "size": 6946042,
-      "sha256": "6ac4fd6c80b314f4e1f91ed5840957ab922125ae9cd2e94a15d3b442a1c5143e",
-      "url": "https://drive.google.com/uc?export=download&id=1mNCcuEqJRIjdUw0LShW8WTCr9sp7Cmq4"
+      "name": "Plugin_Navigator_Full_v3.18.0_Windows_x64.zip",
+      "size": 6947357,
+      "sha256": "5eb5a60474e6d028bf8906969032d51126d36fa83808016311068a7cade34775",
+      "url": "https://drive.google.com/uc?export=download&id=1MHZtaiRMjDKNRAnhtJOkXBJ6aWCHwrTx"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1gM4QA4IydNSrzNMmpa1N22p5KyGduipq"
+  "downloadPage": "https://drive.google.com/drive/folders/14qTTV_qFOCF0tdujaRW8IU0JPygzYb65"
 }

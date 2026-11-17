@@ -21,12 +21,17 @@ async function run(){
   q('[data-check="setup"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).setup==='done','session setup persisted');
   q('[data-check="song"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).song==='done','session done persisted');
   change('#sessionLead','Lead Vocal');ok(JSON.parse(w.localStorage.getItem('pn-session-lead'))==='Lead Vocal','session lead persisted');
-  // 3.17.0: универсальная панорама — 9 жанров, 20 инструментов, дефолт «Универсальная».
+  // 3.18.0: универсальная панорама — 10 сценариев, 20 инструментов, гитары 2/3/4.
   has('Панорама: универсальная карта');ok(d.querySelectorAll('.pan-row').length===20,'20 instrument rows');ok(d.querySelectorAll('.pan-dot').length===33,'universal map dots');
-  ok(q('#panGenre').value==='universal','universal is default');ok(q('[data-pan-view="audience"]').getAttribute('aria-pressed')==='true','audience is default');
+  ok(q('#panGenre').value==='universal','universal is default');ok(q('#panGenre').options.length===10,'10 genres');ok(q('[data-pan-gtr="2"]').getAttribute('aria-pressed')==='true','2 guitar tracks is default');ok(q('[data-pan-view="audience"]').getAttribute('aria-pressed')==='true','audience is default');
   change('#panGenre','metal');await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-style'))==='metal','pan genre persisted');has('Металл:');ok(d.querySelectorAll('.pan-row.off').length===1,'metal hides sub');
   change('#panGenre','speech');await wait(40);has('Речь / подкаст');ok(d.querySelectorAll('.pan-row.off').length===16,'speech hides drums and melodic tools');
-  change('#panGenre','orchestral');await wait(40);has('Оркестр / кино');has('Посадка важнее пар');
+  change('#panGenre','latin');await wait(40);has('Latin / reggaeton');has('Дембоу и перрео');ok(d.querySelectorAll('.pan-row.off').length===0,'latin uses all rows');
+  change('#panGenre','country');await wait(40);has('Кантри / фолк');has('Акустика шире электрики');ok(d.querySelectorAll('.pan-row.off').length===1,'country hides sub');
+  q('[data-pan-gtr="3"]').click();await wait(40);has('3 дорожки: L, C, R');ok(q('[data-pan-role="rhythm"]').querySelectorAll('.pan-dot').length===3,'3 guitar dots');ok(JSON.parse(w.localStorage.getItem('pn-pan-gtr'))===3,'3 guitar tracks persisted');
+  q('[data-pan-gtr="4"]').click();await wait(40);has('4 дубля: две пары');ok(q('[data-pan-role="rhythm"]').querySelectorAll('.pan-dot').length===4,'4 guitar dots');ok(JSON.parse(w.localStorage.getItem('pn-pan-gtr'))===4,'4 guitar tracks persisted');
+  q('#panHideOff').click();await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-hide-off'))===true,'hide unused persisted');ok(!d.querySelector('[data-pan-role="sub"]'),'unused sub hidden');has('Показать неиспользуемые');
+  q('#panHideOff').click();await wait(40);ok(d.querySelectorAll('.pan-row.off').length===1,'unused returns');
   q('[data-pan-view="drummer"]').click();await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-view'))==='drummer','pan view persisted');ok(q('[data-pan-view="drummer"]').getAttribute('aria-pressed')==='true','drummer pressed');has('От барабанщика: хэт слева');
   q('[data-open-guide="pan"]').click();await wait(40);has('Панорама и стерео');click('[data-view="session"]');
 
