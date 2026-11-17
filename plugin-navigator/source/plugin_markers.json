@@ -11354,6 +11354,239 @@
         "swiss"
       ],
       "basis": "LANDR Mastering Plugin — однооконный мастер с ИИ-анализом и ручной доводкой: рабочих ручек немного, но это не «одна кнопка»; универсальный инструмент для регулярного мастеринга."
+    },
+    "DeNoise 3": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "AI Automatic mode без профиля шума и Manual с профилем; M/S и Solo Noise — официальные возможности Acoustica 8"
+    },
+    "DeHum 3": {
+      "level": "medium",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Automatic, Precision и Notch режимы; 50/60 Hz, гармоники, odd harmonics и адаптивность по руководству Acoustica 8"
+    },
+    "DeClick 3": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Три алгоритма — de-clicker, de-crackler и dethump; отдельные sensitivity и click/thump controls по руководству Acoustica 8"
+    },
+    "DeClip 3": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Восстанавливает клиппированные пики, Detect с запасом 12 dB и Quality по официальному руководству"
+    },
+    "DeVerberate 3": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "AI Voice mode, Other mode с reverb time/level и Early Reflections Filter; только Ultimate"
+    },
+    "DeFilter": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Автоматическая коррекция тона, comb filtering и резонансов с target profiles и emphasis curve; только Ultimate"
+    },
+    "DeEss:Dialogue": {
+      "level": "simple",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Частотно-избирательный de-esser для речи с Threshold, Reduction, Tame и Channel Linking"
+    },
+    "DePlosive:Dialogue": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "AI-подавление плаозивов с sensitivity curve и Noise Floor"
+    },
+    "DeWind:Dialogue": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "AI-удаление ветра из речи с настраиваемой чувствительностью по полосам"
+    },
+    "DeRustle:Dialogue": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "AI-удаление rustle и микрофонных bump-шумов у lavalier"
+    },
+    "DeBuzz:Dialogue": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [],
+      "basis": "AI-удаление buzz и AC-гула из диалога"
+    },
+    "DeClick:Dialogue": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [],
+      "basis": "Специализированный de-clicker для щелчков рта с Detection Frequency"
+    },
+    "DeBird": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Узкий AI-инструмент удаления птичьего пения; редкая задача, поэтому скрытая жемчужина"
+    },
+    "Extract:Dialogue 2": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Раздельные Voice/Noise/Reverb слайдеры и sensitivity — главное обновление Acoustica 8"
+    },
+    "Remix": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "AI-разделение микса на Vocals, Piano, Bass, Drums и Other"
+    },
+    "Remix:Drums": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Шесть барабанных стемов и multi-channel outputs в AAX/VST3"
+    },
+    "DeBleed:Drums": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "AI-удаление mic bleed с Drum Type, Trigger Threshold, Floor и Sensitivity"
+    },
+    "Equalize 2": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "pro",
+        "swiss"
+      ],
+      "basis": "До 12 полос, slope 3–120 dB/oct, minimum/linear/mixed phase и per-band channel mode"
+    },
+    "Dynamics": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Полный компрессор с auto-release, hold, look-ahead latency, channel linking и mix"
+    },
+    "Multiband Dynamics": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Четыре полосы, linear/mixed phase, настраиваемые кроссоверы и per-band dynamics"
+    },
+    "Limit": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Двухступенчатый brickwall limiter с pre-compressor, look-ahead и oversampling"
+    },
+    "Dither": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Dither с noise shaping, target resolution и настройкой filter length"
+    },
+    "Verberate 2": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Vivid Hall и Legacy Hall, раздельные ER/tail, decay editor и output EQ"
+    },
+    "Verberate Immersive 2": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "3D-паннеры для dry/ER/reverb и поддержка до 7.1.6/9.1.6; только Ultimate"
+    },
+    "Convolve": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Конволюционный реверб с Mono, Parallel и Matrix true-stereo topology"
+    },
+    "Multiply 2": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Хорус до шести голосов с phase-randomizing фильтром, AM/FM и EQ"
+    },
+    "Vitalize": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Гармонический presence/sparkle без EQ-подъёма; Dry и Vitalize levels"
+    },
+    "Phono Filter": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "RIAA и PCM emphasis/de-emphasis с time constants T1/T2/T3"
+    },
+    "Acoustica ARA2": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Полный clip editor Acoustica внутри ARA2-совместимой DAW"
+    },
+    "Link": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "AAX-мост Pro Tools ↔ Acoustica через AudioSuite и Render"
     }
   }
 }

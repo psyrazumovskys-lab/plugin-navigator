@@ -52,6 +52,7 @@ def main() -> int:
         "limiter", "clipper", "compressor", "compressors", "equalizer", "eq", "reverb", "delay",
         "chorus", "saturation", "saturator", "gate", "expander", "de-esser", "deesser",
         "filter", "meter", "analyzer", "analyser", "tape", "drive", "distortion", "phaser",
+        "dither", "dynamics", "limit", "convolve", "remix", "vitalize", "equalize",
     }
     plugin_names = {
         p["name"].casefold() for p in DB["plugins"]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "standard": "Единая глубина для всех 1544 плагинов (решение пользователя, 10.11.2026): settings 3+, fullDescription, whyChoose, bestFor/notFor, placement/routing, official links. Статусы рецептов честные: family-informed starting points, факты — из официальных руководств.",
+ "standard": "Единая глубина для всех 1574 плагинов (решение пользователя, 10.11.2026): settings 3+, fullDescription, whyChoose, bestFor/notFor, placement/routing, official links. Статусы рецептов честные: family-informed starting points, факты — из официальных руководств.",
  "plugins": {
   "Q1 Mono": {
    "official": {

@@ -6,8 +6,8 @@ function ok(v,m){if(!v)throw new Error(m)}function q(s){const x=d.querySelector(
 async function run(){
   await wait(200);ok(d.title.includes('Plugin Navigator'),'title');
   const appDB=JSON.parse(q('#db').textContent);ok(/^\d+\.\d+\.\d+$/.test(appDB.version),'version');
-  ok(appDB.plugins.length===1544&&appDB.families.length===166&&appDB.sources.length===33&&appDB.chains.length===99,'catalog size');
-  ok(appDB.markerLabels&&appDB.coverage.markers===1544&&appDB.plugins.every(p=>p.markers&&['simple','medium','complex'].includes(p.markers.level)&&['legend','golden','gem','workhorse'].includes(p.markers.status)),'markers 1544');
+  ok(appDB.plugins.length===1574&&appDB.families.length===167&&appDB.sources.length===33&&appDB.chains.length===99,'catalog size');
+  ok(appDB.markerLabels&&appDB.coverage.markers===1574&&appDB.plugins.every(p=>p.markers&&['simple','medium','complex'].includes(p.markers.level)&&['legend','golden','gem','workhorse'].includes(p.markers.status)),'markers 1574');
   ok(appDB.chains.every(c=>c.webAudit&&c.preflight&&c.steps.every(s=>s.settings.trim()&&s.necessity&&s.purpose&&s.condition&&s.skipWhen&&s.listenFor)),'web-audited chains');
   ok(!d.querySelector('#modeToggle')&&!d.querySelector('#moreModeToggle'),'no mode toggle');
   ok(d.querySelectorAll('#bottomNav button').length===5&&q('#bottomNav').textContent.includes('Ещё'),'mobile bottom nav');
@@ -21,7 +21,7 @@ async function run(){
   q('[data-check="setup"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).setup==='done','session setup persisted');
   q('[data-check="song"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).song==='done','session done persisted');
   change('#sessionLead','Lead Vocal');ok(JSON.parse(w.localStorage.getItem('pn-session-lead'))==='Lead Vocal','session lead persisted');
-  // 3.19.0: панорама + Imager — 10 сценариев, 20 инструментов, гитары 2/3/4, 4 режима ширины.
+  // 3.20.0: Acon Digital Acoustica 8 Ultimate; панорама + Imager — 10 сценариев, 20 инструментов, гитары 2/3/4, 4 режима ширины.
   has('Панорама и Imager: универсальная карта');ok(d.querySelectorAll('.pan-row').length===20,'20 instrument rows');ok(d.querySelectorAll('.pan-dot').length===33,'universal map dots');ok(d.querySelectorAll('.imager-table tbody tr').length===9,'imager rows');ok(d.querySelectorAll('[data-imager-mode]').length===4,'4 imager modes');
   ok(q('#panGenre').value==='universal','universal is default');ok(q('#panGenre').options.length===10,'10 genres');ok(q('[data-pan-gtr="2"]').getAttribute('aria-pressed')==='true','2 guitar tracks is default');ok(q('[data-pan-view="audience"]').getAttribute('aria-pressed')==='true','audience is default');
   change('#panGenre','metal');await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-style'))==='metal','pan genre persisted');has('Металл:');ok(d.querySelectorAll('.pan-row.off').length===1,'metal hides sub');

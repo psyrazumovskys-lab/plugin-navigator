@@ -48,13 +48,13 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "Imager рядом с панорамой: 4 режима ширины — выключен, естественно, широко, очень широко",
-    "таблица ширины по источникам: оверхэды, room, гитары, клавиши, пэды, струнные, бэки, ад-либы и FX",
-    "kick, snare, bass, 808 и лид-вокал — только mono; ниже 120 Гц ширина не поднимается",
-    "Stereoize только для моно-источника: Mode II, Width 50–60%; master 0–5% и без Stereoize",
-    "проверка корреляции: трек > +0.3, микс > +0.5; после каждого шага — mono",
-    "сверка с источниками уточнила цифры: ритм-гитары 80, акустика 50, перкуссия 45, томы уже",
-    "10 сценариев, 20 инструментов, 22 этапа, 99 цепочек и 1544 карточки не изменены; откат на 3.18.0 остаётся в «О программе»",
+    "Acon Digital Acoustica 8 Ultimate: 30 отдельных продуктов — полные карточки, как у остальных",
+    "214 ручек и 114 стартовых значений; названия параметров сверены с официальным руководством Acoustica 8",
+    "Restoration Suite 3, DeVerberate 3, DeFilter, Dialogue Cleaning, Extract:Dialogue 2, Remix и Remix:Drums, DeBleed:Drums",
+    "Equalize 2, Dynamics, Multiband Dynamics, Limit, Dither, Verberate 2 и Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, ARA2 и Link",
+    "1574 плагина, 167 семейств, 33 источника, 99 цепочек; «N из 1574» в интерфейсе",
+    "сводные бандлы не дублируются; редакторные модули Acoustica в каталог не входят",
+    "откат на предыдущую версию 3.19.0 остаётся в «О программе → Мои данные»",
 ]
 
 
@@ -175,7 +175,7 @@ def main() -> int:
 
         exe_hash = sha256(versioned_exe)
         html_hash = sha256(html)
-        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- Imager рядом с панорамой: 4 режима ширины — выключен, естественно, широко, очень широко;\n- таблица ширины: оверхэды, room, гитары, клавиши, пэды, струнные, бэки, ад-либы и FX;\n- kick, snare, bass, 808 и лид-вокал — только mono; ниже 120 Гц ширина не поднимается;\n- Stereoize только для моно-источника: Mode II, Width 50–60%; master 0–5% и без Stereoize;\n- корреляция: трек > +0.3, микс > +0.5; после каждого шага — mono;\n- сверка с источниками уточнила цифры: ритм-гитары 80, акустика 50, перкуссия 45, томы уже;\n- 10 сценариев, 20 инструментов, 22 этапа, 99 цепочек и 1544 карточки не изменены;\n- откат на предыдущую версию 3.18.0 остаётся в «О программе → Мои данные».\n\n"""
+        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- Acon Digital Acoustica 8 Ultimate: 30 отдельных продуктов, без сводных бандлов;\n- полные карточки: официальная страница, описание, место в цепочке, маркеры, стартовые настройки;\n- 214 ручек и 114 стартовых значений; названия сверены с руководством Acoustica 8;\n- 7 инструментов для диалога, Restoration Suite 3, DeVerberate 3, DeFilter, Extract:Dialogue 2;\n- Remix, Remix:Drums, DeBleed:Drums, Equalize 2, Dynamics, Multiband, Limit, Dither;\n- Verberate 2 и Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, ARA2 и Link;\n- 1574 плагина, 167 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.19.0 остаётся в «О программе → Мои данные».\n\n"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()

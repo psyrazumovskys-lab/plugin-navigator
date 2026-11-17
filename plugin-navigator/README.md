@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.19.0** — 17 октября 2026.
+**Актуальная версия: 3.20.0** — 17 октября 2026.
 
 ## Структура папки
 
@@ -13,16 +13,26 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.19.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.20.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.19.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.19.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.20.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.20.0_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+## Новое в 3.20.0 — Acon Digital Acoustica 8 Ultimate: 30 продуктов
+
+- **Вся редакция Ultimate, без сводных бандлов.** Добавлены 30 отдельных продуктов: 4 модуля Restoration Suite 3, DeVerberate 3, DeFilter, 7 инструментов для диалога, Extract:Dialogue 2, Remix, Remix:Drums, DeBleed:Drums, Equalize 2, Dynamics, Multiband Dynamics, Limit, Dither, Verberate 2, Verberate Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, Acoustica ARA2 и Link.
+- **Полные карточки, как у остальных.** У каждого продукта официальная help-страница Acon Digital, полное описание, «почему выбрать», кому подходит и не подходит, место в цепочке и routing, маркеры, слой «простым языком», 4 стартовые настройки и карта конкретного продукта.
+- **214 ручек и 114 стартовых значений.** Названия параметров, режимы и диапазоны сверены с официальным руководством Acoustica 8: Automatic/Manual у DeNoise 3, три режима DeHum 3, crackle/click/thump у DeClick 3, Voice/Other у DeVerberate 3, Learn/Target у DeFilter, topology у Convolve, 3D-паннеры у Verberate Immersive 2 и т. д.
+- **Честные категории.** DeBleed:Drums стоит в «Cleanup и restoration» (удаляет mic bleed), Remix и Remix:Drums — в «Creative FX и sound design». Сводные Restoration Suite 3, Mix & Mastering и Dialogue Cleaning не добавлялись, чтобы не дублировать отдельные продукты. Редакторные модули Acoustica (Rotate Phase, Normalise, Echo, Chorus, Modulate, Time Stretch, Transpose, Harmonise) — не плагины и в каталог не входят.
+- **Счётчики.** 1574 плагина, 167 семейств, 33 источника, 99 цепочек; «N из 1574» в интерфейсе. 379 точных страниц продуктов и 16 вендорских manual-хабов.
+- **Проверено.** 16 python-тестов и 6 node-тестов, включая новый аудит Acon-слоя: 30 карточек, 214 ручек, 120 рецептов, совпадение всех стартовых значений с картой продукта.
+- **Откат.** Предыдущая версия 3.19.0 — коммит `bef152b`, папка Google Drive `1xJYvxEIT0wl6oZzsa_gzlKy4vI9AxbuB`.
 
 ## Новое в 3.19.0 — Imager и сверка с рекомендациями
 

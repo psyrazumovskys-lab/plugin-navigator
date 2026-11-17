@@ -1,25 +1,25 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.19.0",
+  "version": "3.20.0",
   "released": "2026-10-17",
   "notes": [
-    "Imager рядом с панорамой: 4 режима ширины — выключен, естественно, широко, очень широко",
-    "таблица ширины по источникам: оверхэды, room, гитары, клавиши, пэды, струнные, бэки, ад-либы и FX",
-    "kick, snare, bass, 808 и лид-вокал — только mono; ниже 120 Гц ширина не поднимается",
-    "Stereoize только для моно-источника: Mode II, Width 50–60%; master 0–5% и без Stereoize",
-    "проверка корреляции: трек > +0.3, микс > +0.5; после каждого шага — mono",
-    "сверка с источниками уточнила цифры: ритм-гитары 80, акустика 50, перкуссия 45, томы уже",
-    "10 сценариев, 20 инструментов, 22 этапа, 99 цепочек и 1544 карточки не изменены; откат на 3.18.0 остаётся в «О программе»"
+    "Acon Digital Acoustica 8 Ultimate: 30 отдельных продуктов — полные карточки, как у остальных",
+    "214 ручек и 114 стартовых значений; названия параметров сверены с официальным руководством Acoustica 8",
+    "Restoration Suite 3, DeVerberate 3, DeFilter, Dialogue Cleaning, Extract:Dialogue 2, Remix и Remix:Drums, DeBleed:Drums",
+    "Equalize 2, Dynamics, Multiband Dynamics, Limit, Dither, Verberate 2 и Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, ARA2 и Link",
+    "1574 плагина, 167 семейств, 33 источника, 99 цепочек; «N из 1574» в интерфейсе",
+    "сводные бандлы не дублируются; редакторные модули Acoustica в каталог не входят",
+    "откат на предыдущую версию 3.19.0 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.19.0_Windows_x64.zip",
-      "size": 6949496,
-      "sha256": "6a9abb4feb7f845d6ca8279a2122ce6017553bc6d3760079abd01f07e9a4f2ca",
-      "url": "https://drive.google.com/uc?export=download&id=141xNYG_UAimgkQ7iM2yM_B_ibkpwKPHk"
+      "name": "Plugin_Navigator_Full_v3.20.0_Windows_x64.zip",
+      "size": 7050749,
+      "sha256": "fbd88c7a74b61c4968808a16a8e57e005a9a7a49ada523e891da2a76ee5ddde6",
+      "url": "https://drive.google.com/uc?export=download&id=1SDsHBmjC1CGlw2V1wZ4vJrGY1DCyY1iu"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1xJYvxEIT0wl6oZzsa_gzlKy4vI9AxbuB"
+  "downloadPage": "https://drive.google.com/drive/folders/1d5FFNLhJ94XhOIeZ-GE95RIT-jzJfrPw"
 }

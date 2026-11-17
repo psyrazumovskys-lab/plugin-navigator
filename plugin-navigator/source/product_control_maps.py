@@ -758,3 +758,8 @@ EXTRA_INFORMED_NAMES = {
     'Bettermaker Stereo Limiter', 'Bettermaker Mastering EQ', 'Bettermaker EQ232',
 }
 EXTRA_INFORMED_NAMES |= GENERIC_PRODUCT_INFORMED_NAMES
+
+
+# Acon Digital Acoustica 8 Ultimate product maps.
+from acoustica_controls import ACOUSTICA_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(ACOUSTICA_PRODUCT_CONTROLS)

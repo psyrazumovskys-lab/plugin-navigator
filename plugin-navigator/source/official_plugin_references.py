@@ -42,6 +42,7 @@ VENDORS={
 'Millennia':('Millennia / Plugin Alliance',PA_COL+'millennia',PA_SUPPORT),
 'Gyraf Audio':('Gyraf Audio / Antelope Audio','https://en.antelopeaudio.com/','https://support.antelopeaudio.com/'),
 'Looptrotter':('Looptrotter / Plugin Alliance',PA_COL+'looptrotter',PA_SUPPORT),
+'Acon Digital':('Acon Digital','https://acondigital.com/products/','https://acondigital.com/help/acoustica8/'),
 }
 
 

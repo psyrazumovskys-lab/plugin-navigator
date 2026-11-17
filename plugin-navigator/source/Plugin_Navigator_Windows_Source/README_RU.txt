@@ -1,4 +1,13 @@
-PLUGIN NAVIGATOR 3.18.0 — WINDOWS x64
+PLUGIN NAVIGATOR 3.20.0 — WINDOWS x64
+
+НОВОЕ В 3.20.0 — ACON DIGITAL ACOUSTICA 8 ULTIMATE
+- 30 отдельных продуктов Ultimate: полные карточки, как у остальных, без сводных бандлов
+- 214 ручек и 114 стартовых значений; названия параметров сверены с руководством Acoustica 8
+- Restoration Suite 3, DeVerberate 3, DeFilter, 7 инструментов для диалога, Extract:Dialogue 2
+- Remix, Remix:Drums, DeBleed:Drums, Equalize 2, Dynamics, Multiband, Limit, Dither
+- Verberate 2 и Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, ARA2 и Link
+- 1574 плагина, 167 семейств, 33 источника, 99 цепочек
+- откат на 3.19.0 остаётся в «О программе → Мои данные»
 
 НОВОЕ В 3.18.0 — LATIN, КАНТРИ И ГИТАРЫ 2/3/4
 - 10 сценариев: универсальный, рок, металл, поп, хип-хоп/R&B, электроника, джаз, Latin/reggaeton, кантри/фолк, речь/подкаст
