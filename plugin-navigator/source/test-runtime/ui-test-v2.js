@@ -1,6 +1,6 @@
 const fs=require('fs');const {JSDOM,VirtualConsole}=require('jsdom');const path=require('path');const html=fs.readFileSync(path.join(__dirname,'..','Plugin_Navigator_Full.html'),'utf8');
 const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));vc.on('error',e=>errors.push(String(e)));
-const dom=new JSDOM(html,{runScripts:'dangerously',resources:'usable',url:'http://pn-v2.local/',pretendToBeVisual:true,virtualConsole:vc,beforeParse(w){w.prompt=(m,d)=>d||'Test';w.confirm=()=>true;w.navigator.clipboard={writeText:async t=>w.__copied=t};w.URL.createObjectURL=()=>'blob:test';w.URL.revokeObjectURL=()=>{};w.HTMLAnchorElement.prototype.click=function(){w.__download=this.download||this.href}}});
+const dom=new JSDOM(html,{runScripts:'dangerously',resources:'usable',url:'http://pn-v2.local/',pretendToBeVisual:true,virtualConsole:vc,beforeParse(w){w.prompt=(m,d)=>d||'Test';w.confirm=()=>true;w.navigator.clipboard={writeText:async t=>w.__copied=t};w.URL.createObjectURL=()=>'blob:test';w.URL.revokeObjectURL=()=>{};w.scrollTo=()=>{};w.HTMLAnchorElement.prototype.click=function(){w.__download=this.download||this.href}}});
 const w=dom.window,d=w.document,wait=(n=0)=>new Promise(r=>setTimeout(r,n));
 function ok(v,m){if(!v)throw new Error(m)}function q(s){const x=d.querySelector(s);ok(x,'missing '+s);return x}function click(s){q(s).click()}function change(s,v){const x=q(s);x.value=v;x.dispatchEvent(new w.Event('change',{bubbles:true}))}function input(s,v){const x=q(s);x.value=v;x.dispatchEvent(new w.Event('input',{bubbles:true}))}function has(t){ok(q('#content').textContent.includes(t),'expected '+t)}function hasDrawer(t){ok(q('#drawer').textContent.includes(t),'drawer expected '+t)}
 async function run(){
@@ -21,6 +21,12 @@ async function run(){
   q('[data-check="setup"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).setup==='done','session setup persisted');
   q('[data-check="song"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).song==='done','session done persisted');
   change('#sessionLead','Lead Vocal');ok(JSON.parse(w.localStorage.getItem('pn-session-lead'))==='Lead Vocal','session lead persisted');
+  // 3.16.0: панорама — карта, два тумблера, дефолты металл/от зрителя.
+  has('Панорама: рок и металл');ok(d.querySelectorAll('.pan-dot').length===20,'pan map dots');
+  ok(q('[data-pan-style="metal"]').getAttribute('aria-pressed')==='true','metal is default');ok(q('[data-pan-view="audience"]').getAttribute('aria-pressed')==='true','audience is default');
+  q('[data-pan-style="rock"]').click();await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-style'))==='rock','pan style persisted');ok(q('[data-pan-style="rock"]').getAttribute('aria-pressed')==='true','rock pressed');has('Рок · 80');
+  q('[data-pan-view="drummer"]').click();await wait(40);ok(JSON.parse(w.localStorage.getItem('pn-pan-view'))==='drummer','pan view persisted');ok(q('[data-pan-view="drummer"]').getAttribute('aria-pressed')==='true','drummer pressed');has('От барабанщика: хэт слева');
+  q('[data-open-guide="pan"]').click();await wait(40);has('Панорама и стерео');click('[data-view="session"]');
 
   // Wizard to builder.
   click('[data-view="wizard"]');click('[data-wizard-group]');has('Выберите источник');click('[data-wizard-source]');has('Какой результат нужен?');ok(d.querySelectorAll('[data-wizard-preset]').length===3,'3 presets');click('[data-wizard-preset]');has('Цепочка готова');ok(d.querySelectorAll('.chain-step-card').length>=1,'wizard steps');click('#wizardUse');has('Моя цепочка');ok(d.querySelectorAll('.bstage.filled').length>=1,'chain loaded');

@@ -56,7 +56,13 @@ assert '<details' in html and '<summary' in html
 assert 'expandedChains:new Set()' in script and 'data-expand-chain' in script and 'data-collapse-chain' in script
 assert 'function sessionView' in script and 'SESSION_CHECKS' in script and 'data-check' in script and 'pn-session-checks' in script
 assert "kind:'base'" in script and "kind:'conditional'" in script and 'sessionProgressLabel' in script and 'baseDone' in script
-assert 'SESSION_LEADS' in script and 'sessionLead' in script and 'Главный элемент' in script and "title:'Панорама'" in script
+assert 'SESSION_LEADS' in script and 'sessionLead' in script and 'Главный элемент' in script and "title:'Панорама: рок и металл'" in script
+# 3.16.0: панорама — статичная карта с двумя переключателями и рок/металл-памяткой.
+assert 'function panMemoHTML' in script and 'const PAN_STYLES' in script and 'metal:{label:' in script and 'rock:{label:' in script
+assert 'data-pan-style="rock"' in script and 'data-pan-style="metal"' in script and 'data-pan-view="audience"' in script and 'data-pan-view="drummer"' in script
+assert "pn-pan-style','metal'" in script and "pn-pan-view','audience'" in script and 'pan-rules' in script and '6 красных флагов' in script
+assert 'ритм-гитары ${c.rhythm}/${c.rhythm}' in script and 'data-open-guide="pan"' in script
+assert '.pan-map{' in style and '.pan-dot{' in style and '.pan-rules{' in style
 assert "id:'setup'" in script and 'Рабочий уровень — Clip Gain' in script and 'Clip Gain внутри источника' in script
 # 3.7.2: окно выбора плагина — весь каталог, фильтры каталога, замены в шаге и в визарде
 assert 'function pickerHTML' in script and 'function pluginStages' in script and 'function attachPicker' in script
