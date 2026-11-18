@@ -1,25 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.24.0",
+  "version": "3.23.0",
   "released": "2026-10-17",
   "notes": [
-    "«Мои VST»: загружен ваш список All_Installed_Plugins.txt — 976 VST/VST3/VSTi",
-    "817 карточек из вашей коллекции; 104 VST без карточки показаны отдельным списком",
-    "встроенные REAPER отброшены: 185 JS, 23 ReaPlugs, Video processor и Container",
-    "в конструкторе по умолчанию видны только ваши VST; есть кнопка «Показать весь каталог»",
-    "импорт списка REAPER: файл или текст, с предпросмотром и заменой коллекции",
+    "M Media Bundle: 16 недостающих плагинов Audioloom — полные карточки, как у остальных",
+    "DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi, 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms",
+    "152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами Audioloom",
+    "Box Of Color уже был в базе под официальным именем Box Of Color 1 — дубль не создавался",
     "1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе",
-    "откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные»"
+    "откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.24.0_Windows_x64.zip",
-      "size": 7267903,
-      "sha256": "6d7d327764b7e9b6a72f2a867b815c80f1db739219a680fde4b509cd1a289178",
-      "url": "https://drive.google.com/uc?export=download&id=17SXyj6wiuwaT9GdGvAWwBkbljvXW8vUH"
+      "name": "Plugin_Navigator_Full_v3.23.0_Windows_x64.zip",
+      "size": 7256705,
+      "sha256": "f97be441f0ed78a259f21b9726e34eab31b491e6d03e30483b2b4c90d5241152",
+      "url": "https://drive.google.com/uc?export=download&id=1YRh60QAcYAr3MK6SRqCupXBcjW1lVNsG"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1bc-4lq1aTTo_ImOf94eJYVtCU3n6Pqli"
+  "downloadPage": "https://drive.google.com/drive/folders/1r0MsLabCJmaqYmhZ58q-L9RnW4W8GG56"
 }

@@ -48,13 +48,12 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "«Мои VST»: загружен ваш список All_Installed_Plugins.txt — 976 VST/VST3/VSTi",
-    "817 карточек из вашей коллекции; 104 VST без карточки показаны отдельным списком",
-    "встроенные REAPER отброшены: 185 JS, 23 ReaPlugs, Video processor и Container",
-    "в конструкторе по умолчанию видны только ваши VST; есть кнопка «Показать весь каталог»",
-    "импорт списка REAPER: файл или текст, с предпросмотром и заменой коллекции",
+    "M Media Bundle: 16 недостающих плагинов Audioloom — полные карточки, как у остальных",
+    "DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi, 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms",
+    "152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами Audioloom",
+    "Box Of Color уже был в базе под официальным именем Box Of Color 1 — дубль не создавался",
     "1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе",
-    "откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные»",
+    "откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные»",
 ]
 
 
@@ -175,7 +174,7 @@ def main() -> int:
 
         exe_hash = sha256(versioned_exe)
         html_hash = sha256(html)
-        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- «Мои VST»: ваш список All_Installed_Plugins.txt — 976 VST/VST3/VSTi;\n- 817 карточек из коллекции, 104 VST без карточки — отдельным списком;\n- встроенные REAPER отброшены: 185 JS, 23 ReaPlugs, Video processor и Container;\n- в конструкторе по умолчанию только ваши VST, кнопка «Показать весь каталог»;\n- импорт списка REAPER из файла или текста с предпросмотром;\n- 1619 плагинов, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные».\n\n"""
+        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- M Media Bundle: 16 недостающих плагинов Audioloom, полные карточки;\n- DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi;\n- 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms;\n- 152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами;\n- 1619 плагинов, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные».\n\n"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()

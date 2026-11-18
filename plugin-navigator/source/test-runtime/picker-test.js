@@ -20,11 +20,7 @@ async function run(){
   w.eval("state.view='builder';render()");await wait(120);
   click('#simpleAddToggle');await wait(120);
   ok(q('#pluginPicker'),'окно открылось');
-  const owned=w.eval('state.owned.size');ok(owned>700,'список VST загружен: '+owned);
-  ok(found()===owned,'по умолчанию видны только мои VST: '+found()+' / '+owned);
-  ok(text().includes('Только мои VST'),'переключатель моих VST');
-  click('#pickerShowAll');await wait(120);
-  ok(found()===total,'«весь каталог» показывает все 1619: '+found());
+  ok(found()===total,'без фильтров видно весь каталог: '+found());
   ok(d.querySelectorAll('.pick-row').length===24,'первая порция 24');
   click('#pickerMore');await wait(120);
   ok(d.querySelectorAll('.pick-row').length===72,'порция +48');
@@ -35,13 +31,11 @@ async function run(){
   change('#pickerDeveloper','FabFilter');await wait(120);
   ok([...d.querySelectorAll('.pick-row b')].every(x=>w.eval('DB.plugins.find(p=>p.name==='+JSON.stringify(x.textContent)+').developer')==='FabFilter'),'фильтр производителя');
   click('#pickerReset');await wait(120);
-  click('#pickerShowAll');await wait(120);
   ok(found()===total,'сброс фильтров возвращает весь каталог');
   input('#pickerQuery','pro-c');await wait(150);
   ok([...d.querySelectorAll('.pick-row b')].slice(0,1)[0].textContent.includes('Pro-C'),'поиск ставит точное имя первым');
   // ---- 4. Добавление в цепочку ----
   click('#pickerReset');await wait(120);
-  click('#pickerShowAll');await wait(120);
   change('#pickerCategory','Reverb');await wait(120);
   const first=found();ok(first>0,'фильтр категории работает');
   const target=q('[data-pick-apply]').dataset.pickApply;
@@ -56,7 +50,6 @@ async function run(){
   ok(scopes.length===3&&/На этом инструменте · \d+/.test(scopes[0]),'ступени охвата: '+scopes.join(' / '));
   const onSource=+scopes[0].match(/(\d+)$/)[1];ok(onSource>100,'на Lead Vocal проверено много плагинов: '+onSource);
   click('#pickerReset');await wait(120);
-  w.eval("state.picker.ownedOnly=false;renderContent()");await wait(120);
   ok(found()===onSource,'после сброса видны все проверенные на инструменте: '+found()+' / '+onSource);
   ok([...d.querySelectorAll('.pick-row .badge')].some(b=>b.textContent==='проверен на этом инструменте'),'честный бейдж проверки');
   ok(w.eval("DB.plugins.filter(p=>p.uses.some(u=>u.source==='Lead Vocal')).length")>=onSource,'охват не больше привязанных карточек');
@@ -92,6 +85,6 @@ async function run(){
   q('[data-pick-apply]').click();await wait(150);
   ok(w.eval('state.wizardSwaps[0]')===wizPick,'замена визарда сохранена');
   ok(!errors.length,'ошибки JS: '+errors.slice(0,2).join(' | '));
-  console.log(JSON.stringify({status:'PASS',version:version,catalog:total,myVst:owned,stages:22,scopeOnSource:onSource,roleCompressors:comp}));
+  console.log(JSON.stringify({status:'PASS',version:version,catalog:total,stages:22,scopeOnSource:onSource,roleCompressors:comp}));
 }
 run().catch(e=>{console.error('FAIL',e.stack||e);if(errors.length)console.error(errors);process.exitCode=1}).finally(()=>setTimeout(()=>dom.window.close(),20));
