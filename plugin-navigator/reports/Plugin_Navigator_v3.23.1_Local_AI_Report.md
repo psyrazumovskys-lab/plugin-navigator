@@ -86,7 +86,7 @@
   бесплатные этапы, кнопки.
 - `python3 build_plugin_navigator.py` — `plugins=1619`, `families=168`,
   `sources=33`, `chains=99`, `Unknown refs: 0`.
-- HTML: 37 953 404 байта, в пределах бюджета 38 000 000.
+- HTML: 37 953 950 байт, в пределах бюджета 38 000 000.
 
 ## Откат
 
