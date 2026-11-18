@@ -68,6 +68,14 @@ def _product_note(name):
     return 'Точная официальная product page. Manual конкретной версии может быть отдельным download на сайте производителя.'
 
 
+MMEDIA_VERIFIED_NAMES = {
+    'DUEL XT', 'AirXciter', 'HarXciter', 'HarXciter XL', 'Flint',
+    'Super Awesome Drum Gate', 'Percussive', 'Lo-Fi', '808 AUTHORITY',
+    'DARK AUTHORITY', 'MENACE', 'Emulsion', 'TIMBRAL BOX',
+    'Ultimate Cymbals And Rooms', 'Ultimate Kick', 'Ultimate Toms',
+}
+
+
 def apply_official_references(plugins):
     for p in plugins:
         if p.get('link'):
@@ -80,7 +88,7 @@ def apply_official_references(plugins):
                     'vendorSite':'https://www.audioloom.com/',
                     'manualHub':link,
                     'referenceType':'Exact official product page',
-                    'verifiedOn':'2026-10-17' if p['developer']=='Styx Audio' else '2026-08-14',
+                    'verifiedOn':'2026-10-17' if p['developer']=='Styx Audio' or p['name'] in MMEDIA_VERIFIED_NAMES else '2026-08-14',
                     'note':'Точная официальная product page; manual может быть отдельным download внутри страницы/сайта.',
                 }
                 continue

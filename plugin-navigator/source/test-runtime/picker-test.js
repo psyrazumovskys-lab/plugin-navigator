@@ -11,7 +11,7 @@ function text(){return q('#pluginPicker').textContent.replace(/\s+/g,' ')}
 function found(){const m=text().match(/Найдено: (\d+)/);ok(m,'нет строки «Найдено»');return +m[1]}
 async function run(){
   await wait(200);
-  const total=w.eval('DB.plugins.length'),version=w.eval('DB.version');ok(total===1603,'каталог 1603');
+  const total=w.eval('DB.plugins.length'),version=w.eval('DB.version');ok(total===1619,'каталог 1619');
   // ---- 1. Полный охват: каждый плагин достижим через окно ----
   ok(w.eval('[...new Set(DB.plugins.flatMap(p=>pluginStages(p)))].sort().length')===22,'22 канонических этапа');
   const unreachable=w.eval("DB.plugins.filter(p=>!pluginStages(p).length).map(p=>p.name)");

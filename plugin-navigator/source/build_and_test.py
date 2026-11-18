@@ -27,6 +27,7 @@ def main() -> int:
         "test_acoustica_layer.py",
         "test_audiopunks_layer.py",
         "test_zynaptiq_styx_layer.py",
+        "test_mmedia_layer.py",
         "test_plain_language.py",
         "test_local_ai.py",
         "test_deterministic_build.py",

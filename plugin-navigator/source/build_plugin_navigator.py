@@ -8,9 +8,10 @@ from acoustica_catalog import ACOUSTICA_PLUGINS, ACOUSTICA_FAMILIES, ACOUSTICA_U
 from audiopunks_catalog import AUDIOPUNKS_PLUGINS, AUDIOPUNKS_FAMILIES, AUDIOPUNKS_USES
 from zynaptiq_catalog import ZYNAPTIQ_PLUGINS, ZYNAPTIQ_FAMILIES, ZYNAPTIQ_USES
 from styx_catalog import STYX_PLUGINS, STYX_FAMILIES, STYX_USES
+from mmedia_catalog import MMEDIA_PLUGINS, MMEDIA_FAMILIES, MMEDIA_USES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.22.0'
+APP_VERSION='3.23.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -92,6 +93,15 @@ for _sx in STYX_PLUGINS:
     plugin_names.add(_sx['name'])
     plugin_by_name[_sx['name']]=plugins[-1]
 
+# M Media Bundle 26.10: sixteen missing Audioloom products. Box Of Color is
+# already present as the official "Box Of Color 1", so it is not duplicated.
+for _mm in MMEDIA_PLUGINS:
+    if _mm['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_mm))
+    plugin_names.add(_mm['name'])
+    plugin_by_name[_mm['name']]=plugins[-1]
+
 # ---------- Read family overview ----------
 families=[]
 family_base={}
@@ -121,7 +131,7 @@ for _af in AUDIOPUNKS_FAMILIES:
           'use':_af.get('use',''),'position':_af.get('position',''),'count':len(_anames)}
     families.append(_new); family_base[_akey]=_new
 
-for _layer_families in (ZYNAPTIQ_FAMILIES, STYX_FAMILIES):
+for _layer_families in (ZYNAPTIQ_FAMILIES, STYX_FAMILIES, MMEDIA_FAMILIES):
     for _af in _layer_families:
         _akey=str(_af['category'])+'||'+str(_af['name'])
         if _akey in family_base:
@@ -572,6 +582,7 @@ EXTRA_PLUGIN_USES.update(ACOUSTICA_USES)
 EXTRA_PLUGIN_USES.update(AUDIOPUNKS_USES)
 EXTRA_PLUGIN_USES.update(ZYNAPTIQ_USES)
 EXTRA_PLUGIN_USES.update(STYX_USES)
+EXTRA_PLUGIN_USES.update(MMEDIA_USES)
 for name,uses in EXTRA_PLUGIN_USES.items():
     assert name in plugin_by_name,name
     for source,task_name in uses:
@@ -812,9 +823,11 @@ from acoustica_starters import ACOUSTICA_STARTERS
 from audiopunks_starters import AUDIOPUNKS_STARTERS
 from zynaptiq_starters import ZYNAPTIQ_STARTERS
 from styx_starters import STYX_STARTERS
+from mmedia_starters import MMEDIA_STARTERS
 for _p in plugins:
     _starter=(ACOUSTICA_STARTERS.get(_p['name']) or AUDIOPUNKS_STARTERS.get(_p['name'])
-              or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name']))
+              or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name'])
+              or MMEDIA_STARTERS.get(_p['name']))
     if not _starter:
         continue
     _vals=[{'control':a,'value':b} for a,b in _starter]
@@ -1551,6 +1564,17 @@ for _p in plugins:
 curated_n=sum(1 for p in plugins if not p.get('autoCard'))
 auto_n=sum(1 for p in plugins if p.get('autoCard'))
 auto_desc_n=sum(1 for p in plugins if p.get('descSource'))
+# Compact evidence codes. The UI maps them back to the same Russian labels;
+# storing the full phrase on every one of 8k controls only bloated the HTML.
+_EVIDENCE_CODE={
+    'Карта по конкретному продукту':'PS',
+    'Карта по данным производителя':'PI',
+    'Карта по документации':'PD',
+    'Модель уровня семейства':'FL',
+}
+for _p in plugins:
+    for _c in (_p.get('guide') or {}).get('controls') or []:
+        _c['evidence']=_EVIDENCE_CODE.get(_c.get('evidence'),_c.get('evidence'))
 DATA={'version':APP_VERSION,'generated':'2026-10-17','plugins':[{k:v for k,v in p.items() if k not in ('autoCard','unified')} for p in plugins],'families':families,'profiles':profiles,'plainFamilies':PLAIN_FAMILIES,'skeletons':SKELETONS,'markerLabels':MARKER_LABELS,'sources':source_records,'chains':chains,'routing':routing,'guides':GUIDE_DATA,'guideLevels':['Новичок','Средний','Продвинутый'],'guideTopics':['Тон','Динамика','Пространство','Уровни','Финиш'],'researchSources':RESEARCH_SOURCES,
       'coverage':{'plugins':len(plugins),'families':len(families),'sources':len(source_records),'chains':len(chains),'controlProfiles':len(profiles),'pluginGuides':sum(1 for p in plugins if p.get('guide')),'catalogCards':len(plugins),'autoDesc':auto_desc_n,'plainCards':plain_n,'plainControls':plain_ctl_n,'markers':markers_n,'markerLevels':markers_levels,'markerStatus':markers_status,'productSpecificControlMaps':len(PRODUCT_CONTROLS),'productInformedControlMaps':len(PRODUCT_INFORMED_NAMES),'officialExactProductPages':sum(bool(p.get('official',{}).get('productPage')) for p in plugins if not p.get('autoCard')),'officialVendorManualHubs':curated_n-sum(bool(p.get('official',{}).get('productPage')) for p in plugins if not p.get('autoCard')),'sourceMappedPlugins':sum(bool(p['uses']) for p in plugins),'standaloneUtilities':sum(bool(p.get('standalone')) for p in plugins),'webAuditedChains':len(chains),'researchSources':len(RESEARCH_SOURCES),'conditionalStepGuides':sum(len(c['steps']) for c in chains),'mode':f'Полная база v{APP_VERSION}: {len(plugins)} плагинов в {len(families)} семействах, у каждой карточки одинаковый слой — понятное описание, ручки, стартовые настройки и место в цепочке; {auto_desc_n} карточек с индивидуальным описанием от вендора, 1 standalone utility, Помощник порядка, 99 цепочек, маркеры сложности/статуса/характеров у всех {len(plugins)} плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и два облачных движка — Groq Cloud и Google Gemini (бесплатные тарифы, API-ключ).'}}
 DATA_OUT.write_text(json.dumps(DATA,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -1929,7 +1953,7 @@ function stageDawInfo(task){const e=stageExplain(task);return (e&&e.daw)||null}
 function stageDawBadge(task){const d=stageDawInfo(task);return d?`<span class="badge unique">${esc(d.badge||'Плагины не нужны')}</span>`:''}
 function stageDawInfoHTML(task,opts={}){const d=stageDawInfo(task);if(!d)return'';const compact=!!opts.compact,manual=typeof opts.index==='number'?`<button class="ghost daw-manual" data-skeleton-add="${opts.index}">＋ Плагин вручную (необязательно)</button>`:'';return `<div class="daw-note ${compact?'compact':''}"><div class="daw-note-head"><b>${esc(d.lead||'Плагин не нужен — делается в DAW')}</b><span class="badge unique">${esc(d.badge||'Плагины не нужны')}</span></div><p>${esc(d.why||'')}</p>${compact?'':`<ol class="daw-steps">${(d.steps||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`}<p class="daw-check"><b>Проверка:</b> ${esc(d.check||'')}</p><p class="daw-manual-note">${esc(d.manual||'')}</p>${manual}</div>`}
 function titleRu(t){let s=String(t||'');for(const k of SRC_KEYS){if(s.includes(k))s=s.split(k).join(SRC_RU[k])}return s}
-function statusRu(s){const m={'Product-informed curated map':'Карта по данным производителя','Product-specific curated map':'Карта по конкретному продукту','Documented parameter map':'Карта по документации','Family-level control model':'Модель уровня семейства','Family-level':'Уровень семейства','Product-specific':'По конкретному продукту','Official link':'Ссылка на официальный источник','Curated starting point (family-informed)':'Проверенная стартовая точка по описанию семейства','Curated starting point (documented parameters)':'Проверенная стартовая точка по документации','Curated family-level adaptation':'Проверенная адаптация под семейство','Family-level starting point':'Стартовая точка по описанию семейства','Curated preset occurrence':'Встречается в проверенных пресетах','Curated starting point':'Проверенная стартовая точка','Occurrence-based':'По встречаемости в пресетах','Curated':'Проверено вручную'};return m[s]||s}
+function statusRu(s){const m={'PS':'Карта по конкретному продукту','PI':'Карта по данным производителя','PD':'Карта по документации','FL':'Модель уровня семейства','Product-informed curated map':'Карта по данным производителя','Product-specific curated map':'Карта по конкретному продукту','Documented parameter map':'Карта по документации','Family-level control model':'Модель уровня семейства','Family-level':'Уровень семейства','Product-specific':'По конкретному продукту','Official link':'Ссылка на официальный источник','Curated starting point (family-informed)':'Проверенная стартовая точка по описанию семейства','Curated starting point (documented parameters)':'Проверенная стартовая точка по документации','Curated family-level adaptation':'Проверенная адаптация под семейство','Family-level starting point':'Стартовая точка по описанию семейства','Curated preset occurrence':'Встречается в проверенных пресетах','Curated starting point':'Проверенная стартовая точка','Occurrence-based':'По встречаемости в пресетах','Curated':'Проверено вручную'};return m[s]||s}
 function badgePriority(p){if(p.includes('Основной'))return'main';if(p.includes('Быстрый'))return'fast';if(p.includes('Уник'))return'unique';return''}
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
 function navGroups(){return [

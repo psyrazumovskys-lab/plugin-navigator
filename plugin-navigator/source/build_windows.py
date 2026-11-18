@@ -48,12 +48,12 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "Zynaptiq ZAP VI: все 16 плагинов набора — полные карточки, как у остальных",
-    "Styx Audio: добавлены Hall of Fame, Satori Channel, Slap Happy, Spring Time и Zen Stage",
-    "223 ручки и 84 стартовых значения; названия и диапазоны сверены с официальными страницами Zynaptiq, Audioloom и руководствами",
-    "LOUD, WIDE, INTENSITY 2, BALANCE, PUNCH, PITCHSHIFT PRO, MORPH 3 PRO, WORMHOLE, UNMIX::DRUMS, ADAPTIVERB, PITCHMAP, PITCHMAP::COLORS, ORANGE VOCODER IV, UNVEIL, UNFILTER, UNCHIRP",
-    "1603 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1603» в интерфейсе",
-    "откат на предыдущую версию 3.21.0 остаётся в «О программе → Мои данные»",
+    "M Media Bundle: 16 недостающих плагинов Audioloom — полные карточки, как у остальных",
+    "DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi, 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms",
+    "152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами Audioloom",
+    "Box Of Color уже был в базе под официальным именем Box Of Color 1 — дубль не создавался",
+    "1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе",
+    "откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные»",
 ]
 
 
@@ -174,7 +174,7 @@ def main() -> int:
 
         exe_hash = sha256(versioned_exe)
         html_hash = sha256(html)
-        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- Zynaptiq ZAP VI: все 16 плагинов набора, без сводного бандла;\n- Styx Audio: Hall of Fame, Satori Channel, Slap Happy, Spring Time, Zen Stage;\n- полные карточки: официальная страница, описание, место в цепочке, маркеры, стартовые настройки;\n- 223 ручки и 84 стартовых значения; названия и диапазоны сверены с официальными страницами;\n- 1603 плагина, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.21.0 остаётся в «О программе → Мои данные».\n\n"""
+        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- M Media Bundle: 16 недостающих плагинов Audioloom, полные карточки;\n- DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi;\n- 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms;\n- 152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами;\n- 1619 плагинов, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные».\n\n"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()

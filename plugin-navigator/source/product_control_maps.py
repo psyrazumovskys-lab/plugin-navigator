@@ -776,3 +776,8 @@ EXTRA_PRODUCT_CONTROLS.update(ZYNAPTIQ_PRODUCT_CONTROLS)
 # Styx Audio products added in 3.22.0.
 from styx_controls import STYX_PRODUCT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(STYX_PRODUCT_CONTROLS)
+
+
+# M Media Bundle products added in 3.23.0.
+from mmedia_controls import MMEDIA_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(MMEDIA_PRODUCT_CONTROLS)

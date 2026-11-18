@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.22.0** — 17 октября 2026.
+**Актуальная версия: 3.23.0** — 17 октября 2026.
 
 ## Структура папки
 
@@ -13,16 +13,28 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.22.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.23.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.22.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.22.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.23.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.23.0_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+## Новое в 3.23.0 — M Media Bundle: 16 недостающих плагинов Audioloom
+
+- **Сверка списка из 68 продуктов.** 51 карточка уже была в базе. Box Of Color уже присутствует под официальным именем **Box Of Color 1** (v2), поэтому дубль не создавался. Добавлены остальные 16.
+- **Полные карточки, как у остальных.** Официальная страница Audioloom, описание, «почему выбрать», кому подходит и не подходит, место в цепочке и routing, маркеры, слой «простым языком», 4 стартовые настройки и карта конкретного продукта.
+- **Состав:** Audiorift **DUEL XT** 1.0.1; Audiotoolshed **AirXciter** 1.0.0, **HarXciter** 1.0.0, **HarXciter XL** 1.0.0; Canvas Audio **Flint** 1.0.0; Gelbertone Audio **Super Awesome Drum Gate** 1.0.7; Kura Plugins **Percussive** 1.0.4; Raytown Productions **Lo-Fi** 1.0.10; ShaneRoss **808 AUTHORITY** 1.0.2, **DARK AUTHORITY** 1.0.1, **MENACE** 1.0.0; Smart Audio Solution **Emulsion** 1.0.15, **TIMBRAL BOX** 1.0.6; The Ultimate Production **Ultimate Cymbals And Rooms** 1.0.1, **Ultimate Kick** 1.0.0, **Ultimate Toms** 1.0.0.
+- **152 ручки и 64 стартовых значения.** Названия и диапазоны сверены с официальными страницами Audioloom: AMOUNT/CHARGE/ENERGY и limiter Safe/Modern/Punch у DUEL XT; параллельная сатурация и mid/side у HarXciter XL; MAGIC/HIT RECOVERY и многополосный gate; семь ручек 808 AUTHORITY; пять движков DARK AUTHORITY; модели GREEN/GOLD/GREY/OLD PCM/DIGITAL у Emulsion; Bass/Mid/High, transformer и parallel comp у TIMBRAL BOX; макросы Ultimate Kick/Toms/Cymbals.
+- **Сверка из сети.** Факты, контролы и сигнальная цепочка взяты с официальных страниц Audioloom (`/audiorift/`, `/audiotoolshed/`, `/canvas-audio/`, `/gelbertone-audio/`, `/kura-plugins/`, `/raytown-productions/`, `/shaneross/`, `/smartaudiosolution/`, `/the-ultimate-production/`). Цены не переносились.
+- **Честные категории.** Новых семейств не заводили: все 16 карточек встали в существующие профили, поэтому глубина рекомендаций одинаковая. MENACE и DARK AUTHORITY — в creative FX, Emulsion — в console/analog path, Ultimate Kick/Toms/Cymbals — в drum macros.
+- **Счётчики.** 1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе. 424 точных страницы продуктов и 16 вендорских manual-хабов. HTML — 37 939 940 байт, в пределах бюджета 38 000 000.
+- **Проверено.** Python- и 6 node-тестов, включая аудит нового слоя: 16 карточек, 152 ручки, 64 рецепта, совпадение стартовых значений и маркеров.
+- **Откат.** Предыдущая версия 3.22.0 — коммит `05f5e3d`, папка Google Drive `1A7uwR9L3447oxu271P8v0iTMz7CmE9Tk`.
 
 ## Новое в 3.22.0 — Zynaptiq ZAP VI: все 16 плагинов
 
@@ -32,7 +44,7 @@ HTML-справочник работает без установки и инте
 - **Styx Audio: пять недостающих продуктов.** Hall of Fame, Satori Channel, Slap Happy, Spring Time и Zen Stage. Версии из комплекта: Hall of Fame 1.0.2, Satori Channel 1.0.2, Slap Happy 1.0.2, Spring Time 1.0.2, Zen Stage 1.0.4. Satori Channel получил 34 ручки по модулям, включая девять сатураций, двойной компрессор, De-Mud/De-Res и de-esser.
 - **Сверка из сети.** Факты и названия контролов взяты с официальных страниц Zynaptiq (`/overview/`, `/in-depth/`, Quick Start ORANGE VOCODER IV, manual PITCHMAP v1.6.2) и Audioloom для Styx Audio. Цены не переносились.
 - **Честные категории и семейства.** Новых семейств не заводили: все 21 карточка встали в существующие профили, поэтому у каждой одинаковый слой рекомендаций. PITCHMAP и ORANGE VOCODER IV — в vocal pitch/formant/resynthesis; UNMIX::DRUMS — в stem separation; WORMHOLE и MORPH 3 PRO — в spectral/granular; spring-ревербы Styx — в «Spring reverbs».
-- **Счётчики.** 1603 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1603» в интерфейсе. 408 точных страниц продуктов и 16 вендорских manual-хабов.
+- **Счётчики.** 1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе. 424 точных страниц продуктов и 16 вендорских manual-хабов.
 - **Проверено.** 18 python-тестов и 6 node-тестов, включая аудит нового слоя: 21 карточка, 223 ручки, 84 рецепта, совпадение стартовых значений и маркеров.
 - **Откат.** Предыдущая версия 3.21.0 — коммит `7e33845`, папка Google Drive `1Ec8EnMHdt_r0pRXV3XmsUwOLEM_KqVcM`.
 
