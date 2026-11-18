@@ -11658,6 +11658,174 @@
         "color"
       ],
       "basis": "Редкий Bandive spring 80-х с двумя танками Accutronics в пластиковой трубе; простые Length/Pre-delay/фильтры, характерный true-stereo хвост."
+    },
+    "LOUD": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: объединяет движки INTENSITY 2, PUNCH и BALANCE в одном низколатентном процессоре; AGC/режимы CLEAN-WARM и многополосный feedback-лимитер подтверждены на product page."
+    },
+    "WIDE": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Запатентованный спектральный синтез (US 11,079,418) вместо M/S; официальная страница подтверждает четыре алгоритма, WIDTH в минус и mono-to-stereo."
+    },
+    "INTENSITY 2": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: разделение очертаний и деталей, 22 кривые BIAS, режимы SMOOTH/CRYSTAL/BRONZE и SATURATE; одна из опорных технологий бренда."
+    },
+    "BALANCE": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Официальная страница Zynaptiq: адаптивный match/tilt EQ с SLOPE/WEIGHTING/BASS/AIR, тремя сэмплами задержки и фильтрами 12 dB/oct; низкий порог входа."
+    },
+    "PUNCH": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: статистический анализ компонент, RELEASE snap-impact-expansion, 10+/100+ полос и выходной clipper; заметно сложнее обычного transient shaper."
+    },
+    "PITCHSHIFT PRO": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: шесть алгоритмов питч-шифтинга, независимые форманты, DISPERSION/JITTER и до 16 каналов; требует понимания артефактов."
+    },
+    "MORPH 3 PRO": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Официальная страница Zynaptiq: X/Y-морфинг, 11 алгоритмов, MODELER и transient bypass; нестандартный структурный подход к гибридизации."
+    },
+    "WORMHOLE": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Официальная страница Zynaptiq: пять модулей — WARP, SHIFT, два random hall, DELAY и FX BLEND; характерный спектральный эффект, не обычный reverb."
+    },
+    "UNMIX::DRUMS": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: real-time разделение барабанов, DRUM LEVEL +18 dB, BOOST MODE и BASS SYNTH; одна из немногих специализированных drum-unmix-машин."
+    },
+    "ADAPTIVERB": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "color"
+      ],
+      "basis": "Официальная страница Zynaptiq: Bionic Sustain Resynthesis, Harmonic Contour Filter, RAY TRACING и FREEZE; узнаваемый гармонический характер хвоста."
+    },
+    "PITCHMAP": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница и manual v1.6.2: полифоническое переназначение нот, NATURAL/MEDIUM/LINEAR, PURIFY/GLIDE/ELECTRIFY, Mute-фильтры и MIDI."
+    },
+    "PITCHMAP::COLORS": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "unusual"
+      ],
+      "basis": "Официальная страница Zynaptiq: creative-ветка с режимами SICK/NSANE/WTF, FORMANT GAMMA и TRANSIENT BOOST; электронный характер, не коррекция."
+    },
+    "ORANGE VOCODER IV": {
+      "level": "complex",
+      "status": "legend",
+      "chars": [
+        "color"
+      ],
+      "basis": "Официальная страница и Quick Start: 24 алгоритма, 64-голосный синт, PITCH-Q в пяти режимах, FREEZER и трёхканальный миксер; долгая история серии."
+    },
+    "UNVEIL": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: real-time de-reverberation с FOCUS BIAS, t/f REFRACT/ADAPTATION, TRANSIENT THRESH и I/O DIFF; отраслевой ориентир для de-reverb."
+    },
+    "UNFILTER": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Официальная страница Zynaptiq: blind de-convolution, LEARN, экспорт IR, free-form/7-полосный EQ и HP 96 dB/oct; применим и к музыке, и к речи."
+    },
+    "UNCHIRP": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Zynaptiq: удаление musical noise и chirping, TRANSIENTS, TREBLE BOOST ENHANCE/EXCITE; узкая, но повторяемая задача."
+    },
+    "Hall of Fame": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Официальная страница Audioloom: Space, Drive, SC Comp, Abbey Road EQ, разная окраска L/R и ducking; mix-ready hall с характером."
+    },
+    "Satori Channel": {
+      "level": "complex",
+      "status": "golden",
+      "chars": [
+        "pro"
+      ],
+      "basis": "Официальная страница Audioloom: 9 сатураций, двойной компрессор с Transient Punch/Slam, EQ с De-Mud/De-Res, de-esser, stereo, clipper и limiter в одном strip."
+    },
+    "Slap Happy": {
+      "level": "simple",
+      "status": "workhorse",
+      "chars": [
+        "color"
+      ],
+      "basis": "Официальная страница Audioloom: delay 60–120 мс, встроенные сатурация/EQ/resonance, ambience, width и sidechain ducking; быстрый характерный slapback."
+    },
+    "Spring Time": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Официальная страница Audioloom: две пружины, Width, tube-preamp, pre-delay, SC Comp и tempo-synced pan; редкий mix-ready spring с характе­ром."
+    },
+    "Zen Stage": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "swiss"
+      ],
+      "basis": "Официальная страница Audioloom: 4-секундный анализ, SUSTAINED −18 dBFS RMS / PERCUSSIVE −25 dBFS RMS, safety limiter −0.3 dBFS; решает рутинный gain staging одной кнопкой."
     }
   }
 }

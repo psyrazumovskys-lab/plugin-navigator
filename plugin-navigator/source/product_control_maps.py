@@ -767,3 +767,12 @@ EXTRA_PRODUCT_CONTROLS.update(ACOUSTICA_PRODUCT_CONTROLS)
 # Audiopunks Everything Bundle product maps.
 from audiopunks_controls import AUDIOPUNKS_PRODUCT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(AUDIOPUNKS_PRODUCT_CONTROLS)
+
+
+# Zynaptiq ZAP VI product maps.
+from zynaptiq_controls import ZYNAPTIQ_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(ZYNAPTIQ_PRODUCT_CONTROLS)
+
+# Styx Audio products added in 3.22.0.
+from styx_controls import STYX_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(STYX_PRODUCT_CONTROLS)

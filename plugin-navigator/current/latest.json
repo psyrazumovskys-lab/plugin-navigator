@@ -1,24 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.21.0",
+  "version": "3.22.0",
   "released": "2026-10-17",
   "notes": [
-    "Audiopunks Everything Bundle: 8 отдельных плагинов — полные карточки, как у остальных",
-    "106 ручек и 32 стартовых значения; названия сверены с официальными страницами и руководствами Audiopunks",
-    "Buenos, Ecoplate Reverb, Mongrel Rack, SansAmp Rack, Spectra 610 Complimiter",
-    "Tape Eater, Telefunken Echomixer, The Great British Spring; EAR 660 не входит в папку установщиков",
-    "1582 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1582» в интерфейсе",
-    "откат на предыдущую версию 3.20.0 остаётся в «О программе → Мои данные»"
+    "Zynaptiq ZAP VI: все 16 плагинов набора — полные карточки, как у остальных",
+    "Styx Audio: добавлены Hall of Fame, Satori Channel, Slap Happy, Spring Time и Zen Stage",
+    "223 ручки и 84 стартовых значения; названия и диапазоны сверены с официальными страницами Zynaptiq, Audioloom и руководствами",
+    "LOUD, WIDE, INTENSITY 2, BALANCE, PUNCH, PITCHSHIFT PRO, MORPH 3 PRO, WORMHOLE, UNMIX::DRUMS, ADAPTIVERB, PITCHMAP, PITCHMAP::COLORS, ORANGE VOCODER IV, UNVEIL, UNFILTER, UNCHIRP",
+    "1603 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1603» в интерфейсе",
+    "откат на предыдущую версию 3.21.0 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.21.0_Windows_x64.zip",
-      "size": 7098253,
-      "sha256": "ba15553dd062331829cb35c59766401d2f8bb9f50d833f3df23b3dd91d61db12",
-      "url": "https://drive.google.com/uc?export=download&id=1Yk7najfHL1YI8tvJXVAotJm2zzQchGgQ"
+      "name": "Plugin_Navigator_Full_v3.22.0_Windows_x64.zip",
+      "size": 7206927,
+      "sha256": "68a6bee22d388db4c4bfce8dd273c4b7625f4c3f7e62d2e28b23556a7f7c791a",
+      "url": "https://drive.google.com/uc?export=download&id=13kDPSmsPOjQhGGLAUYQGikMywQ5yDgSD"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1Ec8EnMHdt_r0pRXV3XmsUwOLEM_KqVcM"
+  "downloadPage": "https://drive.google.com/drive/folders/1A7uwR9L3447oxu271P8v0iTMz7CmE9Tk"
 }

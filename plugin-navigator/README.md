@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.21.0** — 17 октября 2026.
+**Актуальная версия: 3.22.0** — 17 октября 2026.
 
 ## Структура папки
 
@@ -13,16 +13,28 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.21.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.22.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.21.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.21.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.22.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.22.0_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+## Новое в 3.22.0 — Zynaptiq ZAP VI: все 16 плагинов
+
+- **Весь набор ZAP VI.** LOUD, WIDE, INTENSITY 2, BALANCE, PUNCH, PITCHSHIFT PRO, MORPH 3 PRO, PITCHMAP::COLORS, ORANGE VOCODER IV, UNVEIL, UNFILTER, UNCHIRP, PITCHMAP, UNMIX::DRUMS, ADAPTIVERB и WORMHOLE. Сводного бандла нет: каждый плагин — отдельная карточка.
+- **Полные карточки, как у остальных.** Официальная страница Zynaptiq, описание, «почему выбрать», кому подходит и не подходит, место в цепочке и routing, маркеры, слой «простым языком», 4 стартовые настройки и карта конкретного продукта.
+- **223 ручки и 84 стартовых значения.** Для Zynaptiq — 162 ручки: режимы LOUD, четыре алгоритма и mono-проверка WIDE, BIAS-кривые INTENSITY 2 и BALANCE, RELEASE/CRYSTAL PUNCH, шесть алгоритмов PITCHSHIFT PRO, X/Y и MODELER MORPH 3 PRO, пять модулей WORMHOLE, Harmonic Contour Filter ADAPTIVERB, Mute-фильтры PITCHMAP, режимы PITCHMAP::COLORS, 24 алгоритма и PITCH-Q ORANGE VOCODER IV, FOCUS/REFRACT UNVEIL, blind de-convolution UNFILTER и DECHIRPING/TRANSIENTS UNCHIRP.
+- **Styx Audio: пять недостающих продуктов.** Hall of Fame, Satori Channel, Slap Happy, Spring Time и Zen Stage. Версии из комплекта: Hall of Fame 1.0.2, Satori Channel 1.0.2, Slap Happy 1.0.2, Spring Time 1.0.2, Zen Stage 1.0.4. Satori Channel получил 34 ручки по модулям, включая девять сатураций, двойной компрессор, De-Mud/De-Res и de-esser.
+- **Сверка из сети.** Факты и названия контролов взяты с официальных страниц Zynaptiq (`/overview/`, `/in-depth/`, Quick Start ORANGE VOCODER IV, manual PITCHMAP v1.6.2) и Audioloom для Styx Audio. Цены не переносились.
+- **Честные категории и семейства.** Новых семейств не заводили: все 21 карточка встали в существующие профили, поэтому у каждой одинаковый слой рекомендаций. PITCHMAP и ORANGE VOCODER IV — в vocal pitch/formant/resynthesis; UNMIX::DRUMS — в stem separation; WORMHOLE и MORPH 3 PRO — в spectral/granular; spring-ревербы Styx — в «Spring reverbs».
+- **Счётчики.** 1603 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1603» в интерфейсе. 408 точных страниц продуктов и 16 вендорских manual-хабов.
+- **Проверено.** 18 python-тестов и 6 node-тестов, включая аудит нового слоя: 21 карточка, 223 ручки, 84 рецепта, совпадение стартовых значений и маркеров.
+- **Откат.** Предыдущая версия 3.21.0 — коммит `7e33845`, папка Google Drive `1Ec8EnMHdt_r0pRXV3XmsUwOLEM_KqVcM`.
 
 ## Новое в 3.21.0 — Audiopunks Everything Bundle: 8 плагинов
 

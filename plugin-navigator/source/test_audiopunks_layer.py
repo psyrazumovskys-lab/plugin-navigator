@@ -61,11 +61,11 @@ for src in AUDIOPUNKS_PLUGINS:
 assert controls == 106, controls
 assert settings == 32, settings
 assert sum(len(v) for v in AUDIOPUNKS_STARTERS.values()) == 32
-assert DB["coverage"]["plugins"] == 1582
-assert DB["coverage"]["catalogCards"] == 1582
-assert DB["coverage"]["plainCards"] == 1582
-assert DB["coverage"]["markers"] == 1582
-assert DB["coverage"]["officialExactProductPages"] == 387
+assert DB["coverage"]["plugins"] == 1603
+assert DB["coverage"]["catalogCards"] == 1603
+assert DB["coverage"]["plainCards"] == 1603
+assert DB["coverage"]["markers"] == 1603
+assert DB["coverage"]["officialExactProductPages"] == 408
 assert DB["coverage"]["families"] == 168
 print(json.dumps({
     "status": "PASS",

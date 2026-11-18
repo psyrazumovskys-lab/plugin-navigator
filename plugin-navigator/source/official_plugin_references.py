@@ -44,6 +44,8 @@ VENDORS={
 'Looptrotter':('Looptrotter / Plugin Alliance',PA_COL+'looptrotter',PA_SUPPORT),
 'Acon Digital':('Acon Digital','https://acondigital.com/products/','https://acondigital.com/help/acoustica8/'),
 'Audiopunks':('Audiopunks','https://audiopunks.com/plugins/','https://audiopunks.com/manuals/'),
+'Zynaptiq':('Zynaptiq','https://www.zynaptiq.com/','https://www.zynaptiq.com/support/'),
+'Styx Audio':('Styx Audio','https://www.audioloom.com/styx-audio/','https://www.audioloom.com/'),
 }
 
 
@@ -78,7 +80,7 @@ def apply_official_references(plugins):
                     'vendorSite':'https://www.audioloom.com/',
                     'manualHub':link,
                     'referenceType':'Exact official product page',
-                    'verifiedOn':'2026-08-14',
+                    'verifiedOn':'2026-10-17' if p['developer']=='Styx Audio' else '2026-08-14',
                     'note':'Точная официальная product page; manual может быть отдельным download внутри страницы/сайта.',
                 }
                 continue
@@ -89,7 +91,7 @@ def apply_official_references(plugins):
                 'vendorSite':site or link,
                 'manualHub':manual or link,
                 'referenceType':'Exact official product page',
-                'verifiedOn':'2026-08-14',
+                'verifiedOn':'2026-10-17' if p['developer']=='Zynaptiq' else '2026-08-14',
                 'note':_product_note(p['name']),
             }
             continue

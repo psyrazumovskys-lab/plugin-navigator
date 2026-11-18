@@ -48,12 +48,12 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "Audiopunks Everything Bundle: 8 отдельных плагинов — полные карточки, как у остальных",
-    "106 ручек и 32 стартовых значения; названия сверены с официальными страницами и руководствами Audiopunks",
-    "Buenos, Ecoplate Reverb, Mongrel Rack, SansAmp Rack, Spectra 610 Complimiter",
-    "Tape Eater, Telefunken Echomixer, The Great British Spring; EAR 660 не входит в папку установщиков",
-    "1582 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1582» в интерфейсе",
-    "откат на предыдущую версию 3.20.0 остаётся в «О программе → Мои данные»",
+    "Zynaptiq ZAP VI: все 16 плагинов набора — полные карточки, как у остальных",
+    "Styx Audio: добавлены Hall of Fame, Satori Channel, Slap Happy, Spring Time и Zen Stage",
+    "223 ручки и 84 стартовых значения; названия и диапазоны сверены с официальными страницами Zynaptiq, Audioloom и руководствами",
+    "LOUD, WIDE, INTENSITY 2, BALANCE, PUNCH, PITCHSHIFT PRO, MORPH 3 PRO, WORMHOLE, UNMIX::DRUMS, ADAPTIVERB, PITCHMAP, PITCHMAP::COLORS, ORANGE VOCODER IV, UNVEIL, UNFILTER, UNCHIRP",
+    "1603 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1603» в интерфейсе",
+    "откат на предыдущую версию 3.21.0 остаётся в «О программе → Мои данные»",
 ]
 
 
@@ -174,7 +174,7 @@ def main() -> int:
 
         exe_hash = sha256(versioned_exe)
         html_hash = sha256(html)
-        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- Audiopunks Everything Bundle: 8 отдельных плагинов, без сводного бандла;\n- полные карточки: официальная страница, описание, место в цепочке, маркеры, стартовые настройки;\n- 106 ручек и 32 стартовых значения; названия сверены с руководствами Audiopunks;\n- Buenos, Ecoplate Reverb, Mongrel Rack, SansAmp Rack, Spectra 610 Complimiter;\n- Tape Eater, Telefunken Echomixer, The Great British Spring;\n- EAR 660 не добавлен: его нет в папке установщиков пользователя;\n- 1582 плагина, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.20.0 остаётся в «О программе → Мои данные».\n\n"""
+        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- Zynaptiq ZAP VI: все 16 плагинов набора, без сводного бандла;\n- Styx Audio: Hall of Fame, Satori Channel, Slap Happy, Spring Time, Zen Stage;\n- полные карточки: официальная страница, описание, место в цепочке, маркеры, стартовые настройки;\n- 223 ручки и 84 стартовых значения; названия и диапазоны сверены с официальными страницами;\n- 1603 плагина, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.21.0 остаётся в «О программе → Мои данные».\n\n"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()

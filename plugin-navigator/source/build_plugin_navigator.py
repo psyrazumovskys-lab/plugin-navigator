@@ -6,9 +6,11 @@ import json, re, html
 from guide_content import GUIDES as GUIDE_DATA
 from acoustica_catalog import ACOUSTICA_PLUGINS, ACOUSTICA_FAMILIES, ACOUSTICA_USES
 from audiopunks_catalog import AUDIOPUNKS_PLUGINS, AUDIOPUNKS_FAMILIES, AUDIOPUNKS_USES
+from zynaptiq_catalog import ZYNAPTIQ_PLUGINS, ZYNAPTIQ_FAMILIES, ZYNAPTIQ_USES
+from styx_catalog import STYX_PLUGINS, STYX_FAMILIES, STYX_USES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.21.0'
+APP_VERSION='3.22.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -75,6 +77,21 @@ for _ap in AUDIOPUNKS_PLUGINS:
     plugin_names.add(_ap['name'])
     plugin_by_name[_ap['name']]=plugins[-1]
 
+# Zynaptiq ZAP VI and the five missing Styx Audio products.
+for _zp in ZYNAPTIQ_PLUGINS:
+    if _zp['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_zp))
+    plugin_names.add(_zp['name'])
+    plugin_by_name[_zp['name']]=plugins[-1]
+
+for _sx in STYX_PLUGINS:
+    if _sx['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_sx))
+    plugin_names.add(_sx['name'])
+    plugin_by_name[_sx['name']]=plugins[-1]
+
 # ---------- Read family overview ----------
 families=[]
 family_base={}
@@ -103,6 +120,17 @@ for _af in AUDIOPUNKS_FAMILIES:
           'plugins':_anames,'unites':_af.get('unites',''),'choose':_af.get('choose',''),
           'use':_af.get('use',''),'position':_af.get('position',''),'count':len(_anames)}
     families.append(_new); family_base[_akey]=_new
+
+for _layer_families in (ZYNAPTIQ_FAMILIES, STYX_FAMILIES):
+    for _af in _layer_families:
+        _akey=str(_af['category'])+'||'+str(_af['name'])
+        if _akey in family_base:
+            continue
+        _anames=sorted([n for n in plugin_names if plugin_by_name[n]['category']==_af['category'] and plugin_by_name[n]['family']==_af['name']],key=str.casefold)
+        _new={'key':_akey,'category':_af['category'],'name':_af['name'],'main':_af.get('main',''),
+              'plugins':_anames,'unites':_af.get('unites',''),'choose':_af.get('choose',''),
+              'use':_af.get('use',''),'position':_af.get('position',''),'count':len(_anames)}
+        families.append(_new); family_base[_akey]=_new
 for f in families:
     names=[n for n in plugin_names if plugin_by_name[n]['category']==f['category'] and plugin_by_name[n]['family']==f['name']]
     f['plugins']=sorted(names,key=str.casefold); f['count']=len(names)
@@ -542,6 +570,8 @@ EXTRA_PLUGIN_USES={
 }
 EXTRA_PLUGIN_USES.update(ACOUSTICA_USES)
 EXTRA_PLUGIN_USES.update(AUDIOPUNKS_USES)
+EXTRA_PLUGIN_USES.update(ZYNAPTIQ_USES)
+EXTRA_PLUGIN_USES.update(STYX_USES)
 for name,uses in EXTRA_PLUGIN_USES.items():
     assert name in plugin_by_name,name
     for source,task_name in uses:
@@ -780,8 +810,11 @@ plugins=apply_official_references(plugins)
 # titles keep their task/source context; values come from official GUI controls.
 from acoustica_starters import ACOUSTICA_STARTERS
 from audiopunks_starters import AUDIOPUNKS_STARTERS
+from zynaptiq_starters import ZYNAPTIQ_STARTERS
+from styx_starters import STYX_STARTERS
 for _p in plugins:
-    _starter=ACOUSTICA_STARTERS.get(_p['name']) or AUDIOPUNKS_STARTERS.get(_p['name'])
+    _starter=(ACOUSTICA_STARTERS.get(_p['name']) or AUDIOPUNKS_STARTERS.get(_p['name'])
+              or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name']))
     if not _starter:
         continue
     _vals=[{'control':a,'value':b} for a,b in _starter]
