@@ -1,25 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.23.1",
+  "version": "3.23.2",
   "released": "2026-10-17",
   "notes": [
-    "Аудит последних паков: исправлены категория и сложность Flint, DARK AUTHORITY, Ultimate Cymbals And Rooms",
-    "Flint — семейство Creative и extreme compression; уровни simple → medium там, где ручек действительно много",
-    "Убраны повторы первого предложения и шаблонные хвосты; расшифрованы limiter, oversampling, threshold, crossover, sidechain, THD",
-    "Ultimate Kick — пять макросов плюс Mix и Output; Emulsion — четыре классических конвертера плюс DIGITAL",
-    "Пять карточек Styx Audio доведены до 4–5 предложений; исправлена опечатка «шинаes»",
-    "1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе",
-    "откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные»"
+    "Мультивыбор в фильтрах каталога: производитель, сложность, статус и характер — несколько галочек сразу",
+    "В списке 81 производителя есть поиск по названию и кнопка «Сбросить»; выбранное видно чипами и снимается по одному",
+    "Тот же мультивыбор — в пикере плагинов конструктора цепочек",
+    "Поиск находит полные названия со знаками: UNMIX::DRUMS, Abbey Road The King's Microphones S",
+    "1619 плагинов, 168 семейств, 33 источника, 99 цепочек, 22 этапа",
+    "откат на предыдущую версию 3.23.1 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.23.1_Windows_x64.zip",
-      "size": 7261396,
-      "sha256": "25d606198c59c8e98b42496302cf816a3a8e7acf5450349773200490169b222e",
-      "url": "https://drive.google.com/uc?export=download&id=1VGBPs6IQ1M4v8EP5jlFeYyO_A86fYyCH"
+      "name": "Plugin_Navigator_Full_v3.23.2_Windows_x64.zip",
+      "size": 7269249,
+      "sha256": "4d33f4f58736c74208c4e5ce6409c6419f3c005246d4a7fd870031f9c6086b76",
+      "url": "https://drive.google.com/uc?export=download&id=1KZ8gQr-HTRWoy-fi6clMKQIukwE7Qgs_"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1f1BmudnO-gaJZlpHmHBbbDQbSe2YmNXD"
+  "downloadPage": "https://drive.google.com/drive/folders/1CFIIxAgD38uXmzb4E5hnFWiA85i42r0q"
 }

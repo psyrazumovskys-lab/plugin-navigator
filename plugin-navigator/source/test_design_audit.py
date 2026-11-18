@@ -31,8 +31,9 @@ script=max((x for x in soup.find_all('script') if x.get('type')!='application/js
 assert "['more','⋯','Ещё']" in script
 # 3.5.1: фильтры по всем оценкам (сложность + статус + характеры) в панели каталога.
 for sel,label in [('levelFilter','Сложность'),('statusFilter','Статус'),('charFilter','Характер')]:
-    assert f'<select id="{sel}" aria-label="{label}"' in script, sel
+    assert f"multiFilterHTML('{sel}'" in script and 'data-mf="${id}"' in script, sel
 assert 'Любой статус' in script and 'Любой характер' in script and 'Любая сложность' in script
+assert 'function multiFilterHTML' in script and 'data-mf-search' in script
 assert "const bottom=[['dashboard','⌂','Главная'],['wizard','◎','Подбор'],['builder','＋','Цепочка'],['plugins','◫','Каталог'],['more','⋯','Ещё']]" in script
 assert 'function navGroups' in script and 'Подготовка' in script and 'nav-group' in script
 assert 'id="sideSources"' not in html
@@ -40,7 +41,7 @@ assert "['Enter',' ']" in script and 'function activate(' in script
 assert 'tabindex="0"' in script
 assert 'USER_DATA_SCHEMA=2' in script and 'normalizeBuilder' in script and 'builder-context' in script
 assert 'moreExportData' in script and 'moreImportData' in script and 'confirmReplaceBuilder' in script
-assert 'devFilter' in script and "p.developer!==state.developer" in script
+assert 'devFilter' in script and "state.developer.includes(p.developer)" in script
 assert 'role="tablist"' in script and 'aria-selected' in script
 # Improvement 1: deterministic order assistant remains available without AI.
 for token in ['function orderSpec','function orderDiagnostics','function autoOrderBuilder','function orderAssistantHTML','Расставить автоматически','Почему такой порядок','Тюнинг и правку высоты','Sends являются параллельными ветками','ПУСТОЙ ШАБЛОН','function skeletonHTML','data-skeleton-add','data-skeleton-variant']:

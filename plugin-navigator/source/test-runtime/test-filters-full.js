@@ -41,12 +41,22 @@ function setSelect(id, value) {
   el.value = value;
   el.dispatchEvent(new w.Event('change', { bubbles: true }));
 }
+function setMulti(id, values) {
+  const boxes = [...d.querySelectorAll(`[data-mf="${id}"]`)];
+  if (!boxes.length) throw new Error('нет вариантов мультифильтра ' + id);
+  boxes.forEach((b) => { b.checked = values.includes(b.value); });
+  const trigger = boxes.find((b) => b.checked) || boxes[0];
+  trigger.dispatchEvent(new w.Event('change', { bubbles: true }));
+}
 function cardNames() {
-  return [...d.querySelectorAll('.card.plugin-card')].map((c) => c.getAttribute('data-plugin'));
+  // Каталог рисует по 24 карточки, поэтому сверяем не DOM-страницу, а сам
+  // отбор приложения: filtered() возвращает все совпадения при текущих фильтрах.
+  return w.filtered().map((p) => p.name);
 }
 function optionValues(id) {
   const el = d.querySelector('#' + id);
   if (!el) return [];
+  if (el.tagName !== 'SELECT') return [...el.querySelectorAll('[data-mf]')].map((x) => x.value).filter(Boolean);
   return [...el.options].map((o) => o.value).filter(Boolean);
 }
 
@@ -65,17 +75,15 @@ async function run() {
   await wait(300);
   const DB = JSON.parse(q('#db').textContent);
 
-  // Экспертный режим: каталог показывает все совпадения без ограничения в 12.
-  if (q('#modeToggle').textContent.includes('Простой')) click('#modeToggle');
-  await wait(50);
   click('[data-view="plugins"]');
   await wait(50);
 
   const IDS = ['catFilter', 'famFilter', 'srcFilter', 'devFilter', 'priFilter', 'levelFilter', 'statusFilter', 'charFilter'];
+  const MULTI = new Set(['devFilter', 'levelFilter', 'statusFilter', 'charFilter']);
   const by = {
     catFilter: (p, v) => p.category === v,
     famFilter: (p, v) => p.family === v,
-    srcFilter: (p, v) => (p.uses || []).some((u) => u.source === v),
+    srcFilter: (p, v) => v === '__any__' ? !!p.anySource : v === '__none__' ? !p.anySource && !(p.uses || []).length : (p.uses || []).some((u) => u.source === v),
     devFilter: (p, v) => p.developer === v,
     priFilter: (p, v) => p.priority === v,
     levelFilter: (p, v) => (p.markers || {}).level === v,
@@ -95,7 +103,11 @@ async function run() {
 
   // Только один фильтр активен: остальные пустые.
   function clearOthers(keep) {
-    for (const id of IDS) if (id !== keep && d.querySelector('#' + id) && q('#' + id).value) setSelect(id, '');
+    for (const id of IDS) {
+      if (id === keep || !d.querySelector('#' + id)) continue;
+      if (MULTI.has(id)) setMulti(id, []);
+      else if (q('#' + id).value) setSelect(id, '');
+    }
   }
 
   for (const id of IDS) {
@@ -110,7 +122,8 @@ async function run() {
     let optN = 0;
     for (const v of opts) {
       if (++optN % 20 === 0) log('  ' + LABEL[id] + ': ' + optN + '/' + opts.length);
-      setSelect(id, v);
+      if (MULTI.has(id)) setMulti(id, [v]);
+      else setSelect(id, v);
       if (id === 'famFilter' && d.querySelector('#famFilter').value !== v) {
         fails.push({ label: `семейство «${v}» не выбирается` });
         continue;
@@ -169,9 +182,9 @@ async function run() {
       pri: i % 5 === 0 ? prior[i % prior.length] : '',
     };
     setSelect('catFilter', c.cat);
-    setSelect('devFilter', c.dev);
-    setSelect('levelFilter', c.level);
-    setSelect('statusFilter', c.status);
+    setMulti('devFilter', c.dev ? [c.dev] : []);
+    setMulti('levelFilter', c.level ? [c.level] : []);
+    setMulti('statusFilter', c.status ? [c.status] : []);
     setSelect('priFilter', c.pri);
     const names = cardNames();
     const expNames = DB.plugins.filter(
@@ -185,9 +198,9 @@ async function run() {
     check(`набор: ${c.cat} / ${c.dev || '-'} / ${c.level || '-'} / ${c.status || '-'} / ${c.pri || '-'}`, names.length, expNames.length, names, expNames);
   }
   setSelect('catFilter', '');
-  setSelect('devFilter', '');
-  setSelect('levelFilter', '');
-  setSelect('statusFilter', '');
+  setMulti('devFilter', []);
+  setMulti('levelFilter', []);
+  setMulti('statusFilter', []);
   setSelect('priFilter', '');
 
   // Фильтр действий «Что сделать»: карточки действия открывают каталог с отбором.

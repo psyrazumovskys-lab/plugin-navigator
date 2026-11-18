@@ -5,7 +5,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'http://pn-picker.local/'
   beforeParse(w){w.confirm=()=>true;w.prompt=()=>'x';w.URL.createObjectURL=()=>'blob:test';w.URL.revokeObjectURL=()=>{}}});
 const w=dom.window,d=w.document,wait=(n=0)=>new Promise(r=>setTimeout(r,n));
 function ok(v,m){if(!v)throw new Error(m)}function q(s){const x=d.querySelector(s);ok(x,'нет элемента '+s);return x}
-function click(s){q(s).click()}function change(s,v){const x=q(s);x.value=v;x.dispatchEvent(new w.Event('change',{bubbles:true}))}
+function click(s){q(s).click()}function change(s,v){const x=q(s);x.value=v;x.dispatchEvent(new w.Event('change',{bubbles:true}))}function multi(id,values){const boxes=[...d.querySelectorAll('[data-mf="'+id+'"]')];ok(boxes.length,'нет вариантов в '+id);boxes.forEach(b=>{b.checked=values.includes(b.value)});const first=boxes.find(b=>b.checked)||boxes[0];first.dispatchEvent(new w.Event('change',{bubbles:true}))}
 function input(s,v){const x=q(s);x.value=v;x.dispatchEvent(new w.Event('input',{bubbles:true}))}
 function text(){return q('#pluginPicker').textContent.replace(/\s+/g,' ')}
 function found(){const m=text().match(/Найдено: (\d+)/);ok(m,'нет строки «Найдено»');return +m[1]}
@@ -28,8 +28,10 @@ async function run(){
   // ---- 3. Фильтры ----
   change('#pickerTask','Компрессия / уровень');await wait(120);
   const comp=found();ok(comp>300&&comp<600,'компрессоров по роли: '+comp);
-  change('#pickerDeveloper','FabFilter');await wait(120);
-  ok([...d.querySelectorAll('.pick-row b')].every(x=>w.eval('DB.plugins.find(p=>p.name==='+JSON.stringify(x.textContent)+').developer')==='FabFilter'),'фильтр производителя');
+  multi('pickerDeveloper',['FabFilter','Waves']);await wait(120);
+  const devNames=[...d.querySelectorAll('.pick-row b')].map(x=>w.eval('DB.plugins.find(p=>p.name==='+JSON.stringify(x.textContent)+').developer'));
+  ok(devNames.every(x=>['FabFilter','Waves'].includes(x)),'несколько производителей: '+[...new Set(devNames)].join(', '));
+  ok(text().includes('Производители: 2'),'счётчик выбранных производителей');
   click('#pickerReset');await wait(120);
   ok(found()===total,'сброс фильтров возвращает весь каталог');
   input('#pickerQuery','pro-c');await wait(150);
