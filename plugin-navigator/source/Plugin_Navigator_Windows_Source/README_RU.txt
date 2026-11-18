@@ -1,13 +1,12 @@
-PLUGIN NAVIGATOR 3.20.0 — WINDOWS x64
+PLUGIN NAVIGATOR 3.21.0 — WINDOWS x64
 
-НОВОЕ В 3.20.0 — ACON DIGITAL ACOUSTICA 8 ULTIMATE
-- 30 отдельных продуктов Ultimate: полные карточки, как у остальных, без сводных бандлов
-- 214 ручек и 114 стартовых значений; названия параметров сверены с руководством Acoustica 8
-- Restoration Suite 3, DeVerberate 3, DeFilter, 7 инструментов для диалога, Extract:Dialogue 2
-- Remix, Remix:Drums, DeBleed:Drums, Equalize 2, Dynamics, Multiband, Limit, Dither
-- Verberate 2 и Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, ARA2 и Link
-- 1574 плагина, 167 семейств, 33 источника, 99 цепочек
-- откат на 3.19.0 остаётся в «О программе → Мои данные»
+НОВОЕ В 3.21.0 — AUDIOPUNKS EVERYTHING BUNDLE
+- 8 отдельных плагинов: Buenos, Ecoplate Reverb, Mongrel Rack, SansAmp Rack, Spectra 610 Complimiter, Tape Eater, Telefunken Echomixer, The Great British Spring
+- 106 ручек и 32 стартовых значения; названия сверены с официальными руководствами Audiopunks
+- полные карточки, как у остальных: официальная страница, описание, место в цепочке, маркеры, стартовые настройки
+- EAR 660 не добавлен, потому что его нет в папке установщиков
+- 1582 плагина, 168 семейств, 33 источника, 99 цепочек
+- откат на 3.20.0 остаётся в «О программе → Мои данные»
 
 НОВОЕ В 3.18.0 — LATIN, КАНТРИ И ГИТАРЫ 2/3/4
 - 10 сценариев: универсальный, рок, металл, поп, хип-хоп/R&B, электроника, джаз, Latin/reggaeton, кантри/фолк, речь/подкаст

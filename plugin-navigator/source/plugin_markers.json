@@ -11587,6 +11587,77 @@
         "swiss"
       ],
       "basis": "AAX-мост Pro Tools ↔ Acoustica через AudioSuite и Render"
+    },
+    "Buenos": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "pro",
+        "color"
+      ],
+      "basis": "Сменные эффект-карты Tchad Blake: Buenos Notches, Singularity, Death Flange, Canyon Reverb и Micro Pitch Shift; официальная страница и manual подтверждают необычную модуляционную архитектуру."
+    },
+    "Ecoplate Reverb": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "pro",
+        "color"
+      ],
+      "basis": "Гибрид свёртки и алгоритма по plate-ревербу Chris Coady; простые Decay/Width/фильтры, характерная плотная окраска."
+    },
+    "Mongrel Rack": {
+      "level": "complex",
+      "status": "gem",
+      "chars": [
+        "pro",
+        "unusual"
+      ],
+      "basis": "Восемь процессоров Tchad Blake с перестановкой порядка; Analog Delay 680, Vibrato TB Mod и оригинальные Mongrel Mask/Tremola/Shaft/Mongrelizer/Tesla/Gator."
+    },
+    "SansAmp Rack": {
+      "level": "medium",
+      "status": "golden",
+      "chars": [
+        "pro",
+        "color"
+      ],
+      "basis": "Официальная коллаборация Audiopunks и Tech 21: Classic и PSA-1, использовавшиеся Kurt Cobain и Tchad Blake; полный набор character-переключателей."
+    },
+    "Spectra 610 Complimiter": {
+      "level": "medium",
+      "status": "legend",
+      "chars": [
+        "pro",
+        "color"
+      ],
+      "basis": "Модель Spectra Sonics Model 610 Уильяма Г. Диллея 1960-х по оригинальным схемам; взаимодействующие limiter и compressor, режимы Vintage/Modern."
+    },
+    "Tape Eater": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "unusual",
+        "color"
+      ],
+      "basis": "Два движка — кассетный тракт и Chew с Magnetosis, dropouts и полным октавным бендом; официальный manual и коллаборация Tchad Blake."
+    },
+    "Telefunken Echomixer": {
+      "level": "medium",
+      "status": "gem",
+      "chars": [
+        "unusual",
+        "color"
+      ],
+      "basis": "Модифицированный Telefunken Echomixer 1960: три германиевых канала с daisy chain и три пружинных танка Hammond; официальный manual."
+    },
+    "The Great British Spring": {
+      "level": "simple",
+      "status": "gem",
+      "chars": [
+        "color"
+      ],
+      "basis": "Редкий Bandive spring 80-х с двумя танками Accutronics в пластиковой трубе; простые Length/Pre-delay/фильтры, характерный true-stereo хвост."
     }
   }
 }

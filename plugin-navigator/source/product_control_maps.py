@@ -763,3 +763,7 @@ EXTRA_INFORMED_NAMES |= GENERIC_PRODUCT_INFORMED_NAMES
 # Acon Digital Acoustica 8 Ultimate product maps.
 from acoustica_controls import ACOUSTICA_PRODUCT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(ACOUSTICA_PRODUCT_CONTROLS)
+
+# Audiopunks Everything Bundle product maps.
+from audiopunks_controls import AUDIOPUNKS_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(AUDIOPUNKS_PRODUCT_CONTROLS)

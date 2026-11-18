@@ -43,6 +43,7 @@ VENDORS={
 'Gyraf Audio':('Gyraf Audio / Antelope Audio','https://en.antelopeaudio.com/','https://support.antelopeaudio.com/'),
 'Looptrotter':('Looptrotter / Plugin Alliance',PA_COL+'looptrotter',PA_SUPPORT),
 'Acon Digital':('Acon Digital','https://acondigital.com/products/','https://acondigital.com/help/acoustica8/'),
+'Audiopunks':('Audiopunks','https://audiopunks.com/plugins/','https://audiopunks.com/manuals/'),
 }
 
 

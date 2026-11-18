@@ -24,6 +24,8 @@ def main() -> int:
         "test_chain_skeletons.py",
         "test_stage_split.py", "test_picker_coverage.py", "test_builder_layout.py",
         "test_plugin_guides.py",
+        "test_acoustica_layer.py",
+        "test_audiopunks_layer.py",
         "test_plain_language.py",
         "test_local_ai.py",
         "test_deterministic_build.py",

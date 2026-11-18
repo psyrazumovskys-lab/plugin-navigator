@@ -1,25 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.20.0",
+  "version": "3.21.0",
   "released": "2026-10-17",
   "notes": [
-    "Acon Digital Acoustica 8 Ultimate: 30 отдельных продуктов — полные карточки, как у остальных",
-    "214 ручек и 114 стартовых значений; названия параметров сверены с официальным руководством Acoustica 8",
-    "Restoration Suite 3, DeVerberate 3, DeFilter, Dialogue Cleaning, Extract:Dialogue 2, Remix и Remix:Drums, DeBleed:Drums",
-    "Equalize 2, Dynamics, Multiband Dynamics, Limit, Dither, Verberate 2 и Immersive 2, Convolve, Multiply 2, Vitalize, Phono Filter, ARA2 и Link",
-    "1574 плагина, 167 семейств, 33 источника, 99 цепочек; «N из 1574» в интерфейсе",
-    "сводные бандлы не дублируются; редакторные модули Acoustica в каталог не входят",
-    "откат на предыдущую версию 3.19.0 остаётся в «О программе → Мои данные»"
+    "Audiopunks Everything Bundle: 8 отдельных плагинов — полные карточки, как у остальных",
+    "106 ручек и 32 стартовых значения; названия сверены с официальными страницами и руководствами Audiopunks",
+    "Buenos, Ecoplate Reverb, Mongrel Rack, SansAmp Rack, Spectra 610 Complimiter",
+    "Tape Eater, Telefunken Echomixer, The Great British Spring; EAR 660 не входит в папку установщиков",
+    "1582 плагина, 168 семейств, 33 источника, 99 цепочек; «N из 1582» в интерфейсе",
+    "откат на предыдущую версию 3.20.0 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.20.0_Windows_x64.zip",
-      "size": 7050749,
-      "sha256": "fbd88c7a74b61c4968808a16a8e57e005a9a7a49ada523e891da2a76ee5ddde6",
-      "url": "https://drive.google.com/uc?export=download&id=1SDsHBmjC1CGlw2V1wZ4vJrGY1DCyY1iu"
+      "name": "Plugin_Navigator_Full_v3.21.0_Windows_x64.zip",
+      "size": 7098253,
+      "sha256": "ba15553dd062331829cb35c59766401d2f8bb9f50d833f3df23b3dd91d61db12",
+      "url": "https://drive.google.com/uc?export=download&id=1Yk7najfHL1YI8tvJXVAotJm2zzQchGgQ"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1d5FFNLhJ94XhOIeZ-GE95RIT-jzJfrPw"
+  "downloadPage": "https://drive.google.com/drive/folders/1Ec8EnMHdt_r0pRXV3XmsUwOLEM_KqVcM"
 }

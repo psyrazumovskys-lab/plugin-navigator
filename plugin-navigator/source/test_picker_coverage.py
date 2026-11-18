@@ -29,7 +29,7 @@ missing = [name for name, token in markers.items() if token not in html]
 assert not missing, "нет маркеров: " + ", ".join(missing)
 app_version = re.search(r"APP_VERSION='([^']+)'", (ROOT / "build_plugin_navigator.py").read_text(encoding="utf-8")).group(1)
 assert db["version"] == app_version, (db["version"], app_version)
-assert len(db["plugins"]) == 1574, len(db["plugins"])
+assert len(db["plugins"]) == 1582, len(db["plugins"])
 names = [p["name"] for p in db["plugins"]]
-assert len(set(names)) == 1574, "дубли имён в каталоге"
+assert len(set(names)) == 1582, "дубли имён в каталоге"
 print(json.dumps({"status": "PASS", "version": db["version"], "plugins": len(names), "markers": len(markers)}, ensure_ascii=False))
