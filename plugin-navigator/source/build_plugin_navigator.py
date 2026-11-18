@@ -9,9 +9,10 @@ from audiopunks_catalog import AUDIOPUNKS_PLUGINS, AUDIOPUNKS_FAMILIES, AUDIOPUN
 from zynaptiq_catalog import ZYNAPTIQ_PLUGINS, ZYNAPTIQ_FAMILIES, ZYNAPTIQ_USES
 from styx_catalog import STYX_PLUGINS, STYX_FAMILIES, STYX_USES
 from mmedia_catalog import MMEDIA_PLUGINS, MMEDIA_FAMILIES, MMEDIA_USES
+from card_copy_overrides import CARD_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.23.0'
+APP_VERSION='3.23.1'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -614,6 +615,15 @@ for src in source_records:
             use={'source':src['name'],'task':task['task'],'primary':n in task['recommended']}
             if not any(u['source']==use['source'] and u['task']==use['task'] for u in plugin_by_name[n]['uses']):
                 plugin_by_name[n]['uses'].append(use)
+# Рукописные правки карточек (полнота описаний Styx Audio и опечатки).
+for _name, _patch in CARD_COPY_OVERRIDES.items():
+    _p = plugin_by_name.get(_name)
+    if _p:
+        _p.update(_patch)
+for p in plugins:
+    for _field in ('kind', 'where', 'description'):
+        if isinstance(p.get(_field), str) and 'шинаes' in p[_field]:
+            p[_field] = p[_field].replace('шинаes', 'шины')
 for p in plugins:
     p['search']=' '.join([p['name'],p['developer'],p['category'],p['family'],p['kind'],p['where'],p['description'],p['priority']]+[u['source']+' '+u['task'] for u in p['uses']]).casefold()
 chains.extend(quick)
@@ -677,9 +687,12 @@ WHERE_WORDS = [
     ('snare', 'малый барабан'), ('kick', 'бочка'), ('guitars', 'гитары'), ('guitar', 'гитара'),
     ('piano', 'фортепиано'), ('drums', 'барабаны'), ('bus', 'шина'), ('stem', 'стем'),
     ('synth-шина', 'шина синтезаторов'), ('instrument buses', 'инструментальные шины'),
+    ('buses', 'шины'), ('Buses', 'шины'),
 ]
 def _ru_where(text):
     out = str(text or '')
+    # Сначала множественное число: иначе 'bus' внутри 'buses' даёт «шинаes».
+    out = re.sub(r'\bbuses\b', 'шины', out, flags=re.IGNORECASE)
     for a, b in WHERE_WORDS:
         out = out.replace(a, b)
     out = out.replace('  ', ' ').strip()

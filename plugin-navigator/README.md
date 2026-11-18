@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.23.0** — 17 октября 2026.
+**Актуальная версия: 3.23.1** — 17 октября 2026.
 
 ## Структура папки
 
@@ -13,16 +13,30 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.23.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.23.1_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.23.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.23.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.23.1.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.23.1_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+## Новое в 3.23.1 — аудит последних паков: категории, сложность, описания
+
+- **Flint перенесён в правильное семейство.** Вместо «Чистых и универсальных компрессоров» — **«Creative и extreme compression»**. Это убирает ложную фразу «прозрачное выравнивание без характера»: Flint — пик-лимитирующий компрессор с быстрой атакой и окраской.
+- **Сложность стала честнее.** Flint, DARK AUTHORITY и Ultimate Cymbals And Rooms переведены из «Простого» в **«Средний»**: 11 ручек и sidechain у Flint, пять движков у DARK AUTHORITY, восемь процессов у Cymbals.
+- **Описания без повторов.** Убрано дублирование первого предложения вида «Flint — динамический процессор. Flint — Dynamic Limiting Amplifier…». Шаблонные хвосты про «пространство» у Ultimate Kick и Percussive заменены на тон, атаку и плотность.
+- **Меньше жаргона.** В описаниях расшифрованы limiter, oversampling, threshold, crossover, sidechain, low shelf/bell/high shelf, clipper, Make-Up, THD, VU/dBFS.
+- **Исправлены неточности.** Ultimate Kick: «пять макросов плюс Mix и Output» вместо «пяти ручек». Emulsion: «четыре классических конвертера плюс цифровой DIGITAL».
+- **Styx Audio.** Пять коротких карточек (SPEAKMIX, BodyLift, Portable Mono Speaker Check, Room Service, Chakra) доведены до общего объёма — 4–5 предложений вместо одного. Исправлена опечатка `шинаes`.
+- **Zynaptiq.** Две языковые правки: `SHIFT combines` и `perceived size`.
+- **Состав не менялся.** 1619 плагинов, 168 семейств, 33 источника, 99 цепочек; 424 точных страницы продуктов.
+- **Проверено.** Все Python- и node-тесты, включая аудит M Media; сборка и канал обновлений.
+- **Готовые файлы.** Папка Google Drive `1f1BmudnO-gaJZlpHmHBbbDQbSe2YmNXD`.
+- **Откат.** Предыдущая версия 3.23.0 — коммит `60fa311`, папка Google Drive `1r0MsLabCJmaqYmhZ58q-L9RnW4W8GG56`.
 
 ## Новое в 3.23.0 — M Media Bundle: 16 недостающих плагинов Audioloom
 

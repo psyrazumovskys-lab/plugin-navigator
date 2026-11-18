@@ -1,24 +1,25 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.23.0",
+  "version": "3.23.1",
   "released": "2026-10-17",
   "notes": [
-    "M Media Bundle: 16 недостающих плагинов Audioloom — полные карточки, как у остальных",
-    "DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi, 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms",
-    "152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами Audioloom",
-    "Box Of Color уже был в базе под официальным именем Box Of Color 1 — дубль не создавался",
+    "Аудит последних паков: исправлены категория и сложность Flint, DARK AUTHORITY, Ultimate Cymbals And Rooms",
+    "Flint — семейство Creative и extreme compression; уровни simple → medium там, где ручек действительно много",
+    "Убраны повторы первого предложения и шаблонные хвосты; расшифрованы limiter, oversampling, threshold, crossover, sidechain, THD",
+    "Ultimate Kick — пять макросов плюс Mix и Output; Emulsion — четыре классических конвертера плюс DIGITAL",
+    "Пять карточек Styx Audio доведены до 4–5 предложений; исправлена опечатка «шинаes»",
     "1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе",
-    "откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные»"
+    "откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.23.0_Windows_x64.zip",
-      "size": 7256705,
-      "sha256": "f97be441f0ed78a259f21b9726e34eab31b491e6d03e30483b2b4c90d5241152",
-      "url": "https://drive.google.com/uc?export=download&id=1YRh60QAcYAr3MK6SRqCupXBcjW1lVNsG"
+      "name": "Plugin_Navigator_Full_v3.23.1_Windows_x64.zip",
+      "size": 7261396,
+      "sha256": "25d606198c59c8e98b42496302cf816a3a8e7acf5450349773200490169b222e",
+      "url": "https://drive.google.com/uc?export=download&id=1VGBPs6IQ1M4v8EP5jlFeYyO_A86fYyCH"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1r0MsLabCJmaqYmhZ58q-L9RnW4W8GG56"
+  "downloadPage": "https://drive.google.com/drive/folders/1f1BmudnO-gaJZlpHmHBbbDQbSe2YmNXD"
 }

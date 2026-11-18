@@ -136,7 +136,7 @@ FAMILY_HINT = {
     'Doubling и widening': 'Имитация второго дубля или расширение, сухой центр лучше оставить.',
     'M/S, stereo matrix и mono control': 'Работа с центром и краями, либо проверка mono.',
     'Phase и time alignment': 'Совмещение микрофонов по polarity и времени, до EQ.',
-    'Drum, kick и snare macros': 'Готовая стойка для барабана: тон, плотность и пространство в одном окне.',
+    'Drum, kick и snare macros': 'Готовая стойка для барабана: тон, атака и плотность в одном окне.',
     'Instrument-specific macros': 'Готовая обработка под конкретный инструмент: несколько стадий сразу.',
     'Современные универсальные strips': 'Современный канал: фильтры, EQ и динамика в одном окне.',
     'Harmonic enhancers': 'Подчёркивает гармоники и ясность; не всегда синтезирует новые призвуки.',
@@ -286,6 +286,8 @@ def _family_hint_for(plugin):
         return 'Выравнивает громкость: подтягивает тихое или слегка давит громкое.'
     if family == 'High-gain guitar amps и suites' and re.search(r'clean|crunch|jazz|multi-amp|suite', kind):
         return 'Несколько каналов amp: не только высокий Gain.'
+    if name == 'flint':
+        return 'Быстрый пик-лимитирующий компрессор: ловит пики и окрашивает транзиенты, release меняет характер.'
     return FAMILY_HINT.get(family, '')
 
 
@@ -328,6 +330,11 @@ def _this_one_does(plugin):
         return PRODUCT_SIMPLE[plugin['name']]
     desc = (plugin.get('description') or '').strip()
     kind = (plugin.get('kind') or '').strip()
+    # Не повторять название: первая фраза карточки уже „<name> — <роль>“.
+    for lead in (f"{plugin.get('name', '')} — ", f"{plugin.get('name', '')} - ", f"{plugin.get('name', '')}: "):
+        if desc.casefold().startswith(lead.casefold()):
+            desc = desc[len(lead):].strip()
+            break
     hint = _keyword_hint(plugin)
     if _cyr_ratio(desc) >= 0.18 and len(desc) >= 24:
         core = desc.rstrip('.')

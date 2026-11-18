@@ -48,12 +48,13 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "M Media Bundle: 16 недостающих плагинов Audioloom — полные карточки, как у остальных",
-    "DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi, 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms",
-    "152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами Audioloom",
-    "Box Of Color уже был в базе под официальным именем Box Of Color 1 — дубль не создавался",
+    "Аудит последних паков: исправлены категория и сложность Flint, DARK AUTHORITY, Ultimate Cymbals And Rooms",
+    "Flint — семейство Creative и extreme compression; уровни simple → medium там, где ручек действительно много",
+    "Убраны повторы первого предложения и шаблонные хвосты; расшифрованы limiter, oversampling, threshold, crossover, sidechain, THD",
+    "Ultimate Kick — пять макросов плюс Mix и Output; Emulsion — четыре классических конвертера плюс DIGITAL",
+    "Пять карточек Styx Audio доведены до 4–5 предложений; исправлена опечатка «шинаes»",
     "1619 плагинов, 168 семейств, 33 источника, 99 цепочек; «N из 1619» в интерфейсе",
-    "откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные»",
+    "откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные»",
 ]
 
 
@@ -174,7 +175,7 @@ def main() -> int:
 
         exe_hash = sha256(versioned_exe)
         html_hash = sha256(html)
-        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- M Media Bundle: 16 недостающих плагинов Audioloom, полные карточки;\n- DUEL XT, AirXciter, HarXciter, HarXciter XL, Flint, Super Awesome Drum Gate, Percussive, Lo-Fi;\n- 808 AUTHORITY, DARK AUTHORITY, MENACE, Emulsion, TIMBRAL BOX, Ultimate Kick, Ultimate Toms, Ultimate Cymbals And Rooms;\n- 152 ручки и 64 стартовых значения; названия и диапазоны сверены с официальными страницами;\n- 1619 плагинов, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.22.0 остаётся в «О программе → Мои данные».\n\n"""
+        readme = f"""Plugin Navigator {version} — portable Windows x64\nПолная автономная версия, без Trial и ключей.\nНужен Microsoft Edge WebView2 Runtime.\nЦифровой подписи нет — SmartScreen может показать предупреждение.\n\nНовое в {version}:\n- аудит последних паков: исправлены категория и сложность Flint, DARK AUTHORITY, Ultimate Cymbals And Rooms;\n- Flint — семейство Creative и extreme compression; уровни simple → medium там, где ручек действительно много;\n- убраны повторы первого предложения и шаблонные хвосты; расшифрованы limiter, oversampling, threshold, crossover, sidechain, THD;\n- Ultimate Kick — пять макросов плюс Mix и Output; Emulsion — четыре классических конвертера плюс DIGITAL;\n- пять карточек Styx Audio доведены до 4–5 предложений; исправлена опечатка «шинаes»;\n- 1619 плагинов, 168 семейств, 33 источника, 99 цепочек;\n- откат на предыдущую версию 3.23.0 остаётся в «О программе → Мои данные».\n\n"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()
