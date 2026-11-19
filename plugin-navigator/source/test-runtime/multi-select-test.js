@@ -69,6 +69,45 @@ async function run() {
     ok(w.filtered().length === DB.plugins.length, `после сброса ${w.filtered().length} вместо ${DB.plugins.length}`);
   }
 
+  // «Выбрать все» + сохранение прокрутки и поиска внутри меню.
+  const openBox = d.querySelector('#devFilter');
+  openBox.open = true;
+  const menu0 = openBox.querySelector('.mf-menu');
+  menu0.scrollTop = 120;
+  const search0 = openBox.querySelector('[data-mf-search]');
+  search0.value = 'a';
+  search0.dispatchEvent(new w.Event('input', { bubbles: true }));
+  const firstDev = boxes('devFilter')[0];
+  firstDev.checked = true;
+  firstDev.dispatchEvent(new w.Event('change', { bubbles: true }));
+  await wait(50);
+
+  const box1 = d.querySelector('#devFilter');
+  ok(box1.querySelector('.mf-menu').scrollTop === 120, `меню прыгнуло вверх: scrollTop ${box1.querySelector('.mf-menu').scrollTop}`);
+  ok(box1.querySelector('[data-mf-search]').value === 'a', 'поиск внутри меню сбросился');
+
+  const allBtn = box1.querySelector('[data-mf-all]');
+  ok(!!allBtn && !allBtn.disabled, 'нет кнопки «Выбрать все»');
+  if (allBtn) {
+    allBtn.click();
+    await wait(50);
+    ok(w.filtered().length === DB.plugins.length, `«Выбрать все»: ${w.filtered().length} вместо ${DB.plugins.length}`);
+    const sum = d.querySelector('#devFilter summary').textContent;
+    ok(/все/i.test(sum), `в подписи меню нет «все»: ${sum}`);
+    const allChips = [...d.querySelectorAll('[data-clear-filter="developer"]')];
+    ok(allChips.length === 1 && /Все производители/.test(allChips[0].textContent), 'нет одного итогового чипа на всех производителей');
+  }
+
+  const clearBtn = d.querySelector('#devFilter [data-mf-clear]');
+  ok(!!clearBtn, 'нет кнопки «Снять всё»');
+  if (clearBtn) {
+    clearBtn.click();
+    await wait(50);
+    ok(boxes('devFilter').every((b) => !b.checked), 'после «Снять всё» остались галочки');
+    ok(chips('developer').length === 0, 'после «Снять всё» остались чипы');
+    ok(w.filtered().length === DB.plugins.length, 'после «Снять всё» каталог не вернулся целиком');
+  }
+
   ok(!errors.length, 'ошибки страницы', errors.slice(0, 2).join(' | '));
   const out = { status: fails.length ? 'FAIL' : 'PASS', version: DB.version, developerA: a, developerB: b, fails };
   console.log(JSON.stringify(out, null, 1));

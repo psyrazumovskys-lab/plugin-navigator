@@ -33,7 +33,7 @@ assert "['more','⋯','Ещё']" in script
 for sel,label in [('levelFilter','Сложность'),('statusFilter','Статус'),('charFilter','Характер')]:
     assert f"multiFilterHTML('{sel}'" in script and 'data-mf="${id}"' in script, sel
 assert 'Любой статус' in script and 'Любой характер' in script and 'Любая сложность' in script
-assert 'function multiFilterHTML' in script and 'data-mf-search' in script
+assert 'function multiFilterHTML' in script and 'data-mf-search' in script and 'data-mf-all' in script and 'Выбрать все' in script and 'Снять всё' in script
 assert "const bottom=[['dashboard','⌂','Главная'],['wizard','◎','Подбор'],['builder','＋','Цепочка'],['plugins','◫','Каталог'],['more','⋯','Ещё']]" in script
 assert 'function navGroups' in script and 'Подготовка' in script and 'nav-group' in script
 assert 'id="sideSources"' not in html

@@ -32,6 +32,9 @@ async function run(){
   const devNames=[...d.querySelectorAll('.pick-row b')].map(x=>w.eval('DB.plugins.find(p=>p.name==='+JSON.stringify(x.textContent)+').developer'));
   ok(devNames.every(x=>['FabFilter','Waves'].includes(x)),'несколько производителей: '+[...new Set(devNames)].join(', '));
   ok(text().includes('Производители: 2'),'счётчик выбранных производителей');
+  q('#pickerDeveloper [data-mf-all]').click();await wait(120);
+  ok(found()===comp,'«Выбрать все» в пикере не расширяет фильтр этапа: '+found()+' / '+comp);
+  ok(text().includes('Производители: все'),'подпись «все производители» в пикере');
   click('#pickerReset');await wait(120);
   ok(found()===total,'сброс фильтров возвращает весь каталог');
   input('#pickerQuery','pro-c');await wait(150);

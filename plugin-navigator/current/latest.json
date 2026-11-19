@@ -1,24 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.23.2",
+  "version": "3.23.3",
   "released": "2026-10-17",
   "notes": [
-    "Мультивыбор в фильтрах каталога: производитель, сложность, статус и характер — несколько галочек сразу",
-    "В списке 81 производителя есть поиск по названию и кнопка «Сбросить»; выбранное видно чипами и снимается по одному",
-    "Тот же мультивыбор — в пикере плагинов конструктора цепочек",
-    "Поиск находит полные названия со знаками: UNMIX::DRUMS, Abbey Road The King's Microphones S",
+    "Кнопки «Выбрать все» и «Снять всё» в меню производителя — все 81 вендор одним кликом",
+    "Те же кнопки у сложности, статуса и характера, а также в пикере конструктора цепочек",
+    "Меню больше не прыгает вверх: сохраняются прокрутка, поиск и открытое состояние",
+    "Выбраны все производители — один итоговый чип вместо 81",
     "1619 плагинов, 168 семейств, 33 источника, 99 цепочек, 22 этапа",
-    "откат на предыдущую версию 3.23.1 остаётся в «О программе → Мои данные»"
+    "откат на предыдущую версию 3.23.2 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.23.2_Windows_x64.zip",
-      "size": 7269249,
-      "sha256": "4d33f4f58736c74208c4e5ce6409c6419f3c005246d4a7fd870031f9c6086b76",
-      "url": "https://drive.google.com/uc?export=download&id=1KZ8gQr-HTRWoy-fi6clMKQIukwE7Qgs_"
+      "name": "Plugin_Navigator_Full_v3.23.3_Windows_x64.zip",
+      "size": 7269803,
+      "sha256": "be15a5f32820ab237a9cf5feba94c067d28816c5dd9db38220d48e2503c11dbc",
+      "url": "https://drive.google.com/uc?export=download&id=1SHmokeDWqmNhqKK6eChk0ZHe986W2jN-"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1CFIIxAgD38uXmzb4E5hnFWiA85i42r0q"
+  "downloadPage": "https://drive.google.com/drive/folders/1Xw_6Co3B9joVynAJ5MIrAuvuyn0LHbSZ"
 }
