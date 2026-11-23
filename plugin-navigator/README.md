@@ -8,7 +8,7 @@
 
 - `current/` — актуальная версия: HTML-приложение, Windows x64, нативная macOS universal, резервная macOS-обёртка, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
-- `reports/` — отчёты и аудиты по всем версиям;
+- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
 
 ## Готовые файлы (папка `current/`)
