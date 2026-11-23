@@ -6,7 +6,7 @@
 
 ## Структура папки
 
-- `current/` — актуальная версия: HTML-приложение, Windows x64, инструкция пользователя, видеоинструкция, контрольные суммы;
+- `current/` — актуальная версия: HTML-приложение, Windows x64, macOS universal, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
 - `reports/` — отчёты и аудиты по всем версиям;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
@@ -17,12 +17,15 @@
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
 - `Plugin_Navigator_Full_v3.25.1.html` — версия с номером выпуска;
 - `Plugin_Navigator_Full_v3.25.1_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip` — `.app` для Intel и Apple Silicon, macOS 11+;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+macOS-версия — универсальный `.app`-бандл для Intel и Apple Silicon (macOS 11+). Внутри тот же автономный HTML 3.25.1; лаунчер поднимает локальный сервер только на `127.0.0.1` и открывает интерфейс в отдельном окне Chrome/Edge/Brave, а если Chromium-браузера нет — в браузере по умолчанию. Локальный origin нужен, чтобы Safari и Chrome надёжно сохраняли `localStorage` между запусками. Бандл не подписан: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP.
 
 ## Новое в 3.25.1 — вычитка всех 1774 карточек
 
@@ -32,6 +35,7 @@ HTML-справочник работает без установки и инте
 - **Ручки без прочерков.** У 8286 ручек заполнены роль, звук, стартовое значение и ограничение. Слой `plain` остаётся исходным, правится только `guide.controls`.
 - **Единицы и регистр.** `dB → дБ`, `kHz → кГц`, `Hz → Гц`, `ms → мс`; исправлено заглавное «И» в середине фразы; «Моно/Стерео-компонент» → «Моно/Стерео-версия».
 - **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 17 Python- и 7 node-тестов. `audit_card_clarity.py`: 0 полностью английских предложений, 0 пустых полей, 0 слишком коротких описаний. Остаточные 80 флагов `mixed_language` — только имена продуктов, ручек и цитаты.
+- **macOS-сборка.** Добавлен универсальный `.app` для Intel и Apple Silicon (macOS 11+): `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip`. Внутри — тот же HTML 3.25.1, WebLLM и AI worker; данные хранятся в `~/Library/Application Support/PluginNavigator`. Сборка не подписана, инструкция по Gatekeeper — в `README_MACOS_RU.txt`.
 - **Готовые файлы.** Папка Google Drive `13dU75t0THCstefgUC0PxZCDto7EhfzpH`.
 - **Откат.** Предыдущая версия 3.25.0 — коммит `5c1c3c4`, та же папка Google Drive.
 
@@ -775,6 +779,16 @@ python3 build_windows.py
 
 Скрипт берёт Neutralinojs x64 shell из предыдущего Windows ZIP (ищет в `current/` и `versions/`), обновляет Windows-версию файла, встраивает актуальный HTML, WebLLM runtime и AI Worker, затем извлекает и проверяет все встроенные ресурсы. Результат кладёт в `current/` вместе с обновлённым `CHECKSUMS_SHA256.txt`.
 
+Сборка macOS:
+
+```bash
+cd source
+python3 build_macos.py
+python3 test_macos_build.py
+```
+
+Скрипт собирает `Plugin Navigator.app` с лаунчером на bash и локальным сервером на системном Perl, встраивает тот же HTML, WebLLM и AI worker, создаёт `.icns`, ZIP с сохранением прав на запуск и обновляет секцию `macos` в `latest.json` и `CHECKSUMS_SHA256.txt`. Нативный Neutralino-бинарник для macOS в репозитории не используется: сборка не требует macOS SDK и работает на Intel и Apple Silicon.
+
 ## Основные исходники (папка `source/`)
 
 - `plugin_usage_semantic_hybrid_corrected.xlsx` — исходный каталог;
@@ -782,6 +796,8 @@ python3 build_windows.py
 - `build_plugin_navigator.py` — генератор HTML и базы;
 - `build_user_guide.py` — сборка инструкции пользователя;
 - `build_windows.py` — сборка Windows-версии;
+- `build_macos.py` — сборка macOS `.app`-версии;
+- `test_macos_build.py` — проверка структуры `.app`, ZIP, манифеста и локального сервера;
 - `build_and_test.py` — полная сборка + все проверки;
 - `plugin_guide_enrichment.py` — карточки и практические руководства;
 - `product_control_maps.py` — карты Controls;
@@ -789,4 +805,5 @@ python3 build_windows.py
 - `official_plugin_references.py` и `official_product_pages.py` — официальные ссылки;
 - `test_*.py` — аудиты и проверки;
 - `test-runtime/` — браузерный UI-тест (Playwright);
-- `Plugin_Navigator_Windows_Source/` — конфигурация и инструменты Windows-сборки.
+- `Plugin_Navigator_Windows_Source/` — конфигурация и инструменты Windows-сборки;
+- `macos_app/` — шаблоны macOS-лаунчера, локального сервера и инструкции.

@@ -8,3 +8,6 @@ a3796204110c8b10e127317a67eb37c2483b323ec81cdb6ee2dd65c2ee1ab479  Plugin_Navigat
 f96c1924864e69f265fe3ca07503920d3f97528813f03a8d4a9c600c2cbb9ad5  Plugin_Navigator_Full_v3.25.1_Windows_x64.zip
 # EXE inside ZIP SHA-256: 602bc7a4390e70d3784b7d819429ff4369e94149420ad2d748773d472ecc8864  Plugin_Navigator_Full.exe
 489e672d53549b87f6cb35ad3d148b330d0705defa9389ca2df5a725558071c1  Plugin_Navigator_v3.25.1_Download.zip
+88020320f0c37a7b5347f69b6e2517f31255388b4dc145ceaf5b6ed8942a1823  Plugin_Navigator_Full_v3.25.1_macOS_universal.zip
+# macOS app inside ZIP: Plugin Navigator.app (universal, macOS 11.0+)
+# macOS embedded HTML SHA-256: 908251e0f219214c5d98bcc163d4bc9dc91a873c5cef85638a8d6e147b6c4792

@@ -20,5 +20,19 @@
       "url": "https://drive.google.com/uc?export=download&id=15b9dV5LOVhwYv-EhQ1e-vyAVCkshfft9"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH"
+  "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH",
+  "macos": {
+    "app": "Plugin Navigator.app",
+    "executable": "Contents/MacOS/PluginNavigator",
+    "arch": "universal",
+    "minOS": "11.0",
+    "format": "app-zip",
+    "zip": {
+      "name": "Plugin_Navigator_Full_v3.25.1_macOS_universal.zip",
+      "size": 6616966,
+      "sha256": "88020320f0c37a7b5347f69b6e2517f31255388b4dc145ceaf5b6ed8942a1823",
+      "url": "https://drive.google.com/uc?export=download&id=1Fpkuz-xNya1i4jIpHsEwmXW0jUVr56tZ"
+    },
+    "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH"
+  }
 }

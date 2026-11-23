@@ -58,7 +58,7 @@ UPDATE_NOTES = [
 
 
 def make_manifest(version: str, exe_name: str, zip_path: Path, update_url: str, download_page: str) -> dict:
-    return {
+    manifest = {
         "schema": "plugin-navigator-update",
         "schemaVersion": 1,
         "version": version,
@@ -75,6 +75,17 @@ def make_manifest(version: str, exe_name: str, zip_path: Path, update_url: str, 
         },
         "downloadPage": download_page,
     }
+    # build_macos.py adds the macos section to the same latest.json. Keep it
+    # when the Windows manifest is rebuilt for the same release.
+    existing = DIST / "latest.json"
+    if existing.exists():
+        try:
+            previous = json.loads(existing.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            previous = {}
+        if previous.get("version") == version and previous.get("macos"):
+            manifest["macos"] = previous["macos"]
+    return manifest
 
 
 def write_manifest(manifest: dict) -> Path:
