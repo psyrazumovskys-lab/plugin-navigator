@@ -9,10 +9,11 @@ from audiopunks_catalog import AUDIOPUNKS_PLUGINS, AUDIOPUNKS_FAMILIES, AUDIOPUN
 from zynaptiq_catalog import ZYNAPTIQ_PLUGINS, ZYNAPTIQ_FAMILIES, ZYNAPTIQ_USES
 from styx_catalog import STYX_PLUGINS, STYX_FAMILIES, STYX_USES
 from mmedia_catalog import MMEDIA_PLUGINS, MMEDIA_FAMILIES, MMEDIA_USES
-from card_copy_overrides import CARD_COPY_OVERRIDES
+from bluecat_catalog import BLUECAT_PLUGINS, BLUECAT_USES
+from card_copy_overrides import CARD_COPY_OVERRIDES, GUIDE_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.23.3'
+APP_VERSION='3.24.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -102,6 +103,14 @@ for _mm in MMEDIA_PLUGINS:
     plugins.append(dict(_mm))
     plugin_names.add(_mm['name'])
     plugin_by_name[_mm['name']]=plugins[-1]
+
+# Blue Cat Audio: 28 cards added in 3.24.0.
+for _bc in BLUECAT_PLUGINS:
+    if _bc['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_bc))
+    plugin_names.add(_bc['name'])
+    plugin_by_name[_bc['name']]=plugins[-1]
 
 # ---------- Read family overview ----------
 families=[]
@@ -584,6 +593,7 @@ EXTRA_PLUGIN_USES.update(AUDIOPUNKS_USES)
 EXTRA_PLUGIN_USES.update(ZYNAPTIQ_USES)
 EXTRA_PLUGIN_USES.update(STYX_USES)
 EXTRA_PLUGIN_USES.update(MMEDIA_USES)
+EXTRA_PLUGIN_USES.update(BLUECAT_USES)
 for name,uses in EXTRA_PLUGIN_USES.items():
     assert name in plugin_by_name,name
     for source,task_name in uses:
@@ -829,6 +839,11 @@ for _p in plugins:
 plugins=enrich_plugins(plugins,profiles,source_records,chains)
 from plugin_text_ru import to_russian_card as _ru_card
 plugins=apply_official_references(plugins)
+for _name, _patch in GUIDE_COPY_OVERRIDES.items():
+    _p = plugin_by_name.get(_name)
+    if not _p: continue
+    _g = _p.setdefault('guide', {})
+    _g.update(_patch)
 
 # Product-specific starting values for the Acoustica 8 Ultimate layer. Recipe
 # titles keep their task/source context; values come from official GUI controls.
@@ -837,10 +852,11 @@ from audiopunks_starters import AUDIOPUNKS_STARTERS
 from zynaptiq_starters import ZYNAPTIQ_STARTERS
 from styx_starters import STYX_STARTERS
 from mmedia_starters import MMEDIA_STARTERS
+from bluecat_starters import BLUECAT_STARTERS
 for _p in plugins:
     _starter=(ACOUSTICA_STARTERS.get(_p['name']) or AUDIOPUNKS_STARTERS.get(_p['name'])
               or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name'])
-              or MMEDIA_STARTERS.get(_p['name']))
+              or MMEDIA_STARTERS.get(_p['name']) or BLUECAT_STARTERS.get(_p['name']))
     if not _starter:
         continue
     _vals=[{'control':a,'value':b} for a,b in _starter]

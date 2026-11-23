@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.23.3** — 17 октября 2026.
+**Актуальная версия: 3.24.0** — 17 октября 2026.
 
 ## Структура папки
 
@@ -13,16 +13,31 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.23.3_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.24.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.23.3.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.23.3_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.24.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.24.0_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+## Новое в 3.24.0 — 28 Blue Cat Audio и 2 Zynaptiq
+
+- **Каталог вырос до 1649 карточек.** Добавлены 30 эффектов, которых не хватало после сверки с отчётом REAPER: 28 Blue Cat Audio и 2 Zynaptiq. Существующие 1619 карточек не переписывались и не удалялись.
+- **Blue Cat Audio — 28 полных карточек.** Dynamics 4, Protector 2, MB-5 Dynamix 2, MB-7 Mixer 2, Liny EQ 5, DP Meter Pro 4, FreqAnalyst Pro 2, FreqAnalyst Multi 2, StereoScope Pro 2, StereoScope Multi 2, Oscilloscope Multi 2, Remote Control 3, PatchWork, PatchWork Synth, Connector, Fader Hub, Plug'n Script, Plug'n Script Synth, Late Replies, Destructor, Axiom, AcouFiend, Re-Guitar, Re-Head, Hot Tuna, Miaow Wah, PolyVibe, Spinal Vibe.
+- **Zynaptiq — 2 карточки.** SUBSPACE (бесплатный allpass-реверб для подписчиков рассылки) и ORANGE VOCODER NANO (упрощённый вокодер из ORANGE VOCODER IV). Версия Zynaptiq ZAP VI не менялась.
+- **Одинаковая глубина.** У каждой новой карточки: описание, «почему выбрать», кому подходит и не подходит, место в цепочке, routing, маркеры, слой «простым языком» с четырьмя ручками, карта конкретного продукта, четыре стартовые настройки и официальные источники.
+- **Карты ручек и рецепты.** 288 контролов и 112 стартовых значений для Blue Cat; 28 карточек получили статус «Карта по конкретному продукту». У Zynaptiq карта SUBSPACE и ORANGE VOCODER NANO тоже продуктовая.
+- **Категории без новых семейств.** Dynamics 4, Protector 2 и MB-5 — в динамику; MB-7, PatchWork и PatchWork Synth — в шины и mastering finishers; измерители — в reference/monitoring; Connector, Fader Hub, Remote Control 3, Plug'n Script, Hot Tuna — в workflow; Liny EQ 5, Late Replies, Destructor, Axiom, AcouFiend, Re-Guitar, Re-Head, Miaow Wah, PolyVibe и Spinal Vibe — в свои существующие семейства.
+- **Факты только из официальных источников.** Product-страницы и руководства Blue Cat Audio, страницы Zynaptiq, даты проверки — 17 октября 2026. Ссылки на продукты и manual-хабы стоят в карточках; у вариантов PatchWork Synth и Plug'n Script Synth общая страница с базовым продуктом помечена как component note.
+- **Исправлена навигационная копия.** У служебных карточек routing больше не наследует первую музыкальную задачу: тюнер, измерители, Connector и скриптовые плагины получили честный маршрут. У SUBSPACE и Hot Tuna переписаны «простые» описания без лишних обещаний.
+- **Состав базы.** 1649 плагинов, 168 семейств, 33 источника, 99 цепочек, 22 этапа; 470 curated и 1179 auto; 454 точные официальные страницы, 16 manual-хабов.
+- **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 16 Python- и 7 node-тестов, включая новый `test_bluecat_layer.py` (28 продуктов, 288 контролов, 112 рецептов).
+- **Готовые файлы.** Папка Google Drive `13dU75t0THCstefgUC0PxZCDto7EhfzpH`.
+- **Откат.** Предыдущая версия 3.23.3 — коммит `84de8c2`, папка Google Drive `1Xw_6Co3B9joVynAJ5MIrAuvuyn0LHbSZ`.
 
 ## Новое в 3.23.3 — «Выбрать все» и меню без прыжков
 

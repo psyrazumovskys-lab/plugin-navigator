@@ -46,6 +46,7 @@ VENDORS={
 'Audiopunks':('Audiopunks','https://audiopunks.com/plugins/','https://audiopunks.com/manuals/'),
 'Zynaptiq':('Zynaptiq','https://www.zynaptiq.com/','https://www.zynaptiq.com/support/'),
 'Styx Audio':('Styx Audio','https://www.audioloom.com/styx-audio/','https://www.audioloom.com/'),
+'Blue Cat Audio':('Blue Cat Audio','https://www.bluecataudio.com/Products/','https://www.bluecataudio.com/Doc/'),
 }
 
 
@@ -53,6 +54,34 @@ from official_product_pages import PRODUCT_PAGES, SUITE_NOTES, CURRENT_LICENSE_N
 
 PRODUCT_MANUALS={
     'iZotope RX Spectral De-noise':'https://docs.izotope.com/rx12/en/spectral-de-noise.html',
+    'Dynamics 4':'https://www.bluecataudio.com/Doc/Product_Dynamics/',
+    'Protector 2':'https://www.bluecataudio.com/Doc/Product_Protector/',
+    'MB-5 Dynamix 2':'https://www.bluecataudio.com/Doc/Product_MB5Dynamix/',
+    'MB-7 Mixer 2':'https://www.bluecataudio.com/Doc/Product_MB7Mixer/',
+    'Liny EQ 5':'https://www.bluecataudio.com/Doc/Product_LinyEQ/',
+    'DP Meter Pro 4':'https://www.bluecataudio.com/Doc/Product_DPeakMeterPro/',
+    'FreqAnalyst Pro 2':'https://www.bluecataudio.com/Doc/Product_FreqAnalystPro/',
+    'FreqAnalyst Multi 2':'https://www.bluecataudio.com/Doc/Product_FreqAnalystMulti/',
+    'StereoScope Pro 2':'https://www.bluecataudio.com/Doc/Product_StereoScopePro/',
+    'StereoScope Multi 2':'https://www.bluecataudio.com/Doc/Product_StereoScopeMulti/',
+    'Oscilloscope Multi 2':'https://www.bluecataudio.com/Doc/Product_OscilloscopeMulti/',
+    'Remote Control 3':'https://www.bluecataudio.com/Doc/Product_RemoteControl/',
+    'PatchWork':'https://www.bluecataudio.com/Doc/Product_PatchWork/',
+    'PatchWork Synth':'https://www.bluecataudio.com/Doc/Product_PatchWork/',
+    'Connector':'https://www.bluecataudio.com/Doc/Product_Connector/',
+    'Fader Hub':'https://www.bluecataudio.com/Doc/Product_FaderHub/',
+    "Plug'n Script":'https://www.bluecataudio.com/Doc/Product_PlugNScript/',
+    "Plug'n Script Synth":'https://www.bluecataudio.com/Doc/Product_PlugNScript/',
+    'Late Replies':'https://www.bluecataudio.com/Doc/Product_LateReplies/',
+    'Destructor':'https://www.bluecataudio.com/Doc/Product_Destructor/',
+    'Axiom':'https://www.bluecataudio.com/Doc/Product_Axiom/',
+    'AcouFiend':'https://www.bluecataudio.com/Doc/Product_AcouFiend/',
+    'Re-Guitar':'https://www.bluecataudio.com/Doc/Product_ReGuitar/',
+    'Re-Head':'https://www.bluecataudio.com/Doc/Product_ReHead/',
+    'Hot Tuna':'https://www.bluecataudio.com/Doc/Product_HotTuna/',
+    'Miaow Wah':'https://www.bluecataudio.com/Doc/Product_MiaowWah/',
+    'PolyVibe':'https://www.bluecataudio.com/Doc/Product_PolyVibe/',
+    'Spinal Vibe':'https://www.bluecataudio.com/Doc/Product_SpinalVibe/',
 }
 
 
@@ -97,9 +126,9 @@ def apply_official_references(plugins):
                 'vendor':vendor,
                 'productPage':link,
                 'vendorSite':site or link,
-                'manualHub':manual or link,
+                'manualHub':PRODUCT_MANUALS.get(p['name'], manual or link),
                 'referenceType':'Exact official product page',
-                'verifiedOn':'2026-10-17' if p['developer']=='Zynaptiq' else '2026-08-14',
+                'verifiedOn':'2026-10-17' if p['developer'] in ('Zynaptiq','Blue Cat Audio') else '2026-08-14',
                 'note':_product_note(p['name']),
             }
             continue

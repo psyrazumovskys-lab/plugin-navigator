@@ -373,4 +373,6 @@ CURRENT_LICENSE_NOTES = {
 COMPONENT_NOTES = {
     'Gem EQP-1A',
     'Waves MS Matrix',
+    'PatchWork Synth',
+    "Plug'n Script Synth",
 }

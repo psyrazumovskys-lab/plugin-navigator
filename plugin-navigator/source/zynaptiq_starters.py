@@ -102,4 +102,16 @@ ZYNAPTIQ_STARTERS = {
         ('TRANSIENT THRESHOLD', 'По атакам'),
         ('SYNC', '20–40%'),
     ],
+    'SUBSPACE': [
+        ('PRESET A', 'On'),
+        ('DRY/WET MIX', '15–25% на send'),
+        ('SEND MODE', 'Off для insert'),
+        ('PRESET C', 'Другой характер хвоста'),
+    ],
+    'ORANGE VOCODER NANO': [
+        ('ALGORITHM', 'Advanced LPC-35 Medium'),
+        ('FORMANT', '0'),
+        ('SYNTH CUTOFF', '2–4 kHz'),
+        ('GLIDE', '50–100 ms'),
+    ],
 }

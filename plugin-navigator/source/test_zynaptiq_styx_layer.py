@@ -24,10 +24,11 @@ ZAP = {
     "LOUD", "WIDE", "INTENSITY 2", "BALANCE", "PUNCH", "PITCHSHIFT PRO",
     "MORPH 3 PRO", "PITCHMAP::COLORS", "ORANGE VOCODER IV", "UNVEIL",
     "UNFILTER", "UNCHIRP", "PITCHMAP", "UNMIX::DRUMS", "ADAPTIVERB", "WORMHOLE",
+    "SUBSPACE", "ORANGE VOCODER NANO",
 }
 STYX = {"Hall of Fame", "Satori Channel", "Slap Happy", "Spring Time", "Zen Stage"}
 
-assert len(ZYNAPTIQ_PLUGINS) == 16
+assert len(ZYNAPTIQ_PLUGINS) == 18
 assert len(STYX_PLUGINS) == 5
 assert {p["name"] for p in ZYNAPTIQ_PLUGINS} == ZAP
 assert {p["name"] for p in STYX_PLUGINS} == STYX
@@ -37,7 +38,7 @@ assert set(ZYNAPTIQ_STARTERS) == ZAP
 assert set(STYX_STARTERS) == STYX
 assert all(p["developer"] == "Zynaptiq" for p in ZYNAPTIQ_PLUGINS)
 assert all(p["developer"] == "Styx Audio" for p in STYX_PLUGINS)
-assert len({p["link"] for p in ZYNAPTIQ_PLUGINS}) == 16
+assert len({p["link"] for p in ZYNAPTIQ_PLUGINS}) == 18
 assert len({p["link"] for p in STYX_PLUGINS}) == 5
 assert all(p["link"].startswith("https://www.zynaptiq.com/") for p in ZYNAPTIQ_PLUGINS)
 assert all(p["link"].startswith("https://www.audioloom.com/styx-audio/") for p in STYX_PLUGINS)
@@ -78,22 +79,22 @@ for src in ZYNAPTIQ_PLUGINS + STYX_PLUGINS:
     assert len(g["plain"]["sources"]) >= 2, name
     assert name in HTML and src["link"] in HTML, name
 
-assert controls == 223, controls
-assert settings == 84, settings
-assert sum(len(v) for v in ZYNAPTIQ_STARTERS.values()) == 64
+assert controls == 239, controls
+assert settings == 92, settings
+assert sum(len(v) for v in ZYNAPTIQ_STARTERS.values()) == 72
 assert sum(len(v) for v in STYX_STARTERS.values()) == 20
-assert DB["coverage"]["plugins"] == 1619
-assert DB["coverage"]["catalogCards"] == 1619
-assert DB["coverage"]["plainCards"] == 1619
-assert DB["coverage"]["markers"] == 1619
-assert DB["coverage"]["officialExactProductPages"] == 424
+assert DB["coverage"]["plugins"] == 1649
+assert DB["coverage"]["catalogCards"] == 1649
+assert DB["coverage"]["plainCards"] == 1649
+assert DB["coverage"]["markers"] == 1649
+assert DB["coverage"]["officialExactProductPages"] == 454
 assert DB["coverage"]["officialVendorManualHubs"] == 16
 assert DB["coverage"]["families"] == 168
 print(json.dumps({
     "status": "PASS",
-    "products": 21,
+    "products": 23,
     "controls": controls,
     "settings": settings,
-    "starters": 84,
+    "starters": 92,
     "exactProductPages": DB["coverage"]["officialExactProductPages"],
 }, ensure_ascii=False))

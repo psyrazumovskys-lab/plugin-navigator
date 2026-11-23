@@ -1,24 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.23.3",
+  "version": "3.24.0",
   "released": "2026-10-17",
   "notes": [
-    "Кнопки «Выбрать все» и «Снять всё» в меню производителя — все 81 вендор одним кликом",
-    "Те же кнопки у сложности, статуса и характера, а также в пикере конструктора цепочек",
-    "Меню больше не прыгает вверх: сохраняются прокрутка, поиск и открытое состояние",
-    "Выбраны все производители — один итоговый чип вместо 81",
-    "1619 плагинов, 168 семейств, 33 источника, 99 цепочек, 22 этапа",
-    "откат на предыдущую версию 3.23.2 остаётся в «О программе → Мои данные»"
+    "28 полных карточек Blue Cat Audio: динамика, шины, измерители, гитара и модуляция",
+    "2 карточки Zynaptiq: SUBSPACE и ORANGE VOCODER NANO",
+    "у каждой новой карточки — карта конкретного продукта, 4 стартовые настройки и официальные источники",
+    "1649 плагинов, 168 семейств, 33 источника, 99 цепочек, 22 этапа",
+    "исправлены routing и простые описания у служебных и гитарных новинок",
+    "откат на предыдущую версию 3.23.3 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.23.3_Windows_x64.zip",
-      "size": 7269803,
-      "sha256": "be15a5f32820ab237a9cf5feba94c067d28816c5dd9db38220d48e2503c11dbc",
-      "url": "https://drive.google.com/uc?export=download&id=1SHmokeDWqmNhqKK6eChk0ZHe986W2jN-"
+      "name": "Plugin_Navigator_Full_v3.24.0_Windows_x64.zip",
+      "size": 7424458,
+      "sha256": "a47a7c5d012529efc5191a355eb1eff81b443466f759035d06fd53f8ef0b9615",
+      "url": "https://drive.google.com/uc?export=download&id=1FIPu4lDhskdb62fFRIyWqpWlnvBILXLR"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1Xw_6Co3B9joVynAJ5MIrAuvuyn0LHbSZ"
+  "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH"
 }

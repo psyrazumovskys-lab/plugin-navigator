@@ -12,19 +12,19 @@ assert DB["version"] == VERSION
 # отделяем исторический слой по стабильному id (auto-...), но карточки равны.
 curated = [p for p in plugins if not p['id'].startswith('auto-')]
 auto = [p for p in plugins if p['id'].startswith('auto-')]
-assert len(curated) == 440
+assert len(curated) == 470
 assert len(auto) == 1179
-assert DB['coverage']['catalogCards'] == 1619
+assert DB['coverage']['catalogCards'] == 1649
 assert all('autoCard' not in p and 'unified' not in p for p in plugins)
-# 3.5.0: карточки-гайды есть у всех 1619 плагинов (кампания «простым языком» завершена).
-assert DB['coverage']['pluginGuides'] == 1619
+# 3.5.0: карточки-гайды есть у всех 1649 плагинов (кампания «простым языком» завершена).
+assert DB['coverage']['pluginGuides'] == 1649
 assert DB['coverage']['productSpecificControlMaps'] >= 80
-# 3.5.0: маркеры (сложность/статус/характеры) есть у всех 1619 плагинов.
+# 3.5.0: маркеры (сложность/статус/характеры) есть у всех 1649 плагинов.
 MARKERS = json.loads((ROOT / 'plugin_markers.json').read_text(encoding='utf-8'))
 mp = MARKERS['plugins']
-assert len(mp) == 1619
+assert len(mp) == 1649
 assert set(mp) == {p['name'] for p in plugins}
-assert DB['coverage']['markers'] == 1619
+assert DB['coverage']['markers'] == 1649
 LEVELS = {'simple', 'medium', 'complex'}
 STATUS = {'legend', 'golden', 'gem', 'workhorse'}
 CHARS = {'pro', 'unusual', 'color', 'swiss'}
@@ -121,7 +121,7 @@ assert by_name['Friedman Dirty Shirley']['official']['productPage'].endswith('/p
 assert by_name['Ampeg SVT-VR Classic']['official']['productPage'].endswith('/products/svt-vr-classic')
 assert not by_name['bx_pultec / bx_pultec Pro']['official']['productPage']
 assert not by_name['Shadow Hills Dual Vandergraph']['official']['productPage']
-assert DB['coverage']['officialExactProductPages'] == 424
+assert DB['coverage']['officialExactProductPages'] == 454
 assert DB['coverage']['officialVendorManualHubs'] == 16
 assert 'EQ Sketch' not in by_name['Ozone Spectral Shaper']['guide']['simple']
 assert 'EQ Sketch' not in by_name['ADPTR Sculpt']['guide']['simple']
@@ -202,9 +202,9 @@ assert 'индивидуальным описанием' in DB['coverage']['mode
 print('auto descriptions OK:', len(with_desc), '(vendor:', vendor_n, ')')
 
 
-# Единая глубина (решение пользователя 10.11.2026): уравнивание всех 1619 плагинов.
+# Единая глубина (решение пользователя 10.11.2026): уравнивание всех 1649 плагинов.
 uni = plugins
-assert len(uni) == 1619
+assert len(uni) == 1649
 for p in uni:
     g = p['guide']
     assert len(g['settings']) >= 3, p['name']

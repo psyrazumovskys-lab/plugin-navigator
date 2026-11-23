@@ -200,6 +200,26 @@ ZYNAPTIQ_PLUGINS = [
         'Для MP3 начните с DECHIRPING 30–50%, MUSICAL NOISE 20–40% и TRANSIENTS 20–30%. SYNC 20–40% обычно достаточно; выше — риск потерять шейкеры и верх. TREBLE BOOST включайте после очистки, а не до. На мастере используйте HD-режим офлайн и проверяйте I/O DIFF.',
         'https://www.zynaptiq.com/unchirp/',
     ),
+    card(
+        'SUBSPACE', CAT_REVERB, FAM_ALGO,
+        'Минималистичный lush-реверб на allpass-модуле MORPH 2 / WORMHOLE / ADAPTIVERB',
+        'Вокал, пэды, гитара, синты, ударные и звуковой дизайн',
+        'SUBSPACE — намеренно простой реверб: всего две ручки, переключатель четырёх пресетов A, B, C и Z и dry/wet. Он построен на allpass-реверб-модуле из MORPH 2, WORMHOLE и ADAPTIVERB, поэтому даёт густой, мягкий хвост без десятков параметров. Пресеты дают четыре разных характера хвоста, а не просто четыре длины, поэтому A/B/C/Z — это не четыре комнаты. Плагин бесплатный для подписчиков новостной рассылки Zynaptiq, требует iLok-аккаунт и работает в VST 2.4, VST 3, AU и AAX Native. В версии 1.2.1 добавлена нативная поддержка Apple Silicon и исправлена совместимость VST3 с Ableton Live 11.',
+        'Valhalla VintageVerb, Waves H-Reverb, Eventide Blackhole, Zynaptiq ADAPTIVERB',
+        'Быстрый workflow',
+        'Это не универсальный reverb с EQ и modulation: здесь всего два контрола. Начните с пресета A и dry/wet 15–25% на send. Для другого характера попробуйте B, C или Z. Не ждите от SUBSPACE управления ранними отражениями: его сила в характере хвоста, а не в моделировании комнаты.',
+        'https://www.zynaptiq.com/subspace/',
+    ),
+    card(
+        'ORANGE VOCODER NANO', CAT_CREATIVE, FAM_PITCH,
+        'Облегчённый вокодер: четыре алгоритма ORANGE VOCODER IV и моно-синт',
+        'Вокал, бэк-вокал, синты, сэмплы, FX и звуковой дизайн',
+        'ORANGE VOCODER NANO — упрощённая версия ORANGE VOCODER IV. Внутри четыре алгоритма ORANGE VOCODER IV: Advanced LPC-35 Medium, Online ICA Butter, Speech Model Detailed и zero-latency Analog Model Live Tight. Formant shifter двигает форманты в пределах ±12 полутонов, а монофонический saw-синтезатор с 24 dB low-pass, legato glide и vibrato от mod wheel работает как источник тона (carrier). Трёхсторонний микшер балансирует вход, вокодер и синтезатор, а мягкий chorus окрашивает звук. Играть можно с MIDI-клавиатуры или экранной клавиатуры; всё работает в AU, AAX Native, VST 2.4 и VST 3. Есть 30-дневный триал и апгрейд до ORANGE VOCODER IV.',
+        'ORANGE VOCODER IV, Waves Morphoder, Vocodex, Zynaptiq WORMHOLE',
+        'Быстрый workflow',
+        'Начните с алгоритма Advanced LPC-35 Medium и трёхстороннего микса 100/100/0. Formant 0, synth cutoff около 2–4 kHz, glide 50–100 ms. Для робота добавьте chorus и поднимите synth-уровень; для разборчивого вокала оставьте больше input. Nano не умеет polyphonic vocoding и external carrier — это задачи ORANGE VOCODER IV.',
+        'https://www.zynaptiq.com/orange-vocoder-nano/',
+    ),
 ]
 
 ZYNAPTIQ_FAMILIES = []
@@ -300,5 +320,17 @@ ZYNAPTIQ_USES = {
         ('Lead Vocal', 'Убрать резкость / de-harsh'),
         ('Samples / Loops', 'Шумодав / denoise'),
         ('Mix Bus / Stereo Bus', 'Убрать резкость / de-harsh'),
+    ],
+    'SUBSPACE': [
+        ('Lead Vocal', 'Reverb / пространство'),
+        ('Pads / Textures', 'Reverb / пространство'),
+        ('Electric Guitar', 'Reverb / пространство'),
+        ('FX / Transitions / Sound Design', 'Creative FX'),
+    ],
+    'ORANGE VOCODER NANO': [
+        ('Lead Vocal', 'Тюнинг / pitch'),
+        ('Backing Vocals', 'Тюнинг / pitch'),
+        ('Samples / Loops', 'Creative FX'),
+        ('FX / Transitions / Sound Design', 'Creative FX'),
     ],
 }

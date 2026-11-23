@@ -781,3 +781,7 @@ EXTRA_PRODUCT_CONTROLS.update(STYX_PRODUCT_CONTROLS)
 # M Media Bundle products added in 3.23.0.
 from mmedia_controls import MMEDIA_PRODUCT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(MMEDIA_PRODUCT_CONTROLS)
+
+# Blue Cat Audio and the two Zynaptiq additions, 3.24.0.
+from bluecat_controls import BLUECAT_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(BLUECAT_PRODUCT_CONTROLS)
