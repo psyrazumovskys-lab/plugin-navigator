@@ -9,30 +9,46 @@
     "Заполнены ручки без прочерков: роль, что слышно, стартовое значение и ограничение",
     "Единицы приведены к русскому виду: дБ, кГц, Гц, мс; исправлены заголовки «Моно/Стерео-версия»",
     "1774 плагина, 168 семейств, 33 источника, 99 цепочек, 22 этапа",
-    "откат на предыдущую версию 3.25.0 остаётся в «О программе → Мои данные»"
+    "откат на предыдущую версию 3.25.0 остаётся в «О программе → Мои данные»",
+    "macOS: нативная сборка на Neutralinojs 6.10.0 (Intel + Apple Silicon, macOS 14+); обновление контента — через ZIP и resources.neu"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
       "name": "Plugin_Navigator_Full_v3.25.1_Windows_x64.zip",
-      "size": 7739207,
-      "sha256": "f96c1924864e69f265fe3ca07503920d3f97528813f03a8d4a9c600c2cbb9ad5",
-      "url": "https://drive.google.com/uc?export=download&id=15b9dV5LOVhwYv-EhQ1e-vyAVCkshfft9"
+      "size": 7740725,
+      "sha256": "840dbba34e6a2fc1f09f18365b259684b6f84d88bedc5eb41ac2367d232af1da",
+      "url": "https://drive.google.com/uc?export=download&id=13SJDBNsAXFXC9MAKRcsP4e3oGVfrhMH4"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH",
   "macos": {
     "app": "Plugin Navigator.app",
-    "executable": "Contents/MacOS/PluginNavigator",
+    "executable": "Contents/MacOS/Plugin_Navigator_Full",
     "arch": "universal",
-    "minOS": "11.0",
+    "minOS": "14.0",
     "format": "app-zip",
+    "neutralino": "6.10.0",
     "zip": {
       "name": "Plugin_Navigator_Full_v3.25.1_macOS_universal.zip",
-      "size": 6616966,
-      "sha256": "88020320f0c37a7b5347f69b6e2517f31255388b4dc145ceaf5b6ed8942a1823",
-      "url": "https://drive.google.com/uc?export=download&id=1Fpkuz-xNya1i4jIpHsEwmXW0jUVr56tZ"
+      "size": 8502276,
+      "sha256": "cafcdfc5463c47ae71f18441345c4de6d0ec745f09ccb93c22e9f3239a0c61f7",
+      "url": "https://drive.google.com/uc?export=download&id=1FFj1n_b-R3YAKDuQmbS-HjvjnWT5HulF"
     },
-    "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH"
+    "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH",
+    "launcher": {
+      "app": "Plugin Navigator.app",
+      "executable": "Contents/MacOS/PluginNavigator",
+      "arch": "universal",
+      "minOS": "11.0",
+      "format": "app-zip-launcher",
+      "zip": {
+        "name": "Plugin_Navigator_Full_v3.25.1_macOS_launcher.zip",
+        "size": 6618484,
+        "sha256": "809b6cb8d33572dbc9a4aea83568205049101baa8ac17ceb0ea21a5c1b109fd5",
+        "url": "https://drive.google.com/uc?export=download&id=15ajLmAQ1jYZa4Rri_artodl2O13De1uF"
+      },
+      "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH"
+    }
   }
 }

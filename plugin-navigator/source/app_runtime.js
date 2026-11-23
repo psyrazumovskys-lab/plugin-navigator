@@ -1,4 +1,4 @@
-/* Plugin Navigator — Windows runtime.
+/* Plugin Navigator — настольный runtime (Windows и macOS).
  * Хранит пользовательские данные в файле, делает резервные копии и обновляет
  * приложение изнутри. В обычном браузере модуль неактивен: всё работает как
  * раньше на localStorage, экран «О программе» просто сообщает об этом.
@@ -16,7 +16,39 @@
   }
   const NL = (typeof Neutralino !== 'undefined' && Neutralino && typeof Neutralino.init === 'function' &&
     typeof window.NL_PORT === 'number' && hasNativeToken()) ? Neutralino : null;
+
+  // Один и тот же рантайм используется в Windows- и macOS-сборках. В
+  // браузере платформа нужна только для текстов; в тестах NL_ARGS[0] с .exe
+  // даёт win32, поэтому старые сценарии остаются прежними.
+  const PLATFORM = (function () {
+    try {
+      const declared = String(window.NL_PLATFORM || '').toLowerCase();
+      if (declared) return declared;
+    } catch (e) { /* noop */ }
+    try {
+      // Neutralino всегда определяет NL_OS: Darwin / Windows / Linux.
+      const os = String(window.NL_OS || '').toLowerCase();
+      if (os === 'darwin') return 'darwin';
+      if (os === 'windows') return 'win32';
+      if (os === 'linux') return 'linux';
+    } catch (e) { /* noop */ }
+    try {
+      const ua = String((window.navigator && window.navigator.userAgent) || '');
+      if (/Macintosh|Mac OS X|darwin/i.test(ua)) return 'darwin';
+      if (/Windows|win32/i.test(ua)) return 'win32';
+    } catch (e) { /* noop */ }
+    try {
+      const args = window.NL_ARGS || [];
+      if (args.length && typeof args[0] === 'string' && /\.exe$/i.test(args[0])) return 'win32';
+    } catch (e) { /* noop */ }
+    return 'linux';
+  })();
+  const IS_MAC = PLATFORM === 'darwin';
+  const IS_WIN = PLATFORM === 'win32';
+  const PATH_SEP = IS_WIN ? '\\' : '/';
   const APP_EXE_NAME = 'Plugin_Navigator_Full.exe';
+  const MAC_BINARY_NAME = 'Plugin_Navigator_Full';
+  const UPDATE_RESOURCE_NAME = 'resources.neu';
   const DATA_FOLDER = 'PluginNavigator';
   const USER_FILE = 'userdata.json';
   const BACKUP_LIMIT = 10;
@@ -99,9 +131,14 @@
     try { if (typeof toast === 'function') toast(text); } catch (e) { /* noop */ }
   }
 
+  function pathJoin(base, name) {
+    const root = safeName(base).replace(/[\\/]+$/, '');
+    return root + PATH_SEP + safeName(name);
+  }
+
   async function joinPath() {
     const parts = Array.prototype.slice.call(arguments);
-    try { return await NL.filesystem.getJoinedPath.apply(null, parts); } catch (e) { return parts.join('\\'); }
+    try { return await NL.filesystem.getJoinedPath.apply(null, parts); } catch (e) { return parts.join(PATH_SEP); }
   }
 
   function execOptions() {
@@ -419,6 +456,8 @@
   }
 
   async function legacyProfileDirs() {
+    // Профили прежних Windows-версий на macOS не существуют.
+    if (IS_MAC) return [];
     let root = '';
     try { root = await NL.os.getPath('data'); } catch (e) { return []; }
     const mine = APP_EXE_NAME.toLowerCase();
@@ -543,6 +582,9 @@
   }
 
   function exeDir() {
+    // macOS: бинарник и resources.neu лежат в Contents/MacOS, NL_PATH
+    // указывает именно туда. Windows: имя EXE берём из NL_ARGS[0].
+    if (IS_MAC) return window.NL_PATH || '';
     try {
       const args = window.NL_ARGS || [];
       if (args.length && typeof args[0] === 'string' && /\.exe$/i.test(args[0])) {
@@ -553,11 +595,13 @@
   }
 
   function exePath() {
+    // На macOS обновляется не бинарник, а resources.neu рядом с ним.
+    if (IS_MAC) return pathJoin(window.NL_PATH || '', UPDATE_RESOURCE_NAME);
     try {
       const args = window.NL_ARGS || [];
       if (args.length && typeof args[0] === 'string' && /\.exe$/i.test(args[0])) return args[0];
     } catch (e) { /* noop */ }
-    return (window.NL_PATH || '') + '\\' + APP_EXE_NAME;
+    return pathJoin(window.NL_PATH || '', APP_EXE_NAME);
   }
 
   async function initStore() {
@@ -667,13 +711,20 @@
   async function runDownload(url, target, timeoutSeconds) {
     const limit = timeoutSeconds || 900;
     const direct = directDownloadUrl(url);
-    const curl = 'curl.exe -L --fail --silent --show-error --retry 2 --max-time ' + limit + ' -o "' + target + '" "' + direct + '"';
-    let result = await run(curl);
-    if (result.exitCode === 0) return result;
-    const ps = `powershell.exe -NoProfile -NonInteractive -Command "Invoke-WebRequest -UseBasicParsing -Uri '${direct}' -OutFile '${target}'"`;
-    const fallback = await run(ps);
-    if (fallback.exitCode === 0) return fallback;
-    const detail = (result.stdErr || '').trim().split('\n').pop() || ('код ' + result.exitCode);
+    const curlArgs = ' -L --fail --silent --show-error --retry 2 --max-time ' + limit +
+      ' -o "' + target + '" "' + direct + '"';
+    const commands = IS_MAC
+      ? ['curl' + curlArgs]
+      : [
+        'curl.exe' + curlArgs,
+        `powershell.exe -NoProfile -NonInteractive -Command "Invoke-WebRequest -UseBasicParsing -Uri '${direct}' -OutFile '${target}'"`
+      ];
+    let result = null;
+    for (const command of commands) {
+      result = await run(command);
+      if (result.exitCode === 0) return result;
+    }
+    const detail = (result && result.stdErr || '').trim().split('\n').pop() || ('код ' + (result && result.exitCode));
     throw new Error('загрузка не удалась: ' + detail);
   }
 
@@ -713,7 +764,7 @@
 
   async function checkForUpdates(manual) {
     if (!NL) {
-      if (manual) showToast('Обновление доступно в Windows-версии');
+      if (manual) showToast('Обновление доступно в настольной версии');
       return null;
     }
     if (!RT.ready) {
@@ -770,47 +821,93 @@
     return info.windows.zip;
   }
 
+  function macResourcesAsset(info) {
+    if (!info || !info.macos || !info.macos.resources) return null;
+    return info.macos.resources;
+  }
+
+  function macZipAsset(info) {
+    if (!info || !info.macos || !info.macos.zip) return null;
+    return info.macos.zip;
+  }
+
+  function updateAsset(info) {
+    if (!IS_MAC) return windowsAsset(info);
+    // Для macOS основной вариант — полный ZIP: внутри resources.neu лежит
+    // сжатым, поэтому обновление весит ~8 МБ, а не ~50 МБ.
+    return macResourcesAsset(info) || macZipAsset(info);
+  }
+
   async function installUpdate() {
     const info = RT.update.info;
-    const asset = windowsAsset(info);
+    const asset = updateAsset(info);
     if (!info || !asset) {
       RT.update.state = 'error';
-      RT.update.error = 'В манифесте нет данных для Windows';
+      RT.update.error = IS_MAC
+        ? 'В манифесте нет файла resources.neu для macOS'
+        : 'В манифесте нет данных для Windows';
       setUpdate({});
       return false;
     }
     const updatesDir = await joinPath(RT.dir, 'updates');
-    const zipPath = await joinPath(updatesDir, asset.name || ('Plugin_Navigator_Full_v' + info.version + '_Windows_x64.zip'));
-    const exeTarget = exePath();
+    const macResourceOnly = IS_MAC && !!(info.macos && info.macos.resources) &&
+      asset === info.macos.resources;
+    const fallbackName = IS_MAC
+      ? (macResourceOnly
+        ? ('Plugin_Navigator_' + info.version + '_resources.neu')
+        : ('Plugin_Navigator_Full_v' + info.version + '_macOS_universal.zip'))
+      : ('Plugin_Navigator_Full_v' + info.version + '_Windows_x64.zip');
+    const assetPath = await joinPath(updatesDir, asset.name || fallbackName);
     RT.update.state = 'downloading';
     RT.update.progress = 0;
     setUpdate({ message: 'Скачиваем ' + info.version + '…' });
     try {
-      await downloadTo(asset.url, zipPath, asset.size);
+      await downloadTo(asset.url, assetPath, asset.size);
       RT.update.progress = 60;
       RT.update.message = 'Проверяем файл…';
       setUpdate({});
-      const hash = await sha256File(zipPath);
+      const hash = await sha256File(assetPath);
       if (safeName(asset.sha256).toLowerCase() !== hash) {
         throw new Error('контрольная сумма не совпала');
       }
       RT.update.progress = 75;
-      const extractDir = await joinPath(updatesDir, 'unpacked');
-      try { await NL.filesystem.remove(extractDir); } catch (e) { /* нет папки */ }
-      await NL.filesystem.createDirectory(extractDir);
-      const exeName = safeName((info.windows && info.windows.exe) || APP_EXE_NAME);
-      const tar = await run('tar.exe -xf "' + zipPath + '" -C "' + extractDir + '" "' + exeName + '"');
-      if (tar.exitCode !== 0) {
-        throw new Error('не удалось распаковать архив: ' + ((tar.stdErr || '').trim().split('\n').pop() || 'tar'));
-      }
-      const newExe = await joinPath(extractDir, exeName);
       await backupNow('перед обновлением на ' + info.version);
       RT.update.progress = 90;
       RT.update.state = 'installing';
       setUpdate({ message: 'Устанавливаем ' + info.version + '…' });
+
+      let swapped;
+      if (IS_MAC) {
+        let newResource = assetPath;
+        if (!macResourceOnly) {
+          const extractDir = await joinPath(updatesDir, 'unpacked');
+          try { await NL.filesystem.remove(extractDir); } catch (e) { /* нет папки */ }
+          await NL.filesystem.createDirectory(extractDir);
+          const member = 'Plugin Navigator.app/Contents/MacOS/resources.neu';
+          const unzip = await run('unzip -o -q "' + assetPath + '" "' + member + '" -d "' + extractDir + '"');
+          if (unzip.exitCode !== 0) {
+            throw new Error('не удалось распаковать resources.neu: ' +
+              ((unzip.stdErr || '').trim().split('\n').pop() || 'unzip'));
+          }
+          newResource = await joinPath(extractDir, 'Plugin Navigator.app', 'Contents', 'MacOS', 'resources.neu');
+        }
+        swapped = await swapMacResources(newResource);
+        if (!swapped) throw new Error('не удалось заменить resources.neu');
+      } else {
+        const extractDir = await joinPath(updatesDir, 'unpacked');
+        try { await NL.filesystem.remove(extractDir); } catch (e) { /* нет папки */ }
+        await NL.filesystem.createDirectory(extractDir);
+        const exeName = safeName((info.windows && info.windows.exe) || APP_EXE_NAME);
+        const tar = await run('tar.exe -xf "' + assetPath + '" -C "' + extractDir + '" "' + exeName + '"');
+        if (tar.exitCode !== 0) {
+          throw new Error('не удалось распаковать архив: ' + ((tar.stdErr || '').trim().split('\n').pop() || 'tar'));
+        }
+        const newExe = await joinPath(extractDir, exeName);
+        swapped = await swapExecutable(exePath(), newExe, assetPath);
+        if (!swapped) throw new Error('не удалось заменить файл программы');
+      }
+
       safeStore.set('pn-update-pending', { version: safeName(info.version), from: currentVersion(), startedAt: new Date().toISOString() });
-      const swapped = await swapExecutable(exeTarget, newExe, zipPath);
-      if (!swapped) throw new Error('не удалось заменить файл программы');
       RT.update.progress = 100;
       RT.update.state = 'ready';
       setUpdate({ message: 'Готово, перезапускаем…' });
@@ -820,6 +917,25 @@
       RT.update.state = 'error';
       RT.update.error = e && e.message ? e.message : String(e);
       setUpdate({ message: 'Обновление не установлено' });
+      return false;
+    }
+  }
+
+  async function swapMacResources(newResource) {
+    const target = exePath();
+    const previous = target + '.previous';
+    try {
+      try { await NL.filesystem.remove(previous); } catch (e) { /* нет файла */ }
+      await NL.filesystem.move(target, previous);
+      try {
+        await NL.filesystem.copy(newResource, target, { overwrite: true });
+      } catch (copyError) {
+        // Не оставляем приложение без рабочего resources.neu.
+        try { await NL.filesystem.move(previous, target); } catch (e) { /* noop */ }
+        return false;
+      }
+      return true;
+    } catch (e) {
       return false;
     }
   }
@@ -868,14 +984,28 @@
     }
   }
 
-  function restartApp() {
+  async function restartApp() {
     try {
       if (NL && typeof NL.app.restartProcess === 'function') {
         NL.app.restartProcess();
         return;
       }
     } catch (e) { /* noop */ }
-    try { if (NL) NL.app.exit(); } catch (e) { /* noop */ }
+    // Neutralino 6.10 не умеет restartProcess: запускаем новый экземпляр
+    // и только потом закрываем старый. На macOS — через LaunchServices,
+    // чтобы приложение стартовало как обычный .app, а не как бинарник.
+    try {
+      if (IS_MAC) {
+        const dir = exeDir();
+        const bundle = dir.replace(/[\\/]Contents[\\/]MacOS[\\/]?$/, '');
+        if (bundle && bundle !== dir) {
+          await NL.os.spawnProcess('open -n "' + bundle + '"', {});
+        }
+      } else if (IS_WIN) {
+        await NL.os.spawnProcess('"' + exePath() + '"', {});
+      }
+    } catch (e) { /* ниже всё равно выходим */ }
+    setTimeout(function () { try { if (NL) NL.app.exit(); } catch (e) { /* noop */ } }, 400);
   }
 
   async function previousExists() {
@@ -930,10 +1060,10 @@
     const parts = [];
     parts.push('<div class="panel"><h3>Версия и обновления</h3>');
     parts.push('<p class="muted">Установлено: <b>' + escapeHTML(currentVersion()) + '</b>' +
-      (RT.nl ? ' · Windows-приложение' : ' · браузерная версия') +
+      (RT.nl ? (IS_MAC ? ' · macOS-приложение' : ' · Windows-приложение') : ' · браузерная версия') +
       (u.channelVersion ? ' · в канале: <b>' + escapeHTML(u.channelVersion) + '</b>' : '') + '</p>');
     if (!RT.nl) {
-      parts.push('<p class="muted">Это браузерная версия: обновление ставится вручную. Скачайте новый HTML или Windows-сборку по кнопке ниже, данные и цепочки останутся в браузере.</p>');
+      parts.push('<p class="muted">Это браузерная версия: обновление ставится вручную. Скачайте новый HTML или сборку для своей платформы по кнопке ниже, данные и цепочки останутся в браузере.</p>');
       parts.push('<div class="toolbar"><button class="primary" id="updateOpenPage">Скачать новую версию</button></div>');
     } else if (!manifestUrl()) {
       parts.push('<p class="muted">Канал обновлений не настроен в этой сборке.</p>');
@@ -944,7 +1074,7 @@
       const notes = Array.isArray(u.info.notes) ? u.info.notes : [];
       parts.push('<div class="notice"><b>Доступна версия ' + escapeHTML(u.info.version) + '</b>' +
         (u.info.released ? ' · ' + escapeHTML(u.info.released) : '') +
-        (windowsAsset(u.info) && windowsAsset(u.info).size ? ' · ' + bytes(windowsAsset(u.info).size) : '') + '</div>');
+        (updateAsset(u.info) && updateAsset(u.info).size ? ' · ' + bytes(updateAsset(u.info).size) : '') + '</div>');
       if (notes.length) {
         parts.push('<ul>' + notes.map(function (n) { return '<li>' + escapeHTML(n) + '</li>'; }).join('') + '</ul>');
       }
@@ -1105,6 +1235,7 @@
 
   window.aboutView = aboutView;
   window.attachAbout = attachAbout;
+  window.PN_PLATFORM = PLATFORM;
   window.PN_CHECK_UPDATES = checkForUpdates;
   window.PN_INSTALL_UPDATE = installUpdate;
   window.PN_BACKUP_NOW = backupNow;

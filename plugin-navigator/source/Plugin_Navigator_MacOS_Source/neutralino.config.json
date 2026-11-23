@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "app.pluginnavigator.full",
+  "applicationName": "Plugin Navigator",
+  "version": "3.25.1",
+  "description": "Автономный справочник и конструктор цепочек аудиоплагинов",
+  "defaultMode": "window",
+  "port": 49491,
+  "documentRoot": "/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "singlePageServe": false,
+  "dataLocation": "system",
+  "storageLocation": "system",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "modes": {
+    "window": {
+      "title": "Plugin Navigator",
+      "width": 1440,
+      "height": 900,
+      "minWidth": 960,
+      "minHeight": 640,
+      "center": true,
+      "fullScreen": false,
+      "alwaysOnTop": false,
+      "enableInspector": false,
+      "borderless": false,
+      "maximize": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": true,
+      "useSavedState": true,
+      "injectGlobals": true,
+      "newWindowPolicy": "browser",
+      "icon": "/resources/icons/appIcon.png"
+    }
+  },
+  "cli": {
+    "binaryName": "Plugin_Navigator_Full",
+    "resourcesPath": "/resources/",
+    "resourcesExclude": ".*\\.map$",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0"
+  },
+  "nativeAllowList": [
+    "app.*",
+    "filesystem.*",
+    "os.execCommand",
+    "os.spawnProcess",
+    "os.getPath",
+    "os.getEnv",
+    "os.open"
+  ],
+  "commandAllowList": [
+    "curl",
+    "tar",
+    "unzip",
+    "ditto",
+    "shasum",
+    "open",
+    "Plugin_Navigator_Full"
+  ]
+}

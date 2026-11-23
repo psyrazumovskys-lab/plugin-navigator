@@ -204,6 +204,62 @@ function buildWorld(options) {
   return { sandbox, store, commands, toasts, state, localStorageMap, db };
 }
 
+
+function buildMacWorld(options) {
+  const opts = options || {};
+  const dataRoot = '/Users/tester/Library/Application Support';
+  const appDir = '/Applications/Plugin Navigator.app/Contents/MacOS';
+  const world = buildWorld({ version: opts.version || '3.12.0', seed: opts.seed, downloads: opts.downloads });
+  world.sandbox.NL_PLATFORM = 'darwin';
+  world.sandbox.NL_PATH = appDir;
+  world.sandbox.NL_ARGS = [appDir + '/Plugin_Navigator_Full'];
+  world.sandbox.navigator = { userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15' };
+  world.sandbox.Neutralino.os.getPath = async () => dataRoot;
+  world.store.api.getJoinedPath = async (...parts) => parts.join('/');
+  world.store.api.getStats = async (p) => {
+    if (world.store.files.has(p)) {
+      const value = world.store.files.get(p);
+      const size = Buffer.isBuffer(value) ? value.length : Buffer.byteLength(String(value));
+      return { isFile: true, isDirectory: false, size };
+    }
+    const prefix = String(p).replace(/\/$/, '') + '/';
+    const isDir = [...world.store.files.keys()].some((key) => key.startsWith(prefix));
+    if (isDir) return { isFile: false, isDirectory: true, size: 0 };
+    throw new Error('ENOENT: ' + p);
+  };
+  const originalExec = world.sandbox.Neutralino.os.execCommand;
+  world.sandbox.Neutralino.os.execCommand = async (command) => {
+    if (String(command).startsWith('unzip ')) {
+      world.commands.push(command);
+      const zipMatch = /unzip -o -q "([^"]+)"/.exec(command);
+      const dirMatch = /-d "([^"]+)"/.exec(command);
+      if (!zipMatch || !dirMatch) return { exitCode: 9, stdOut: '', stdErr: 'bad unzip command' };
+      const payload = world.store.files.get(zipMatch[1]);
+      if (!payload) {
+        return { exitCode: 9, stdOut: '', stdErr: 'unzip: resource missing' };
+      }
+      world.store.files.set(dirMatch[1] + '/Plugin Navigator.app/Contents/MacOS/resources.neu', Buffer.from('NEW-NEU'));
+      return { exitCode: 0, stdOut: '', stdErr: '' };
+    }
+    return originalExec(command);
+  };
+  world.store.api.readDirectory = async (dir) => {
+    const prefix = String(dir).replace(/\/$/, '') + '/';
+    const entries = new Map();
+    for (const key of world.store.files.keys()) {
+      if (!key.startsWith(prefix)) continue;
+      const rest = key.slice(prefix.length);
+      const slash = rest.indexOf('/');
+      const name = slash < 0 ? rest : rest.slice(0, slash);
+      if (!name) continue;
+      const type = slash < 0 ? 'FILE' : 'DIRECTORY';
+      if (entries.get(name) !== 'DIRECTORY') entries.set(name, type);
+    }
+    return [...entries].map(([entry, type]) => ({ entry, type, path: prefix + entry }));
+  };
+  return world;
+}
+
 function load(world, manifestUrl) {
   const source = fs.readFileSync(SCRIPT, 'utf8')
     .replace(/__UPDATE_MANIFEST_URL__/g, manifestUrl || MANIFEST_URL)
@@ -345,6 +401,58 @@ async function scenarioBadChecksum() {
 }
 
 
+
+async function scenarioMacResourcesUpdate() {
+  const macDir = '/Applications/Plugin Navigator.app/Contents/MacOS';
+  const oldNeu = 'OLD-NEU';
+  const newNeu = 'NEW-NEU';
+  const hash = crypto.createHash('sha256').update(newNeu).digest('hex');
+  const world = buildMacWorld({
+    seed: { [macDir + '/resources.neu']: oldNeu },
+    downloads: {
+      manifest: {
+        version: '3.12.1',
+        notes: ['macOS resources update'],
+        macos: {
+          zip: {
+            name: 'Plugin_Navigator_Full_v3.12.1_macOS_universal.zip',
+            size: Buffer.byteLength('ZIP-CONTAINER'),
+            sha256: crypto.createHash('sha256').update('ZIP-CONTAINER').digest('hex'),
+            url: 'https://example.invalid/macos.zip',
+          },
+        },
+      },
+      zip: Buffer.from('ZIP-CONTAINER'),
+    },
+  });
+  const runtime = load(world);
+  await tick(80);
+  if (world.sandbox.PN_PLATFORM !== 'darwin') throw new Error('платформа не определилась как darwin');
+  await world.sandbox.PN_CHECK_UPDATES(true);
+  if (runtime.update.state !== 'available') {
+    throw new Error('macOS-обновление не найдено: ' + runtime.update.state + ' ' + runtime.update.error);
+  }
+  const installed = await world.sandbox.PN_INSTALL_UPDATE();
+  if (!installed) throw new Error('macOS-обновление не установилось: ' + runtime.update.error);
+  const targetValue = world.store.files.get(macDir + '/resources.neu');
+  if (!targetValue || targetValue.toString() !== newNeu) {
+    throw new Error('resources.neu не заменён');
+  }
+  const previousValue = world.store.files.get(macDir + '/resources.neu.previous');
+  if (!previousValue || previousValue.toString() !== oldNeu) {
+    throw new Error('предыдущий resources.neu не сохранён');
+  }
+  const pending = JSON.parse(world.localStorageMap.get('pn-update-pending') || '{}');
+  if (pending.version !== '3.12.1') throw new Error('маркер обновления не записан');
+  if (world.commands.some((line) => line.includes('curl.exe'))) {
+    throw new Error('на macOS остался curl.exe');
+  }
+  if (!world.commands.some((line) => line.includes('unzip -o -q'))) {
+    throw new Error('ZIP не распакован через unzip');
+  }
+  return 'mac zip update ok';
+}
+
 function legacyLevelDb(entries) {
   // Приблизительный формат leveldb-лога: ключ и значение лежат рядом,
   // localStorage хранит строки в UTF-16LE с байтом 0x01 перед значением.
@@ -399,6 +507,7 @@ async function scenarioLegacyImport() {
   results.push(await scenarioDriveUrl());
   results.push(await scenarioUpdateOffline());
   results.push(await scenarioBadChecksum());
+  results.push(await scenarioMacResourcesUpdate());
   results.push(await scenarioLegacyImport());
   console.log(JSON.stringify({ status: 'PASS', checks: results }));
   process.exit(0);

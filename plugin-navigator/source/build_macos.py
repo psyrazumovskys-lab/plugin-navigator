@@ -8,8 +8,8 @@ HTML 3.25.1, что и в Windows-сборке; сервер даёт стран
 http://127.0.0.1:PORT origin, чтобы localStorage сохранял данные.
 
 Результат:
-  current/Plugin_Navigator_Full_v{version}_macOS_universal.zip
-  current/latest.json  (секция macos)
+  current/Plugin_Navigator_Full_v{version}_macOS_launcher.zip
+  current/latest.json  (секция macos.launcher)
   current/CHECKSUMS_SHA256.txt (строки macOS)
 """
 
@@ -185,20 +185,23 @@ def merge_manifest(app_version: str, zip_path: Path, download_url: str, download
             "notes": [],
         }
     page = download_page or manifest.get("downloadPage", "")
-    manifest["macos"] = {
+    existing_macos = manifest.get("macos") or {}
+    existing_launcher = existing_macos.get("launcher") or {}
+    existing_macos["launcher"] = {
         "app": APP_NAME,
         "executable": f"Contents/MacOS/{EXECUTABLE}",
         "arch": "universal",
         "minOS": MIN_MACOS,
-        "format": "app-zip",
+        "format": "app-zip-launcher",
         "zip": {
             "name": zip_path.name,
             "size": zip_path.stat().st_size,
             "sha256": sha256(zip_path),
-            "url": download_url or (manifest.get("macos", {}).get("zip", {}) or {}).get("url", ""),
+            "url": download_url or (existing_launcher.get("zip") or {}).get("url", ""),
         },
         "downloadPage": page,
     }
+    manifest["macos"] = existing_macos
     if page:
         manifest["downloadPage"] = page
     manifest_path.write_text(
@@ -215,11 +218,13 @@ def add_checksums(zip_path: Path, release_html_hash: str, app_version: str) -> N
             line for line in checks_path.read_text(encoding="utf-8").splitlines()
             if zip_path.name not in line
             and "macOS app inside ZIP" not in line
+            and "macOS legacy launcher" not in line
             and not line.startswith("# macOS embedded HTML SHA-256:")
+            and not line.startswith("# macOS resources.neu inside ZIP SHA-256:")
+            and not line.startswith("# macOS Neutralino")
         ]
+    lines.append("# macOS legacy launcher ZIP (browser wrapper, fallback only)")
     lines.append(f"{sha256(zip_path)}  {zip_path.name}")
-    lines.append(f"# macOS app inside ZIP: {APP_NAME} (universal, macOS {MIN_MACOS}+)")
-    lines.append(f"# macOS embedded HTML SHA-256: {release_html_hash}")
     checks_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
 
@@ -234,7 +239,7 @@ def main() -> int:
     args = parser.parse_args()
 
     app_version = version()
-    output_zip = DIST / f"Plugin_Navigator_Full_v{app_version}_macOS_universal.zip"
+    output_zip = DIST / f"Plugin_Navigator_Full_v{app_version}_macOS_launcher.zip"
     html = DIST / f"Plugin_Navigator_Full_v{app_version}.html"
     generic_html = DIST / "Plugin_Navigator_Full.html"
     webllm = WIN / "node_modules/@mlc-ai/web-llm/lib/index.js"
@@ -269,7 +274,7 @@ def main() -> int:
     if not args.skip_checksums:
         add_checksums(output_zip, html_hash, app_version)
 
-    macos = manifest["macos"]
+    macos = manifest["macos"]["launcher"]
     print(json.dumps({
         "status": "PASS",
         "version": app_version,

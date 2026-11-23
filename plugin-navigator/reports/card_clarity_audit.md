@@ -1,53 +1,58 @@
 # Аудит понятности карточек Plugin Navigator
 
-Версия базы: **3.25.1**. Проверено карточек: **1774**.
+Версия базы: **3.25.0**. Проверено карточек: **1774**.
 
 ## Сводка
 
 | Метрика | Значение |
 |---|---:|
-| Средняя длина быстрого описания | 173.0 символов |
+| Средняя длина быстрого описания | 172.3 символов |
 | Медиана длины быстрого описания | 163.0 символов |
 | Средняя длина предложения в быстром описании | 15.2 слов |
 | 95-й перцентиль длины предложения | 27 слов |
-| Средняя длина предложения в полном описании | 10.7 слов |
+| Средняя длина предложения в полном описании | 10.6 слов |
 
 ## Найденные проблемы
 
 | Флаг | Карточек / вхождений |
 |---|---:|
-| `generic_english` | 25 |
-| `mixed_language` | 80 |
+| `english_sentence` | 3 |
+| `generic_english` | 617 |
+| `generic_prefix` | 6 |
+| `mixed_language` | 302 |
+| `short_quick` | 15 |
+| `thin_control` | 2953 |
+| `thin_plain` | 1 |
 
 ## Самые проблемные карточки
 
 | Карточка | Флаги | Слов в быстром описании |
 |---|---|---:|
-| Abbey Road Chambers | generic_english, mixed_language | 52 |
-| bx_console British Class A | generic_english, mixed_language | 45 |
-| bx_console AMEK 9099 | generic_english, mixed_language | 38 |
-| Unfiltered Audio BYOME | generic_english, mixed_language | 37 |
-| Bus EXCITER-104 | generic_english, mixed_language | 36 |
-| Black Box Analog Design HG-Q | generic_english, mixed_language | 31 |
-| bx_megasingle | generic_english, mixed_language | 31 |
-| bx_megadual | generic_english, mixed_language | 28 |
-| BassKnob - STD | generic_english, mixed_language | 27 |
-| LTL SILVER BULLET mk2 | generic_english, mixed_language | 27 |
-| HVX Chain | generic_english, mixed_language | 25 |
-| Swivel Audio The Sauce | generic_english, mixed_language | 25 |
-| TBTECH Kirchhoff-EQ | generic_english, mixed_language | 25 |
-| Waves CLA-76 Black / Blue | generic_english, mixed_language | 24 |
-| Friedman JJ-100 | generic_english, mixed_language | 24 |
-| Abbey Road Chambers Stereo | generic_english, mixed_language | 24 |
-| Magma BB Tubes Mono | generic_english, mixed_language | 24 |
-| Archetype: Abasi | generic_english, mixed_language | 23 |
-| PRS Archon Mono | generic_english, mixed_language | 19 |
-| Aphex Vintage Exciter Mono | generic_english, mixed_language | 17 |
-| Aphex Vintage Exciter Stereo | generic_english, mixed_language | 17 |
-| GTR Solo Tool Rack Mono/Stereo | generic_english, mixed_language | 17 |
-| GTR Solo Tool Rack Stereo | generic_english, mixed_language | 17 |
-| Nx Ocean Way Nashville Stereo | generic_english, mixed_language | 16 |
-| Maserati GTi Mono/Stereo | generic_english, mixed_language | 14 |
+| Abbey Road Chambers | generic_english, mixed_language, thin_control | 52 |
+| bx_console British Class A | generic_english, mixed_language, thin_control | 45 |
+| kHs Nonlinear Filter | english_sentence, generic_english, thin_control | 43 |
+| Archetype Petrucci X | generic_english, mixed_language, thin_control | 38 |
+| Unfiltered Audio BYOME | generic_english, mixed_language, thin_control | 37 |
+| Maserati ACG | generic_english, mixed_language, thin_control | 36 |
+| JJP Vocals | generic_english, mixed_language, thin_control | 34 |
+| Waves H-Reverb | generic_english, mixed_language, thin_control | 32 |
+| Chance | generic_english, mixed_language, thin_control | 31 |
+| Gem Sculptube | generic_english, mixed_language, thin_control | 29 |
+| Gateway | generic_english, mixed_language, thin_control | 28 |
+| Ampknob - Trivium Rhythm | generic_english, mixed_language, thin_control | 28 |
+| BassKnob - STD | generic_english, mixed_language, thin_control | 27 |
+| Maserati B72 | generic_english, mixed_language, thin_control | 26 |
+| HVX Chain | generic_english, mixed_language, thin_control | 25 |
+| Lindell 902 De-esser | generic_english, mixed_language, thin_control | 25 |
+| Abbey Road Plates Mono | generic_english, mixed_language, thin_control | 25 |
+| Maserati VX1 | generic_english, mixed_language, thin_control | 24 |
+| TBTECH Trinity Shaper | generic_english, mixed_language, thin_control | 24 |
+| EKramer BA Mono | generic_english, mixed_language, thin_control | 24 |
+| Abbey Road Chambers Stereo | generic_english, mixed_language, thin_control | 24 |
+| bx_dynEQ V2 Mono | generic_english, mixed_language, thin_control | 23 |
+| Abbey Road TG Meter Bridge Mono | generic_english, mixed_language, thin_control | 23 |
+| CLA MixDown | generic_english, mixed_language, thin_control | 22 |
+| Kiive XTComp | generic_english, mixed_language, thin_control | 22 |
 
 ## Частые англицизмы в русской прозе
 
@@ -61,7 +66,7 @@
 | l | 97 |
 | brainworx | 96 |
 | audio | 75 |
-| q | 69 |
+| q | 70 |
 | kvr | 67 |
 | audiofanzine | 66 |
 | b | 63 |
@@ -86,7 +91,10 @@
 
 ## Примеры
 
-### english_sentence (0)
+### english_sentence (3)
+- **kHs Nonlinear Filter**: Nonlinear Filter combines a multimode filter with drive inside the filter feedback path.
+- **kHs Nonlinear Filter**: Nonlinear Filter combines a multimode filter with drive inside the filter feedback path.
+- **StudioEQ**: Gearspace — «Studio EQ is awesome, no need for 3rd party most of the time».
 
 ### wrong_hint (0)
 

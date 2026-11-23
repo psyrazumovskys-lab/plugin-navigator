@@ -43,13 +43,13 @@ def check_templates() -> None:
         subprocess.run(["perl", "-c", str(MAC_SRC / "server.pl")],
                        check=True, capture_output=True)
     source = (ROOT / "build_macos.py").read_text(encoding="utf-8")
-    for marker in ("macOS_universal", "macos", "server.pl", "make_icns", "Info.plist"):
+    for marker in ("macOS_launcher", "macos", "launcher", "server.pl", "make_icns", "Info.plist"):
         if marker not in source:
             fail(f"build_macos.py: нет маркера {marker}")
 
 
 def check_zip(version: str) -> zipfile.ZipFile:
-    archive = DIST / f"Plugin_Navigator_Full_v{version}_macOS_universal.zip"
+    archive = DIST / f"Plugin_Navigator_Full_v{version}_macOS_launcher.zip"
     if not archive.exists():
         fail(f"нет macOS ZIP: {archive.name} — сначала выполните build_macos.py")
     handle = zipfile.ZipFile(archive)
@@ -106,11 +106,11 @@ def check_zip(version: str) -> zipfile.ZipFile:
 
 def check_manifest(version: str, archive: zipfile.ZipFile) -> None:
     manifest = json.loads((DIST / "latest.json").read_text(encoding="utf-8"))
-    macos = manifest.get("macos") or {}
+    macos = (manifest.get("macos") or {}).get("launcher") or {}
     if not macos:
-        fail("latest.json: нет секции macos")
+        fail("latest.json: нет секции macos.launcher")
     if macos.get("arch") != "universal":
-        fail("latest.json: macOS должна быть universal")
+        fail("latest.json: macOS launcher должна быть universal")
     if macos.get("minOS") != "11.0":
         fail("latest.json: неверный minOS")
     zip_info = macos.get("zip") or {}
@@ -126,7 +126,7 @@ def check_manifest(version: str, archive: zipfile.ZipFile) -> None:
     if zip_info["sha256"] not in (DIST / "CHECKSUMS_SHA256.txt").read_text(encoding="utf-8"):
         fail("CHECKSUMS_SHA256.txt: нет хеша macOS ZIP")
     if not zip_info.get("url"):
-        print("WARN: latest.json macos.zip.url пока пуст (будет заполнен после загрузки)")
+        print("WARN: latest.json macos.launcher.zip.url пока пуст (будет заполнен после загрузки)")
     if not (macos.get("downloadPage") or "").startswith("https://"):
         fail("latest.json: не заполнена downloadPage для macOS")
 
@@ -184,7 +184,7 @@ def main() -> int:
     handle = check_zip(version)
     check_manifest(version, handle)
     check_server(handle)
-    archive = DIST / f"Plugin_Navigator_Full_v{version}_macOS_universal.zip"
+    archive = DIST / f"Plugin_Navigator_Full_v{version}_macOS_launcher.zip"
     print(json.dumps({
         "status": "PASS",
         "version": version,

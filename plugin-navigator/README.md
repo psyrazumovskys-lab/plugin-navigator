@@ -6,7 +6,7 @@
 
 ## Структура папки
 
-- `current/` — актуальная версия: HTML-приложение, Windows x64, macOS universal, инструкция пользователя, видеоинструкция, контрольные суммы;
+- `current/` — актуальная версия: HTML-приложение, Windows x64, нативная macOS universal, резервная macOS-обёртка, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
 - `reports/` — отчёты и аудиты по всем версиям;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
@@ -17,7 +17,8 @@
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
 - `Plugin_Navigator_Full_v3.25.1.html` — версия с номером выпуска;
 - `Plugin_Navigator_Full_v3.25.1_Windows_x64.zip` — portable Windows 10/11 x64;
-- `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip` — `.app` для Intel и Apple Silicon, macOS 11+;
+- `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
+- `Plugin_Navigator_Full_v3.25.1_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -25,7 +26,7 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-macOS-версия — универсальный `.app`-бандл для Intel и Apple Silicon (macOS 11+). Внутри тот же автономный HTML 3.25.1; лаунчер поднимает локальный сервер только на `127.0.0.1` и открывает интерфейс в отдельном окне Chrome/Edge/Brave, а если Chromium-браузера нет — в браузере по умолчанию. Локальный origin нужен, чтобы Safari и Chrome надёжно сохраняли `localStorage` между запусками. Бандл не подписан: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP.
+macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.25.1, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
 
 ## Новое в 3.25.1 — вычитка всех 1774 карточек
 
@@ -35,7 +36,7 @@ macOS-версия — универсальный `.app`-бандл для Intel
 - **Ручки без прочерков.** У 8286 ручек заполнены роль, звук, стартовое значение и ограничение. Слой `plain` остаётся исходным, правится только `guide.controls`.
 - **Единицы и регистр.** `dB → дБ`, `kHz → кГц`, `Hz → Гц`, `ms → мс`; исправлено заглавное «И» в середине фразы; «Моно/Стерео-компонент» → «Моно/Стерео-версия».
 - **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 17 Python- и 7 node-тестов. `audit_card_clarity.py`: 0 полностью английских предложений, 0 пустых полей, 0 слишком коротких описаний. Остаточные 80 флагов `mixed_language` — только имена продуктов, ручек и цитаты.
-- **macOS-сборка.** Добавлен универсальный `.app` для Intel и Apple Silicon (macOS 11+): `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip`. Внутри — тот же HTML 3.25.1, WebLLM и AI worker; данные хранятся в `~/Library/Application Support/PluginNavigator`. Сборка не подписана, инструкция по Gatekeeper — в `README_MACOS_RU.txt`.
+- **macOS-сборка.** `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip` — нативное приложение на Neutralinojs 6.10.0 для Intel и Apple Silicon (macOS 14+), без браузера и локального сервера. Внутри — тот же HTML 3.25.1, WebLLM и AI worker; данные — в `~/Library/Application Support/PluginNavigator`. Обновление контента заменяет `resources.neu` и перезапускает приложение. Сборка не подписана, инструкция по Gatekeeper — в `README_MACOS_RU.txt`. Резервная браузерная обёртка — `..._macOS_launcher.zip`.
 - **Готовые файлы.** Папка Google Drive `13dU75t0THCstefgUC0PxZCDto7EhfzpH`.
 - **Откат.** Предыдущая версия 3.25.0 — коммит `5c1c3c4`, та же папка Google Drive.
 
@@ -779,7 +780,19 @@ python3 build_windows.py
 
 Скрипт берёт Neutralinojs x64 shell из предыдущего Windows ZIP (ищет в `current/` и `versions/`), обновляет Windows-версию файла, встраивает актуальный HTML, WebLLM runtime и AI Worker, затем извлекает и проверяет все встроенные ресурсы. Результат кладёт в `current/` вместе с обновлённым `CHECKSUMS_SHA256.txt`.
 
-Сборка macOS:
+Сборка macOS (нативная):
+
+```bash
+cd source/Plugin_Navigator_Windows_Source
+npm ci
+cd ..
+python3 build_macos_native.py
+python3 test_macos_native.py
+```
+
+Скрипт берёт закреплённый `Plugin_Navigator_MacOS_Source/bin/neutralino-mac_universal` (Neutralinojs 6.10.0, SHA-256 проверяется), собирает `resources.neu` через `asar`, встраивает актуальный HTML, WebLLM и AI worker, создаёт `.app` с `Info.plist`, `PkgInfo`, `.icns`, universal-бинарником и `resources.neu`, затем ZIP с сохранением права на запуск. Обновляет `macos.zip` в `latest.json` и `CHECKSUMS_SHA256.txt`. Сборка не требует macOS SDK и выполняется на Linux; запуск и Gatekeeper проверяются на Mac.
+
+Резервная браузерная обёртка (fallback, не нативная):
 
 ```bash
 cd source
@@ -787,7 +800,7 @@ python3 build_macos.py
 python3 test_macos_build.py
 ```
 
-Скрипт собирает `Plugin Navigator.app` с лаунчером на bash и локальным сервером на системном Perl, встраивает тот же HTML, WebLLM и AI worker, создаёт `.icns`, ZIP с сохранением прав на запуск и обновляет секцию `macos` в `latest.json` и `CHECKSUMS_SHA256.txt`. Нативный Neutralino-бинарник для macOS в репозитории не используется: сборка не требует macOS SDK и работает на Intel и Apple Silicon.
+Она собирает `..._macOS_launcher.zip` с лаунчером на bash и системном Perl, кладёт сведения в `latest.json` → `macos.launcher` и не перезаписывает нативную сборку.
 
 ## Основные исходники (папка `source/`)
 
@@ -796,8 +809,10 @@ python3 test_macos_build.py
 - `build_plugin_navigator.py` — генератор HTML и базы;
 - `build_user_guide.py` — сборка инструкции пользователя;
 - `build_windows.py` — сборка Windows-версии;
-- `build_macos.py` — сборка macOS `.app`-версии;
-- `test_macos_build.py` — проверка структуры `.app`, ZIP, манифеста и локального сервера;
+- `build_macos_native.py` — сборка нативного macOS `.app` (Neutralino 6.10.0);
+- `test_macos_native.py` — проверка macOS ZIP, `.app`, universal-бинарника, ASAR и манифеста;
+- `build_macos.py` — резервная браузерная macOS-обёртка;
+- `test_macos_build.py` — проверка резервной обёртки, ZIP, манифеста и локального сервера;
 - `build_and_test.py` — полная сборка + все проверки;
 - `plugin_guide_enrichment.py` — карточки и практические руководства;
 - `product_control_maps.py` — карты Controls;
@@ -806,4 +821,5 @@ python3 test_macos_build.py
 - `test_*.py` — аудиты и проверки;
 - `test-runtime/` — браузерный UI-тест (Playwright);
 - `Plugin_Navigator_Windows_Source/` — конфигурация и инструменты Windows-сборки;
-- `macos_app/` — шаблоны macOS-лаунчера, локального сервера и инструкции.
+- `Plugin_Navigator_MacOS_Source/` — нативная macOS-сборка: universal-бинарник Neutralino 6.10.0, конфигурация, README;
+- `macos_app/` — шаблоны резервной macOS-обёртки, локального сервера и инструкции.

@@ -58,12 +58,23 @@ UPDATE_NOTES = [
 
 
 def make_manifest(version: str, exe_name: str, zip_path: Path, update_url: str, download_page: str) -> dict:
+    existing = DIST / "latest.json"
+    previous: dict = {}
+    if existing.exists():
+        try:
+            previous = json.loads(existing.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            previous = {}
+    if not update_url:
+        update_url = ((previous.get("windows") or {}).get("zip") or {}).get("url", "")
+    if not download_page:
+        download_page = previous.get("downloadPage", "")
     manifest = {
         "schema": "plugin-navigator-update",
         "schemaVersion": 1,
         "version": version,
         "released": RELEASE_DATE,
-        "notes": UPDATE_NOTES,
+        "notes": previous.get("notes") if previous.get("version") == version else UPDATE_NOTES,
         "windows": {
             "exe": exe_name,
             "zip": {
@@ -75,16 +86,10 @@ def make_manifest(version: str, exe_name: str, zip_path: Path, update_url: str, 
         },
         "downloadPage": download_page,
     }
-    # build_macos.py adds the macos section to the same latest.json. Keep it
-    # when the Windows manifest is rebuilt for the same release.
-    existing = DIST / "latest.json"
-    if existing.exists():
-        try:
-            previous = json.loads(existing.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            previous = {}
-        if previous.get("version") == version and previous.get("macos"):
-            manifest["macos"] = previous["macos"]
+    # build_macos_native.py and build_macos.py add the macos section to the
+    # same latest.json. Keep it when the Windows manifest is rebuilt.
+    if previous.get("version") == version and previous.get("macos"):
+        manifest["macos"] = previous["macos"]
     return manifest
 
 
@@ -216,6 +221,16 @@ def main() -> int:
     write_manifest(make_manifest(version, exe_name, output_zip,
                                  args.update_url, args.download_page))
 
+    old_checks = ""
+    if (DIST / "CHECKSUMS_SHA256.txt").exists():
+        old_checks = (DIST / "CHECKSUMS_SHA256.txt").read_text(encoding="utf-8")
+    mac_lines = [
+        line for line in old_checks.splitlines()
+        if f"_v{version}_macOS" in line or line.startswith("# macOS")
+    ]
+    if not any(f"_v{version}_macOS" in line for line in mac_lines):
+        mac_lines = []
+
     checksums = (
         f"{sha256(generic_html)}  {generic_html.name}\n"
         f"{sha256(html)}  {html.name}\n"
@@ -247,6 +262,8 @@ def main() -> int:
             info.external_attr = 0o644 << 16
             archive.writestr(info, content, compresslevel=9)
     checksums += f"{sha256(download_zip)}  {download_zip.name}\n"
+    if mac_lines:
+        checksums += "\n".join(mac_lines) + "\n"
     checks_path.write_text(checksums, encoding="utf-8")
 
     print(f"Built {output_zip.name} ({output_zip.stat().st_size} bytes)")
