@@ -47,6 +47,8 @@ VENDORS={
 'Zynaptiq':('Zynaptiq','https://www.zynaptiq.com/','https://www.zynaptiq.com/support/'),
 'Styx Audio':('Styx Audio','https://www.audioloom.com/styx-audio/','https://www.audioloom.com/'),
 'Blue Cat Audio':('Blue Cat Audio','https://www.bluecataudio.com/Products/','https://www.bluecataudio.com/Doc/'),
+'Kilohearts':('Kilohearts','https://kilohearts.com/products','https://kilohearts.com/docs'),
+'Analog Obsession':('Analog Obsession','https://analogobsession.com/','https://www.kvraudio.com/developer/analog-obsession'),
 }
 
 
@@ -128,7 +130,7 @@ def apply_official_references(plugins):
                 'vendorSite':site or link,
                 'manualHub':PRODUCT_MANUALS.get(p['name'], manual or link),
                 'referenceType':'Exact official product page',
-                'verifiedOn':'2026-10-17' if p['developer'] in ('Zynaptiq','Blue Cat Audio') else '2026-08-14',
+                'verifiedOn':'2026-10-17' if p['developer'] in ('Zynaptiq','Blue Cat Audio','Kilohearts','Analog Obsession') else '2026-08-14',
                 'note':_product_note(p['name']),
             }
             continue

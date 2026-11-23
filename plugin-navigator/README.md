@@ -2,7 +2,7 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.24.0** — 17 октября 2026.
+**Актуальная версия: 3.25.0** — 17 октября 2026.
 
 ## Структура папки
 
@@ -13,16 +13,30 @@
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.24.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.25.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.24.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.24.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.25.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.25.0_Windows_x64.zip` — portable Windows 10/11 x64;
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
 - `CHECKSUMS_SHA256.txt` — контрольные суммы.
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
+
+## Новое в 3.25.0 — 44 Kilohearts и 81 Analog Obsession
+
+- **Каталог вырос до 1774 карточек.** Добавлены 125 установленных эффектов, которых не было в базе: 44 Kilohearts (6 премиальных и 38 снапинов `kHs`) и 81 Analog Obsession. Существующие 1649 карточек не переписывались и не удалялись.
+- **Kilohearts — 44 полные карточки.** Carve EQ, Disperser, Faturator, Multipass, Slice EQ, Snap Heap и 38 снапинов: от 3-Band EQ, Bitcrush и Chorus до Reverb, Shaper Table и Transient Shaper.
+- **Analog Obsession — 81 полная карточка.** Преампы и стрипы (AHEAD, ATONE, CHANNEV, PreBOX, STEQ, TUBA), EQ (BLENDEQ, MAXBAX, NEQME, OAQ, Rare, SSQ), динамика (BUSTERse, FetCB, KolinMB, LALA, TRAX, VariMoon), педали и сатурация (PEDALz, Distox, TRANSATURE), гитарные усилители и кабинеты (JAMP, KABIN).
+- **Одинаковая глубина.** У каждой новой карточки: описание, «почему выбрать», кому подходит и не подходит, место в цепочке, routing, маркеры, слой «простым языком» с четырьмя ручками, карта конкретного продукта, четыре стартовые настройки, четыре use-тега и официальные источники.
+- **Карты и рецепты.** 761 контрол и 500 стартовых значений; все 125 карточек получили статус «Карта по конкретному продукту».
+- **Без новых семейств.** Все карточки встали в существующие 183 пары `(category, family)`, поэтому профили, рекомендации и маршруты совпадают с базой 3.24.0.
+- **Факты из официальных источников.** Kilohearts — страницы продуктов и `/docs/`; Analog Obsession — KVR и официальный сайт. Цены, скидки и подписка не переносились. Для AMPER, JAMP и LOADED указан официальный сайт вендора.
+- **Состав базы.** 1774 плагина, 168 семейств, 33 источника, 99 цепочек, 22 этапа; 595 curated и 1179 auto; 579 точных официальных страниц, 16 manual-хабов.
+- **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 17 Python- и 7 node-тестов, включая новый `test_vendor_expansion_layer.py` (125 продуктов, 761 контрол, 500 рецептов).
+- **Готовые файлы.** Папка Google Drive `13dU75t0THCstefgUC0PxZCDto7EhfzpH`.
+- **Откат.** Предыдущая версия 3.24.0 — коммит `d1b0f99`, та же папка Google Drive.
 
 ## Новое в 3.24.0 — 28 Blue Cat Audio и 2 Zynaptiq
 

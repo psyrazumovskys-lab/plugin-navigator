@@ -785,3 +785,7 @@ EXTRA_PRODUCT_CONTROLS.update(MMEDIA_PRODUCT_CONTROLS)
 # Blue Cat Audio and the two Zynaptiq additions, 3.24.0.
 from bluecat_controls import BLUECAT_PRODUCT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(BLUECAT_PRODUCT_CONTROLS)
+
+# Kilohearts and Analog Obsession product maps, 3.25.0.
+from vendor_expansion_data import VENDOR_PRODUCT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(VENDOR_PRODUCT_CONTROLS)
