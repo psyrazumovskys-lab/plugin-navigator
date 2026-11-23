@@ -69,7 +69,7 @@
 
 - `build_and_test.py`: **17 Python + 7 Node тестов — PASS**.
 - Сборка: 1774 плагина, 168 семейств, 33 источника, 99 цепочек, 22 этапа; `Unknown refs: 0`.
-- HTML: `Plugin_Navigator_Full.html` — 44 241 453 байта.
+- HTML: `Plugin_Navigator_Full.html` — 43 590 969 байт.
 - Аудит: `reports/card_clarity_audit.json` и `reports/card_clarity_audit.md`.
 
 ## Рекомендация по версии
