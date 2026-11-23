@@ -97,6 +97,10 @@ def main() -> int:
         "CFBundleIconFile": "appIcon",
         "LSMinimumSystemVersion": "14.0",
         "NSHighResolutionCapable": True,
+        "NSAppTransportSecurity": {
+            "NSAllowsArbitraryLoadsInWebContent": True,
+            "NSAllowsLocalNetworking": True,
+        },
     }
     for key, value in expected_info.items():
         if info.get(key) != value:

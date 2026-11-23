@@ -104,6 +104,13 @@ def make_info_plist(destination: Path, app_version: str) -> None:
         "CFBundleVersion": app_version,
         "LSApplicationCategoryType": "public.app-category.music",
         "LSMinimumSystemVersion": MIN_MACOS,
+        # WKWebView загружает локальный сервер по http://127.0.0.1:<port>.
+        # ATS на macOS 14+ иначе может показать пустое окно; исключение
+        # действует только для web-view, а не для сетевых запросов приложения.
+        "NSAppTransportSecurity": {
+            "NSAllowsArbitraryLoadsInWebContent": True,
+            "NSAllowsLocalNetworking": True,
+        },
         "NSHighResolutionCapable": True,
         "NSHumanReadableCopyright": "Plugin Navigator. Справочник и конструктор цепочек аудиоплагинов.",
     }

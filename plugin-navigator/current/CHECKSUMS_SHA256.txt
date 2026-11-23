@@ -10,7 +10,7 @@ a3796204110c8b10e127317a67eb37c2483b323ec81cdb6ee2dd65c2ee1ab479  Plugin_Navigat
 fecc7c8cdf8ea8bb7b8872e6e5bbd3a4483d97d228a167322165825d66ee931c  Plugin_Navigator_v3.25.1_Download.zip
 # macOS legacy launcher ZIP (browser wrapper, fallback only)
 809b6cb8d33572dbc9a4aea83568205049101baa8ac17ceb0ea21a5c1b109fd5  Plugin_Navigator_Full_v3.25.1_macOS_launcher.zip
-cafcdfc5463c47ae71f18441345c4de6d0ec745f09ccb93c22e9f3239a0c61f7  Plugin_Navigator_Full_v3.25.1_macOS_universal.zip
+92696b4dd7a2c9a2fd050fd395954168eade9423016f5138d03d9b609fe4daf1  Plugin_Navigator_Full_v3.25.1_macOS_universal.zip
 # macOS app inside ZIP: Plugin Navigator.app (universal, macOS 14.0+)
 # macOS resources.neu inside ZIP SHA-256: e49f610aab3f0b9677873cb32236038b4124098a56ecb6d7b0cc1d9d2f58d19b
 # macOS Neutralino shell SHA-256: 14edc29d1d7452724073d1221e5ea0fa1d867f37ec9fed53428063562c648668  Plugin_Navigator_Full (6.10.0)
