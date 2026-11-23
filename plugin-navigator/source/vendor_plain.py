@@ -48,6 +48,7 @@ _DIFF = {
 
 
 def _plain_controls(entry):
+    from clarity_rules import too_far_for
     out = []
     for name, role, hear, start in entry['ctl'][:4]:
         out.append({
@@ -55,6 +56,7 @@ def _plain_controls(entry):
             'plain': role,
             'turn': hear,
             'start': start,
+            'tooFar': too_far_for(name, hear),
         })
     return out
 
@@ -69,18 +71,39 @@ def _build(vendor, entries):
     result = {}
     for name, entry in entries.items():
         family = entry['fam']
-        what = entry['desc']
-        why = f'{_CAT_WHY.get(entry["cat"], "Нужен для конкретной задачи в миксе.")} {_EXTRA_WHY[vendor]}'
-        hear = (f'{entry["ctl"][0][0]}: {entry["ctl"][0][2].lower()} '
-                f'{entry["ctl"][1][0]}: {entry["ctl"][1][2].lower()} '
-                f'Совет: {entry["note"]}')
+        desc = entry['desc'].strip()
+        # Заголовок карточки уже содержит название. «Carve EQ — ...» в поле
+        # «Что это» читается как повтор; заменяем на «Это ...».
+        for lead in (f'{name} — ', f'{name} - ', f'{name}: '):
+            if desc.casefold().startswith(lead.casefold()):
+                desc = 'Это ' + desc[len(lead):]
+                break
+        if desc.casefold().startswith(name.casefold() + ' '):
+            desc = 'Этот плагин ' + desc[len(name):].lstrip()
+        # У kHs-снапинов описание начинается с короткого имени без префикса.
+        short = name[4:] if name.startswith('kHs ') else ''
+        if short and desc.casefold().startswith(short.casefold() + ' — '):
+            desc = 'Это ' + desc[len(short) + 3:]
+        why = _CAT_WHY.get(entry['cat'], 'Нужен для конкретной задачи в миксе.')
+        note = (entry.get('note') or '').strip()
+        if note and note[:30].casefold() not in why.casefold():
+            why = f'{why} {note}'
+        elif not note:
+            why = f'{why} {_EXTRA_WHY[vendor]}'
+        # Две первые ручки дают слуховую реакцию, заметка — практический совет.
+        # Имя ручки оставляем как на панели, чтобы реакцию было с чем соотнести.
+        c1, c2 = entry['ctl'][0], entry['ctl'][1]
+        hear = (f'{c1[0]}: {c1[2].strip()[:1].lower() + c1[2].strip()[1:]} '
+                f'{c2[0]}: {c2[2].strip()[:1].lower() + c2[2].strip()[1:]} '
+                f'{note}').strip()
         diff = _DIFF.get(
             name,
-            f'В семействе «{family}» есть похожие инструменты, но {name} — это {entry["kind"].lower()}. '
-            f'Его берут, когда важно: {entry["where"].lower()}.',
+            f'В семействе «{family}» есть близкие инструменты. {name} отличается '
+            f'ролью: {entry["kind"][:1].lower() + entry["kind"][1:]}. '
+            f'Его берут для задач: {entry["where"].lower()}.',
         )
         result[name] = {
-            'what': what,
+            'what': desc,
             'why': why,
             'hear': hear,
             'diff': diff,

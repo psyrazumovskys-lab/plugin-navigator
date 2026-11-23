@@ -1,16 +1,4580 @@
 {
  "flags": {
-  "empty_field": [],
-  "thin_what": [],
-  "few_controls": [],
-  "thin_control": [],
+  "empty_field": [
+   {
+    "plugin": "kHs 3-Band EQ",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "field": "controls.Low split.tooFar"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "field": "controls.Rate.tooFar"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "field": "controls.Bits.tooFar"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "field": "controls.ADC Q.tooFar"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "field": "controls.DAC Q.tooFar"
+   },
+   {
+    "plugin": "kHs Channel Mixer",
+    "field": "controls.Left to Left.tooFar"
+   },
+   {
+    "plugin": "kHs Channel Mixer",
+    "field": "controls.Right to Left.tooFar"
+   },
+   {
+    "plugin": "kHs Channel Mixer",
+    "field": "controls.Left to Right.tooFar"
+   },
+   {
+    "plugin": "kHs Channel Mixer",
+    "field": "controls.Right to Right.tooFar"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "field": "controls.Delay.tooFar"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "field": "controls.Rate.tooFar"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "field": "controls.Depth.tooFar"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "field": "controls.Spread.tooFar"
+   },
+   {
+    "plugin": "kHs Clipper",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Clipper",
+    "field": "controls.In Gain.tooFar"
+   },
+   {
+    "plugin": "kHs Clipper",
+    "field": "controls.Knee.tooFar"
+   },
+   {
+    "plugin": "kHs Clipper",
+    "field": "controls.Out Gain.tooFar"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "field": "controls.Polarity.tooFar"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "field": "controls.Stereo.tooFar"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "field": "controls.Hold.tooFar"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "kHs Convolver",
+    "field": "controls.Sample.tooFar"
+   },
+   {
+    "plugin": "kHs Convolver",
+    "field": "controls.Start / End.tooFar"
+   },
+   {
+    "plugin": "kHs Convolver",
+    "field": "controls.Fade In / Fade Out.tooFar"
+   },
+   {
+    "plugin": "kHs Convolver",
+    "field": "controls.Stretch.tooFar"
+   },
+   {
+    "plugin": "kHs Delay",
+    "field": "controls.Delay.tooFar"
+   },
+   {
+    "plugin": "kHs Delay",
+    "field": "controls.Sync.tooFar"
+   },
+   {
+    "plugin": "kHs Delay",
+    "field": "controls.Feedback.tooFar"
+   },
+   {
+    "plugin": "kHs Delay",
+    "field": "controls.Pan.tooFar"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "field": "controls.Bias.tooFar"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "field": "controls.Spread.tooFar"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "field": "controls.Type.tooFar"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "field": "controls.Delay Time.tooFar"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "field": "controls.Multiplier.tooFar"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "field": "controls.Feedback.tooFar"
+   },
+   {
+    "plugin": "kHs Dynamics",
+    "field": "controls.Low Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Dynamics",
+    "field": "controls.Low Ratio.tooFar"
+   },
+   {
+    "plugin": "kHs Dynamics",
+    "field": "controls.High Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Dynamics",
+    "field": "controls.High Ratio.tooFar"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "field": "controls.Voices.tooFar"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "field": "controls.Detune.tooFar"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "field": "controls.Spread.tooFar"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Filter",
+    "field": "controls.Type.tooFar"
+   },
+   {
+    "plugin": "kHs Filter",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "kHs Filter",
+    "field": "controls.Q.tooFar"
+   },
+   {
+    "plugin": "kHs Filter",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "kHs Filter Table",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "kHs Filter Table",
+    "field": "controls.Resonance.tooFar"
+   },
+   {
+    "plugin": "kHs Filter Table",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Filter Table",
+    "field": "controls.Phase Mode.tooFar"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "field": "controls.Delay.tooFar"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "field": "controls.Depth.tooFar"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "field": "controls.Rate.tooFar"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "field": "controls.Feedback.tooFar"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "field": "controls.Vowel.tooFar"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "field": "controls.Q.tooFar"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "field": "controls.Lows.tooFar"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "field": "controls.Highs.tooFar"
+   },
+   {
+    "plugin": "kHs Frequency Shifter",
+    "field": "controls.Shift.tooFar"
+   },
+   {
+    "plugin": "kHs Frequency Shifter",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Frequency Shifter",
+    "field": "controls.Stereo.tooFar"
+   },
+   {
+    "plugin": "kHs Frequency Shifter",
+    "field": "controls.Feedback.tooFar"
+   },
+   {
+    "plugin": "kHs Gain",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "kHs Gain",
+    "field": "controls.VU.tooFar"
+   },
+   {
+    "plugin": "kHs Gain",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "kHs Gain",
+    "field": "controls.Phase.tooFar"
+   },
+   {
+    "plugin": "kHs Gate",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Gate",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "kHs Gate",
+    "field": "controls.Hold.tooFar"
+   },
+   {
+    "plugin": "kHs Gate",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "kHs Haas",
+    "field": "controls.Channel.tooFar"
+   },
+   {
+    "plugin": "kHs Haas",
+    "field": "controls.Delay.tooFar"
+   },
+   {
+    "plugin": "kHs Haas",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Haas",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "field": "controls.Resonance.tooFar"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "field": "controls.Topology.tooFar"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "field": "controls.Saturate.tooFar"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "field": "controls.In.tooFar"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "field": "controls.Out.tooFar"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "field": "controls.Type.tooFar"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "field": "controls.Q.tooFar"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "field": "controls.Normalize.tooFar"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "field": "controls.Bias.tooFar"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "field": "controls.Order.tooFar"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "field": "controls.Depth.tooFar"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "field": "controls.Rate.tooFar"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "field": "controls.Pitch.tooFar"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "field": "controls.Jitter.tooFar"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "field": "controls.Grain Size.tooFar"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "field": "controls.Pitch.tooFar"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "field": "controls.Decay.tooFar"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "field": "controls.Intensity.tooFar"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "field": "controls.Timbre.tooFar"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "field": "controls.Decay.tooFar"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "field": "controls.Dampen.tooFar"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "field": "controls.Size.tooFar"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "field": "controls.Width.tooFar"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "field": "controls.Delay.tooFar"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "field": "controls.Sync.tooFar"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "field": "controls.Crossfade.tooFar"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "field": "controls.Frequency.tooFar"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "field": "controls.Bias.tooFar"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "field": "controls.Rectify.tooFar"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "field": "controls.Spread.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper",
+    "field": "controls.Overflow.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper",
+    "field": "controls.DC Filter.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "field": "controls.Frame.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "field": "controls.Bias.tooFar"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "field": "controls.Smooth.tooFar"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "field": "controls.Width.tooFar"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "field": "controls.Pan.tooFar"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "field": "controls.Meter.tooFar"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "field": "controls.Play.tooFar"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "field": "controls.Stop Time.tooFar"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "field": "controls.Start Time.tooFar"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "field": "controls.Curve.tooFar"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "field": "controls.Pattern.tooFar"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "field": "controls.Editor.tooFar"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "field": "controls.Length.tooFar"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "field": "controls.ADSR.tooFar"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "field": "controls.Pump.tooFar"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "field": "controls.Sustain.tooFar"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "field": "controls.Speed.tooFar"
+   },
+   {
+    "plugin": "Carve EQ",
+    "field": "controls.31 bands.tooFar"
+   },
+   {
+    "plugin": "Carve EQ",
+    "field": "controls.Sculpt.tooFar"
+   },
+   {
+    "plugin": "Carve EQ",
+    "field": "controls.Select / Pencil.tooFar"
+   },
+   {
+    "plugin": "Carve EQ",
+    "field": "controls.L/R / M/S.tooFar"
+   },
+   {
+    "plugin": "Disperser",
+    "field": "controls.Frequency.tooFar"
+   },
+   {
+    "plugin": "Disperser",
+    "field": "controls.Amount.tooFar"
+   },
+   {
+    "plugin": "Disperser",
+    "field": "controls.Pinch.tooFar"
+   },
+   {
+    "plugin": "Disperser",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "Faturator",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "Faturator",
+    "field": "controls.Fuzz.tooFar"
+   },
+   {
+    "plugin": "Faturator",
+    "field": "controls.Color.tooFar"
+   },
+   {
+    "plugin": "Faturator",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "Multipass",
+    "field": "controls.Crossover.tooFar"
+   },
+   {
+    "plugin": "Multipass",
+    "field": "controls.Pre FX.tooFar"
+   },
+   {
+    "plugin": "Multipass",
+    "field": "controls.Band lane.tooFar"
+   },
+   {
+    "plugin": "Multipass",
+    "field": "controls.Mixer.tooFar"
+   },
+   {
+    "plugin": "Slice EQ",
+    "field": "controls.Filter type.tooFar"
+   },
+   {
+    "plugin": "Slice EQ",
+    "field": "controls.Cutoff.tooFar"
+   },
+   {
+    "plugin": "Slice EQ",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "Slice EQ",
+    "field": "controls.Q.tooFar"
+   },
+   {
+    "plugin": "Snap Heap",
+    "field": "controls.Slots.tooFar"
+   },
+   {
+    "plugin": "Snap Heap",
+    "field": "controls.Serial / Parallel.tooFar"
+   },
+   {
+    "plugin": "Snap Heap",
+    "field": "controls.Enable / Mute / Solo.tooFar"
+   },
+   {
+    "plugin": "Snap Heap",
+    "field": "controls.Gain / Pan.tooFar"
+   },
+   {
+    "plugin": "AHEAD",
+    "field": "controls.Amp Model.tooFar"
+   },
+   {
+    "plugin": "AHEAD",
+    "field": "controls.Volume 1.tooFar"
+   },
+   {
+    "plugin": "AHEAD",
+    "field": "controls.Volume 2.tooFar"
+   },
+   {
+    "plugin": "AHEAD",
+    "field": "controls.Tone Stack.tooFar"
+   },
+   {
+    "plugin": "AMPER",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "AMPER",
+    "field": "controls.Bass.tooFar"
+   },
+   {
+    "plugin": "AMPER",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "AMPER",
+    "field": "controls.Treble.tooFar"
+   },
+   {
+    "plugin": "ATONE",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "ATONE",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "ATONE",
+    "field": "controls.LPF.tooFar"
+   },
+   {
+    "plugin": "ATONE",
+    "field": "controls.Low / Mid / High.tooFar"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "controls.Compression.tooFar"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "controls.Saturation.tooFar"
+   },
+   {
+    "plugin": "BlackShow",
+    "field": "controls.Volume.tooFar"
+   },
+   {
+    "plugin": "BlackShow",
+    "field": "controls.Treble.tooFar"
+   },
+   {
+    "plugin": "BlackShow",
+    "field": "controls.Bass.tooFar"
+   },
+   {
+    "plugin": "BlackShow",
+    "field": "controls.Bright.tooFar"
+   },
+   {
+    "plugin": "BlackVibe",
+    "field": "controls.Volume.tooFar"
+   },
+   {
+    "plugin": "BlackVibe",
+    "field": "controls.Treble.tooFar"
+   },
+   {
+    "plugin": "BlackVibe",
+    "field": "controls.Bass.tooFar"
+   },
+   {
+    "plugin": "BlackVibe",
+    "field": "controls.Speed.tooFar"
+   },
+   {
+    "plugin": "BLENDEQ",
+    "field": "controls.Low Blend.tooFar"
+   },
+   {
+    "plugin": "BLENDEQ",
+    "field": "controls.Low / Mid / High.tooFar"
+   },
+   {
+    "plugin": "BLENDEQ",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "BLENDEQ",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "BritChannel",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "BritChannel",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "BritChannel",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "BritChannel",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "BritPre",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "BritPre",
+    "field": "controls.Bass.tooFar"
+   },
+   {
+    "plugin": "BritPre",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "BritPre",
+    "field": "controls.Treble.tooFar"
+   },
+   {
+    "plugin": "Britpressor",
+    "field": "controls.Limiter Threshold.tooFar"
+   },
+   {
+    "plugin": "Britpressor",
+    "field": "controls.Limiter Recovery.tooFar"
+   },
+   {
+    "plugin": "Britpressor",
+    "field": "controls.Comp Threshold.tooFar"
+   },
+   {
+    "plugin": "Britpressor",
+    "field": "controls.Comp Recovery.tooFar"
+   },
+   {
+    "plugin": "BUSTER",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "BUSTER",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "BUSTER",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "BUSTER",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "BUSTERse",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "BUSTERse",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "BUSTERse",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "BUSTERse",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "BXQ",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "BXQ",
+    "field": "controls.Low Gain.tooFar"
+   },
+   {
+    "plugin": "BXQ",
+    "field": "controls.High Frequency.tooFar"
+   },
+   {
+    "plugin": "BXQ",
+    "field": "controls.High Gain.tooFar"
+   },
+   {
+    "plugin": "CHANNEV",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "CHANNEV",
+    "field": "controls.Pre-EQ / Filters.tooFar"
+   },
+   {
+    "plugin": "CHANNEV",
+    "field": "controls.De-esser.tooFar"
+   },
+   {
+    "plugin": "CHANNEV",
+    "field": "controls.4-band EQ.tooFar"
+   },
+   {
+    "plugin": "Chopa",
+    "field": "controls.Chop.tooFar"
+   },
+   {
+    "plugin": "Chopa",
+    "field": "controls.Fade.tooFar"
+   },
+   {
+    "plugin": "Chopa",
+    "field": "controls.Dry.tooFar"
+   },
+   {
+    "plugin": "Chopa",
+    "field": "controls.Out.tooFar"
+   },
+   {
+    "plugin": "CITE",
+    "field": "controls.AMT.tooFar"
+   },
+   {
+    "plugin": "CITE",
+    "field": "controls.AREA.tooFar"
+   },
+   {
+    "plugin": "CITE",
+    "field": "controls.MIX.tooFar"
+   },
+   {
+    "plugin": "CITE",
+    "field": "controls.OUTPUT.tooFar"
+   },
+   {
+    "plugin": "COMBOX",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "COMBOX",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "COMBOX",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "COMBOX",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "COMPER",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "COMPER",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "COMPER",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "COMPER",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "dBComp",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "dBComp",
+    "field": "controls.Compression.tooFar"
+   },
+   {
+    "plugin": "dBComp",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "dBComp",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "Distox",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "Distox",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "Distox",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "Distox",
+    "field": "controls.LPF.tooFar"
+   },
+   {
+    "plugin": "DoDoD",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "DoDoD",
+    "field": "controls.Level.tooFar"
+   },
+   {
+    "plugin": "DoDoD",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "DoDoD",
+    "field": "controls.Mode.tooFar"
+   },
+   {
+    "plugin": "DrGate",
+    "field": "controls.Gate.tooFar"
+   },
+   {
+    "plugin": "DrGate",
+    "field": "controls.Hold.tooFar"
+   },
+   {
+    "plugin": "DrGate",
+    "field": "controls.Filter.tooFar"
+   },
+   {
+    "plugin": "DrGate",
+    "field": "controls.Blend.tooFar"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "field": "controls.Band Frequency.tooFar"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "field": "controls.Band Gain.tooFar"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "field": "controls.Bandwidth.tooFar"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "EDComp",
+    "field": "controls.Amount.tooFar"
+   },
+   {
+    "plugin": "EDComp",
+    "field": "controls.Mode.tooFar"
+   },
+   {
+    "plugin": "EDComp",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "EDComp",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "FetCB",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "FetCB",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "FetCB",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "FetCB",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "FetDrive",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "FetDrive",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "FetDrive",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "FetDrive",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "FETish",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "FETish",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "FETish",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "FETish",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "FetSnap",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "FetSnap",
+    "field": "controls.Snap.tooFar"
+   },
+   {
+    "plugin": "FetSnap",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "FetSnap",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "FIVER",
+    "field": "controls.LF.tooFar"
+   },
+   {
+    "plugin": "FIVER",
+    "field": "controls.LMF.tooFar"
+   },
+   {
+    "plugin": "FIVER",
+    "field": "controls.MF.tooFar"
+   },
+   {
+    "plugin": "FIVER",
+    "field": "controls.HMF.tooFar"
+   },
+   {
+    "plugin": "Frank",
+    "field": "controls.Low Cut.tooFar"
+   },
+   {
+    "plugin": "Frank",
+    "field": "controls.Low Boost / Atten.tooFar"
+   },
+   {
+    "plugin": "Frank",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "Frank",
+    "field": "controls.High Shelf.tooFar"
+   },
+   {
+    "plugin": "FrankCS",
+    "field": "controls.Low Cut.tooFar"
+   },
+   {
+    "plugin": "FrankCS",
+    "field": "controls.Low / Mid / High.tooFar"
+   },
+   {
+    "plugin": "FrankCS",
+    "field": "controls.Preamp.tooFar"
+   },
+   {
+    "plugin": "FrankCS",
+    "field": "controls.Comp Attack.tooFar"
+   },
+   {
+    "plugin": "G395a",
+    "field": "controls.LOW.tooFar"
+   },
+   {
+    "plugin": "G395a",
+    "field": "controls.HIGH.tooFar"
+   },
+   {
+    "plugin": "G395a",
+    "field": "controls.MIDS.tooFar"
+   },
+   {
+    "plugin": "G395a",
+    "field": "controls.MID Gain.tooFar"
+   },
+   {
+    "plugin": "GrapHack",
+    "field": "controls.Band EQ.tooFar"
+   },
+   {
+    "plugin": "GrapHack",
+    "field": "controls.Band Saturation.tooFar"
+   },
+   {
+    "plugin": "GrapHack",
+    "field": "controls.Mode M.tooFar"
+   },
+   {
+    "plugin": "GrapHack",
+    "field": "controls.I/O.tooFar"
+   },
+   {
+    "plugin": "GUNNER",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "GUNNER",
+    "field": "controls.Level.tooFar"
+   },
+   {
+    "plugin": "GUNNER",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "GUNNER",
+    "field": "controls.Pre-Tone.tooFar"
+   },
+   {
+    "plugin": "Harqules",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "Harqules",
+    "field": "controls.Low Mid.tooFar"
+   },
+   {
+    "plugin": "Harqules",
+    "field": "controls.High Mid.tooFar"
+   },
+   {
+    "plugin": "Harqules",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "HLQSE",
+    "field": "controls.Low Cut.tooFar"
+   },
+   {
+    "plugin": "HLQSE",
+    "field": "controls.Low Boost.tooFar"
+   },
+   {
+    "plugin": "HLQSE",
+    "field": "controls.Mid Cut.tooFar"
+   },
+   {
+    "plugin": "HLQSE",
+    "field": "controls.Mid Boost.tooFar"
+   },
+   {
+    "plugin": "JAMP",
+    "field": "controls.Preamp.tooFar"
+   },
+   {
+    "plugin": "JAMP",
+    "field": "controls.Bass.tooFar"
+   },
+   {
+    "plugin": "JAMP",
+    "field": "controls.Mid.tooFar"
+   },
+   {
+    "plugin": "JAMP",
+    "field": "controls.Treble.tooFar"
+   },
+   {
+    "plugin": "KABIN",
+    "field": "controls.Cab.tooFar"
+   },
+   {
+    "plugin": "KABIN",
+    "field": "controls.Mic.tooFar"
+   },
+   {
+    "plugin": "KABIN",
+    "field": "controls.Position.tooFar"
+   },
+   {
+    "plugin": "KABIN",
+    "field": "controls.Low Cut.tooFar"
+   },
+   {
+    "plugin": "Kolin",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "Kolin",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "Kolin",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "Kolin",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "KolinMB",
+    "field": "controls.Low X-Over.tooFar"
+   },
+   {
+    "plugin": "KolinMB",
+    "field": "controls.High X-Over.tooFar"
+   },
+   {
+    "plugin": "KolinMB",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "KolinMB",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "KONSOL",
+    "field": "controls.INPUT.tooFar"
+   },
+   {
+    "plugin": "KONSOL",
+    "field": "controls.OUTPUT.tooFar"
+   },
+   {
+    "plugin": "KONSOL",
+    "field": "controls.LOW.tooFar"
+   },
+   {
+    "plugin": "KONSOL",
+    "field": "controls.HIGH.tooFar"
+   },
+   {
+    "plugin": "LALA",
+    "field": "controls.PEAK REDUCTION.tooFar"
+   },
+   {
+    "plugin": "LALA",
+    "field": "controls.GAIN.tooFar"
+   },
+   {
+    "plugin": "LALA",
+    "field": "controls.LIMIT.tooFar"
+   },
+   {
+    "plugin": "LALA",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "LOADED",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "LOADED",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "LOADED",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "LOADED",
+    "field": "controls.Bypass.tooFar"
+   },
+   {
+    "plugin": "LOADES",
+    "field": "controls.THR.tooFar"
+   },
+   {
+    "plugin": "LOADES",
+    "field": "controls.REL.tooFar"
+   },
+   {
+    "plugin": "LOADES",
+    "field": "controls.MIX.tooFar"
+   },
+   {
+    "plugin": "LOADES",
+    "field": "controls.IN / OUT.tooFar"
+   },
+   {
+    "plugin": "LOVEND",
+    "field": "controls.Amount.tooFar"
+   },
+   {
+    "plugin": "LOVEND",
+    "field": "controls.Frequency.tooFar"
+   },
+   {
+    "plugin": "LOVEND",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "LOVEND",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "MASBAX",
+    "field": "controls.LOW.tooFar"
+   },
+   {
+    "plugin": "MASBAX",
+    "field": "controls.HIGH.tooFar"
+   },
+   {
+    "plugin": "MASBAX",
+    "field": "controls.LR / MS.tooFar"
+   },
+   {
+    "plugin": "MASBAX",
+    "field": "controls.LINK.tooFar"
+   },
+   {
+    "plugin": "MAXBAX",
+    "field": "controls.LOW.tooFar"
+   },
+   {
+    "plugin": "MAXBAX",
+    "field": "controls.MID.tooFar"
+   },
+   {
+    "plugin": "MAXBAX",
+    "field": "controls.HIGH.tooFar"
+   },
+   {
+    "plugin": "MAXBAX",
+    "field": "controls.OUT.tooFar"
+   },
+   {
+    "plugin": "MERICA",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "MERICA",
+    "field": "controls.Low Gain.tooFar"
+   },
+   {
+    "plugin": "MERICA",
+    "field": "controls.Mid Frequency.tooFar"
+   },
+   {
+    "plugin": "MERICA",
+    "field": "controls.Mid Gain.tooFar"
+   },
+   {
+    "plugin": "MoMa",
+    "field": "controls.MODE.tooFar"
+   },
+   {
+    "plugin": "MoMa",
+    "field": "controls.AMOUNT.tooFar"
+   },
+   {
+    "plugin": "MoMa",
+    "field": "controls.MIX.tooFar"
+   },
+   {
+    "plugin": "MoMa",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "MPReq",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "MPReq",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "MPReq",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "MPReq",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "MythPre",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "MythPre",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "MythPre",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "MythPre",
+    "field": "controls.Bypass.tooFar"
+   },
+   {
+    "plugin": "NEQME",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "NEQME",
+    "field": "controls.Low Gain.tooFar"
+   },
+   {
+    "plugin": "NEQME",
+    "field": "controls.Low-Mid Gain.tooFar"
+   },
+   {
+    "plugin": "NEQME",
+    "field": "controls.High-Mid Gain.tooFar"
+   },
+   {
+    "plugin": "OAQ",
+    "field": "controls.20/40/60 Hz.tooFar"
+   },
+   {
+    "plugin": "OAQ",
+    "field": "controls.80/120 Hz.tooFar"
+   },
+   {
+    "plugin": "OAQ",
+    "field": "controls.400/630/800 Hz.tooFar"
+   },
+   {
+    "plugin": "OAQ",
+    "field": "controls.1/2/3 kHz.tooFar"
+   },
+   {
+    "plugin": "OSS",
+    "field": "controls.INPUT.tooFar"
+   },
+   {
+    "plugin": "OSS",
+    "field": "controls.OUTPUT.tooFar"
+   },
+   {
+    "plugin": "OSS",
+    "field": "controls.ATTACK.tooFar"
+   },
+   {
+    "plugin": "OSS",
+    "field": "controls.RELEASE.tooFar"
+   },
+   {
+    "plugin": "OverDiver",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "OverDiver",
+    "field": "controls.Level.tooFar"
+   },
+   {
+    "plugin": "OverDiver",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "OverDiver",
+    "field": "controls.Pre-Tone.tooFar"
+   },
+   {
+    "plugin": "PEDALz",
+    "field": "controls.Model.tooFar"
+   },
+   {
+    "plugin": "PEDALz",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "PEDALz",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "PEDALz",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "PigPie",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "PigPie",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "PigPie",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "PigPie",
+    "field": "controls.Pre-TONE.tooFar"
+   },
+   {
+    "plugin": "POORTEC",
+    "field": "controls.Low Boost.tooFar"
+   },
+   {
+    "plugin": "POORTEC",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "POORTEC",
+    "field": "controls.High Boost.tooFar"
+   },
+   {
+    "plugin": "POORTEC",
+    "field": "controls.High Frequency.tooFar"
+   },
+   {
+    "plugin": "PreBOX",
+    "field": "controls.Model.tooFar"
+   },
+   {
+    "plugin": "PreBOX",
+    "field": "controls.INPUT.tooFar"
+   },
+   {
+    "plugin": "PreBOX",
+    "field": "controls.AGC.tooFar"
+   },
+   {
+    "plugin": "PreBOX",
+    "field": "controls.OUTPUT.tooFar"
+   },
+   {
+    "plugin": "PREDD",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "PREDD",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "PREDD",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "PREDD",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "Rare",
+    "field": "controls.Low Boost.tooFar"
+   },
+   {
+    "plugin": "Rare",
+    "field": "controls.Low Atten.tooFar"
+   },
+   {
+    "plugin": "Rare",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "Rare",
+    "field": "controls.High Boost.tooFar"
+   },
+   {
+    "plugin": "RareSE",
+    "field": "controls.Low Boost.tooFar"
+   },
+   {
+    "plugin": "RareSE",
+    "field": "controls.Low Atten.tooFar"
+   },
+   {
+    "plugin": "RareSE",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "RareSE",
+    "field": "controls.High Boost.tooFar"
+   },
+   {
+    "plugin": "REALIZER",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "REALIZER",
+    "field": "controls.Transient.tooFar"
+   },
+   {
+    "plugin": "REALIZER",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "REALIZER",
+    "field": "controls.LPF.tooFar"
+   },
+   {
+    "plugin": "ReLife",
+    "field": "controls.INPUT.tooFar"
+   },
+   {
+    "plugin": "ReLife",
+    "field": "controls.SHAPE.tooFar"
+   },
+   {
+    "plugin": "ReLife",
+    "field": "controls.LIFE.tooFar"
+   },
+   {
+    "plugin": "ReLife",
+    "field": "controls.MIX.tooFar"
+   },
+   {
+    "plugin": "Room041",
+    "field": "controls.DRIVE.tooFar"
+   },
+   {
+    "plugin": "Room041",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "Room041",
+    "field": "controls.Stereo Sep.tooFar"
+   },
+   {
+    "plugin": "Room041",
+    "field": "controls.Pre-Delay.tooFar"
+   },
+   {
+    "plugin": "SPECOMP",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "SPECOMP",
+    "field": "controls.Amount.tooFar"
+   },
+   {
+    "plugin": "SPECOMP",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "SPECOMP",
+    "field": "controls.Release.tooFar"
+   },
+   {
+    "plugin": "SPre",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "SPre",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "SPre",
+    "field": "controls.HPF.tooFar"
+   },
+   {
+    "plugin": "SPre",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "SSQ",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "SSQ",
+    "field": "controls.Low-Mid.tooFar"
+   },
+   {
+    "plugin": "SSQ",
+    "field": "controls.High-Mid.tooFar"
+   },
+   {
+    "plugin": "SSQ",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "STEQ",
+    "field": "controls.Mid Frequency.tooFar"
+   },
+   {
+    "plugin": "STEQ",
+    "field": "controls.Mid Gain.tooFar"
+   },
+   {
+    "plugin": "STEQ",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "STEQ",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "SweetDrums",
+    "field": "controls.INPUT.tooFar"
+   },
+   {
+    "plugin": "SweetDrums",
+    "field": "controls.PROCESS.tooFar"
+   },
+   {
+    "plugin": "SweetDrums",
+    "field": "controls.OUTPUT.tooFar"
+   },
+   {
+    "plugin": "SweetDrums",
+    "field": "controls.LINK.tooFar"
+   },
+   {
+    "plugin": "SweetVox",
+    "field": "controls.Process.tooFar"
+   },
+   {
+    "plugin": "SweetVox",
+    "field": "controls.De-Ess.tooFar"
+   },
+   {
+    "plugin": "SweetVox",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "SweetVox",
+    "field": "controls.LED.tooFar"
+   },
+   {
+    "plugin": "TILTA",
+    "field": "controls.LOW.tooFar"
+   },
+   {
+    "plugin": "TILTA",
+    "field": "controls.MID LOW.tooFar"
+   },
+   {
+    "plugin": "TILTA",
+    "field": "controls.MID HIGH.tooFar"
+   },
+   {
+    "plugin": "TILTA",
+    "field": "controls.HIGH.tooFar"
+   },
+   {
+    "plugin": "TRANSATURE",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "TRANSATURE",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "TRANSATURE",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "TRANSATURE",
+    "field": "controls.Mix.tooFar"
+   },
+   {
+    "plugin": "TRAX",
+    "field": "controls.ATTACK.tooFar"
+   },
+   {
+    "plugin": "TRAX",
+    "field": "controls.SUSTAIN.tooFar"
+   },
+   {
+    "plugin": "TRAX",
+    "field": "controls.OUTPUT.tooFar"
+   },
+   {
+    "plugin": "TRAX",
+    "field": "controls.Oversampling.tooFar"
+   },
+   {
+    "plugin": "TREQ",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "TREQ",
+    "field": "controls.Low Gain.tooFar"
+   },
+   {
+    "plugin": "TREQ",
+    "field": "controls.Mid Frequency.tooFar"
+   },
+   {
+    "plugin": "TREQ",
+    "field": "controls.Mid Gain.tooFar"
+   },
+   {
+    "plugin": "TUBA",
+    "field": "controls.LEVEL.tooFar"
+   },
+   {
+    "plugin": "TUBA",
+    "field": "controls.GAIN.tooFar"
+   },
+   {
+    "plugin": "TUBA",
+    "field": "controls.MIC / LINE.tooFar"
+   },
+   {
+    "plugin": "TUBA",
+    "field": "controls.LF.tooFar"
+   },
+   {
+    "plugin": "TuPRE",
+    "field": "controls.Gain.tooFar"
+   },
+   {
+    "plugin": "TuPRE",
+    "field": "controls.Low.tooFar"
+   },
+   {
+    "plugin": "TuPRE",
+    "field": "controls.High.tooFar"
+   },
+   {
+    "plugin": "TuPRE",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "UREQ",
+    "field": "controls.Low Frequency.tooFar"
+   },
+   {
+    "plugin": "UREQ",
+    "field": "controls.Low Gain.tooFar"
+   },
+   {
+    "plugin": "UREQ",
+    "field": "controls.Mid Frequency.tooFar"
+   },
+   {
+    "plugin": "UREQ",
+    "field": "controls.Mid Gain.tooFar"
+   },
+   {
+    "plugin": "VariMoon",
+    "field": "controls.Input.tooFar"
+   },
+   {
+    "plugin": "VariMoon",
+    "field": "controls.Threshold.tooFar"
+   },
+   {
+    "plugin": "VariMoon",
+    "field": "controls.Ratio.tooFar"
+   },
+   {
+    "plugin": "VariMoon",
+    "field": "controls.Attack.tooFar"
+   },
+   {
+    "plugin": "YALA",
+    "field": "controls.PEAK REDUCTION.tooFar"
+   },
+   {
+    "plugin": "YALA",
+    "field": "controls.GAIN.tooFar"
+   },
+   {
+    "plugin": "YALA",
+    "field": "controls.LIMIT.tooFar"
+   },
+   {
+    "plugin": "YALA",
+    "field": "controls.HF.tooFar"
+   },
+   {
+    "plugin": "Zupaa",
+    "field": "controls.Drive.tooFar"
+   },
+   {
+    "plugin": "Zupaa",
+    "field": "controls.Output.tooFar"
+   },
+   {
+    "plugin": "Zupaa",
+    "field": "controls.Tone.tooFar"
+   },
+   {
+    "plugin": "Zupaa",
+    "field": "controls.Pre-TONE.tooFar"
+   }
+  ],
+  "thin_what": [
+   {
+    "plugin": "DeWind:Dialogue",
+    "len": 50,
+    "auto": false
+   },
+   {
+    "plugin": "DeRustle:Dialogue",
+    "len": 61,
+    "auto": false
+   },
+   {
+    "plugin": "DeBuzz:Dialogue",
+    "len": 38,
+    "auto": false
+   },
+   {
+    "plugin": "DeClick:Dialogue",
+    "len": 54,
+    "auto": false
+   },
+   {
+    "plugin": "DeBird",
+    "len": 54,
+    "auto": false
+   },
+   {
+    "plugin": "Remix",
+    "len": 67,
+    "auto": false
+   },
+   {
+    "plugin": "Remix:Drums",
+    "len": 78,
+    "auto": false
+   },
+   {
+    "plugin": "DeBleed:Drums",
+    "len": 75,
+    "auto": false
+   },
+   {
+    "plugin": "Equalize 2",
+    "len": 67,
+    "auto": false
+   },
+   {
+    "plugin": "Dynamics",
+    "len": 73,
+    "auto": false
+   },
+   {
+    "plugin": "Multiband Dynamics",
+    "len": 70,
+    "auto": false
+   },
+   {
+    "plugin": "Limit",
+    "len": 69,
+    "auto": false
+   },
+   {
+    "plugin": "Verberate Immersive 2",
+    "len": 78,
+    "auto": false
+   },
+   {
+    "plugin": "Convolve",
+    "len": 77,
+    "auto": false
+   },
+   {
+    "plugin": "Multiply 2",
+    "len": 64,
+    "auto": false
+   },
+   {
+    "plugin": "Acoustica ARA2",
+    "len": 67,
+    "auto": false
+   },
+   {
+    "plugin": "Link",
+    "len": 54,
+    "auto": false
+   },
+   {
+    "plugin": "PITCHSHIFT PRO",
+    "len": 70,
+    "auto": false
+   },
+   {
+    "plugin": "PITCHMAP::COLORS",
+    "len": 78,
+    "auto": false
+   },
+   {
+    "plugin": "UNVEIL",
+    "len": 78,
+    "auto": false
+   },
+   {
+    "plugin": "UNFILTER",
+    "len": 78,
+    "auto": false
+   },
+   {
+    "plugin": "Hall of Fame",
+    "len": 68,
+    "auto": false
+   },
+   {
+    "plugin": "Slap Happy",
+    "len": 57,
+    "auto": false
+   },
+   {
+    "plugin": "Spring Time",
+    "len": 70,
+    "auto": false
+   },
+   {
+    "plugin": "Spinal Vibe",
+    "len": 77,
+    "auto": false
+   }
+  ],
+  "few_controls": [
+   {
+    "plugin": "TBPAVolume",
+    "n": 2
+   }
+  ],
+  "thin_control": [
+   {
+    "plugin": "DeHum 3",
+    "control": "Solo Hum"
+   },
+   {
+    "plugin": "DeWind:Dialogue",
+    "control": "Noise Floor (dB)"
+   },
+   {
+    "plugin": "DeWind:Dialogue",
+    "control": "Solo Noise"
+   },
+   {
+    "plugin": "DeRustle:Dialogue",
+    "control": "Noise Floor (dB)"
+   },
+   {
+    "plugin": "DeRustle:Dialogue",
+    "control": "Solo Noise"
+   },
+   {
+    "plugin": "DeBuzz:Dialogue",
+    "control": "Noise Floor (dB)"
+   },
+   {
+    "plugin": "DeBuzz:Dialogue",
+    "control": "Solo Noise"
+   },
+   {
+    "plugin": "DeBird",
+    "control": "Noise Floor (dB)"
+   },
+   {
+    "plugin": "DeBird",
+    "control": "Solo Noise"
+   },
+   {
+    "plugin": "Remix",
+    "control": "Stem Gain (dB)"
+   },
+   {
+    "plugin": "Limit",
+    "control": "Attack (ms)"
+   },
+   {
+    "plugin": "Dither",
+    "control": "Target Resolution"
+   },
+   {
+    "plugin": "Verberate Immersive 2",
+    "control": "Pre-Delay (ms)"
+   },
+   {
+    "plugin": "Phono Filter",
+    "control": "Standard (RIAA / PCM)"
+   },
+   {
+    "plugin": "Ecoplate Reverb",
+    "control": "Decay / Length"
+   },
+   {
+    "plugin": "Spectra 610 Complimiter",
+    "control": "Slope (Ratio 1.1:1–100:1)"
+   },
+   {
+    "plugin": "The Great British Spring",
+    "control": "Low-Pass Filter"
+   },
+   {
+    "plugin": "LOUD",
+    "control": "DRIVE"
+   },
+   {
+    "plugin": "WIDE",
+    "control": "WIDTH"
+   },
+   {
+    "plugin": "INTENSITY 2",
+    "control": "AGC"
+   },
+   {
+    "plugin": "BALANCE",
+    "control": "EQ AMOUNT"
+   },
+   {
+    "plugin": "BALANCE",
+    "control": "SLOPE"
+   },
+   {
+    "plugin": "BALANCE",
+    "control": "BASS"
+   },
+   {
+    "plugin": "BALANCE",
+    "control": "WET GAIN"
+   },
+   {
+    "plugin": "PUNCH",
+    "control": "PUNCH"
+   },
+   {
+    "plugin": "PUNCH",
+    "control": "ALGORITHM"
+   },
+   {
+    "plugin": "PUNCH",
+    "control": "CLIPPER"
+   },
+   {
+    "plugin": "PITCHSHIFT PRO",
+    "control": "ALGORITHM"
+   },
+   {
+    "plugin": "PITCHSHIFT PRO",
+    "control": "PITCH"
+   },
+   {
+    "plugin": "MORPH 3 PRO",
+    "control": "FORMANTS"
+   },
+   {
+    "plugin": "WORMHOLE",
+    "control": "PITCH"
+   },
+   {
+    "plugin": "UNMIX::DRUMS",
+    "control": "THRESHOLD"
+   },
+   {
+    "plugin": "UNMIX::DRUMS",
+    "control": "BOOST MODE"
+   },
+   {
+    "plugin": "ADAPTIVERB",
+    "control": "REVERB MODEL"
+   },
+   {
+    "plugin": "ADAPTIVERB",
+    "control": "REVERB MIX"
+   },
+   {
+    "plugin": "ADAPTIVERB",
+    "control": "FREEZE"
+   },
+   {
+    "plugin": "PITCHMAP",
+    "control": "FEEL"
+   },
+   {
+    "plugin": "PITCHMAP::COLORS",
+    "control": "MODE"
+   },
+   {
+    "plugin": "PITCHMAP::COLORS",
+    "control": "SCALE SHIFT"
+   },
+   {
+    "plugin": "PITCHMAP::COLORS",
+    "control": "TRANSIENT BYPASS"
+   },
+   {
+    "plugin": "ORANGE VOCODER IV",
+    "control": "VOCODER ALGORITHM"
+   },
+   {
+    "plugin": "ORANGE VOCODER IV",
+    "control": "HF UV"
+   },
+   {
+    "plugin": "UNVEIL",
+    "control": "t/f REFRACT"
+   },
+   {
+    "plugin": "UNVEIL",
+    "control": "PRESENCE"
+   },
+   {
+    "plugin": "UNVEIL",
+    "control": "TRANSIENT THRESH"
+   },
+   {
+    "plugin": "UNFILTER",
+    "control": "HIGH-PASS"
+   },
+   {
+    "plugin": "UNFILTER",
+    "control": "OUTPUT LIMITER"
+   },
+   {
+    "plugin": "UNCHIRP",
+    "control": "DECHIRPING AMOUNT"
+   },
+   {
+    "plugin": "SUBSPACE",
+    "control": "PRESET A"
+   },
+   {
+    "plugin": "SUBSPACE",
+    "control": "PRESET C"
+   },
+   {
+    "plugin": "SUBSPACE",
+    "control": "DRY/WET MIX"
+   },
+   {
+    "plugin": "SUBSPACE",
+    "control": "SEND MODE"
+   },
+   {
+    "plugin": "ORANGE VOCODER NANO",
+    "control": "SYNTH CUTOFF"
+   },
+   {
+    "plugin": "ORANGE VOCODER NANO",
+    "control": "GLIDE"
+   },
+   {
+    "plugin": "Hall of Fame",
+    "control": "DRIVE"
+   },
+   {
+    "plugin": "Hall of Fame",
+    "control": "MIX"
+   },
+   {
+    "plugin": "Satori Channel",
+    "control": "COMPRESSOR AMOUNT"
+   },
+   {
+    "plugin": "Satori Channel",
+    "control": "EQ MIX"
+   },
+   {
+    "plugin": "Slap Happy",
+    "control": "DELAY"
+   },
+   {
+    "plugin": "Slap Happy",
+    "control": "SLAP AMOUNT"
+   },
+   {
+    "plugin": "Slap Happy",
+    "control": "WIDTH"
+   },
+   {
+    "plugin": "Spring Time",
+    "control": "WIDTH"
+   },
+   {
+    "plugin": "Spring Time",
+    "control": "SC COMP"
+   },
+   {
+    "plugin": "Spring Time",
+    "control": "PAN DEPTH"
+   },
+   {
+    "plugin": "AirXciter",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "AirXciter",
+    "control": "BYPASS"
+   },
+   {
+    "plugin": "HarXciter",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "HarXciter XL",
+    "control": "SATURATION MODE"
+   },
+   {
+    "plugin": "HarXciter XL",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "Flint",
+    "control": "COMPRESSION"
+   },
+   {
+    "plugin": "Flint",
+    "control": "RELEASE"
+   },
+   {
+    "plugin": "Flint",
+    "control": "LOOKAHEAD"
+   },
+   {
+    "plugin": "Super Awesome Drum Gate",
+    "control": "THRESHOLD"
+   },
+   {
+    "plugin": "Percussive",
+    "control": "LOW GAIN"
+   },
+   {
+    "plugin": "Percussive",
+    "control": "LOW-MID GAIN"
+   },
+   {
+    "plugin": "Percussive",
+    "control": "ATTACK"
+   },
+   {
+    "plugin": "Lo-Fi",
+    "control": "CRACKLE"
+   },
+   {
+    "plugin": "Lo-Fi",
+    "control": "RESO"
+   },
+   {
+    "plugin": "808 AUTHORITY",
+    "control": "SUB FOCUS"
+   },
+   {
+    "plugin": "808 AUTHORITY",
+    "control": "TAIL TIGHTEN"
+   },
+   {
+    "plugin": "808 AUTHORITY",
+    "control": "MONO LOCK"
+   },
+   {
+    "plugin": "DARK AUTHORITY",
+    "control": "DOMINION"
+   },
+   {
+    "plugin": "DARK AUTHORITY",
+    "control": "ABYSS"
+   },
+   {
+    "plugin": "MENACE",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "MENACE",
+    "control": "BYPASS"
+   },
+   {
+    "plugin": "Emulsion",
+    "control": "THD"
+   },
+   {
+    "plugin": "Emulsion",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "TIMBRAL BOX",
+    "control": "BASS SAT MODE"
+   },
+   {
+    "plugin": "TIMBRAL BOX",
+    "control": "AUTOGAIN"
+   },
+   {
+    "plugin": "Ultimate Cymbals And Rooms",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "Ultimate Kick",
+    "control": "SUB"
+   },
+   {
+    "plugin": "Ultimate Kick",
+    "control": "CLICK"
+   },
+   {
+    "plugin": "Ultimate Kick",
+    "control": "HEAT"
+   },
+   {
+    "plugin": "Ultimate Toms",
+    "control": "CLEAN"
+   },
+   {
+    "plugin": "Ultimate Toms",
+    "control": "ATTACK"
+   },
+   {
+    "plugin": "Ultimate Toms",
+    "control": "TIGHTEN"
+   },
+   {
+    "plugin": "MB-7 Mixer 2",
+    "control": "BANDS"
+   },
+   {
+    "plugin": "MB-7 Mixer 2",
+    "control": "BAND GAIN"
+   },
+   {
+    "plugin": "Liny EQ 5",
+    "control": "SHAPE"
+   },
+   {
+    "plugin": "DP Meter Pro 4",
+    "control": "HISTOGRAM TIME"
+   },
+   {
+    "plugin": "FreqAnalyst Pro 2",
+    "control": "FREEZE"
+   },
+   {
+    "plugin": "FreqAnalyst Multi 2",
+    "control": "SLOPE"
+   },
+   {
+    "plugin": "FreqAnalyst Multi 2",
+    "control": "MEMORY A/B"
+   },
+   {
+    "plugin": "StereoScope Pro 2",
+    "control": "CORRELATION"
+   },
+   {
+    "plugin": "StereoScope Pro 2",
+    "control": "WIDTH"
+   },
+   {
+    "plugin": "StereoScope Pro 2",
+    "control": "FREEZE"
+   },
+   {
+    "plugin": "StereoScope Multi 2",
+    "control": "DIFF VIEW"
+   },
+   {
+    "plugin": "StereoScope Multi 2",
+    "control": "CORRELATION"
+   },
+   {
+    "plugin": "StereoScope Multi 2",
+    "control": "FREEZE"
+   },
+   {
+    "plugin": "Oscilloscope Multi 2",
+    "control": "DISPLAY MODE"
+   },
+   {
+    "plugin": "Oscilloscope Multi 2",
+    "control": "XY MODE"
+   },
+   {
+    "plugin": "Remote Control 3",
+    "control": "ROWS"
+   },
+   {
+    "plugin": "Remote Control 3",
+    "control": "MIDI OUTPUT"
+   },
+   {
+    "plugin": "Remote Control 3",
+    "control": "MIDI THRU"
+   },
+   {
+    "plugin": "PatchWork",
+    "control": "BUILT-IN FX"
+   },
+   {
+    "plugin": "PatchWork",
+    "control": "DRY/WET"
+   },
+   {
+    "plugin": "PatchWork Synth",
+    "control": "INSTRUMENT SLOTS"
+   },
+   {
+    "plugin": "PatchWork Synth",
+    "control": "AUX OUTPUTS"
+   },
+   {
+    "plugin": "PatchWork Synth",
+    "control": "MIDI INPUT"
+   },
+   {
+    "plugin": "Connector",
+    "control": "PACKET SIZE"
+   },
+   {
+    "plugin": "Connector",
+    "control": "LATENCY COMPENSATION"
+   },
+   {
+    "plugin": "Fader Hub",
+    "control": "SEND TO NETWORK"
+   },
+   {
+    "plugin": "Fader Hub",
+    "control": "MULTICORE"
+   },
+   {
+    "plugin": "Plug'n Script",
+    "control": "SCRIPT SLOT"
+   },
+   {
+    "plugin": "Plug'n Script",
+    "control": "PRESET"
+   },
+   {
+    "plugin": "Plug'n Script",
+    "control": "EXPORT"
+   },
+   {
+    "plugin": "Plug'n Script Synth",
+    "control": "SCRIPT SLOT"
+   },
+   {
+    "plugin": "Plug'n Script Synth",
+    "control": "MIDI INPUT"
+   },
+   {
+    "plugin": "Plug'n Script Synth",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "Late Replies",
+    "control": "BASE DELAY"
+   },
+   {
+    "plugin": "Late Replies",
+    "control": "PATTERN TAPS"
+   },
+   {
+    "plugin": "Late Replies",
+    "control": "FEEDBACK"
+   },
+   {
+    "plugin": "Destructor",
+    "control": "DRIVE"
+   },
+   {
+    "plugin": "Destructor",
+    "control": "SMOOTH"
+   },
+   {
+    "plugin": "Axiom",
+    "control": "AMP A/B"
+   },
+   {
+    "plugin": "Axiom",
+    "control": "AMP GAIN"
+   },
+   {
+    "plugin": "Axiom",
+    "control": "PRE FX"
+   },
+   {
+    "plugin": "Axiom",
+    "control": "LIMITER"
+   },
+   {
+    "plugin": "AcouFiend",
+    "control": "DRY/WET"
+   },
+   {
+    "plugin": "AcouFiend",
+    "control": "HARMONIC"
+   },
+   {
+    "plugin": "AcouFiend",
+    "control": "FADE IN"
+   },
+   {
+    "plugin": "AcouFiend",
+    "control": "ATTACK SENSITIVITY"
+   },
+   {
+    "plugin": "Re-Guitar",
+    "control": "SOURCE PICKUP"
+   },
+   {
+    "plugin": "Re-Guitar",
+    "control": "PICKUP MIX"
+   },
+   {
+    "plugin": "Re-Guitar",
+    "control": "GAIN"
+   },
+   {
+    "plugin": "Re-Head",
+    "control": "WIDTH"
+   },
+   {
+    "plugin": "Re-Head",
+    "control": "HEAD RESPONSE"
+   },
+   {
+    "plugin": "Re-Head",
+    "control": "ITD/HAAS"
+   },
+   {
+    "plugin": "Hot Tuna",
+    "control": "REFERENCE FREQUENCY"
+   },
+   {
+    "plugin": "Hot Tuna",
+    "control": "TUNER BYPASS"
+   },
+   {
+    "plugin": "Hot Tuna",
+    "control": "IN-TUNE INDICATOR"
+   },
+   {
+    "plugin": "Miaow Wah",
+    "control": "POSITION"
+   },
+   {
+    "plugin": "Miaow Wah",
+    "control": "AUTO WAH"
+   },
+   {
+    "plugin": "Miaow Wah",
+    "control": "DEPTH"
+   },
+   {
+    "plugin": "PolyVibe",
+    "control": "INTENSITY"
+   },
+   {
+    "plugin": "PolyVibe",
+    "control": "DEPTH"
+   },
+   {
+    "plugin": "PolyVibe",
+    "control": "RATE"
+   },
+   {
+    "plugin": "Spinal Vibe",
+    "control": "SPEED"
+   },
+   {
+    "plugin": "Spinal Vibe",
+    "control": "SPEAKERS"
+   },
+   {
+    "plugin": "Spinal Vibe",
+    "control": "CROSSOVER"
+   },
+   {
+    "plugin": "Spinal Vibe",
+    "control": "MIX"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "control": "Low"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "control": "Mid"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "control": "High"
+   },
+   {
+    "plugin": "kHs 3-Band EQ",
+    "control": "Low split"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "control": "Bits"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "control": "ADC Q"
+   },
+   {
+    "plugin": "kHs Bitcrush",
+    "control": "DAC Q"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "control": "Rate"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "control": "Depth"
+   },
+   {
+    "plugin": "kHs Chorus",
+    "control": "Spread"
+   },
+   {
+    "plugin": "kHs Clipper",
+    "control": "In Gain"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "control": "Mix"
+   },
+   {
+    "plugin": "kHs Comb Filter",
+    "control": "Stereo"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "kHs Compactor",
+    "control": "Attack"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "control": "Attack"
+   },
+   {
+    "plugin": "kHs Compressor",
+    "control": "Release"
+   },
+   {
+    "plugin": "kHs Convolver",
+    "control": "Sample"
+   },
+   {
+    "plugin": "kHs Convolver",
+    "control": "Fade In / Fade Out"
+   },
+   {
+    "plugin": "kHs Delay",
+    "control": "Delay"
+   },
+   {
+    "plugin": "kHs Delay",
+    "control": "Sync"
+   },
+   {
+    "plugin": "kHs Delay",
+    "control": "Feedback"
+   },
+   {
+    "plugin": "kHs Delay",
+    "control": "Pan"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "control": "Drive"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "control": "Bias"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "control": "Spread"
+   },
+   {
+    "plugin": "kHs Distortion",
+    "control": "Type"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "control": "Delay Time"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "control": "Tone"
+   },
+   {
+    "plugin": "kHs Dual Delay",
+    "control": "Feedback"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "control": "Voices"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "control": "Detune"
+   },
+   {
+    "plugin": "kHs Ensemble",
+    "control": "Spread"
+   },
+   {
+    "plugin": "kHs Filter",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "kHs Filter",
+    "control": "Q"
+   },
+   {
+    "plugin": "kHs Filter",
+    "control": "Gain"
+   },
+   {
+    "plugin": "kHs Filter Table",
+    "control": "Resonance"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "control": "Delay"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "control": "Depth"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "control": "Rate"
+   },
+   {
+    "plugin": "kHs Flanger",
+    "control": "Feedback"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "control": "Vowel"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "control": "Q"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "control": "Lows"
+   },
+   {
+    "plugin": "kHs Formant Filter",
+    "control": "Highs"
+   },
+   {
+    "plugin": "kHs Frequency Shifter",
+    "control": "Shift"
+   },
+   {
+    "plugin": "kHs Frequency Shifter",
+    "control": "Feedback"
+   },
+   {
+    "plugin": "kHs Gain",
+    "control": "Gain"
+   },
+   {
+    "plugin": "kHs Gain",
+    "control": "VU"
+   },
+   {
+    "plugin": "kHs Gain",
+    "control": "Output"
+   },
+   {
+    "plugin": "kHs Gain",
+    "control": "Phase"
+   },
+   {
+    "plugin": "kHs Gate",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "kHs Gate",
+    "control": "Attack"
+   },
+   {
+    "plugin": "kHs Gate",
+    "control": "Release"
+   },
+   {
+    "plugin": "kHs Haas",
+    "control": "Delay"
+   },
+   {
+    "plugin": "kHs Haas",
+    "control": "Output"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "control": "Resonance"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "control": "Topology"
+   },
+   {
+    "plugin": "kHs Ladder Filter",
+    "control": "Saturate"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "control": "In"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "control": "Out"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "kHs Limiter",
+    "control": "Release"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "control": "Type"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "control": "Q"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "control": "Drive"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "control": "Normalize"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "control": "Tone"
+   },
+   {
+    "plugin": "kHs Phase Distortion",
+    "control": "Bias"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "control": "Depth"
+   },
+   {
+    "plugin": "kHs Phaser",
+    "control": "Rate"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "control": "Pitch"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "control": "Jitter"
+   },
+   {
+    "plugin": "kHs Pitch Shifter",
+    "control": "Grain Size"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "control": "Pitch"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "control": "Decay"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "control": "Intensity"
+   },
+   {
+    "plugin": "kHs Resonator",
+    "control": "Timbre"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "control": "Decay"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "control": "Dampen"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "control": "Size"
+   },
+   {
+    "plugin": "kHs Reverb",
+    "control": "Width"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "control": "Delay"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "control": "Sync"
+   },
+   {
+    "plugin": "kHs Reverser",
+    "control": "Crossfade"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "control": "Frequency"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "control": "Bias"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "control": "Rectify"
+   },
+   {
+    "plugin": "kHs Ring Mod",
+    "control": "Spread"
+   },
+   {
+    "plugin": "kHs Shaper",
+    "control": "Drive"
+   },
+   {
+    "plugin": "kHs Shaper",
+    "control": "Overflow"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "control": "Drive"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "control": "Bias"
+   },
+   {
+    "plugin": "kHs Shaper Table",
+    "control": "Smooth"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "control": "Mid"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "control": "Width"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "control": "Pan"
+   },
+   {
+    "plugin": "kHs Stereo",
+    "control": "Meter"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "control": "Play"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "control": "Stop Time"
+   },
+   {
+    "plugin": "kHs Tape Stop",
+    "control": "Start Time"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "control": "Pattern"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "control": "Editor"
+   },
+   {
+    "plugin": "kHs Trance Gate",
+    "control": "Length"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "control": "Attack"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "control": "Pump"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "control": "Sustain"
+   },
+   {
+    "plugin": "kHs Transient Shaper",
+    "control": "Speed"
+   },
+   {
+    "plugin": "Carve EQ",
+    "control": "31 bands"
+   },
+   {
+    "plugin": "Carve EQ",
+    "control": "Sculpt"
+   },
+   {
+    "plugin": "Carve EQ",
+    "control": "L/R / M/S"
+   },
+   {
+    "plugin": "Disperser",
+    "control": "Amount"
+   },
+   {
+    "plugin": "Faturator",
+    "control": "Drive"
+   },
+   {
+    "plugin": "Faturator",
+    "control": "Color"
+   },
+   {
+    "plugin": "Multipass",
+    "control": "Crossover"
+   },
+   {
+    "plugin": "Multipass",
+    "control": "Pre FX"
+   },
+   {
+    "plugin": "Multipass",
+    "control": "Mixer"
+   },
+   {
+    "plugin": "Slice EQ",
+    "control": "Cutoff"
+   },
+   {
+    "plugin": "Slice EQ",
+    "control": "Gain"
+   },
+   {
+    "plugin": "Slice EQ",
+    "control": "Q"
+   },
+   {
+    "plugin": "Snap Heap",
+    "control": "Slots"
+   },
+   {
+    "plugin": "Snap Heap",
+    "control": "Enable / Mute / Solo"
+   },
+   {
+    "plugin": "AHEAD",
+    "control": "Volume 1"
+   },
+   {
+    "plugin": "AHEAD",
+    "control": "Volume 2"
+   },
+   {
+    "plugin": "AHEAD",
+    "control": "Tone Stack"
+   },
+   {
+    "plugin": "AMPER",
+    "control": "Bass"
+   },
+   {
+    "plugin": "AMPER",
+    "control": "Mid"
+   },
+   {
+    "plugin": "AMPER",
+    "control": "Treble"
+   },
+   {
+    "plugin": "ATONE",
+    "control": "Input"
+   },
+   {
+    "plugin": "ATONE",
+    "control": "HPF"
+   },
+   {
+    "plugin": "ATONE",
+    "control": "LPF"
+   },
+   {
+    "plugin": "ATONE",
+    "control": "Low / Mid / High"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "control": "Low"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "control": "High"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "control": "Compression"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "control": "Saturation"
+   },
+   {
+    "plugin": "BlackShow",
+    "control": "Volume"
+   },
+   {
+    "plugin": "BlackShow",
+    "control": "Treble"
+   },
+   {
+    "plugin": "BlackShow",
+    "control": "Bass"
+   },
+   {
+    "plugin": "BlackShow",
+    "control": "Bright"
+   },
+   {
+    "plugin": "BlackVibe",
+    "control": "Volume"
+   },
+   {
+    "plugin": "BlackVibe",
+    "control": "Treble"
+   },
+   {
+    "plugin": "BlackVibe",
+    "control": "Bass"
+   },
+   {
+    "plugin": "BlackVibe",
+    "control": "Speed"
+   },
+   {
+    "plugin": "BLENDEQ",
+    "control": "Low / Mid / High"
+   },
+   {
+    "plugin": "BLENDEQ",
+    "control": "Input"
+   },
+   {
+    "plugin": "BritChannel",
+    "control": "Mid"
+   },
+   {
+    "plugin": "BritChannel",
+    "control": "Low"
+   },
+   {
+    "plugin": "BritChannel",
+    "control": "HPF"
+   },
+   {
+    "plugin": "BritPre",
+    "control": "Gain"
+   },
+   {
+    "plugin": "BritPre",
+    "control": "Bass"
+   },
+   {
+    "plugin": "BritPre",
+    "control": "Mid"
+   },
+   {
+    "plugin": "BritPre",
+    "control": "Treble"
+   },
+   {
+    "plugin": "Britpressor",
+    "control": "Limiter Threshold"
+   },
+   {
+    "plugin": "Britpressor",
+    "control": "Limiter Recovery"
+   },
+   {
+    "plugin": "Britpressor",
+    "control": "Comp Threshold"
+   },
+   {
+    "plugin": "Britpressor",
+    "control": "Comp Recovery"
+   },
+   {
+    "plugin": "BUSTER",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "BUSTER",
+    "control": "Attack"
+   },
+   {
+    "plugin": "BUSTER",
+    "control": "Release"
+   },
+   {
+    "plugin": "BUSTER",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "BUSTERse",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "BUSTERse",
+    "control": "Attack"
+   },
+   {
+    "plugin": "BUSTERse",
+    "control": "Release"
+   },
+   {
+    "plugin": "BUSTERse",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "BXQ",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "BXQ",
+    "control": "Low Gain"
+   },
+   {
+    "plugin": "BXQ",
+    "control": "High Frequency"
+   },
+   {
+    "plugin": "BXQ",
+    "control": "High Gain"
+   },
+   {
+    "plugin": "CHANNEV",
+    "control": "De-esser"
+   },
+   {
+    "plugin": "CHANNEV",
+    "control": "4-band EQ"
+   },
+   {
+    "plugin": "Chopa",
+    "control": "Chop"
+   },
+   {
+    "plugin": "Chopa",
+    "control": "Fade"
+   },
+   {
+    "plugin": "Chopa",
+    "control": "Out"
+   },
+   {
+    "plugin": "CITE",
+    "control": "AMT"
+   },
+   {
+    "plugin": "CITE",
+    "control": "AREA"
+   },
+   {
+    "plugin": "CITE",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "COMBOX",
+    "control": "Low"
+   },
+   {
+    "plugin": "COMBOX",
+    "control": "Mid"
+   },
+   {
+    "plugin": "COMBOX",
+    "control": "High"
+   },
+   {
+    "plugin": "COMBOX",
+    "control": "HPF"
+   },
+   {
+    "plugin": "COMPER",
+    "control": "Input"
+   },
+   {
+    "plugin": "COMPER",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "COMPER",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "COMPER",
+    "control": "Attack"
+   },
+   {
+    "plugin": "dBComp",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "dBComp",
+    "control": "Compression"
+   },
+   {
+    "plugin": "dBComp",
+    "control": "HPF"
+   },
+   {
+    "plugin": "dBComp",
+    "control": "Mix"
+   },
+   {
+    "plugin": "Distox",
+    "control": "Input"
+   },
+   {
+    "plugin": "Distox",
+    "control": "Output"
+   },
+   {
+    "plugin": "DoDoD",
+    "control": "Gain"
+   },
+   {
+    "plugin": "DoDoD",
+    "control": "Level"
+   },
+   {
+    "plugin": "DoDoD",
+    "control": "Tone"
+   },
+   {
+    "plugin": "DoDoD",
+    "control": "Mode"
+   },
+   {
+    "plugin": "DrGate",
+    "control": "Gate"
+   },
+   {
+    "plugin": "DrGate",
+    "control": "Hold"
+   },
+   {
+    "plugin": "DrGate",
+    "control": "Filter"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "control": "Band Frequency"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "control": "Band Gain"
+   },
+   {
+    "plugin": "DYNASAUR",
+    "control": "Bandwidth"
+   },
+   {
+    "plugin": "EDComp",
+    "control": "Amount"
+   },
+   {
+    "plugin": "EDComp",
+    "control": "Mode"
+   },
+   {
+    "plugin": "EDComp",
+    "control": "Output"
+   },
+   {
+    "plugin": "EDComp",
+    "control": "Mix"
+   },
+   {
+    "plugin": "FetCB",
+    "control": "Attack"
+   },
+   {
+    "plugin": "FetCB",
+    "control": "Release"
+   },
+   {
+    "plugin": "FetCB",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "FetCB",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "FetDrive",
+    "control": "Drive"
+   },
+   {
+    "plugin": "FetDrive",
+    "control": "Tone"
+   },
+   {
+    "plugin": "FetDrive",
+    "control": "Output"
+   },
+   {
+    "plugin": "FETish",
+    "control": "Input"
+   },
+   {
+    "plugin": "FETish",
+    "control": "Attack"
+   },
+   {
+    "plugin": "FETish",
+    "control": "Release"
+   },
+   {
+    "plugin": "FETish",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "FetSnap",
+    "control": "Tone"
+   },
+   {
+    "plugin": "FetSnap",
+    "control": "Output"
+   },
+   {
+    "plugin": "FIVER",
+    "control": "LF"
+   },
+   {
+    "plugin": "FIVER",
+    "control": "MF"
+   },
+   {
+    "plugin": "Frank",
+    "control": "Low Cut"
+   },
+   {
+    "plugin": "Frank",
+    "control": "Low Boost / Atten"
+   },
+   {
+    "plugin": "Frank",
+    "control": "Mid"
+   },
+   {
+    "plugin": "Frank",
+    "control": "High Shelf"
+   },
+   {
+    "plugin": "FrankCS",
+    "control": "Low Cut"
+   },
+   {
+    "plugin": "FrankCS",
+    "control": "Low / Mid / High"
+   },
+   {
+    "plugin": "FrankCS",
+    "control": "Preamp"
+   },
+   {
+    "plugin": "FrankCS",
+    "control": "Comp Attack"
+   },
+   {
+    "plugin": "G395a",
+    "control": "LOW"
+   },
+   {
+    "plugin": "G395a",
+    "control": "MIDS"
+   },
+   {
+    "plugin": "G395a",
+    "control": "MID Gain"
+   },
+   {
+    "plugin": "GrapHack",
+    "control": "Band Saturation"
+   },
+   {
+    "plugin": "GrapHack",
+    "control": "Mode M"
+   },
+   {
+    "plugin": "GrapHack",
+    "control": "I/O"
+   },
+   {
+    "plugin": "GUNNER",
+    "control": "Gain"
+   },
+   {
+    "plugin": "GUNNER",
+    "control": "Level"
+   },
+   {
+    "plugin": "GUNNER",
+    "control": "Tone"
+   },
+   {
+    "plugin": "GUNNER",
+    "control": "Pre-Tone"
+   },
+   {
+    "plugin": "Harqules",
+    "control": "Low"
+   },
+   {
+    "plugin": "Harqules",
+    "control": "Low Mid"
+   },
+   {
+    "plugin": "Harqules",
+    "control": "High Mid"
+   },
+   {
+    "plugin": "Harqules",
+    "control": "High"
+   },
+   {
+    "plugin": "HLQSE",
+    "control": "Low Cut"
+   },
+   {
+    "plugin": "HLQSE",
+    "control": "Low Boost"
+   },
+   {
+    "plugin": "HLQSE",
+    "control": "Mid Cut"
+   },
+   {
+    "plugin": "HLQSE",
+    "control": "Mid Boost"
+   },
+   {
+    "plugin": "JAMP",
+    "control": "Preamp"
+   },
+   {
+    "plugin": "JAMP",
+    "control": "Bass"
+   },
+   {
+    "plugin": "JAMP",
+    "control": "Mid"
+   },
+   {
+    "plugin": "JAMP",
+    "control": "Treble"
+   },
+   {
+    "plugin": "KABIN",
+    "control": "Cab"
+   },
+   {
+    "plugin": "KABIN",
+    "control": "Mic"
+   },
+   {
+    "plugin": "KABIN",
+    "control": "Position"
+   },
+   {
+    "plugin": "KABIN",
+    "control": "Low Cut"
+   },
+   {
+    "plugin": "Kolin",
+    "control": "Input"
+   },
+   {
+    "plugin": "Kolin",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "Kolin",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "Kolin",
+    "control": "Attack"
+   },
+   {
+    "plugin": "KolinMB",
+    "control": "Low X-Over"
+   },
+   {
+    "plugin": "KolinMB",
+    "control": "High X-Over"
+   },
+   {
+    "plugin": "KolinMB",
+    "control": "Attack"
+   },
+   {
+    "plugin": "KolinMB",
+    "control": "Release"
+   },
+   {
+    "plugin": "KONSOL",
+    "control": "INPUT"
+   },
+   {
+    "plugin": "KONSOL",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "KONSOL",
+    "control": "LOW"
+   },
+   {
+    "plugin": "KONSOL",
+    "control": "HIGH"
+   },
+   {
+    "plugin": "LALA",
+    "control": "PEAK REDUCTION"
+   },
+   {
+    "plugin": "LALA",
+    "control": "GAIN"
+   },
+   {
+    "plugin": "LALA",
+    "control": "LIMIT"
+   },
+   {
+    "plugin": "LALA",
+    "control": "HPF"
+   },
+   {
+    "plugin": "LOADED",
+    "control": "Drive"
+   },
+   {
+    "plugin": "LOADED",
+    "control": "Tone"
+   },
+   {
+    "plugin": "LOADED",
+    "control": "Output"
+   },
+   {
+    "plugin": "LOADED",
+    "control": "Bypass"
+   },
+   {
+    "plugin": "LOADES",
+    "control": "THR"
+   },
+   {
+    "plugin": "LOADES",
+    "control": "REL"
+   },
+   {
+    "plugin": "LOADES",
+    "control": "IN / OUT"
+   },
+   {
+    "plugin": "LOVEND",
+    "control": "Amount"
+   },
+   {
+    "plugin": "LOVEND",
+    "control": "Frequency"
+   },
+   {
+    "plugin": "LOVEND",
+    "control": "Output"
+   },
+   {
+    "plugin": "MASBAX",
+    "control": "LOW"
+   },
+   {
+    "plugin": "MASBAX",
+    "control": "HIGH"
+   },
+   {
+    "plugin": "MASBAX",
+    "control": "LR / MS"
+   },
+   {
+    "plugin": "MASBAX",
+    "control": "LINK"
+   },
+   {
+    "plugin": "MAXBAX",
+    "control": "LOW"
+   },
+   {
+    "plugin": "MAXBAX",
+    "control": "HIGH"
+   },
+   {
+    "plugin": "MAXBAX",
+    "control": "OUT"
+   },
+   {
+    "plugin": "MERICA",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "MERICA",
+    "control": "Low Gain"
+   },
+   {
+    "plugin": "MERICA",
+    "control": "Mid Frequency"
+   },
+   {
+    "plugin": "MERICA",
+    "control": "Mid Gain"
+   },
+   {
+    "plugin": "MoMa",
+    "control": "MODE"
+   },
+   {
+    "plugin": "MoMa",
+    "control": "AMOUNT"
+   },
+   {
+    "plugin": "MoMa",
+    "control": "Input"
+   },
+   {
+    "plugin": "MPReq",
+    "control": "Gain"
+   },
+   {
+    "plugin": "MPReq",
+    "control": "Low"
+   },
+   {
+    "plugin": "MPReq",
+    "control": "High"
+   },
+   {
+    "plugin": "MPReq",
+    "control": "Output"
+   },
+   {
+    "plugin": "MythPre",
+    "control": "Gain"
+   },
+   {
+    "plugin": "MythPre",
+    "control": "Tone"
+   },
+   {
+    "plugin": "MythPre",
+    "control": "Output"
+   },
+   {
+    "plugin": "MythPre",
+    "control": "Bypass"
+   },
+   {
+    "plugin": "NEQME",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "NEQME",
+    "control": "Low Gain"
+   },
+   {
+    "plugin": "NEQME",
+    "control": "Low-Mid Gain"
+   },
+   {
+    "plugin": "OAQ",
+    "control": "20/40/60 Hz"
+   },
+   {
+    "plugin": "OAQ",
+    "control": "80/120 Hz"
+   },
+   {
+    "plugin": "OAQ",
+    "control": "400/630/800 Hz"
+   },
+   {
+    "plugin": "OAQ",
+    "control": "1/2/3 kHz"
+   },
+   {
+    "plugin": "OSS",
+    "control": "INPUT"
+   },
+   {
+    "plugin": "OSS",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "OSS",
+    "control": "ATTACK"
+   },
+   {
+    "plugin": "OSS",
+    "control": "RELEASE"
+   },
+   {
+    "plugin": "OverDiver",
+    "control": "Drive"
+   },
+   {
+    "plugin": "OverDiver",
+    "control": "Level"
+   },
+   {
+    "plugin": "OverDiver",
+    "control": "Tone"
+   },
+   {
+    "plugin": "OverDiver",
+    "control": "Pre-Tone"
+   },
+   {
+    "plugin": "PEDALz",
+    "control": "Drive"
+   },
+   {
+    "plugin": "PEDALz",
+    "control": "Output"
+   },
+   {
+    "plugin": "PEDALz",
+    "control": "Tone"
+   },
+   {
+    "plugin": "PigPie",
+    "control": "Drive"
+   },
+   {
+    "plugin": "PigPie",
+    "control": "Output"
+   },
+   {
+    "plugin": "PigPie",
+    "control": "Tone"
+   },
+   {
+    "plugin": "PigPie",
+    "control": "Pre-TONE"
+   },
+   {
+    "plugin": "POORTEC",
+    "control": "Low Boost"
+   },
+   {
+    "plugin": "POORTEC",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "POORTEC",
+    "control": "High Boost"
+   },
+   {
+    "plugin": "POORTEC",
+    "control": "High Frequency"
+   },
+   {
+    "plugin": "PreBOX",
+    "control": "Model"
+   },
+   {
+    "plugin": "PreBOX",
+    "control": "INPUT"
+   },
+   {
+    "plugin": "PreBOX",
+    "control": "AGC"
+   },
+   {
+    "plugin": "PreBOX",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "PREDD",
+    "control": "Input"
+   },
+   {
+    "plugin": "PREDD",
+    "control": "Low"
+   },
+   {
+    "plugin": "PREDD",
+    "control": "High"
+   },
+   {
+    "plugin": "PREDD",
+    "control": "HPF"
+   },
+   {
+    "plugin": "Rare",
+    "control": "Low Boost"
+   },
+   {
+    "plugin": "Rare",
+    "control": "Low Atten"
+   },
+   {
+    "plugin": "Rare",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "Rare",
+    "control": "High Boost"
+   },
+   {
+    "plugin": "RareSE",
+    "control": "Low Boost"
+   },
+   {
+    "plugin": "RareSE",
+    "control": "Low Atten"
+   },
+   {
+    "plugin": "RareSE",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "RareSE",
+    "control": "High Boost"
+   },
+   {
+    "plugin": "REALIZER",
+    "control": "HPF"
+   },
+   {
+    "plugin": "REALIZER",
+    "control": "LPF"
+   },
+   {
+    "plugin": "ReLife",
+    "control": "INPUT"
+   },
+   {
+    "plugin": "ReLife",
+    "control": "SHAPE"
+   },
+   {
+    "plugin": "ReLife",
+    "control": "LIFE"
+   },
+   {
+    "plugin": "Room041",
+    "control": "DRIVE"
+   },
+   {
+    "plugin": "Room041",
+    "control": "HPF"
+   },
+   {
+    "plugin": "Room041",
+    "control": "Stereo Sep"
+   },
+   {
+    "plugin": "Room041",
+    "control": "Pre-Delay"
+   },
+   {
+    "plugin": "SPECOMP",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "SPECOMP",
+    "control": "Attack"
+   },
+   {
+    "plugin": "SPECOMP",
+    "control": "Release"
+   },
+   {
+    "plugin": "SPre",
+    "control": "Gain"
+   },
+   {
+    "plugin": "SPre",
+    "control": "Tone"
+   },
+   {
+    "plugin": "SPre",
+    "control": "HPF"
+   },
+   {
+    "plugin": "SPre",
+    "control": "Output"
+   },
+   {
+    "plugin": "SSQ",
+    "control": "Low"
+   },
+   {
+    "plugin": "SSQ",
+    "control": "Low-Mid"
+   },
+   {
+    "plugin": "SSQ",
+    "control": "High-Mid"
+   },
+   {
+    "plugin": "SSQ",
+    "control": "High"
+   },
+   {
+    "plugin": "STEQ",
+    "control": "Mid Frequency"
+   },
+   {
+    "plugin": "STEQ",
+    "control": "Mid Gain"
+   },
+   {
+    "plugin": "STEQ",
+    "control": "High"
+   },
+   {
+    "plugin": "STEQ",
+    "control": "Low"
+   },
+   {
+    "plugin": "SweetDrums",
+    "control": "PROCESS"
+   },
+   {
+    "plugin": "SweetDrums",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "SweetVox",
+    "control": "Process"
+   },
+   {
+    "plugin": "SweetVox",
+    "control": "De-Ess"
+   },
+   {
+    "plugin": "SweetVox",
+    "control": "Output"
+   },
+   {
+    "plugin": "SweetVox",
+    "control": "LED"
+   },
+   {
+    "plugin": "TILTA",
+    "control": "LOW"
+   },
+   {
+    "plugin": "TILTA",
+    "control": "MID LOW"
+   },
+   {
+    "plugin": "TILTA",
+    "control": "MID HIGH"
+   },
+   {
+    "plugin": "TILTA",
+    "control": "HIGH"
+   },
+   {
+    "plugin": "TRANSATURE",
+    "control": "Drive"
+   },
+   {
+    "plugin": "TRANSATURE",
+    "control": "Low"
+   },
+   {
+    "plugin": "TRAX",
+    "control": "OUTPUT"
+   },
+   {
+    "plugin": "TRAX",
+    "control": "Oversampling"
+   },
+   {
+    "plugin": "TREQ",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "TREQ",
+    "control": "Low Gain"
+   },
+   {
+    "plugin": "TREQ",
+    "control": "Mid Frequency"
+   },
+   {
+    "plugin": "TREQ",
+    "control": "Mid Gain"
+   },
+   {
+    "plugin": "TUBA",
+    "control": "MIC / LINE"
+   },
+   {
+    "plugin": "TuPRE",
+    "control": "Gain"
+   },
+   {
+    "plugin": "TuPRE",
+    "control": "Low"
+   },
+   {
+    "plugin": "TuPRE",
+    "control": "High"
+   },
+   {
+    "plugin": "TuPRE",
+    "control": "Output"
+   },
+   {
+    "plugin": "UREQ",
+    "control": "Low Frequency"
+   },
+   {
+    "plugin": "UREQ",
+    "control": "Low Gain"
+   },
+   {
+    "plugin": "UREQ",
+    "control": "Mid Frequency"
+   },
+   {
+    "plugin": "UREQ",
+    "control": "Mid Gain"
+   },
+   {
+    "plugin": "VariMoon",
+    "control": "Input"
+   },
+   {
+    "plugin": "VariMoon",
+    "control": "Threshold"
+   },
+   {
+    "plugin": "VariMoon",
+    "control": "Ratio"
+   },
+   {
+    "plugin": "VariMoon",
+    "control": "Attack"
+   },
+   {
+    "plugin": "YALA",
+    "control": "PEAK REDUCTION"
+   },
+   {
+    "plugin": "YALA",
+    "control": "GAIN"
+   },
+   {
+    "plugin": "YALA",
+    "control": "LIMIT"
+   },
+   {
+    "plugin": "Zupaa",
+    "control": "Drive"
+   },
+   {
+    "plugin": "Zupaa",
+    "control": "Output"
+   },
+   {
+    "plugin": "Zupaa",
+    "control": "Tone"
+   },
+   {
+    "plugin": "Zupaa",
+    "control": "Pre-TONE"
+   }
+  ],
   "thin_desc": [],
-  "mixed_alpha": [],
+  "mixed_alpha": [
+   {
+    "plugin": "WORMHOLE",
+    "field": "why",
+    "token": "широкиеFX"
+   },
+   {
+    "plugin": "PS22 Spread Mono/Stereo",
+    "field": "fullDescription",
+    "token": "детюнa"
+   },
+   {
+    "plugin": "PS22 Spread Stereo",
+    "field": "fullDescription",
+    "token": "детюнa"
+   },
+   {
+    "plugin": "SSLEQ Mono",
+    "field": "fullDescription",
+    "token": "сound"
+   },
+   {
+    "plugin": "SSLEQ Stereo",
+    "field": "fullDescription",
+    "token": "сound"
+   }
+  ],
   "double_space": [],
   "space_punct": [],
   "no_space_comma": [],
   "dup_word": [],
-  "long_sentence": [],
+  "long_sentence": [
+   {
+    "plugin": "SPEAKMIX",
+    "field": "fullDescription",
+    "n": 38,
+    "head": "Чем этот экземпляр отличается в каталоге: готовый обработчик речи от S"
+   },
+   {
+    "plugin": "DeHum 3",
+    "field": "fullDescription",
+    "n": 33,
+    "head": "Automatic mode находит и подавляет гул без указания частоты; Precision"
+   },
+   {
+    "plugin": "Buenos",
+    "field": "fullDescription",
+    "n": 34,
+    "head": "В наборе Buenos Notches с качающимися нотчами и стереодвижением, Singu"
+   },
+   {
+    "plugin": "Mongrel Rack",
+    "field": "fullDescription",
+    "n": 50,
+    "head": "Внутри аналоговые эмуляции Analog Delay 680 на BBD-линии и Vibrato TB "
+   },
+   {
+    "plugin": "SansAmp Rack",
+    "field": "fullDescription",
+    "n": 33,
+    "head": "Classic даёт выбор LEAD, NORMAL или BASS и формирует верхнюю середину "
+   },
+   {
+    "plugin": "Spectra 610 Complimiter",
+    "field": "fullDescription",
+    "n": 35,
+    "head": "Режимы Peak Limiting Only, Compression + Limiting и Compression Only д"
+   },
+   {
+    "plugin": "Satori Channel",
+    "field": "fullDescription",
+    "n": 44,
+    "head": "Чем этот экземпляр отличается в каталоге: Satori Channel собирает в од"
+   },
+   {
+    "plugin": "Ultimate Kick",
+    "field": "fullDescription",
+    "n": 44,
+    "head": "SUB добавляет глубокий низ и размер, не превращая бочку в грязь, IMPAC"
+   },
+   {
+    "plugin": "Axiom",
+    "field": "fullDescription",
+    "n": 33,
+    "head": "Чем этот экземпляр отличается в каталоге: Axiom собирает полный гитарн"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "what",
+    "n": 33,
+    "head": "Low и High поднимают или опускают края спектра на ±12 dB, Compression "
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "fullDescription",
+    "n": 33,
+    "head": "Low и High поднимают или опускают края спектра на ±12 dB, Compression "
+   },
+   {
+    "plugin": "CHANNEV",
+    "field": "what",
+    "n": 42,
+    "head": "CHANNEV — большой канальный стрип: микрофонный преамп с 60 dB gain, PA"
+   },
+   {
+    "plugin": "CHANNEV",
+    "field": "fullDescription",
+    "n": 46,
+    "head": "Чем этот экземпляр отличается в каталоге: большой канальный стрип: мик"
+   },
+   {
+    "plugin": "DrGate",
+    "field": "what",
+    "n": 36,
+    "head": "GATE задаёт порог, HOLD удерживает гейт открытым и добавляет program-d"
+   },
+   {
+    "plugin": "DrGate",
+    "field": "fullDescription",
+    "n": 36,
+    "head": "GATE задаёт порог, HOLD удерживает гейт открытым и добавляет program-d"
+   },
+   {
+    "plugin": "Frank",
+    "field": "fullDescription",
+    "n": 38,
+    "head": "Чем этот экземпляр отличается в каталоге: Frank собирает лучшие частот"
+   },
+   {
+    "plugin": "KolinMB",
+    "field": "what",
+    "n": 34,
+    "head": "Низ и верх делятся кроссоверами 50 Hz–1.2 kHz и 1.2–12 kHz, каждая пол"
+   },
+   {
+    "plugin": "KolinMB",
+    "field": "fullDescription",
+    "n": 34,
+    "head": "Низ и верх делятся кроссоверами 50 Hz–1.2 kHz и 1.2–12 kHz, каждая пол"
+   }
+  ],
   "english_run": [
    {
     "plugin": "Busboy",
@@ -413,18 +4977,93 @@
     "run": "Waves Abbey Road Saturator"
    },
    {
+    "plugin": "Limit",
+    "field": "fullDescription",
+    "run": "Peak Suppression Channel Linking"
+   },
+   {
+    "plugin": "The Great British Spring",
+    "field": "fullDescription",
+    "run": "The Great British Spring"
+   },
+   {
+    "plugin": "The Great British Spring",
+    "field": "fullDescription",
+    "run": "The Great British Spring"
+   },
+   {
+    "plugin": "ORANGE VOCODER NANO",
+    "field": "fullDescription",
+    "run": "zero-latency Analog Model Live Tight"
+   },
+   {
+    "plugin": "Super Awesome Drum Gate",
+    "field": "what",
+    "run": "Super Awesome Drum Gate"
+   },
+   {
+    "plugin": "Super Awesome Drum Gate",
+    "field": "fullDescription",
+    "run": "Super Awesome Drum Gate"
+   },
+   {
+    "plugin": "Super Awesome Drum Gate",
+    "field": "fullDescription",
+    "run": "Super Awesome Drum Gate"
+   },
+   {
+    "plugin": "Ultimate Cymbals And Rooms",
+    "field": "what",
+    "run": "Ultimate Cymbals And Rooms"
+   },
+   {
+    "plugin": "Ultimate Cymbals And Rooms",
+    "field": "fullDescription",
+    "run": "Ultimate Cymbals And Rooms"
+   },
+   {
+    "plugin": "Ultimate Cymbals And Rooms",
+    "field": "fullDescription",
+    "run": "Ultimate Cymbals And Rooms"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "field": "what",
+    "run": "Nonlinear Filter combines a multimode filter with drive insi"
+   },
+   {
+    "plugin": "kHs Nonlinear Filter",
+    "field": "fullDescription",
+    "run": "Nonlinear Filter combines a multimode filter with drive insi"
+   },
+   {
+    "plugin": "ATTRACTOR",
+    "field": "diff",
+    "run": "Frequency-dependent transient shaping"
+   },
+   {
+    "plugin": "FetSnap",
+    "field": "diff",
+    "run": "Frequency-dependent transient shaping"
+   },
+   {
     "plugin": "Bus FORCE",
     "field": "diff",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
-    "plugin": "Delay BRIGADE",
-    "field": "description",
-    "run": "EHX Deluxe Memory Man"
+    "plugin": "Bus FORCE",
+    "field": "fullDescription",
+    "run": "Waves SSL G-Master Buss Compressor"
    },
    {
     "plugin": "Comp DIODE-609",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Comp DIODE-609",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -433,13 +5072,28 @@
     "run": "SPL Transient Designer Plus"
    },
    {
+    "plugin": "Bus TRANSIENT",
+    "field": "fullDescription",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
     "plugin": "Tape J-37",
     "field": "diff",
     "run": "Waves Abbey Road J"
    },
    {
+    "plugin": "Tape J-37",
+    "field": "fullDescription",
+    "run": "Waves Abbey Road J"
+   },
+   {
     "plugin": "Zurich",
     "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Zurich",
+    "field": "fullDescription",
     "run": "Waves Kramer Master Tape"
    },
    {
@@ -453,6 +5107,11 @@
     "run": "Fortin Nameless Suite X"
    },
    {
+    "plugin": "Soldano SLO-100 X",
+    "field": "fullDescription",
+    "run": "Fortin Nameless Suite X"
+   },
+   {
     "plugin": "Archetype Misha Mansoor X",
     "field": "fullDescription",
     "run": "Archetype Misha Mansoor X"
@@ -460,6 +5119,11 @@
    {
     "plugin": "Archetype Nolly X",
     "field": "diff",
+    "run": "Fortin Nameless Suite X"
+   },
+   {
+    "plugin": "Archetype Nolly X",
+    "field": "fullDescription",
     "run": "Fortin Nameless Suite X"
    },
    {
@@ -478,6 +5142,11 @@
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
+    "plugin": "Gem Comp G",
+    "field": "fullDescription",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
     "plugin": "fiedler audio stage",
     "field": "why",
     "run": "mono compatible stereo effects"
@@ -485,6 +5154,11 @@
    {
     "plugin": "Lindell 69 Buss",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Lindell 69 Buss",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -498,14 +5172,19 @@
     "run": "Bettermaker Mastering Compressor DS"
    },
    {
-    "plugin": "Swivel Audio The Sauce",
-    "field": "what",
-    "run": "DJ Swivel The Sauce"
+    "plugin": "Mixland Vac Attack",
+    "field": "fullDescription",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Mixland Vac Attack",
+    "field": "fullDescription",
+    "run": "Bettermaker Mastering Compressor DS"
    },
    {
     "plugin": "Swivel Audio The Sauce",
-    "field": "description",
-    "run": "Swivel Audio The Sauce"
+    "field": "what",
+    "run": "DJ Swivel The Sauce"
    },
    {
     "plugin": "Swivel Audio The Sauce",
@@ -515,11 +5194,6 @@
    {
     "plugin": "Unfiltered Audio Bass Mint",
     "field": "what",
-    "run": "Unfiltered Audio Bass Mint"
-   },
-   {
-    "plugin": "Unfiltered Audio Bass Mint",
-    "field": "description",
     "run": "Unfiltered Audio Bass Mint"
    },
    {
@@ -538,18 +5212,23 @@
     "run": "Unfiltered Audio Instant Delay"
    },
    {
+    "plugin": "bx_delay2500",
+    "field": "fullDescription",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
     "plugin": "bx_pulsar",
     "field": "diff",
     "run": "Unfiltered Audio Instant Delay"
    },
    {
-    "plugin": "Unfiltered Audio Instant Delay",
-    "field": "what",
+    "plugin": "bx_pulsar",
+    "field": "fullDescription",
     "run": "Unfiltered Audio Instant Delay"
    },
    {
     "plugin": "Unfiltered Audio Instant Delay",
-    "field": "description",
+    "field": "what",
     "run": "Unfiltered Audio Instant Delay"
    },
    {
@@ -563,8 +5242,18 @@
     "run": "Unfiltered Audio Instant Delay"
    },
    {
+    "plugin": "Unfiltered Audio Sandman",
+    "field": "fullDescription",
+    "run": "Unfiltered Audio Instant Delay"
+   },
+   {
     "plugin": "Acme Opticom XLA-3",
     "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Acme Opticom XLA-3",
+    "field": "fullDescription",
     "run": "Overloud Gem Comp LA"
    },
    {
@@ -578,6 +5267,16 @@
     "run": "Bettermaker Mastering Compressor DS"
    },
    {
+    "plugin": "AMEK Mastering Compressor",
+    "field": "fullDescription",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
+    "plugin": "AMEK Mastering Compressor",
+    "field": "fullDescription",
+    "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
     "plugin": "Bettermaker Bus Compressor DSP",
     "field": "diff",
     "run": "Bettermaker Mastering Compressor DS"
@@ -588,8 +5287,23 @@
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
+    "plugin": "Bettermaker Bus Compressor DSP",
+    "field": "fullDescription",
+    "run": "Bettermaker Mastering Compressor DS"
+   },
+   {
+    "plugin": "Bettermaker Bus Compressor DSP",
+    "field": "fullDescription",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
     "plugin": "Bettermaker C502V DSP",
     "field": "diff",
+    "run": "Bettermaker Bus Compressor DSP"
+   },
+   {
+    "plugin": "Bettermaker C502V DSP",
+    "field": "fullDescription",
     "run": "Bettermaker Bus Compressor DSP"
    },
    {
@@ -598,8 +5312,18 @@
     "run": "Shadow Hills Class A Mastering Comp"
    },
    {
+    "plugin": "Bettermaker Mastering Compressor DS",
+    "field": "fullDescription",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
     "plugin": "bx_glue",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "bx_glue",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -609,11 +5333,6 @@
    },
    {
     "plugin": "elysia alpha compressor V2",
-    "field": "description",
-    "run": "elysia alpha compressor V"
-   },
-   {
-    "plugin": "elysia alpha compressor V2",
     "field": "fullDescription",
     "run": "elysia alpha compressor V"
    },
@@ -628,14 +5347,24 @@
     "run": "Shadow Hills Class A Mastering Comp"
    },
    {
+    "plugin": "elysia alpha master",
+    "field": "fullDescription",
+    "run": "elysia alpha compressor V"
+   },
+   {
+    "plugin": "elysia alpha master",
+    "field": "fullDescription",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
     "plugin": "elysia alpha mix",
     "field": "diff",
     "run": "elysia alpha compressor V"
    },
    {
-    "plugin": "HUM Audio Devices LAAL",
-    "field": "description",
-    "run": "HUM Audio Devices LAAL"
+    "plugin": "elysia alpha mix",
+    "field": "fullDescription",
+    "run": "elysia alpha compressor V"
    },
    {
     "plugin": "HUM Audio Devices LAAL",
@@ -645,6 +5374,11 @@
    {
     "plugin": "Lindell 254E",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "Lindell 254E",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -658,8 +5392,18 @@
     "run": "Shadow Hills Class A Mastering Comp"
    },
    {
+    "plugin": "NEOLD U17",
+    "field": "fullDescription",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
     "plugin": "NEOLD U2A",
     "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "NEOLD U2A",
+    "field": "fullDescription",
     "run": "Overloud Gem Comp LA"
    },
    {
@@ -669,18 +5413,8 @@
    },
    {
     "plugin": "Pro Audio DSP DSM V3",
-    "field": "description",
-    "run": "Pro Audio DSP DSM V"
-   },
-   {
-    "plugin": "Pro Audio DSP DSM V3",
     "field": "fullDescription",
     "run": "Pro Audio DSP DSM V"
-   },
-   {
-    "plugin": "Shadow Hills Class A Mastering Comp",
-    "field": "description",
-    "run": "Shadow Hills Mastering Compressor Class A"
    },
    {
     "plugin": "Shadow Hills Class A Mastering Comp",
@@ -693,8 +5427,18 @@
     "run": "Shadow Hills Class A Mastering Comp"
    },
    {
+    "plugin": "Shadow Hills OptoMax",
+    "field": "fullDescription",
+    "run": "Shadow Hills Class A Mastering Comp"
+   },
+   {
     "plugin": "SPL Attacker Plus",
     "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL Attacker Plus",
+    "field": "fullDescription",
     "run": "SPL Transient Designer Plus"
    },
    {
@@ -703,8 +5447,18 @@
     "run": "SPL Transient Designer Plus"
    },
    {
+    "plugin": "SPL De-Verb Plus",
+    "field": "fullDescription",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
     "plugin": "SPL DrumXchanger",
     "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "SPL DrumXchanger",
+    "field": "fullDescription",
     "run": "SPL Transient Designer Plus"
    },
    {
@@ -713,13 +5467,13 @@
     "run": "SPL Transient Designer Plus"
    },
    {
-    "plugin": "SPL Transient Designer Plus",
-    "field": "what",
+    "plugin": "SPL Mo-Verb Plus",
+    "field": "fullDescription",
     "run": "SPL Transient Designer Plus"
    },
    {
     "plugin": "SPL Transient Designer Plus",
-    "field": "description",
+    "field": "what",
     "run": "SPL Transient Designer Plus"
    },
    {
@@ -739,13 +5493,13 @@
    },
    {
     "plugin": "Swivel Audio Click Boom",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Swivel Audio Click Boom"
    },
    {
     "plugin": "Swivel Audio Click Boom",
     "field": "fullDescription",
-    "run": "Swivel Audio Click Boom"
+    "run": "SPL Transient Designer Plus"
    },
    {
     "plugin": "Vertigo VSS-2",
@@ -753,14 +5507,14 @@
     "run": "Magma Channel Strip Mono"
    },
    {
-    "plugin": "Black Box Analog Design HG-Q",
-    "field": "what",
-    "run": "EQ Black Box HG-Q"
+    "plugin": "Vertigo VSS-2",
+    "field": "fullDescription",
+    "run": "Magma Channel Strip Mono"
    },
    {
     "plugin": "Black Box Analog Design HG-Q",
-    "field": "description",
-    "run": "Black Box Analog Design HG-Q"
+    "field": "what",
+    "run": "EQ Black Box HG-Q"
    },
    {
     "plugin": "Black Box Analog Design HG-Q",
@@ -773,24 +5527,19 @@
     "run": "Unfiltered Audio Bass Mint"
    },
    {
+    "plugin": "bx_boom",
+    "field": "fullDescription",
+    "run": "Unfiltered Audio Bass Mint"
+   },
+   {
     "plugin": "bx_dynEQ V2 Mono",
     "field": "why",
     "run": "extremely flexible for track processing"
    },
    {
     "plugin": "Dangerous BAX EQ Mix",
-    "field": "description",
-    "run": "Dangerous BAX EQ Mix"
-   },
-   {
-    "plugin": "Dangerous BAX EQ Mix",
     "field": "fullDescription",
     "run": "Dangerous BAX EQ Mix"
-   },
-   {
-    "plugin": "Harris Doyle Natalus DSCEQ",
-    "field": "description",
-    "run": "Harris Doyle Natalus DSCEQ"
    },
    {
     "plugin": "Harris Doyle Natalus DSCEQ",
@@ -804,11 +5553,6 @@
    },
    {
     "plugin": "LTL Chop Shop EQ",
-    "field": "description",
-    "run": "LTL Chop Shop EQ"
-   },
-   {
-    "plugin": "LTL Chop Shop EQ",
     "field": "fullDescription",
     "run": "LTL Chop Shop EQ"
    },
@@ -816,11 +5560,6 @@
     "plugin": "SPL EQ Ranger Plus",
     "field": "what",
     "run": "EQ SPL EQ Ranger Plus"
-   },
-   {
-    "plugin": "SPL EQ Ranger Plus",
-    "field": "description",
-    "run": "SPL EQ Ranger Plus"
    },
    {
     "plugin": "SPL EQ Ranger Plus",
@@ -838,6 +5577,11 @@
     "run": "SPL EQ Ranger Plus"
    },
    {
+    "plugin": "SPL Free Ranger",
+    "field": "fullDescription",
+    "run": "SPL EQ Ranger Plus"
+   },
+   {
     "plugin": "TOMO Audiolabs LISA",
     "field": "what",
     "run": "EQ TOMO Audiolabs LISA"
@@ -848,14 +5592,14 @@
     "run": "Swivel Audio The Sauce"
    },
    {
+    "plugin": "bx_crispytuner",
+    "field": "fullDescription",
+    "run": "Swivel Audio The Sauce"
+   },
+   {
     "plugin": "bx_meter",
     "field": "why",
     "run": "TT Dynamic Range Meter"
-   },
-   {
-    "plugin": "Cut Classic High Flyer",
-    "field": "description",
-    "run": "Cut Classic High Flyer"
    },
    {
     "plugin": "Cut Classic High Flyer",
@@ -873,9 +5617,14 @@
     "run": "Bettermaker Mastering Compressor DS"
    },
    {
-    "plugin": "Black Box Analog Design HG-2MS",
-    "field": "description",
-    "run": "Black Box Analog Design HG"
+    "plugin": "Bettermaker BM60",
+    "field": "fullDescription",
+    "run": "Bettermaker Bus Compressor DSP"
+   },
+   {
+    "plugin": "Bettermaker BM60",
+    "field": "fullDescription",
+    "run": "Bettermaker Mastering Compressor DS"
    },
    {
     "plugin": "Black Box Analog Design HG-2MS",
@@ -888,8 +5637,18 @@
     "run": "Unfiltered Audio Bass Mint"
    },
    {
+    "plugin": "bx_subsynth",
+    "field": "fullDescription",
+    "run": "Unfiltered Audio Bass Mint"
+   },
+   {
     "plugin": "elysia phils cascade",
     "field": "diff",
+    "run": "Black Box Analog Design HG-Q"
+   },
+   {
+    "plugin": "elysia phils cascade",
+    "field": "fullDescription",
     "run": "Black Box Analog Design HG-Q"
    },
    {
@@ -908,6 +5667,11 @@
     "run": "Mendel bij de Leij"
    },
    {
+    "plugin": "Suhr SE100",
+    "field": "fullDescription",
+    "run": "Mendel bij de Leij"
+   },
+   {
     "plugin": "THE OVEN",
     "field": "what",
     "run": "Mojo-box Hendyamps THE OVEN"
@@ -915,6 +5679,11 @@
    {
     "plugin": "THE OVEN",
     "field": "diff",
+    "run": "Black Box Analog Design HG-Q"
+   },
+   {
+    "plugin": "THE OVEN",
+    "field": "fullDescription",
     "run": "Black Box Analog Design HG-Q"
    },
    {
@@ -928,13 +5697,28 @@
     "run": "VST Connect CUE Mix"
    },
    {
+    "plugin": "VST Connect Monitor",
+    "field": "fullDescription",
+    "run": "VST Connect CUE Mix"
+   },
+   {
     "plugin": "VST Connect SE",
     "field": "diff",
     "run": "VST Connect CUE Mix"
    },
    {
+    "plugin": "VST Connect SE",
+    "field": "fullDescription",
+    "run": "VST Connect CUE Mix"
+   },
+   {
     "plugin": "EnvelopeShaper",
     "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "EnvelopeShaper",
+    "field": "fullDescription",
     "run": "SPL Transient Designer Plus"
    },
    {
@@ -945,6 +5729,11 @@
    {
     "plugin": "Tube Compressor",
     "field": "diff",
+    "run": "Overloud Gem Comp LA"
+   },
+   {
+    "plugin": "Tube Compressor",
+    "field": "fullDescription",
     "run": "Overloud Gem Comp LA"
    },
    {
@@ -963,8 +5752,18 @@
     "run": "Renderer for Dolby Atmos"
    },
    {
+    "plugin": "AmbiConverter",
+    "field": "fullDescription",
+    "run": "Renderer for Dolby Atmos"
+   },
+   {
     "plugin": "Mix8To2",
     "field": "diff",
+    "run": "Renderer for Dolby Atmos"
+   },
+   {
+    "plugin": "Mix8To2",
+    "field": "fullDescription",
     "run": "Renderer for Dolby Atmos"
    },
    {
@@ -983,8 +5782,18 @@
     "run": "gluey with a ping"
    },
    {
+    "plugin": "Drumformer",
+    "field": "fullDescription",
+    "run": "gluey with a ping"
+   },
+   {
     "plugin": "CRTIV Tape Bus",
     "field": "diff",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "CRTIV Tape Bus",
+    "field": "fullDescription",
     "run": "Waves Kramer Master Tape"
    },
    {
@@ -1049,11 +5858,6 @@
    },
    {
     "plugin": "Abbey Road TG Mastering Stereo",
-    "field": "description",
-    "run": "Abbey Road TG Mastering Chain"
-   },
-   {
-    "plugin": "Abbey Road TG Mastering Stereo",
     "field": "fullDescription",
     "run": "Abbey Road TG Mastering Chain"
    },
@@ -1073,22 +5877,17 @@
     "run": "Abbey Road TG Mastering Chain"
    },
    {
+    "plugin": "Abbey Road TG Meter Bridge Mono",
+    "field": "fullDescription",
+    "run": "Abbey Road TG Meter Bridge Stereo"
+   },
+   {
     "plugin": "Abbey Road TG Meter Bridge Stereo",
     "field": "diff",
     "run": "Abbey Road TG Meter Bridge Mono"
    },
    {
     "plugin": "Abbey Road TG Meter Bridge Stereo",
-    "field": "description",
-    "run": "Abbey Road TG Meter Bridge"
-   },
-   {
-    "plugin": "Abbey Road TG Meter Bridge Stereo",
-    "field": "description",
-    "run": "Abbey Road TG Mastering Chain"
-   },
-   {
-    "plugin": "Abbey Road TG Meter Bridge Stereo",
     "field": "fullDescription",
     "run": "Abbey Road TG Meter Bridge"
    },
@@ -1096,6 +5895,11 @@
     "plugin": "Abbey Road TG Meter Bridge Stereo",
     "field": "fullDescription",
     "run": "Abbey Road TG Mastering Chain"
+   },
+   {
+    "plugin": "Abbey Road TG Meter Bridge Stereo",
+    "field": "fullDescription",
+    "run": "Abbey Road TG Meter Bridge Mono"
    },
    {
     "plugin": "Butch Vig Vocals Mono",
@@ -1139,11 +5943,6 @@
    },
    {
     "plugin": "EKramer DR Stereo",
-    "field": "description",
-    "run": "Eddie Kramer Drum Channel"
-   },
-   {
-    "plugin": "EKramer DR Stereo",
     "field": "fullDescription",
     "run": "Eddie Kramer Drum Channel"
    },
@@ -1159,11 +5958,6 @@
    },
    {
     "plugin": "EKramer VC Stereo",
-    "field": "description",
-    "run": "Eddie Kramer Vocal Channel"
-   },
-   {
-    "plugin": "EKramer VC Stereo",
     "field": "fullDescription",
     "run": "Eddie Kramer Vocal Channel"
    },
@@ -1175,6 +5969,11 @@
    {
     "plugin": "JJP-Cymb-Perc Stereo",
     "field": "diff",
+    "run": "Aphex Vintage Exciter Stereo"
+   },
+   {
+    "plugin": "JJP-Cymb-Perc Stereo",
+    "field": "fullDescription",
     "run": "Aphex Vintage Exciter Stereo"
    },
    {
@@ -1200,6 +5999,11 @@
    {
     "plugin": "Sync Vx",
     "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Sync Vx",
+    "field": "fullDescription",
     "run": "Waves Tune Real-Time Mono"
    },
    {
@@ -1239,11 +6043,6 @@
    },
    {
     "plugin": "Clarity Vx - DeReverb Pro Mono",
-    "field": "description",
-    "run": "Waves Clarity Vx DeReverb"
-   },
-   {
-    "plugin": "Clarity Vx - DeReverb Pro Mono",
     "field": "fullDescription",
     "run": "Waves Clarity Vx DeReverb"
    },
@@ -1259,11 +6058,6 @@
    },
    {
     "plugin": "Clarity Vx - DeReverb Pro Stereo",
-    "field": "description",
-    "run": "Waves Clarity Vx DeReverb"
-   },
-   {
-    "plugin": "Clarity Vx - DeReverb Pro Stereo",
     "field": "fullDescription",
     "run": "Waves Clarity Vx DeReverb"
    },
@@ -1271,11 +6065,6 @@
     "plugin": "Clarity Vx - DeReverb Stereo",
     "field": "diff",
     "run": "Abbey Road Chambers Stereo"
-   },
-   {
-    "plugin": "Clarity Vx - DeReverb Stereo",
-    "field": "description",
-    "run": "Waves Clarity Vx DeReverb"
    },
    {
     "plugin": "Clarity Vx - DeReverb Stereo",
@@ -1303,6 +6092,11 @@
     "run": "Abbey Road EMI TG"
    },
    {
+    "plugin": "Abbey Road EMI TG12345 Ch Mono",
+    "field": "fullDescription",
+    "run": "Abbey Road EMI TG"
+   },
+   {
     "plugin": "Abbey Road EMI TG12345 Ch Stereo",
     "field": "diff",
     "run": "Abbey Road EMI TG"
@@ -1314,13 +6108,18 @@
    },
    {
     "plugin": "Abbey Road EMI TG12345 Ch Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Abbey Road EMI TG"
    },
    {
     "plugin": "Abbey Road EMI TG12345 Ch Stereo",
     "field": "fullDescription",
     "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Abbey Road EMI TG12345 Ch Stereo",
+    "field": "fullDescription",
+    "run": "Abbey Road TG Mastering Stereo"
    },
    {
     "plugin": "Abbey Road REDD.17 Mono",
@@ -1334,17 +6133,22 @@
    },
    {
     "plugin": "Abbey Road REDD.17 Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Record Engineering Development Department"
    },
    {
     "plugin": "Abbey Road REDD.17 Stereo",
     "field": "fullDescription",
-    "run": "Record Engineering Development Department"
+    "run": "Abbey Road TG Mastering Stereo"
    },
    {
     "plugin": "Abbey Road REDD.37.51 Stereo",
     "field": "diff",
+    "run": "Abbey Road EMI TG"
+   },
+   {
+    "plugin": "Abbey Road REDD.37.51 Stereo",
+    "field": "fullDescription",
     "run": "Abbey Road EMI TG"
    },
    {
@@ -1364,11 +6168,6 @@
    },
    {
     "plugin": "Aphex Vintage Exciter Stereo",
-    "field": "description",
-    "run": "Aphex Vintage Aural Exciter"
-   },
-   {
-    "plugin": "Aphex Vintage Exciter Stereo",
     "field": "fullDescription",
     "run": "Aphex Vintage Aural Exciter"
    },
@@ -1378,8 +6177,18 @@
     "run": "Magma Channel Strip Stereo"
    },
    {
+    "plugin": "AudioTrack Stereo",
+    "field": "fullDescription",
+    "run": "Magma Channel Strip Stereo"
+   },
+   {
     "plugin": "CLA EchoSphere Mono/Stereo",
     "field": "diff",
+    "run": "Abbey Road Plates Stereo"
+   },
+   {
+    "plugin": "CLA EchoSphere Mono/Stereo",
+    "field": "fullDescription",
     "run": "Abbey Road Plates Stereo"
    },
    {
@@ -1393,6 +6202,11 @@
     "run": "Abbey Road Chambers Stereo"
    },
    {
+    "plugin": "CLA EchoSphere Stereo",
+    "field": "fullDescription",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
     "plugin": "CLA Epic Stereo",
     "field": "diff",
     "run": "Abbey Road Chambers Stereo"
@@ -1400,6 +6214,11 @@
    {
     "plugin": "CLA MixHub Lite Stereo",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "CLA MixHub Lite Stereo",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -1439,17 +6258,7 @@
    },
    {
     "plugin": "EKramer FX Mono/Stereo",
-    "field": "description",
-    "run": "Eddie Kramer Effects Channel"
-   },
-   {
-    "plugin": "EKramer FX Mono/Stereo",
     "field": "fullDescription",
-    "run": "Eddie Kramer Effects Channel"
-   },
-   {
-    "plugin": "EKramer FX Stereo",
-    "field": "description",
     "run": "Eddie Kramer Effects Channel"
    },
    {
@@ -1468,6 +6277,16 @@
     "run": "IDX LIVE Intelligent Dynamics Mono"
    },
    {
+    "plugin": "IDX Intelligent Dynamics Mono",
+    "field": "fullDescription",
+    "run": "IDX Intelligent Dynamics Stereo"
+   },
+   {
+    "plugin": "IDX Intelligent Dynamics Mono",
+    "field": "fullDescription",
+    "run": "IDX LIVE Intelligent Dynamics Mono"
+   },
+   {
     "plugin": "IDX Intelligent Dynamics Stereo",
     "field": "diff",
     "run": "IDX Intelligent Dynamics Mono"
@@ -1478,6 +6297,16 @@
     "run": "IDX LIVE Intelligent Dynamics Stere"
    },
    {
+    "plugin": "IDX Intelligent Dynamics Stereo",
+    "field": "fullDescription",
+    "run": "IDX Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "IDX Intelligent Dynamics Stereo",
+    "field": "fullDescription",
+    "run": "IDX LIVE Intelligent Dynamics Stere"
+   },
+   {
     "plugin": "IDX LIVE Intelligent Dynamics Mono",
     "field": "diff",
     "run": "IDX Intelligent Dynamics Mono"
@@ -1485,6 +6314,16 @@
    {
     "plugin": "IDX LIVE Intelligent Dynamics Mono",
     "field": "diff",
+    "run": "IDX LIVE Intelligent Dynamics Stere"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Mono",
+    "field": "fullDescription",
+    "run": "IDX Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Mono",
+    "field": "fullDescription",
     "run": "IDX LIVE Intelligent Dynamics Stere"
    },
    {
@@ -1495,6 +6334,16 @@
    {
     "plugin": "IDX LIVE Intelligent Dynamics Stere",
     "field": "diff",
+    "run": "IDX LIVE Intelligent Dynamics Mono"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Stere",
+    "field": "fullDescription",
+    "run": "IDX Intelligent Dynamics Stereo"
+   },
+   {
+    "plugin": "IDX LIVE Intelligent Dynamics Stere",
+    "field": "fullDescription",
     "run": "IDX LIVE Intelligent Dynamics Mono"
    },
    {
@@ -1510,6 +6359,11 @@
    {
     "plugin": "Lofi Space Stereo",
     "field": "diff",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
+    "plugin": "Lofi Space Stereo",
+    "field": "fullDescription",
     "run": "Abbey Road Chambers Stereo"
    },
    {
@@ -1544,11 +6398,6 @@
    },
    {
     "plugin": "Magma Channel Strip Stereo",
-    "field": "description",
-    "run": "Magma Tube Channel Strip"
-   },
-   {
-    "plugin": "Magma Channel Strip Stereo",
     "field": "fullDescription",
     "run": "Magma Tube Channel Strip"
    },
@@ -1569,22 +6418,12 @@
    },
    {
     "plugin": "MannyM Tone Shaper Stereo",
-    "field": "description",
-    "run": "Manny Marroquin Tone Shaper"
-   },
-   {
-    "plugin": "MannyM Tone Shaper Stereo",
     "field": "fullDescription",
     "run": "Manny Marroquin Tone Shaper"
    },
    {
     "plugin": "MannyM TripleD Mono",
     "field": "fullDescription",
-    "run": "Manny Marroquin Triple D"
-   },
-   {
-    "plugin": "MannyM TripleD Stereo",
-    "field": "description",
     "run": "Manny Marroquin Triple D"
    },
    {
@@ -1608,11 +6447,21 @@
     "run": "Nx Ocean Way Nashville Stereo"
    },
    {
+    "plugin": "NX 5.1/Stereo",
+    "field": "fullDescription",
+    "run": "Nx Ocean Way Nashville Stereo"
+   },
+   {
     "plugin": "NX 7.1/Stereo",
     "field": "diff",
     "run": "Nx Germano Studios Stereo"
    },
    {
+    "plugin": "NX 7.1/Stereo",
+    "field": "fullDescription",
+    "run": "Nx Germano Studios Stereo"
+   },
+   {
     "plugin": "Nx Germano Studios 5.1/Stereo",
     "field": "diff",
     "run": "Nx Germano Studios Stereo"
@@ -1624,13 +6473,18 @@
    },
    {
     "plugin": "Nx Germano Studios 5.1/Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Nx Germano Studios New York"
    },
    {
     "plugin": "Nx Germano Studios 5.1/Stereo",
     "field": "fullDescription",
-    "run": "Nx Germano Studios New York"
+    "run": "Nx Germano Studios Stereo"
+   },
+   {
+    "plugin": "Nx Germano Studios 5.1/Stereo",
+    "field": "fullDescription",
+    "run": "Nx Ocean Way Nashville Stereo"
    },
    {
     "plugin": "Nx Germano Studios Stereo",
@@ -1639,13 +6493,13 @@
    },
    {
     "plugin": "Nx Germano Studios Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Nx Germano Studios New York"
    },
    {
     "plugin": "Nx Germano Studios Stereo",
     "field": "fullDescription",
-    "run": "Nx Germano Studios New York"
+    "run": "Nx Ocean Way Nashville Stereo"
    },
    {
     "plugin": "NX Mono/Stereo",
@@ -1664,16 +6518,6 @@
    },
    {
     "plugin": "Nx Ocean Way Nashville Stereo",
-    "field": "description",
-    "run": "Nx Ocean Way Nashville"
-   },
-   {
-    "plugin": "Nx Ocean Way Nashville Stereo",
-    "field": "description",
-    "run": "Ocean Way Audio HR"
-   },
-   {
-    "plugin": "Nx Ocean Way Nashville Stereo",
     "field": "fullDescription",
     "run": "Nx Ocean Way Nashville"
    },
@@ -1681,6 +6525,11 @@
     "plugin": "Nx Ocean Way Nashville Stereo",
     "field": "fullDescription",
     "run": "Ocean Way Audio HR"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "fullDescription",
+    "run": "Nx Germano Studios Stereo"
    },
    {
     "plugin": "NX Stereo",
@@ -1705,6 +6554,11 @@
    {
     "plugin": "Retro Fi Mono/Stereo",
     "field": "diff",
+    "run": "Abbey Road Vinyl Stereo"
+   },
+   {
+    "plugin": "Retro Fi Mono/Stereo",
+    "field": "fullDescription",
     "run": "Abbey Road Vinyl Stereo"
    },
    {
@@ -1733,6 +6587,21 @@
     "run": "GTR Tool Rack Mono"
    },
    {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "field": "fullDescription",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "field": "fullDescription",
+    "run": "StudioVerse Audio Effects Stereo"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono",
+    "field": "fullDescription",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
     "plugin": "StudioVerse Audio Effects Mono/Ster",
     "field": "diff",
     "run": "StudioVerse Audio Effects Mono"
@@ -1740,6 +6609,16 @@
    {
     "plugin": "StudioVerse Audio Effects Mono/Ster",
     "field": "diff",
+    "run": "StudioVerse Audio Effects Stereo"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono/Ster",
+    "field": "fullDescription",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Mono/Ster",
+    "field": "fullDescription",
     "run": "StudioVerse Audio Effects Stereo"
    },
    {
@@ -1758,8 +6637,23 @@
     "run": "StudioVerse Audio Effects Mono"
    },
    {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "field": "fullDescription",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "field": "fullDescription",
+    "run": "StudioVerse Audio Effects Mono"
+   },
+   {
     "plugin": "Vocal Bender Mono",
     "field": "diff",
+    "run": "Waves Tune Real-Time Mono"
+   },
+   {
+    "plugin": "Vocal Bender Mono",
+    "field": "fullDescription",
     "run": "Waves Tune Real-Time Mono"
    },
    {
@@ -1773,6 +6667,16 @@
     "run": "Waves Stream Send Mono"
    },
    {
+    "plugin": "Waves Stream Receive Mono",
+    "field": "fullDescription",
+    "run": "Waves Stream Receive Stereo"
+   },
+   {
+    "plugin": "Waves Stream Receive Mono",
+    "field": "fullDescription",
+    "run": "Waves Stream Send Mono"
+   },
+   {
     "plugin": "Waves Stream Receive Stereo",
     "field": "diff",
     "run": "Waves Stream Receive Mono"
@@ -1783,6 +6687,16 @@
     "run": "Waves Stream Send Stereo"
    },
    {
+    "plugin": "Waves Stream Receive Stereo",
+    "field": "fullDescription",
+    "run": "Waves Stream Receive Mono"
+   },
+   {
+    "plugin": "Waves Stream Receive Stereo",
+    "field": "fullDescription",
+    "run": "Waves Stream Send Stereo"
+   },
+   {
     "plugin": "Waves Stream Send Mono",
     "field": "diff",
     "run": "Waves Stream Send Stereo"
@@ -1790,6 +6704,16 @@
    {
     "plugin": "Waves Stream Send Mono",
     "field": "diff",
+    "run": "Waves Stream Receive Mono"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "field": "fullDescription",
+    "run": "Waves Stream Send Stereo"
+   },
+   {
+    "plugin": "Waves Stream Send Mono",
+    "field": "fullDescription",
     "run": "Waves Stream Receive Mono"
    },
    {
@@ -1800,6 +6724,16 @@
    {
     "plugin": "Waves Stream Send Stereo",
     "field": "diff",
+    "run": "Waves Stream Receive Stereo"
+   },
+   {
+    "plugin": "Waves Stream Send Stereo",
+    "field": "fullDescription",
+    "run": "Waves Stream Send Mono"
+   },
+   {
+    "plugin": "Waves Stream Send Stereo",
+    "field": "fullDescription",
     "run": "Waves Stream Receive Stereo"
    },
    {
@@ -1878,6 +6812,11 @@
     "run": "Curves AQ Live Mono"
    },
    {
+    "plugin": "Curves Equator Live Mono",
+    "field": "fullDescription",
+    "run": "Curves AQ Live Mono"
+   },
+   {
     "plugin": "Curves Equator Live Stereo",
     "field": "diff",
     "run": "Curves Equator Live Mono"
@@ -1888,13 +6827,33 @@
     "run": "Curves AQ Live Stereo"
    },
    {
+    "plugin": "Curves Equator Live Stereo",
+    "field": "fullDescription",
+    "run": "Curves Equator Live Mono"
+   },
+   {
+    "plugin": "Curves Equator Live Stereo",
+    "field": "fullDescription",
+    "run": "Curves AQ Live Stereo"
+   },
+   {
     "plugin": "Curves Resolve Live Mono",
     "field": "diff",
     "run": "Curves AQ Live Mono"
    },
    {
+    "plugin": "Curves Resolve Live Mono",
+    "field": "fullDescription",
+    "run": "Curves AQ Live Mono"
+   },
+   {
     "plugin": "Curves Resolve Live Stereo",
     "field": "diff",
+    "run": "Curves Resolve Live Mono"
+   },
+   {
+    "plugin": "Curves Resolve Live Stereo",
+    "field": "fullDescription",
     "run": "Curves Resolve Live Mono"
    },
    {
@@ -1905,6 +6864,11 @@
    {
     "plugin": "DPR-402 Stereo",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "DPR-402 Stereo",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -1920,6 +6884,11 @@
    {
     "plugin": "Magma StressBox Stereo",
     "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "Magma StressBox Stereo",
+    "field": "fullDescription",
     "run": "Magma BB Tubes Stereo"
    },
    {
@@ -1959,11 +6928,6 @@
    },
    {
     "plugin": "Scheps Parallel Particles Stereo",
-    "field": "description",
-    "run": "Waves Scheps Parallel Particles"
-   },
-   {
-    "plugin": "Scheps Parallel Particles Stereo",
     "field": "fullDescription",
     "run": "Waves Scheps Parallel Particles"
    },
@@ -1978,8 +6942,18 @@
     "run": "Silk Vocal Live Stereo"
    },
    {
+    "plugin": "Silk Vocal Live Mono",
+    "field": "fullDescription",
+    "run": "Silk Vocal Live Stereo"
+   },
+   {
     "plugin": "Silk Vocal Live Stereo",
     "field": "diff",
+    "run": "Silk Vocal Live Mono"
+   },
+   {
+    "plugin": "Silk Vocal Live Stereo",
+    "field": "fullDescription",
     "run": "Silk Vocal Live Mono"
    },
    {
@@ -1988,8 +6962,18 @@
     "run": "Silk Vocal Live Mono"
    },
    {
+    "plugin": "Silk Vocal Mono",
+    "field": "fullDescription",
+    "run": "Silk Vocal Live Mono"
+   },
+   {
     "plugin": "Silk Vocal Stereo",
     "field": "diff",
+    "run": "Silk Vocal Live Stereo"
+   },
+   {
+    "plugin": "Silk Vocal Stereo",
+    "field": "fullDescription",
     "run": "Silk Vocal Live Stereo"
    },
    {
@@ -2018,8 +7002,23 @@
     "run": "Abbey Road Vinyl Mono"
    },
    {
+    "plugin": "Abbey Road The King's Microphones M",
+    "field": "fullDescription",
+    "run": "Abbey Road The King's Microphones S"
+   },
+   {
+    "plugin": "Abbey Road The King's Microphones M",
+    "field": "fullDescription",
+    "run": "Abbey Road Vinyl Mono"
+   },
+   {
     "plugin": "Abbey Road The King's Microphones S",
     "field": "diff",
+    "run": "Abbey Road The King's Microphones M"
+   },
+   {
+    "plugin": "Abbey Road The King's Microphones S",
+    "field": "fullDescription",
     "run": "Abbey Road The King's Microphones M"
    },
    {
@@ -2028,8 +7027,18 @@
     "run": "Curves Equator Live Mono"
    },
    {
+    "plugin": "Curves AQ Live Mono",
+    "field": "fullDescription",
+    "run": "Curves Equator Live Mono"
+   },
+   {
     "plugin": "Curves AQ Live Stereo",
     "field": "diff",
+    "run": "Curves AQ Live Mono"
+   },
+   {
+    "plugin": "Curves AQ Live Stereo",
+    "field": "fullDescription",
     "run": "Curves AQ Live Mono"
    },
    {
@@ -2074,11 +7083,6 @@
    },
    {
     "plugin": "EKramer BA Stereo",
-    "field": "description",
-    "run": "Eddie Kramer Bass Channel"
-   },
-   {
-    "plugin": "EKramer BA Stereo",
     "field": "fullDescription",
     "run": "Eddie Kramer Bass Channel"
    },
@@ -2091,11 +7095,6 @@
     "plugin": "EKramer GT Stereo",
     "field": "diff",
     "run": "GTR Tool Rack Stereo"
-   },
-   {
-    "plugin": "EKramer GT Stereo",
-    "field": "description",
-    "run": "Eddie Kramer Guitar Channel"
    },
    {
     "plugin": "EKramer GT Stereo",
@@ -2133,6 +7132,16 @@
     "run": "GTR Solo Tool Rack"
    },
    {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "fullDescription",
+    "run": "GTR Solo Tool Rack Stereo"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "fullDescription",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
     "plugin": "GTR Solo Tool Rack Stereo",
     "field": "what",
     "run": "GTR Solo Tool Rack"
@@ -2149,13 +7158,18 @@
    },
    {
     "plugin": "GTR Solo Tool Rack Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "GTR Solo Tool Rack"
    },
    {
     "plugin": "GTR Solo Tool Rack Stereo",
     "field": "fullDescription",
-    "run": "GTR Solo Tool Rack"
+    "run": "GTR Solo Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "fullDescription",
+    "run": "GTR Tool Rack Stereo"
    },
    {
     "plugin": "GTR Tool Rack Mono/Stereo",
@@ -2175,6 +7189,11 @@
    {
     "plugin": "GTR Tuner Mono",
     "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "GTR Tuner Mono",
+    "field": "fullDescription",
     "run": "GTR Tool Rack Mono"
    },
    {
@@ -2205,6 +7224,11 @@
    {
     "plugin": "Maserati GTi Mono/Stereo",
     "field": "diff",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
+    "plugin": "Maserati GTi Mono/Stereo",
+    "field": "fullDescription",
     "run": "GTR Tool Rack Mono"
    },
    {
@@ -2243,6 +7267,16 @@
     "run": "Voltage Amps Guitar Mono"
    },
    {
+    "plugin": "Voltage Amps Bass Mono",
+    "field": "fullDescription",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono",
+    "field": "fullDescription",
+    "run": "Voltage Amps Guitar Mono"
+   },
+   {
     "plugin": "Voltage Amps Bass Mono/Stereo",
     "field": "diff",
     "run": "Voltage Amps Bass Mono"
@@ -2258,6 +7292,21 @@
     "run": "GTR Tool Rack Mono"
    },
    {
+    "plugin": "Voltage Amps Bass Mono/Stereo",
+    "field": "fullDescription",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono/Stereo",
+    "field": "fullDescription",
+    "run": "Voltage Amps Bass Stereo"
+   },
+   {
+    "plugin": "Voltage Amps Bass Mono/Stereo",
+    "field": "fullDescription",
+    "run": "GTR Tool Rack Mono"
+   },
+   {
     "plugin": "Voltage Amps Bass Stereo",
     "field": "diff",
     "run": "Voltage Amps Bass Mono"
@@ -2265,6 +7314,16 @@
    {
     "plugin": "Voltage Amps Bass Stereo",
     "field": "diff",
+    "run": "Voltage Amps Guitar Stereo"
+   },
+   {
+    "plugin": "Voltage Amps Bass Stereo",
+    "field": "fullDescription",
+    "run": "Voltage Amps Bass Mono"
+   },
+   {
+    "plugin": "Voltage Amps Bass Stereo",
+    "field": "fullDescription",
     "run": "Voltage Amps Guitar Stereo"
    },
    {
@@ -2433,19 +7492,24 @@
     "run": "Abbey Road Vinyl Light"
    },
    {
+    "plugin": "Abbey Road Vinyl Light Mono",
+    "field": "fullDescription",
+    "run": "Abbey Road Vinyl Mono"
+   },
+   {
     "plugin": "Abbey Road Vinyl Light Stereo",
     "field": "diff",
     "run": "Abbey Road Vinyl Stereo"
    },
    {
     "plugin": "Abbey Road Vinyl Light Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Abbey Road Vinyl Light"
    },
    {
     "plugin": "Abbey Road Vinyl Light Stereo",
     "field": "fullDescription",
-    "run": "Abbey Road Vinyl Light"
+    "run": "Abbey Road Vinyl Stereo"
    },
    {
     "plugin": "Abbey Road Vinyl Mono",
@@ -2470,6 +7534,11 @@
    {
     "plugin": "C360 5.0",
     "field": "diff",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
+    "plugin": "C360 5.0",
+    "field": "fullDescription",
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
@@ -2554,11 +7623,6 @@
    },
    {
     "plugin": "Abbey Road Plates Stereo",
-    "field": "description",
-    "run": "Abbey Road Reverb Plates"
-   },
-   {
-    "plugin": "Abbey Road Plates Stereo",
     "field": "fullDescription",
     "run": "Abbey Road Reverb Plates"
    },
@@ -2578,6 +7642,11 @@
     "run": "Abbey Road Chambers Stereo"
    },
    {
+    "plugin": "Magma Springs Stereo",
+    "field": "fullDescription",
+    "run": "Abbey Road Chambers Stereo"
+   },
+   {
     "plugin": "Abbey Road Saturator Mono",
     "field": "diff",
     "run": "Abbey Road Saturator Stereo"
@@ -2591,11 +7660,6 @@
     "plugin": "Abbey Road Saturator Stereo",
     "field": "diff",
     "run": "Abbey Road Saturator Mono"
-   },
-   {
-    "plugin": "Abbey Road Saturator Stereo",
-    "field": "description",
-    "run": "Waves Abbey Road Saturator"
    },
    {
     "plugin": "Abbey Road Saturator Stereo",
@@ -2639,11 +7703,6 @@
    },
    {
     "plugin": "Kramer Tape Stereo",
-    "field": "description",
-    "run": "Waves Kramer Master Tape"
-   },
-   {
-    "plugin": "Kramer Tape Stereo",
     "field": "fullDescription",
     "run": "Waves Kramer Master Tape"
    },
@@ -2668,6 +7727,16 @@
     "run": "Beauty and the Beast"
    },
    {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "fullDescription",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "fullDescription",
+    "run": "Magma Lil Tube Mono"
+   },
+   {
     "plugin": "Magma BB Tubes Stereo",
     "field": "diff",
     "run": "Magma BB Tubes Mono"
@@ -2679,13 +7748,18 @@
    },
    {
     "plugin": "Magma BB Tubes Stereo",
-    "field": "description",
+    "field": "fullDescription",
     "run": "Beauty and the Beast"
    },
    {
     "plugin": "Magma BB Tubes Stereo",
     "field": "fullDescription",
-    "run": "Beauty and the Beast"
+    "run": "Magma BB Tubes Mono"
+   },
+   {
+    "plugin": "Magma BB Tubes Stereo",
+    "field": "fullDescription",
+    "run": "Magma Channel Strip Stereo"
    },
    {
     "plugin": "Magma Lil Tube Mono",
@@ -2698,6 +7772,16 @@
     "run": "Magma BB Tubes Mono"
    },
    {
+    "plugin": "Magma Lil Tube Mono",
+    "field": "fullDescription",
+    "run": "Magma Lil Tube Stereo"
+   },
+   {
+    "plugin": "Magma Lil Tube Mono",
+    "field": "fullDescription",
+    "run": "Magma BB Tubes Mono"
+   },
+   {
     "plugin": "Magma Lil Tube Stereo",
     "field": "diff",
     "run": "Magma Lil Tube Mono"
@@ -2705,6 +7789,16 @@
    {
     "plugin": "Magma Lil Tube Stereo",
     "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "Magma Lil Tube Stereo",
+    "field": "fullDescription",
+    "run": "Magma Lil Tube Mono"
+   },
+   {
+    "plugin": "Magma Lil Tube Stereo",
+    "field": "fullDescription",
     "run": "Magma BB Tubes Stereo"
    },
    {
@@ -2723,8 +7817,18 @@
     "run": "Magma BB Tubes Mono"
    },
    {
+    "plugin": "NLS Buss Mono",
+    "field": "fullDescription",
+    "run": "Magma BB Tubes Mono"
+   },
+   {
     "plugin": "NLS Buss Stereo",
     "field": "diff",
+    "run": "Magma BB Tubes Stereo"
+   },
+   {
+    "plugin": "NLS Buss Stereo",
+    "field": "fullDescription",
     "run": "Magma BB Tubes Stereo"
    },
    {
@@ -2743,8 +7847,18 @@
     "run": "Waves Abbey Road TG Mastering Chain"
    },
    {
+    "plugin": "Ozone 12",
+    "field": "fullDescription",
+    "run": "Waves Abbey Road TG Mastering Chain"
+   },
+   {
     "plugin": "Neutron 5 Transient Shaper",
     "field": "diff",
+    "run": "SPL Transient Designer Plus"
+   },
+   {
+    "plugin": "Neutron 5 Transient Shaper",
+    "field": "fullDescription",
     "run": "SPL Transient Designer Plus"
    },
    {
@@ -2753,23 +7867,74 @@
     "run": "Waves SSL G-Master Buss Compressor"
    },
    {
+    "plugin": "Ozone 12 Vintage Compressor",
+    "field": "fullDescription",
+    "run": "Waves SSL G-Master Buss Compressor"
+   },
+   {
     "plugin": "Ozone 12 Vintage Tape",
     "field": "diff",
     "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "Ozone 12 Vintage Tape",
+    "field": "fullDescription",
+    "run": "Waves Kramer Master Tape"
+   },
+   {
+    "plugin": "LANDR Mastering Plugin",
+    "field": "diff",
+    "run": "Abbey Road TG Mastering Chain"
    }
   ],
   "repeat_punct": [],
   "empty_diff": []
  },
  "stats": {
-  "controls_total": 7373,
-  "sentences_long": 0,
-  "sentences_total": 25310
+  "controls_total": 8286,
+  "sentences_long": 18,
+  "sentences_total": 33966
  },
  "thinnest": [
   {
+   "plugin": "Link",
+   "score": 337
+  },
+  {
+   "plugin": "DeBuzz:Dialogue",
+   "score": 388
+  },
+  {
+   "plugin": "DeBird",
+   "score": 403
+  },
+  {
+   "plugin": "DeWind:Dialogue",
+   "score": 416
+  },
+  {
    "plugin": "Q6 Stereo",
    "score": 416
+  },
+  {
+   "plugin": "DeClick:Dialogue",
+   "score": 420
+  },
+  {
+   "plugin": "Multiply 2",
+   "score": 420
+  },
+  {
+   "plugin": "Acoustica ARA2",
+   "score": 423
+  },
+  {
+   "plugin": "Remix",
+   "score": 425
+  },
+  {
+   "plugin": "Phono Filter",
+   "score": 439
   },
   {
    "plugin": "REQ 2 Stereo",
@@ -2792,8 +7957,24 @@
    "score": 448
   },
   {
+   "plugin": "Remix:Drums",
+   "score": 450
+  },
+  {
    "plugin": "Q3 Mono",
    "score": 451
+  },
+  {
+   "plugin": "Convolve",
+   "score": 453
+  },
+  {
+   "plugin": "DeRustle:Dialogue",
+   "score": 453
+  },
+  {
+   "plugin": "Vitalize",
+   "score": 455
   },
   {
    "plugin": "Torque-Live Stereo",
@@ -2818,6 +7999,10 @@
   {
    "plugin": "Q8 Stereo",
    "score": 465
+  },
+  {
+   "plugin": "Spring Time",
+   "score": 466
   },
   {
    "plugin": "Q2 Mono",
@@ -2848,6 +8033,14 @@
    "score": 475
   },
   {
+   "plugin": "DeBleed:Drums",
+   "score": 477
+  },
+  {
+   "plugin": "Limit",
+   "score": 477
+  },
+  {
    "plugin": "OneKnob Filter Stereo",
    "score": 477
   },
@@ -2862,70 +8055,6 @@
   {
    "plugin": "X-Noise Stereo",
    "score": 479
-  },
-  {
-   "plugin": "SSLEQ Mono",
-   "score": 480
-  },
-  {
-   "plugin": "OneKnob Wetter Stereo",
-   "score": 483
-  },
-  {
-   "plugin": "Q1 Stereo",
-   "score": 484
-  },
-  {
-   "plugin": "TransX Wide Stereo",
-   "score": 486
-  },
-  {
-   "plugin": "OneKnob Wetter Mono",
-   "score": 489
-  },
-  {
-   "plugin": "TRACT Stereo",
-   "score": 493
-  },
-  {
-   "plugin": "S360 Panner Stereo/5.1",
-   "score": 495
-  },
-  {
-   "plugin": "Vocal Rider Live Stereo",
-   "score": 495
-  },
-  {
-   "plugin": "X-FDBK Stereo",
-   "score": 495
-  },
-  {
-   "plugin": "S360 Imager Mono/5.0",
-   "score": 496
-  },
-  {
-   "plugin": "RDeEsser Stereo",
-   "score": 497
-  },
-  {
-   "plugin": "Waves Tune LT Stereo",
-   "score": 498
-  },
-  {
-   "plugin": "Q2 Stereo",
-   "score": 499
-  },
-  {
-   "plugin": "Silk Vocal Live Stereo",
-   "score": 499
-  },
-  {
-   "plugin": "WLM Meter 5.1",
-   "score": 499
-  },
-  {
-   "plugin": "OneKnob Driver Stereo",
-   "score": 502
   }
  ]
 }

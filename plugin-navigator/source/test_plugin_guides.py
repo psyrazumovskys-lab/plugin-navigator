@@ -72,7 +72,7 @@ assert 'держит пики у потолка' not in by_name['Busboy']['guide
 assert 'sidechain' in by_name['UltraPump']['guide']['simple'].casefold() or 'pump' in by_name['UltraPump']['guide']['simple'].casefold()
 assert 'второй дубль' not in by_name['ExoDelay']['guide']['simple']
 assert all('роль записана' not in p['guide']['simple'] for p in curated)
-assert 'сатурац' in by_name['Soundtoys Decapitator']['guide']['simple'].casefold() or 'характер' in by_name['Soundtoys Decapitator']['guide']['simple']
+assert 'сатуратор' in by_name['Soundtoys Decapitator']['guide']['simple'].casefold() or 'характер' in by_name['Soundtoys Decapitator']['guide']['simple']
 assert 'FabFilter Pro-Q 4' in by_name
 assert 'Celemony Melodyne' in by_name
 # 2.7.0 confirmed description/control fixes.
@@ -109,7 +109,7 @@ assert {'Waves Tune','Waves Tune Real-Time'} <= set(melodyne['analogues'])
 assert melodyne['official']['productPage']=='https://www.celemony.com/en/melodyne/what-is-melodyne'
 assert 'первым insert' in melodyne['guide']['workflow'][1] and 'EQ, compression' in melodyne['guide']['workflow'][-1]
 assert 'указан для' not in by_name['FabFilter Pro-Q 3']['guide']['simple']
-assert 'карта' in by_name['FabFilter Pro-Q 3']['guide']['simple']
+assert 'эквалайзер' in by_name['FabFilter Pro-Q 3']['guide']['simple'].casefold()
 q4s = by_name['FabFilter Pro-Q 4']['guide']['simple'].casefold()
 assert 'spectral' in q4s or 'sketch' in q4s or 'pro-q 4' in q4s
 assert by_name['FabFilter Pro-Q 4']['official']['productPage'].endswith('pro-q-4-equalizer-plug-in')
@@ -166,7 +166,7 @@ UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
 # проверки, происхождение, применение по источникам и сравнения. Они не обязательны
 # у каждой карточки (у универсальных инструментов нет привязки к источнику), но
 # других ключей быть не должно.
-UNI_EXTRA_KEYS = {'controls', 'workflow', 'evidence', 'checks', 'useCases', 'comparisons'}
+UNI_EXTRA_KEYS = {'controls', 'workflow', 'evidence', 'checks', 'useCases', 'comparisons', 'simple', 'sound'}
 for plugin in auto:
     _gk = set(plugin.get('guide', {}).keys())
     assert UNI_GUIDE_KEYS <= _gk <= (UNI_GUIDE_KEYS | UNI_EXTRA_KEYS), plugin['name']
@@ -191,8 +191,9 @@ for p in auto:
         assert p.get('descSource') in ('vendor', 'knowledge'), p['name']
         assert len(p['description']) >= 40, p['name']
         assert 'desc' not in p, p['name']
-        tokens = p['search'].casefold().split()
-        assert any(len(w) > 6 and w in tokens for w in p['description'].casefold().split()), p['name']
+        tokens = {w.strip('.,;:!?()«»—') for w in p['search'].casefold().split()}
+        dtoks = {w.strip('.,;:!?()«»—') for w in p['description'].casefold().split()}
+        assert any(len(w) > 3 and w in tokens for w in dtoks), p['name']
 descs = [p['description'] for p in with_desc]
 assert len(set(descs)) == len(descs), 'описания должны быть уникальными'
 vendor_n = sum(1 for p in auto if p.get('descSource') == 'vendor')

@@ -1604,6 +1604,10 @@ for _p in plugins:
     _tok=[_t for _tx in _search_values(_sa) for _t in _search_token.findall(_tx.casefold())]
     _p['search']=' '.join(dict.fromkeys(_tok))
 
+from clarity_pass import polish_plugins
+_CLARITY=polish_plugins(plugins)
+print('Clarity pass:', _CLARITY)
+
 curated_n=sum(1 for p in plugins if not p.get('autoCard'))
 auto_n=sum(1 for p in plugins if p.get('autoCard'))
 auto_desc_n=sum(1 for p in plugins if p.get('descSource'))

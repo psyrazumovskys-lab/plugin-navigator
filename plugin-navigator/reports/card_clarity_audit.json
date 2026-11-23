@@ -1,0 +1,1114 @@
+{
+ "version": "3.25.0",
+ "cards": 1774,
+ "quick_chars_avg": 173.0,
+ "quick_chars_median": 163.0,
+ "quick_words_avg": 21.9,
+ "quick_sentence_words_avg": 15.2,
+ "quick_sentence_words_p95": 27,
+ "full_sentence_words_avg": 10.7,
+ "counts": {
+  "generic_english": 25,
+  "mixed_language": 80
+ },
+ "top_jargon": [
+  [
+   "waves",
+   214
+  ],
+  [
+   "gearspace",
+   171
+  ],
+  [
+   "m",
+   151
+  ],
+  [
+   "s",
+   127
+  ],
+  [
+   "cubase",
+   106
+  ],
+  [
+   "l",
+   97
+  ],
+  [
+   "brainworx",
+   96
+  ],
+  [
+   "audio",
+   75
+  ],
+  [
+   "q",
+   69
+  ],
+  [
+   "kvr",
+   67
+  ],
+  [
+   "audiofanzine",
+   66
+  ],
+  [
+   "b",
+   63
+  ],
+  [
+   "sos",
+   61
+  ],
+  [
+   "high",
+   60
+  ],
+  [
+   "bx",
+   59
+  ],
+  [
+   "low",
+   59
+  ],
+  [
+   "musicradar",
+   58
+  ],
+  [
+   "sweetwater",
+   55
+  ],
+  [
+   "peak",
+   48
+  ],
+  [
+   "c",
+   48
+  ],
+  [
+   "r",
+   47
+  ],
+  [
+   "voxengo",
+   47
+  ],
+  [
+   "wrapper",
+   45
+  ],
+  [
+   "v",
+   44
+  ],
+  [
+   "lfe",
+   43
+  ],
+  [
+   "cla",
+   42
+  ],
+  [
+   "boost",
+   40
+  ],
+  [
+   "reddit",
+   39
+  ],
+  [
+   "ssl",
+   37
+  ],
+  [
+   "x",
+   36
+  ],
+  [
+   "steinberg",
+   36
+  ],
+  [
+   "tg",
+   32
+  ],
+  [
+   "pro",
+   32
+  ],
+  [
+   "hp",
+   31
+  ],
+  [
+   "road",
+   31
+  ],
+  [
+   "tube",
+   30
+  ],
+  [
+   "abbey",
+   30
+  ],
+  [
+   "cut",
+   30
+  ],
+  [
+   "mixonline",
+   30
+  ],
+  [
+   "gtr",
+   30
+  ],
+  [
+   "digital",
+   29
+  ],
+  [
+   "oversampling",
+   29
+  ],
+  [
+   "ozone",
+   28
+  ],
+  [
+   "ra",
+   28
+  ],
+  [
+   "tape",
+   27
+  ],
+  [
+   "true",
+   27
+  ],
+  [
+   "pa",
+   27
+  ],
+  [
+   "thomann",
+   27
+  ],
+  [
+   "auto",
+   26
+  ],
+  [
+   "oneknob",
+   26
+  ],
+  [
+   "immersive",
+   26
+  ],
+  [
+   "tbproaudio",
+   26
+  ],
+  [
+   "neve",
+   25
+  ],
+  [
+   "channel",
+   25
+  ],
+  [
+   "equipboard",
+   25
+  ],
+  [
+   "maserati",
+   24
+  ],
+  [
+   "amp",
+   24
+  ],
+  [
+   "studio",
+   24
+  ],
+  [
+   "spl",
+   24
+  ],
+  [
+   "d",
+   24
+  ]
+ ],
+ "worst_cards": [
+  {
+   "plugin": "Abbey Road Chambers",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 328,
+   "quick_words": 52,
+   "quick_sentences": 6,
+   "avg_sentence_words": 8.7
+  },
+  {
+   "plugin": "bx_console British Class A",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 299,
+   "quick_words": 45,
+   "quick_sentences": 4,
+   "avg_sentence_words": 11.2
+  },
+  {
+   "plugin": "bx_console AMEK 9099",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 238,
+   "quick_words": 38,
+   "quick_sentences": 2,
+   "avg_sentence_words": 19.0
+  },
+  {
+   "plugin": "Unfiltered Audio BYOME",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 302,
+   "quick_words": 37,
+   "quick_sentences": 2,
+   "avg_sentence_words": 18.5
+  },
+  {
+   "plugin": "Bus EXCITER-104",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 265,
+   "quick_words": 36,
+   "quick_sentences": 3,
+   "avg_sentence_words": 12.0
+  },
+  {
+   "plugin": "Black Box Analog Design HG-Q",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 201,
+   "quick_words": 31,
+   "quick_sentences": 1,
+   "avg_sentence_words": 31.0
+  },
+  {
+   "plugin": "bx_megasingle",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 233,
+   "quick_words": 31,
+   "quick_sentences": 1,
+   "avg_sentence_words": 31.0
+  },
+  {
+   "plugin": "bx_megadual",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 207,
+   "quick_words": 28,
+   "quick_sentences": 1,
+   "avg_sentence_words": 28.0
+  },
+  {
+   "plugin": "BassKnob - STD",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 200,
+   "quick_words": 27,
+   "quick_sentences": 2,
+   "avg_sentence_words": 13.5
+  },
+  {
+   "plugin": "LTL SILVER BULLET mk2",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 217,
+   "quick_words": 27,
+   "quick_sentences": 1,
+   "avg_sentence_words": 27.0
+  },
+  {
+   "plugin": "HVX Chain",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 186,
+   "quick_words": 25,
+   "quick_sentences": 2,
+   "avg_sentence_words": 12.5
+  },
+  {
+   "plugin": "Swivel Audio The Sauce",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 207,
+   "quick_words": 25,
+   "quick_sentences": 1,
+   "avg_sentence_words": 25.0
+  },
+  {
+   "plugin": "TBTECH Kirchhoff-EQ",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 221,
+   "quick_words": 25,
+   "quick_sentences": 1,
+   "avg_sentence_words": 25.0
+  },
+  {
+   "plugin": "Waves CLA-76 Black / Blue",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 191,
+   "quick_words": 24,
+   "quick_sentences": 1,
+   "avg_sentence_words": 24.0
+  },
+  {
+   "plugin": "Friedman JJ-100",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 151,
+   "quick_words": 24,
+   "quick_sentences": 1,
+   "avg_sentence_words": 24.0
+  },
+  {
+   "plugin": "Abbey Road Chambers Stereo",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 177,
+   "quick_words": 24,
+   "quick_sentences": 1,
+   "avg_sentence_words": 24.0
+  },
+  {
+   "plugin": "Magma BB Tubes Mono",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 174,
+   "quick_words": 24,
+   "quick_sentences": 1,
+   "avg_sentence_words": 24.0
+  },
+  {
+   "plugin": "Archetype: Abasi",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 166,
+   "quick_words": 23,
+   "quick_sentences": 1,
+   "avg_sentence_words": 23.0
+  },
+  {
+   "plugin": "PRS Archon Mono",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 157,
+   "quick_words": 19,
+   "quick_sentences": 1,
+   "avg_sentence_words": 19.0
+  },
+  {
+   "plugin": "Aphex Vintage Exciter Mono",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 137,
+   "quick_words": 17,
+   "quick_sentences": 1,
+   "avg_sentence_words": 17.0
+  },
+  {
+   "plugin": "Aphex Vintage Exciter Stereo",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 151,
+   "quick_words": 17,
+   "quick_sentences": 1,
+   "avg_sentence_words": 17.0
+  },
+  {
+   "plugin": "GTR Solo Tool Rack Mono/Stereo",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 126,
+   "quick_words": 17,
+   "quick_sentences": 1,
+   "avg_sentence_words": 17.0
+  },
+  {
+   "plugin": "GTR Solo Tool Rack Stereo",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 119,
+   "quick_words": 17,
+   "quick_sentences": 1,
+   "avg_sentence_words": 17.0
+  },
+  {
+   "plugin": "Nx Ocean Way Nashville Stereo",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 115,
+   "quick_words": 16,
+   "quick_sentences": 1,
+   "avg_sentence_words": 16.0
+  },
+  {
+   "plugin": "Maserati GTi Mono/Stereo",
+   "flags": [
+    "generic_english",
+    "mixed_language"
+   ],
+   "quick_chars": 106,
+   "quick_words": 14,
+   "quick_sentences": 1,
+   "avg_sentence_words": 14.0
+  },
+  {
+   "plugin": "FabFilter Pro-DS",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 211,
+   "quick_words": 31,
+   "quick_sentences": 2,
+   "avg_sentence_words": 15.5
+  },
+  {
+   "plugin": "Suhr SE100",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 208,
+   "quick_words": 31,
+   "quick_sentences": 2,
+   "avg_sentence_words": 15.5
+  },
+  {
+   "plugin": "bx_rockrack V3 Player",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 219,
+   "quick_words": 30,
+   "quick_sentences": 1,
+   "avg_sentence_words": 30.0
+  },
+  {
+   "plugin": "Filter SEM",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 224,
+   "quick_words": 29,
+   "quick_sentences": 2,
+   "avg_sentence_words": 14.5
+  },
+  {
+   "plugin": "Maag MAGNUM-K",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 184,
+   "quick_words": 28,
+   "quick_sentences": 1,
+   "avg_sentence_words": 28.0
+  },
+  {
+   "plugin": "Swivel Audio HitStrip",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 253,
+   "quick_words": 28,
+   "quick_sentences": 1,
+   "avg_sentence_words": 28.0
+  },
+  {
+   "plugin": "Neutron 5 Sculptor",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 232,
+   "quick_words": 27,
+   "quick_sentences": 1,
+   "avg_sentence_words": 27.0
+  },
+  {
+   "plugin": "Flanger BL-20",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 209,
+   "quick_words": 26,
+   "quick_sentences": 2,
+   "avg_sentence_words": 13.0
+  },
+  {
+   "plugin": "bx_boom",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 195,
+   "quick_words": 26,
+   "quick_sentences": 1,
+   "avg_sentence_words": 26.0
+  },
+  {
+   "plugin": "Abbey Road RS124 Mono",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 187,
+   "quick_words": 26,
+   "quick_sentences": 1,
+   "avg_sentence_words": 26.0
+  },
+  {
+   "plugin": "Lindell 902 De-esser",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 215,
+   "quick_words": 25,
+   "quick_sentences": 1,
+   "avg_sentence_words": 25.0
+  },
+  {
+   "plugin": "Abbey Road Plates Mono",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 153,
+   "quick_words": 25,
+   "quick_sentences": 1,
+   "avg_sentence_words": 25.0
+  },
+  {
+   "plugin": "bx_dynEQ V2",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 180,
+   "quick_words": 24,
+   "quick_sentences": 1,
+   "avg_sentence_words": 24.0
+  },
+  {
+   "plugin": "EKramer BA Mono",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 173,
+   "quick_words": 24,
+   "quick_sentences": 1,
+   "avg_sentence_words": 24.0
+  },
+  {
+   "plugin": "Archetype: Tom Morello",
+   "flags": [
+    "mixed_language"
+   ],
+   "quick_chars": 158,
+   "quick_words": 23,
+   "quick_sentences": 1,
+   "avg_sentence_words": 23.0
+  }
+ ],
+ "flags": {
+  "mixed_language": [
+   {
+    "plugin": "bx_console AMEK 9099",
+    "field": "quick",
+    "text": "Эмуляция канала Amek 9098i (Руперт Нив, «Artistry in Analogue») с TMT: TLA-вход, 4-полосный EQ с кривыми Sheen/Glow и кнопкой Notch."
+   },
+   {
+    "plugin": "bx_console AMEK 9099",
+    "field": "full",
+    "text": "Эмуляция канала Amek 9098i (Руперт Нив, «Artistry in Analogue») с TMT: TLA-вход, 4-полосный EQ с кривыми Sheen/Glow и кнопкой Notch."
+   },
+   {
+    "plugin": "bx_console British Class A",
+    "field": "quick",
+    "text": "Канальный стрип British Class A — классическая британская консоль 60–70-х: вход в духе 1073, EQ в духе 1084, компрессор в духе 2254."
+   },
+   {
+    "plugin": "bx_console British Class A",
+    "field": "full",
+    "text": "Канальный стрип British Class A — классическая британская консоль 60–70-х: вход в духе 1073, EQ в духе 1084, компрессор в духе 2254."
+   },
+   {
+    "plugin": "HVX Chain",
+    "field": "quick",
+    "text": "«Hollywood Vocal FX Chain» (Cr8ive Audio): 21 вокальный параметр, организованных в конвейер — тон, контроль, присутствие, глубина и FX."
+   },
+   {
+    "plugin": "HVX Chain",
+    "field": "full",
+    "text": "«Hollywood Vocal FX Chain»: 21 вокальный параметр, организованных в конвейер — тон, контроль, присутствие, глубина и FX."
+   },
+   {
+    "plugin": "FabFilter Pro-DS",
+    "field": "full",
+    "text": "По обзору Sound On Sound — лучший интерфейс среди де-эссеров: порог и глубина, всё видно на экране."
+   },
+   {
+    "plugin": "Unfiltered Audio BYOME",
+    "field": "quick",
+    "text": "«Build Your Own Modular Effect» (Unfiltered Audio): 44 эффекта-ячейки строятся в цепь (порядок перетаскиванием), снизу — банк модуляторов (LFO, follower, Spectral Follower, Probabi"
+   },
+   {
+    "plugin": "Unfiltered Audio BYOME",
+    "field": "full",
+    "text": "«Build Your Own Modular Effect»: 44 эффекта-ячейки строятся в цепь (порядок перетаскиванием), снизу — банк модуляторов (LFO, follower, Spectral Follower, Probability Gate и др.) с "
+   },
+   {
+    "plugin": "Waves CLA-76 Black / Blue",
+    "field": "quick",
+    "text": "Эмуляция FET-компрессора 1176 (версии Blacky и Bluey — ревизии Revision A/Blue stripe и поздние): атака до 50 микросекунд, ratio 4/8/12/20:1, знаменитый режим «All Buttons In» (Bri"
+   },
+   {
+    "plugin": "Waves CLA-76 Black / Blue",
+    "field": "full",
+    "text": "Эмуляция FET-компрессора 1176 (версии Blacky и Bluey — ревизии Revision A/Blue stripe и поздние): атака до 50 микросекунд, ratio 4/8/12/20:1, знаменитый режим «All Buttons In» (Bri"
+   },
+   {
+    "plugin": "Archetype: Abasi",
+    "field": "quick",
+    "text": "Сюита Neural DSP для Тосина Абаси (Animals as Leaders): современные усилители под мультимасштабные 7–8-струнные гитары, лучший в линейке чистый тон и педали эффектов."
+   },
+   {
+    "plugin": "Archetype: Abasi",
+    "field": "full",
+    "text": "Сюита Neural DSP для Тосина Абаси (Animals as Leaders): современные усилители под мультимасштабные 7–8-струнные гитары, лучший в линейке чистый тон и педали эффектов."
+   },
+   {
+    "plugin": "Archetype: Tom Morello",
+    "field": "full",
+    "text": "Звук Rage Against The Machine: ритм-звук «той самой» яркости и динамики, питч-эффекты как главный инструмент."
+   },
+   {
+    "plugin": "Friedman JJ-100",
+    "field": "quick",
+    "text": "Сюита Джерри Кантрелла (Alice in Chains): 100 Вт на EL34, грязный канал на базе Brown Eye + JBE-буст, тёмный тугой характер и чистый с большим запасом."
+   },
+   {
+    "plugin": "Friedman JJ-100",
+    "field": "full",
+    "text": "Сюита Джерри Кантрелла (Alice in Chains): 100 Вт на EL34, грязный канал на базе Brown Eye + JBE-буст, тёмный тугой характер и чистый с большим запасом."
+   },
+   {
+    "plugin": "Abbey Road Chambers",
+    "field": "quick",
+    "text": "Эмуляция эхо-камеры Studio Two Abbey Road (свертка по импульсам) плюс тракт S.T.E.E.D."
+   },
+   {
+    "plugin": "Abbey Road Chambers",
+    "field": "full",
+    "text": "Эмуляция эхо-камеры Studio Two Abbey Road (свертка по импульсам) плюс тракт S.T.E.E.D."
+   },
+   {
+    "plugin": "Filter SEM",
+    "field": "full",
+    "text": "Единственный в тройке Arturia фильтр с плавным морфингом формы и гейт-секвенсором: мгновенные ритмические петли из любого входа, даже из плоских пэдов (Sound On Sound)."
+   },
+   {
+    "plugin": "Flanger BL-20",
+    "field": "full",
+    "text": "Рафинированный фленжер вместо привычного «реактивного» свиста: Sound On Sound отмечает более благородный характер, пригодный для обогащения звука, а не только для спецэффектов."
+   },
+   {
+    "plugin": "Bus EXCITER-104",
+    "field": "quick",
+    "text": "Оригинальный эксайтер Arturia (FX Collection 5, 104-й в честь Aphex Aural Exciter)."
+   },
+   {
+    "plugin": "Bus EXCITER-104",
+    "field": "full",
+    "text": "Оригинальный эксайтер Arturia (FX Collection 5, 104-й в честь Aphex Aural Exciter)."
+   },
+   {
+    "plugin": "BassKnob - STD",
+    "field": "quick",
+    "text": "Басовая одноручка Bogren Digital: цепочка записи Jens Bogren на его любимом бас-ампе (American Classic) — Clean и Dirt каналы, кабинет, гейт, тюнер, заточенный под бас."
+   },
+   {
+    "plugin": "BassKnob - STD",
+    "field": "full",
+    "text": "Басовая одноручка Bogren Digital: цепочка записи Jens Bogren на его любимом бас-ампе (American Classic) — Clean и Dirt каналы, кабинет, гейт, тюнер, заточенный под бас."
+   },
+   {
+    "plugin": "Swivel Audio The Sauce",
+    "field": "quick",
+    "text": "Мульти-эффект вокала DJ Swivel The Sauce: питч- и формант-сдвиг моно и полифонического материала в реальном времени, три настраиваемых мультибенд-слоя, встроенный Spread-имиджер, ф"
+   },
+   {
+    "plugin": "Swivel Audio The Sauce",
+    "field": "full",
+    "text": "Мульти-эффект вокала DJ Swivel The Sauce: питч- и формант-сдвиг моно и полифонического материала в реальном времени, три настраиваемых мультибенд-слоя, встроенный Spread-имиджер, ф"
+   },
+   {
+    "plugin": "Lindell 902 De-esser",
+    "field": "full",
+    "text": "Produce Like A Pro — «автоматически адаптируется к вокальному сигналу без ручки порога."
+   },
+   {
+    "plugin": "Maag MAGNUM-K",
+    "field": "full",
+    "text": "Уникальная четвёрка: Sound on Sound (Hugh Robjohns) — «EQ2-секция невероятна: легко добавляет вес, богатство, искристость и воздух; Air Band между 25 и 40 кГц — идеальный компаньон"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-Q",
+    "field": "quick",
+    "text": "Шестиполосный EQ Black Box HG-Q: три полностью независимые полосы буста (с ламповым насыщением в каждой) и три полосы среза (транзисторный, чисто); 2X-режим до ±16 дБ, serial/paral"
+   },
+   {
+    "plugin": "Black Box Analog Design HG-Q",
+    "field": "full",
+    "text": "Шестиполосный EQ Black Box HG-Q: три полностью независимые полосы буста (с ламповым насыщением в каждой) и три полосы среза (транзисторный, чисто); 2X-режим до ±16 дБ, serial/paral"
+   },
+   {
+    "plugin": "bx_boom",
+    "field": "full",
+    "text": "Спасение плохого кика: Sound On Sound — «спас плохо записанный кик без настоящего веса — отлично справился."
+   },
+   {
+    "plugin": "bx_dynEQ V2",
+    "field": "full",
+    "text": "Гибкость трека и мастеринга: Sound On Sound — «крайне гибок для обработки треков и мастеринга; хорошие алгоритмы EQ; M/S позволяет лечить мид и сайд звуки раздельно; очень продуман"
+   },
+   {
+    "plugin": "Swivel Audio HitStrip",
+    "field": "full",
+    "text": "Всё в одном окне: Sound On Sound — «24 полосы, динамический EQ, транзиент-EQ — не многие EQ столько умеют."
+   },
+   {
+    "plugin": "TBTECH Kirchhoff-EQ",
+    "field": "quick",
+    "text": "32-полосный параметрический EQ Three-Body Technology: каждая полоса — динамическая (порог в обе стороны), 32 винтажные эмуляции кривых, 15 типов фильтров с переменной формой, 2x ов"
+   },
+   {
+    "plugin": "TBTECH Kirchhoff-EQ",
+    "field": "full",
+    "text": "32-полосный параметрический EQ Three-Body Technology: каждая полоса — динамическая (порог в обе стороны), 32 винтажные эмуляции кривых, 15 типов фильтров с переменной формой, 2x ов"
+   },
+   {
+    "plugin": "bx_megadual",
+    "field": "quick",
+    "text": "Гитарный усилитель Brainworx bx_megadual — модель Mesa/Boogie Dual Rectifier: три канала, восемь режимов, Bold/Spongy и выбор лампового/диодного ректиферера; полный продакшн: каб-I"
+   },
+   {
+    "plugin": "bx_megadual",
+    "field": "full",
+    "text": "Гитарный усилитель Brainworx bx_megadual — модель Mesa/Boogie Dual Rectifier: три канала, восемь режимов, Bold/Spongy и выбор лампового/диодного ректиферера; полный продакшн: каб-I"
+   },
+   {
+    "plugin": "bx_megasingle",
+    "field": "quick",
+    "text": "Бесплатный гитарный усилитель Brainworx bx_megasingle — модель Mesa/Boogie Single Rectifier 50: два канала, пять режимов (Rhythm Clean/Pushed, Lead Raw/Vintage/Modern), полный амп-"
+   },
+   {
+    "plugin": "bx_megasingle",
+    "field": "full",
+    "text": "Бесплатный гитарный усилитель Brainworx bx_megasingle — модель Mesa/Boogie Single Rectifier 50: два канала, пять режимов (Rhythm Clean/Pushed, Lead Raw/Vintage/Modern), полный амп-"
+   },
+   {
+    "plugin": "bx_rockrack V3 Player",
+    "field": "full",
+    "text": "Соперник high-end DSP: Making a Scene — «восемь гитарных и басовых усилителей, соперничающих с высококлассными DSP-системами."
+   },
+   {
+    "plugin": "LTL SILVER BULLET mk2",
+    "field": "quick",
+    "text": "Верная цифровая реконструкция флагманского канала Louder Than Liftoff Silver Bullet mk2: моделирование каждой аналоговой цепи до компонента — сатурация плюс сложные стерео- и тон-х"
+   },
+   {
+    "plugin": "LTL SILVER BULLET mk2",
+    "field": "full",
+    "text": "Верная цифровая реконструкция флагманского канала Louder Than Liftoff Silver Bullet mk2: моделирование каждой аналоговой цепи до компонента — сатурация плюс сложные стерео- и тон-х"
+   },
+   {
+    "plugin": "Suhr SE100",
+    "field": "full",
+    "text": "Британский рок-верх с современным хай-гейном: чистые до кранча и карательный металл (Mendel bij de Leij) — от блюзовой чистоты до карательного металла; особенно хорош на Gibson SG."
+   },
+   {
+    "plugin": "CLA Drums Mono/Stereo",
+    "field": "full",
+    "text": "Оверхэды-открытие: Sound On Sound — «оказался прекрасен на оверхэдах — пара движений фейдеров дала пробивной хард-хиттинг звук, близким микрофонам почти не понадобилось»."
+   },
+   {
+    "plugin": "IMPusher Mono",
+    "field": "full",
+    "text": "Магический гриб: Sound On Sound — «творческий диапазон экстраординарный; клиппинг может звучать ужасно при переборе, но лимитер и умеренные настройки великолепны; доступен любой от"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Mono",
+    "field": "full",
+    "text": "Полуобработанная студия из дома: Products of Music 4/5 — «за 30 секунд записи, полные эха, стали заметно чище и сфокусированнее — как будто писались в полузаглушённой студии; переб"
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Mono",
+    "field": "full",
+    "text": "Pro-уровень осушения: та же нейросеть, что в Clarity Vx Pro (Products of Music), плюс профессиональные ручки для сложных комнат и монтажа."
+   },
+   {
+    "plugin": "Clarity Vx - DeReverb Pro Stereo",
+    "field": "full",
+    "text": "Спасение плохих условий: обзор Products of Music — «интуитивный и эффективный инструмент для комнатного эха; сила в умеренных настройках — сладкая точка решает»."
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Mono",
+    "field": "quick",
+    "text": "Моно-версия винтажного Aphex Aural Exciter: гармонический эксайтер с режимом AX (только гармоника), Mix и аналоговым моделированием шума."
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Mono",
+    "field": "full",
+    "text": "Моно-версия винтажного Aphex Aural Exciter: гармонический эксайтер с режимом AX (только гармоника), Mix и аналоговым моделированием шума."
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Stereo",
+    "field": "quick",
+    "text": "Стерео-версия винтажного Aphex Aural Exciter — легендарного гармонического эксайтера 70-х: AX-режим, Mix, аналоговое моделирование — на шины и мастера."
+   },
+   {
+    "plugin": "Aphex Vintage Exciter Stereo",
+    "field": "full",
+    "text": "Стерео-версия винтажного Aphex Aural Exciter — легендарного гармонического эксайтера 70-х: AX-режим, Mix, аналоговое моделирование — на шины и мастера."
+   },
+   {
+    "plugin": "AudioTrack Mono",
+    "field": "full",
+    "text": "Разумная тройка: Sound On Sound — «очень полезный универсальный пакет: немного EQ и степень компрессии одновременно; гейт страхует паузы; очень практичный плагин с кучей применений"
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "quick",
+    "text": "Nx Ocean Way Nashville в стерео: виртуальная модель комнаты Ocean Way Nashville (легендарная студия) для наушников."
+   },
+   {
+    "plugin": "Nx Ocean Way Nashville Stereo",
+    "field": "full",
+    "text": "Nx Ocean Way Nashville в стерео: виртуальная модель комнаты Ocean Way Nashville (легендарная студия) для наушников."
+   },
+   {
+    "plugin": "StudioVerse Audio Effects Stereo",
+    "field": "full",
+    "text": "Цепи звёзд: Gearspace — «найди вокальную цепочку Beyoncé, Young Guru's Vox Blueprint, Jay Z, Lana Del Rey и тысячи пресетов на каждый жанр»."
+   },
+   {
+    "plugin": "Abbey Road RS124 Mono",
+    "field": "full",
+    "text": "Классика в каждом дубле: Sound On Sound — «оба режима добавляют телу и весу без очевидной накачки."
+   },
+   {
+    "plugin": "C1 comp Mono",
+    "field": "full",
+    "text": "Классика жанра: Sound On Sound: компрессорная секция AudioTrack построена на C1 — проверенная база линейки Waves; пользователи Reddit — «очень хорошие хлебные инструменты»."
+   },
+   {
+    "plugin": "CLA Bass Mono/Stereo",
+    "field": "full",
+    "text": "Лучший в серии: Sound On Sound — «лучший из шести: элементы знакомы, но вместе они выдают бас, одновременно полированный и грубый; впечатляет, как всё работает сообща»."
+   },
+   {
+    "plugin": "EKramer BA Mono",
+    "field": "full",
+    "text": "Быстрый бас Крамера: Sound On Sound — «Bass 1 сохраняет динамику, Bass 2 даёт большие, тяжёлые звуки с весом и присутствием, подчёркивая нижнюю середину — слышимость в радио-миксе»"
+   },
+   {
+    "plugin": "GTR Amp Mono",
+    "field": "full",
+    "text": "Аутентичный диапазон: Sound On Sound — «исключительно хорошо моделирует звучание реальных замикшированных гитарных усилителей; за час-другой легко выжал любой звук от твангового ка"
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "quick",
+    "text": "Переключаемая версия GTR Solo Tool Rack: упрощённая стойка соло-гитариста — амп, кабинет и базовые эффекты в одном интерфейсе."
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Mono/Stereo",
+    "field": "full",
+    "text": "Переключаемая версия GTR Solo Tool Rack: упрощённая стойка соло-гитариста — амп, кабинет и базовые эффекты в одном интерфейсе."
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "quick",
+    "text": "Стерео-версия GTR Solo Tool Rack: соло-стойка гитариста — амп, кабинет, эффекты и пресеты в одном окне на стерео-тракт."
+   },
+   {
+    "plugin": "GTR Solo Tool Rack Stereo",
+    "field": "full",
+    "text": "Стерео-версия GTR Solo Tool Rack: соло-стойка гитариста — амп, кабинет, эффекты и пресеты в одном окне на стерео-тракт."
+   },
+   {
+    "plugin": "GTR Stomp 2 Mono/Stereo",
+    "field": "full",
+    "text": "Музыкальные педали: Sound On Sound — «простые, но очень музыкально звучащие эмуляции стоунбоксов»."
+   },
+   {
+    "plugin": "Maserati ACG Mono/Stereo",
+    "field": "full",
+    "text": "Дизайнер акустики: Mixonline — «ACG Acoustic Guitar Designer входит в шестёрку; ни один не выходит плоским или плавающим в эффектах — ревербы выключены, но готовы»."
+   },
+   {
+    "plugin": "Maserati GTi Mono/Stereo",
+    "field": "quick",
+    "text": "Переключаемая версия Maserati GTi Guitar Toner: тонер гитар — характер и посадка электрогитар по Мазерати."
+   },
+   {
+    "plugin": "Maserati GTi Mono/Stereo",
+    "field": "full",
+    "text": "Переключаемая версия Maserati GTi Guitar Toner: тонер гитар — характер и посадка электрогитар по Мазерати."
+   },
+   {
+    "plugin": "PRS Archon Mono",
+    "field": "quick",
+    "text": "Моно-версия PRS Archon: модель высокогейнового комбика Paul Reed Smith Archon — современный хай-гейн без искусственного шипения, плюс искристый чистый канал."
+   },
+   {
+    "plugin": "PRS Archon Mono",
+    "field": "full",
+    "text": "Моно-версия PRS Archon: модель высокогейнового комбика Paul Reed Smith Archon — современный хай-гейн без искусственного шипения, плюс искристый чистый канал."
+   },
+   {
+    "plugin": "Abbey Road Chambers Stereo",
+    "field": "quick",
+    "text": "Стерео-версия эхо-камеры Abbey Road Studio Two: Chamber 2 (плитка, диффузионные трубы), Mirror Room и Stone Room, STEED-ленточный дилей, динамики Altec/B&W и позиции микрофонов."
+   },
+   {
+    "plugin": "Abbey Road Chambers Stereo",
+    "field": "full",
+    "text": "Стерео-версия эхо-камеры Abbey Road Studio Two: Chamber 2 (плитка, диффузионные трубы), Mirror Room и Stone Room, STEED-ленточный дилей, динамики Altec/B&W и позиции микрофонов."
+   },
+   {
+    "plugin": "Abbey Road Plates Mono",
+    "field": "full",
+    "text": "Лестнее легенды: MusicTech — «на Plate D Abbey Road Plates звучал более лестно и аутентично, чем UAD EMT 140, который начинает показывать возраст»."
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "quick",
+    "text": "Моно-версия Magma BB Tubes: ламповый сатуратор «Beauty and the Beast» — от деликатного блеска до агрессии; Bass Relief, pre/post Tone, чувствительность, mix, 8x oversampling."
+   },
+   {
+    "plugin": "Magma BB Tubes Mono",
+    "field": "full",
+    "text": "Моно-версия Magma BB Tubes: ламповый сатуратор «Beauty and the Beast» — от деликатного блеска до агрессии; Bass Relief, pre/post Tone, чувствительность, mix, 8x oversampling."
+   },
+   {
+    "plugin": "MDMX Fuzz Stereo",
+    "field": "full",
+    "text": "Фузз на всё: Produce Like A Pro — «даёт случайность консоли, будучи полностью в боксе; офигенная твикабельность: динамика, EQ, тон, temperature, mix»."
+   },
+   {
+    "plugin": "Neutron 5 Sculptor",
+    "field": "full",
+    "text": "Making a Scene: Sculptor заправляет гитару в сбалансированную форму, потом Unmask освобождает место вокалу."
+   },
+   {
+    "plugin": "Neutron 5 Unmask",
+    "field": "full",
+    "text": "Clarity без жёстких EQ-вырезов: Making a Scene — плотная ритм-гитара и широкий синтовый пэд в одной середине; Unmask на пэде с сайдчейном от гитары мягко освобождает место."
+   },
+   {
+    "plugin": "Neutron 5 Exciter",
+    "field": "full",
+    "text": "Гармоники и характер: Making a Scene — лёгкая сатурация приближает вокал к слушателю; гитары и клавиши оживают без простого подъёма верха."
+   }
+  ],
+  "generic_english": [
+   "bx_console AMEK 9099",
+   "bx_console British Class A",
+   "HVX Chain",
+   "Unfiltered Audio BYOME",
+   "Waves CLA-76 Black / Blue",
+   "Archetype: Abasi",
+   "Friedman JJ-100",
+   "Abbey Road Chambers",
+   "Bus EXCITER-104",
+   "BassKnob - STD",
+   "Swivel Audio The Sauce",
+   "Black Box Analog Design HG-Q",
+   "TBTECH Kirchhoff-EQ",
+   "bx_megadual",
+   "bx_megasingle",
+   "LTL SILVER BULLET mk2",
+   "Aphex Vintage Exciter Mono",
+   "Aphex Vintage Exciter Stereo",
+   "Nx Ocean Way Nashville Stereo",
+   "GTR Solo Tool Rack Mono/Stereo",
+   "GTR Solo Tool Rack Stereo",
+   "Maserati GTi Mono/Stereo",
+   "PRS Archon Mono",
+   "Abbey Road Chambers Stereo",
+   "Magma BB Tubes Mono"
+  ]
+ }
+}

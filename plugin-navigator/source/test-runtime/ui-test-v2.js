@@ -51,7 +51,7 @@ async function run(){
   // Catalog: 24, show more, filters, chips, clear.
   click('[data-view="plugins"]');ok(d.querySelectorAll('.plugin-card').length===24,'catalog limit 24');ok(q('#content').textContent.includes('показано 24'),'honest shown count');ok(q('#levelFilter')&&q('#statusFilter')&&q('#charFilter')&&q('#famFilter')&&q('#priFilter'),'all filters visible');
   click('#showMorePlugins');await wait(80);ok(d.querySelectorAll('.plugin-card').length===72,'show more +48');
-  change('#catFilter','Reverb');ok([...d.querySelectorAll('.plugin-card')].every(x=>x.textContent.includes('Reverb')||x.textContent.includes('реверб')),'category filter');ok(q('[data-clear-filter="category"]'),'active filter chip');q('[data-clear-filter="category"]').click();await wait(40);ok(q('#catFilter').value==='','chip clears filter');
+  change('#catFilter','Reverb');ok([...d.querySelectorAll('.plugin-card')].every(x=>appDB.plugins.find(p=>p.name===x.dataset.plugin)?.category==='Reverb'),'category filter');ok(q('[data-clear-filter="category"]'),'active filter chip');q('[data-clear-filter="category"]').click();await wait(40);ok(q('#catFilter').value==='','chip clears filter');
   change('#famFilter',appDB.families[0].name);ok(q('[data-clear-filter="family"]'),'family chip');click('#clearBtn');ok(q('#famFilter').value===''&&!q('#content').textContent.includes('показано 72'),'clear resets filters and limit');
   w.eval("state.ownedOnly=true;state.catalogLimit=24;renderContent()");click('#clearBtn');ok(!w.eval('state.ownedOnly'),'clear resets ownedOnly');
 

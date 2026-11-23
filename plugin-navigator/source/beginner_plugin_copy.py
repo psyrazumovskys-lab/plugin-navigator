@@ -330,12 +330,24 @@ def _this_one_does(plugin):
         return PRODUCT_SIMPLE[plugin['name']]
     desc = (plugin.get('description') or '').strip()
     kind = (plugin.get('kind') or '').strip()
+    name = plugin.get('name', '')
     # Не повторять название: первая фраза карточки уже „<name> — <роль>“.
-    for lead in (f"{plugin.get('name', '')} — ", f"{plugin.get('name', '')} - ", f"{plugin.get('name', '')}: "):
+    for lead in (f"{name} — ", f"{name} - ", f"{name}: "):
         if desc.casefold().startswith(lead.casefold()):
             desc = desc[len(lead):].strip()
             break
+    # Описание может начинаться с названия без тире: «AHEAD объединяет...».
+    # Заменяем на «Этот плагин», чтобы не повторять имя в одном абзаце.
+    if name and desc.casefold().startswith(name.casefold() + ' '):
+        rest = desc[len(name):].lstrip()
+        if rest and rest[0].islower():
+            desc = 'Этот плагин ' + rest
     hint = _keyword_hint(plugin)
+    if _cyr_ratio(desc) >= 0.18 and len(desc) >= 60:
+        # У карточки уже есть конкретное русское описание. Общий подсказчик
+        # по ключевому слову здесь только добавляет шум и иногда противоречит
+        # продукту (например, «sidechain» в описании компрессора).
+        return desc.rstrip('.')
     if _cyr_ratio(desc) >= 0.18 and len(desc) >= 24:
         core = desc.rstrip('.')
         if hint and hint[:18].casefold() not in core.casefold():
@@ -468,18 +480,22 @@ def beginner_copy(plugin, profile, sources):
         if many_sources else
         f'В каталоге он встречается в том числе на {src}. Это карта этой базы, не официальный список типичных задач.'
     )
+    # Быстрая карточка отвечает на три вопроса: что это, что делает именно
+    # этот продукт и чем он полезен. Служебную строку «в каталоге встречается»
+    # оставляем только в полном описании, иначе она повторяется в 594 карточках.
     simple = ' '.join(filter(None, [
         _sentence(f'{name} — {cat["tool"]}'),
         _sentence(does[0].upper() + does[1:] if does and does[0].islower() else does),
-        _sentence(family_hint) if family_hint and family_hint[:24].casefold() not in does.casefold() and not _redundant(family_hint, does) and not _repeats_fragment(family_hint, does) else '',
-        _sentence(catalog_line),
+        _sentence(family_hint) if family_hint and len(does) < 90 and family_hint[:24].casefold() not in does.casefold() and not _redundant(family_hint, does) and not _repeats_fragment(family_hint, does) else '',
     ]))
 
-    sound = ' '.join(filter(None, [
-        _sentence(cat['hear']),
-        _sentence(f'Именно у {name} это звучит так: {does}'),
-        _sentence(cat['start']),
-    ]))
+    # «Что изменится в звуке» — это слуховая реакция, а не повтор описания.
+    # Шаблон «Именно у X это звучит так» читался как машинная вставка.
+    sound_parts = [cat['hear']]
+    if does and not _redundant(does, cat['hear']) and not _repeats_fragment(does, cat['hear']):
+        sound_parts.append(does)
+    sound_parts.append(cat['start'])
+    sound = ' '.join(filter(None, (_sentence(x) for x in sound_parts)))
 
     note = ru_note(note)
     why_bits = [
@@ -489,7 +505,7 @@ def beginner_copy(plugin, profile, sources):
         _note = note.rstrip(".")
         why_bits.append(_sentence(_note[0].upper() + _note[1:]))
     choose = (profile or {}).get('choose') or ''
-    if choose and _cyr_ratio(choose) >= 0.12:
+    if choose and _cyr_ratio(choose) >= 0.30:
         why_bits.append(_sentence(choose))
     why = ' '.join(why_bits)
 
@@ -502,7 +518,6 @@ def beginner_copy(plugin, profile, sources):
         _sentence(cat['hear']),
         _sentence(cat['start']),
         _sentence(f'Пометка: {note.rstrip(".")}') if note else '',
-        _sentence('Названия ручек оставляйте английскими, как на панели. Если карта ручек помечена как модель семейства, сверяйте названия с окном плагина: это не дословный текст руководства.'),
     ]))
 
     return {
