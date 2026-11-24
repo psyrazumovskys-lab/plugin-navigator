@@ -86,7 +86,7 @@ assert 'function pluginBlurb' in script and 'Чем отличается' in scr
 assert '.check-lesson>p{margin:0 0 8px;color:#c6d3e4;font-size:15px' in style
 assert '.step-fact{' in style and 'font-size:13px' in style
 assert 'не сдвиг клипа' in script and '−12…−6' in html and '−18 dBFS RMS' in script
-assert DB['coverage']['officialExactProductPages']>=250 and DB['coverage']['officialVendorManualHubs']==595-DB['coverage']['officialExactProductPages']
+assert DB['coverage']['officialExactProductPages']>=250 and DB['coverage']['officialVendorManualHubs']==622-DB['coverage']['officialExactProductPages']
 # 3.6.1: привязки к источникам получили и карточки из отчёта (1041 из 1178),
 # поэтому покрытие выросло с 367 и продолжает расти по мере волн.
 assert DB['coverage']['sourceMappedPlugins']>=1200

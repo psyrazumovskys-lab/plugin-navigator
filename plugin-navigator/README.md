@@ -2,23 +2,23 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.25.1** — 17 октября 2026.
+**Актуальная версия: 3.26.0** — 17 октября 2026.
 
 ## Структура папки
 
 - `current/` — актуальная версия: HTML-приложение, Windows x64, нативная macOS universal, резервная macOS-обёртка, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
-- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`;
+- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.26.0 — в `reports/Plugin_Navigator_v3.26.0_Local_AI_Report.md`;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.25.1_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.26.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.25.1.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.25.1_Windows_x64.zip` — portable Windows 10/11 x64;
-- `Plugin_Navigator_Full_v3.25.1_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
-- `Plugin_Navigator_Full_v3.25.1_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
+- `Plugin_Navigator_Full_v3.26.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.26.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.26.0_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
+- `Plugin_Navigator_Full_v3.26.0_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -26,7 +26,17 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.25.1, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.26.0, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+
+## Новое в 3.26.0 — 27 карточек Black Rooster Audio
+
+- **Каталог вырос до 1801 карточки.** Из пользовательского файла `All_Installed_Plugins-5.txt` добавлены 27 эффектов Black Rooster Audio, которых не было в 3.25.1.
+- **Что добавлено:** VLA-2A, VLA-2A Mark II, VLA-3A, VLA-FET, VTC-2, OmniTec-436C, BlackAsh SC-5, BlueAsh SC-5, KH-COMP1, The Canary, VPRE-73, VPRE-73 Halloween Edition, OmniTec-67A, Magnetite, VEQ-1P, VEQ-5, VHL-3C, KH-EQ1, RO-GOLD, RO-140, RO-SPR, TD-201, Cypress TT-15, GA-GT2, Edelweiss '72, VWB-1X, PS-VC1.
+- **Полноценные карточки, не заглушки.** У каждой: категория, семейство, простое описание, `where`, практическая заметка, точная официальная страница, use-привязки, 4–8 Controls, 4 рецепта со стартовыми значениями, guide и маркер.
+- **Официальные источники.** Названия, режимы и Controls сверены с `blackroosteraudio.com/en/products` 17.10.2026; всего 155 новых Controls, 606 точных product pages.
+- **Состав базы.** 1801 плагин, 622 curated и 1179 auto, 168 семейств, 33 источника, 99 цепочек, 22 этапа; `Unknown refs: 0`.
+- **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 18 Python- и 7 node-тестов, включая новый `test_black_rooster_layer.py` (27 продуктов, 155 Controls, 604 рецепта).
+- **Готовые файлы.** Папка Google Drive `1DpldjqgTcF7iendAoewZbkTQQgP_nZqS` (внутри `v2.7.7` → `v3.26.0`). Линия 3.25.1 не изменяется.
 
 ## Новое в 3.25.1 — вычитка всех 1774 карточек
 

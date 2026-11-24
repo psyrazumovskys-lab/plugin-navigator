@@ -1,4 +1,4 @@
-Plugin Navigator 3.25.1 — macOS
+Plugin Navigator 3.26.0 — macOS
 ================================
 
 Нативная сборка для Intel и Apple Silicon (MacBook Air/Pro, iMac, Mac mini).
@@ -8,7 +8,7 @@ Neutralinojs 6.10.0, на котором работает приложение.
 Что внутри
 ----------
 Plugin Navigator.app — нативное приложение на Neutralinojs 6.10.0.
-Внутри — полный офлайн-справочник: 1774 плагина, 168 семейств, 99 цепочек,
+Внутри — полный офлайн-справочник: 1801 плагина, 168 семейств, 99 цепочек,
 локальный ИИ WebLLM и все карточки на русском. Отдельный браузер и локальный
 сервер не нужны.
 
@@ -93,4 +93,4 @@ macOS 14.0 или новее, а `uname -m` — arm64 или x86_64.
 SHA-256 архива, `resources.neu` внутри архива, бинарника Neutralino и
 встроенного HTML указаны в CHECKSUMS_SHA256.txt. Проверка на Mac:
 
-    shasum -a 256 "Plugin_Navigator_Full_v3.25.1_macOS_universal.zip"
+    shasum -a 256 "Plugin_Navigator_Full_v3.26.0_macOS_universal.zip"

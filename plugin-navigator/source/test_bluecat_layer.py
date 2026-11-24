@@ -79,11 +79,11 @@ for src in BLUECAT_PLUGINS:
 assert controls == 288, controls
 assert settings == 112, settings
 assert sum(len(v) for v in BLUECAT_STARTERS.values()) == 112
-assert DB['coverage']['plugins'] == 1774
-assert DB['coverage']['catalogCards'] == 1774
-assert DB['coverage']['plainCards'] == 1774
-assert DB['coverage']['markers'] == 1774
-assert DB['coverage']['officialExactProductPages'] == 579
+assert DB['coverage']['plugins'] == 1801
+assert DB['coverage']['catalogCards'] == 1801
+assert DB['coverage']['plainCards'] == 1801
+assert DB['coverage']['markers'] == 1801
+assert DB['coverage']['officialExactProductPages'] == 606
 assert DB['coverage']['officialVendorManualHubs'] == 16
 assert DB['coverage']['families'] == 168
 print(json.dumps({

@@ -789,3 +789,7 @@ EXTRA_PRODUCT_CONTROLS.update(BLUECAT_PRODUCT_CONTROLS)
 # Kilohearts and Analog Obsession product maps, 3.25.0.
 from vendor_expansion_data import VENDOR_PRODUCT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(VENDOR_PRODUCT_CONTROLS)
+
+# Black Rooster Audio installed products added in 3.26.0.
+from black_rooster_catalog import BLACK_ROOSTER_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(BLACK_ROOSTER_CONTROLS)

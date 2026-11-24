@@ -13239,6 +13239,229 @@
     "color"
    ],
    "basis": "Официальные страницы и документация Analog Obsession: назначение, элементы управления и рабочий сценарий; сложность и статус — оценка по источнику."
+  },
+  "VLA-2A": {
+   "level": "simple",
+   "status": "legend",
+   "chars": [
+    "color",
+    "pro"
+   ],
+   "basis": "Оптический leveling-компрессор в духе LA-2A. Начните с Peak Reduction 25–35% и Gain для уровня bypass. На вокале сначала Compress и Response Slow; Limit — только для пиков."
+  },
+  "VLA-2A Mark II": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "color",
+    "pro"
+   ],
+   "basis": "Расширенный оптический LA-2A-компрессор. Cell A — прозрачный старт, Cell C — если нужен firmer контроль. Emphasis убирает over-trigger от ярких согласных; Mix 30–50% на параллели."
+  },
+  "VLA-3A": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "color",
+    "pro"
+   ],
+   "basis": "Быстрый оптический компрессор в духе LA-3A. Peak Reduction до 35%, Gain для уровня. На барабанах Compress и быстрый захват; Limit — когда нужен более жёсткий контроль пиков."
+  },
+  "VLA-FET": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "color",
+    "pro"
+   ],
+   "basis": "FET-компрессор в духе 1176 с быстрой атакой. Input до 3–6 dB GR, Output level-match. Для parallel drums попробуйте Ratio All и Mix 30–50%; Sidechain HPF 80–150 Гц."
+  },
+  "VTC-2": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "color"
+   ],
+   "basis": "Ламповый компрессор с драйвом и параллелью. Drive 20–35%, Threshold до 2–4 dB GR, Trim level-match. На вокале Ratio 4:1 и Mix 100%; на drums попробуйте Drive выше и Mix 30–50%."
+  },
+  "OmniTec-436C": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "color",
+    "pro"
+   ],
+   "basis": "Vari-mu ламповый компрессор. Начните с 1–3 dB GR и Ratio 2:1–4:1. На мастере оставьте 0.5–1.5 dB, на вокале — 2–4 dB."
+  },
+  "BlackAsh SC-5": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "color"
+   ],
+   "basis": "VCA-компрессор 80-х с внешним sidechain. Threshold до 2–4 dB GR, Attack fast для drums. Внешний sidechain включайте только для ducking; без него SC не нужен."
+  },
+  "BlueAsh SC-5": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "color"
+   ],
+   "basis": "VCA-компрессор 70-х с быстрым attack. Threshold до 3–5 dB GR, Attack fast, Ratio 4:1. На гитарах проверьте, не съедает ли компрессор середину."
+  },
+  "KH-COMP1": {
+   "level": "complex",
+   "status": "golden",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Подписной универсальный компрессор с Hilbert transformer. Начните с 2–4 dB GR и Ratio 4:1; Attack/Release по источнику. Mix 100% для контроля, 30–60% для parallel."
+  },
+  "The Canary": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "swiss"
+   ],
+   "basis": "Транзиент-шейпер и сустейн-контроль для барабанов. Сначала Attack +10–20%, затем Sustain по длине хвоста. Сравнивайте с bypass на одной громкости; на оверхедах работайте мягче."
+  },
+  "VPRE-73": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "color"
+   ],
+   "basis": "Винтажный преамп и сатурация в духе Neve 1073. Input 2–4 dB drive, Output level-match. На вокале HF shelf не выше +1–2 dB, иначе sibilance станет резче."
+  },
+  "VPRE-73 Halloween Edition": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "color",
+    "unusual"
+   ],
+   "basis": "Ограниченная версия VPRE-73 с другим характером. Ставьте на копию дорожки или parallel, если нужен более тёмный character. Не заменяйте обычный VPRE-73 без сравнения."
+  },
+  "OmniTec-67A": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "color"
+   ],
+   "basis": "Винтажный ламповый преамп с сатурацией. Drive 2–4 dB, Output level-match. На вокале осторожно с верхом: лампа быстро добавляет резкость."
+  },
+  "Magnetite": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "color"
+   ],
+   "basis": "Ленточная сатурация с flutter и wow. Saturation 15–30%, Flutter/Wow малыми значениями. На мастере не больше 10–15% и проверяйте mono/низ."
+  },
+  "VEQ-1P": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "color"
+   ],
+   "basis": "Пассивный program EQ с музыкальными полками. Сначала Low Boost/Cut и High Boost/Cut в противофазе по чуть-чуть. На мастере не больше 1–2 dB за движение."
+  },
+  "VEQ-5": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "color"
+   ],
+   "basis": "Среднечастотный эквалайзер 200 Гц–7 кГц. Начните с ±1–2 dB в 800 Гц–3 кГц. На вокале избегайте узкого boost 2–4 кГц, если уже есть presence."
+  },
+  "VHL-3C": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "swiss"
+   ],
+   "basis": "Пассивный high/low-pass фильтр. HPF на вокале 70–120 Гц, LPF 10–16 кГц — только по необходимости. На басе проверьте, не уходит ли фундамент."
+  },
+  "KH-EQ1": {
+   "level": "complex",
+   "status": "golden",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Полупараметрический 5-полосный EQ с сатурацией. Начните с ±1–2 dB, saturation включайте по одной полосе. На мастере осторожно: пять полос легко перекрашивают баланс."
+  },
+  "RO-GOLD": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "swiss"
+   ],
+   "basis": "Бесплатный винтажный gold-plate reverb. Ставьте на send, return 100% wet. Pre-delay 20–40 мс для вокала; низ на return срежьте HPF 200–400 Гц."
+  },
+  "RO-140": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "swiss"
+   ],
+   "basis": "Винтажный plate-реверб с выбором материала. Material выбирайте до Decay. На вокале Pre-delay 20–35 мс, HPF на return 250 Гц."
+  },
+  "RO-SPR": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "color"
+   ],
+   "basis": "Винтажный пружинный реверб. Spring type выбирайте под характер; Bass Cut 100–200 Гц, чтобы низ не гудел. На вокале Mix 15–30% через send."
+  },
+  "TD-201": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "color"
+   ],
+   "basis": "Винтажный многоголовочный ленточный эхо. Начните с 1/8 или 1/4, Feedback 15–30%, HPF 200–500 Гц и LPF 4–8 кГц. На send — 100% wet."
+  },
+  "Cypress TT-15": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "swiss"
+   ],
+   "basis": "Бесплатный гитарный усилитель с чистым и crunch-звуком. Gain до лёгкого crunch, Bass/Mid/Treble по кабинету. Проверьте низ: гитара не должна занимать бас."
+  },
+  "GA-GT2": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "swiss"
+   ],
+   "basis": "Гитарный и басовый преамп/DI с перегрузом. Gain до нужного характера, Output level-match. Для баса срежьте лишний верх LPF, чтобы не спорить с тарелками."
+  },
+  "Edelweiss '72": {
+   "level": "complex",
+   "status": "golden",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Винтажный канальный strip для микса и мастеринга. Сначала Input и фильтры, затем EQ ±1–2 dB и компрессия 1–3 dB. На мастере оставьте больше запаса."
+  },
+  "VWB-1X": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "pro",
+    "color"
+   ],
+   "basis": "Винтажный канальный strip: EQ, компрессия, сатурация. Включайте только нужные модули. Input без клипа, компрессия 1–3 dB, EQ широко; Output level-match."
+  },
+  "PS-VC1": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Полный вокальный канал из шести модулей. Сначала Input и cleanup, затем EQ, компрессия 2–3 dB, de-ess по необходимости. Не включайте все модули сразу."
   }
  }
 }

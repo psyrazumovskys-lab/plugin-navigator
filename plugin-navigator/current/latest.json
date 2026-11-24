@@ -1,27 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.25.1",
+  "version": "3.26.0",
   "released": "2026-10-17",
   "notes": [
-    "Вычитаны все 1774 карточки: понятное описание, зачем нужен плагин, что изменится в звуке и куда его ставить",
-    "Убраны шаблонные хвосты, повторы названий и англо-русская каша; английскими остались только названия ручек и продуктов",
-    "Заполнены ручки без прочерков: роль, что слышно, стартовое значение и ограничение",
-    "Единицы приведены к русскому виду: дБ, кГц, Гц, мс; исправлены заголовки «Моно/Стерео-версия»",
-    "1774 плагина, 168 семейств, 33 источника, 99 цепочек, 22 этапа",
-    "откат на предыдущую версию 3.25.0 остаётся в «О программе → Мои данные»",
-    "macOS: нативная сборка на Neutralinojs 6.10.0 (Intel + Apple Silicon, macOS 14+); обновление контента — через ZIP и resources.neu"
+    "Добавлены 27 карточек Black Rooster Audio из установленного набора: VLA, VTC, OmniTec, Ash SC-5, KH, преампы, EQ, ревербы, delay и гитарные усилители",
+    "1801 плагин: полноценные описания, Controls, стартовые настройки и место в цепочке у каждой карточки",
+    "Точных официальных страниц: 606; Unknown refs: 0",
+    "Windows, macOS universal и macOS launcher пересобраны из одного HTML"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.25.1_Windows_x64.zip",
-      "size": 7740725,
-      "sha256": "840dbba34e6a2fc1f09f18365b259684b6f84d88bedc5eb41ac2367d232af1da",
-      "url": "https://drive.google.com/uc?export=download&id=13SJDBNsAXFXC9MAKRcsP4e3oGVfrhMH4"
+      "name": "Plugin_Navigator_Full_v3.26.0_Windows_x64.zip",
+      "size": 7794884,
+      "sha256": "dfe99dc32f1e321652ce9ab176bd6140de619f3524dcff9e60f2887d3686c6d7",
+      "url": "https://drive.google.com/uc?export=download&id=19l_FBQq-OIrWE9ERMrffC0tPwNEMXJ7m"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH",
+  "downloadPage": "https://drive.google.com/drive/folders/1DpldjqgTcF7iendAoewZbkTQQgP_nZqS",
   "macos": {
     "app": "Plugin Navigator.app",
     "executable": "Contents/MacOS/Plugin_Navigator_Full",
@@ -30,12 +27,12 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.25.1_macOS_universal.zip",
-      "size": 8502342,
-      "sha256": "92696b4dd7a2c9a2fd050fd395954168eade9423016f5138d03d9b609fe4daf1",
-      "url": "https://drive.google.com/uc?export=download&id=1IQC4xEJubXTUNDXkIBWKY8admyuGpTRM"
+      "name": "Plugin_Navigator_Full_v3.26.0_macOS_universal.zip",
+      "size": 8556483,
+      "sha256": "f1da6371d33cb2bde0c56aa5a2a394c8b330dc6d8d59af0bf0f7d5f0bb850a0a",
+      "url": "https://drive.google.com/uc?export=download&id=1i72-iSEjDN498B_zTw-PS_pw_6l_yPmq"
     },
-    "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH",
+    "downloadPage": "https://drive.google.com/drive/folders/1DpldjqgTcF7iendAoewZbkTQQgP_nZqS",
     "launcher": {
       "app": "Plugin Navigator.app",
       "executable": "Contents/MacOS/PluginNavigator",
@@ -43,12 +40,12 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.25.1_macOS_launcher.zip",
-        "size": 6618484,
-        "sha256": "809b6cb8d33572dbc9a4aea83568205049101baa8ac17ceb0ea21a5c1b109fd5",
-        "url": "https://drive.google.com/uc?export=download&id=15ajLmAQ1jYZa4Rri_artodl2O13De1uF"
+        "name": "Plugin_Navigator_Full_v3.26.0_macOS_launcher.zip",
+        "size": 6672772,
+        "sha256": "bf9086bbaa7e0673f673e8dd02d608a2e7a2e5dbf180850b39a3373f87add6a4",
+        "url": "https://drive.google.com/uc?export=download&id=1w3uZLZsmPNJSBZXPNnQ1F1iF7VHHlYPM"
       },
-      "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH"
+      "downloadPage": "https://drive.google.com/drive/folders/1DpldjqgTcF7iendAoewZbkTQQgP_nZqS"
     }
   }
 }
