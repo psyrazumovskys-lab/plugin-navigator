@@ -69,7 +69,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/clipper",
         uses=[("Малый барабан / Snare / Clap", "Limiter / clipper", True),
               ("Drum Bus", "Limiter / clipper", False),
-              ("Mix Bus / Stereo Bus", "Limiter / clipper", False)],
+              ("Mix Bus / Stereo Bus", "Limiter / clipper", False),
+              ("Drum Loop", "Limiter / clipper", False)],
         controls=[
             ctl("Input", "Сколько сигнала заходит в клиппер.", "Больше — сильнее срезаются пики и плотнее звук.", "2–4 dB по индикатору клиппинга."),
             ctl("Clipper Threshold", "Потолок, выше которого волна срезается.", "Ниже — больше клиппинга и громче; выше — чище и спокойнее.", "−1…−3 dBFS для шины; ниже для агрессивного эффекта."),
@@ -94,7 +95,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/delays",
         uses=[("Lead Vocal", "Delay / echo", True),
               ("Electric Guitar", "Delay / echo", False),
-              ("FX / Transitions / Sound Design", "Delay / echo", False)],
+              ("FX / Transitions / Sound Design", "Delay / echo", False),
+              ("Samples / Loops", "Delay / echo", False)],
         controls=[
             ctl("Delay Mode", "Выбирает готовый характер задержки.", "Меняет не только время, но и окраску повторов.", "Slap для вокала, rhythmic для гитары."),
             ctl("Time", "Время задержки или нотная длительность.", "Больше — дальше повтор; sync держит ритм.", "1/8 с точкой или 90–140 мс для slap."),
@@ -123,7 +125,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/drum-bus",
         uses=[("Drum Bus", "Channel strip / macro", True),
               ("Room Microphones", "Компрессия / уровень", False),
-              ("Drum Loop", "Сатурация / цвет", False)],
+              ("Drum Loop", "Сатурация / цвет", False),
+              ("Toms", "Компрессия / уровень", False)],
         controls=[
             ctl("Standard / Slammed", "Выбирает режим компрессии шины.", "Standard — клей, Slammed — плотная параллель.", "Standard на старте."),
             ctl("Comp", "Глубина компрессии одним регулятором.", "Больше — плотнее и ровнее, меньше — свободнее.", "3–5 dB gain reduction."),
@@ -153,7 +156,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/cr-1",
         uses=[("Drum Loop", "Сатурация / цвет", True),
               ("Drum Bus", "Сатурация / цвет", False),
-              ("Synth Bass", "Сатурация / цвет", False)],
+              ("Synth Bass", "Сатурация / цвет", False),
+              ("Samples / Loops", "Сатурация / цвет", False)],
         controls=[
             ctl("Dynamic Modes", "Выбирает характер реакции на транзиенты.", "Одни режимы делают звук тонким и хрупким, другие — резким.", "Режим, который не съедает удар."),
             ctl("Crush", "Глубина компрессии и искажения.", "Больше — плотнее, грязнее и агрессивнее.", "30–40%."),
@@ -177,7 +181,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/dsr",
         uses=[("Lead Vocal", "Де-эссер / sibilance", True),
               ("Backing Vocals", "Де-эссер / sibilance", False),
-              ("Speech / Podcast / Dialog", "Де-эссер / sibilance", False)],
+              ("Speech / Podcast / Dialog", "Де-эссер / sibilance", False),
+              ("Vocal Bus", "Де-эссер / sibilance", False)],
         controls=[
             ctl("Threshold", "С какого уровня сибилянт начинает срезаться.", "Ниже — больше обработки, выше — меньше.", "По самым громким «с»."),
             ctl("Range", "Максимальная глубина среза.", "Больше — сильнее давит «с», но может шепелявить.", "3–5 dB."),
@@ -202,7 +207,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/escalator",
         uses=[("Drum Bus", "Сатурация / цвет", True),
               ("Vocal Bus", "Сатурация / цвет", False),
-              ("Mix Bus / Stereo Bus", "Сатурация / цвет", False)],
+              ("Mix Bus / Stereo Bus", "Сатурация / цвет", False),
+              ("Drum Loop", "Сатурация / цвет", False)],
         controls=[
             ctl("Amount", "Одна ручка, задающая количество сатурации.", "До 35% — тепло, 50–70% — драйв, выше — гритти-клиппинг.", "25–35% для тепла."),
             ctl("Output", "Компенсирует громкость после сатурации.", "Позволяет сравнивать характер, а не уровень.", "Level-match с bypass."),
@@ -227,7 +233,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/low-control",
         uses=[("Бочка / Kick", "Низ / фундамент", True),
               ("Bass Guitar", "Компрессия / уровень", False),
-              ("808 / Sub Bass", "Низ / фундамент", False)],
+              ("808 / Sub Bass", "Низ / фундамент", False),
+              ("Mix Bus / Stereo Bus", "Компрессия / уровень", False)],
         controls=[
             ctl("Threshold", "Порог срабатывания низкочастотного компрессора.", "Ниже — больше компрессии и ровнее низ.", "3–4 dB gain reduction."),
             ctl("Low Gain", "Уровень обрабатываемой низкой полосы.", "Больше — плотнее и тяжелее, меньше — чище.", "0…+2 dB."),
@@ -256,7 +263,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/oxygen",
         uses=[("Lead Vocal", "EQ / тон", True),
               ("Малый барабан / Snare / Clap", "EQ / тон", False),
-              ("Acoustic Guitar", "EQ / тон", False)],
+              ("Acoustic Guitar", "EQ / тон", False),
+              ("Vocal Bus", "EQ / тон", False)],
         controls=[
             ctl("Control Mode", "Punch или Smooth — общий характер обработки.", "Punch резче и агрессивнее, Smooth мягче и музыкальнее.", "Smooth для вокала, Punch для барабанов."),
             ctl("Oxygen Type", "Bite, Presence или Air — область и характер верха.", "Bite — атака и резкость, Presence — разборчивость, Air — воздух.", "Presence на вокале, Air на шине."),
@@ -284,7 +292,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/reviver",
         uses=[("Room Microphones", "Транзиенты", True),
               ("Бочка / Kick", "Транзиенты", False),
-              ("Drum Loop", "Транзиенты", False)],
+              ("Drum Loop", "Транзиенты", False),
+              ("Малый барабан / Snare / Clap", "Транзиенты", False)],
         controls=[
             ctl("Low Band", "Шейпинг атаки и хвоста в низкой полосе.", "Больше — плотнее удар и тело; меньше — мягче.", "Малые значения, по 10–20%."),
             ctl("Mid Band", "Шейпинг в средней полосе.", "Меняет щелчок и разборчивость середины.", "10–20%."),
@@ -314,7 +323,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/silencer",
         uses=[("Малый барабан / Snare / Clap", "Gate / expander", True),
               ("Бочка / Kick", "Gate / expander", False),
-              ("Toms", "Gate / expander", False)],
+              ("Toms", "Gate / expander", False),
+              ("Electric Guitar", "Gate / expander", False)],
         controls=[
             ctl("Threshold", "Уровень, на котором гейт открывается.", "Ниже — гейт открыт чаще, выше — чище, но можно потерять удары.", "По самым тихим полезным ударам."),
             ctl("Drum Mode", "Готовый режим под малый, бочку или томы.", "Меняет скорость и характер открытия.", "Режим под конкретный барабан."),
@@ -344,7 +354,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/telofi",
         uses=[("FX / Transitions / Sound Design", "Creative FX", True),
               ("Drum Loop", "Creative FX", False),
-              ("Samples / Loops", "Creative FX", False)],
+              ("Samples / Loops", "Creative FX", False),
+              ("Acoustic Guitar", "Creative FX", False)],
         controls=[
             ctl("Effect", "Общая сила lo-fi обработки.", "Больше — уже полоса и сильнее эффект.", "40–60%."),
             ctl("Tone", "Баланс глухого и тонкого звука.", "Влево — темнее, вправо — тоньше и резче.", "По центру."),
@@ -371,7 +382,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/telos-bass",
         uses=[("Bass Guitar", "Channel strip / macro", True),
               ("Bass Bus", "Channel strip / macro", False),
-              ("Synth Bass", "Компрессия / уровень", False)],
+              ("Synth Bass", "Компрессия / уровень", False),
+              ("808 / Sub Bass", "Сатурация / цвет", False)],
         controls=[
             ctl("Hi & Lo Cut Filters", "Фильтры по краям спектра.", "Убирают саб-гул и лишний верх.", "HP 30–40 Гц, LP 8–12 кГц."),
             ctl("Low", "Компрессия и уровень самого низа.", "Больше — плотнее и ровнее саб.", "20–30%."),
@@ -405,7 +417,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/telos-drums",
         uses=[("Drum Bus", "Channel strip / macro", True),
               ("Бочка / Kick", "Channel strip / macro", False),
-              ("Малый барабан / Snare / Clap", "Channel strip / macro", False)],
+              ("Малый барабан / Snare / Clap", "Channel strip / macro", False),
+              ("Toms", "Channel strip / macro", False)],
         controls=[
             ctl("Drum Mode", "Оптимизирует обработку под часть установки.", "Меняет баланс и поведение компрессора.", "Full Kit или нужный барабан."),
             ctl("Low / Mid / High", "Три полосы тонального баланса.", "Больше низа, середины или верха.", "Low +1, Mid 0, High +1."),
@@ -439,7 +452,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/telos-guitars",
         uses=[("Electric Guitar", "EQ / тон", True),
               ("Guitar Bus", "Channel strip / macro", False),
-              ("Acoustic Guitar", "EQ / тон", False)],
+              ("Acoustic Guitar", "EQ / тон", False),
+              ("Electric Guitar", "Убрать резкость / de-harsh", False)],
         controls=[
             ctl("Hi & Lo Cut Filters", "Фильтры по краям спектра.", "Убирают гул и лишний шипящий верх.", "HP 80–100 Гц, LP 10–12 кГц."),
             ctl("Low", "Полка или пик в низкой области.", "Больше — тела и панча, меньше — чище.", "+1…+2 dB shelf."),
@@ -472,7 +486,8 @@ BLACK_SALT_PLUGINS = [
         link="https://blacksaltaudio.com/telos-vocals",
         uses=[("Lead Vocal", "Channel strip / macro", True),
               ("Backing Vocals", "Channel strip / macro", False),
-              ("Speech / Podcast / Dialog", "Channel strip / macro", False)],
+              ("Speech / Podcast / Dialog", "Channel strip / macro", False),
+              ("Vocal Bus", "Channel strip / macro", False)],
         controls=[
             ctl("Hi & Lo Cut Filters", "Фильтры по краям спектра.", "Убирают rumble и лишний шипящий верх.", "HP 70–90 Гц, LP 12–15 кГц."),
             ctl("Low", "Низ вокала: убрать гул или добавить тепло.", "Больше — теплее и полнее, меньше — чище.", "0…+1 dB."),

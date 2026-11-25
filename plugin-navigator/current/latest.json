@@ -15,9 +15,9 @@
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
       "name": "Plugin_Navigator_Full_v3.27.0_Windows_x64.zip",
-      "size": 7848839,
-      "sha256": "69c39f721a6275f52bd5f7d5cc421bfe012bb1576348ff0a0495cd2a0abd15fd",
-      "url": "https://drive.google.com/uc?export=download&id=1q7GKcu2RjFETPfZZCXF_nuoWumXgvnoV"
+      "size": 7852894,
+      "sha256": "e4108816a712f68846596820162dc90c1e705b1d8d260b175eed89ba7572846e",
+      "url": "https://drive.google.com/uc?export=download&id=1Ccz8Rk-zz8xO4N2q0N0W4sdE7HUJyBxS"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/11FllQwc3M00ksFHRyhzxGP4dIPwxiLPR",
@@ -30,9 +30,9 @@
     "neutralino": "6.10.0",
     "zip": {
       "name": "Plugin_Navigator_Full_v3.27.0_macOS_universal.zip",
-      "size": 8610242,
-      "sha256": "3f756e4c8da9507a4affd96f882526e295550c060d24d4016f7ec2d3632f8c49",
-      "url": "https://drive.google.com/uc?export=download&id=1AixixQJ3caHEi7z3cB-_SAYLQWsNoNjz"
+      "size": 8614643,
+      "sha256": "ce33cf767e4720f96a5cabbdc861b36613498a28ae8f0da4400edffb84bc2e44",
+      "url": "https://drive.google.com/uc?export=download&id=14boRTbp3WMQ7Z8Bf-B9AxvtCk_y0eose"
     },
     "downloadPage": "https://drive.google.com/drive/folders/11FllQwc3M00ksFHRyhzxGP4dIPwxiLPR",
     "launcher": {
@@ -43,9 +43,9 @@
       "format": "app-zip-launcher",
       "zip": {
         "name": "Plugin_Navigator_Full_v3.27.0_macOS_launcher.zip",
-        "size": 6726609,
-        "sha256": "ddc97e4936436ce8c84648105c6c982fab9596227e9f5682cc623eb8633d6b99",
-        "url": "https://drive.google.com/uc?export=download&id=1_hsFJ9o96zWbBIv4ppBQsn-c7N6yQWaQ"
+        "size": 6731095,
+        "sha256": "1b82d11bb461d26da67d7c59549c60430d8c370521b63cf413c200a753b81831",
+        "url": "https://drive.google.com/uc?export=download&id=1jHZF2am8y-1eRTARtZlEb8SoiHcTe2Sv"
       },
       "downloadPage": "https://drive.google.com/drive/folders/11FllQwc3M00ksFHRyhzxGP4dIPwxiLPR"
     }
