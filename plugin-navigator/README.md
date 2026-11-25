@@ -2,23 +2,23 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.27.0** — 17 октября 2026.
+**Актуальная версия: 3.27.1** — 17 октября 2026.
 
 ## Структура папки
 
 - `current/` — актуальная версия: HTML-приложение, Windows x64, нативная macOS universal, резервная macOS-обёртка, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
-- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.27.0 — в `reports/Plugin_Navigator_v3.27.0_Local_AI_Report.md`;
+- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.27.1 — в `reports/Plugin_Navigator_v3.27.1_Local_AI_Report.md`;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.27.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.27.1_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.27.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.27.0_Windows_x64.zip` — portable Windows 10/11 x64;
-- `Plugin_Navigator_Full_v3.27.0_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
-- `Plugin_Navigator_Full_v3.27.0_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
+- `Plugin_Navigator_Full_v3.27.1.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.27.1_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.27.1_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
+- `Plugin_Navigator_Full_v3.27.1_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -26,7 +26,16 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.27.0, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.27.1, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+
+## Новое в 3.27.1 — исправлен канал обновлений Windows
+
+- **Причина.** Встроенный адрес обновлений указывал на постоянный `latest.json` с ID `1-lHfa…`, но после 3.25.1 этот файл перестали обновлять: каждый новый выпуск публиковал манифест как новый файл с новым ID. Поэтому приложение 3.26.0 и 3.27.0 честно проверяло канал и видело там 3.25.1 — обновления не появлялись.
+- **Что исправлено.** `update_config.json` снова привязан к постоянному файлу канала; его содержимое обновляется на месте, ID не меняется. В манифест записаны актуальные Windows/macOS ZIP, размеры, SHA-256 и ссылки на папку 3.27.1.
+- **Как проверить.** «Ещё → О программе → Проверить обновления»: установленная 3.27.0 должна увидеть 3.27.1 и предложить установку. Автоматическая проверка выполняется не чаще раза в сутки.
+- **Состав не менялся.** 1816 карточек, 637 curated, 621 точная product page, 103 Control Black Salt Audio; исправление касается только канала доставки обновлений.
+- **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS; `test_update_channel.py` и `test_runtime.js` проверяют манифест, версию, размер, SHA-256 и сценарий установки.
+- **Готовые файлы.** Папка Google Drive `1t7lns6TwGNvMw8FRiby6fuOiEifATUjm` (`v3.27.1`). Стабильный манифест канала — `1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3`.
 
 ## Новое в 3.27.0 — 15 карточек Black Salt Audio
 

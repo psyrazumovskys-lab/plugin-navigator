@@ -1,4 +1,4 @@
-Plugin Navigator 3.27.0 — macOS
+Plugin Navigator 3.27.1 — macOS
 ================================
 
 Нативная сборка для Intel и Apple Silicon (MacBook Air/Pro, iMac, Mac mini).
@@ -93,4 +93,4 @@ macOS 14.0 или новее, а `uname -m` — arm64 или x86_64.
 SHA-256 архива, `resources.neu` внутри архива, бинарника Neutralino и
 встроенного HTML указаны в CHECKSUMS_SHA256.txt. Проверка на Mac:
 
-    shasum -a 256 "Plugin_Navigator_Full_v3.27.0_macOS_universal.zip"
+    shasum -a 256 "Plugin_Navigator_Full_v3.27.1_macOS_universal.zip"

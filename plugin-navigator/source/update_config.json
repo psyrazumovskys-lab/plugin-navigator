@@ -1,8 +1,8 @@
 {
   "manifestUrl": "https://drive.google.com/uc?export=download&id=1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3",
   "manifestFileId": "1-lHfa-c662btVL5ql7Q75Q5xsGp_Ups3",
-  "downloadPage": "https://drive.google.com/drive/folders/13dU75t0THCstefgUC0PxZCDto7EhfzpH",
-  "notes": "manifestUrl — прямая ссылка на latest.json (Google Drive: https://drive.google.com/uc?export=download&id=FILE_ID). downloadPage — папка для ручного скачивания.",
+  "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
+  "notes": "manifestUrl — постоянный файл канала обновлений latest.json; его содержимое обновляется на месте (ID не меняется). downloadPage — папка текущего выпуска для ручного скачивания. При выпуске новой версии сначала загружаются ZIP-архивы, затем этим же ID перезаписывается latest.json.",
   "legacyManifestIds": {
     "3.11.0-3.12.0": "1Twl557-nSxGQlv67dc8R80hMJdAQgaFk",
     "3.13.0": "1FLj3KZW2gJoCNsLf-4X_TTh0zARfiMFk",
