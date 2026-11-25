@@ -2,23 +2,23 @@
 
 Автономный русскоязычный справочник по аудиоплагинам и конструктор цепочек обработки.
 
-**Актуальная версия: 3.26.0** — 17 октября 2026.
+**Актуальная версия: 3.27.0** — 17 октября 2026.
 
 ## Структура папки
 
 - `current/` — актуальная версия: HTML-приложение, Windows x64, нативная macOS universal, резервная macOS-обёртка, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
-- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.26.0 — в `reports/Plugin_Navigator_v3.26.0_Local_AI_Report.md`;
+- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.27.0 — в `reports/Plugin_Navigator_v3.27.0_Local_AI_Report.md`;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.26.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.27.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.26.0.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.26.0_Windows_x64.zip` — portable Windows 10/11 x64;
-- `Plugin_Navigator_Full_v3.26.0_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
-- `Plugin_Navigator_Full_v3.26.0_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
+- `Plugin_Navigator_Full_v3.27.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.27.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.27.0_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
+- `Plugin_Navigator_Full_v3.27.0_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -26,7 +26,18 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.26.0, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.27.0, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+
+## Новое в 3.27.0 — 15 карточек Black Salt Audio
+
+- **Каталог вырос до 1816 карточек.** Из списка пользователя добавлены 15 установленных продуктов Black Salt Audio: Clipper 1.2.4, BSA Delays 1.0.12, BSA Drum Bus 1.0.1, CR-1 1.0.1, DSR 1.0.6, Escalator 1.4.2, Low Control 1.3.2, Oxygen 1.3.2, Reviver 1.2.2, Silencer 1.1.4, TeloFi 1.2.3, Telos - Bass 1.1.0, Telos - Drums 1.1.2, Telos - Guitars 1.1.3, Telos - Vocals 1.1.2.
+- **Полноценные карточки.** У каждой: осмысленная категория и семейство, простое описание без маркетингового копипаста, практическая заметка, точная официальная страница продукта, 3 use-привязки, 4–11 Controls, 4 рецепта со стартовыми значениями, guide и маркер сложности/статуса. Версия из списка пользователя записана в поле `version` и в заметке карточки.
+- **Категории.** Clipper — Dynamics/Clippers; BSA Delays — Delay; Drum Bus и Telos - Drums — барабанные macros; CR-1 — creative compression; DSR — De-essers; Escalator — Harmonic enhancers; Low Control — Low-end processing; Oxygen — Air/Presence; Reviver — Frequency-dependent transient shaping; Silencer — Gate и expander; TeloFi — Cassette и lo-fi; Telos - Bass/Guitars — Instrument-specific macros; Telos - Vocals — Vocal chains.
+- **Официальные источники.** Все 15 страниц проверены на `blacksaltaudio.com` 17.10.2026; ссылки ведут на `/clipper`, `/delays`, `/drum-bus`, `/cr-1`, `/dsr`, `/escalator`, `/low-control`, `/oxygen`, `/reviver`, `/silencer`, `/telofi`, `/telos-bass`, `/telos-drums`, `/telos-guitars`, `/telos-vocals`.
+- **Новый слой.** 103 Control, 412 стартовых значений (по четыре рецепта на карточку), 15 записей в `plain_language_guide.json` и `plugin_markers.json`; всего 1816 plain-карточек и 8501 plain-Control.
+- **Состав базы.** 1816 плагинов, 637 curated и 1179 auto, 168 семейств, 33 источника, 99 цепочек, 22 этапа; 621 точная product page; `Unknown refs: 0`.
+- **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 19 Python- и 7 node-тестов, включая новый `test_black_salt_layer.py` (15 продуктов, 103 Controls, 412 рецептов, версии, официальные ссылки, plain-слой, маркеры и HTML-поиск).
+- **Готовые файлы.** Папка Google Drive `11FllQwc3M00ksFHRyhzxGP4dIPwxiLPR` (внутри `v2.7.7` → `v3.27.0`). Линия 3.26.0 не изменяется.
 
 ## Новое в 3.26.0 — 27 карточек Black Rooster Audio
 

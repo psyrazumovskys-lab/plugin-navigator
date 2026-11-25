@@ -87,13 +87,13 @@ for src in MMEDIA_PLUGINS:
 assert controls == 152, controls
 assert settings == 64, settings
 assert sum(len(v) for v in MMEDIA_STARTERS.values()) == 64
-assert DB['coverage']['plugins'] == 1801
-assert DB['coverage']['catalogCards'] == 1801
-assert DB['coverage']['plainCards'] == 1801
-assert DB['coverage']['plainControls'] == 8441
-assert DB['coverage']['markers'] == 1801
-assert DB['coverage']['officialExactProductPages'] == 606
-assert DB['coverage']['productSpecificControlMaps'] == 375
+assert DB['coverage']['plugins'] == 1816
+assert DB['coverage']['catalogCards'] == 1816
+assert DB['coverage']['plainCards'] == 1816
+assert DB['coverage']['plainControls'] == 8501
+assert DB['coverage']['markers'] == 1816
+assert DB['coverage']['officialExactProductPages'] == 621
+assert DB['coverage']['productSpecificControlMaps'] == 390
 assert DB['coverage']['families'] == 168
 print(json.dumps({
     'status': 'PASS',

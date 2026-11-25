@@ -11,7 +11,7 @@ function text(){return q('#pluginPicker').textContent.replace(/\s+/g,' ')}
 function found(){const m=text().match(/Найдено: (\d+)/);ok(m,'нет строки «Найдено»');return +m[1]}
 async function run(){
   await wait(200);
-  const total=w.eval('DB.plugins.length'),version=w.eval('DB.version');ok(total===1801,'каталог 1801');
+  const total=w.eval('DB.plugins.length'),version=w.eval('DB.version');ok(total===1816,'каталог 1816');
   // ---- 1. Полный охват: каждый плагин достижим через окно ----
   ok(w.eval('[...new Set(DB.plugins.flatMap(p=>pluginStages(p)))].sort().length')===22,'22 канонических этапа');
   const unreachable=w.eval("DB.plugins.filter(p=>!pluginStages(p).length).map(p=>p.name)");
@@ -27,7 +27,7 @@ async function run(){
   ok(text().includes('Показать остальные'),'честный остаток');
   // ---- 3. Фильтры ----
   change('#pickerTask','Компрессия / уровень');await wait(120);
-  const comp=found();ok(comp>300&&comp<600,'компрессоров по роли: '+comp);
+  const comp=found();ok(comp>300&&comp<700,'компрессоров по роли: '+comp);
   multi('pickerDeveloper',['FabFilter','Waves']);await wait(120);
   const devNames=[...d.querySelectorAll('.pick-row b')].map(x=>w.eval('DB.plugins.find(p=>p.name==='+JSON.stringify(x.textContent)+').developer'));
   ok(devNames.every(x=>['FabFilter','Waves'].includes(x)),'несколько производителей: '+[...new Set(devNames)].join(', '));

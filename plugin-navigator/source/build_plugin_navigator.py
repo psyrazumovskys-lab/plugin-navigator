@@ -12,11 +12,12 @@ from mmedia_catalog import MMEDIA_PLUGINS, MMEDIA_FAMILIES, MMEDIA_USES
 from bluecat_catalog import BLUECAT_PLUGINS, BLUECAT_USES
 from vendor_expansion_data import VENDOR_PLUGINS, VENDOR_PRODUCT_CONTROLS, VENDOR_STARTERS
 from black_rooster_catalog import BLACK_ROOSTER_PLUGINS, BLACK_ROOSTER_USES, BLACK_ROOSTER_STARTERS
+from black_salt_catalog import BLACK_SALT_PLUGINS, BLACK_SALT_USES, BLACK_SALT_STARTERS
 from vendor_uses import VENDOR_USES
 from card_copy_overrides import CARD_COPY_OVERRIDES, GUIDE_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.26.0'
+APP_VERSION='3.27.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -130,6 +131,14 @@ for _br in BLACK_ROOSTER_PLUGINS:
     plugins.append(dict(_br))
     plugin_names.add(_br['name'])
     plugin_by_name[_br['name']]=plugins[-1]
+
+# Black Salt Audio: 15 installed products added in 3.27.0.
+for _bs in BLACK_SALT_PLUGINS:
+    if _bs['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_bs))
+    plugin_names.add(_bs['name'])
+    plugin_by_name[_bs['name']]=plugins[-1]
 
 # ---------- Read family overview ----------
 families=[]
@@ -616,6 +625,7 @@ EXTRA_PLUGIN_USES.update(BLUECAT_USES)
 
 EXTRA_PLUGIN_USES.update(VENDOR_USES)
 EXTRA_PLUGIN_USES.update(BLACK_ROOSTER_USES)
+EXTRA_PLUGIN_USES.update(BLACK_SALT_USES)
 for name,uses in EXTRA_PLUGIN_USES.items():
     assert name in plugin_by_name,name
     for source,task_name in uses:
@@ -877,11 +887,13 @@ from mmedia_starters import MMEDIA_STARTERS
 from bluecat_starters import BLUECAT_STARTERS
 from vendor_expansion_data import VENDOR_STARTERS
 from black_rooster_catalog import BLACK_ROOSTER_STARTERS
+from black_salt_catalog import BLACK_SALT_STARTERS
 for _p in plugins:
     _starter=(ACOUSTICA_STARTERS.get(_p['name']) or AUDIOPUNKS_STARTERS.get(_p['name'])
               or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name'])
               or MMEDIA_STARTERS.get(_p['name']) or BLUECAT_STARTERS.get(_p['name'])
-              or VENDOR_STARTERS.get(_p['name']) or BLACK_ROOSTER_STARTERS.get(_p['name']))
+              or VENDOR_STARTERS.get(_p['name']) or BLACK_ROOSTER_STARTERS.get(_p['name'])
+              or BLACK_SALT_STARTERS.get(_p['name']))
     if not _starter:
         continue
     _vals=[{'control':a,'value':b} for a,b in _starter]

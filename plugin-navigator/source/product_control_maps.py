@@ -793,3 +793,7 @@ EXTRA_PRODUCT_CONTROLS.update(VENDOR_PRODUCT_CONTROLS)
 # Black Rooster Audio installed products added in 3.26.0.
 from black_rooster_catalog import BLACK_ROOSTER_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(BLACK_ROOSTER_CONTROLS)
+
+# Black Salt Audio installed products added in 3.27.0.
+from black_salt_catalog import BLACK_SALT_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(BLACK_SALT_CONTROLS)

@@ -1,4 +1,4 @@
-Plugin Navigator 3.26.0 — macOS
+Plugin Navigator 3.27.0 — macOS
 ================================
 
 Универсальная сборка для Intel и Apple Silicon (MacBook Air/Pro, iMac, Mac mini).
@@ -7,7 +7,7 @@ Plugin Navigator 3.26.0 — macOS
 Что внутри
 ----------
 Plugin Navigator.app — приложение-лаунчер с полным офлайн-справочником.
-Внутри лежит тот же HTML-интерфейс, что и в Windows-версии 3.26.0: 1801 плагина,
+Внутри лежит тот же HTML-интерфейс, что и в Windows-версии 3.27.0: 1816 плагина,
 168 семейств, 99 цепочек, локальный ИИ WebLLM и все карточки на русском.
 
 Start_Plugin_Navigator.command — резервный запуск через Терминал.
@@ -97,4 +97,4 @@ Neutralino. Поэтому в разделе «О программе» прил�
 SHA-256 архива и встроенного HTML указаны в CHECKSUMS_SHA256.txt.
 Проверка на Mac:
 
-    shasum -a 256 "Plugin_Navigator_Full_v3.26.0_macOS_universal.zip"
+    shasum -a 256 "Plugin_Navigator_Full_v3.27.0_macOS_universal.zip"

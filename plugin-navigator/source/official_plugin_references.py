@@ -50,6 +50,7 @@ VENDORS={
 'Kilohearts':('Kilohearts','https://kilohearts.com/products','https://kilohearts.com/docs'),
 'Black Rooster Audio':('Black Rooster Audio','https://blackroosteraudio.com/en/products','https://blackroosteraudio.com/en/products'),
 'Analog Obsession':('Analog Obsession','https://analogobsession.com/','https://www.kvraudio.com/developer/analog-obsession'),
+'Black Salt Audio':('Black Salt Audio','https://blacksaltaudio.com/','https://blacksaltaudio.com/'),
 }
 
 
@@ -131,7 +132,7 @@ def apply_official_references(plugins):
                 'vendorSite':site or link,
                 'manualHub':PRODUCT_MANUALS.get(p['name'], manual or link),
                 'referenceType':'Exact official product page',
-                'verifiedOn':'2026-10-17' if p['developer'] in ('Zynaptiq','Blue Cat Audio','Kilohearts','Analog Obsession','Black Rooster Audio') else '2026-08-14',
+                'verifiedOn':'2026-10-17' if p['developer'] in ('Zynaptiq','Blue Cat Audio','Kilohearts','Analog Obsession','Black Rooster Audio','Black Salt Audio') else '2026-08-14',
                 'note':_product_note(p['name']),
             }
             continue
