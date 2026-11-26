@@ -1,6 +1,6 @@
 {
- "version": 3,
- "style": "Без метафор и литературных украшений. Короткие прямые фразы. Факты и цифры из официальных мануалов и обзоров. ВСЕ 1773 плагинов — подробные карточки одной глубины (решение пользователя): what/why/hear/diff + все ручки. Релиз — только когда готово всё.",
+ "version": 4,
+ "style": "Без метафор и литературных украшений. Короткие прямые фразы. Факты и цифры из официальных мануалов и обзоров. ВСЕ 1859 плагинов — подробные карточки одной глубины (решение пользователя): what/why/hear/diff + все ручки. Релиз — только когда готово всё.",
  "plugins": {
   "FabFilter Pro-Q 3": {
    "what": "Эквалайзер. Усиливает или ослабляет выбранные области спектра: бас, середину, верх. Показывает спектр трека в реальном времени, точки подъёма и спада ставятся мышкой прямо на графике.",
@@ -82005,6 +82005,2111 @@
      "turn": "Top — блеск, Presence — напор, Air — воздух.",
      "start": "Presence 20–30%.",
      "tooFar": "Крайнее положение ухудшает результат: сравните с обходом и вернитесь к умеренному значению."
+    }
+   ]
+  },
+  "Alternate Timeline": {
+   "what": "Alternate Timeline — это мастер-процессор, который одним выбором эпохи задаёт полосу, EQ, компрессию, сатурацию, ширину и уровень шума. Внутри четырнадцать готовых характеров: от цилиндра и проволоки до 1990-х, 2000-х и Modern.",
+   "why": "Быстро делает звук цельным.",
+   "hear": "Сравните с bypass: должно быть интереснее, но не громче.",
+   "diff": "Место в каталоге: EQ и tone shaping → Linear-phase и mastering EQ. Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/alternate-timeline/"
+   ],
+   "controls": [
+    {
+     "name": "Era",
+     "plain": "Выбирает готовый характер эпохи.",
+     "turn": "Меняет весь тон, динамику и шум.",
+     "start": "Modern или 1990s.",
+     "tooFar": "Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче."
+    },
+    {
+     "name": "Amount / Mix",
+     "plain": "Глубина обработки.",
+     "turn": "Больше — сильнее характер и плотность.",
+     "start": "20–40%.",
+     "tooFar": "Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче."
+    },
+    {
+     "name": "EQ / Tilt",
+     "plain": "Баланс низа и верха внутри эпохи.",
+     "turn": "Влево — теплее, вправо — ярче.",
+     "start": "По центру; малые движения.",
+     "tooFar": "Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче."
+    },
+    {
+     "name": "Compression",
+     "plain": "Компрессия выбранной эпохи.",
+     "turn": "Больше — плотнее и ровнее.",
+     "start": "1–3 dB GR.",
+     "tooFar": "Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче."
+    },
+    {
+     "name": "Saturation",
+     "plain": "Сатурация и шум эпохи.",
+     "turn": "Больше — грязнее и старее.",
+     "start": "10–25%.",
+     "tooFar": "Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче."
+    },
+    {
+     "name": "Output",
+     "plain": "Компенсация уровня.",
+     "turn": "Нужна для честного A/B.",
+     "start": "Level-match с bypass.",
+     "tooFar": "Начните с Modern или 1990s и малого Amount. Сравнивайте с bypass на равной громкости; эпоха не должна становиться громче."
+    }
+   ]
+  },
+  "Fifth Order": {
+   "what": "Fifth Order — бесплатный двухканальный ламповый преамп класса A. У каждого канала есть Input, Output, Bass и Treble, а между ними всегда включена небольшая окраска: она округляет края и добавляет плотность, но не имеет отдельной кнопки.",
+   "why": "Добавляет тепла и плотности.",
+   "hear": "Слушайте, не стал ли звук мутным.",
+   "diff": "Место в каталоге: Saturation и color → Console, preamp и analog path. Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/fifth-order/"
+   ],
+   "controls": [
+    {
+     "name": "Input",
+     "plain": "Сколько сигнала заходит в лампу.",
+     "turn": "Больше — плотнее и грязнее.",
+     "start": "1–3 dB.",
+     "tooFar": "Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень канала.",
+     "turn": "Компенсирует громкость.",
+     "start": "Level-match.",
+     "tooFar": "Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью."
+    },
+    {
+     "name": "Bass",
+     "plain": "Низкая полка.",
+     "turn": "Больше — теплее и тяжелее.",
+     "start": "±1 dB.",
+     "tooFar": "Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью."
+    },
+    {
+     "name": "Treble",
+     "plain": "Высокая полка.",
+     "turn": "Больше — ярче и воздушнее.",
+     "start": "±1 dB.",
+     "tooFar": "Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью."
+    },
+    {
+     "name": "Link",
+     "plain": "Связывает два канала.",
+     "turn": "Одинаковые настройки L/R.",
+     "start": "On для шины, Off для двух источников.",
+     "tooFar": "Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью."
+    },
+    {
+     "name": "Auto-Level",
+     "plain": "Сравнивает вход и выход по RMS.",
+     "turn": "Убирает эффект «громче лучше».",
+     "start": "On.",
+     "tooFar": "Input 1–3 dB, Bass/Treble по центру, Auto-Level On. Не путайте окраску с громкостью."
+    }
+   ]
+  },
+  "Iron Deck": {
+   "what": "Iron Deck — бесплатная двухканальная ленточная машина. Каждый канал независим: можно обрабатывать левый и правый по-разному или использовать один канал на моно-дорожке.",
+   "why": "Округляет атаку и склеивает шину.",
+   "hear": "Сравните удар: он не должен исчезнуть.",
+   "diff": "Место в каталоге: Saturation и color → Tape machine. REC 2–4, скорость 15 ips, IEC. На шине — малый Input, на дорожке можно сильнее.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/iron-deck/"
+   ],
+   "controls": [
+    {
+     "name": "REC / Input",
+     "plain": "Уровень записи на ленту.",
+     "turn": "Больше — сильнее сатурация и компрессия.",
+     "start": "2–4 по индикатору.",
+     "tooFar": "REC 2–4, скорость 15 ips, IEC. На шине — малый Input, на дорожке можно сильнее."
+    },
+    {
+     "name": "Speed",
+     "plain": "Скорость ленты.",
+     "turn": "Меняет верх и характер сжатия.",
+     "start": "15 ips.",
+     "tooFar": "REC 2–4, скорость 15 ips, IEC. На шине — малый Input, на дорожке можно сильнее."
+    },
+    {
+     "name": "EQ / IEC-NAB",
+     "plain": "Кривая эквализации.",
+     "turn": "Меняет баланс верха и низа.",
+     "start": "IEC.",
+     "tooFar": "REC 2–4, скорость 15 ips, IEC. На шине — малый Input, на дорожке можно сильнее."
+    },
+    {
+     "name": "Bias",
+     "plain": "Подмагничивание.",
+     "turn": "Меняет мягкость и потерю верха.",
+     "start": "По умолчанию.",
+     "tooFar": "REC 2–4, скорость 15 ips, IEC. На шине — малый Input, на дорожке можно сильнее."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Нужен для A/B.",
+     "start": "Level-match.",
+     "tooFar": "REC 2–4, скорость 15 ips, IEC. На шине — малый Input, на дорожке можно сильнее."
+    }
+   ]
+  },
+  "Magic Buss": {
+   "what": "Magic Buss — это три компрессора в одной цепочке: FET, VCA и Vari-Mu. У каждой ступени свой характер, свой параллельный Mix и возможность переставить порядок.",
+   "why": "Даёт плотность и клей.",
+   "hear": "Проверьте, не пропала ли атака.",
+   "diff": "Место в каталоге: Dynamics → VCA и bus-компрессоры. FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/magic-buss/"
+   ],
+   "controls": [
+    {
+     "name": "FET",
+     "plain": "Быстрая пиковая компрессия.",
+     "turn": "Больше — жёстче и агрессивнее.",
+     "start": "1–2 dB GR.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    },
+    {
+     "name": "VCA",
+     "plain": "Мягкая RMS-компрессия.",
+     "turn": "Больше — ровнее и плотнее.",
+     "start": "1–2 dB GR.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    },
+    {
+     "name": "Vari-Mu",
+     "plain": "Медленная ламповая компрессия.",
+     "turn": "Больше — теплее и музыкальнее.",
+     "start": "1 dB GR.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллельный бленд каждой ступени.",
+     "turn": "Меньше — сохраняет атаку.",
+     "start": "30–50%.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    },
+    {
+     "name": "Order",
+     "plain": "Меняет порядок ступеней.",
+     "turn": "Меняет реакцию следующих компрессоров.",
+     "start": "FET → VCA → Vari-Mu.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    },
+    {
+     "name": "Link",
+     "plain": "Связывает каналы.",
+     "turn": "Link — классическая стерео-компрессия.",
+     "start": "On для шины.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    },
+    {
+     "name": "Output",
+     "plain": "Компенсация уровня.",
+     "turn": "Нужна для A/B.",
+     "start": "Level-match.",
+     "tooFar": "FET 1–2 dB, VCA 1–2 dB, Vari-Mu 1 dB, Mix 30–50%. Проверить моно и уровень."
+    }
+   ]
+  },
+  "Speaker Breaker": {
+   "what": "Speaker Breaker следит за балансом низа в реальном времени. Он смотрит на пять областей — sub, kick, low bass, upper bass и low-mid boxiness — и мягко убирает ту, которая вылезает вперёд относительно всего сигнала.",
+   "why": "Низ переводится на других системах.",
+   "hear": "Слушайте, не стал ли низ тонким.",
+   "diff": "Место в каталоге: Low-end processing → Kick, bass и body processors. Neutral, Blend 50%. Если индикатор почти не загорается — низ уже в порядке, не добавляйте обработку.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/speaker-breaker/"
+   ],
+   "controls": [
+    {
+     "name": "Contour",
+     "plain": "Характер коррекции: Warm, Neutral, Open.",
+     "turn": "Warm даёт низу больше свободы, Open — чище.",
+     "start": "Neutral.",
+     "tooFar": "Neutral, Blend 50%. Если индикатор почти не загорается — низ уже в порядке, не добавляйте обработку."
+    },
+    {
+     "name": "Blend",
+     "plain": "Параллельная смесь коррекции и dry.",
+     "turn": "Меньше — прозрачнее, больше — сильнее контроль.",
+     "start": "50%.",
+     "tooFar": "Neutral, Blend 50%. Если индикатор почти не загорается — низ уже в порядке, не добавляйте обработку."
+    },
+    {
+     "name": "Low Band Meter",
+     "plain": "Показывает перегруз низких полос.",
+     "turn": "Короткие вспышки — норма, постоянная засветка — перегруз.",
+     "start": "Короткие вспышки.",
+     "tooFar": "Neutral, Blend 50%. Если индикатор почти не загорается — низ уже в порядке, не добавляйте обработку."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсирует обработку.",
+     "start": "Level-match.",
+     "tooFar": "Neutral, Blend 50%. Если индикатор почти не загорается — низ уже в порядке, не добавляйте обработку."
+    }
+   ]
+  },
+  "The Black Clamp": {
+   "what": "The Black Clamp — двухканальный FET-компрессор с быстрой атакой и характерным гармоническим окрасом. Каждый канал полностью независим, Link связывает их в стерео, а M/S позволяет обрабатывать середину и стороны отдельно.",
+   "why": "Добавляет удар и плотность.",
+   "hear": "Слушайте атаку и низ.",
+   "diff": "Место в каталоге: Dynamics → FET-компрессоры. 2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/the-black-clamp/"
+   ],
+   "controls": [
+    {
+     "name": "Input",
+     "plain": "Уровень в компрессор.",
+     "turn": "Больше — сильнее GR и окраска.",
+     "start": "2–4 dB GR.",
+     "tooFar": "2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео."
+    },
+    {
+     "name": "Attack",
+     "plain": "Скорость атаки.",
+     "turn": "Быстрее — меньше транзиента, медленнее — больше удара.",
+     "start": "По источнику.",
+     "tooFar": "2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео."
+    },
+    {
+     "name": "Release",
+     "plain": "Скорость восстановления.",
+     "turn": "Быстрее — плотнее, медленнее — свободнее.",
+     "start": "По темпу.",
+     "tooFar": "2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео."
+    },
+    {
+     "name": "Ratio",
+     "plain": "Степень сжатия.",
+     "turn": "Больше — жёстче контроль.",
+     "start": "4:1.",
+     "tooFar": "2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео."
+    },
+    {
+     "name": "Link / M/S",
+     "plain": "Режим каналов.",
+     "turn": "Link — стерео, M/S — раздельная обработка.",
+     "start": "Link.",
+     "tooFar": "2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Нужен для A/B.",
+     "start": "Level-match.",
+     "tooFar": "2–4 dB GR, Attack по транзиенту, Release по темпу. M/S только после проверки стерео."
+    }
+   ]
+  },
+  "The Mad Scientist": {
+   "what": "The Mad Scientist — параллельный RMS-компрессор с ламповым входным каскадом. Чем сильнее Gain, тем больше чётных гармоник и плотности; при уменьшении Gain плагин снова звучит чисто.",
+   "why": "Делает звук плотным и тёплым.",
+   "hear": "Проверьте, не перегружен ли низ.",
+   "diff": "Место в каталоге: Dynamics → Vari-mu и tube compression. Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/the-mad-scientist/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Входной уровень и количество ламповой сатурации.",
+     "turn": "Больше — плотнее и теплее.",
+     "start": "2–4 dB.",
+     "tooFar": "Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения."
+    },
+    {
+     "name": "Threshold",
+     "plain": "Порог RMS-компрессора.",
+     "turn": "Ниже — больше сжатия.",
+     "start": "По индикатору GR.",
+     "tooFar": "Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения."
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллельная смесь dry/wet.",
+     "turn": "50% сохраняет атаку, 100% — полная плотность.",
+     "start": "50–70%.",
+     "tooFar": "Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения."
+    },
+    {
+     "name": "M/S",
+     "plain": "Раздельная обработка середины и сторон.",
+     "turn": "Сохраняет ширину.",
+     "start": "Off, если нет задачи.",
+     "tooFar": "Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения."
+    },
+    {
+     "name": "Auto-release",
+     "plain": "Программно-зависимый release.",
+     "turn": "Музыкальнее фиксированного.",
+     "start": "On.",
+     "tooFar": "Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Нужен для A/B.",
+     "start": "Level-match.",
+     "tooFar": "Gain 2–4 dB, Mix 50–70%, Auto-release On. На мастере — только малые значения."
+    }
+   ]
+  },
+  "Thunderbuss Mix": {
+   "what": "Thunderbuss Mix — бесплатная 2-bus цепочка из трёх ступеней: vari-mu компрессор, ламповая сатурация и look-ahead limiter с фиксированным потолком −0.3 dBFS. У компрессора только Threshold, автоматический makeup и sidechain-фильтр; сатурация level-matched, поэтому ручка добавляет характер, а не громкость.",
+   "why": "Быстро собирает микс.",
+   "hear": "Слушайте limiter: он не должен работать постоянно.",
+   "diff": "Место в каталоге: Dynamics → VCA и bus-компрессоры. Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/thunderbuss-mix/"
+   ],
+   "controls": [
+    {
+     "name": "Threshold",
+     "plain": "Глубина vari-mu компрессии.",
+     "turn": "Ниже — плотнее и ровнее.",
+     "start": "2–3 dB GR.",
+     "tooFar": "Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован."
+    },
+    {
+     "name": "SC HP",
+     "plain": "Фильтр низа в sidechain.",
+     "turn": "Убирает реакцию на kick/bass.",
+     "start": "80–120 Hz.",
+     "tooFar": "Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован."
+    },
+    {
+     "name": "Saturation",
+     "plain": "Ламповая окраска.",
+     "turn": "Больше — теплее и плотнее.",
+     "start": "10–20%.",
+     "tooFar": "Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован."
+    },
+    {
+     "name": "Limiter",
+     "plain": "Драйв в фиксированный потолок.",
+     "turn": "Больше — громче и плотнее.",
+     "start": "Только на пиках.",
+     "tooFar": "Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован."
+    },
+    {
+     "name": "Meter",
+     "plain": "VU или GR.",
+     "turn": "VU показывает пик, GR — работу компрессора.",
+     "start": "GR при настройке.",
+     "tooFar": "Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Threshold до 2–3 dB GR, Saturation 10–20%, limiter — только на пиках. Потолок фиксирован."
+    }
+   ]
+  },
+  "Velvet Crush": {
+   "what": "Velvet Crush следит за балансом верха и мягко убирает полосы, которые вылезают вперёд: presence, edge, clarity, sparkle, air и ultra-air. Он не добавляет яркость, а возвращает верх в баланс, поэтому подходит для уставших от резкости миксов.",
+   "why": "Убирает резкость, не делая звук тусклым.",
+   "hear": "Слушайте тарелки и «с».",
+   "diff": "Место в каталоге: EQ и tone shaping → Air, presence и high-frequency tone. Silk, Blend 50%. Если верх уже сбалансирован, плагин почти не должен работать.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/velvet-crush/"
+   ],
+   "controls": [
+    {
+     "name": "Contour",
+     "plain": "Характер коррекции: Silk, Velvet, Air.",
+     "turn": "Silk мягче, Air контролирует сильнее.",
+     "start": "Silk.",
+     "tooFar": "Silk, Blend 50%. Если верх уже сбалансирован, плагин почти не должен работать."
+    },
+    {
+     "name": "Blend",
+     "plain": "Параллельная смесь коррекции и dry.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "50%.",
+     "tooFar": "Silk, Blend 50%. Если верх уже сбалансирован, плагин почти не должен работать."
+    },
+    {
+     "name": "High Band Meter",
+     "plain": "Показывает перегруз верхних полос.",
+     "turn": "Короткие вспышки — норма.",
+     "start": "Короткие вспышки.",
+     "tooFar": "Silk, Blend 50%. Если верх уже сбалансирован, плагин почти не должен работать."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Silk, Blend 50%. Если верх уже сбалансирован, плагин почти не должен работать."
+    }
+   ]
+  },
+  "Violet Crown": {
+   "what": "Violet Crown — бесплатный стерио-стрип: шесть фильтров EQ с отдельными boost и cut на каждую полосу плюс RMS-компрессор с программно-зависимым auto-release. EQ можно ставить до или после компрессора, а вход и выход дают запас по уровню.",
+   "why": "Быстро выравнивает и склеивает.",
+   "hear": "Проверьте моно и уровень.",
+   "diff": "Место в каталоге: Channel strips и macros → Современные универсальные strips. EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/violet-crown/"
+   ],
+   "controls": [
+    {
+     "name": "Low Shelf",
+     "plain": "Низкая полка.",
+     "turn": "Больше — вес, меньше — чище.",
+     "start": "±1–2 dB.",
+     "tooFar": "EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match."
+    },
+    {
+     "name": "Mid Peak",
+     "plain": "Средняя полоса.",
+     "turn": "Двигает тело и присутствие.",
+     "start": "±1–2 dB.",
+     "tooFar": "EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match."
+    },
+    {
+     "name": "High Shelf",
+     "plain": "Высокая полка.",
+     "turn": "Больше — воздух, меньше — мягче.",
+     "start": "±1–2 dB.",
+     "tooFar": "EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match."
+    },
+    {
+     "name": "Compressor",
+     "plain": "RMS bus-компрессор.",
+     "turn": "Больше — плотнее и ровнее.",
+     "start": "1–3 dB GR.",
+     "tooFar": "EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match."
+    },
+    {
+     "name": "EQ / Comp Order",
+     "plain": "Порядок EQ и компрессора.",
+     "turn": "Меняет, что попадает в детектор.",
+     "start": "EQ → Comp.",
+     "tooFar": "EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "EQ ±1–3 dB, Comp 1–3 dB GR, EQ-first. Проверить моно и level-match."
+    }
+   ]
+  },
+  "Volume Dealer": {
+   "what": "Volume Dealer — бесплатный true-peak limiter с полным LUFS-метром. Он ставится последним на мастер: играете трек, ждёте, пока Integrated LUFS стабилизируется, нажимаете Set Level — плагин сам считает корректирующую громкость.",
+   "why": "Приводит громкость к цели.",
+   "hear": "Слушайте, не съедены ли пики.",
+   "diff": "Место в каталоге: Dynamics → Brickwall limiters. Потолок −1 dBTP, Gain только после баланса. Set Level — один раз, затем проверка на нескольких системах.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/volume-dealer/"
+   ],
+   "controls": [
+    {
+     "name": "Ceiling",
+     "plain": "Потолок true-peak.",
+     "turn": "Ниже — безопаснее для кодеков.",
+     "start": "−1.0 dBTP.",
+     "tooFar": "Потолок −1 dBTP, Gain только после баланса. Set Level — один раз, затем проверка на нескольких системах."
+    },
+    {
+     "name": "Gain",
+     "plain": "Входной уровень в limiter.",
+     "turn": "Больше — громче и плотнее.",
+     "start": "По GR 1–3 dB.",
+     "tooFar": "Потолок −1 dBTP, Gain только после баланса. Set Level — один раз, затем проверка на нескольких системах."
+    },
+    {
+     "name": "Set Level",
+     "plain": "Считает gain по Integrated LUFS.",
+     "turn": "Приводит трек к цели.",
+     "start": "После стабилизации LUFS.",
+     "tooFar": "Потолок −1 dBTP, Gain только после баланса. Set Level — один раз, затем проверка на нескольких системах."
+    },
+    {
+     "name": "LUFS Meter",
+     "plain": "Показывает Integrated / Short-term.",
+     "turn": "Контроль громкости.",
+     "start": "Цель по площадке.",
+     "tooFar": "Потолок −1 dBTP, Gain только после баланса. Set Level — один раз, затем проверка на нескольких системах."
+    },
+    {
+     "name": "Release",
+     "plain": "Скорость восстановления limiter.",
+     "turn": "Быстрее — плотнее, медленнее — чище.",
+     "start": "Auto.",
+     "tooFar": "Потолок −1 dBTP, Gain только после баланса. Set Level — один раз, затем проверка на нескольких системах."
+    }
+   ]
+  },
+  "Warm Repeats": {
+   "what": "Warm Repeats — бесплатный многоголовочный tape echo: три головки, семь комбинаций, регулируемый feedback и отдельный spring reverb, который работает параллельно, а не поверх эха. Fresh/Worn меняет характер ленты, Intensity выше 100% уходит в самовозбуждение, а фильтры в цепи повторов убирают гул и резкость.",
+   "why": "Даёт тёплые повторы с характером.",
+   "hear": "Слушайте, не мылится ли вокал.",
+   "diff": "Место в каталоге: Delay → Multi-tap и layered delays. Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn.",
+   "sources": [
+    "M Media Audio",
+    "https://www.mmediaaudio.com/plugins/warm-repeats/"
+   ],
+   "controls": [
+    {
+     "name": "Head Pattern",
+     "plain": "Комбинация головок.",
+     "turn": "Меняет ритм и плотность повторов.",
+     "start": "Short.",
+     "tooFar": "Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn."
+    },
+    {
+     "name": "Repeat Rate",
+     "plain": "Время задержки.",
+     "turn": "Больше — дальше повтор.",
+     "start": "120–250 ms.",
+     "tooFar": "Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn."
+    },
+    {
+     "name": "Intensity",
+     "plain": "Количество feedback.",
+     "turn": "Больше — длиннее хвост; выше 100% — самовозбуждение.",
+     "start": "20–35%.",
+     "tooFar": "Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn."
+    },
+    {
+     "name": "Tape Age",
+     "plain": "Fresh или Worn.",
+     "turn": "Worn — грязнее и темнее.",
+     "start": "Fresh.",
+     "tooFar": "Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn."
+    },
+    {
+     "name": "Spring Reverb",
+     "plain": "Независимый пружинный реверб.",
+     "turn": "Добавляет пространство к эху.",
+     "start": "10–20%.",
+     "tooFar": "Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn."
+    },
+    {
+     "name": "Low / High Cut",
+     "plain": "Фильтры повторов.",
+     "turn": "Убирают гул и резкость.",
+     "start": "HP 250 / LP 8k.",
+     "tooFar": "Head Pattern Short, Intensity 20–35%, HP 250 Hz / LP 8 kHz. Для даба — больше feedback и Worn."
+    }
+   ]
+  },
+  "Dagon": {
+   "what": "Dagon — бесплатный spectral-процессор, который ищет не просто громкие частоты, а резонансы, выделяющиеся относительно соседнего спектра. Он мягко опускает их и слишком громкие части, не сплющивая весь источник.",
+   "why": "Звук становится спокойнее.",
+   "hear": "Слушайте, не пропали ли детали.",
+   "diff": "Место в каталоге: Dynamics → Multiband и spectral dynamics. Amount 20–35%, Smart mode. Слушайте на вокале и тарелках; не лечите Dagon плохой баланс.",
+   "sources": [
+    "Mercurial Tones",
+    "https://shop.mercurialtones.com/products/dagon"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Сила подавления резонансов.",
+     "turn": "Больше — спокойнее, но можно потерять детали.",
+     "start": "20–35%.",
+     "tooFar": "Amount 20–35%, Smart mode. Слушайте на вокале и тарелках; не лечите Dagon плохой баланс."
+    },
+    {
+     "name": "Mode",
+     "plain": "Smart или фиксированный порог.",
+     "turn": "Smart реагирует на относительную громкость.",
+     "start": "Smart.",
+     "tooFar": "Amount 20–35%, Smart mode. Слушайте на вокале и тарелках; не лечите Dagon плохой баланс."
+    },
+    {
+     "name": "Sensitivity",
+     "plain": "Чувствительность детектора.",
+     "turn": "Выше — больше пиков считается проблемой.",
+     "start": "Средняя.",
+     "tooFar": "Amount 20–35%, Smart mode. Слушайте на вокале и тарелках; не лечите Dagon плохой баланс."
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллельная смесь.",
+     "turn": "Сохраняет атаку и воздух.",
+     "start": "80–100%.",
+     "tooFar": "Amount 20–35%, Smart mode. Слушайте на вокале и тарелках; не лечите Dagon плохой баланс."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Amount 20–35%, Smart mode. Слушайте на вокале и тарелках; не лечите Dagon плохой баланс."
+    }
+   ]
+  },
+  "Manta": {
+   "what": "Manta — большой delay-воркстейшн: девять движков, включая tape, BBD, granular и fractal, восьмиполосный spectral ducker и отдельная post-FX цепочка для wet-сигнала. Ducker убирает повтор только в тех полосах, где он конфликтует с dry, поэтому вокал не мылится, а хвост остаётся слышным.",
+   "why": "Повторы не конфликтуют с dry.",
+   "hear": "Слушайте разборчивость вокала.",
+   "diff": "Место в каталоге: Delay → Multi-tap и layered delays. Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX.",
+   "sources": [
+    "Mercurial Tones",
+    "https://shop.mercurialtones.com/products/manta"
+   ],
+   "controls": [
+    {
+     "name": "Engine",
+     "plain": "Выбор движка задержки.",
+     "turn": "Меняет характер повторов.",
+     "start": "Tape.",
+     "tooFar": "Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX."
+    },
+    {
+     "name": "Time",
+     "plain": "Время задержки или нотная длительность.",
+     "turn": "Больше — дальше повтор.",
+     "start": "1/8.",
+     "tooFar": "Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX."
+    },
+    {
+     "name": "Feedback",
+     "plain": "Количество повторов.",
+     "turn": "Больше — длиннее хвост.",
+     "start": "25–35%.",
+     "tooFar": "Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX."
+    },
+    {
+     "name": "Spectral Ducker",
+     "plain": "Убирает конфликт wet с dry по полосам.",
+     "turn": "Dry остаётся разборчивым.",
+     "start": "On.",
+     "tooFar": "Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX."
+    },
+    {
+     "name": "Post-FX",
+     "plain": "EQ, tube, compressor, clipper, chorus для wet.",
+     "turn": "Меняет цвет хвоста.",
+     "start": "Малые значения.",
+     "tooFar": "Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Больше — больше эффекта.",
+     "start": "20–35%.",
+     "tooFar": "Tape, 1/8, Feedback 25–35%, spectral ducker On. Сначала dry/wet, потом post-FX."
+    }
+   ]
+  },
+  "Scepter": {
+   "what": "Scepter — анализатор для сравнения микса с референсом. Внутри спектральный вид, matched EQ, мониторинг низа, осциллограф, стерео-измерения и LUFS.",
+   "why": "Показывает перекос баланса.",
+   "hear": "Слушайте, а не подгоняйте каждый пик.",
+   "diff": "Место в каталоге: Metering и utility → Reference, loudness и spectrum. Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс.",
+   "sources": [
+    "Mercurial Tones",
+    "https://shop.mercurialtones.com/products/scepter"
+   ],
+   "controls": [
+    {
+     "name": "Reference",
+     "plain": "Загружает трек для сравнения.",
+     "turn": "Показывает разницу, а не копирует.",
+     "start": "2–3 знакомых трека.",
+     "tooFar": "Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс."
+    },
+    {
+     "name": "Spectrum",
+     "plain": "Спектральный вид.",
+     "turn": "Видно общий баланс и проблемные области.",
+     "start": "1/3 октавы.",
+     "tooFar": "Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс."
+    },
+    {
+     "name": "Matched EQ",
+     "plain": "Сравнение с референсом по полосам.",
+     "turn": "Подсказывает, где перекос.",
+     "start": "Только как ориентир.",
+     "tooFar": "Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс."
+    },
+    {
+     "name": "Bass Monitor",
+     "plain": "Отдельный вид низа.",
+     "turn": "Помогает не перегрузить sub.",
+     "start": "По необходимости.",
+     "tooFar": "Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс."
+    },
+    {
+     "name": "Loudness",
+     "plain": "LUFS и true-peak.",
+     "turn": "Контроль громкости.",
+     "start": "Integrated + Short-term.",
+     "tooFar": "Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс."
+    },
+    {
+     "name": "Oscilloscope",
+     "plain": "Форма волны.",
+     "turn": "Видно клиппинг и асимметрию.",
+     "start": "По необходимости.",
+     "tooFar": "Level-matched A/B, смотреть broad balance. Не подгонять каждый пик под референс."
+    }
+   ]
+  },
+  "Vanguard": {
+   "what": "Vanguard — bus-компрессор с тремя характерами и ламповой сатурацией до компрессора. RSX-ступень анализирует входящий сигнал и меняет характер гармоник: тяжёлый низ получает более полный отклик, яркий материал — более сдержанный.",
+   "why": "Даёт клей и характер.",
+   "hear": "Сравните три характера на одном уровне.",
+   "diff": "Место в каталоге: Dynamics → VCA и bus-компрессоры. GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне.",
+   "sources": [
+    "Mercurial Tones",
+    "https://shop.mercurialtones.com/products/vanguard"
+   ],
+   "controls": [
+    {
+     "name": "Character",
+     "plain": "Три характера компрессора.",
+     "turn": "Меняют плотность и агрессию.",
+     "start": "Средний.",
+     "tooFar": "GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне."
+    },
+    {
+     "name": "Threshold",
+     "plain": "Порог компрессора.",
+     "turn": "Ниже — больше GR.",
+     "start": "1–3 dB GR.",
+     "tooFar": "GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне."
+    },
+    {
+     "name": "Ratio",
+     "plain": "Степень сжатия.",
+     "turn": "Больше — жёстче.",
+     "start": "2:1.",
+     "tooFar": "GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне."
+    },
+    {
+     "name": "Tube / RSX",
+     "plain": "Сатурация до компрессора.",
+     "turn": "Больше — теплее и плотнее.",
+     "start": "20–40%.",
+     "tooFar": "GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне."
+    },
+    {
+     "name": "Mix",
+     "plain": "Параллельная смесь.",
+     "turn": "Сохраняет атаку.",
+     "start": "50–100%.",
+     "tooFar": "GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "GR 1–3 dB, Mix 50–100%, Tube/RSX умеренно. Сравнить три характера на одном уровне."
+    }
+   ]
+  },
+  "Yasha": {
+   "what": "Yasha — аналогово-моделированный BBD-хорус с двумя стерео-характерами, тремя режимами размерности и Punch, который сохраняет атаку. Он не размывает транзиенты и держит низ коррелированным, поэтому подходит не только для синтов, но и для гитар, вокала и шин.",
+   "why": "Делает звук шире и живее.",
+   "hear": "Проверьте моно и низ.",
+   "diff": "Место в каталоге: Modulation и stereo → Chorus, flanger и phaser. Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ.",
+   "sources": [
+    "Mercurial Tones",
+    "https://shop.mercurialtones.com/products/yasha"
+   ],
+   "controls": [
+    {
+     "name": "Character",
+     "plain": "Два стерео-характера.",
+     "turn": "Меняют ширину и цвет.",
+     "start": "Первый.",
+     "tooFar": "Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ."
+    },
+    {
+     "name": "Mode",
+     "plain": "Три режима размерности.",
+     "turn": "Больше — шире и сложнее.",
+     "start": "Средний.",
+     "tooFar": "Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ."
+    },
+    {
+     "name": "Depth",
+     "plain": "Глубина модуляции.",
+     "turn": "Больше — заметнее движение.",
+     "start": "20–35%.",
+     "tooFar": "Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ."
+    },
+    {
+     "name": "Speed",
+     "plain": "Скорость LFO.",
+     "turn": "Быстрее — живее, медленнее — шире.",
+     "start": "Средняя.",
+     "tooFar": "Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ."
+    },
+    {
+     "name": "Punch",
+     "plain": "Сохраняет атаку.",
+     "turn": "Включайте на барабанах и гитарах.",
+     "start": "On.",
+     "tooFar": "Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "30–50%.",
+     "tooFar": "Depth 20–35%, Speed средняя, Punch On. Проверить моно и не widening низ."
+    }
+   ]
+  },
+  "Orion": {
+   "what": "Orion — drum-bus процессор, собранный вокруг типичной цепочки обработки барабанов: harmonic saturation, компрессия, harmonic EQ и параллельные слои. Вместо трёх-четырёх плагинов вы получаете одно окно, где можно добавить вес, щелчок и плотность, не теряя атаку.",
+   "why": "Добавляет вес и плотность барабанам.",
+   "hear": "Слушайте, не пропал ли щелчок.",
+   "diff": "Место в каталоге: Channel strips и macros → Drum, kick и snare macros. Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости.",
+   "sources": [
+    "Cradle",
+    "https://cradle.app/products/orion"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Сатурация и плотность.",
+     "turn": "Больше — агрессивнее и громче.",
+     "start": "20–30%.",
+     "tooFar": "Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости."
+    },
+    {
+     "name": "Compression",
+     "plain": "Компрессия drum bus.",
+     "turn": "Больше — ровнее и плотнее.",
+     "start": "1–2 dB GR.",
+     "tooFar": "Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости."
+    },
+    {
+     "name": "Harmonics",
+     "plain": "Гармоническая EQ-секция.",
+     "turn": "Добавляет тело или верх.",
+     "start": "Малые значения.",
+     "tooFar": "Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости."
+    },
+    {
+     "name": "Lift",
+     "plain": "Параллельный слой атаки.",
+     "turn": "Больше — больше щелчка.",
+     "start": "10–20%.",
+     "tooFar": "Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости."
+    },
+    {
+     "name": "Grit",
+     "plain": "Параллельная грязь.",
+     "turn": "Больше — жёстче.",
+     "start": "0–15%.",
+     "tooFar": "Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Drive 20–30%, Comp 1–2 dB GR, Harmonics по вкусу. Сравнивать на равной громкости."
+    }
+   ]
+  },
+  "The God Particle": {
+   "what": "The God Particle — фиксированная мастер-цепочка, собранная по рабочему процессу Jaycen Joshua: EQ, многополосная динамика, сатурация, ширина и limiter в одном окне. На мастере плагин даёт быстрый «полированный» результат, но почти не имеет ручек, поэтому это не универсальный мастер-инструмент, а характер.",
+   "why": "Быстро полирует микс.",
+   "hear": "Сравните с bypass на равной громкости.",
+   "diff": "Место в каталоге: Channel strips и macros → Bus и mastering finishers. Amount 10–25%, Limiter по пикам. На мастере — только после баланса; сравнивать level-matched.",
+   "sources": [
+    "Cradle",
+    "https://cradle.app/products/the-god-particle"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Глубина всей мастер-цепочки.",
+     "turn": "Больше — сильнее характер и плотность.",
+     "start": "10–25%.",
+     "tooFar": "Amount 10–25%, Limiter по пикам. На мастере — только после баланса; сравнивать level-matched."
+    },
+    {
+     "name": "EQ / Tone",
+     "plain": "Общий баланс тона.",
+     "turn": "Меняет яркость и вес.",
+     "start": "По центру.",
+     "tooFar": "Amount 10–25%, Limiter по пикам. На мастере — только после баланса; сравнивать level-matched."
+    },
+    {
+     "name": "Dynamics",
+     "plain": "Многополосная динамика.",
+     "turn": "Больше — плотнее.",
+     "start": "Малые значения.",
+     "tooFar": "Amount 10–25%, Limiter по пикам. На мастере — только после баланса; сравнивать level-matched."
+    },
+    {
+     "name": "Limiter",
+     "plain": "Финальный limiter.",
+     "turn": "Больше — громче.",
+     "start": "Только на пиках.",
+     "tooFar": "Amount 10–25%, Limiter по пикам. На мастере — только после баланса; сравнивать level-matched."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Amount 10–25%, Limiter по пикам. На мастере — только после баланса; сравнивать level-matched."
+    }
+   ]
+  },
+  "SausageFattener": {
+   "what": "SausageFattener — культовый двухручечный плагин: одна ручка добавляет жир и компрессию, вторая — окраску. На малых значениях он работает как музыкальный компрессор, на больших превращает источник в агрессивный сатурированный слой.",
+   "why": "Быстро делает звук плотнее.",
+   "hear": "Не перегрузите низ и мастер.",
+   "diff": "Место в каталоге: Saturation и color → Overdrive, distortion и fuzz. Fatness 20–40%, Color 10–25%. На мастере — только чуть-чуть или на параллельной копии.",
+   "sources": [
+    "Dada Life",
+    "https://dadalife.com/plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Fatness",
+     "plain": "Компрессия и плотность.",
+     "turn": "Больше — жирнее и агрессивнее.",
+     "start": "20–40%.",
+     "tooFar": "Fatness 20–40%, Color 10–25%. На мастере — только чуть-чуть или на параллельной копии."
+    },
+    {
+     "name": "Color",
+     "plain": "Количество сатурации.",
+     "turn": "Больше — грязнее и ярче.",
+     "start": "10–25%.",
+     "tooFar": "Fatness 20–40%, Color 10–25%. На мастере — только чуть-чуть или на параллельной копии."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Fatness 20–40%, Color 10–25%. На мастере — только чуть-чуть или на параллельной копии."
+    },
+    {
+     "name": "Bypass",
+     "plain": "Сравнение с сухим сигналом.",
+     "turn": "Разница должна быть музыкальной, а не просто громче.",
+     "start": "Переключать на равной громкости.",
+     "tooFar": "Fatness 20–40%, Color 10–25%. На мастере — только чуть-чуть или на параллельной копии."
+    }
+   ]
+  },
+  "Endless Smile": {
+   "what": "Endless Smile создан для одного дела: сделать build-up. Он растягивает звук, добавляет движение и поднимает напряжение перед дропом, при этом остаётся простым в управлении.",
+   "why": "Поднимает напряжение перед дропом.",
+   "hear": "Слушайте переход, а не весь трек.",
+   "diff": "Место в каталоге: Creative FX и sound design → Cinematic и lo-fi transformations. Отдельный send или копия. Amount автоматизировать к дропу; не оставлять включённым на всём треке.",
+   "sources": [
+    "Dada Life",
+    "https://dadalife.com/plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Сила растяжения и напряжения.",
+     "turn": "Больше — сильнее эффект.",
+     "start": "20–50%.",
+     "tooFar": "Отдельный send или копия. Amount автоматизировать к дропу; не оставлять включённым на всём треке."
+    },
+    {
+     "name": "Tone",
+     "plain": "Баланс тёмного и яркого.",
+     "turn": "Меняет цвет перехода.",
+     "start": "По центру.",
+     "tooFar": "Отдельный send или копия. Amount автоматизировать к дропу; не оставлять включённым на всём треке."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "50–100%.",
+     "tooFar": "Отдельный send или копия. Amount автоматизировать к дропу; не оставлять включённым на всём треке."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Отдельный send или копия. Amount автоматизировать к дропу; не оставлять включённым на всём треке."
+    }
+   ]
+  },
+  "Eternal Return": {
+   "what": "Eternal Return — райзер, который поднимает высоту и напряжение перед дропом. Он работает как отдельный эффект перехода: поставьте на копию или посыл, автоматизируйте Amount и уберите после перехода.",
+   "why": "Ведёт к дропу.",
+   "hear": "Уберите после перехода.",
+   "diff": "Место в каталоге: Creative FX и sound design → Cinematic и lo-fi transformations. Только на переходе; автоматизировать Amount. После дропа выключить или убрать send.",
+   "sources": [
+    "Dada Life",
+    "https://dadalife.com/plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Высота и сила райзера.",
+     "turn": "Больше — выше и агрессивнее.",
+     "start": "20–50%.",
+     "tooFar": "Только на переходе; автоматизировать Amount. После дропа выключить или убрать send."
+    },
+    {
+     "name": "Speed",
+     "plain": "Скорость подъёма.",
+     "turn": "Быстрее — резче переход.",
+     "start": "По длине build-up.",
+     "tooFar": "Только на переходе; автоматизировать Amount. После дропа выключить или убрать send."
+    },
+    {
+     "name": "Tone",
+     "plain": "Цвет райзера.",
+     "turn": "Темнее или ярче.",
+     "start": "По центру.",
+     "tooFar": "Только на переходе; автоматизировать Amount. После дропа выключить или убрать send."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "50–100%.",
+     "tooFar": "Только на переходе; автоматизировать Amount. После дропа выключить или убрать send."
+    }
+   ]
+  },
+  "Space In-Your-Face": {
+   "what": "Space In-Your-Face — реверб, у которого главная задача не «добавить комнату», а сделать источник шире и заметнее. Он подходит для вокала, синтов и переходов, где нужен большой пространственный слой.",
+   "why": "Делает источник больше.",
+   "hear": "Проверьте моно и низ.",
+   "diff": "Место в каталоге: Reverb → Algorithmic reverbs. Mix 10–25%, HP 250–400 Hz. Проверить моно; не ставить на весь микс без нужды.",
+   "sources": [
+    "Dada Life",
+    "https://dadalife.com/plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Size",
+     "plain": "Размер пространства.",
+     "turn": "Больше — длиннее и шире.",
+     "start": "Средний.",
+     "tooFar": "Mix 10–25%, HP 250–400 Hz. Проверить моно; не ставить на весь микс без нужды."
+    },
+    {
+     "name": "Decay",
+     "plain": "Длина хвоста.",
+     "turn": "Больше — больше пространства.",
+     "start": "1.5–2.5 s.",
+     "tooFar": "Mix 10–25%, HP 250–400 Hz. Проверить моно; не ставить на весь микс без нужды."
+    },
+    {
+     "name": "Width",
+     "plain": "Стерео-ширина реверба.",
+     "turn": "Шире, но проверить моно.",
+     "start": "50–70%.",
+     "tooFar": "Mix 10–25%, HP 250–400 Hz. Проверить моно; не ставить на весь микс без нужды."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "10–25%.",
+     "tooFar": "Mix 10–25%, HP 250–400 Hz. Проверить моно; не ставить на весь микс без нужды."
+    },
+    {
+     "name": "Low Cut",
+     "plain": "Фильтр низа в ревербе.",
+     "turn": "Убирает гул.",
+     "start": "250–400 Hz.",
+     "tooFar": "Mix 10–25%, HP 250–400 Hz. Проверить моно; не ставить на весь микс без нужды."
+    }
+   ]
+  },
+  "Wide Awake": {
+   "what": "Wide Awake превращает моно-источник в широкую стерео-картинку. Он полезен для синтов, гитар и подложек, которым не хватает объёма, но опасен на низах и на всём миксе: широкий низ теряет моно-совместимость.",
+   "why": "Добавляет объём.",
+   "hear": "Не ставьте на бас и бочку.",
+   "diff": "Место в каталоге: Modulation и stereo → Doubling и widening. Amount 10–30%, low cut. Проверить моно; не использовать на басу и бочке.",
+   "sources": [
+    "Dada Life",
+    "https://dadalife.com/plugins/"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Сила расширения.",
+     "turn": "Больше — шире, но больше фазовых рисков.",
+     "start": "10–30%.",
+     "tooFar": "Amount 10–30%, low cut. Проверить моно; не использовать на басу и бочке."
+    },
+    {
+     "name": "Tone",
+     "plain": "Цвет расширения.",
+     "turn": "Темнее или ярче.",
+     "start": "По центру.",
+     "tooFar": "Amount 10–30%, low cut. Проверить моно; не использовать на басу и бочке."
+    },
+    {
+     "name": "Low Cut",
+     "plain": "Убирает низ из расширения.",
+     "turn": "Сохраняет моно-низ.",
+     "start": "120–200 Hz.",
+     "tooFar": "Amount 10–30%, low cut. Проверить моно; не использовать на басу и бочке."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "30–60%.",
+     "tooFar": "Amount 10–30%, low cut. Проверить моно; не использовать на басу и бочке."
+    }
+   ]
+  },
+  "Trash": {
+   "what": "Trash — многополосный дисторшн, который умеет от лёгкого подогрева до полного разрушения звука. Внутри сотни типов искажения, convolution-модуль, многополосное управление и фильтры, поэтому один плагин может дать и агрессивный бас, и лофай-текстуру, и параллельный слой.",
+   "why": "От подогрева до разрушения.",
+   "hear": "Слушайте середину и низ.",
+   "diff": "Место в каталоге: Saturation и color → Overdrive, distortion и fuzz. Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно.",
+   "sources": [
+    "iZotope",
+    "https://www.izotope.com/en/products/trash.html"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Сила искажения.",
+     "turn": "Больше — агрессивнее.",
+     "start": "20–40%.",
+     "tooFar": "Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно."
+    },
+    {
+     "name": "Type",
+     "plain": "Тип дисторшна.",
+     "turn": "Меняет характер гармоник.",
+     "start": "Smooth или Tape.",
+     "tooFar": "Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно."
+    },
+    {
+     "name": "Multiband",
+     "plain": "Раздельная обработка полос.",
+     "turn": "Точнее, но сложнее.",
+     "start": "Начать с одного band.",
+     "tooFar": "Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно."
+    },
+    {
+     "name": "Convolve",
+     "plain": "IR-модуль.",
+     "turn": "Добавляет окраску кабинета/железа.",
+     "start": "0–20%.",
+     "tooFar": "Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Сохраняет атаку.",
+     "start": "30–50%.",
+     "tooFar": "Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Drive 20–40%, Mix 30–50%. Сначала один band, потом multiband; проверять низ и моно."
+    }
+   ]
+  },
+  "Vinyl": {
+   "what": "Vinyl — бесплатный ло-фай-эффект, который добавляет шум, щелчки, пыль, warp и ограничение полосы, как у старой пластинки. Он не восстанавливает повреждённую запись, а создаёт характер.",
+   "why": "Добавляет пыль и характер.",
+   "hear": "Не используйте как реставрацию.",
+   "diff": "Место в каталоге: Saturation и color → Cassette и lo-fi. Amount 15–30%, Wear/Dust умеренно. Не использовать как denoise — это эффект, не реставрация.",
+   "sources": [
+    "iZotope",
+    "https://www.izotope.com/en/products/vinyl.html"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Общая сила эффекта.",
+     "turn": "Больше — грязнее и старее.",
+     "start": "15–30%.",
+     "tooFar": "Amount 15–30%, Wear/Dust умеренно. Не использовать как denoise — это эффект, не реставрация."
+    },
+    {
+     "name": "Wear",
+     "plain": "Износ пластинки.",
+     "turn": "Больше — больше искажений.",
+     "start": "20–40%.",
+     "tooFar": "Amount 15–30%, Wear/Dust умеренно. Не использовать как denoise — это эффект, не реставрация."
+    },
+    {
+     "name": "Dust",
+     "plain": "Пыль и щелчки.",
+     "turn": "Больше — больше шума.",
+     "start": "10–25%.",
+     "tooFar": "Amount 15–30%, Wear/Dust умеренно. Не использовать как denoise — это эффект, не реставрация."
+    },
+    {
+     "name": "Warp",
+     "plain": "Колебание скорости.",
+     "turn": "Больше — более «плавающий» тон.",
+     "start": "5–15%.",
+     "tooFar": "Amount 15–30%, Wear/Dust умеренно. Не использовать как denoise — это эффект, не реставрация."
+    },
+    {
+     "name": "Tone",
+     "plain": "Полоса частот.",
+     "turn": "Темнее или ярче.",
+     "start": "По центру.",
+     "tooFar": "Amount 15–30%, Wear/Dust умеренно. Не использовать как denoise — это эффект, не реставрация."
+    }
+   ]
+  },
+  "VocalSynth 2": {
+   "what": "VocalSynth 2 — вокальный процессор с несколькими движками: Vocoder, Compuvox, Polyvox, Talkbox и Biovox, плюс набор эффектов. Он умеет делать роботизированные голоса, хоровые слои, токбокс и странные текстуры.",
+   "why": "Делает необычные голоса.",
+   "hear": "Следите за разборчивостью.",
+   "diff": "Место в каталоге: Creative FX и sound design → Vocal pitch, formant и resynthesis. Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью.",
+   "sources": [
+    "iZotope",
+    "https://www.izotope.com/en/products/vocalsynth.html"
+   ],
+   "controls": [
+    {
+     "name": "Engine",
+     "plain": "Vocoder / Compuvox / Polyvox / Talkbox / Biovox.",
+     "turn": "Меняет тип голоса.",
+     "start": "Vocoder.",
+     "tooFar": "Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью."
+    },
+    {
+     "name": "Carrier",
+     "plain": "Источник тона для вокодера.",
+     "turn": "Меняет тембр.",
+     "start": "Internal.",
+     "tooFar": "Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — разборчивее.",
+     "start": "30–50%.",
+     "tooFar": "Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью."
+    },
+    {
+     "name": "Formant",
+     "plain": "Сдвиг формант.",
+     "turn": "Меняет размер голоса.",
+     "start": "0.",
+     "tooFar": "Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью."
+    },
+    {
+     "name": "Effects",
+     "plain": "Стомпбокс-эффекты.",
+     "turn": "Добавляют характер.",
+     "start": "По вкусу.",
+     "tooFar": "Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Один движок, Mix 30–50%. Сначала чистый вокал, потом эффект; следить за разборчивостью."
+    }
+   ]
+  },
+  "Fury": {
+   "what": "Fury — полумодульный дизайнер дисторшна: секции Drive, Distortion и Tone, несколько модулей и более сотни комбинаций. Он умеет от мягкого подогрева до жёсткого клиппинга и ло-фай разрушения.",
+   "why": "Много характера для барабанов и синтов.",
+   "hear": "Проверьте низ и моно.",
+   "diff": "Место в каталоге: Saturation и color → Overdrive, distortion и fuzz. Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно.",
+   "sources": [
+    "Heavyocity",
+    "https://heavyocity.com/product/fury/"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Входной драйв.",
+     "turn": "Больше — сильнее искажение.",
+     "start": "20–40%.",
+     "tooFar": "Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно."
+    },
+    {
+     "name": "Distortion",
+     "plain": "Тип и глубина искажения.",
+     "turn": "Меняет характер.",
+     "start": "Один модуль.",
+     "tooFar": "Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно."
+    },
+    {
+     "name": "Tone",
+     "plain": "Баланс тёмного и яркого.",
+     "turn": "Меняет цвет.",
+     "start": "По центру.",
+     "tooFar": "Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно."
+    },
+    {
+     "name": "Modulation",
+     "plain": "Движение параметров.",
+     "turn": "Добавляет жизнь.",
+     "start": "Малые значения.",
+     "tooFar": "Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Сохраняет атаку.",
+     "start": "50%.",
+     "tooFar": "Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Один модуль, Drive 20–40%, Mix 50%. Проверить низ и моно; на мастере — только параллельно."
+    }
+   ]
+  },
+  "Vast": {
+   "what": "Vast — креативный convolution reverb: можно подгружать свои импульсы, строить необычные пространства, добавлять ритмические эхо и модуляцию. Это не нейтральная комната для акустики, а инструмент для текстур и переходов.",
+   "why": "Создаёт необычные пространства.",
+   "hear": "Не размывайте dry.",
+   "diff": "Место в каталоге: Reverb → Creative и granular spaces. Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно.",
+   "sources": [
+    "Heavyocity",
+    "https://heavyocity.com/product/vast/"
+   ],
+   "controls": [
+    {
+     "name": "Impulse",
+     "plain": "Выбор или загрузка импульса.",
+     "turn": "Меняет пространство.",
+     "start": "Small room или custom.",
+     "tooFar": "Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно."
+    },
+    {
+     "name": "Size",
+     "plain": "Размер пространства.",
+     "turn": "Больше — длиннее.",
+     "start": "Средний.",
+     "tooFar": "Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно."
+    },
+    {
+     "name": "Echo",
+     "plain": "Ритмические эхо.",
+     "turn": "Добавляет движение.",
+     "start": "Малые значения.",
+     "tooFar": "Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно."
+    },
+    {
+     "name": "Modulation",
+     "plain": "Модуляция хвоста.",
+     "turn": "Делает пространство живым.",
+     "start": "10–20%.",
+     "tooFar": "Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "10–25%.",
+     "tooFar": "Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно."
+    },
+    {
+     "name": "Low Cut",
+     "plain": "Фильтр низа.",
+     "turn": "Убирает гул.",
+     "start": "250–400 Hz.",
+     "tooFar": "Mix 10–25%, HP 250 Hz. Сначала dry, потом пространство; проверять моно."
+    }
+   ]
+  },
+  "KClip 3": {
+   "what": "KClip 3 — клиппер, который убирает короткие пики мягче, чем limiter, и добавляет плотность без явного сжатия. Внутри восемь режимов, до четырёх полос, mid/side и oversampling до 32x.",
+   "why": "Убирает пики и добавляет плотность.",
+   "hear": "Смотрите форму волны.",
+   "diff": "Место в каталоге: Dynamics → Clippers. Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале.",
+   "sources": [
+    "Kazrog",
+    "https://kazrog.com/products/kclip-3"
+   ],
+   "controls": [
+    {
+     "name": "Drive",
+     "plain": "Уровень в клиппер.",
+     "turn": "Больше — плотнее и громче.",
+     "start": "1–3 dB.",
+     "tooFar": "Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале."
+    },
+    {
+     "name": "Mode",
+     "plain": "Алгоритм клиппинга.",
+     "turn": "Меняет мягкость и характер.",
+     "start": "Soft Clip.",
+     "tooFar": "Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале."
+    },
+    {
+     "name": "Multiband",
+     "plain": "До четырёх полос.",
+     "turn": "Точнее контролирует пики.",
+     "start": "Off или 2 band.",
+     "tooFar": "Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале."
+    },
+    {
+     "name": "Mid/Side",
+     "plain": "Раздельная обработка.",
+     "turn": "Сохраняет ширину.",
+     "start": "Off.",
+     "tooFar": "Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале."
+    },
+    {
+     "name": "Oversampling",
+     "plain": "Кратность передискретизации.",
+     "turn": "Выше — меньше алиасинга.",
+     "start": "4x.",
+     "tooFar": "Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Drive 1–3 dB, Soft Clip, 4x OS. На мастере — только после баланса; следить за искажениями на вокале."
+    }
+   ]
+  },
+  "Graillon 3": {
+   "what": "Graillon 3 — вокальный питч-процессор: коррекция высоты, форманты, три движка и режим хард-тюна. Он умеет и мягко поправлять вокал, и делать явный эффект робота или «перетюненного» голоса.",
+   "why": "Поправляет или меняет голос.",
+   "hear": "Слушайте естественность.",
+   "diff": "Место в каталоге: Creative FX и sound design → Vocal pitch, formant и resynthesis. Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим.",
+   "sources": [
+    "Auburn Sounds",
+    "https://www.auburnsounds.com/products/Graillon.html"
+   ],
+   "controls": [
+    {
+     "name": "Correction",
+     "plain": "Сила питч-коррекции.",
+     "turn": "Больше — ровнее и жёстче.",
+     "start": "30–60%.",
+     "tooFar": "Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим."
+    },
+    {
+     "name": "Speed",
+     "plain": "Скорость реакции.",
+     "turn": "Быстрее — жёстче тюн.",
+     "start": "Средняя.",
+     "tooFar": "Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим."
+    },
+    {
+     "name": "Formant",
+     "plain": "Сдвиг формант.",
+     "turn": "Меняет размер голоса.",
+     "start": "0.",
+     "tooFar": "Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим."
+    },
+    {
+     "name": "Engine",
+     "plain": "Три движка обработки.",
+     "turn": "Меняют характер и задержку.",
+     "start": "Natural.",
+     "tooFar": "Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим."
+    },
+    {
+     "name": "Hard Tune",
+     "plain": "Жёсткая коррекция в ноту.",
+     "turn": "Даёт эффект автотюна.",
+     "start": "Off для правки.",
+     "tooFar": "Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "100%.",
+     "tooFar": "Correction 30–60%, Formant 0, Speed умеренная. Для эффекта — Hard Tune, для правки — мягкий режим."
+    }
+   ]
+  },
+  "Glitch 2": {
+   "what": "Glitch 2 — секвенсор глитча: на сетке шагов включаются повторы, стопы, реверсы, модуляция и другие эффекты. Это инструмент для ритмических сюрпризов и переходов, а не для постоянной обработки.",
+   "why": "Делает ритмические сюрпризы.",
+   "hear": "Не включайте на весь трек.",
+   "diff": "Место в каталоге: Creative FX и sound design → Spectral, granular и glitch. Sync On, 1–2 шага, Mix 50–100%. Не включать на всём треке; автоматизировать по секциям.",
+   "sources": [
+    "Illformed",
+    "https://illformed.com/glitch/"
+   ],
+   "controls": [
+    {
+     "name": "Pattern",
+     "plain": "Набор активных шагов.",
+     "turn": "Определяет ритм глитча.",
+     "start": "1–2 шага.",
+     "tooFar": "Sync On, 1–2 шага, Mix 50–100%. Не включать на всём треке; автоматизировать по секциям."
+    },
+    {
+     "name": "Effect",
+     "plain": "Тип эффекта на шаге.",
+     "turn": "Меняет характер.",
+     "start": "Stutter или Gate.",
+     "tooFar": "Sync On, 1–2 шага, Mix 50–100%. Не включать на всём треке; автоматизировать по секциям."
+    },
+    {
+     "name": "Sync",
+     "plain": "Синхронизация с темпом.",
+     "turn": "Держит ритм.",
+     "start": "On.",
+     "tooFar": "Sync On, 1–2 шага, Mix 50–100%. Не включать на всём треке; автоматизировать по секциям."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "50–100%.",
+     "tooFar": "Sync On, 1–2 шага, Mix 50–100%. Не включать на всём треке; автоматизировать по секциям."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Sync On, 1–2 шага, Mix 50–100%. Не включать на всём треке; автоматизировать по секциям."
+    }
+   ]
+  },
+  "Dehumaniser Simple Monsters": {
+   "what": "Dehumaniser Simple Monsters превращает голос в монстра. Внутри всего пять параметров, 35 пресетов и 48 встроенных звуков, поэтому результат слышен сразу.",
+   "why": "Превращает голос в монстра.",
+   "hear": "Следите за разборчивостью.",
+   "diff": "Место в каталоге: Creative FX и sound design → Vocal pitch, formant и resynthesis. Начать с пресета, Pitch/Formant умеренно. Для разборчивости — меньше Mix и меньше модуляции.",
+   "sources": [
+    "Krotos",
+    "https://krotos.studio/dehumaniser-simple-monsters"
+   ],
+   "controls": [
+    {
+     "name": "Preset",
+     "plain": "Готовый характер монстра.",
+     "turn": "Меняет всё сразу.",
+     "start": "Выбрать близкий.",
+     "tooFar": "Начать с пресета, Pitch/Formant умеренно. Для разборчивости — меньше Mix и меньше модуляции."
+    },
+    {
+     "name": "Pitch",
+     "plain": "Высота голоса.",
+     "turn": "Ниже — страшнее.",
+     "start": "−5…−12 st.",
+     "tooFar": "Начать с пресета, Pitch/Formant умеренно. Для разборчивости — меньше Mix и меньше модуляции."
+    },
+    {
+     "name": "Formant",
+     "plain": "Размер голоса.",
+     "turn": "Меняет тело.",
+     "start": "По пресету.",
+     "tooFar": "Начать с пресета, Pitch/Formant умеренно. Для разборчивости — меньше Mix и меньше модуляции."
+    },
+    {
+     "name": "Modulation",
+     "plain": "Движение и дрожание.",
+     "turn": "Добавляет живого монстра.",
+     "start": "10–30%.",
+     "tooFar": "Начать с пресета, Pitch/Formant умеренно. Для разборчивости — меньше Mix и меньше модуляции."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — разборчивее.",
+     "start": "50–100%.",
+     "tooFar": "Начать с пресета, Pitch/Formant умеренно. Для разборчивости — меньше Mix и меньше модуляции."
+    }
+   ]
+  },
+  "Ablaze Screamer": {
+   "what": "Ablaze Screamer — вокальный стрип с тремя секциями: Control (чистка и динамика), Thicken (плотность и сатурация) и Flavor (характер и воздух). Он сделан так, чтобы вокал сразу звучал собранно, без длинной цепи плагинов.",
+   "why": "Собирает вокал в одном окне.",
+   "hear": "Сравните с bypass.",
+   "diff": "Место в каталоге: Channel strips и macros → Vocal chains. Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости.",
+   "sources": [
+    "Ablaze",
+    "https://ablazeaudio.com/products/screamer"
+   ],
+   "controls": [
+    {
+     "name": "Control",
+     "plain": "Чистка и динамика.",
+     "turn": "Больше — ровнее и плотнее.",
+     "start": "2–3 dB GR.",
+     "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+    },
+    {
+     "name": "Thicken",
+     "plain": "Плотность и сатурация.",
+     "turn": "Больше — жирнее.",
+     "start": "20–30%.",
+     "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+    },
+    {
+     "name": "Flavor",
+     "plain": "Характер и воздух.",
+     "turn": "Больше — ярче и агрессивнее.",
+     "start": "10–20%.",
+     "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "100%.",
+     "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+    }
+   ]
+  },
+  "Scream": {
+   "what": "Scream — бесплатная реконструкция фильтра из Massive: один фильтр с драйвом и характером, который может быть и мягким подогревом, и агрессивным разрушением. Он не является полным синтезатором и не заменяет эквалайзер: это окрас и движение.",
+   "why": "Добавляет характер и злость.",
+   "hear": "Проверьте низ.",
+   "diff": "Место в каталоге: Saturation и color → Overdrive, distortion и fuzz. Drive 20–40%, Cutoff по вкусу, Mix 50–100%. Проверить низ и моно.",
+   "sources": [
+    "Cure Audio",
+    "https://cure.audio/pages/scream"
+   ],
+   "controls": [
+    {
+     "name": "Cutoff",
+     "plain": "Частота фильтра.",
+     "turn": "Меняет яркость и резонанс.",
+     "start": "По источнику.",
+     "tooFar": "Drive 20–40%, Cutoff по вкусу, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Resonance",
+     "plain": "Резонанс фильтра.",
+     "turn": "Больше — острее и агрессивнее.",
+     "start": "10–25%.",
+     "tooFar": "Drive 20–40%, Cutoff по вкусу, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Drive",
+     "plain": "Драйв фильтра.",
+     "turn": "Больше — громче и грязнее.",
+     "start": "20–40%.",
+     "tooFar": "Drive 20–40%, Cutoff по вкусу, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Mode",
+     "plain": "Тип фильтра.",
+     "turn": "Меняет характер.",
+     "start": "Low-pass.",
+     "tooFar": "Drive 20–40%, Cutoff по вкусу, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Mix",
+     "plain": "Баланс dry/wet.",
+     "turn": "Меньше — прозрачнее.",
+     "start": "50–100%.",
+     "tooFar": "Drive 20–40%, Cutoff по вкусу, Mix 50–100%. Проверить низ и моно."
+    }
+   ]
+  },
+  "BESURE-N87": {
+   "what": "BESURE-N87 — эмуляция характера микрофона U87: мягкий верх, плотная середина и естественный низ. Это не корректор и не де-эссер, а окраска, которая делает источник ближе к «дорогой» записи.",
+   "why": "Делает звук глаже и дороже.",
+   "hear": "Не пересушите верх.",
+   "diff": "Место в каталоге: Saturation и color → Console, preamp и analog path. Amount 20–40%, Output level-match. Не лечит проблемы записи — это характер.",
+   "sources": [
+    "Analog Obsession",
+    "https://analogobsession.com/product/besure-n87/"
+   ],
+   "controls": [
+    {
+     "name": "Amount",
+     "plain": "Глубина характера.",
+     "turn": "Больше — сильнее окраска.",
+     "start": "20–40%.",
+     "tooFar": "Amount 20–40%, Output level-match. Не лечит проблемы записи — это характер."
+    },
+    {
+     "name": "Proximity",
+     "plain": "Эффект близости.",
+     "turn": "Больше — теплее и плотнее низ.",
+     "start": "Малые значения.",
+     "tooFar": "Amount 20–40%, Output level-match. Не лечит проблемы записи — это характер."
+    },
+    {
+     "name": "HF",
+     "plain": "Баланс верха.",
+     "turn": "Мягче или ярче.",
+     "start": "По центру.",
+     "tooFar": "Amount 20–40%, Output level-match. Не лечит проблемы записи — это характер."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Amount 20–40%, Output level-match. Не лечит проблемы записи — это характер."
+    }
+   ]
+  },
+  "FILTEQ": {
+   "what": "FILTEQ — параметрический EQ с музыкальными полками и мягкой сатурацией. Он не пытается быть хирургическим инструментом: полосы широкие, движения плавные, поэтому плагин хорошо подходит для общего тона и «клея».",
+   "why": "Даёт общий тон и вес.",
+   "hear": "Сначала убирайте, потом добавляйте.",
+   "diff": "Место в каталоге: EQ и tone shaping → Чистый parametric и dynamic EQ. Широкие полосы, ±1–3 dB. Сначала subtractive, потом boost; проверять уровень.",
+   "sources": [
+    "Analog Obsession",
+    "https://analogobsession.com/product/filteq/"
+   ],
+   "controls": [
+    {
+     "name": "Low Shelf",
+     "plain": "Низкая полка.",
+     "turn": "Больше — вес, меньше — чище.",
+     "start": "±1–2 dB.",
+     "tooFar": "Широкие полосы, ±1–3 dB. Сначала subtractive, потом boost; проверять уровень."
+    },
+    {
+     "name": "Mid",
+     "plain": "Средняя полоса.",
+     "turn": "Двигает тело и присутствие.",
+     "start": "±1–3 dB.",
+     "tooFar": "Широкие полосы, ±1–3 dB. Сначала subtractive, потом boost; проверять уровень."
+    },
+    {
+     "name": "High Shelf",
+     "plain": "Высокая полка.",
+     "turn": "Больше — воздух.",
+     "start": "±1–2 dB.",
+     "tooFar": "Широкие полосы, ±1–3 dB. Сначала subtractive, потом boost; проверять уровень."
+    },
+    {
+     "name": "Saturation",
+     "plain": "Мягкая окраска.",
+     "turn": "Больше — теплее.",
+     "start": "10–20%.",
+     "tooFar": "Широкие полосы, ±1–3 dB. Сначала subtractive, потом boost; проверять уровень."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Широкие полосы, ±1–3 dB. Сначала subtractive, потом boost; проверять уровень."
+    }
+   ]
+  },
+  "LCF": {
+   "what": "LCF — винтажный фильтр низких и высоких частот с мягким характером и нечётными гармониками. Он убирает гул и лишний верх, но делает это музыкально, а не хирургически.",
+   "why": "Убирает гул и лишний верх.",
+   "hear": "Слушайте, не пропал ли низ.",
+   "diff": "Место в каталоге: EQ и tone shaping → Фильтры и resonators. HP 60–100 Hz, LP 8–12 kHz. Слушать, не пропал ли низ и воздух.",
+   "sources": [
+    "Analog Obsession",
+    "https://analogobsession.com/product/lcf/"
+   ],
+   "controls": [
+    {
+     "name": "HPF",
+     "plain": "Фильтр низких частот.",
+     "turn": "Убирает гул и бубнёж.",
+     "start": "60–100 Hz.",
+     "tooFar": "HP 60–100 Hz, LP 8–12 kHz. Слушать, не пропал ли низ и воздух."
+    },
+    {
+     "name": "LPF",
+     "plain": "Фильтр высоких частот.",
+     "turn": "Убирает резкость и шипение.",
+     "start": "8–12 kHz.",
+     "tooFar": "HP 60–100 Hz, LP 8–12 kHz. Слушать, не пропал ли низ и воздух."
+    },
+    {
+     "name": "Drive",
+     "plain": "Сатурация фильтра.",
+     "turn": "Больше — теплее и плотнее.",
+     "start": "10–20%.",
+     "tooFar": "HP 60–100 Hz, LP 8–12 kHz. Слушать, не пропал ли низ и воздух."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "HP 60–100 Hz, LP 8–12 kHz. Слушать, не пропал ли низ и воздух."
+    }
+   ]
+  },
+  "N492ME": {
+   "what": "N492ME — четырёхполосный EQ в духе Neumann с mid/side и мягкой ламповой окраской. Полосы музыкальные, поэтому плагин хорошо работает на шинах и мастере, где нужен общий тон, а не хирургия.",
+   "why": "Точно двигает тон шины.",
+   "hear": "Проверьте моно.",
+   "diff": "Место в каталоге: EQ и tone shaping → Neve и British EQ. ±1–3 dB, M/S только при необходимости. Проверить моно и уровень.",
+   "sources": [
+    "Analog Obsession",
+    "https://analogobsession.com/product/n492me/"
+   ],
+   "controls": [
+    {
+     "name": "Low",
+     "plain": "Низкая полоса.",
+     "turn": "Больше — вес.",
+     "start": "±1–2 dB.",
+     "tooFar": "±1–3 dB, M/S только при необходимости. Проверить моно и уровень."
+    },
+    {
+     "name": "Low-Mid",
+     "plain": "Нижняя середина.",
+     "turn": "Больше — тело, меньше — чище.",
+     "start": "±1–3 dB.",
+     "tooFar": "±1–3 dB, M/S только при необходимости. Проверить моно и уровень."
+    },
+    {
+     "name": "High-Mid",
+     "plain": "Верхняя середина.",
+     "turn": "Больше — присутствие.",
+     "start": "±1–2 dB.",
+     "tooFar": "±1–3 dB, M/S только при необходимости. Проверить моно и уровень."
+    },
+    {
+     "name": "High",
+     "plain": "Высокая полоса.",
+     "turn": "Больше — воздух.",
+     "start": "±1–2 dB.",
+     "tooFar": "±1–3 dB, M/S только при необходимости. Проверить моно и уровень."
+    },
+    {
+     "name": "Mid/Side",
+     "plain": "Раздельная обработка.",
+     "turn": "Точнее, но проверять моно.",
+     "start": "Off.",
+     "tooFar": "±1–3 dB, M/S только при необходимости. Проверить моно и уровень."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "±1–3 dB, M/S только при необходимости. Проверить моно и уровень."
+    }
+   ]
+  },
+  "NCAR": {
+   "what": "NCAR — восьмиканальный summing-процессор: у каждого канала есть трёхполосный EQ и панорама, а на выходе — ламповая окраска. Он нужен, когда хочется собрать стемы в аналоговом духе и получить «клей» без длинной цепи.",
+   "why": "Собирает стемы с аналоговым окрасом.",
+   "hear": "Сначала выровняйте уровни.",
+   "diff": "Место в каталоге: Channel strips и macros → Console channel strips. Drive 20–30%, EQ по need. Сначала выровнять уровни каналов, потом окрас.",
+   "sources": [
+    "Analog Obsession",
+    "https://analogobsession.com/product/ncar/"
+   ],
+   "controls": [
+    {
+     "name": "Channel EQ",
+     "plain": "Трёхполосный EQ на канал.",
+     "turn": "Меняет тон каждого стема.",
+     "start": "Малые движения.",
+     "tooFar": "Drive 20–30%, EQ по need. Сначала выровнять уровни каналов, потом окрас."
+    },
+    {
+     "name": "Pan",
+     "plain": "Панорама канала.",
+     "turn": "Разводит стемы.",
+     "start": "По схеме.",
+     "tooFar": "Drive 20–30%, EQ по need. Сначала выровнять уровни каналов, потом окрас."
+    },
+    {
+     "name": "Drive",
+     "plain": "Ламповая окраска выхода.",
+     "turn": "Больше — теплее и плотнее.",
+     "start": "20–30%.",
+     "tooFar": "Drive 20–30%, EQ по need. Сначала выровнять уровни каналов, потом окрас."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Drive 20–30%, EQ по need. Сначала выровнять уровни каналов, потом окрас."
+    }
+   ]
+  },
+  "ROLLAMP": {
+   "what": "ROLLAMP — комбо-усилитель в духе VOX/Fender с двумя каналами и пружинным ревербом. Он даёт не только дисторшн, но и характер кабинета: середину, компрессию и мягкий верх.",
+   "why": "Даёт готовый грязный характер.",
+   "hear": "Проверьте низ и моно.",
+   "diff": "Место в каталоге: Guitar и bass rigs → Clean, crunch и boutique guitar amps. Gain 20–40%, Tone по центру, Mix 50–100%. Проверить низ и моно.",
+   "sources": [
+    "Analog Obsession",
+    "https://analogobsession.com/product/rollamp/"
+   ],
+   "controls": [
+    {
+     "name": "Gain",
+     "plain": "Усиление и дисторшн.",
+     "turn": "Больше — громче и грязнее.",
+     "start": "20–40%.",
+     "tooFar": "Gain 20–40%, Tone по центру, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Tone",
+     "plain": "Баланс тёмного и яркого.",
+     "turn": "Меняет характер.",
+     "start": "По центру.",
+     "tooFar": "Gain 20–40%, Tone по центру, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Channel",
+     "plain": "Два канала усилителя.",
+     "turn": "Меняет характер.",
+     "start": "Clean.",
+     "tooFar": "Gain 20–40%, Tone по центру, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Reverb",
+     "plain": "Пружинный реверб.",
+     "turn": "Добавляет пространство.",
+     "start": "10–20%.",
+     "tooFar": "Gain 20–40%, Tone по центру, Mix 50–100%. Проверить низ и моно."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Gain 20–40%, Tone по центру, Mix 50–100%. Проверить низ и моно."
+    }
+   ]
+  },
+  "VX-64 Vocal Strip": {
+   "what": "VX-64 Vocal Strip — вокальный канал-стрип: EQ, компрессор, де-эссер, сатурация и выход. Он собран как быстрый вокальный тракт, но не заменяет ручную правку и автоматизацию.",
+   "why": "Быстро собирает вокал.",
+   "hear": "Сначала де-эссер, потом компрессор.",
+   "diff": "Место в каталоге: Channel strips и macros → Vocal chains. De-esser по шипящим, Comp 2–3 dB GR, EQ после. Не лечить этим дубли и шум.",
+   "sources": [
+    "Cakewalk",
+    "https://www.cakewalk.com/products/vx-64-vocal-strip"
+   ],
+   "controls": [
+    {
+     "name": "De-esser",
+     "plain": "Подавление шипящих.",
+     "turn": "Больше — мягче «с» и «ш».",
+     "start": "По шипящим.",
+     "tooFar": "De-esser по шипящим, Comp 2–3 dB GR, EQ после. Не лечить этим дубли и шум."
+    },
+    {
+     "name": "Compressor",
+     "plain": "Компрессия вокала.",
+     "turn": "Больше — ровнее.",
+     "start": "2–3 dB GR.",
+     "tooFar": "De-esser по шипящим, Comp 2–3 dB GR, EQ после. Не лечить этим дубли и шум."
+    },
+    {
+     "name": "EQ",
+     "plain": "Тон вокала.",
+     "turn": "Меняет тело и воздух.",
+     "start": "Малые движения.",
+     "tooFar": "De-esser по шипящим, Comp 2–3 dB GR, EQ после. Не лечить этим дубли и шум."
+    },
+    {
+     "name": "Saturation",
+     "plain": "Окраска.",
+     "turn": "Больше — теплее.",
+     "start": "10–20%.",
+     "tooFar": "De-esser по шипящим, Comp 2–3 dB GR, EQ после. Не лечить этим дубли и шум."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "De-esser по шипящим, Comp 2–3 dB GR, EQ после. Не лечить этим дубли и шум."
+    }
+   ]
+  },
+  "Restoration Suite 3": {
+   "what": "Acon Restoration Suite 3 — набор для реставрации: DeNoise 3, DeHum 3, DeClick 3 и DeClip 3. DeNoise работает без профиля шума и умеет убирать фон, не съедая речь; DeHum давит гул, DeClick — щелчки, DeClip — клиппинг.",
+   "why": "Убирает шум, гул, щелчки и клиппинг.",
+   "hear": "Слушайте артефакты, не пересушивайте.",
+   "diff": "Место в каталоге: Cleanup и restoration → Noise, breath и de-reverb. Малые Amount, сначала DeHum/DeClick, потом DeNoise. Слушать артефакты и не пересушивать речь.",
+   "sources": [
+    "Acon Digital",
+    "https://acondigital.com/products/restoration-suite/"
+   ],
+   "controls": [
+    {
+     "name": "DeNoise Amount",
+     "plain": "Сила подавления шума.",
+     "turn": "Больше — чище, но больше артефактов.",
+     "start": "20–40%.",
+     "tooFar": "Малые Amount, сначала DeHum/DeClick, потом DeNoise. Слушать артефакты и не пересушивать речь."
+    },
+    {
+     "name": "DeHum",
+     "plain": "Подавление гула.",
+     "turn": "Убирает 50/60 Hz и гармоники.",
+     "start": "Auto.",
+     "tooFar": "Малые Amount, сначала DeHum/DeClick, потом DeNoise. Слушать артефакты и не пересушивать речь."
+    },
+    {
+     "name": "DeClick",
+     "plain": "Подавление щелчков.",
+     "turn": "Убирает треск и клики.",
+     "start": "Малые значения.",
+     "tooFar": "Малые Amount, сначала DeHum/DeClick, потом DeNoise. Слушать артефакты и не пересушивать речь."
+    },
+    {
+     "name": "DeClip",
+     "plain": "Восстановление клиппинга.",
+     "turn": "Сглаживает перегруженные пики.",
+     "start": "По необходимости.",
+     "tooFar": "Малые Amount, сначала DeHum/DeClick, потом DeNoise. Слушать артефакты и не пересушивать речь."
+    },
+    {
+     "name": "Output",
+     "plain": "Выходной уровень.",
+     "turn": "Компенсация.",
+     "start": "Level-match.",
+     "tooFar": "Малые Amount, сначала DeHum/DeClick, потом DeNoise. Слушать артефакты и не пересушивать речь."
     }
    ]
   }

@@ -88,13 +88,13 @@ assert controls == 103, controls
 assert settings == 412, settings
 assert sum(len(v) for v in BLACK_SALT_STARTERS.values()) == 103
 assert DB['version'] == Path('build_plugin_navigator.py').read_text(encoding='utf-8').split("APP_VERSION='")[1].split("'")[0]
-assert DB['coverage']['plugins'] == 1816
-assert DB['coverage']['catalogCards'] == 1816
-assert DB['coverage']['plainCards'] == 1816
-assert DB['coverage']['markers'] == 1816
-assert DB['coverage']['plainControls'] == 8501
-assert DB['coverage']['officialExactProductPages'] == 621
-assert DB['coverage']['productSpecificControlMaps'] == 390
+assert DB['coverage']['plugins'] == 1859
+assert DB['coverage']['catalogCards'] == 1859
+assert DB['coverage']['plainCards'] == 1859
+assert DB['coverage']['markers'] == 1859
+assert DB['coverage']['plainControls'] == 8728
+assert DB['coverage']['officialExactProductPages'] == 664
+assert DB['coverage']['productSpecificControlMaps'] == 433
 assert set(BLACK_SALT_CONTROLS) == {p['name'] for p in BLACK_SALT_PLUGINS}
 print(json.dumps({
     'status': 'PASS',

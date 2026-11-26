@@ -7,12 +7,12 @@ VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent
 DB=json.loads(Path(__file__).resolve().parent.joinpath('plugin_navigator_database.json').read_text())
 chains=DB['chains'];sources=DB['researchSources']
 assert DB['version']==VERSION
-assert len(chains)==99 and len(sources)>=20
+assert len(chains)==106 and len(sources)>=20
 assert len({s['id'] for s in sources})==len(sources)
 assert {'iZotope','FabFilter','Waves','Sound On Sound','Celemony'} <= {s['publisher'] for s in sources}
 
 steps=[s for c in chains for s in c['steps']]
-assert len(steps)==353
+assert len(steps)==385
 assert all(s.get('settings','').strip() and len(s['settings'])>=70 for s in steps)
 from collections import defaultdict
 signatures=defaultdict(list)
@@ -26,7 +26,7 @@ for c in chains:
     for s in c['steps']:
         assert all(s.get(k) for k in ('necessity','necessityLabel','purpose','condition','skipWhen','listenFor','how')), (c['id'],s['name'])
 necessity=Counter(s['necessity'] for s in steps)
-assert necessity=={'start':197,'conditional':110,'creative':34,'monitor':12}
+assert necessity=={'start':214,'conditional':121,'creative':34,'monitor':16}
 kick_rock=next(c for c in chains if c['id']=='curated-kick-rock')
 pro_g=next(s for s in kick_rock['steps'] if s['name']=='FabFilter Pro-G')
 assert pro_g['necessity']=='conditional' and 'лишнее' in pro_g['condition'] and 'Чистый сэмпл' in pro_g['skipWhen']
@@ -47,7 +47,7 @@ for chain,index,step in melodyne_occurrences:
 # Time effects are explicit send returns.
 time_sends=[s for s in steps if s['lane']=='send' and s['task'] in {'Delay / echo','Reverb / пространство'}]
 assert time_sends
-assert all('100% wet' in s['settings'] and ('post-fader' in s['settings'].casefold() or 'после фейдера' in s['settings'].casefold()) for s in time_sends)
+assert all(('100% wet' in s['settings'] or '100% обработанного' in s['settings']) and ('post-fader' in s['settings'].casefold() or 'после фейдера' in s['settings'].casefold()) for s in time_sends)
 
 # Monitoring cannot accidentally print.
 monitor=[s for s in steps if s['lane']=='monitor']
@@ -64,7 +64,7 @@ for c in parallel:
 
 # Mastering ends with limiting, followed only by monitoring.
 masters=[c for c in chains if c['source']=='Premaster / Mastering']
-assert len(masters)==3
+assert len(masters)==4
 for c in masters:
     audible=[s for s in c['steps'] if s['lane']!='monitor']
     assert audible[-1]['task']=='Limiter / clipper'
@@ -72,7 +72,7 @@ for c in masters:
 
 # Mix-bus peak trimming is optional and preserves a clean premaster.
 mixbus=[c for c in chains if c['source']=='Mix Bus / Stereo Bus']
-assert len(mixbus)==3
+assert len(mixbus)==5
 for c in mixbus:
     for s in c['steps']:
         if s['task']=='Limiter / clipper':

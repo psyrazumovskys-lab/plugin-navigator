@@ -406,7 +406,36 @@ LATER = {
 }
 PHRASES.update(LATER)
 
-LAST = {'rumble/boom': 'гул и бубнение', 'rumble': 'гул', 'harshness': 'резкость', 'dynamic cuts': 'динамические срезы', 'Dynamic cut': 'Динамический срез', 'Envelope': 'Огибающая', 'envelope': 'огибающая', 'groove': 'грув', 'matched': 'выровнен', 'natural chain': 'естественная цепочка', 'clean sub': 'чистый саб', 'tape и shimmer': 'лента и мерцание', 'tape density': 'ленточная плотность', 'wow/flutter': 'wow и flutter', 'flutter минимально': 'flutter минимально', 'depth': 'глубина', 'Depth': 'Глубина', 'noise': 'шум', 'artifacts': 'призвуки', 'ambience': 'атмосфера', 'breaths': 'дыхание', 'pick': 'медиатор', 'stack': 'стек', 'layers': 'слои', 'layer': 'слой', 'lead': 'лид', 'vocal': 'вокал', 'bass': 'бас', 'guitar': 'гитара', 'piano': 'фортепиано', 'percussion': 'перкуссия', 'synth': 'синт', 'strings': 'струнные', 'ensemble': 'ансамбль', 'keys': 'клавиши', 'stem': 'стем', 'loop': 'луп', 'pop': 'поп', 'control': 'контроль', 'density': 'плотность', 'glue': 'склейка', 'tone': 'тон', 'color': 'окраска', 'compression': 'компрессия', 'de-ess': 'де-эссинг', 'de-harsh': 'смягчение резкости', 'pump': 'pump'}
+STYLE = {
+    'API punch': 'Удар в духе API',
+    'Быстрый macro': 'Быстрый макрос',
+    'Минимальный mix bus': 'Минимальная микс-шина',
+    'Минимальный master': 'Минимальный мастер',
+    'Чистый controlled master': 'Чистый контролируемый мастер',
+    'Чистый hi-hat': 'Чистый хай-хэт',
+    'Чистый бас bus': 'Чистая басовая шина',
+    'Чистый вокал bus': 'Чистая вокальная шина',
+    'Быстрый bus': 'Быстрая шина',
+    'Чистый гитара bus': 'Чистая гитарная шина',
+    'Чистый лид/pluck': 'Чистый лид и щипковые',
+    'Чистый синт bus': 'Чистая синтовая шина',
+    'Минимальный orchestral': 'Минимальный оркестр',
+    'Чистый sample/луп': 'Чистый сэмпл и луп',
+    'Многоголовочный delay': 'Многоголовочная задержка',
+    'Pultec / passive EQ': 'Pultec и пассивный эквалайзер',
+    'Console / preamp': 'Консоль и предусилитель',
+    'Drum bus macro': 'Макрос барабанной шины',
+    'Bus / mastering finisher': 'Финишер шины и мастеринга',
+    'Чистый bass bus': 'Чистая басовая шина',
+    'Чистый vocal bus': 'Чистая вокальная шина',
+    'Чистый guitar bus': 'Чистая гитарная шина',
+    'Чистый lead/pluck': 'Чистый лид и щипковые',
+    'Чистый synth bus': 'Чистая синтовая шина',
+    'Чистый sample/loop': 'Чистый сэмпл и луп',
+}
+PHRASES.update(STYLE)
+
+LAST = {'rumble/boom': 'гул и бубнение', 'rumble': 'гул', 'harshness': 'резкость', 'dynamic cuts': 'динамические срезы', 'Dynamic cut': 'Динамический срез', 'Envelope': 'Огибающая', 'envelope': 'огибающая', 'groove': 'грув', 'matched': 'выровнен', 'natural chain': 'естественная цепочка', 'clean sub': 'чистый саб', 'tape и shimmer': 'лента и мерцание', 'tape density': 'ленточная плотность', 'wow/flutter': 'wow и flutter', 'flutter минимально': 'flutter минимально', 'depth': 'глубина', 'Depth': 'Глубина', 'noise': 'шум', 'artifacts': 'призвуки', 'ambience': 'атмосфера', 'breaths': 'дыхание', 'pick': 'медиатор', 'stack': 'стек', 'layers': 'слои', 'layer': 'слой', 'lead': 'лид', 'vocal': 'вокал', 'bass': 'бас', 'guitar': 'гитара', 'piano': 'фортепиано', 'percussion': 'перкуссия', 'synth': 'синт', 'strings': 'струнные', 'ensemble': 'ансамбль', 'keys': 'клавиши', 'stem': 'стем', 'loop': 'луп', 'pop': 'поп', 'density': 'плотность', 'glue': 'склейка', 'tone': 'тон', 'color': 'окраска', 'compression': 'компрессия', 'de-ess': 'де-эссинг', 'de-harsh': 'смягчение резкости', 'pump': 'pump'}
 PHRASES.update({k:v for k,v in LAST.items() if k not in PHRASES})
 
 

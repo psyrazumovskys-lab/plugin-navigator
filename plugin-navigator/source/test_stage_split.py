@@ -55,8 +55,11 @@ def main() -> int:
         if step["name"] in expected and step["task"] != expected[step["name"]]:
             fail(f"{step['name']}: этап {step['task']}, ожидался {expected[step['name']]}")
     moved = [s for s in steps if s["name"] in expected]
-    if len(moved) != 20:
-        fail(f"перенесено {len(moved)} шагов, ожидалось 20")
+    if len(moved) != 18:
+        fail(f"перенесено {len(moved)} шагов, ожидалось 18")
+    velvet = [s for s in steps if s["name"] == "Velvet Crush" and s["task"] == "Убрать резкость / de-harsh"]
+    if len(velvet) < 2:
+        fail(f"Velvet Crush не заменил de-harsh: {len(velvet)}")
 
     for task in NEW:
         if task not in set(STAGE_LIST):

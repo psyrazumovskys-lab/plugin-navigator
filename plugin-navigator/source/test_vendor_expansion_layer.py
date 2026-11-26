@@ -77,15 +77,15 @@ for src in VENDOR_PLUGINS:
 assert controls == 761, controls
 assert settings == 500, settings
 assert sum(len(v) for v in VENDOR_STARTERS.values()) == 500
-assert DB['coverage']['plugins'] == 1816
-assert DB['coverage']['catalogCards'] == 1816
-assert DB['coverage']['plainCards'] == 1816
-assert DB['coverage']['markers'] == 1816
-assert DB['coverage']['officialExactProductPages'] == 621
+assert DB['coverage']['plugins'] == 1859
+assert DB['coverage']['catalogCards'] == 1859
+assert DB['coverage']['plainCards'] == 1859
+assert DB['coverage']['markers'] == 1859
+assert DB['coverage']['officialExactProductPages'] == 664
 assert DB['coverage']['officialVendorManualHubs'] == 16
 assert DB['coverage']['families'] == 168
-assert DB['coverage']['productSpecificControlMaps'] == 390
-assert DB['coverage']['plainControls'] == 8501
+assert DB['coverage']['productSpecificControlMaps'] == 433
+assert DB['coverage']['plainControls'] == 8728
 print(json.dumps({
     'status': 'PASS',
     'products': 125,

@@ -157,7 +157,7 @@ def audit_chains(chains):
             low=text.casefold()
             if step['lane']=='send' and step['task'] in {'Delay / echo','Reverb / пространство'}:
                 additions=[]
-                if '100% wet' not in low: additions.append('return 100% wet')
+                if '100% wet' not in low and '100% обработанного' not in low: additions.append('возврат 100% обработанного')
                 if 'post-fader' not in low: additions.append('обычно посыл после фейдера')
                 if additions:
                     step['settings']=text.rstrip(' .')+'; '+', '.join(additions)+'.';changes.append('Маршрут эффектов времени приведён к посылу после фейдера и 100% эффекта.')
@@ -214,11 +214,11 @@ def audit_chains(chains):
         for index,melodyne in melodyne_steps:
             first_insert=next(i for i,s in enumerate(chain['steps']) if s['lane']=='insert')
             assert index==first_insert, (chain['id'],'Melodyne must precede processing')
-            assert 'ara' in melodyne['settings'].casefold() and 'dry' in melodyne['settings'].casefold(), (chain['id'],'Melodyne workflow')
+            assert 'ara' in melodyne['settings'].casefold() and ('dry' in melodyne['settings'].casefold() or 'сух' in melodyne['settings'].casefold()), (chain['id'],'Melodyne workflow')
             assert melodyne['necessity']=='conditional', (chain['id'],'Melodyne must remain optional')
         for step in chain['steps']:
             if step['lane']=='send' and step['task'] in {'Delay / echo','Reverb / пространство'}:
-                assert '100% wet' in step['settings'], (chain['id'],step['name'])
+                assert '100% wet' in step['settings'] or '100% обработанного' in step['settings'], (chain['id'],step['name'])
             if step['lane']=='monitor':
                 assert 'не экспорт' in step['settings'].casefold(), (chain['id'],step['name'])
         if chain['source']=='Premaster / Mastering':

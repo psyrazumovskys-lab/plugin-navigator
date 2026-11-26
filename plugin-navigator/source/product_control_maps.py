@@ -797,3 +797,7 @@ EXTRA_PRODUCT_CONTROLS.update(BLACK_ROOSTER_CONTROLS)
 # Black Salt Audio installed products added in 3.27.0.
 from black_salt_catalog import BLACK_SALT_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(BLACK_SALT_CONTROLS)
+
+# Installed effects added in 3.28.0.
+from new_effects_catalog import NEW_EFFECTS_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(NEW_EFFECTS_CONTROLS)

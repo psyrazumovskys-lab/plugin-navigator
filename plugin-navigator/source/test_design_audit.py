@@ -44,7 +44,7 @@ assert 'moreExportData' in script and 'moreImportData' in script and 'confirmRep
 assert 'devFilter' in script and "state.developer.includes(p.developer)" in script
 assert 'role="tablist"' in script and 'aria-selected' in script
 # Improvement 1: deterministic order assistant remains available without AI.
-for token in ['function orderSpec','function orderDiagnostics','function autoOrderBuilder','function orderAssistantHTML','Расставить автоматически','Почему такой порядок','Тюнинг и правку высоты','Sends являются параллельными ветками','ПУСТОЙ ШАБЛОН','function skeletonHTML','data-skeleton-add','data-skeleton-variant']:
+for token in ['function orderSpec','function orderDiagnostics','function autoOrderBuilder','function orderAssistantHTML','Расставить автоматически','Почему такой порядок','Тюнинг и правку высоты','Посылы — это параллельные ветки','ПУСТОЙ ШАБЛОН','function skeletonHTML','data-skeleton-add','data-skeleton-variant']:
     assert token in script,token
 assert '.analysis-item.error{' in style and '.analysis-item.creative{' in style and '.order-flow{' in style
 
@@ -86,7 +86,7 @@ assert 'function pluginBlurb' in script and 'Чем отличается' in scr
 assert '.check-lesson>p{margin:0 0 8px;color:#c6d3e4;font-size:15px' in style
 assert '.step-fact{' in style and 'font-size:13px' in style
 assert 'не сдвиг клипа' in script and '−12…−6' in html and '−18 dBFS RMS' in script
-assert DB['coverage']['officialExactProductPages']>=250 and DB['coverage']['officialVendorManualHubs']==637-DB['coverage']['officialExactProductPages']
+assert DB['coverage']['officialExactProductPages']>=250 and DB['coverage']['officialVendorManualHubs']==680-DB['coverage']['officialExactProductPages']
 # 3.6.1: привязки к источникам получили и карточки из отчёта (1041 из 1178),
 # поэтому покрытие выросло с 367 и продолжает расти по мере волн.
 assert DB['coverage']['sourceMappedPlugins']>=1200
@@ -94,12 +94,12 @@ assert DB['coverage']['standaloneUtilities']==1
 
 # Every curated step carries full conditional guidance.
 steps=[s for c in DB['chains'] for s in c['steps']]
-assert len(steps)==353
+assert len(steps)==385
 fields=('necessity','necessityLabel','purpose','condition','skipWhen','listenFor','how')
 assert all(all(s.get(k) for k in fields) for s in steps)
 necessity=Counter(s['necessity'] for s in steps)
-assert necessity=={'start':197,'conditional':110,'creative':34,'monitor':12}
-assert DB['coverage']['conditionalStepGuides']==353
+assert necessity=={'start':214,'conditional':121,'creative':34,'monitor':16}
+assert DB['coverage']['conditionalStepGuides']==385
 assert all(c.get('preflight') for c in DB['chains'])
 
 # «Чем заменить» в шагах цепочек: пул из карточек отчёта по роли и источнику.
