@@ -127,6 +127,14 @@
     try { return safeName(DB && DB.version); } catch (e) { return '0.0.0'; }
   }
 
+  // Single decision point for the updater: 'available' only when the channel
+  // really carries a newer build than the installed one.
+  function updateStatusFor(manifestVersion, installed) {
+    const channel = safeName(manifestVersion);
+    if (!channel) return 'error';
+    return compareVersions(channel, safeName(installed || currentVersion())) > 0 ? 'available' : 'none';
+  }
+
   function showToast(text) {
     try { if (typeof toast === 'function') toast(text); } catch (e) { /* noop */ }
   }
@@ -782,7 +790,7 @@
       RT.update.checkedAt = new Date().toISOString();
       RT.update.channelVersion = version;
       safeStore.set('pn-update-checked', RT.update.checkedAt);
-      if (compareVersions(version, currentVersion()) <= 0) {
+      if (updateStatusFor(version, currentVersion()) === 'none') {
         RT.update.state = 'none';
         RT.update.info = null;
         setUpdate({ message: 'Установлена последняя версия ' + currentVersion() });
@@ -1237,6 +1245,9 @@
   window.attachAbout = attachAbout;
   window.PN_PLATFORM = PLATFORM;
   window.PN_CHECK_UPDATES = checkForUpdates;
+  window.PN_UPDATE_STATUS = updateStatusFor;
+  window.PN_COMPARE_VERSIONS = compareVersions;
+  window.PN_CURRENT_VERSION = currentVersion;
   window.PN_INSTALL_UPDATE = installUpdate;
   window.PN_BACKUP_NOW = backupNow;
   window.PN_RESTORE_BACKUP = restoreBackup;

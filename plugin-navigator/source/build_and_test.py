@@ -21,6 +21,7 @@ def main() -> int:
         "test_user_guide.py",
         "test_design_audit.py",
         "test_chain_research_audit.py",
+        "test_chain_order_audit.py",
         "test_chain_skeletons.py",
         "test_stage_split.py", "test_picker_coverage.py", "test_builder_layout.py",
         "test_plugin_guides.py",
@@ -38,6 +39,7 @@ def main() -> int:
         "test_language_clarity.py",
         "test_local_ai.py",
         "test_deterministic_build.py",
+        "test_update_manifest.py",
     ):
         run(sys.executable, test)
 

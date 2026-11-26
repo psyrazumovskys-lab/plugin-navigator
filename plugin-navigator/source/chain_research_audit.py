@@ -34,6 +34,8 @@ RESEARCH_SOURCES = [
     {'id':'mix-bus-compression','title':'Mix Bus Compression 101','publisher':'iZotope','url':'https://www.izotope.com/community/blog/mix-bus-compression','principle':'Use conservative ratio and gain reduction, time release to the track, consider sidechain HPF, and always level-match.'},
     {'id':'mastering','title':'What is an ideal mastering signal chain?','publisher':'iZotope','url':'https://www.izotope.com/en/learn/what-is-an-ideal-mastering-signal-chain.html','principle':'Listen and plan first, perform corrective work before sweetening as needed, and use the fewest stages that solve the problem.'},
     {'id':'limiter','title':'Getting to know brickwall limiters','publisher':'iZotope','url':'https://www.izotope.com/community/blog/brickwall-limiters','principle':'A brickwall limiter normally ends mastering processing; True Peak is a delivery-dependent choice and limiting should be judged for transient damage.'},
+    {'id':'clipper-limiter','title':'Mastering chain order: clipper, limiter, meters','publisher':'Audiospectra','url':'https://audiospectra.net/mastering-chain-order/','principle':'The clipper shaves peaks before the limiter, and the limiter is always last: only meters may follow it, otherwise peaks leave above the ceiling again.'},
+    {'id':'deess-order','title':'What is de-essing? The dos and don’ts of using a de-esser','publisher':'iZotope','url':'https://izotope.com/community/blog/the-dos-and-donts-of-de-essing','principle':'A de-esser before the compressor, after it, at the end of the chain, or as two gentle passes are all valid; the choice depends on what lifts the sibilance.'},
 ]
 
 
@@ -179,6 +181,8 @@ def audit_chains(chains):
         if sends: keys += ['send-return','send-routing','reverb-filter']
         if parallel: keys += ['parallel']
         if any('sidechain' in s.get('settings','').casefold() or s.get('sidechain') for s in chain['steps']): keys += ['sidechain']
+        if chain['source'] in {'Premaster / Mastering','Mix Bus / Stereo Bus'}: keys += ['clipper-limiter']
+        if any(x in chain['source'].casefold() for x in ['vocal','speech','podcast','dialog']): keys += ['deess-order']
         keys=list(dict.fromkeys(k for k in keys if k in source_ids))
 
         checks=['Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.']

@@ -1,5 +1,5 @@
 {
-  "version": "3.28.0",
+  "version": "3.28.1",
   "generated": "2026-10-17",
   "plugins": [
     {
@@ -724926,7 +724926,8 @@
           "vocal-reverb",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -725459,7 +725460,8 @@
           "vocal-reverb",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -725733,7 +725735,8 @@
           "vocal-reverb",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -726022,7 +726025,8 @@
           "vocal-chain",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -726329,7 +726333,8 @@
           "vocal-chain",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -726544,7 +726549,8 @@
           "vocal-chain",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -726798,7 +726804,8 @@
           "signal-order",
           "eq-compression",
           "compression-controls",
-          "podcast"
+          "podcast",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -726945,7 +726952,8 @@
           "signal-order",
           "eq-compression",
           "compression-controls",
-          "podcast"
+          "podcast",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -727192,7 +727200,8 @@
           "signal-order",
           "eq-compression",
           "compression-controls",
-          "podcast"
+          "podcast",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -732264,7 +732273,8 @@
           "eq-compression",
           "compression-controls",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -732552,7 +732562,8 @@
           "eq-compression",
           "compression-controls",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -732806,7 +732817,8 @@
           "eq-compression",
           "compression-controls",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -733147,7 +733159,8 @@
           "eq-compression",
           "compression-controls",
           "mastering",
-          "limiter"
+          "limiter",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -733575,7 +733588,8 @@
           "eq-compression",
           "compression-controls",
           "mastering",
-          "limiter"
+          "limiter",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -733943,7 +733957,8 @@
           "eq-compression",
           "compression-controls",
           "mastering",
-          "limiter"
+          "limiter",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -737024,7 +737039,8 @@
           "backing-vocals",
           "vocal-chain",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -737320,7 +737336,8 @@
           "backing-vocals",
           "vocal-chain",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -737439,7 +737456,8 @@
           "backing-vocals",
           "vocal-chain",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -741996,7 +742014,8 @@
           "vocal-reverb",
           "send-return",
           "send-routing",
-          "reverb-filter"
+          "reverb-filter",
+          "deess-order"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -742287,7 +742306,8 @@
           "eq-compression",
           "compression-controls",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -742695,7 +742715,8 @@
           "eq-compression",
           "compression-controls",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -743364,7 +743385,8 @@
           "eq-compression",
           "compression-controls",
           "mastering",
-          "limiter"
+          "limiter",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -744040,7 +744062,8 @@
           "eq-compression",
           "compression-controls",
           "mastering",
-          "limiter"
+          "limiter",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -744619,7 +744642,8 @@
           "eq-compression",
           "compression-controls",
           "mastering",
-          "limiter"
+          "limiter",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -744823,7 +744847,8 @@
           "eq-compression",
           "compression-controls",
           "mix-bus",
-          "mix-bus-compression"
+          "mix-bus-compression",
+          "clipper-limiter"
         ],
         "checks": [
           "Удалить любой этап, который не решает слышимую задачу; сравнивать при одинаковой громкости.",
@@ -745370,7 +745395,7 @@
       },
       {
         "stage": "Шина и лимитер",
-        "why": "Финиш собирает уже готовый баланс.",
+        "why": "Финиш собирает готовый баланс: клиппер снимает пики до лимитера.",
         "hear": "Громкость растёт, а баланс не меняется.",
         "mistake": "Начинать микс с лимитера на мастере."
       },
@@ -745553,7 +745578,7 @@
       },
       {
         "step": "6. Лимитер",
-        "why": "Финальная громкость и потолок истинного пика."
+        "why": "Финальная громкость и потолок истинного пика −1 dBTP; после лимитера только измерители."
       },
       {
         "step": "7. Проверка",
@@ -747607,6 +747632,20 @@
       "publisher": "iZotope",
       "url": "https://www.izotope.com/community/blog/brickwall-limiters",
       "principle": "A brickwall limiter normally ends mastering processing; True Peak is a delivery-dependent choice and limiting should be judged for transient damage."
+    },
+    {
+      "id": "clipper-limiter",
+      "title": "Mastering chain order: clipper, limiter, meters",
+      "publisher": "Audiospectra",
+      "url": "https://audiospectra.net/mastering-chain-order/",
+      "principle": "The clipper shaves peaks before the limiter, and the limiter is always last: only meters may follow it, otherwise peaks leave above the ceiling again."
+    },
+    {
+      "id": "deess-order",
+      "title": "What is de-essing? The dos and don’ts of using a de-esser",
+      "publisher": "iZotope",
+      "url": "https://izotope.com/community/blog/the-dos-and-donts-of-de-essing",
+      "principle": "A de-esser before the compressor, after it, at the end of the chain, or as two gentle passes are all valid; the choice depends on what lifts the sibilance."
     }
   ],
   "coverage": {
@@ -747639,8 +747678,8 @@
     "sourceMappedPlugins": 1740,
     "standaloneUtilities": 1,
     "webAuditedChains": 114,
-    "researchSources": 27,
+    "researchSources": 29,
     "conditionalStepGuides": 411,
-    "mode": "Полная база v3.28.0: 1859 плагинов в 168 семействах, у каждой карточки одинаковый слой — понятное описание, ручки, стартовые настройки и место в цепочке; 313 карточек с индивидуальным описанием от вендора, 1 standalone utility, Помощник порядка, 114 цепочек, маркеры сложности/статуса/характеров у всех 1859 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и два облачных движка — Groq Cloud и Google Gemini (бесплатные тарифы, API-ключ)."
+    "mode": "Полная база v3.28.1: 1859 плагинов в 168 семействах, у каждой карточки одинаковый слой — понятное описание, ручки, стартовые настройки и место в цепочке; 313 карточек с индивидуальным описанием от вендора, 1 standalone utility, Помощник порядка, 114 цепочек, маркеры сложности/статуса/характеров у всех 1859 плагинов и опциональный локальный ИИ Qwen3.5 2B, подключение Ollama и два облачных движка — Groq Cloud и Google Gemini (бесплатные тарифы, API-ключ)."
   }
 }
