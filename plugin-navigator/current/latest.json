@@ -1,22 +1,23 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.27.1",
+  "version": "3.28.0",
   "released": "2026-10-17",
   "notes": [
-    "Исправлен канал обновлений Windows: приложение 3.27.0 снова видит и устанавливает новые версии",
-    "Добавлены 15 карточек Black Salt Audio: версии, простые описания, ручки, стартовые настройки и официальные страницы",
-    "Стабильный latest.json обновляется на месте; адрес канала больше не зависит от ID нового файла",
-    "1816 плагинов, 168 семейств, 33 источника, 99 цепочек, 22 этапа; 103 Control Black Salt Audio",
-    "Откат на предыдущую версию остаётся в «О программе → Мои данные»"
+    "Добавлены 8 цепочек для семейств без покрытия: макрос бочки, multi-tap, максимизатор, консольный характер, мастер-компрессия, мониторинг, разделение стема и пружинный реверб",
+    "Все 43 новые карточки и 106 старых цепочек переписаны простым русским: остались только названия ручек и продуктов",
+    "Добавлен фильтр цепочек по характеру: «Чистый старт», «Современный», «Характер»",
+    "Исправлены дубли post-fader и маршрут возврата Send A в multi-tap",
+    "1859 плагинов, 168 семейств, 33 источника, 114 цепочек, 22 этапа",
+    "откат на предыдущую версию 3.27.1 остаётся в «О программе → Мои данные»"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.27.1_Windows_x64.zip",
-      "size": 7852891,
-      "sha256": "de5b8b9e819bfb2a2536bf22481069fbdab4ee17ddac28a7a3dec7409e733c58",
-      "url": "https://drive.google.com/uc?export=download&id=1eajXs1BiIzLTKrbmmk4qtkoW5f151jjE"
+      "name": "Plugin_Navigator_Full_v3.28.0_Windows_x64.zip",
+      "size": 8026286,
+      "sha256": "ea2e2e741d4c8b3ca4746cec2b2884c7027af171b078df0ef9b28bfcca6a187d",
+      "url": "https://drive.google.com/uc?export=download&id=1p_4naXdi9HHzMC63zwESXThJP_lUrZMb"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
@@ -28,10 +29,10 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.27.1_macOS_universal.zip",
-      "size": 8614649,
-      "sha256": "60b5239a9e2491ba0017335b6c7e637713d947b396441026e9b94675215c2da7",
-      "url": "https://drive.google.com/uc?export=download&id=1G-lPIovMSSqQGaJlRFtPYVZNz_lNzBNZ"
+      "name": "Plugin_Navigator_Full_v3.28.0_macOS_universal.zip",
+      "size": 8787772,
+      "sha256": "b0a67a6f478af6ffe82aaba4ef289e930d722f7508e25baa5b66bd1981370aff",
+      "url": "https://drive.google.com/uc?export=download&id=13oBoz8dUaegf6evFtjpuTp5pLjjt8agh"
     },
     "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
     "launcher": {
@@ -41,10 +42,10 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.27.1_macOS_launcher.zip",
-        "size": 6731100,
-        "sha256": "1204fdcd8bdbaad6de91ab15be5823e477f89ddd2c0dc25d985995e2bcf7d30a",
-        "url": "https://drive.google.com/uc?export=download&id=1Sh8b26_dEm6ejweWEGLP-TK3cyM33jPd"
+        "name": "Plugin_Navigator_Full_v3.28.0_macOS_launcher.zip",
+        "size": 6904106,
+        "sha256": "66b78875036b304590ddfe3baea8535de60930a4dbd99daa34d4c6450707b456",
+        "url": "https://drive.google.com/uc?export=download&id=1_iPvmHwvrqGjcmx16_JPSwdAZPkFmf8K"
       },
       "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
     }

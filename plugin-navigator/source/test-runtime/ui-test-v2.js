@@ -6,7 +6,7 @@ function ok(v,m){if(!v)throw new Error(m)}function q(s){const x=d.querySelector(
 async function run(){
   await wait(200);ok(d.title.includes('Plugin Navigator'),'title');
   const appDB=JSON.parse(q('#db').textContent);ok(/^\d+\.\d+\.\d+$/.test(appDB.version),'version');
-  ok(appDB.plugins.length===1859&&appDB.families.length===168&&appDB.sources.length===33&&appDB.chains.length===106,'catalog size');
+  ok(appDB.plugins.length===1859&&appDB.families.length===168&&appDB.sources.length===33&&appDB.chains.length===114,'catalog size');
   ok(appDB.markerLabels&&appDB.coverage.markers===1859&&appDB.plugins.every(p=>p.markers&&['simple','medium','complex'].includes(p.markers.level)&&['legend','golden','gem','workhorse'].includes(p.markers.status)),'markers 1582');
   ok(appDB.chains.every(c=>c.mixOrder&&c.webAudit&&c.preflight&&c.steps.every(s=>s.settings.trim()&&s.necessity&&s.purpose&&s.condition&&s.skipWhen&&s.listenFor)),'web-audited chains');
   ok(!d.querySelector('#modeToggle')&&!d.querySelector('#moreModeToggle'),'no mode toggle');
@@ -15,6 +15,9 @@ async function run(){
   has('Что вы хотите сделать?');
   const views={dashboard:'Что вы хотите сделать?',session:'Сессия — до плагинов',wizard:'Что вы обрабатываете?',builder:'Моя цепочка',plugins:'Каталог плагинов',saved:'Мои цепочки',ai:'ИИ-помощник',more:'Ещё',glossary:'Словарь английских терминов',favorites:'Избранное',sources:'Источники',families:'Смысловые семейства',chains:'Готовые цепочки',compare:'Сравнение',actions:'Что вы хотите сделать?',mixorder:'Теория и порядок сведения'};
   for(const [v,t] of Object.entries(views)){click(`[data-view="${v}"]`);has(t)}
+  click('[data-view="chains"]');const axisTotal=d.querySelectorAll('.chain-card').length;ok(d.querySelectorAll('[data-chain-axis]').length===4,'chain axes');
+  q('[data-chain-axis="modern"]').click();await wait(40);const axisModern=d.querySelectorAll('.chain-card').length;ok(axisModern>0&&axisModern<=axisTotal,'modern axis filter');ok(q('[data-chain-axis="modern"]').getAttribute('aria-pressed')==='true','modern axis pressed');
+  q('[data-chain-axis=""]').click();await wait(40);ok(d.querySelectorAll('.chain-card').length===axisTotal,'all chains restored');
   click('[data-view="mixorder"]');has('Восемь правил');has('Порядок на мастере');has('С какой дорожки начать');
 
   // Session checklist.
@@ -40,7 +43,7 @@ async function run(){
   q('[data-open-guide="pan"]').click();await wait(40);has('Панорама и стерео');click('[data-view="session"]');
 
   // Wizard to builder.
-  click('[data-view="wizard"]');click('[data-wizard-group]');has('Выберите источник');click('[data-wizard-source]');has('Какой результат нужен?');ok(d.querySelectorAll('[data-wizard-preset]').length===3,'3 presets');click('[data-wizard-preset]');has('Цепочка готова');ok(d.querySelectorAll('.chain-step-card').length>=1,'wizard steps');click('#wizardUse');has('Моя цепочка');ok(d.querySelectorAll('.bstage.filled').length>=1,'chain loaded');
+  click('[data-view="wizard"]');click('[data-wizard-group]');has('Выберите источник');click('[data-wizard-source]');has('Какой результат нужен?');ok(d.querySelectorAll('[data-wizard-preset]').length>=3,'3+ presets');click('[data-wizard-preset]');has('Цепочка готова');ok(d.querySelectorAll('.chain-step-card').length>=1,'wizard steps');click('#wizardUse');has('Моя цепочка');ok(d.querySelectorAll('.bstage.filled').length>=1,'chain loaded');
 
   // One builder: add, advanced fields, save.
   const add=q('#simpleAddToggle');add.click();await wait(80);ok(q('#pluginPicker'),'picker from unified builder');const target=q("[data-pick-apply]").dataset.pickApply;q("[data-pick-apply]").click();await wait(120);
@@ -71,6 +74,6 @@ async function run(){
 
   // Corrupt localStorage must not break boot.
   const badErrors=[],badVc=new VirtualConsole();badVc.on('jsdomError',e=>badErrors.push(e.message));const bad=new JSDOM(html,{runScripts:'dangerously',url:'http://pn-corrupt.local/',pretendToBeVisual:true,virtualConsole:badVc,beforeParse(x){x.localStorage.setItem('pn-builder','{}');x.localStorage.setItem('pn-favorites','{}');x.localStorage.setItem('pn-saved-chains','"wrong"');x.confirm=()=>true;x.prompt=()=>''}});await new Promise(r=>setTimeout(r,150));ok(bad.window.document.querySelector('#content')?.textContent.includes('Что вы хотите сделать?'),'corrupt local data recovery');ok(!badErrors.length,'corrupt boot errors');bad.window.close();
-  if(errors.length)throw new Error(errors.join(' | '));console.log(JSON.stringify({status:'PASS',version:appDB.version,buttons:d.querySelectorAll('button').length,sources:33,presets:106}));
+  if(errors.length)throw new Error(errors.join(' | '));console.log(JSON.stringify({status:'PASS',version:appDB.version,buttons:d.querySelectorAll('button').length,sources:33,presets:114}));
 }
 run().catch(e=>{console.error('FAIL',e.stack||e);if(errors.length)console.error(errors);process.exitCode=1}).finally(()=>setTimeout(()=>dom.window.close(),20));

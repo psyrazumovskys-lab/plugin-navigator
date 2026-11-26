@@ -13,7 +13,7 @@ DB = json.loads((ROOT / 'plugin_navigator_database.json').read_text(encoding='ut
 HTML = (ROOT / 'Plugin_Navigator_Full.html').read_text(encoding='utf-8')
 
 assert DB['mixOrderGuide'] == MIX_ORDER_GUIDE
-assert len(DB['chains']) == 106
+assert len(DB['chains']) == 114
 assert len(MIX_ORDER_GUIDE['questions']) == 3
 assert len(MIX_ORDER_GUIDE['principles']) == 8
 assert len(MIX_ORDER_GUIDE['prep']) == 6

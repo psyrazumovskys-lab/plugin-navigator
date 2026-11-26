@@ -1,0 +1,1 @@
+../reports/Plugin_Navigator_v3.28.0_Local_AI_Report.md

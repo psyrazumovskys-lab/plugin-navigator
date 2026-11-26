@@ -7,12 +7,12 @@ VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).resolve().parent
 DB=json.loads(Path(__file__).resolve().parent.joinpath('plugin_navigator_database.json').read_text())
 chains=DB['chains'];sources=DB['researchSources']
 assert DB['version']==VERSION
-assert len(chains)==106 and len(sources)>=20
+assert len(chains)==114 and len(sources)>=20
 assert len({s['id'] for s in sources})==len(sources)
 assert {'iZotope','FabFilter','Waves','Sound On Sound','Celemony'} <= {s['publisher'] for s in sources}
 
 steps=[s for c in chains for s in c['steps']]
-assert len(steps)==385
+assert len(steps)==411
 assert all(s.get('settings','').strip() and len(s['settings'])>=70 for s in steps)
 from collections import defaultdict
 signatures=defaultdict(list)
@@ -26,7 +26,7 @@ for c in chains:
     for s in c['steps']:
         assert all(s.get(k) for k in ('necessity','necessityLabel','purpose','condition','skipWhen','listenFor','how')), (c['id'],s['name'])
 necessity=Counter(s['necessity'] for s in steps)
-assert necessity=={'start':214,'conditional':121,'creative':34,'monitor':16}
+assert necessity=={'start':227,'conditional':129,'creative':34,'monitor':21}
 kick_rock=next(c for c in chains if c['id']=='curated-kick-rock')
 pro_g=next(s for s in kick_rock['steps'] if s['name']=='FabFilter Pro-G')
 assert pro_g['necessity']=='conditional' and 'лишнее' in pro_g['condition'] and 'Чистый сэмпл' in pro_g['skipWhen']
@@ -64,7 +64,7 @@ for c in parallel:
 
 # Mastering ends with limiting, followed only by monitoring.
 masters=[c for c in chains if c['source']=='Premaster / Mastering']
-assert len(masters)==4
+assert len(masters)==6
 for c in masters:
     audible=[s for s in c['steps'] if s['lane']!='monitor']
     assert audible[-1]['task']=='Limiter / clipper'
@@ -72,7 +72,7 @@ for c in masters:
 
 # Mix-bus peak trimming is optional and preserves a clean premaster.
 mixbus=[c for c in chains if c['source']=='Mix Bus / Stereo Bus']
-assert len(mixbus)==5
+assert len(mixbus)==6
 for c in mixbus:
     for s in c['steps']:
         if s['task']=='Limiter / clipper':

@@ -94,12 +94,12 @@ assert DB['coverage']['standaloneUtilities']==1
 
 # Every curated step carries full conditional guidance.
 steps=[s for c in DB['chains'] for s in c['steps']]
-assert len(steps)==385
+assert len(steps)==411
 fields=('necessity','necessityLabel','purpose','condition','skipWhen','listenFor','how')
 assert all(all(s.get(k) for k in fields) for s in steps)
 necessity=Counter(s['necessity'] for s in steps)
-assert necessity=={'start':214,'conditional':121,'creative':34,'monitor':16}
-assert DB['coverage']['conditionalStepGuides']==385
+assert necessity=={'start':227,'conditional':129,'creative':34,'monitor':21}
+assert DB['coverage']['conditionalStepGuides']==411
 assert all(c.get('preflight') for c in DB['chains'])
 
 # «Чем заменить» в шагах цепочек: пул из карточек отчёта по роли и источнику.

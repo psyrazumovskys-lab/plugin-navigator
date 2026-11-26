@@ -8,17 +8,17 @@
 
 - `current/` — актуальная версия: HTML-приложение, Windows x64, нативная macOS universal, резервная macOS-обёртка, инструкция пользователя, видеоинструкция, контрольные суммы;
 - `versions/` — архивные версии прежних выпусков (HTML, Windows-сборки, Download-архивы). Чтобы рабочая копия не переполняла диск, эта папка может быть исключена из checkout (git sparse-checkout); вернуть её одной командой: `git sparse-checkout disable`. Повторно включить исключение: `git sparse-checkout init --no-cone && git sparse-checkout set --no-cone '/*' '!/plugin-navigator/versions/'`. Архив всегда доступен в git-истории и на Google Drive. Сборке нового релиза это не мешает: базовый Windows-зип предыдущего выпуска берётся из `current/`;
-- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.28.0 — в `reports/Plugin_Navigator_v3.28.0_Report.md`;
+- `reports/` — отчёты и аудиты по всем версиям; состав каталога 3.25.1 — в `reports/PLUGIN_CATALOG_3.25.1.md`, изменения 3.28.0 — в `reports/Plugin_Navigator_v3.28.0_Report.md` и `reports/Plugin_Navigator_v3.28.0_Local_AI_Report.md`;
 - `source/` — исходники, база данных, скрипты сборки и тесты.
 
 ## Готовые файлы (папка `current/`)
 
-- `Plugin_Navigator_v3.27.1_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
+- `Plugin_Navigator_v3.28.0_Download.zip` — общий архив: HTML + Windows x64 + инструкции;
 - `Plugin_Navigator_Full.html` — актуальное автономное HTML-приложение;
-- `Plugin_Navigator_Full_v3.27.1.html` — версия с номером выпуска;
-- `Plugin_Navigator_Full_v3.27.1_Windows_x64.zip` — portable Windows 10/11 x64;
-- `Plugin_Navigator_Full_v3.27.1_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
-- `Plugin_Navigator_Full_v3.27.1_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
+- `Plugin_Navigator_Full_v3.28.0.html` — версия с номером выпуска;
+- `Plugin_Navigator_Full_v3.28.0_Windows_x64.zip` — portable Windows 10/11 x64;
+- `Plugin_Navigator_Full_v3.28.0_macOS_universal.zip` — нативное приложение для Intel и Apple Silicon, macOS 14+ (Neutralinojs 6.10.0);
+- `Plugin_Navigator_Full_v3.28.0_macOS_launcher.zip` — резервная браузерная обёртка для macOS (без нативного Neutralino);
 - `Plugin_Navigator_User_Guide_RU.html` — инструкция пользователя в формате HTML;
 - `Plugin_Navigator_User_Guide_RU.md` — исходный текст инструкции;
 - `Plugin_Navigator_2.6.1_Video_Instruction_RU_*` — видеоинструкция (mp4 + srt);
@@ -26,19 +26,19 @@
 
 HTML-справочник работает без установки и интернета. Windows-версия полная, без Trial и ключей. Для неё требуется Microsoft Edge WebView2 Runtime, обычно уже установленный в Windows 10/11. EXE не подписан коммерческим сертификатом, поэтому SmartScreen может показать предупреждение.
 
-macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.27.1, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
+macOS-версия — **нативное приложение** `Plugin Navigator.app` на Neutralinojs 6.10.0, universal (Intel + Apple Silicon), macOS 14 Sonoma или новее. Внутри тот же автономный HTML 3.28.0, WebLLM и AI worker; отдельный браузер и локальный сервер не нужны. Данные хранятся в `~/Library/Application Support/PluginNavigator/userdata.json`, резервные копии — рядом. Обновление контента: «О программе» → «Проверить обновления»; приложение скачивает ZIP, распаковывает из него `Contents/MacOS/resources.neu`, проверяет SHA-256, сохраняет предыдущий файл и перезапускается. Приложение не подписано и не нотаризовано: при первом запуске — правый клик → «Открыть», либо `xattr -dr com.apple.quarantine "/Applications/Plugin Navigator.app"`. Подробности — в `README_MACOS_RU.txt` внутри ZIP. Резервный вариант `..._macOS_launcher.zip` — прежняя браузерная обёртка на bash + системном Perl; она оставлена на случай проблем с нативным запуском.
 
-## Новое в 3.28.0 — 43 эффекта, порядок сведения и 7 новых цепочек
+## Новое в 3.28.0 — 43 эффекта, порядок сведения и 15 новых цепочек
 
 - **Каталог вырос до 1859 карточек.** Добавлены 43 установленных эффекта, которых не было в 3.27.1: 12 M Media Audio (Alternate Timeline, Fifth Order, Iron Deck, Magic Buss, Speaker Breaker, The Black Clamp, The Mad Scientist, Thunderbuss Mix, Velvet Crush, Violet Crown, Volume Dealer, Warm Repeats), 5 Mercurial Tones (Dagon, Manta, Scepter, Vanguard, Yasha), 2 Cradle (Orion, The God Particle), 5 Dada Life, 3 iZotope (Trash, Vinyl, VocalSynth 2), 2 Heavyocity (Fury, Vast), KClip 3, Graillon 3, Glitch 2, Dehumaniser Simple Monsters, Ablaze Screamer, Cure Audio Scream, 6 Analog Obsession (BESURE-N87, FILTEQ, LCF, N492ME, NCAR, ROLLAMP), Cakewalk VX-64 Vocal Strip и Acon Restoration Suite 3. Инструменты и все плагины Cockos/Reaper (`Rea*`, `JS:`) не добавлялись.
 - **Карточки одной глубины.** У каждой: простое русское описание, место в работе, точная официальная страница, 4–6 ручек, 3–6 стартовых значений, 4 рецепта, use-привязки, plain-слой и маркер сложности/статуса. Всего 227 новых Controls, 198 стартовых значений, 43 plain-карточки и 43 маркера.
-- **Порядок сведения.** У всех 106 цепочек появился блок `mixOrder`: с какой дорожки начать, что сделать до первого плагина, главный инструмент, порядок этапов, объяснение порядка и альтернативные стратегии.
+- **Порядок сведения.** У всех 114 цепочек появился блок `mixOrder`: с какой дорожки начать, что сделать до первого плагина, главный инструмент, порядок этапов, объяснение порядка и альтернативные стратегии.
 - **Теория сведения.** Новый раздел «Порядок сведения»: 8 правил, 6 шагов подготовки, 4 стратегии стартовой дорожки, 8 этапов обработки, 8 исключений, 7 шагов мастер-цепи, 8 частых ошибок и шпаргалка из 10 пунктов. Раздел открывается из меню «Подготовка» и с главной страницы.
 - **Старые цепочки обновлены.** `FabFilter Pro-Q 3` заменён на `Pro-Q 4` во всех 48 цепочках; `Newfangled Saturate` — на `KClip 3` в 16 цепочках; в bus/stem/vocal/FX-цепочки встроены Magic Buss, Vanguard, Manta, Warm Repeats, Vast, Volume Dealer, Speaker Breaker и Velvet Crush.
-- **Семь новых цепочек: 99 → 106.** Многоголовочный delay, питч и форманты вокала, Pultec/passive EQ, console/preamp, проверка перевода, drum-bus macro и bus/mastering finisher. В каждой 4–6 шагов, минимум один новый продукт и проверенные стартовые настройки.
-- **Состав базы.** 1859 плагинов, 680 curated и 1179 auto, 168 семейств, 33 источника, 106 цепочек, 385 шагов; 664 точные product page; 433 карты конкретного продукта; `Unknown refs: 0`.
+- **Пятнадцать новых цепочек: 99 → 114.** Семь цепочек первого блока: многоголовочный delay, питч и форманты вокала, Pultec/passive EQ, console/preamp, проверка перевода, drum-bus macro и bus/mastering finisher. Восемь цепочек второго блока: макрос бочки, классический multi-tap, многополосный максимизатор, консольный характер, точная мастер-компрессия, мониторинг перевода, разделение стема и пружинный возврат. В каждой 2–6 шагов, проверенные стартовые настройки и понятная причина включения.
+- **Состав базы.** 1859 плагинов, 680 curated и 1179 auto, 168 семейств, 33 источника, 114 цепочек, 411 шагов; 664 точные product page; 433 карты конкретного продукта; `Unknown refs: 0`.
 - **Проверено.** `build_and_test.py` — BUILD + ALL TESTS PASS: 21 Python- и 7 node-тестов, включая новые `test_new_effects_layer.py` и `test_mix_order_layer.py`.
-- **Статус выпуска.** HTML 3.28.0 собран; архивы, `latest.json` и контрольные суммы обновляются отдельной командой выпуска.
+- **Статус выпуска.** HTML, Windows x64, macOS universal и launcher собраны; `latest.json` и `CHECKSUMS_SHA256.txt` обновлены, архивы загружены в папку `v3.28.0` на Google Drive.
 
 ## Новое в 3.27.1 — исправлен канал обновлений Windows
 
