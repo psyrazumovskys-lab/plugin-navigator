@@ -271,7 +271,7 @@ NEW_EFFECTS_PLUGINS = [
     card(
         name="The Mad Scientist", developer="M Media Audio",
         category="Dynamics", family="Vari-mu и tube compression",
-        kind="Параллельный RMS-компрессор с ламповым входом",
+        kind="Параллельный компрессор по средней громкости с ламповым входом",
         where="Drum bus, vocal bus, bass, mix bus, parallel compression",
         description=(
             "The Mad Scientist — параллельный RMS-компрессор с ламповым входным "
@@ -669,7 +669,7 @@ NEW_EFFECTS_PLUGINS = [
     card(
         name="SausageFattener", developer="Dada Life",
         category="Saturation и color", family="Overdrive, distortion и fuzz",
-        kind="Двухручечный сатуратор-компрессор для жирного звука",
+        kind="Сатуратор-компрессор с двумя ручками для жирного звука",
         where="Барабаны, бас, синты, вокал, мастер",
         description=(
             "SausageFattener — культовый двухручечный плагин: одна ручка "
@@ -872,7 +872,7 @@ NEW_EFFECTS_PLUGINS = [
     card(
         name="VocalSynth 2", developer="iZotope",
         category="Creative FX и sound design", family="Vocal pitch, formant и resynthesis",
-        kind="Вокальный вокодер, поливокс, токбокс и эффекты",
+        kind="Вокальный процессор: вокодер, поливокс, токбокс и эффекты",
         where="Вокал, речь, сэмплы, FX, sound design",
         description=(
             "VocalSynth 2 — вокальный процессор с несколькими движками: "
@@ -1471,7 +1471,7 @@ _NOTE_GLOSS = (
     ('Gain 2–4 дБ', 'усиление (Gain) 2–4 дБ'),
     ('Gain 20–40%', 'усиление (Gain) 20–40%'),
     ('Tone по центру', 'тон (Tone) по центру'),
-    ('Pitch и Formant умеренно', 'высоту (Pitch) и форманты (Formant) умеренно'),
+    ('Pitch и Formant умеренно', 'высоту (Pitch) и форманты (Formant) двигать умеренно'),
     ('Gain только после баланса', 'усиление (Gain) только после баланса'),
     ('Correction 30–60%, Formant 0, Speed умеренная', 'коррекция (Correction) 30–60%, форманты (Formant) 0, скорость (Speed) умеренная'),
 )
