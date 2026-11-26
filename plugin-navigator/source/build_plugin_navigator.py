@@ -505,7 +505,12 @@ for preset in quick:
         if taskrow and step['name'] not in taskrow['main']+taskrow['others']:
             taskrow['main'].append(step['name'])
         if step['lane']=='send':
-            if step['task'] in {'Компрессия / уровень','Сатурация / цвет','Creative FX'} and step['task'] not in {'Delay / echo','Reverb / пространство'}:
+            _bus=step.get('bus') or ''
+            if _bus.startswith('Send ') and len(_bus)==6:
+                send_n=max(send_n, ord(_bus[-1])-64)
+            elif _bus.startswith('Parallel ') and len(_bus)==10:
+                parallel_n=max(parallel_n, ord(_bus[-1])-64)
+            elif step['task'] in {'Компрессия / уровень','Сатурация / цвет','Creative FX'} and step['task'] not in {'Delay / echo','Reverb / пространство'}:
                 parallel_n+=1;step['bus']=f'Parallel {chr(64+parallel_n)}'
             else:
                 send_n+=1;step['bus']=f'Send {chr(64+send_n)}'

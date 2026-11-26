@@ -150,7 +150,11 @@ def audit_chains(chains):
         else:
             send_n=0
             for step in sends:
-                send_n+=1;step['bus']=f'Send {chr(64+send_n)}'
+                _bus=step.get('bus') or ''
+                if _bus.startswith('Send ') and len(_bus)==6:
+                    send_n=max(send_n, ord(_bus[-1])-64)
+                else:
+                    send_n+=1;step['bus']=f'Send {chr(64+send_n)}'
 
         for step in chain['steps']:
             text=step.get('settings','')
@@ -158,7 +162,8 @@ def audit_chains(chains):
             if step['lane']=='send' and step['task'] in {'Delay / echo','Reverb / пространство'}:
                 additions=[]
                 if '100% wet' not in low and '100% обработанного' not in low: additions.append('возврат 100% обработанного')
-                if 'post-fader' not in low: additions.append('обычно посыл после фейдера')
+                if 'post-fader' not in low and 'посыл после фейдера' not in low and 'после фейдера' not in low:
+                    additions.append('обычно посыл после фейдера')
                 if additions:
                     step['settings']=text.rstrip(' .')+'; '+', '.join(additions)+'.';changes.append('Маршрут эффектов времени приведён к посылу после фейдера и 100% эффекта.')
             if step['lane']=='monitor' and 'не экспорт' not in low:

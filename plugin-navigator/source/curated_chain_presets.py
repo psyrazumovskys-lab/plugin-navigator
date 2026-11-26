@@ -5,8 +5,11 @@ Lanes: insert, send, monitor.
 import re
 PRESETS=[]
 
-def S(task,name,lane='insert',settings=''):
-    return {'task':task,'name':name,'lane':lane,'settings':settings}
+def S(task,name,lane='insert',settings='',bus=None):
+    step={'task':task,'name':name,'lane':lane,'settings':settings}
+    if bus:
+        step['bus']=bus
+    return step
 
 # Conservative fallbacks for the few manually authored steps that did not yet
 # contain a setting note. These principles were cross-checked against the
@@ -625,9 +628,9 @@ P('fx-multitap', 'FX / Transitions / Sound Design', 'Многоголовочн�
  S('Delay / echo', 'Manta', 'send', settings='Посыл после фейдера, 100% обработанного; движок Tape; время 1/8; обратная связь 25–35%; спектральный подавитель включён.'),
  S('Delay / echo', 'Warm Repeats', 'send', settings='Посыл после фейдера, 100%; головки Short; интенсивность 20–30%; срез низа 250 Гц, среза верха 8 кГц.'),
  S('Delay / echo', 'FabFilter Timeless 3', 'send', settings='Посыл после фейдера, 100%; фильтрованные повторы; обратная связь ниже самовозбуждения.'),
- S('EQ / тон', 'FabFilter Pro-Q 4', 'send', settings='На возврате повторов: убрать низ и лишний верх; сухой сигнал не трогать.'),
+ S('EQ / тон', 'FabFilter Pro-Q 4', 'send', settings='На возврате Send A: убрать низ и лишний верх у повторов Manta; сухой сигнал не трогать.', bus='Send A'),
  S('Reverb / пространство', 'FabFilter Pro-R', 'send', settings='Посыл после фейдера, 100%; короткий хвост, срез низа.'),
-], 'Три разных типа повторов: Manta даёт движок, Warm Repeats — ленту, Timeless — фильтрованный повтор. Начинайте с одного, остальные добавляйте по задаче.',
+], 'Три разных типа повторов: Manta даёт движок, Warm Repeats — ленту, Timeless — фильтрованный повтор; на возврате Manta стоит эквалайзер. Начинайте с одного, остальные добавляйте по задаче.',
  'EchoBoy, Valhalla Delay, H-Delay', 'Проверить моно и убрать лишний низ из повторов.')
 
 P('vocal-pitch', 'Lead Vocal', 'Питч и форманты', [
