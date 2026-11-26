@@ -18,10 +18,11 @@ async function run(){
   click('[data-view="chains"]');const axisTotal=d.querySelectorAll('.chain-card').length;ok(d.querySelectorAll('[data-chain-axis]').length===4,'chain axes');
   q('[data-chain-axis="modern"]').click();await wait(40);const axisModern=d.querySelectorAll('.chain-card').length;ok(axisModern>0&&axisModern<=axisTotal,'modern axis filter');ok(q('[data-chain-axis="modern"]').getAttribute('aria-pressed')==='true','modern axis pressed');
   q('[data-chain-axis=""]').click();await wait(40);ok(d.querySelectorAll('.chain-card').length===axisTotal,'all chains restored');
-  click('[data-view="mixorder"]');has('Восемь правил');has('Порядок на мастере');has('С какой дорожки начать');
+  click('[data-view="mixorder"]');has('Восемь правил');has('Порядок на мастере');has('С какой дорожки начать');has('Что повесить на мастер при начале сведения?');has('ADPTR Metric AB');ok(d.querySelectorAll('#content .master-q').length===4,'four master answers');const masterChip=q('#content [data-plugin="ADPTR Metric AB"]');masterChip.click();await wait(80);hasDrawer('ADPTR Metric AB');click('#closeDrawer');
 
   // Session checklist.
   click('[data-view="session"]');has('Сведение начинается не со стойки');has('Рабочий уровень — Clip Gain');has('−18 dBFS RMS');
+  const phaseCard=q('[data-check="phase"]').closest('.check-item');const phaseChips=phaseCard.querySelectorAll('[data-plugin]');ok(phaseChips.length===6,'phase plugin chips');ok([...phaseChips].every(b=>appDB.plugins.some(p=>p.name===b.dataset.plugin)),'phase chips exist in catalog');ok(phaseCard.textContent.includes('Плагины для проверки фазы'),'phase chips title');phaseChips[0].click();await wait(60);hasDrawer('Waves InPhase');click('#closeDrawer');
   q('[data-check="setup"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).setup==='done','session setup persisted');
   q('[data-check="song"]').click();ok(JSON.parse(w.localStorage.getItem('pn-session-checks')).song==='done','session done persisted');
   change('#sessionLead','Lead Vocal');ok(JSON.parse(w.localStorage.getItem('pn-session-lead'))==='Lead Vocal','session lead persisted');

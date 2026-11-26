@@ -108,6 +108,21 @@ async function run() {
     ok(w.filtered().length === DB.plugins.length, 'после «Снять всё» каталог не вернулся целиком');
   }
 
+  // Настоящий клик по выпадающему списку: summary открывает меню, галочка применяет фильтр.
+  const sumDev = d.querySelector('#devFilter summary');
+  if (d.querySelector('#devFilter').open) { sumDev.click(); await wait(40); }
+  ok(d.querySelector('#devFilter').open === false, 'список производителей должен быть закрыт перед проверкой');
+  sumDev.click();
+  await wait(30);
+  ok(d.querySelector('#devFilter').open === true, 'клик по summary не открыл список производителей');
+  ok(w.eval('state.multiOpen') === 'devFilter', 'открытый список не запомнился: ' + w.eval('state.multiOpen'));
+  const pickDev = d.querySelector('#devFilter [data-mf]');
+  pickDev.click();
+  await wait(50);
+  ok(w.eval('state.developer').includes(pickDev.value), 'клик по галочке не применил производителя: ' + JSON.stringify(w.eval('state.developer')));
+  ok(d.querySelector('#devFilter').open === true, 'после выбора список закрылся');
+  ok(d.querySelector('#devFilter .mf-menu').scrollHeight > 0 || d.querySelector('#devFilter .mf-menu').children.length > 0, 'меню пустое');
+
   ok(!errors.length, 'ошибки страницы', errors.slice(0, 2).join(' | '));
   const out = { status: fails.length ? 'FAIL' : 'PASS', version: DB.version, developerA: a, developerB: b, fails };
   console.log(JSON.stringify(out, null, 1));

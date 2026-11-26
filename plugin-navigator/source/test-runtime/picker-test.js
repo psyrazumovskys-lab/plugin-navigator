@@ -39,6 +39,23 @@ async function run(){
   ok(found()===total,'сброс фильтров возвращает весь каталог');
   input('#pickerQuery','pro-c');await wait(150);
   ok([...d.querySelectorAll('.pick-row b')].slice(0,1)[0].textContent.includes('Pro-C'),'поиск ставит точное имя первым');
+  // ---- 3b. Мультифильтры сложности, статуса и характера в окне ----
+  for (const [id, key, value] of [['pickerLevel','level','simple'],['pickerStatus','status','legend'],['pickerChar','char','pro']]) {
+    const sum = q('#' + id + ' summary');
+    sum.click();
+    await wait(40);
+    ok(q('#' + id).open === true, 'не открылся список ' + id);
+    const cb = q('#' + id + ' input[value="' + value + '"]');
+    cb.click();
+    await wait(80);
+    ok(w.eval('state.picker.' + key).includes(value), 'не применился фильтр ' + id + ': ' + w.eval('JSON.stringify(state.picker.' + key + ')'));
+    ok(q('#' + id).open === true, 'список ' + id + ' закрылся после выбора');
+  }
+  ok(found() < total, 'фильтры сложности, статуса и характера не сузили список');
+  click('#pickerReset');
+  await wait(120);
+  ok(found() === total, 'сброс после мультифильтров не вернул каталог');
+
   // ---- 4. Добавление в цепочку ----
   click('#pickerReset');await wait(120);
   change('#pickerCategory','Reverb');await wait(120);

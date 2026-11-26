@@ -24,6 +24,28 @@ assert len(MIX_ORDER_GUIDE['masterChain']) == 7
 assert len(MIX_ORDER_GUIDE['mistakes']) == 8
 assert len(MIX_ORDER_GUIDE['cheatSheet']) == 10
 
+ms = MIX_ORDER_GUIDE['masterStart']
+assert ms['title'] == 'Мастер в начале: анализаторы, референс и фаза'
+assert len(ms['questions']) == 4
+assert [q['q'] for q in ms['questions']] == [
+    'Что повесить на мастер при начале сведения?',
+    'Какие анализаторы нужны?',
+    'Какой плагин выбрать для референса?',
+    'Как проверять фазу и какие плагины помогут?',
+]
+assert len(ms['questions'][1]['groups']) == 4
+assert len(ms['questions'][2]['tools']) == 2
+assert len(ms['questions'][3]['steps']) == 5
+assert len(ms['questions'][3]['tools']) == 6
+names = {p['name'] for p in DB['plugins']}
+tools = []
+for q in ms['questions']:
+    tools += [t if isinstance(t, str) else t['name'] for t in q.get('tools', [])]
+    for g in q.get('groups', []):
+        tools += list(g.get('tools', []))
+missing = [t for t in tools if t not in names]
+assert not missing, missing
+
 keys = {'entryPoint', 'prerequisites', 'hero', 'trackSequence', 'stageSequence', 'whyThisOrder', 'alternatives'}
 for chain in DB['chains']:
     m = chain.get('mixOrder')

@@ -35,6 +35,7 @@ def main() -> int:
         "test_new_effects_layer.py",
         "test_mix_order_layer.py",
         "test_plain_language.py",
+        "test_language_clarity.py",
         "test_local_ai.py",
         "test_deterministic_build.py",
     ):
