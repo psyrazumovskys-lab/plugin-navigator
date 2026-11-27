@@ -1,23 +1,22 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.28.1",
+  "version": "3.29.0",
   "released": "2026-10-17",
   "notes": [
-    "Исправлены фильтры «Сложность», «Производители», «Статус» и «Характер»: список раскрывается внутри формы, больше не обрезается краем окна, выбор сразу применяется",
-    "Ответы «Мастер в начале: анализаторы, референс и фаза» — в самой программе, с плагинами из каталога",
-    "В карточке «Фаза / polarity проверены» появились плагины проверки фазы: Waves InPhase, Neutron 5 Phase, Correlometer, SPAN, Oscilloscope Multi 2, StereoScope Pro 2",
-    "Из стартовых настроек шагов убраны дубли «Контроль» и «Пропустить/ослабить» — эти поля уже есть отдельными блоками",
-    "Английские служебные подписи заменены русскими: «Ручка», «Пресет загружен», «Проверенная минимальная цепь»",
+    "Новый базовый пункт чеклиста «Темп»: выставьте BPM до плагинов, запишите его в сессию",
+    "Калькулятор задержек от темпа: 1/4, 1/4 с точкой, 1/8, 1/8 с точкой, триоль и 1/16 в миллисекундах",
+    "Тап по доле: темп определяется по четырём ударам, без метронома и пересчёта на калькуляторе",
+    "Темп сохраняется вместе с чеклистом и попадает в резервную копию пользовательских данных",
     "1859 плагинов, 168 семейств, 33 источника, 114 цепочек, 22 этапа"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.28.1_Windows_x64.zip",
-      "size": 8029544,
-      "sha256": "125ebe41709b61cb9241be6defa5d619a3bfa7efd0770c5692cba41d06f6e14d",
-      "url": "https://drive.google.com/uc?export=download&id=1tWafxvCiGz6z0KtWkn28HptUMS6K8-Nh"
+      "name": "Plugin_Navigator_Full_v3.29.0_Windows_x64.zip",
+      "size": 8033160,
+      "sha256": "5bc0280023ae1b7b86fa292485889073eb3a9049a746074b61ad71b6d9b3affe",
+      "url": "https://drive.google.com/uc?export=download&id=17JYqxEq1f2TfDPYysYFokpcd5nHLeo9K"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
@@ -29,10 +28,10 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.28.1_macOS_universal.zip",
-      "size": 8791051,
-      "sha256": "d50bf7e49f57798b8774266cc7fe6075ab50f9df13c0b4103b3157a3dc11ab0a",
-      "url": "https://drive.google.com/uc?export=download&id=1Zybj4KEnwUhcfe_t5DsLWP2A3whqjF2P"
+      "name": "Plugin_Navigator_Full_v3.29.0_macOS_universal.zip",
+      "size": 8794740,
+      "sha256": "c77c8ebdec061c37a76af4b5fe56418ef10add755c9b5b66c66d3180687d8939",
+      "url": "https://drive.google.com/uc?export=download&id=1AjEqbbe1L6jJsvR0DVjCn_a3hkUCPMpf"
     },
     "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
     "launcher": {
@@ -42,10 +41,10 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.28.1_macOS_launcher.zip",
-        "size": 6907468,
-        "sha256": "3adbd2351fb97647c7aa8483ec3b1c18ab2a882edb76744637b7e88b6c0b504c",
-        "url": "https://drive.google.com/uc?export=download&id=1ip3h5OlR9l9D5l34X2iJ5FlxERL35ok7"
+        "name": "Plugin_Navigator_Full_v3.29.0_macOS_launcher.zip",
+        "size": 6911201,
+        "sha256": "5a967d0fdd3be2d61c02743ccb106900143b98740121961b86f4990d31d73c36",
+        "url": "https://drive.google.com/uc?export=download&id=1tIBNrg6BIfCinTotQcPotq48_N_KW6VC"
       },
       "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
     }

@@ -40,6 +40,7 @@ def main() -> int:
         "test_local_ai.py",
         "test_deterministic_build.py",
         "test_update_manifest.py",
+        "test_session_tempo.py",
     ):
         run(sys.executable, test)
 
