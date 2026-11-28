@@ -13,6 +13,7 @@ from bluecat_catalog import BLUECAT_PLUGINS, BLUECAT_USES
 from vendor_expansion_data import VENDOR_PLUGINS, VENDOR_PRODUCT_CONTROLS, VENDOR_STARTERS
 from black_rooster_catalog import BLACK_ROOSTER_PLUGINS, BLACK_ROOSTER_USES, BLACK_ROOSTER_STARTERS
 from black_salt_catalog import BLACK_SALT_PLUGINS, BLACK_SALT_USES, BLACK_SALT_STARTERS
+from installed_2026_catalog import INSTALLED_PLUGINS, INSTALLED_STARTERS, INSTALLED_USES
 from new_effects_catalog import (NEW_EFFECTS_PLUGINS, NEW_EFFECTS_FAMILIES, NEW_EFFECTS_USES,
                                  NEW_EFFECTS_STARTERS)
 from mix_order import attach_mix_order, MIX_ORDER_GUIDE
@@ -20,7 +21,7 @@ from vendor_uses import VENDOR_USES
 from card_copy_overrides import CARD_COPY_OVERRIDES, GUIDE_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.29.0'
+APP_VERSION='3.30.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -142,6 +143,14 @@ for _bs in BLACK_SALT_PLUGINS:
     plugins.append(dict(_bs))
     plugin_names.add(_bs['name'])
     plugin_by_name[_bs['name']]=plugins[-1]
+
+# Installed products missing from 3.29.0: 24 cards added in 3.30.0.
+for _inst in INSTALLED_PLUGINS:
+    if _inst['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_inst))
+    plugin_names.add(_inst['name'])
+    plugin_by_name[_inst['name']]=plugins[-1]
 
 # Installed effects missing from 3.27.1: M Media Audio, Mercurial Tones,
 # Cradle, Dada Life, iZotope, Heavyocity, Analog Obsession and singles.
@@ -643,6 +652,7 @@ EXTRA_PLUGIN_USES.update(BLUECAT_USES)
 EXTRA_PLUGIN_USES.update(VENDOR_USES)
 EXTRA_PLUGIN_USES.update(BLACK_ROOSTER_USES)
 EXTRA_PLUGIN_USES.update(BLACK_SALT_USES)
+EXTRA_PLUGIN_USES.update(INSTALLED_USES)
 EXTRA_PLUGIN_USES.update(NEW_EFFECTS_USES)
 for name,uses in EXTRA_PLUGIN_USES.items():
     assert name in plugin_by_name,name
@@ -913,7 +923,8 @@ for _p in plugins:
               or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name'])
               or MMEDIA_STARTERS.get(_p['name']) or BLUECAT_STARTERS.get(_p['name'])
               or VENDOR_STARTERS.get(_p['name']) or BLACK_ROOSTER_STARTERS.get(_p['name'])
-              or BLACK_SALT_STARTERS.get(_p['name']) or NEW_EFFECTS_STARTERS.get(_p['name']))
+              or BLACK_SALT_STARTERS.get(_p['name']) or NEW_EFFECTS_STARTERS.get(_p['name'])
+              or INSTALLED_STARTERS.get(_p['name']))
     if not _starter:
         continue
     _vals=[{'control':a,'value':b} for a,b in _starter]

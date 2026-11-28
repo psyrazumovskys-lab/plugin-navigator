@@ -70,12 +70,12 @@ for src in BLACK_ROOSTER_PLUGINS:
 assert controls == 155, controls
 assert settings == 604, settings
 assert sum(len(v) for v in BLACK_ROOSTER_STARTERS.values()) == 151
-assert DB['coverage']['plugins'] == 1859
-assert DB['coverage']['catalogCards'] == 1859
-assert DB['coverage']['plainCards'] == 1859
-assert DB['coverage']['markers'] == 1859
-assert DB['coverage']['officialExactProductPages'] == 664
-assert DB['coverage']['productSpecificControlMaps'] == 433
+assert DB['coverage']['plugins'] == 1883
+assert DB['coverage']['catalogCards'] == 1883
+assert DB['coverage']['plainCards'] == 1883
+assert DB['coverage']['markers'] == 1883
+assert DB['coverage']['officialExactProductPages'] == 688
+assert DB['coverage']['productSpecificControlMaps'] == 450
 print(json.dumps({
     'status': 'PASS',
     'products': 27,

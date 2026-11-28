@@ -1,22 +1,22 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.29.0",
+  "version": "3.30.0",
   "released": "2026-10-17",
   "notes": [
-    "Новый базовый пункт чеклиста «Темп»: выставьте BPM до плагинов, запишите его в сессию",
-    "Калькулятор задержек от темпа: 1/4, 1/4 с точкой, 1/8, 1/8 с точкой, триоль и 1/16 в миллисекундах",
-    "Тап по доле: темп определяется по четырём ударам, без метронома и пересчёта на калькуляторе",
-    "Темп сохраняется вместе с чеклистом и попадает в резервную копию пользовательских данных",
-    "1859 плагинов, 168 семейств, 33 источника, 114 цепочек, 22 этапа"
+    "24 новые карточки плагинов из вашего списка: Sweet Spot EQ, Thaumaturge, Thaumaturge Imager, GilderVerb, Genesis, Vocal Authority, Bleed Box и другие",
+    "Каждая новая карточка — с назначением, ручками, стартовыми настройками и местом в цепочке, простым русским языком",
+    "Разделены роли: Diodrive и Muffadelic — педальный характер, THAUMATURGE — шинный финишер, B01 — басовый усилитель",
+    "Новые карточки распределены по существующим категориям и семействам каталога",
+    "1883 плагинов, 168 семейств, 33 источника, 114 цепочек, 22 этапа"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.29.0_Windows_x64.zip",
-      "size": 8033160,
-      "sha256": "5bc0280023ae1b7b86fa292485889073eb3a9049a746074b61ad71b6d9b3affe",
-      "url": "https://drive.google.com/uc?export=download&id=17JYqxEq1f2TfDPYysYFokpcd5nHLeo9K"
+      "name": "Plugin_Navigator_Full_v3.30.0_Windows_x64.zip",
+      "size": 8120836,
+      "sha256": "f79acccb071ee1c6ff877efc78744196e7b8e57ab748aa66b1623a1f7c8acc5f",
+      "url": "https://drive.google.com/uc?export=download&id=1FejWTF-e1tSmHy0eppXXB9eqqJhFzhzT"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
@@ -28,10 +28,10 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.29.0_macOS_universal.zip",
-      "size": 8794740,
-      "sha256": "c77c8ebdec061c37a76af4b5fe56418ef10add755c9b5b66c66d3180687d8939",
-      "url": "https://drive.google.com/uc?export=download&id=1AjEqbbe1L6jJsvR0DVjCn_a3hkUCPMpf"
+      "name": "Plugin_Navigator_Full_v3.30.0_macOS_universal.zip",
+      "size": 8882339,
+      "sha256": "d4a4e0676b5b31370bd3ac456075cc3b2f42f1604cf116184869784cbef8dd64",
+      "url": "https://drive.google.com/uc?export=download&id=1iyBbvRFzF0CqKFX1pqPCGEcuFSGfzHv9"
     },
     "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
     "launcher": {
@@ -41,10 +41,10 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.29.0_macOS_launcher.zip",
-        "size": 6911201,
-        "sha256": "5a967d0fdd3be2d61c02743ccb106900143b98740121961b86f4990d31d73c36",
-        "url": "https://drive.google.com/uc?export=download&id=1tIBNrg6BIfCinTotQcPotq48_N_KW6VC"
+        "name": "Plugin_Navigator_Full_v3.30.0_macOS_launcher.zip",
+        "size": 6998598,
+        "sha256": "ca5a97e59e88dcfb21ee242b031875fbb90acea632af19d36d6f2cbbcee331ab",
+        "url": "https://drive.google.com/uc?export=download&id=1WXN0-6uD7rwF49_mt82EsaR1UKM-lQwO"
       },
       "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
     }

@@ -14,6 +14,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from installed_2026_catalog import INSTALLED_CONTROLS
+
 ROOT = Path(__file__).resolve().parent
 PLAIN = json.loads((ROOT / "plain_language_guide.json").read_text(encoding="utf-8"))
 DB = json.loads((ROOT / "plugin_navigator_database.json").read_text(encoding="utf-8"))
@@ -28,6 +30,7 @@ for name, entry in (PLAIN.get("plugins") or {}).items():
         assert isinstance(value, str) and value.strip(), f"{name}: пустое поле {field}"
     assert isinstance(entry.get("sources"), list), f"{name}: sources должен быть списком"
     real_controls = {c["name"] for c in ((p.get("guide") or {}).get("controls") or [])}
+    real_controls |= {c["name"] for c in INSTALLED_CONTROLS.get(name, [])}
     for c in entry.get("controls") or []:
         for field in ("name", "plain", "turn"):
             value = c.get(field)
