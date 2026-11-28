@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "generated": "2026-10-17",
+  "note": "Категории, где плагин тоже уместен. Показываются отдельным блоком «Также подходит».",
+  "placements": {
+    "Abbey Road TG Mastering Chain": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "manual"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "manual"
+      }
+    ],
+    "AMPER": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "ATONE": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Berzerk Distortion Mono": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Berzerk Distortion Stereo": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "BritChannel": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "BSA Drum Bus": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Bus Ride": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Busboy": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_boom": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_boom V3": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_console AMEK 200": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_digital V3": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "bx_enhancer": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_masterdesk": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "manual"
+      }
+    ],
+    "bx_masterdesk / Classic": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "manual"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "manual"
+      }
+    ],
+    "bx_masterdesk Pro": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "manual"
+      }
+    ],
+    "bx_masterdesk True Peak": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_refinement": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "bx_saturator V2": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "bx_shredspread": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "BXQ": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "Carve EQ": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "CELL BOX": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Chance": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "CHANNEV": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "COMBOX": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "CR-1": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "DUEL XT": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "DYNASAUR": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "elysia nvelope": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "ExoDelay": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "FabFilter Pro-Q 4": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "manual"
+      }
+    ],
+    "FetDrive": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "FrankCS": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Gem EQ84": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "GrapHack": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Gyraf Gyratec X": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "HarXciter XL": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "Iron Deck": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "KH-EQ1": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "kHs Stereo": [
+      {
+        "category": "Metering и utility",
+        "why": "есть измеритель и анализ",
+        "src": "rule"
+      }
+    ],
+    "kHs Trance Gate": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "KONSOL": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Kramer HLS Mono": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Kramer HLS Stereo": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Lindell 6X-500": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Low Control": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Mantra": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Maserati VX1": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "manual"
+      }
+    ],
+    "MB-7 Mixer 2": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "MENACE": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Mixtape": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Morphoder Mono": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "Morphoder Mono/Stereo": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "Morphoder Stereo": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "MPReq": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "NCAR": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Neutron 5": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Noveltech Character": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Noveltech Vocal Enhancer": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Oak Dynamic Tone Shaper": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "OAQ": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "OmniTec-436C": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Orion": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "OVox Mono/Stereo": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "OVox Stereo": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "Ozone 12 Low End Focus": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Ozone 12 Spectral Shaper": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Ozone 12 suite": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "manual"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "manual"
+      }
+    ],
+    "Ozone 12 Vintage Tape": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Ozone Imager": [
+      {
+        "category": "Metering и utility",
+        "why": "есть измеритель и анализ",
+        "src": "rule"
+      }
+    ],
+    "Percussive": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "PREDD": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "SA1057": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "SA1064": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Satori Channel": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "SausageFattener": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Scheps 73": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Scheps Parallel Particles Mono": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Scheps Parallel Particles Stereo": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Sie-Q": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Slice EQ": [
+      {
+        "category": "Modulation и stereo",
+        "why": "работает с mid/side и шириной",
+        "src": "rule"
+      }
+    ],
+    "Soundtoys Devil-Loc": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "SPL BiG": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "SSQ": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "STEQ": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "SubTec": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Suhr Koji Comp": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Sweet Spot EQ": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "SweetDrums": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "SweetVox": [
+      {
+        "category": "Cleanup и restoration",
+        "why": "умеет чистку и восстановление",
+        "src": "rule"
+      }
+    ],
+    "Swivel Audio HitStrip": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Telos - Bass": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Telos - Drums": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Telos - Guitars": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Telos - Vocals": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "The Mad Scientist": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "The Reaper - Vocal Distortion": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      }
+    ],
+    "Thunderbuss Mix": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "TIMBRAL BOX": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "TUBA": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "TuPRE": [
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Unfiltered Audio DENT": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Unfiltered Audio Dent 2": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Vanguard": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Violet Crown": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      }
+    ],
+    "Vocal Authority": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "VTC-2": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "VWB-1X": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "VX-64 Vocal Strip": [
+      {
+        "category": "Dynamics",
+        "why": "умеет компрессию и лимитирование",
+        "src": "rule"
+      },
+      {
+        "category": "EQ и tone shaping",
+        "why": "умеет эквалайзер и работу с тоном",
+        "src": "rule"
+      },
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ],
+    "Waves Berzerk": [
+      {
+        "category": "Saturation и color",
+        "why": "даёт насыщение и окраску",
+        "src": "rule"
+      }
+    ]
+  }
+}
