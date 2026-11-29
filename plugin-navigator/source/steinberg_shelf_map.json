@@ -1,0 +1,557 @@
+{
+ "version": "3.33.0",
+ "placements": [
+  {
+   "name": "Lin Dither",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — канальные и мастер-макросы"
+  },
+  {
+   "name": "VocalChain",
+   "to_category": "Channel strips и macros",
+   "to_family": "Vocal chains",
+   "from_family": "Steinberg Media Technologies — канальные и мастер-макросы"
+  },
+  {
+   "name": "AutoFilter",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "DualFilter",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "LoopMash FX",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Spectral, granular и glitch",
+   "from_family": "Steinberg Media Technologies — креативные FX"
+  },
+  {
+   "name": "MorphFilter",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "Octaver",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Pedals, cabinets и IR",
+   "from_family": "Steinberg Media Technologies — креативные FX"
+  },
+  {
+   "name": "Pitch Correct",
+   "to_category": "Cleanup и restoration",
+   "to_family": "Pitch correction",
+   "from_family": "Steinberg Media Technologies — очистка и реставрация"
+  },
+  {
+   "name": "PitchShifter",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Vocal pitch, formant и resynthesis",
+   "from_family": "Steinberg Media Technologies — креативные FX"
+  },
+  {
+   "name": "StepFilter",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "ToneBooster",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Air, presence и high-frequency tone",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "Underwater",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "Vocoder",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Vocal pitch, formant и resynthesis",
+   "from_family": "Steinberg Media Technologies — креативные FX"
+  },
+  {
+   "name": "VST Connect CUE Mix",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "VST Connect Monitor",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "VST Connect PRO",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "VST Connect SE",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "WahWah",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "ModMachine",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Steinberg Media Technologies — дилеи"
+  },
+  {
+   "name": "MonoDelay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Steinberg Media Technologies — дилеи"
+  },
+  {
+   "name": "MultiTap Delay",
+   "to_category": "Delay",
+   "to_family": "Multi-tap и layered delays",
+   "from_family": "Steinberg Media Technologies — дилеи"
+  },
+  {
+   "name": "PingPongDelay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Steinberg Media Technologies — дилеи"
+  },
+  {
+   "name": "StereoDelay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Steinberg Media Technologies — дилеи"
+  },
+  {
+   "name": "StudioDelay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Steinberg Media Technologies — дилеи"
+  },
+  {
+   "name": "Black Valve",
+   "to_category": "Dynamics",
+   "to_family": "Vari-mu и tube compression",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Brickwall Limiter",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "EnvelopeShaper",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Expander",
+   "to_category": "Dynamics",
+   "to_family": "Gate и expander",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Gate",
+   "to_category": "Dynamics",
+   "to_family": "Gate и expander",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Limiter",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Maximizer",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "MidiGate",
+   "to_category": "Dynamics",
+   "to_family": "Gate и expander",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "MultibandCompressor",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "MultibandEnvelopeShaper",
+   "to_category": "Dynamics",
+   "to_family": "Frequency-dependent transient shaping",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "MultibandExpander",
+   "to_category": "Dynamics",
+   "to_family": "Gate и expander",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Raiser",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Squasher",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "Tube Compressor",
+   "to_category": "Dynamics",
+   "to_family": "Vari-mu и tube compression",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "UltraShaper",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "VintageCompressor",
+   "to_category": "Dynamics",
+   "to_family": "Diode-bridge и vintage compression",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "VoxComp",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "VSTDynamics",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "Steinberg Media Technologies — динамика"
+  },
+  {
+   "name": "DJ-Eq",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "EQ-M5",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "EQ-P1A",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "Frequency",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "GEQ-10",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "GEQ-30",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "StudioEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Steinberg Media Technologies — эквалайзеры"
+  },
+  {
+   "name": "AmbiConverter",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "SMPTEGenerator",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "SuperVision",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "TestGenerator",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "Tuner",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "Volume",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "AutoPan",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Chopper",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Chorus",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Cloner",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Flanger",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "FX Modulator",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Imager",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Metalizer",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Mix6To2",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "Mix8To2",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "MixerDelay",
+   "to_category": "Modulation и stereo",
+   "to_family": "Phase и time alignment",
+   "from_family": "Steinberg Media Technologies — измерители и утилиты"
+  },
+  {
+   "name": "MonoToStereo",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Phaser",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Renderer for Dolby Atmos",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "RingModulator",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Rotary",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "StereoEnhancer",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "StudioChorus",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Tranceformer",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Tremolo",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "Vibrato",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Steinberg Media Technologies — модуляция и стерео"
+  },
+  {
+   "name": "REVelation",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Steinberg Media Technologies — реверберация"
+  },
+  {
+   "name": "REVerence",
+   "to_category": "Reverb",
+   "to_family": "Convolution, rooms и monitoring spaces",
+   "from_family": "Steinberg Media Technologies — реверберация"
+  },
+  {
+   "name": "RoomWorks",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Steinberg Media Technologies — реверберация"
+  },
+  {
+   "name": "RoomWorks SE",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Steinberg Media Technologies — реверберация"
+  },
+  {
+   "name": "Shimmer",
+   "to_category": "Reverb",
+   "to_family": "Creative и granular spaces",
+   "from_family": "Steinberg Media Technologies — реверберация"
+  },
+  {
+   "name": "AmpSimulator",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Steinberg Media Technologies — гитара и бас"
+  },
+  {
+   "name": "Bitcrusher",
+   "to_category": "Saturation и color",
+   "to_family": "Cassette и lo-fi",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "DaTube",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "Distortion",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "Distroyer",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "Grungelizer",
+   "to_category": "Saturation и color",
+   "to_family": "Cassette и lo-fi",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "Magneto II",
+   "to_category": "Saturation и color",
+   "to_family": "Tape machine",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "Quadrafuzz v2",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "SoftClipper",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Steinberg Media Technologies — сатурация и характер"
+  },
+  {
+   "name": "VST Amp Rack",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Steinberg Media Technologies — гитара и бас"
+  },
+  {
+   "name": "VST Bass Amp",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Steinberg Media Technologies — гитара и бас"
+  }
+ ]
+}

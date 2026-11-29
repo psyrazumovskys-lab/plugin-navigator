@@ -1,22 +1,24 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.33.0",
+  "version": "3.34.0",
   "released": "2026-10-17",
   "notes": [
-    "146 плагинов Plugin Alliance разложены по 44 смысловым семействам: полки «динамика», «эквалайзеры», «сатурация» больше не подменяют тип обработки",
-    "Гитарные и басовые усилители убраны из «Сатурации» в «Гитару и бас»: ENGL, Friedman, Fuchs, Suhr, Gallien Krueger, Chandler",
-    "Проверено по мануалам: De-Verb — это de-reverb, а не компрессор; DrumXchanger — утилита замены барабанов; VSS-2 — канал-стрип; bx_tonebox — модульный multi-FX; BDE — дисторшн",
-    "Вендорских полок стало 75: семейств 145 вместо 156",
-    "1883 плагина, 145 семейств, 33 источника, 114 цепочек, 22 этапа"
+    "Поиск больше не сваливает всё в одну кучу: сначала совпадения по названию, фирме, семейству и типу обработки; совпадения только в описании уходят в свёрнутый блок «Ещё N по описанию»",
+    "Запрос «adaptive» теперь даёт ADAPTIVERB и SUBSPACE, а не 16 ревербераторов, где слово встретилось в тексте карточки",
+    "Многословные запросы требуют совпадения всех слов в главных полях — «waves h-reverb» больше не показывает всю линейку Waves",
+    "92 плагина Steinberg разложены по 37 смысловым семействам: полки «динамика», «эквалайзеры», «модуляция» больше не подменяют тип обработки",
+    "Проверено по справочнику Cubase: Raiser — лимитер, Squasher — многополосный компрессор, MixerDelay — выравнивание времени, Octaver — гитарная педаль",
+    "Вендорских полок стало 64: семейств 134 вместо 145",
+    "1883 плагина, 134 семейства, 33 источника, 114 цепочек, 22 этапа"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.33.0_Windows_x64.zip",
-      "size": 8139891,
-      "sha256": "3517d4dab524846e859793588e7dfceaee3bd0d7bc4352b843b3ca34f9fe8235",
-      "url": "https://drive.google.com/uc?export=download&id=17ZkAnUQQK5xsX_RpSF1f36ktvDUEpmbe"
+      "name": "Plugin_Navigator_Full_v3.34.0_Windows_x64.zip",
+      "size": 8139270,
+      "sha256": "c7d24269945219e31cecd6314eaedd8503e027666bb99b57d38232609a720aae",
+      "url": "https://drive.google.com/uc?export=download&id=1QTeyD8BckZqJQZlEXd4mPo2X54E61Oh6"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
@@ -28,10 +30,10 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.33.0_macOS_universal.zip",
-      "size": 8901570,
-      "sha256": "0aa101ef0d5a970ab62f248de0c3e30004d552a33b41ce5447d22ad3bdf366a5",
-      "url": "https://drive.google.com/uc?export=download&id=1d5QpXgQTA5AuiHQhNqonfJ5jsKoQV19y"
+      "name": "Plugin_Navigator_Full_v3.34.0_macOS_universal.zip",
+      "size": 8901083,
+      "sha256": "e78186c4602ed3ac3c0f64817b0c97f16fb0f05eb94a227191476919d29cad02",
+      "url": "https://drive.google.com/uc?export=download&id=19cZMJAAvmvOaZ-lwbwf9kVBVbsiRrmFV"
     },
     "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
     "launcher": {
@@ -41,10 +43,10 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.33.0_macOS_launcher.zip",
-        "size": 7018079,
-        "sha256": "855f75fef4776633a549c710274602a6328947ef6b7f0160b9eee41d3138185a",
-        "url": "https://drive.google.com/uc?export=download&id=1uXIFA8H6JClFtZem4LKgdC95TpunUMn_"
+        "name": "Plugin_Navigator_Full_v3.34.0_macOS_launcher.zip",
+        "size": 7017416,
+        "sha256": "ecb6923824353ec8be1ea8aad2c01a9ebcbb1ed0ca4a1a0992e370506ba622ed",
+        "url": "https://drive.google.com/uc?export=download&id=1Ud0BK76Q-UosO5-rMTzgYshyLqLvI0Yy"
       },
       "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
     }

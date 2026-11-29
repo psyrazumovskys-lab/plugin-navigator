@@ -83,7 +83,7 @@ assert DB['coverage']['plainCards'] == 1883
 assert DB['coverage']['markers'] == 1883
 assert DB['coverage']['officialExactProductPages'] == 688
 assert DB['coverage']['officialVendorManualHubs'] == 16
-assert DB['coverage']['families'] == 145
+assert DB['coverage']['families'] == 134
 assert DB['coverage']['productSpecificControlMaps'] == 450
 assert DB['coverage']['plainControls'] == 8809
 print(json.dumps({

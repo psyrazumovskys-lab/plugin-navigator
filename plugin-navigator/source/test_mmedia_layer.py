@@ -94,7 +94,7 @@ assert DB['coverage']['plainControls'] == 8809
 assert DB['coverage']['markers'] == 1883
 assert DB['coverage']['officialExactProductPages'] == 688
 assert DB['coverage']['productSpecificControlMaps'] == 450
-assert DB['coverage']['families'] == 145
+assert DB['coverage']['families'] == 134
 print(json.dumps({
     'status': 'PASS',
     'products': 16,
