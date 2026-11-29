@@ -21,7 +21,7 @@ from vendor_uses import VENDOR_USES
 from card_copy_overrides import CARD_COPY_OVERRIDES, GUIDE_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.32.0'
+APP_VERSION='3.33.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -30,6 +30,7 @@ DATA_OUT=ROOT/'plugin_navigator_database.json'
 SECONDARY_SRC=ROOT/'secondary_placements.json'
 EXPLAIN_SRC=ROOT/'family_explanations_ru.json'
 SHELF_MAP_SRC=ROOT/'waves_shelf_map.json'
+SHELF_MAPS=[ROOT/'waves_shelf_map.json', ROOT/'pa_shelf_map.json']
 WIN_HTML=ROOT/'Plugin_Navigator_Windows_Source'/'resources'/'index.html'
 VALUES_RU=json.loads((ROOT/'values_ru.json').read_text(encoding='utf-8'))
 SKELETONS=json.loads((ROOT/'chain_skeletons.json').read_text(encoding='utf-8'))
@@ -1058,13 +1059,15 @@ if REMAP_SRC.exists():
     _remap={r['name']:r for r in json.loads(REMAP_SRC.read_text(encoding='utf-8'))}
     # Полки Waves раскладываются по смысловым семействам: полка отвечает «кто»,
     # а карточке нужно «что это». Явная карта — waves_shelf_map.json.
-    if SHELF_MAP_SRC.exists():
-        _shelf=json.loads(SHELF_MAP_SRC.read_text(encoding='utf-8'))['placements']
-        _valid={(f['category'],f['name']) for f in families}
+    _valid={(f['category'],f['name']) for f in families}
+    for _src in SHELF_MAPS:
+        if not _src.exists():
+            continue
+        _shelf=json.loads(_src.read_text(encoding='utf-8'))['placements']
         for _r in _shelf:
             assert (_r['to_category'],_r['to_family']) in _valid, _r
             _remap[_r['name']]=_r
-        print(f'Waves shelf map: {len(_shelf)} плагинов')
+        print(f'{_src.stem}: {len(_shelf)} плагинов')
     _moved=0
     for _p in plugins:
         _r=_remap.get(_p['name'])

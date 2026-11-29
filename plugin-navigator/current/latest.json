@@ -1,22 +1,22 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.32.0",
+  "version": "3.33.0",
   "released": "2026-10-17",
   "notes": [
-    "656 плагинов Waves разложены по 58 смысловым семействам: полка «Waves — динамика» больше не выдаёт себя за тип обработки",
-    "Вендорских полок стало меньше: 168 семейств → 156; 86 полок остались там, где это честная линейка одного производителя",
-    "Раскладка сверена с мануалами: Manny Marroquin Triple D — de-harsh и de-esser, Saphira — harmonic enhancer, Abbey Road Vinyl — cassette/lo-fi, EMO-D5 — универсальная динамика, PRS Dallas и V9 — clean/crunch",
-    "В каждой категории теперь видно, какие семейства настоящие, а какие — просто полка бренда",
-    "1883 плагина, 156 семейств, 33 источника, 114 цепочек, 22 этапа"
+    "146 плагинов Plugin Alliance разложены по 44 смысловым семействам: полки «динамика», «эквалайзеры», «сатурация» больше не подменяют тип обработки",
+    "Гитарные и басовые усилители убраны из «Сатурации» в «Гитару и бас»: ENGL, Friedman, Fuchs, Suhr, Gallien Krueger, Chandler",
+    "Проверено по мануалам: De-Verb — это de-reverb, а не компрессор; DrumXchanger — утилита замены барабанов; VSS-2 — канал-стрип; bx_tonebox — модульный multi-FX; BDE — дисторшн",
+    "Вендорских полок стало 75: семейств 145 вместо 156",
+    "1883 плагина, 145 семейств, 33 источника, 114 цепочек, 22 этапа"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.32.0_Windows_x64.zip",
-      "size": 8141075,
-      "sha256": "09bd478d2837942edb0ef67f65ea1ec9b993176c787a2b05f50464adedc40ba1",
-      "url": "https://drive.google.com/uc?export=download&id=1W7Hr_PtLWUcMvUoVH-P3yqhQ-nrMNIhL"
+      "name": "Plugin_Navigator_Full_v3.33.0_Windows_x64.zip",
+      "size": 8139891,
+      "sha256": "3517d4dab524846e859793588e7dfceaee3bd0d7bc4352b843b3ca34f9fe8235",
+      "url": "https://drive.google.com/uc?export=download&id=17ZkAnUQQK5xsX_RpSF1f36ktvDUEpmbe"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
@@ -28,10 +28,10 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.32.0_macOS_universal.zip",
-      "size": 8902958,
-      "sha256": "0810f080422a469ebd547821734fcf052b498602b608a468c69214b4d587c98f",
-      "url": "https://drive.google.com/uc?export=download&id=1iP4JmRKtcAZTvTvKKApJahMN4MhZ20mL"
+      "name": "Plugin_Navigator_Full_v3.33.0_macOS_universal.zip",
+      "size": 8901570,
+      "sha256": "0aa101ef0d5a970ab62f248de0c3e30004d552a33b41ce5447d22ad3bdf366a5",
+      "url": "https://drive.google.com/uc?export=download&id=1d5QpXgQTA5AuiHQhNqonfJ5jsKoQV19y"
     },
     "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
     "launcher": {
@@ -41,10 +41,10 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.32.0_macOS_launcher.zip",
-        "size": 7019103,
-        "sha256": "a5978e74fd98406c440c3a7edbbf992b88deb170bfcca1a372e19199ccc6e9ef",
-        "url": "https://drive.google.com/uc?export=download&id=1atNhWRC40Fd942lbxkYH5nPZLX5d5taz"
+        "name": "Plugin_Navigator_Full_v3.33.0_macOS_launcher.zip",
+        "size": 7018079,
+        "sha256": "855f75fef4776633a549c710274602a6328947ef6b7f0160b9eee41d3138185a",
+        "url": "https://drive.google.com/uc?export=download&id=1uXIFA8H6JClFtZem4LKgdC95TpunUMn_"
       },
       "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
     }

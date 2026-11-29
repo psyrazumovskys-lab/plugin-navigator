@@ -1,0 +1,881 @@
+{
+ "version": "3.32.0",
+ "placements": [
+  {
+   "name": "ADPTR StreamLiner",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Plugin Alliance — измерители и утилиты"
+  },
+  {
+   "name": "DS Tantra 2",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Modular и multi-FX",
+   "from_family": "Plugin Alliance — креативные FX"
+  },
+  {
+   "name": "fiedler audio stage",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "Lindell 50 Channel",
+   "to_category": "Channel strips и macros",
+   "to_family": "Console channel strips",
+   "from_family": "Plugin Alliance — канальные и мастер-макросы"
+  },
+  {
+   "name": "Lindell 69 Buss",
+   "to_category": "Channel strips и macros",
+   "to_family": "Bus и mastering finishers",
+   "from_family": "Plugin Alliance — канальные и мастер-макросы"
+  },
+  {
+   "name": "Lindell 69 Channel",
+   "to_category": "Channel strips и macros",
+   "to_family": "Console channel strips",
+   "from_family": "Plugin Alliance — канальные и мастер-макросы"
+  },
+  {
+   "name": "Lindell 80 Channel",
+   "to_category": "Channel strips и macros",
+   "to_family": "Console channel strips",
+   "from_family": "Plugin Alliance — канальные и мастер-макросы"
+  },
+  {
+   "name": "Lindell ChannelX",
+   "to_category": "Channel strips и macros",
+   "to_family": "Современные универсальные strips",
+   "from_family": "Plugin Alliance — канальные и мастер-макросы"
+  },
+  {
+   "name": "Mixland Vac Attack",
+   "to_category": "Dynamics",
+   "to_family": "Opto-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Swivel Audio The Sauce",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Unfiltered Audio Bass Mint",
+   "to_category": "Low-end processing",
+   "to_family": "Subharmonic и psychoacoustic bass",
+   "from_family": "Plugin Alliance — низ и фундамент"
+  },
+  {
+   "name": "Unfiltered Audio Needlepoint",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Unfiltered Audio Tails",
+   "to_category": "Reverb",
+   "to_family": "Creative и granular spaces",
+   "from_family": "Plugin Alliance — реверберация"
+  },
+  {
+   "name": "bx_delay2500",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Plugin Alliance — дилеи"
+  },
+  {
+   "name": "bx_pulsar",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Plugin Alliance — дилеи"
+  },
+  {
+   "name": "NEOLD OLDTIMER",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Plugin Alliance — дилеи"
+  },
+  {
+   "name": "Unfiltered Audio Instant Delay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Plugin Alliance — дилеи"
+  },
+  {
+   "name": "Unfiltered Audio Sandman",
+   "to_category": "Delay",
+   "to_family": "Multi-tap и layered delays",
+   "from_family": "Plugin Alliance — дилеи"
+  },
+  {
+   "name": "Acme Opticom XLA-3",
+   "to_category": "Dynamics",
+   "to_family": "Opto-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "ADPTR Hype",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "AMEK Mastering Compressor",
+   "to_category": "Dynamics",
+   "to_family": "Precision mastering compression",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Bettermaker Bus Compressor DSP",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Bettermaker C502V DSP",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Bettermaker Mastering Compressor DS",
+   "to_category": "Dynamics",
+   "to_family": "Precision mastering compression",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "bx_clipper",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "bx_glue",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "bx_limiter True Peak",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "bx_opto Pedal",
+   "to_category": "Dynamics",
+   "to_family": "Opto-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "bx_XL V3",
+   "to_category": "Dynamics",
+   "to_family": "Multiband maximizers",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "elysia alpha compressor V2",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "elysia alpha master",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "elysia alpha mix",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "HUM Audio Devices LAAL",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Kiive XTComp",
+   "to_category": "Dynamics",
+   "to_family": "FET-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Lindell 254E",
+   "to_category": "Dynamics",
+   "to_family": "Diode-bridge и vintage compression",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Lindell 354E",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Lindell 902 De-esser",
+   "to_category": "Cleanup и restoration",
+   "to_family": "De-essers",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Lindell MBC",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Maag MAGNUM-K",
+   "to_category": "Dynamics",
+   "to_family": "Opto-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "NEOLD U17",
+   "to_category": "Dynamics",
+   "to_family": "Diode-bridge и vintage compression",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "NEOLD U2A",
+   "to_category": "Dynamics",
+   "to_family": "Opto-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Pro Audio DSP DSM V3",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Shadow Hills Class A Mastering Comp",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Shadow Hills OptoMax",
+   "to_category": "Dynamics",
+   "to_family": "Opto-компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "SPL Attacker Plus",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "SPL De-Verb Plus",
+   "to_category": "Cleanup и restoration",
+   "to_family": "Noise, breath и de-reverb",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "SPL DrumXchanger",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "SPL Mo-Verb Plus",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "SPL Transient Designer Plus",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Swivel Audio BDE",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Swivel Audio Click Boom",
+   "to_category": "Dynamics",
+   "to_family": "Frequency-dependent transient shaping",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "TBTECH Cenozoix Compressor",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "TBTECH Trinity Shaper",
+   "to_category": "Dynamics",
+   "to_family": "Frequency-dependent transient shaping",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "Vertigo VSS-2",
+   "to_category": "Channel strips и macros",
+   "to_family": "Современные универсальные strips",
+   "from_family": "Plugin Alliance — динамика"
+  },
+  {
+   "name": "AMEK EQ 250",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Neve и British EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Bettermaker EQ232D",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Linear-phase и mastering EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Bettermaker Passive Equalizer",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Black Box Analog Design HG-Q",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_2098 EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_cleansweep Pro",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_cleansweep V2",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_digital V3 mix",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_dynEQ V2",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_dynEQ V2 Mono",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_hybrid V2",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_hybrid V2 mix",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_panEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Dangerous BAX EQ Master",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Dangerous BAX EQ Mix",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "elysia museq Master",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "elysia museq Mix",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "elysia niveau filter",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Harris Doyle Natalus DSCEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Knif Audio Soma",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Lindell EQ825",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Linear-phase и mastering EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Lindell PEX-500",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Lindell TE-100",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "LTL Chop Shop EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Maag EQ2",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Air, presence и high-frequency tone",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Maag EQ4 MS",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Air, presence и high-frequency tone",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Millennia NSEQ-2",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Linear-phase и mastering EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "NEOLD RZ062",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "NEOLD V76U73",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "NEOLD WUNDERLICH",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "SPL EQ Ranger Plus",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "SPL Free Ranger",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "SPL Passeq Single",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "SPL PQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "SPL Vitalizer MK2-T",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Air, presence и high-frequency tone",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "SPL Vitalizer MK3-T",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Air, presence и high-frequency tone",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "Swivel Audio Knocktonal",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "TBTECH Kirchhoff-EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "TOMO Audiolabs LISA",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Plugin Alliance — эквалайзеры"
+  },
+  {
+   "name": "bx_crispyscale",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Plugin Alliance — измерители и утилиты"
+  },
+  {
+   "name": "bx_crispytuner",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Plugin Alliance — измерители и утилиты"
+  },
+  {
+   "name": "bx_meter",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Plugin Alliance — измерители и утилиты"
+  },
+  {
+   "name": "bx_tuner",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Plugin Alliance — измерители и утилиты"
+  },
+  {
+   "name": "HEARS Perfection",
+   "to_category": "Metering и utility",
+   "to_family": "Monitoring и translation",
+   "from_family": "Plugin Alliance — измерители и утилиты"
+  },
+  {
+   "name": "ADA Flanger",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "ADA STD-1 Stereo Tapped Delay",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "bx_bluechorus2",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "bx_stereomaker",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "Cut Classic High Flyer",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "fiedler audio splat",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "Karanyi Sounds Wavesurfer",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "Swivel Audio Spread",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "THX Spatial Creator",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Plugin Alliance — модуляция и стерео"
+  },
+  {
+   "name": "ADPTR Utopia",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Plugin Alliance — реверберация"
+  },
+  {
+   "name": "Bettermaker BM60",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Plugin Alliance — реверберация"
+  },
+  {
+   "name": "bx_aura",
+   "to_category": "Reverb",
+   "to_family": "Creative и granular spaces",
+   "from_family": "Plugin Alliance — реверберация"
+  },
+  {
+   "name": "bx_rooMS",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Plugin Alliance — реверберация"
+  },
+  {
+   "name": "elysia karacter mix",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Ampeg SVTVR",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Plugin Alliance — гитара и бас"
+  },
+  {
+   "name": "Black Box Analog Design HG-2MS",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_bassdude",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Plugin Alliance — гитара и бас"
+  },
+  {
+   "name": "bx_blackdist2",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_distorange",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_megadual",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — гитара и бас"
+  },
+  {
+   "name": "bx_megasingle",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — гитара и бас"
+  },
+  {
+   "name": "bx_metal2",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_rockergain100",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_rockrack V3 Player",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Plugin Alliance — гитара и бас"
+  },
+  {
+   "name": "bx_subsynth",
+   "to_category": "Low-end processing",
+   "to_family": "Subharmonic и psychoacoustic bass",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_tonebox",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Modular и multi-FX",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "bx_yellowdrive",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Chandler GAV19T",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "elysia karacter master",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "elysia phils cascade",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "ENGL E765 RT",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "ENGL Savage 120",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Friedman DS40",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Fuchs Overdrive Supreme 50",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Fuchs Train II",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Gallien Krueger 800RB",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Kiive Tape Face",
+   "to_category": "Saturation и color",
+   "to_family": "Tape machine",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Lindell 50 Buss",
+   "to_category": "Saturation и color",
+   "to_family": "Console, preamp и analog path",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Lindell 80 Bus",
+   "to_category": "Saturation и color",
+   "to_family": "Console, preamp и analog path",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Looptrotter SA2RATE2",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "LTL SILVER BULLET mk2",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "NEOLD BIG AL",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "NEOLD WARBLE",
+   "to_category": "Saturation и color",
+   "to_family": "Cassette и lo-fi",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "SPL Machine Head",
+   "to_category": "Saturation и color",
+   "to_family": "Tape machine",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Suhr SE100",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "THE OVEN",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Unfiltered Audio Indent 2",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  },
+  {
+   "name": "Unfiltered Audio lo-fi-af",
+   "to_category": "Saturation и color",
+   "to_family": "Cassette и lo-fi",
+   "from_family": "Plugin Alliance — сатурация и характер"
+  }
+ ]
+}

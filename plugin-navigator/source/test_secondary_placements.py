@@ -55,7 +55,8 @@ assert {a['category'] for a in P['Ozone 12 suite']['also']} == {'Dynamics', 'EQ 
 assert 'Dynamics' in {a['category'] for a in P['Suhr Koji Comp']['also']}
 
 # 6. Основные категории не переписаны: сумма остаётся 1883.
-assert sum(1 for p in DB['plugins'] if p['category'] == 'Dynamics') == 366
+# 3.33.0: 5 плагинов Plugin Alliance ушли из Dynamics в свои категории.
+assert sum(1 for p in DB['plugins'] if p['category'] == 'Dynamics') == 361
 assert len(DB['plugins']) == 1883
 
 # 7. В интерфейсе смежные категории отделены от основных.
