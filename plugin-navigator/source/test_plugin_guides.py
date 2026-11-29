@@ -222,7 +222,9 @@ print('unified depth OK:', len(uni))
 # без привязки — их источник не «вокал» и не «бочка».
 _any_src = [p for p in auto if p.get('anySource')]
 _service = [p for p in auto if not p.get('uses') and not p.get('anySource')]
-assert len(_any_src) >= 70, len(_any_src)
+# 3.32.0: 656 плагинов Waves переехали в смысловые семейства и получили
+# источник из семейства; универсальных карточек стало 68.
+assert len(_any_src) >= 65, len(_any_src)
 assert not any(p.get('uses') for p in _any_src), 'anySource не совмещается с привязкой'
 assert len(_service) >= 40, len(_service)
 print('source routing OK: anySource', len(_any_src), '| service/no-source', len(_service))

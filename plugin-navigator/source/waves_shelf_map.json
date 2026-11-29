@@ -1,0 +1,3942 @@
+{
+  "version": 1,
+  "note": "Раскладка полок Waves по смысловым семействам",
+  "placements": [
+    {
+      "name": "Abbey Road TG Mastering Live Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road TG Mastering Live Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road TG Mastering Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road TG Mastering Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA MixDown Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA MixDown Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW MixCentric Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW MixCentric Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati GRP Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati GRP Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Bus и mastering finishers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road EMI TG12345 Ch Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road EMI TG12345 Ch Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road REDD.17 Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road REDD.17 Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road REDD.37.51 Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Abbey Road REDD.37.51 Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "AudioTrack Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "AudioTrack Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA MixHub Lite Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA MixHub Lite Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA MixHub Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA MixHub Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Magma Channel Strip Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Magma Channel Strip Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "RChannel Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "RChannel Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "RChannel Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Scheps Omni Channel 2 Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Scheps Omni Channel 2 Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "SSL EV2 Channel Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "SSL EV2 Channel Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "SSLChannel Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "SSLChannel Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "SSLGChannel Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "SSLGChannel Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Console channel strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Drums Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Drums Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "EKramer DR Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "EKramer DR Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Cymb-Perc Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Cymb-Perc Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Drums Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Drums Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Drums Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati DRM Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati DRM Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Drum, kick и snare macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Bass Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Bass Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Unplugged Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Unplugged Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW PianoCentric Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW PianoCentric Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW PianoCentric Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Strings-Keys Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Strings-Keys Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati ACG Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati ACG Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati B72 Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati B72 Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati B72 Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Instrument-specific macros",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Butch Vig Vocals Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Butch Vig Vocals Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Vocals Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "CLA Vocals Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW VoiceCentric Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW VoiceCentric Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "GW VoiceCentric Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Vocals Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "JJP-Vocals Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati VX1 Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Maserati VX1 Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Sync Vx",
+      "to_category": "Channel strips и macros",
+      "to_family": "Vocal chains",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "EKramer VC Mono/Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "EKramer VC Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "IMPusher Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "IMPusher Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "StudioVerse Audio Effects Mono",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "StudioVerse Audio Effects Mono/Ster",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "StudioVerse Audio Effects Stereo",
+      "to_category": "Channel strips и macros",
+      "to_family": "Современные универсальные strips",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "MannyM TripleD Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "De-harsh и spectral repair",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "MannyM TripleD Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "De-harsh и spectral repair",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx - DeReverb Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx - DeReverb Pro Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx - DeReverb Pro Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx - DeReverb Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx Pro Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx Pro Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Clarity Vx Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "NS1 Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "NS1 Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "W43 Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "W43 Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "WNS Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "WNS Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Click Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Click Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Crackle Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Crackle Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Hum Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Hum Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Noise Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "X-Noise Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Z-Noise Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Z-Noise Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Noise, breath и de-reverb",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Waves Tune LT Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Pitch correction",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Waves Tune LT Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Pitch correction",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Waves Tune Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Pitch correction",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Waves Tune Real-Time Mono",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Pitch correction",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Waves Tune Real-Time Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Pitch correction",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "Waves Tune Stereo",
+      "to_category": "Cleanup и restoration",
+      "to_family": "Pitch correction",
+      "from_family": "Waves — очистка и реставрация"
+    },
+    {
+      "name": "CLA Effects Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Modular и multi-FX",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "CLA Effects Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Modular и multi-FX",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "EKramer FX Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Modular и multi-FX",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "EKramer FX Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Modular и multi-FX",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "EMO-Generator Mono",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Modular и multi-FX",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "EMO-Generator Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Modular и multi-FX",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "SoundShifter Pitch Mono",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "SoundShifter Pitch Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "UltraPitch 3 Voices Mono",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "UltraPitch 3 Voices Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "UltraPitch 6 Voices Mono",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "UltraPitch 6 Voices Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "UltraPitch Shift Mono",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "UltraPitch Shift Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "Vocal Bender Mono",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "Vocal Bender Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "Waves Gemstones Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "Waves Gemstones Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "Waves Harmony Mono/Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "Waves Harmony Stereo",
+      "to_category": "Creative FX и sound design",
+      "to_family": "Vocal pitch, formant и resynthesis",
+      "from_family": "Waves — креативные FX"
+    },
+    {
+      "name": "SuperTap 2-Taps Mono",
+      "to_category": "Delay",
+      "to_family": "Multi-tap и layered delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "SuperTap 2-Taps Mono/Stereo",
+      "to_category": "Delay",
+      "to_family": "Multi-tap и layered delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "SuperTap 2-Taps Stereo",
+      "to_category": "Delay",
+      "to_family": "Multi-tap и layered delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "SuperTap 6-Taps Mono",
+      "to_category": "Delay",
+      "to_family": "Multi-tap и layered delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "SuperTap 6-Taps Mono/Stereo",
+      "to_category": "Delay",
+      "to_family": "Multi-tap и layered delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "SuperTap 6-Taps Stereo",
+      "to_category": "Delay",
+      "to_family": "Multi-tap и layered delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "CLA EchoSphere Mono/Stereo",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "CLA EchoSphere Stereo",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "H-Delay Mono",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "H-Delay Mono/Stereo",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "H-Delay Stereo",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "MannyM Delay Mono/Stereo",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "MannyM Delay Stereo",
+      "to_category": "Delay",
+      "to_family": "Универсальные и character delays",
+      "from_family": "Waves — дилеи"
+    },
+    {
+      "name": "L1 limiter Mono",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L1 limiter Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L1+ Ultramaximizer Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L2 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L2 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L2-SC Mono",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L2-SC Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Spherix Limiter 7.1.2",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Spherix Limiter 7.1.4",
+      "to_category": "Dynamics",
+      "to_family": "Brickwall limiters",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Smack Attack Mono",
+      "to_category": "Dynamics",
+      "to_family": "Broadband transient shaping",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Smack Attack Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Broadband transient shaping",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "TransX Wide Mono",
+      "to_category": "Dynamics",
+      "to_family": "Broadband transient shaping",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "TransX Wide Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Broadband transient shaping",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Magma StressBox Mono",
+      "to_category": "Dynamics",
+      "to_family": "Creative и extreme compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Magma StressBox Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Creative и extreme compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "OneKnob Pumper Mono",
+      "to_category": "Dynamics",
+      "to_family": "Creative и extreme compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "OneKnob Pumper Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Creative и extreme compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "DPR-402 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Diode-bridge и vintage compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "DPR-402 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Diode-bridge и vintage compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "CLA-76 Mono",
+      "to_category": "Dynamics",
+      "to_family": "FET-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "CLA-76 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "FET-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "TransX Multi Mono",
+      "to_category": "Dynamics",
+      "to_family": "Frequency-dependent transient shaping",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "TransX Multi Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Frequency-dependent transient shaping",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 comp-gate Mono",
+      "to_category": "Dynamics",
+      "to_family": "Gate и expander",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 comp-gate Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Gate и expander",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 gate Mono",
+      "to_category": "Dynamics",
+      "to_family": "Gate и expander",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 gate Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Gate и expander",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "PSE Mono",
+      "to_category": "Dynamics",
+      "to_family": "Gate и expander",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "PSE Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Gate и expander",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Bass Rider Live Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Bass Rider Live Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Bass Rider Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Bass Rider Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "IDX Intelligent Dynamics Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "IDX Intelligent Dynamics Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "IDX LIVE Intelligent Dynamics Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "IDX LIVE Intelligent Dynamics Stere",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "MaxxVolume Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "MaxxVolume Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "MV2 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "MV2 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "MV360 5.0",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "MV360 5.1",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "OneKnob Louder Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "OneKnob Louder Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "PlaylistRider Mono",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "PlaylistRider Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Leveling, riders и upward compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3 MultiMaximizer Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3 MultiMaximizer Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3 UltraMaximizer Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3 UltraMaximizer Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3-LL Multi Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3-LL Multi Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3-LL Ultra Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L3-LL Ultra Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L316 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L316 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L360 5.0",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L360 5.1",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L4 Ultramaximizer Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "L4 Ultramaximizer Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband maximizers",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C4 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C4 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C6 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C6 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C6-SideChain Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C6-SideChain Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Equator Live Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Equator Live Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Equator Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Equator Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Resolve Live Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Resolve Live Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Resolve Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Curves Resolve Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "LinMB Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "LinMB Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Silk Vocal Live Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Silk Vocal Live Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Silk Vocal Mono",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Silk Vocal Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Multiband и spectral dynamics",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "CLA-2A Mono",
+      "to_category": "Dynamics",
+      "to_family": "Opto-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "CLA-2A Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Opto-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "CLA-3A Mono",
+      "to_category": "Dynamics",
+      "to_family": "Opto-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "CLA-3A Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Opto-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "API-2500 Mono",
+      "to_category": "Dynamics",
+      "to_family": "VCA и bus-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "API-2500 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "VCA и bus-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "dbx-160 Mono",
+      "to_category": "Dynamics",
+      "to_family": "VCA и bus-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "dbx-160 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "VCA и bus-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "SSLComp Mono",
+      "to_category": "Dynamics",
+      "to_family": "VCA и bus-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "SSLComp Stereo",
+      "to_category": "Dynamics",
+      "to_family": "VCA и bus-компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Abbey Road RS124 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Abbey Road RS124 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Kramer PIE Mono",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Kramer PIE Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "PuigChild 660 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "PuigChild 670 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "VComp Mono",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "VComp Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Vari-mu и tube compression",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 comp Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 comp Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 comp-sc Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C1 comp-sc Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C360 5.0",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "C360 5.1",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "EMO-D5 Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "EMO-D5 Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "H-Comp Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "H-Comp Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "OneKnob Pressure Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "OneKnob Pressure Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "RCompressor Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "RCompressor Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Renaissance Axx Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Renaissance Axx Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "RVox Mono",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "RVox Stereo",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Spherix Compressor 7.1.2",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "Spherix Compressor 7.1.4",
+      "to_category": "Dynamics",
+      "to_family": "Чистые и универсальные компрессоры",
+      "from_family": "Waves — динамика"
+    },
+    {
+      "name": "API-550A Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "API и proportional-Q EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "API-550A Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "API и proportional-Q EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "API-550B Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "API и proportional-Q EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "API-550B Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "API и proportional-Q EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "API-560 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "API и proportional-Q EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "API-560 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "API и proportional-Q EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Abbey Road The King's Microphones M",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Air, presence и high-frequency tone",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Abbey Road The King's Microphones S",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Air, presence и high-frequency tone",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "OneKnob Brighter Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Air, presence и high-frequency tone",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "OneKnob Brighter Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Air, presence и high-frequency tone",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "LinEQ Broadband Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Linear-phase и mastering EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "LinEQ Broadband Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Linear-phase и mastering EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "LinEQ Lowband Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Linear-phase и mastering EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "LinEQ Lowband Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Linear-phase и mastering EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "TRACT LinPhase Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Linear-phase и mastering EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "TRACT LinPhase Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Linear-phase и mastering EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Scheps 73 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Scheps 73 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "SSLEQ Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "SSLEQ Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "VEQ3 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "VEQ3 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "VEQ4 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "VEQ4 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Neve и British EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Abbey Road RS56 Passive EQ Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Pultec и passive EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Abbey Road RS56 Passive EQ Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Pultec и passive EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "PuigTec EQP1A Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Pultec и passive EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "PuigTec EQP1A Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Pultec и passive EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "PuigTec MEQ5 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Pultec и passive EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "PuigTec MEQ5 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Pultec и passive EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "OneKnob Filter Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Фильтры и resonators",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "OneKnob Filter Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Фильтры и resonators",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Curves AQ Live Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Curves AQ Live Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Curves AQ Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Curves AQ Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "EMO-F2 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "EMO-F2 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "EMO-Q4 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "EMO-Q4 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "F6 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "F6 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "F6-RTA Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "F6-RTA Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "GEQ Classic Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "GEQ Classic Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "GEQ Modern Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "GEQ Modern Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "H-EQ Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "H-EQ Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "H-EQ-Light Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "H-EQ-Light Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "MannyM EQ Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "MannyM EQ Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q-Capture Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q-Clone Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q-Clone Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q1 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q1 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q10 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q10 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q2 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q2 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q3 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q3 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q4 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q4 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q6 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q6 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q8 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Q8 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "REQ 2 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "REQ 2 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "REQ 4 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "REQ 4 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "REQ 6 Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "REQ 6 Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "TRACT Mono",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "TRACT Stereo",
+      "to_category": "EQ и tone shaping",
+      "to_family": "Чистый parametric и dynamic EQ",
+      "from_family": "Waves — эквалайзеры"
+    },
+    {
+      "name": "Voltage Amps Bass Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Bass amps, DI и multiband rigs",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Voltage Amps Bass Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Bass amps, DI и multiband rigs",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Voltage Amps Bass Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Bass amps, DI и multiband rigs",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Amp 2Cab Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Amp Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Amp Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Amp Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Maserati GTi Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Maserati GTi Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "PRS Dallas Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "PRS Dallas Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "PRS V9 Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "PRS V9 Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Voltage Amps Guitar Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Voltage Amps Guitar Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Voltage Amps Guitar Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Clean, crunch и boutique guitar amps",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "PRS Archon Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "High-gain guitar amps и suites",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "PRS Archon Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "High-gain guitar amps и suites",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Solo Tool Rack Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Solo Tool Rack Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 2 Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 2 Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 2 Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 4 Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 4 Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 4 Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 6 Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 6 Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Stomp 6 Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Tool Rack Mono/Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Tool Rack Stereo",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "GTR Tuner Mono",
+      "to_category": "Guitar и bass rigs",
+      "to_family": "Pedals, cabinets и IR",
+      "from_family": "Waves — гитара и бас"
+    },
+    {
+      "name": "Sub Align Mono",
+      "to_category": "Low-end processing",
+      "to_family": "Kick, bass и body processors",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Sub Align Stereo",
+      "to_category": "Low-end processing",
+      "to_family": "Kick, bass и body processors",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Torque Mono",
+      "to_category": "Low-end processing",
+      "to_family": "Kick, bass и body processors",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Torque Stereo",
+      "to_category": "Low-end processing",
+      "to_family": "Kick, bass и body processors",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Torque-Live Mono",
+      "to_category": "Low-end processing",
+      "to_family": "Kick, bass и body processors",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Torque-Live Stereo",
+      "to_category": "Low-end processing",
+      "to_family": "Kick, bass и body processors",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "LFE360 5.1",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "LFE360 Mono",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "LoAir 5.0/5.1",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "LoAir 5.1",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "LoAir Mono",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "LoAir Stereo",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Submarine Mono",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Submarine Stereo",
+      "to_category": "Low-end processing",
+      "to_family": "Subharmonic и psychoacoustic bass",
+      "from_family": "Waves — низ и фундамент"
+    },
+    {
+      "name": "Abbey Road Studio 3 5.1/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Abbey Road Studio 3 7.1/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Abbey Road Studio 3 Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "CLA Nx Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX 5.0/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX 5.1/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX 7.1",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX 7.1/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX Ambisonics Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Nx Ambisonics Quad/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Nx Germano Studios 5.1/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Nx Germano Studios Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX Mono/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Nx Ocean Way Nashville Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "NX Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Monitoring и translation",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Abbey Road TG Meter Bridge Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Abbey Road TG Meter Bridge Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Dorrough Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Dorrough Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Dorrough360 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Dorrough360 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "PAZ- Analyzer Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "PAZ- Frequency Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "PAZ- Frequency Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "PAZ- Meters Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "PAZ- Meters Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "PAZ- Position Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "VU Meter Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "VU Meter Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Meter 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Meter 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Meter Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Meter Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Plus 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Plus 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Plus Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "WLM Plus Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Reference, loudness и spectrum",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 5.0/Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 5.1/Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 7.1/Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 AmbiX-FuMa Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 FuMa-AmbiX Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 Mono/Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "B360 Stereo/Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Feedback Hunter Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Feedback Hunter Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "IDR360 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "IDR360 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 5.0.2",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 5.0.4",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 5.1.2",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 5.1.4",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 6.0",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 6.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.0",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.0.2",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.0.4",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.0.6",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.1.2",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.1.4",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 7.1.6",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 9.0.4",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 9.0.6",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 9.1.4",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper 9.1.6",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper LCR",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper Quad",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Immersive Wrapper Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "InTrigger Live Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "InTrigger Live Mono/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "InTrigger Live Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "InTrigger Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "InTrigger Mono/Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "InTrigger Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Key Detector Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Key Detector Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "M360 Manager 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "M360 Manager 5.0/5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "M360 Manager 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "M360 Mixdown 5.0",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "M360 Mixdown 5.1",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Waves Stream Receive Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Waves Stream Receive Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Waves Stream Send Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Waves Stream Send Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "X-FDBK Mono",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "X-FDBK Stereo",
+      "to_category": "Metering и utility",
+      "to_family": "Workflow и session utilities",
+      "from_family": "Waves — измерители и утилиты"
+    },
+    {
+      "name": "Enigma Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Enigma Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Kaleidoscopes Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Kaleidoscopes Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Kaleidoscopes Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MetaFilter Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MetaFilter Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MetaFilter Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MetaFlanger Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MetaFlanger Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MetaFlanger Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MondoMod Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MondoMod Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "MondoMod Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Chorus, flanger и phaser",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT Live Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT Live Mono/Stere",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT Live Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT2V Live Mono/Ste",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT2V Live Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT2V Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Reel ADT2V Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doubler2 Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doubler2 Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doubler2 Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doubler4 Mono",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doubler4 Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doubler4 Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 Split Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 Split Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 Spread Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 Spread Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 Spread(10) Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 Spread(10) Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 XSplit Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "PS22 XSplit Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Doubling и widening",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Center Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S1 Imager Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S1 MS Matrix Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S1 Shuffler Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Imager 5.0",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Imager 5.1",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Imager Mono/5.0",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Imager Mono/5.1",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Imager Stereo/5.0",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Imager Stereo/5.1",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Panner Mono/5.0",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Panner Mono/5.1",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Panner Stereo/5.0",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "S360 Panner Stereo/5.1",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "UM225 Stereo/5.0",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "UM226 Stereo/5.1",
+      "to_category": "Modulation и stereo",
+      "to_family": "M/S, stereo matrix и mono control",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Brauer Motion Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Tremolo, autopan и rhythmic movement",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Brauer Motion Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Tremolo, autopan и rhythmic movement",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doppler Mono/Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Tremolo, autopan и rhythmic movement",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Doppler Stereo",
+      "to_category": "Modulation и stereo",
+      "to_family": "Tremolo, autopan и rhythmic movement",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "CLA Epic Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "CLA Epic Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb 5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb 5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long 5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long 5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Mono",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Mono/5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Mono/5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Stereo/5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb long Stereo/5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Mono",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Mono/5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Mono/5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Stereo/5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "H-Reverb Stereo/5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "MannyM Reverb Mono",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "MannyM Reverb Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "MannyM Reverb Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "OneKnob Wetter Mono",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "OneKnob Wetter Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "OneKnob Wetter Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "R360 5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "R360 5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "R360 Mono/5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "R360 Mono/5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "R360 Stereo/5.0",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "R360 Stereo/5.1",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "RVerb Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "RVerb Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Space Rider Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Space Rider Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "TrueVerb Mono",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "TrueVerb Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "TrueVerb Stereo",
+      "to_category": "Reverb",
+      "to_family": "Algorithmic reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR-L efficient Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR-L full Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR-L Mono",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR-L Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR1 efficient Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR1 full Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR1 Mono",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR1 Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 discrete Mono/5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 eff discrete 5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 eff discrete 5.1",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 eff discrete Stereo/5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 eff s.field Stereo/5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 sound field 5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 sound field 5.1",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 sound field Mono/5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IR360 sound field Stereo/5.0",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IRLive Mono",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IRLive Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "IRLive Stereo",
+      "to_category": "Reverb",
+      "to_family": "Convolution, rooms и monitoring spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Lofi Space Mono",
+      "to_category": "Reverb",
+      "to_family": "Creative и granular spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Lofi Space Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Creative и granular spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Lofi Space Stereo",
+      "to_category": "Reverb",
+      "to_family": "Creative и granular spaces",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Chambers Mono",
+      "to_category": "Reverb",
+      "to_family": "Plate и chamber reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Chambers Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Plate и chamber reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Chambers Stereo",
+      "to_category": "Reverb",
+      "to_family": "Plate и chamber reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Plates Mono",
+      "to_category": "Reverb",
+      "to_family": "Plate и chamber reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Plates Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Plate и chamber reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Plates Stereo",
+      "to_category": "Reverb",
+      "to_family": "Plate и chamber reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Magma Springs Mono",
+      "to_category": "Reverb",
+      "to_family": "Spring reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Magma Springs Mono/Stereo",
+      "to_category": "Reverb",
+      "to_family": "Spring reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Magma Springs Stereo",
+      "to_category": "Reverb",
+      "to_family": "Spring reverbs",
+      "from_family": "Waves — реверберация"
+    },
+    {
+      "name": "Abbey Road Vinyl Light Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Vinyl Light Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Vinyl Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Abbey Road Vinyl Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — модуляция и стерео"
+    },
+    {
+      "name": "Retro Fi Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Retro Fi Mono/Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Retro Fi Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Cassette и lo-fi",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "NLS Buss Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Console, preamp и analog path",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "NLS Buss Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Console, preamp и analog path",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "NLS Channel Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Console, preamp и analog path",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "NLS Channel Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Console, preamp и analog path",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Aphex Vintage Exciter Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Aphex Vintage Exciter Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "GW ToneCentric Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "GW ToneCentric Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MannyM Tone Shaper Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MannyM Tone Shaper Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Maserati HMX Mono/Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Maserati HMX Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Saphira Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Saphira Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — канальные и мастер-макросы"
+    },
+    {
+      "name": "Vitamin Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Vitamin Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Harmonic enhancers",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MannyM Distortion Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MannyM Distortion Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MDMX Fuzz Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MDMX Fuzz Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MDMX OverDrive Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MDMX OverDrive Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MDMX Screamer Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MDMX Screamer Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MultiMod Rack Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MultiMod Rack Mono/Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "MultiMod Rack Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "OneKnob Driver Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "OneKnob Driver Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Overdrive, distortion и fuzz",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Abbey Road J37 Tape Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Tape machine",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Abbey Road J37 Tape Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Tape machine",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Kramer Tape Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Tape machine",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Kramer Tape Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Tape machine",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Abbey Road Saturator Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Tube и transformer saturation",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Abbey Road Saturator Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Tube и transformer saturation",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Magma BB Tubes Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Tube и transformer saturation",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Magma BB Tubes Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Tube и transformer saturation",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Magma Lil Tube Mono",
+      "to_category": "Saturation и color",
+      "to_family": "Tube и transformer saturation",
+      "from_family": "Waves — сатурация и характер"
+    },
+    {
+      "name": "Magma Lil Tube Stereo",
+      "to_category": "Saturation и color",
+      "to_family": "Tube и transformer saturation",
+      "from_family": "Waves — сатурация и характер"
+    }
+  ]
+}

@@ -64,7 +64,8 @@ async function run() {
   // Подсказка в самом выпадающем списке — до выбора.
   pick('#catFilter', 'Dynamics');
   await wait(40);
-  pick('#famFilter', 'Waves — динамика');
+  const shelfFam = DB.families.find((f) => f.category === 'Dynamics' && f.name.includes(' — ')).name;
+  pick('#famFilter', shelfFam);
   await wait(60);
   panel = d.querySelector('.explain');
   ok(!!panel && /полка производителя/.test(panel.textContent), 'полка производителя не подписана как полка');
