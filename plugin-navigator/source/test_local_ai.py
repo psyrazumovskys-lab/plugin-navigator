@@ -223,7 +223,6 @@ for marker in (
     "reasoning_effort",
     # 3.1.0-3.2.0: каталог пополнен авто-карточками из отчёта Cubase.
     "Ручки и стартовые значения по задачам",
-    "Одна линейка:",
 ):
     assert marker in SOURCE and marker in HTML, marker
 # 3.2.1: фирменный значок приложения (favicon в HTML, иконка окна, иконка EXE).

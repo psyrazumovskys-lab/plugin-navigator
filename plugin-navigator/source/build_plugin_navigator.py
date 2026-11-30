@@ -21,7 +21,7 @@ from vendor_uses import VENDOR_USES
 from card_copy_overrides import CARD_COPY_OVERRIDES, GUIDE_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.34.0'
+APP_VERSION='3.35.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -30,7 +30,10 @@ DATA_OUT=ROOT/'plugin_navigator_database.json'
 SECONDARY_SRC=ROOT/'secondary_placements.json'
 EXPLAIN_SRC=ROOT/'family_explanations_ru.json'
 SHELF_MAP_SRC=ROOT/'waves_shelf_map.json'
-SHELF_MAPS=[ROOT/'waves_shelf_map.json', ROOT/'pa_shelf_map.json', ROOT/'steinberg_shelf_map.json']
+SHELF_MAPS=[ROOT/'waves_shelf_map.json', ROOT/'pa_shelf_map.json', ROOT/'steinberg_shelf_map.json',
+           ROOT/'voxengo_shelf_map.json', ROOT/'arturia_shelf_map.json', ROOT/'izotope_shelf_map.json',
+           ROOT/'tbproaudio_shelf_map.json', ROOT/'bogren_shelf_map.json', ROOT/'neuraldsp_shelf_map.json',
+           ROOT/'last_shelves_map.json']
 WIN_HTML=ROOT/'Plugin_Navigator_Windows_Source'/'resources'/'index.html'
 VALUES_RU=json.loads((ROOT/'values_ru.json').read_text(encoding='utf-8'))
 SKELETONS=json.loads((ROOT/'chain_skeletons.json').read_text(encoding='utf-8'))

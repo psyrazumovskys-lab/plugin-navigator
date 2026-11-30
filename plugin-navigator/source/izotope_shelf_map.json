@@ -1,0 +1,203 @@
+{
+ "version": "3.34.0",
+ "placements": [
+  {
+   "name": "Ozone 12",
+   "to_category": "Channel strips и macros",
+   "to_family": "Bus и mastering finishers",
+   "from_family": "iZotope — канальные и мастер-макросы"
+  },
+  {
+   "name": "Ozone 12 Master Rebalance",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Stem separation и drum production",
+   "from_family": "iZotope — канальные и мастер-макросы"
+  },
+  {
+   "name": "Neutron 5 Clipper",
+   "to_category": "Dynamics",
+   "to_family": "Clippers",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Neutron 5 Density",
+   "to_category": "Dynamics",
+   "to_family": "Leveling, riders и upward compression",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Neutron 5 Phase",
+   "to_category": "Modulation и stereo",
+   "to_family": "Phase и time alignment",
+   "from_family": "iZotope — очистка и реставрация"
+  },
+  {
+   "name": "Neutron 5 Compressor",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Neutron 5 Gate",
+   "to_category": "Dynamics",
+   "to_family": "Gate и expander",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Neutron 5 Transient Shaper",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Dynamic EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Dynamics",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Impact",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Maximizer",
+   "to_category": "Dynamics",
+   "to_family": "Multiband maximizers",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Unlimiter",
+   "to_category": "Dynamics",
+   "to_family": "Creative и extreme compression",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Vintage Compressor",
+   "to_category": "Dynamics",
+   "to_family": "Diode-bridge и vintage compression",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Vintage Limiter",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "iZotope — динамика"
+  },
+  {
+   "name": "Ozone 12 Vintage Tape",
+   "to_category": "Saturation и color",
+   "to_family": "Tape machine",
+   "from_family": "iZotope — сатурация и характер"
+  },
+  {
+   "name": "Tonal Balance Control 3",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "iZotope — измерители и утилиты"
+  },
+  {
+   "name": "Neutron 5",
+   "to_category": "Channel strips и macros",
+   "to_family": "Современные универсальные strips",
+   "from_family": "iZotope — канальные и мастер-макросы"
+  },
+  {
+   "name": "Neutron 5 Equalizer",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Neutron 5 Sculptor",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Neutron 5 Unmask",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Neutron 5 Visual Mixer",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "iZotope — измерители и утилиты"
+  },
+  {
+   "name": "Ozone 12 Bass Control",
+   "to_category": "Low-end processing",
+   "to_family": "Kick, bass и body processors",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Clarity",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Air, presence и high-frequency tone",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Equalizer",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Low End Focus",
+   "to_category": "Low-end processing",
+   "to_family": "Kick, bass и body processors",
+   "from_family": "iZotope — низ и фундамент"
+  },
+  {
+   "name": "Ozone 12 Match EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Linear-phase и mastering EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Stabilizer",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Stem EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Vintage EQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "iZotope — эквалайзеры"
+  },
+  {
+   "name": "Ozone 12 Imager",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "iZotope — модуляция и стерео"
+  },
+  {
+   "name": "Neutron 5 Exciter",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "iZotope — сатурация и характер"
+  },
+  {
+   "name": "Ozone 12 Exciter",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "iZotope — сатурация и характер"
+  }
+ ]
+}

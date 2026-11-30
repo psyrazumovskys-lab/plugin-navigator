@@ -1,0 +1,281 @@
+{
+ "version": "3.34.0",
+ "placements": [
+  {
+   "name": "Elephant",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Latency Delay",
+   "to_category": "Modulation и stereo",
+   "to_family": "Phase и time alignment",
+   "from_family": "Voxengo — дилеи"
+  },
+  {
+   "name": "Sound Delay",
+   "to_category": "Modulation и stereo",
+   "to_family": "Phase и time alignment",
+   "from_family": "Voxengo — дилеи"
+  },
+  {
+   "name": "Tempo Delay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Voxengo — дилеи"
+  },
+  {
+   "name": "Crunchessor",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Deft Compressor",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Drumformer",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "EBusLim",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "LF Max Punch",
+   "to_category": "Low-end processing",
+   "to_family": "Kick, bass и body processors",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Marquis Compressor",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Peakbuster",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Polysquasher 3",
+   "to_category": "Dynamics",
+   "to_family": "Precision mastering compression",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Soniformer",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "TransGainer",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "Voxformer",
+   "to_category": "Channel strips и macros",
+   "to_family": "Vocal chains",
+   "from_family": "Voxengo — динамика"
+  },
+  {
+   "name": "CurveEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Linear-phase и mastering EQ",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "GlissEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "HarmoniEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "Marvel GEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "Overtone GEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "PrimeEQ",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Linear-phase и mastering EQ",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "TEOTE",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "TEQ-421",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Voxengo — эквалайзеры"
+  },
+  {
+   "name": "AnSpec",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "Beeper",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "BMS",
+   "to_category": "Metering и utility",
+   "to_family": "Monitoring и translation",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "Correlometer",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "PHA-979",
+   "to_category": "Modulation и stereo",
+   "to_family": "Phase и time alignment",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "SPAN",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "SPAN Plus",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Voxengo — измерители и утилиты"
+  },
+  {
+   "name": "MSED",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Voxengo — модуляция и стерео"
+  },
+  {
+   "name": "Shumovick",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Cinematic и lo-fi transformations",
+   "from_family": "Voxengo — модуляция и стерео"
+  },
+  {
+   "name": "Spatifier",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Voxengo — модуляция и стерео"
+  },
+  {
+   "name": "Stereo Touch",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Voxengo — модуляция и стерео"
+  },
+  {
+   "name": "Water Chorus",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Voxengo — модуляция и стерео"
+  },
+  {
+   "name": "OldSkoolVerb",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Voxengo — реверберация"
+  },
+  {
+   "name": "OldSkoolVerb Plus",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Voxengo — реверберация"
+  },
+  {
+   "name": "Sobor",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Voxengo — реверберация"
+  },
+  {
+   "name": "Boogex",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Voxengo — гитара и бас"
+  },
+  {
+   "name": "CRTIV Tape Bus",
+   "to_category": "Saturation и color",
+   "to_family": "Tape machine",
+   "from_family": "Voxengo — сатурация и характер"
+  },
+  {
+   "name": "OVC-128",
+   "to_category": "Dynamics",
+   "to_family": "Clippers",
+   "from_family": "Voxengo — сатурация и характер"
+  },
+  {
+   "name": "Powershaper",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Voxengo — сатурация и характер"
+  },
+  {
+   "name": "Shinechilla",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "Voxengo — сатурация и характер"
+  },
+  {
+   "name": "Tube Amp",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Voxengo — гитара и бас"
+  },
+  {
+   "name": "VariSaturator",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Voxengo — сатурация и характер"
+  },
+  {
+   "name": "Warmifier",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Voxengo — сатурация и характер"
+  }
+ ]
+}

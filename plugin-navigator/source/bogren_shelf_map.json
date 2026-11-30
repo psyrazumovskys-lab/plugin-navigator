@@ -1,0 +1,113 @@
+{
+ "version": "3.34.0",
+ "placements": [
+  {
+   "name": "Ampknob - BDE 120",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BDH 5169",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BDH 66o6 Plus",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BDH III",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BDM 410 JVH",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BDM 75",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BDM 800 Badboy",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - BH4",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - MLC S_Zero 100",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "AmpKnob - RevC",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - Trivium Lead",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Ampknob - Trivium Rhythm",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "BassKnob - STD",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "Bassknob - Trivium",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "IRDX Core",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Pedals, cabinets и IR",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "IRDX Studio",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Pedals, cabinets и IR",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "MLC S_Zero 100",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  },
+  {
+   "name": "MLC S_Zero 93",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Bogren Digital — гитара и бас"
+  }
+ ]
+}

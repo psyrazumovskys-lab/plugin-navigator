@@ -1,0 +1,59 @@
+{
+ "version": "3.34.0",
+ "placements": [
+  {
+   "name": "Soldano SLO-100 X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Archetype Rabea X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Parallax X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Archetype Misha Mansoor X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Archetype Nolly X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Archetype Petrucci X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Archetype Tim Henson X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Fortin Nameless Suite X",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Neural DSP — гитара и бас"
+  },
+  {
+   "name": "Mantra",
+   "to_category": "Channel strips и macros",
+   "to_family": "Vocal chains",
+   "from_family": "Neural DSP — канальные и мастер-макросы"
+  }
+ ]
+}

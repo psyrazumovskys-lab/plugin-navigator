@@ -66,7 +66,7 @@ assert DB["coverage"]["catalogCards"] == 1883
 assert DB["coverage"]["plainCards"] == 1883
 assert DB["coverage"]["markers"] == 1883
 assert DB["coverage"]["officialExactProductPages"] == 688
-assert DB["coverage"]["families"] == 134
+assert DB["coverage"]["families"] == 70
 print(json.dumps({
     "status": "PASS",
     "products": len(expected),

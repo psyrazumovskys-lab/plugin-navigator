@@ -1,24 +1,23 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.34.0",
+  "version": "3.35.0",
   "released": "2026-10-17",
   "notes": [
-    "Поиск больше не сваливает всё в одну кучу: сначала совпадения по названию, фирме, семейству и типу обработки; совпадения только в описании уходят в свёрнутый блок «Ещё N по описанию»",
-    "Запрос «adaptive» теперь даёт ADAPTIVERB и SUBSPACE, а не 16 ревербераторов, где слово встретилось в тексте карточки",
-    "Многословные запросы требуют совпадения всех слов в главных полях — «waves h-reverb» больше не показывает всю линейку Waves",
-    "92 плагина Steinberg разложены по 37 смысловым семействам: полки «динамика», «эквалайзеры», «модуляция» больше не подменяют тип обработки",
-    "Проверено по справочнику Cubase: Raiser — лимитер, Squasher — многополосный компрессор, MixerDelay — выравнивание времени, Octaver — гитарная педаль",
-    "Вендорских полок стало 64: семейств 134 вместо 145",
-    "1883 плагина, 134 семейства, 33 источника, 114 цепочек, 22 этапа"
+    "Этап 4 завершён: вендорских полок больше нет — все 1883 плагина разложены по 70 смысловым семействам",
+    "Категории теперь означают только тип обработки: «Steinberg — динамика», «Arturia — эквалайзеры» и подобные полки исчезли",
+    "169 плагинов Voxengo, Arturia, iZotope, TBProAudio, Bogren Digital и Neural DSP разобраны по мануалам и описаниям продуктов",
+    "Последние 48 плагинов из 31 маленькой полки (Valhalla, SoundToys, Overloud, Mastering the Mix и другие) тоже разложены по смыслу",
+    "Проверено: Soniformer — спектральный многополосный компрессор, TEQ-421 — tone-EQ, SLM2V2 — лимитер, ISOL8 — мониторинг, IRDX — динамика динамика, Mantra — вокальный канал-стрип",
+    "Итог: 1883 плагина, 70 семейств, 13 категорий, 33 источника, 114 цепочек, 22 этапа"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.34.0_Windows_x64.zip",
-      "size": 8139270,
-      "sha256": "c7d24269945219e31cecd6314eaedd8503e027666bb99b57d38232609a720aae",
-      "url": "https://drive.google.com/uc?export=download&id=1QTeyD8BckZqJQZlEXd4mPo2X54E61Oh6"
+      "name": "Plugin_Navigator_Full_v3.35.0_Windows_x64.zip",
+      "size": 8129027,
+      "sha256": "696f660e7aef1820ba88bc07f7a923f8d02b1b56603dc78749747eb074d279ce",
+      "url": "https://drive.google.com/uc?export=download&id=1PvVuOxdpf9_2eJyK2yv9-OrStV1jssLv"
     }
   },
   "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
@@ -30,10 +29,10 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.34.0_macOS_universal.zip",
-      "size": 8901083,
-      "sha256": "e78186c4602ed3ac3c0f64817b0c97f16fb0f05eb94a227191476919d29cad02",
-      "url": "https://drive.google.com/uc?export=download&id=19cZMJAAvmvOaZ-lwbwf9kVBVbsiRrmFV"
+      "name": "Plugin_Navigator_Full_v3.35.0_macOS_universal.zip",
+      "size": 8890745,
+      "sha256": "6ffc165beea0f4588502bc187ff9f3785afba2efc36d558926942e4947cef7ea",
+      "url": "https://drive.google.com/uc?export=download&id=1inGKs2bcXDmvCb9lPVVllhPcUVEsF4j1"
     },
     "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
     "launcher": {
@@ -43,10 +42,10 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.34.0_macOS_launcher.zip",
-        "size": 7017416,
-        "sha256": "ecb6923824353ec8be1ea8aad2c01a9ebcbb1ed0ca4a1a0992e370506ba622ed",
-        "url": "https://drive.google.com/uc?export=download&id=1Ud0BK76Q-UosO5-rMTzgYshyLqLvI0Yy"
+        "name": "Plugin_Navigator_Full_v3.35.0_macOS_launcher.zip",
+        "size": 7006912,
+        "sha256": "697a09a22b09589b17fef6956d7b03f25af1a4c0b96efc0c3c39eed3408a4be9",
+        "url": "https://drive.google.com/uc?export=download&id=1Z_MMG2bprX4YfuprqBxhdLF1aBFwqKy5"
       },
       "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
     }

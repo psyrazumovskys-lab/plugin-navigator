@@ -1,0 +1,149 @@
+{
+ "version": "3.34.0",
+ "placements": [
+  {
+   "name": "FinalLoud3",
+   "to_category": "Channel strips и macros",
+   "to_family": "Bus и mastering finishers",
+   "from_family": "TBProAudio — канальные и мастер-макросы"
+  },
+  {
+   "name": "CS5501V2",
+   "to_category": "Channel strips и macros",
+   "to_family": "Console channel strips",
+   "from_family": "TBProAudio — канальные и мастер-макросы"
+  },
+  {
+   "name": "DynaRide2",
+   "to_category": "Dynamics",
+   "to_family": "Leveling, riders и upward compression",
+   "from_family": "TBProAudio — динамика"
+  },
+  {
+   "name": "GainRider3",
+   "to_category": "Dynamics",
+   "to_family": "Leveling, riders и upward compression",
+   "from_family": "TBProAudio — динамика"
+  },
+  {
+   "name": "Impress3",
+   "to_category": "Dynamics",
+   "to_family": "Чистые и универсальные компрессоры",
+   "from_family": "TBProAudio — динамика"
+  },
+  {
+   "name": "LAxLimit4",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "TBProAudio — динамика"
+  },
+  {
+   "name": "SLM2V2",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "TBProAudio — динамика"
+  },
+  {
+   "name": "dEQ6V4",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "TBProAudio — эквалайзеры"
+  },
+  {
+   "name": "DSEQ3",
+   "to_category": "Cleanup и restoration",
+   "to_family": "De-harsh и spectral repair",
+   "from_family": "TBProAudio — эквалайзеры"
+  },
+  {
+   "name": "Euphonia3",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "TBProAudio — эквалайзеры"
+  },
+  {
+   "name": "gEQ12V4",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "TBProAudio — эквалайзеры"
+  },
+  {
+   "name": "ISOL8",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "TBProAudio — эквалайзеры"
+  },
+  {
+   "name": "sTiltV2",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "TBProAudio — эквалайзеры"
+  },
+  {
+   "name": "ABLM2",
+   "to_category": "Metering и utility",
+   "to_family": "Monitoring и translation",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "AMM2",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "dpMeter5",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "dpMeterXT3",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "mvMeter2",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "TBPAMeter",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "TBPAVolume",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "TBProAudio — измерители и утилиты"
+  },
+  {
+   "name": "ST1V2",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "TBProAudio — модуляция и стерео"
+  },
+  {
+   "name": "TBPAMove",
+   "to_category": "Modulation и stereo",
+   "to_family": "Tremolo, autopan и rhythmic movement",
+   "from_family": "TBProAudio — модуляция и стерео"
+  },
+  {
+   "name": "GSatPlus",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "TBProAudio — сатурация и характер"
+  },
+  {
+   "name": "TBPAClip",
+   "to_category": "Dynamics",
+   "to_family": "Clippers",
+   "from_family": "TBProAudio — сатурация и характер"
+  }
+ ]
+}

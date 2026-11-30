@@ -1,0 +1,293 @@
+{
+ "version": "3.35.0",
+ "placements": [
+  {
+   "name": "Auto-Key 2",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Antares — измерители и утилиты"
+  },
+  {
+   "name": "Auto-Tune Pro",
+   "to_category": "Cleanup и restoration",
+   "to_family": "Pitch correction",
+   "from_family": "Antares — очистка и реставрация"
+  },
+  {
+   "name": "Gateway",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Atkinson Advanced Modeling, LLC — гитара и бас"
+  },
+  {
+   "name": "Cymatics Voxity",
+   "to_category": "Channel strips и macros",
+   "to_family": "Vocal chains",
+   "from_family": "Cymatics — канальные и мастер-макросы"
+  },
+  {
+   "name": "Durban",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Bass amps, DI и multiband rigs",
+   "from_family": "KORG — гитара и бас"
+  },
+  {
+   "name": "Rosario",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "KORG — гитара и бас"
+  },
+  {
+   "name": "Zurich",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Modular и multi-FX",
+   "from_family": "KORG — креативные FX"
+  },
+  {
+   "name": "DynOne3",
+   "to_category": "Dynamics",
+   "to_family": "Multiband и spectral dynamics",
+   "from_family": "Leapwing Audio — динамика"
+  },
+  {
+   "name": "CenterOne",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Leapwing Audio — модуляция и стерео"
+  },
+  {
+   "name": "StageOne2",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Leapwing Audio — модуляция и стерео"
+  },
+  {
+   "name": "FASTERMASTER",
+   "to_category": "Channel strips и macros",
+   "to_family": "Bus и mastering finishers",
+   "from_family": "Mastering the Mix — канальные и мастер-макросы"
+  },
+  {
+   "name": "ANIMATE",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Modular и multi-FX",
+   "from_family": "Mastering the Mix — креативные FX"
+  },
+  {
+   "name": "BASSROOM",
+   "to_category": "Low-end processing",
+   "to_family": "Kick, bass и body processors",
+   "from_family": "Mastering the Mix — эквалайзеры"
+  },
+  {
+   "name": "LIMITER",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Mastering the Mix — динамика"
+  },
+  {
+   "name": "REF SEND",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Mastering the Mix — измерители и утилиты"
+  },
+  {
+   "name": "REFERENCE 3",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Mastering the Mix — измерители и утилиты"
+  },
+  {
+   "name": "STEREOVAULT",
+   "to_category": "Modulation и stereo",
+   "to_family": "M/S, stereo matrix и mono control",
+   "from_family": "Mastering the Mix — модуляция и стерео"
+  },
+  {
+   "name": "FUSER",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Mastering the Mix — эквалайзеры"
+  },
+  {
+   "name": "MIXROOM",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Mastering the Mix — эквалайзеры"
+  },
+  {
+   "name": "RESO",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Чистый parametric и dynamic EQ",
+   "from_family": "Mastering the Mix — эквалайзеры"
+  },
+  {
+   "name": "LEVELS",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Mastering the Mix — измерители и утилиты"
+  },
+  {
+   "name": "Ampbox",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Mercuriall — гитара и бас"
+  },
+  {
+   "name": "Gem FUSE",
+   "to_category": "Saturation и color",
+   "to_family": "Console, preamp и analog path",
+   "from_family": "Overloud — сатурация и характер"
+  },
+  {
+   "name": "Gem Sculptube",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "Overloud — сатурация и характер"
+  },
+  {
+   "name": "Gem ECHOSON",
+   "to_category": "Delay",
+   "to_family": "Multi-tap и layered delays",
+   "from_family": "Overloud — дилеи"
+  },
+  {
+   "name": "Gem OTD-2",
+   "to_category": "Delay",
+   "to_family": "Pitch, granular и lo-fi delays",
+   "from_family": "Overloud — дилеи"
+  },
+  {
+   "name": "Gem Comp G",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Overloud — динамика"
+  },
+  {
+   "name": "Gem Comp160",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Overloud — динамика"
+  },
+  {
+   "name": "Gem EQ495",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Overloud — эквалайзеры"
+  },
+  {
+   "name": "Gem EQP",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Pultec и passive EQ",
+   "from_family": "Overloud — эквалайзеры"
+  },
+  {
+   "name": "TH-U",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "High-gain guitar amps и suites",
+   "from_family": "Overloud — гитара и бас"
+  },
+  {
+   "name": "Gem Modula",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Overloud — модуляция и стерео"
+  },
+  {
+   "name": "Scaler 3 Audio",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Scaler Music — измерители и утилиты"
+  },
+  {
+   "name": "LittleMicroShift",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "SoundToys — модуляция и стерео"
+  },
+  {
+   "name": "LittleRadiator",
+   "to_category": "Saturation и color",
+   "to_family": "Tube и transformer saturation",
+   "from_family": "SoundToys — креативные FX"
+  },
+  {
+   "name": "Soundshed Guitar",
+   "to_category": "Guitar и bass rigs",
+   "to_family": "Clean, crunch и boutique guitar amps",
+   "from_family": "Soundshed — гитара и бас"
+  },
+  {
+   "name": "Toontrack Audio Sender",
+   "to_category": "Metering и utility",
+   "to_family": "Workflow и session utilities",
+   "from_family": "Toontrack — измерители и утилиты"
+  },
+  {
+   "name": "ValhallaPlate",
+   "to_category": "Reverb",
+   "to_family": "Plate и chamber reverbs",
+   "from_family": "Valhalla DSP, LLC — реверберация"
+  },
+  {
+   "name": "ValhallaSupermassive",
+   "to_category": "Reverb",
+   "to_family": "Creative и granular spaces",
+   "from_family": "Valhalla DSP, LLC — реверберация"
+  },
+  {
+   "name": "ValhallaUberMod",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Valhalla DSP, LLC — дилеи"
+  },
+  {
+   "name": "ValhallaDelay",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Valhalla DSP, LLC — дилеи"
+  },
+  {
+   "name": "ValhallaFreqEcho",
+   "to_category": "Delay",
+   "to_family": "Pitch, granular и lo-fi delays",
+   "from_family": "Valhalla DSP, LLC — дилеи"
+  },
+  {
+   "name": "ValhallaSpaceModulator",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Valhalla DSP, LLC — модуляция и стерео"
+  },
+  {
+   "name": "ValhallaRoom",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Valhalla DSP, LLC — реверберация"
+  },
+  {
+   "name": "ValhallaShimmer",
+   "to_category": "Reverb",
+   "to_family": "Creative и granular spaces",
+   "from_family": "Valhalla DSP, LLC — реверберация"
+  },
+  {
+   "name": "ValhallaVintageVerb",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Valhalla DSP, LLC — реверберация"
+  },
+  {
+   "name": "Serum 2 FX",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Modular и multi-FX",
+   "from_family": "Xfer Records — креативные FX"
+  },
+  {
+   "name": "Youlean Loudness Meter 2",
+   "to_category": "Metering и utility",
+   "to_family": "Reference, loudness и spectrum",
+   "from_family": "Youlean — измерители и утилиты"
+  }
+ ]
+}

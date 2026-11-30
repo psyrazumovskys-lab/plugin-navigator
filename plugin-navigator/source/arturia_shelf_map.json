@@ -1,0 +1,239 @@
+{
+ "version": "3.34.0",
+ "placements": [
+  {
+   "name": "Bus FORCE",
+   "to_category": "Channel strips и macros",
+   "to_family": "Современные универсальные strips",
+   "from_family": "Arturia — канальные и мастер-макросы"
+  },
+  {
+   "name": "Filter M12",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Filter MINI",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Filter MS-20",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Filter SEM",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Фильтры и resonators",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Delay BRIGADE",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Arturia — дилеи"
+  },
+  {
+   "name": "Delay ETERNITY",
+   "to_category": "Delay",
+   "to_family": "Универсальные и character delays",
+   "from_family": "Arturia — дилеи"
+  },
+  {
+   "name": "Delay TAPE-201",
+   "to_category": "Delay",
+   "to_family": "Pitch, granular и lo-fi delays",
+   "from_family": "Arturia — дилеи"
+  },
+  {
+   "name": "Comp FET-76",
+   "to_category": "Dynamics",
+   "to_family": "FET-компрессоры",
+   "from_family": "Arturia — динамика"
+  },
+  {
+   "name": "Bus PEAK",
+   "to_category": "Dynamics",
+   "to_family": "Brickwall limiters",
+   "from_family": "Arturia — динамика"
+  },
+  {
+   "name": "Comp DIODE-609",
+   "to_category": "Dynamics",
+   "to_family": "Diode-bridge и vintage compression",
+   "from_family": "Arturia — динамика"
+  },
+  {
+   "name": "Comp TUBE-STA",
+   "to_category": "Dynamics",
+   "to_family": "Vari-mu и tube compression",
+   "from_family": "Arturia — динамика"
+  },
+  {
+   "name": "Comp VCA-65",
+   "to_category": "Dynamics",
+   "to_family": "VCA и bus-компрессоры",
+   "from_family": "Arturia — динамика"
+  },
+  {
+   "name": "EQ SITRAL-295",
+   "to_category": "EQ и tone shaping",
+   "to_family": "Shelving, BAX и broad tone",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Pre 1973",
+   "to_category": "Saturation и color",
+   "to_family": "Console, preamp и analog path",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Pre TridA",
+   "to_category": "Saturation и color",
+   "to_family": "Console, preamp и analog path",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Pre V76",
+   "to_category": "Saturation и color",
+   "to_family": "Console, preamp и analog path",
+   "from_family": "Arturia — эквалайзеры"
+  },
+  {
+   "name": "Bus TRANSIENT",
+   "to_category": "Dynamics",
+   "to_family": "Broadband transient shaping",
+   "from_family": "Arturia — динамика"
+  },
+  {
+   "name": "Efx FRAGMENTS",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Spectral, granular и glitch",
+   "from_family": "Arturia — креативные FX"
+  },
+  {
+   "name": "Efx MOTIONS",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Modular и multi-FX",
+   "from_family": "Arturia — креативные FX"
+  },
+  {
+   "name": "Mix DRUMS",
+   "to_category": "Channel strips и macros",
+   "to_family": "Drum, kick и snare macros",
+   "from_family": "Arturia — канальные и мастер-макросы"
+  },
+  {
+   "name": "Pitch SHIFTER-910",
+   "to_category": "Creative FX и sound design",
+   "to_family": "Vocal pitch, formant и resynthesis",
+   "from_family": "Arturia — креативные FX"
+  },
+  {
+   "name": "Tape J-37",
+   "to_category": "Saturation и color",
+   "to_family": "Tape machine",
+   "from_family": "Arturia — сатурация и характер"
+  },
+  {
+   "name": "Chorus DIMENSION-D",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Arturia — модуляция и стерео"
+  },
+  {
+   "name": "Chorus JUN-6",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Arturia — модуляция и стерео"
+  },
+  {
+   "name": "Efx REFRACT",
+   "to_category": "Modulation и stereo",
+   "to_family": "Doubling и widening",
+   "from_family": "Arturia — модуляция и стерео"
+  },
+  {
+   "name": "Flanger BL-20",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Arturia — модуляция и стерео"
+  },
+  {
+   "name": "Phaser BI-TRON",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Arturia — модуляция и стерео"
+  },
+  {
+   "name": "Rotary CLS-222",
+   "to_category": "Modulation и stereo",
+   "to_family": "Chorus, flanger и phaser",
+   "from_family": "Arturia — модуляция и стерео"
+  },
+  {
+   "name": "Efx AMBIENT",
+   "to_category": "Reverb",
+   "to_family": "Creative и granular spaces",
+   "from_family": "Arturia — реверберация"
+  },
+  {
+   "name": "Rev INTENSITY",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Arturia — реверберация"
+  },
+  {
+   "name": "Rev LX-24",
+   "to_category": "Reverb",
+   "to_family": "Algorithmic reverbs",
+   "from_family": "Arturia — реверберация"
+  },
+  {
+   "name": "Rev PLATE-140",
+   "to_category": "Reverb",
+   "to_family": "Plate и chamber reverbs",
+   "from_family": "Arturia — реверберация"
+  },
+  {
+   "name": "Rev SPRING-636",
+   "to_category": "Reverb",
+   "to_family": "Spring reverbs",
+   "from_family": "Arturia — реверберация"
+  },
+  {
+   "name": "Bus EXCITER-104",
+   "to_category": "Saturation и color",
+   "to_family": "Harmonic enhancers",
+   "from_family": "Arturia — сатурация и характер"
+  },
+  {
+   "name": "Dist COLDFIRE",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Arturia — сатурация и характер"
+  },
+  {
+   "name": "Dist OPAMP-21",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Arturia — сатурация и характер"
+  },
+  {
+   "name": "Dist TUBE-CULTURE",
+   "to_category": "Saturation и color",
+   "to_family": "Overdrive, distortion и fuzz",
+   "from_family": "Arturia — сатурация и характер"
+  },
+  {
+   "name": "Tape MELLO-FI",
+   "to_category": "Saturation и color",
+   "to_family": "Cassette и lo-fi",
+   "from_family": "Arturia — сатурация и характер"
+  }
+ ]
+}

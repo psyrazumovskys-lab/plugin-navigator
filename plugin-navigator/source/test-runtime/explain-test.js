@@ -61,15 +61,12 @@ async function run() {
     ok(/оптическ/i.test(text), 'в тексте opto нет объяснения оптического элемента');
   }
 
-  // Подсказка в самом выпадающем списке — до выбора.
+  // 3.35.0: вендорских полок больше нет — все семейства смысловые.
   pick('#catFilter', 'Dynamics');
   await wait(40);
-  const shelfFam = DB.families.find((f) => f.category === 'Dynamics' && f.name.includes(' — ')).name;
-  pick('#famFilter', shelfFam);
-  await wait(60);
-  panel = d.querySelector('.explain');
-  ok(!!panel && /полка производителя/.test(panel.textContent), 'полка производителя не подписана как полка');
-  ok(!!panel && /Не тип обработки/.test(panel.textContent), 'полка не объясняет, что это не тип');
+  ok(!DB.families.some((f) => f.name.includes(' — ')), 'остались вендорские полки');
+  const groups = [...d.querySelectorAll('#famFilter optgroup')].map((g) => g.label);
+  ok(!groups.includes('Полки производителей'), 'группа «Полки производителей» всё ещё показана');
 
   const opt = [...d.querySelectorAll('#famFilter option')].find((o) => o.value === 'Opto-компрессоры');
   ok(!!opt && !!opt.getAttribute('title'), 'у опции семейства нет title-подсказки');
