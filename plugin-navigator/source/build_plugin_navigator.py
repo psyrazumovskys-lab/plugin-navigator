@@ -16,12 +16,14 @@ from black_salt_catalog import BLACK_SALT_PLUGINS, BLACK_SALT_USES, BLACK_SALT_S
 from installed_2026_catalog import INSTALLED_PLUGINS, INSTALLED_STARTERS, INSTALLED_USES
 from new_effects_catalog import (NEW_EFFECTS_PLUGINS, NEW_EFFECTS_FAMILIES, NEW_EFFECTS_USES,
                                  NEW_EFFECTS_STARTERS)
+from favorites_2026_catalog import (FAVORITES_PLUGINS, FAVORITES_STARTERS,
+                                     FAVORITES_USES)
 from mix_order import attach_mix_order, MIX_ORDER_GUIDE
 from vendor_uses import VENDOR_USES
 from card_copy_overrides import CARD_COPY_OVERRIDES, GUIDE_COPY_OVERRIDES
 
 ROOT=Path(__file__).resolve().parent
-APP_VERSION='3.35.0'
+APP_VERSION='3.36.0'
 SOURCE=ROOT/'plugin_usage_semantic_hybrid_corrected.xlsx'
 DIST=ROOT.parent/'current'  # готовые файлы собираются в plugin-navigator/current
 OUTPUT=DIST/'Plugin_Navigator_Full.html'
@@ -167,6 +169,14 @@ for _ne in NEW_EFFECTS_PLUGINS:
     plugins.append(dict(_ne))
     plugin_names.add(_ne['name'])
     plugin_by_name[_ne['name']]=plugins[-1]
+
+# The user's 151-name favourites list, 3.36.0: 28 effects that had no card.
+for _fav in FAVORITES_PLUGINS:
+    if _fav['name'] in plugin_by_name:
+        continue
+    plugins.append(dict(_fav))
+    plugin_names.add(_fav['name'])
+    plugin_by_name[_fav['name']]=plugins[-1]
 
 # ---------- Read family overview ----------
 families=[]
@@ -661,6 +671,7 @@ EXTRA_PLUGIN_USES.update(BLACK_ROOSTER_USES)
 EXTRA_PLUGIN_USES.update(BLACK_SALT_USES)
 EXTRA_PLUGIN_USES.update(INSTALLED_USES)
 EXTRA_PLUGIN_USES.update(NEW_EFFECTS_USES)
+EXTRA_PLUGIN_USES.update(FAVORITES_USES)
 for name,uses in EXTRA_PLUGIN_USES.items():
     assert name in plugin_by_name,name
     for source,task_name in uses:
@@ -925,12 +936,14 @@ from vendor_expansion_data import VENDOR_STARTERS
 from black_rooster_catalog import BLACK_ROOSTER_STARTERS
 from black_salt_catalog import BLACK_SALT_STARTERS
 from new_effects_catalog import NEW_EFFECTS_STARTERS
+from favorites_2026_catalog import FAVORITES_STARTERS
 for _p in plugins:
     _starter=(ACOUSTICA_STARTERS.get(_p['name']) or AUDIOPUNKS_STARTERS.get(_p['name'])
               or ZYNAPTIQ_STARTERS.get(_p['name']) or STYX_STARTERS.get(_p['name'])
               or MMEDIA_STARTERS.get(_p['name']) or BLUECAT_STARTERS.get(_p['name'])
               or VENDOR_STARTERS.get(_p['name']) or BLACK_ROOSTER_STARTERS.get(_p['name'])
               or BLACK_SALT_STARTERS.get(_p['name']) or NEW_EFFECTS_STARTERS.get(_p['name'])
+              or FAVORITES_STARTERS.get(_p['name'])
               or INSTALLED_STARTERS.get(_p['name']))
     if not _starter:
         continue

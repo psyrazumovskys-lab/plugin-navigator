@@ -48,12 +48,12 @@ def find_base_zip(current: str) -> Path:
 
 
 UPDATE_NOTES = [
-    "Этап 4 завершён: вендорских полок больше нет — все 1883 плагина разложены по 70 смысловым семействам",
-    "Категории теперь означают только тип обработки: «Steinberg — динамика», «Arturia — эквалайзеры» и подобные полки исчезли",
-    "169 плагинов Voxengo, Arturia, iZotope, TBProAudio, Bogren Digital и Neural DSP разобраны по мануалам и описаниям продуктов",
-    "Последние 48 плагинов из 31 маленькой полки (Valhalla, SoundToys, Overloud, Mastering the Mix и другие) тоже разложены по смыслу",
-    "Проверено: Soniformer — спектральный многополосный компрессор, TEQ-421 — tone-EQ, SLM2V2 — лимитер, ISOL8 — мониторинг, IRDX — динамика динамика, Mantra — вокальный канал-стрип",
-    "Итог: 1883 плагина, 70 семейств, 13 категорий, 33 источника, 114 цепочек, 22 этапа",
+    "28 карточек из вашего списка любимых плагинов: 15 модулей iZotope RX 12 и 13 продуктов Sonible, Soundtheory, oeksound, Leapwing, Kazrog, TUVI Audio и Synchro Arts",
+    "RX 12 добавлен отдельными модулями: De-click, De-crackle, De-clip, De-hum, De-ess, De-plosive, De-bleed, Breath Control, Mouth De-click, Voice De-noise, De-reverb, Dialogue Isolate, Music Rebalance, Guitar De-noise и Repair Assistant",
+    "Новые карточки: smart:EQ 4, smart:limit, smart:reverb 2, true:balance, Gullfoss, Gullfoss Master, soothe2, spiff, LimitOne, UltraVox 2, True Iron, TUVI Multiband Harmonic Enhancer и VocAlign",
+    "Каждая карточка сверена с официальной документацией: назначение, названия ручек, стартовые настройки и место в цепочке",
+    "Инструменты (Kontakt 8, Serum 2, Vital, Analog Lab V, EZkeys, SE-CHOIIR, Falcon, UVI Player, Superior Drummer 3) и плеер моделей TONE3000 в навигатор не добавлялись — он про обработку",
+    "Итог: 1911 плагинов, 70 семейств, 13 категорий, 33 источника, 114 цепочек, 22 этапа",
 ]
 
 
@@ -194,7 +194,7 @@ def main() -> int:
 - новый пункт чеклиста «Темп»: BPM до плагинов, запись в сессию;
 - калькулятор задержек от темпа (1/4, 1/8, точка, триоль, 1/16);
 - тап по доле и сохранение BPM в резервной копии данных;
-- 1883 плагинов, 168 семейств, 33 источника, 114 цепочек, 22 этапа.\n\n"""
+- 1911 плагинов, 70 семейств, 33 источника, 114 цепочек, 22 этапа.\n\n"""
         inner_checks = f"{exe_hash}  {exe_name}\n{html_hash}  {html.name} (embedded)\n"
         third_party_licenses = (
             "NEUTRALINOJS\n============\n".encode()

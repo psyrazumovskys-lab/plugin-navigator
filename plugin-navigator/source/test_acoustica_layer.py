@@ -54,11 +54,11 @@ for src in ACOUSTICA_PLUGINS:
 
 assert controls == 214, controls
 assert settings == 120, settings
-assert DB["coverage"]["plugins"] == 1883
-assert DB["coverage"]["catalogCards"] == 1883
-assert DB["coverage"]["plainCards"] == 1883
-assert DB["coverage"]["markers"] == 1883
-assert DB["coverage"]["officialExactProductPages"] == 688
+assert DB["coverage"]["plugins"] == 1911
+assert DB["coverage"]["catalogCards"] == 1911
+assert DB["coverage"]["plainCards"] == 1911
+assert DB["coverage"]["markers"] == 1911
+assert DB["coverage"]["officialExactProductPages"] == 716
 assert DB["coverage"]["officialVendorManualHubs"] == 16
 print(json.dumps({
     "status": "PASS",

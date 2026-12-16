@@ -100,11 +100,11 @@ for name in ADDED:
     assert 2 <= len(uses) <= 6, (name, len(uses))
     assert any(not use['primary'] for use in uses), name
 
-assert DB['coverage']['plugins'] == 1883
-assert DB['coverage']['plainCards'] == 1883
-assert DB['coverage']['markers'] == 1883
+assert DB['coverage']['plugins'] == 1911
+assert DB['coverage']['plainCards'] == 1911
+assert DB['coverage']['markers'] == 1911
 import re as _re
 _APP_VERSION = _re.search(r"APP_VERSION='([0-9.]+)'", Path(__file__).with_name('build_plugin_navigator.py').read_text(encoding='utf-8')).group(1)
 assert DB['version'] == _APP_VERSION
 
-print(f"installed 2026 layer OK: {len(ADDED)} cards, 1883 in catalogue")
+print(f"installed 2026 layer OK: {len(ADDED)} cards, 1911 in catalogue")

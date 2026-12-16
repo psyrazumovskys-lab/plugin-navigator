@@ -35,6 +35,7 @@ def main() -> int:
         "test_black_salt_layer.py",
         "test_new_effects_layer.py",
         "test_installed_2026_layer.py",
+        "test_favorites_layer.py",
         "test_mix_order_layer.py",
         "test_plain_language.py",
         "test_language_clarity.py",

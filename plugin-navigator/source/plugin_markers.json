@@ -14134,6 +14134,241 @@
     "color"
    ],
    "basis": "Официальная страница продукта: назначение, элементы управления и рабочий сценарий; сложность и статус — оценка по источнику."
+  },
+  "iZotope RX De-click": {
+   "level": "medium",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-crackle": {
+   "level": "medium",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-clip": {
+   "level": "medium",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-hum": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-ess": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-plosive": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-bleed": {
+   "level": "complex",
+   "status": "gem",
+   "chars": [
+    "unusual",
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Breath Control": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Mouth De-click": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Voice De-noise": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "pro",
+    "swiss"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX De-reverb": {
+   "level": "medium",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Dialogue Isolate": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Music Rebalance": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "unusual",
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Guitar De-noise": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "unusual",
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "iZotope RX Repair Assistant": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "smart:EQ 4": {
+   "level": "medium",
+   "status": "golden",
+   "chars": [
+    "pro",
+    "swiss"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "smart:limit": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "pro",
+    "swiss"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "smart:reverb 2": {
+   "level": "simple",
+   "status": "gem",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "true:balance": {
+   "level": "simple",
+   "status": "workhorse",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "Gullfoss": {
+   "level": "medium",
+   "status": "legend",
+   "chars": [
+    "unusual",
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "Gullfoss Master": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "pro",
+    "swiss"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "soothe2": {
+   "level": "medium",
+   "status": "legend",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "spiff": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "pro",
+    "unusual"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "LimitOne": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "UltraVox 2": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "True Iron": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "color",
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "TUVI Multiband Harmonic Enhancer": {
+   "level": "medium",
+   "status": "gem",
+   "chars": [
+    "color",
+    "unusual"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
+  },
+  "VocAlign": {
+   "level": "simple",
+   "status": "golden",
+   "chars": [
+    "pro"
+   ],
+   "basis": "Официальная документация и обзоры; карточка сверена 17.10.2026."
   }
  }
 }

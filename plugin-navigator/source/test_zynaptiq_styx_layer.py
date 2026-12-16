@@ -83,11 +83,11 @@ assert controls == 239, controls
 assert settings == 92, settings
 assert sum(len(v) for v in ZYNAPTIQ_STARTERS.values()) == 72
 assert sum(len(v) for v in STYX_STARTERS.values()) == 20
-assert DB["coverage"]["plugins"] == 1883
-assert DB["coverage"]["catalogCards"] == 1883
-assert DB["coverage"]["plainCards"] == 1883
-assert DB["coverage"]["markers"] == 1883
-assert DB["coverage"]["officialExactProductPages"] == 688
+assert DB["coverage"]["plugins"] == 1911
+assert DB["coverage"]["catalogCards"] == 1911
+assert DB["coverage"]["plainCards"] == 1911
+assert DB["coverage"]["markers"] == 1911
+assert DB["coverage"]["officialExactProductPages"] == 716
 assert DB["coverage"]["officialVendorManualHubs"] == 16
 assert DB["coverage"]["families"] == 70
 print(json.dumps({

@@ -1,26 +1,26 @@
 {
   "schema": "plugin-navigator-update",
   "schemaVersion": 1,
-  "version": "3.35.0",
+  "version": "3.36.0",
   "released": "2026-10-17",
   "notes": [
-    "Этап 4 завершён: вендорских полок больше нет — все 1883 плагина разложены по 70 смысловым семействам",
-    "Категории теперь означают только тип обработки: «Steinberg — динамика», «Arturia — эквалайзеры» и подобные полки исчезли",
-    "169 плагинов Voxengo, Arturia, iZotope, TBProAudio, Bogren Digital и Neural DSP разобраны по мануалам и описаниям продуктов",
-    "Последние 48 плагинов из 31 маленькой полки (Valhalla, SoundToys, Overloud, Mastering the Mix и другие) тоже разложены по смыслу",
-    "Проверено: Soniformer — спектральный многополосный компрессор, TEQ-421 — tone-EQ, SLM2V2 — лимитер, ISOL8 — мониторинг, IRDX — динамика динамика, Mantra — вокальный канал-стрип",
-    "Итог: 1883 плагина, 70 семейств, 13 категорий, 33 источника, 114 цепочек, 22 этапа"
+    "28 карточек из вашего списка любимых плагинов: 15 модулей iZotope RX 12 и 13 продуктов Sonible, Soundtheory, oeksound, Leapwing, Kazrog, TUVI Audio и Synchro Arts",
+    "RX 12 добавлен отдельными модулями: De-click, De-crackle, De-clip, De-hum, De-ess, De-plosive, De-bleed, Breath Control, Mouth De-click, Voice De-noise, De-reverb, Dialogue Isolate, Music Rebalance, Guitar De-noise и Repair Assistant",
+    "Новые карточки: smart:EQ 4, smart:limit, smart:reverb 2, true:balance, Gullfoss, Gullfoss Master, soothe2, spiff, LimitOne, UltraVox 2, True Iron, TUVI Multiband Harmonic Enhancer и VocAlign",
+    "Каждая карточка сверена с официальной документацией: назначение, названия ручек, стартовые настройки и место в цепочке",
+    "Инструменты (Kontakt 8, Serum 2, Vital, Analog Lab V, EZkeys, SE-CHOIIR, Falcon, UVI Player, Superior Drummer 3) и плеер моделей TONE3000 в навигатор не добавлялись — он про обработку",
+    "Итог: 1911 плагинов, 70 семейств, 13 категорий, 33 источника, 114 цепочек, 22 этапа"
   ],
   "windows": {
     "exe": "Plugin_Navigator_Full.exe",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.35.0_Windows_x64.zip",
-      "size": 8129027,
-      "sha256": "696f660e7aef1820ba88bc07f7a923f8d02b1b56603dc78749747eb074d279ce",
-      "url": "https://drive.google.com/uc?export=download&id=1PvVuOxdpf9_2eJyK2yv9-OrStV1jssLv"
+      "name": "Plugin_Navigator_Full_v3.36.0_Windows_x64.zip",
+      "size": 8202787,
+      "sha256": "1e2924ff43826262d53de6351c8892331dadb4f6ace0583b5f3b1e1f8f585609",
+      "url": "https://drive.google.com/uc?export=download&id=1IJEWRZm0cvagLEPFEA6ZFm7L4hjF-PB2"
     }
   },
-  "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
+  "downloadPage": "https://drive.google.com/drive/folders/1RZSpdTA2B2HatK1EfgmOEupnh4hmMF2E",
   "macos": {
     "app": "Plugin Navigator.app",
     "executable": "Contents/MacOS/Plugin_Navigator_Full",
@@ -29,12 +29,12 @@
     "format": "app-zip",
     "neutralino": "6.10.0",
     "zip": {
-      "name": "Plugin_Navigator_Full_v3.35.0_macOS_universal.zip",
-      "size": 8890745,
-      "sha256": "6ffc165beea0f4588502bc187ff9f3785afba2efc36d558926942e4947cef7ea",
-      "url": "https://drive.google.com/uc?export=download&id=1inGKs2bcXDmvCb9lPVVllhPcUVEsF4j1"
+      "name": "Plugin_Navigator_Full_v3.36.0_macOS_universal.zip",
+      "size": 8964874,
+      "sha256": "b6d3987f871e95ca1d6f33c911527e3c4b8840c6d54cc0d6df3aed9560519ca2",
+      "url": "https://drive.google.com/uc?export=download&id=1OQjaPu7d5Hu5XV74dJB7SN9nsLd7Z3eh"
     },
-    "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm",
+    "downloadPage": "https://drive.google.com/drive/folders/1RZSpdTA2B2HatK1EfgmOEupnh4hmMF2E",
     "launcher": {
       "app": "Plugin Navigator.app",
       "executable": "Contents/MacOS/PluginNavigator",
@@ -42,12 +42,19 @@
       "minOS": "11.0",
       "format": "app-zip-launcher",
       "zip": {
-        "name": "Plugin_Navigator_Full_v3.35.0_macOS_launcher.zip",
-        "size": 7006912,
-        "sha256": "697a09a22b09589b17fef6956d7b03f25af1a4c0b96efc0c3c39eed3408a4be9",
-        "url": "https://drive.google.com/uc?export=download&id=1Z_MMG2bprX4YfuprqBxhdLF1aBFwqKy5"
+        "name": "Plugin_Navigator_Full_v3.36.0_macOS_launcher.zip",
+        "size": 7081167,
+        "sha256": "9f8459634d90a0c5ad95ef53c6f484a0af77956364f5dc243a2a802224f3a8b0",
+        "url": "https://drive.google.com/uc?export=download&id=1F_M4jy0nQMJMCer1R-S__SYNfTnZIImW"
       },
-      "downloadPage": "https://drive.google.com/drive/folders/1t7lns6TwGNvMw8FRiby6fuOiEifATUjm"
+      "downloadPage": "https://drive.google.com/drive/folders/1RZSpdTA2B2HatK1EfgmOEupnh4hmMF2E"
+    }
+  },
+  "download": {
+    "zip": {
+      "name": "Plugin_Navigator_v3.36.0_Download.zip",
+      "size": 12930249,
+      "url": "https://drive.google.com/uc?export=download&id=1pCM5lz71NICP6RU0DSl_xbwKlec-cpBP"
     }
   }
 }

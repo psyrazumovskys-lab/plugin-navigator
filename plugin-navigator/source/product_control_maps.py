@@ -804,3 +804,7 @@ EXTRA_PRODUCT_CONTROLS.update(INSTALLED_PRODUCT_CONTROLS)
 # Installed effects added in 3.28.0.
 from new_effects_catalog import NEW_EFFECTS_CONTROLS
 EXTRA_PRODUCT_CONTROLS.update(NEW_EFFECTS_CONTROLS)
+
+# Favourite products added in 3.36.0.
+from favorites_2026_catalog import FAVORITES_CONTROLS
+EXTRA_PRODUCT_CONTROLS.update(FAVORITES_CONTROLS)

@@ -54,10 +54,10 @@ assert {a['category'] for a in bx['also']} == {'Dynamics', 'EQ и tone shaping'}
 assert {a['category'] for a in P['Ozone 12 suite']['also']} == {'Dynamics', 'EQ и tone shaping'}
 assert 'Dynamics' in {a['category'] for a in P['Suhr Koji Comp']['also']}
 
-# 6. Основные категории не переписаны: сумма остаётся 1883.
+# 6. Основные категории не переписаны: сумма остаётся 1911.
 # 3.35.0: Ozone 12 Dynamic EQ ушёл из Dynamics в «Эквалайзеры».
-assert sum(1 for p in DB['plugins'] if p['category'] == 'Dynamics') == 360
-assert len(DB['plugins']) == 1883
+assert sum(1 for p in DB['plugins'] if p['category'] == 'Dynamics') == 363
+assert len(DB['plugins']) == 1911
 
 # 7. В интерфейсе смежные категории отделены от основных.
 html = (SRC.parent / 'current' / 'Plugin_Navigator_Full.html').read_text(encoding='utf-8')
