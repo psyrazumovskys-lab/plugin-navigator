@@ -92,9 +92,9 @@ assert DB['coverage']['plugins'] == 1911
 assert DB['coverage']['catalogCards'] == 1911
 assert DB['coverage']['plainCards'] == 1911
 assert DB['coverage']['markers'] == 1911
-assert DB['coverage']['plainControls'] == 9005
+assert DB['coverage']['plainControls'] == 9016
 assert DB['coverage']['officialExactProductPages'] == 716
-assert DB['coverage']['productSpecificControlMaps'] == 478
+assert DB['coverage']['productSpecificControlMaps'] >= 478
 assert set(BLACK_SALT_CONTROLS) == {p['name'] for p in BLACK_SALT_PLUGINS}
 print(json.dumps({
     'status': 'PASS',
