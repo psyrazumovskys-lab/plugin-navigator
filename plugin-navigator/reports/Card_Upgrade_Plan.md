@@ -45,9 +45,9 @@
 | № | Партия | Состав | Карточек | Статус |
 |---|---|---|---|---|
 | A1 | EQ | HG-2 (эталон), Pro-Q 4, smart:EQ 4, Gullfoss, Gullfoss Master, soothe2, Maag EQ4, BAX EQ Master, BAX EQ Mix, SA2RATE 2 | 10 | сделано |
-| A2 | EQ, продолжение | Kirchhoff-EQ, EQ SITRAL-295, Millennia NSEQ-2, SPL PQ, SPL Passeq, AMEK EQ 200, AMEK EQ 250, Natalus DSCEQ, Chop Shop EQ, Knif Soma, Carve EQ, DSEQ3, TEOTE, RESO | 14 | в работе |
-| A3 | Компрессоры | Pro-C 3, XTComp, FET-76, VCA-65, MC77, MU-66, VSC-2, SPL IRON, Opticom XLA-3, Mastering Compressor DS, Bus Compressor DSP, OmniTec-436C, Magic Buss, Spectra 610, SA2RATE 2 (компрессорная часть), The Compressor Code, GilderComp, Bettermaker C502V, Lindell 254E, NEOLD U2A | 20 | — |
-| A4 | Многополосная динамика и лимитеры | Pro-MB, DynOne 3, Ozone 12 Dynamics, MultibandDynamics, Multipass, bx_XL V3, Lindell MBC, LimitOne, Elephant, OVC-128, Pro-L 2, smart:limit, bx_clipper, VSS-2 | 14 | — |
+| A2 | EQ, продолжение | Kirchhoff-EQ, EQ SITRAL-295, Millennia NSEQ-2, SPL PQ — готовы; остались SPL Passeq, AMEK EQ 200, AMEK EQ 250, Natalus DSCEQ, Chop Shop EQ, Knif Soma, Carve EQ, DSEQ3, TEOTE, RESO | 14 | 4 / 14 |
+| A3 | Компрессоры | Pro-C 3, XTComp, FET-76, VCA-65, MC77, MU-66, VSC-2, SPL IRON, Opticom XLA-3, Lindell 254E, NEOLD U2A — готовы; остались Bettermaker ×2, OmniTec-436C, Magic Buss, Spectra 610, The Compressor Code, GilderComp, C502V, SA2RATE 2-компрессия | 20 | 11 / 20 |
+| A4 | Многополосная динамика и лимитеры | Pro-MB, Pro-L 2 — готовы; остались DynOne 3, Ozone 12 Dynamics, MultibandDynamics, Multipass, bx_XL V3, MBC, LimitOne, Elephant, OVC-128, smart:limit, bx_clipper, VSS-2 | 14 | 2 / 14 |
 | A5 | Транзиенты, гейты, панч | Transient Designer Plus, nvelope, PUNCH, G8, DrumXchanger, Peakbuster, spiff, Attacker Plus, bx_boom V3, Vitalizer MK3-T (как тон-инструмент) | 10 | — |
 | A6 | Сатурация и дисторшн | Decapitator, Tape J-37, Tape Face, SILVER BULLET mk2, Magnetite, VariSaturator, HG-2MS, HG-2 (готово), Iron Deck, True Iron, TUVI, Forge, VSM-3, Dist TUBE-CULTURE, Dist OPAMP-21, Warmifier, Devil-Loc Deluxe, Diodrive, bx_distorange | 19 | — |
 | A7 | Чистка, де-эссеры, вокал, бас | PITCHMAP, Pro-DS, SPL De-Esser Dual-Band, UNVEIL, UltraVox 2, Ozone 12 Clarity, Mantra, VocAlign, GilderVox, 902 De-esser, IRDX Core, BASSROOM, Bass Mint, Indent 2, Dent 2, Ampeg SVTVR | 16 | — |

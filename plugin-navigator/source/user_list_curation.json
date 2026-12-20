@@ -1326,6 +1326,2065 @@
           }
         ]
       }
+    },
+    "Pro-C 3": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.fabfilter.com/help/pro-c/using/",
+        "controlNote": "Ручки сверены со справкой FabFilter Pro-C 3.",
+        "flow": "Вход → детектор (Sidechain) → кривая компрессии (Threshold, Ratio, Knee, Range) → огибающая (Attack, Release, Lookahead) → Mix → выход.",
+        "structure": [
+          {
+            "block": "Стиль и кривая",
+            "text": "Style, Threshold, Ratio, Knee, Range — что именно делает компрессор."
+          },
+          {
+            "block": "Время",
+            "text": "Attack, Release (с Auto), Lookahead — как быстро он реагирует."
+          },
+          {
+            "block": "Sidechain и выход",
+            "text": "Вход детектора, HPF, режим M/S, Mix, Auto Gain, Oversampling."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Style",
+            "role": "Готовый характер компрессии (Clean, Vocal, Mastering, Bus и др.)",
+            "hear": "Меняет кривую и поведение",
+            "start": "Clean для старта",
+            "tooFar": "Экзотические стили на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Threshold",
+            "role": "Порог срабатывания",
+            "hear": "Ниже — больше компрессии",
+            "start": "−12…−6 дБ при 3–6 дБ GR",
+            "tooFar": "Ниже −30 дБ на дорожке",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень сжатия",
+            "hear": "Выше — плотнее и жёстче",
+            "start": "2:1–4:1 на шине",
+            "tooFar": "8:1+ на вокале без нужды",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Knee",
+            "role": "Плавность входа",
+            "hear": "Soft незаметнее",
+            "start": "Soft для вокала, Hard для удара",
+            "tooFar": "Hard на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Range",
+            "role": "Ограничивает максимальную компрессию",
+            "hear": "Меньше — прозрачнее",
+            "start": "6–10 дБ",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Скорость реакции на транзиент",
+            "hear": "Быстро срезает удар, медленно пропускает",
+            "start": "Vocal 5–20 мс, bus 10–40 мс",
+            "tooFar": "0,01 мс на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release + Auto",
+            "role": "Возврат усиления",
+            "hear": "Короткий — движение, длинный — гладко",
+            "start": "Auto как старт",
+            "tooFar": "Короткий на басу",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Lookahead",
+            "role": "Предсказание пиков",
+            "hear": "Чище ловит транзиенты",
+            "start": "0–2 мс",
+            "tooFar": "Максимум — задержка",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain (вход, HPF, M/S)",
+            "role": "Что и как детектируется",
+            "hear": "HPF убирает низ из детектора",
+            "start": "HPF 60–150 Гц на шине",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллельная компрессия",
+            "hear": "Возвращает атаку",
+            "start": "100%; 30–60% для parallel",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Auto Gain / Oversampling",
+            "role": "Компенсация и качество",
+            "hear": "Честное сравнение",
+            "start": "Auto Gain вкл, 2x–4x",
+            "tooFar": "Сравнивать без компенсации",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Выбрать Style, Threshold до 3–6 дБ GR на громких местах.",
+          "Ratio 2:1–4:1, Knee Soft, Attack и Release по материалу.",
+          "Включить Sidechain HPF 60–150 Гц.",
+          "Проверить атаку: если удар пропал — Attack длиннее.",
+          "Сверить с bypass по громкости (Auto Gain).",
+          "Для параллели уменьшить Mix, а не Threshold."
+        ],
+        "quickStart": [
+          "Style Clean, Threshold до 3–4 дБ GR.",
+          "Ratio 2:1, Knee Soft, Attack 10–20 мс, Release Auto.",
+          "Sidechain HPF 100 Гц.",
+          "Проверьте удар и сравните с bypass.",
+          "Если «задушило» — Range 6 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "Гнать GR 10+ дБ «чтобы плотнее».",
+            "fix": "3–6 дБ обычно достаточно."
+          },
+          {
+            "text": "Компенсировать громкость на слух.",
+            "fix": "Auto Gain и честное сравнение."
+          }
+        ]
+      }
+    },
+    "Kiive XTComp": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/xtcomp",
+        "controlNote": "Ручки сверены со страницей продукта Kiive XTComp (Plugin Alliance).",
+        "flow": "Вход → FET-детектор → кривая (Ratio, Attack, Release) → усиление → выход.",
+        "structure": [
+          {
+            "block": "Управление",
+            "text": "Input, Output, Attack, Release, Ratio (4/8/12/20 + All)."
+          },
+          {
+            "block": "Дополнительно",
+            "text": "Sidechain HPF, Mix, метр GR."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Насколько сильно сигнал заезжает в компрессор",
+            "hear": "Больше — плотнее и агрессивнее",
+            "start": "До 3–5 дБ GR",
+            "tooFar": "Вход в клиппинг детектора",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Выходной уровень",
+            "hear": "Только громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Слушать громче",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Скорость реакции",
+            "hear": "Быстро — срезает удар",
+            "start": "3–5",
+            "tooFar": "Слишком быстрый — теряется атака",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Короткий — живо, длинный — ровно",
+            "start": "4–6",
+            "tooFar": "Короткий на басу",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio (4/8/12/20/All)",
+            "role": "Степень сжатия",
+            "hear": "All — «сплющенный» характер",
+            "start": "4 или 8",
+            "tooFar": "All на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain HPF",
+            "role": "Убирает низ из детектора",
+            "hear": "Меньше реакции на бочку",
+            "start": "80–150 Гц",
+            "tooFar": "Без HPF на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллель",
+            "hear": "Возвращает панч",
+            "start": "100%; 40–70% parallel",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 3–5 дБ GR на пиках.",
+          "Ratio 4, Attack 3–5, Release 4–6.",
+          "Sidechain HPF 80–150 Гц.",
+          "Output ровно с bypass.",
+          "Если атака пропала — Release короче или Mix 70%.",
+          "Проверить на басу и бочке."
+        ],
+        "quickStart": [
+          "Input до 4 дБ GR.",
+          "Ratio 4, Attack 4, Release 5.",
+          "HPF 100 Гц.",
+          "Сравните с bypass и подстройте Output."
+        ],
+        "mistakes": [
+          {
+            "text": "Ставить All «для характера» на мастер.",
+            "fix": "All — для дорожек и параллели."
+          }
+        ]
+      }
+    },
+    "Comp FET-76": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.arturia.com/products/software-effects/comp-fet-76/overview",
+        "controlNote": "Ручки сверены со страницей продукта Arturia Comp FET-76.",
+        "flow": "Вход → FET-детектор → фиксированная кривая → выход. Классическая логика 1176.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input, Output, Attack, Release, Ratio (4/8/12/20/All)."
+          },
+          {
+            "block": "Сервис",
+            "text": "Meter (GR/Output), Sidechain, Bypass."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Уровень в компрессор",
+            "hear": "Больше — сильнее сжатие",
+            "start": "2–4 дБ GR",
+            "tooFar": "Полный «зажим»",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Скорость атаки",
+            "hear": "Быстро — теряется удар",
+            "start": "3–5",
+            "tooFar": "0,1 — стёртая атака",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Короткий — движение",
+            "start": "5–7",
+            "tooFar": "Слишком короткий — искажение низа",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "4/8/12/20/All",
+            "hear": "All — максимальная плотность",
+            "start": "4 или 8",
+            "tooFar": "All на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Meter",
+            "role": "GR или выход",
+            "hear": "Контроль",
+            "start": "GR",
+            "tooFar": "Судить по выходу",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain",
+            "role": "Внешний триггер",
+            "hear": "Дакинг под источник",
+            "start": "По задаче",
+            "tooFar": "Без HPF на шине",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 3–4 дБ GR.",
+          "Ratio 4, Attack 4, Release 6.",
+          "Сравнить с bypass по Output.",
+          "Для вокала попробовать 8:1 и медленную атаку.",
+          "Проверить низ.",
+          "Убрать, если разницы нет."
+        ],
+        "quickStart": [
+          "Input до 3 дБ GR.",
+          "Ratio 4, Attack 4, Release 6.",
+          "Output ровно с bypass.",
+          "Слушайте атаку и низ."
+        ],
+        "mistakes": [
+          {
+            "text": "Крутить Input до 10 дБ GR.",
+            "fix": "3–5 дБ и параллель."
+          }
+        ]
+      }
+    },
+    "Comp VCA-65": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.arturia.com/products/software-effects/comp-vca-65/overview",
+        "controlNote": "Ручки сверены со страницей продукта Arturia Comp VCA-65.",
+        "flow": "Вход → VCA-детектор → кривая (Threshold, Ratio) → огибающая → выход.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input/Threshold, Ratio, Attack, Release, Output."
+          },
+          {
+            "block": "Сервис",
+            "text": "Режим Comp/Limit, Sidechain, метр."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input / Threshold",
+            "role": "Порог и уровень входа",
+            "hear": "Больше — сильнее сжатие",
+            "start": "3–5 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень сжатия",
+            "hear": "Выше — плотнее",
+            "start": "2:1–4:1",
+            "tooFar": "10:1+ без нужды",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Скорость",
+            "hear": "Быстро — срезает удар",
+            "start": "5–15 мс",
+            "tooFar": "0,1 мс — потеря панча",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длинный — ровно",
+            "start": "Auto/средний",
+            "tooFar": "Короткий на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Comp / Limit",
+            "role": "Режим",
+            "hear": "Limit — жёстче и быстрее",
+            "start": "Comp",
+            "tooFar": "Limit на вокале",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain",
+            "role": "Триггер",
+            "hear": "Дакинг",
+            "start": "По задаче",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 3–5 дБ GR.",
+          "Ratio 2:1–4:1, Attack 5–15 мс.",
+          "Release средний.",
+          "Output ровно с bypass.",
+          "Проверить на шине и басу.",
+          "Сравнить Comp и Limit."
+        ],
+        "quickStart": [
+          "Input до 4 дБ GR, Ratio 4:1.",
+          "Attack 10 мс, Release средний.",
+          "Output ровно.",
+          "Слушайте панч."
+        ],
+        "mistakes": [
+          {
+            "text": "Ставить Limit на мастер по умолчанию.",
+            "fix": "Comp, Limit — точечно."
+          }
+        ]
+      }
+    },
+    "Purple Audio MC77": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/mc77",
+        "controlNote": "Ручки сверены со страницей продукта Purple Audio MC77 (Plugin Alliance).",
+        "flow": "Вход → FET-детектор → кривая → выход. Классика 1176 с кнопками Ratio.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input, Output, Attack, Release, кнопки Ratio 4/8/12/20 и All."
+          },
+          {
+            "block": "Сервис",
+            "text": "Meter, Sidechain, Link."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Уровень входа",
+            "hear": "Больше — плотнее",
+            "start": "2–4 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "Быстро — мягче удар",
+            "start": "4–6",
+            "tooFar": "0,1 — стёртая атака",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Короткий — живо",
+            "start": "5–7",
+            "tooFar": "Короткий на басу",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio 4/8/12/20",
+            "role": "Степень сжатия",
+            "hear": "Выше — жёстче",
+            "start": "4 или 8",
+            "tooFar": "20 на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "All (все кнопки)",
+            "role": "Режим «all buttons in»",
+            "hear": "Сильный характер и искажение",
+            "start": "Только осознанно",
+            "tooFar": "На мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Meter",
+            "role": "GR или выход",
+            "hear": "Контроль",
+            "start": "GR",
+            "tooFar": "Судить по громкости",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain / Link",
+            "role": "Триггер и связь каналов",
+            "hear": "Дакинг, стерео",
+            "start": "Link вкл для стерео",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 3–4 дБ GR.",
+          "Ratio 4, Attack 4–5, Release 5–6.",
+          "Output ровно с bypass.",
+          "Попробовать Ratio 8 на вокале.",
+          "Проверить низ.",
+          "Убрать, если не слышно."
+        ],
+        "quickStart": [
+          "Input до 3 дБ GR, Ratio 4.",
+          "Attack 4, Release 6.",
+          "Output ровно.",
+          "Проверьте атаку и низ."
+        ],
+        "mistakes": [
+          {
+            "text": "Держать All постоянно.",
+            "fix": "All — акцент, не режим по умолчанию."
+          }
+        ]
+      }
+    },
+    "Vertigo VSC-2": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/vsc-2",
+        "controlNote": "Ручки сверены со страницей продукта Vertigo VSC-2.",
+        "flow": "Вход → VCA-детектор → кривая (Threshold, Ratio, Knee) → огибающая → выход.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Threshold, Ratio, Attack, Release, Knee Soft/Hard."
+          },
+          {
+            "block": "Сервис",
+            "text": "Sidechain, Link, Output, метр GR."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "Ниже — больше сжатия",
+            "start": "3–5 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень",
+            "hear": "Выше — плотнее",
+            "start": "2:1–4:1",
+            "tooFar": "10:1+",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "Быстро — срезает удар",
+            "start": "10–30 мс",
+            "tooFar": "0,1 мс",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длинный — ровно",
+            "start": "Auto/средний",
+            "tooFar": "Короткий на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Knee Soft/Hard",
+            "role": "Плавность",
+            "hear": "Soft музыкальнее",
+            "start": "Soft",
+            "tooFar": "Hard на вокале",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain",
+            "role": "Триггер",
+            "hear": "Дакинг",
+            "start": "HPF 100 Гц",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Link",
+            "role": "Связь каналов",
+            "hear": "Стерео-синхронность",
+            "start": "Вкл",
+            "tooFar": "Выкл без причины",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Threshold до 3–5 дБ GR.",
+          "Ratio 2:1–4:1, Knee Soft.",
+          "Attack 10–30 мс, Release средний.",
+          "Sidechain HPF 100 Гц.",
+          "Output ровно с bypass.",
+          "Проверить панч и низ."
+        ],
+        "quickStart": [
+          "Threshold до 4 дБ GR.",
+          "Soft knee, Ratio 4:1.",
+          "Attack 20 мс.",
+          "Output ровно.",
+          "Сравните с bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Жёсткий Hard knee на вокале.",
+            "fix": "Soft для плавности."
+          }
+        ]
+      }
+    },
+    "SPL Iron": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/spl-iron",
+        "controlNote": "Ручки сверены со страницей продукта SPL Iron.",
+        "flow": "Вход → ламповый вари-мю каскад → кривая → выход. Компрессор с характером железа.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input, Output, Attack, Release, Ratio, Sidechain Filter."
+          },
+          {
+            "block": "Режим",
+            "text": "Comp / Limit, Link, метр GR."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Уровень входа",
+            "hear": "Больше — плотнее",
+            "start": "2–5 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "Медленнее — сохраняет удар",
+            "start": "10–30 мс",
+            "tooFar": "0,1 мс",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длинный — музыкально",
+            "start": "Auto/средний",
+            "tooFar": "Короткий — pumping",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень",
+            "hear": "Выше — плотнее",
+            "start": "2:1–4:1",
+            "tooFar": "10:1+",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain Filter",
+            "role": "Убирает низ из детектора",
+            "hear": "Меньше реакции на бочку",
+            "start": "80–150 Гц",
+            "tooFar": "Без фильтра",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Comp / Limit",
+            "role": "Режим",
+            "hear": "Limit — жёстче",
+            "start": "Comp",
+            "tooFar": "Limit на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Link",
+            "role": "Связь каналов",
+            "hear": "Стерео",
+            "start": "Вкл",
+            "tooFar": "Выкл",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 3–5 дБ GR.",
+          "Ratio 2:1–4:1, Attack 10–30 мс.",
+          "Sidechain 80–150 Гц.",
+          "Output ровно с bypass.",
+          "Сравнить Comp и Limit.",
+          "Проверить на мастере и шине."
+        ],
+        "quickStart": [
+          "Input до 4 дБ GR.",
+          "Ratio 3:1, Attack 20 мс, Release средний.",
+          "HPF 100 Гц.",
+          "Output ровно.",
+          "Слушайте характер лампы."
+        ],
+        "mistakes": [
+          {
+            "text": "Гнать Input ради «тепла».",
+            "fix": "Тепло даёт режим, а не перегруз."
+          }
+        ]
+      }
+    },
+    "Acme Opticom XLA-3": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/acme-opticom-xla-3",
+        "controlNote": "Ручки сверены со страницей продукта Acme Opticom XLA-3.",
+        "flow": "Вход → оптический детектор → кривая → выход. Мягкая опто-компрессия.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input, Peak Reduction, Attack Fast/Slow, Release, Output."
+          },
+          {
+            "block": "Сервис",
+            "text": "Sidechain, метр."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Уровень входа",
+            "hear": "Больше — сильнее",
+            "start": "3–5 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Peak Reduction",
+            "role": "Глубина сжатия",
+            "hear": "Больше — плотнее",
+            "start": "3–6 дБ",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack Fast/Slow",
+            "role": "Скорость",
+            "hear": "Fast ловит транзиенты",
+            "start": "Slow для вокала",
+            "tooFar": "Fast на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длинный — гладко",
+            "start": "Средний",
+            "tooFar": "Короткий",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain",
+            "role": "Триггер",
+            "hear": "Дакинг",
+            "start": "По задаче",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 3–5 дБ GR.",
+          "Peak Reduction 3–6 дБ.",
+          "Attack Slow для вокала и шины.",
+          "Release средний.",
+          "Output ровно с bypass.",
+          "Проверить на тихом материале."
+        ],
+        "quickStart": [
+          "Input до 4 дБ GR.",
+          "Peak Reduction 4 дБ.",
+          "Attack Slow, Release средний.",
+          "Output ровно.",
+          "Сравните с bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Ждать от опто-компрессора скорости FET.",
+            "fix": "Он про мягкость и склейку."
+          }
+        ]
+      }
+    },
+    "NEOLD U2A": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/u2a",
+        "controlNote": "Ручки сверены со страницей продукта NEOLD U2A.",
+        "flow": "Вход → вари-мю каскад → кривая → выход. Мягкий ламповый компрессор-лимитер.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input, Output, Attack, Release, Mode."
+          },
+          {
+            "block": "Сервис",
+            "text": "Meter, Link."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Уровень входа",
+            "hear": "Больше — плотнее",
+            "start": "2–4 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "Медленно — сохраняет удар",
+            "start": "10–30 мс",
+            "tooFar": "0,1 мс",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длинный — гладко",
+            "start": "Auto/средний",
+            "tooFar": "Короткий",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mode (Comp/Limit)",
+            "role": "Режим",
+            "hear": "Limit — жёстче",
+            "start": "Comp",
+            "tooFar": "Limit на вокале",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Link",
+            "role": "Связь каналов",
+            "hear": "Стерео",
+            "start": "Вкл",
+            "tooFar": "Выкл",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input до 2–4 дБ GR.",
+          "Attack 10–30 мс, Release средний.",
+          "Mode Comp.",
+          "Output ровно с bypass.",
+          "Проверить на вокале и шине.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Input до 3 дБ GR.",
+          "Attack 20 мс, Release средний.",
+          "Output ровно.",
+          "Слушайте мягкость."
+        ],
+        "mistakes": [
+          {
+            "text": "Ставить на мастер с большим GR.",
+            "fix": "2–3 дБ максимум."
+          }
+        ]
+      }
+    },
+    "Lindell 254E": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/lindell-254e",
+        "controlNote": "Ручки сверены со страницей продукта Lindell 254E.",
+        "flow": "Вход → детектор → кривая (Threshold, Ratio) → выход. Классический компрессор-лимитер.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Input, Threshold, Ratio, Attack, Release, Output."
+          },
+          {
+            "block": "Режим",
+            "text": "Comp / Limit, метр."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Уровень входа",
+            "hear": "Больше — сильнее",
+            "start": "3–5 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "Ниже — чаще",
+            "start": "По материалу",
+            "tooFar": "Слишком низко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень",
+            "hear": "Выше — плотнее",
+            "start": "2:1–4:1",
+            "tooFar": "10:1+",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "Быстро — срезает удар",
+            "start": "5–15 мс",
+            "tooFar": "0,1 мс",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длинный — ровно",
+            "start": "Средний",
+            "tooFar": "Короткий",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Comp / Limit",
+            "role": "Режим",
+            "hear": "Limit — жёстче",
+            "start": "Comp",
+            "tooFar": "Limit на мастере",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Input/Threshold до 3–5 дБ GR.",
+          "Ratio 2:1–4:1.",
+          "Attack 5–15 мс.",
+          "Release средний.",
+          "Output ровно с bypass.",
+          "Проверить на вокале и басу."
+        ],
+        "quickStart": [
+          "3 дБ GR, Ratio 3:1, Attack 10 мс.",
+          "Release средний.",
+          "Output ровно.",
+          "Сравните с bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Работать только в Limit.",
+            "fix": "Comp для музыки, Limit — для пиков."
+          }
+        ]
+      }
+    },
+    "Soundtoys Decapitator": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.soundtoys.com/product/decapitator/",
+        "controlNote": "Ручки сверены со страницей продукта Soundtoys Decapitator.",
+        "flow": "Вход → аналоговая модель (5 стилей) → Tone → Steep-фильтр → Punish → выход. Плюс Mix.",
+        "structure": [
+          {
+            "block": "Характер",
+            "text": "Style A/N/E/T/P — пять разных моделей перегруза."
+          },
+          {
+            "block": "Форма",
+            "text": "Drive, Tone, Steep, Punish, Output, Mix."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Drive",
+            "role": "Глубина перегруза",
+            "hear": "Больше — громче и грязнее",
+            "start": "3–5",
+            "tooFar": "10 — уже фузз",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Style A/N/E/T/P",
+            "role": "Модель прибора",
+            "hear": "A — лампа, N — транзистор, E — EMI, T — лента, P — фет",
+            "start": "A или N",
+            "tooFar": "P на шине",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Tone",
+            "role": "Тёмный/яркий баланс",
+            "hear": "Меняет окрас",
+            "start": "По центру",
+            "tooFar": "Крайности",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Steep",
+            "role": "Более крутой срез низа/верха",
+            "hear": "Убирает грязь по краям",
+            "start": "Вкл на басу",
+            "tooFar": "На всём",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Punish",
+            "role": "Дополнительный перегруз",
+            "hear": "Агрессия",
+            "start": "Выкл",
+            "tooFar": "Вкл на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллель",
+            "hear": "Возвращает чистоту",
+            "start": "100%; 30–60% на шине",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Drive 3–5 и Style A/N.",
+          "Tone по центру, Output ровно с bypass.",
+          "Включить Steep на басу и бочке.",
+          "Проверить середину: если мутно — Tone вниз.",
+          "На шине Mix 30–60%.",
+          "Punish только точечно."
+        ],
+        "quickStart": [
+          "Drive 4, Style A.",
+          "Tone 12:00.",
+          "Output ровно с bypass.",
+          "Mix 40% на шине.",
+          "Сравните с bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Punish на мастере.",
+            "fix": "Punish — для дорожек."
+          }
+        ]
+      }
+    },
+    "FabFilter Pro-MB": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.fabfilter.com/help/pro-mb/using/",
+        "controlNote": "Ручки сверены со справкой FabFilter Pro-MB.",
+        "flow": "Вход → кроссоверы → полосы (Threshold, Ratio, Range) → огибающие → сумма → выход.",
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "До шести полос с кроссоверами; каждую можно включить, сжать или расширить."
+          },
+          {
+            "block": "Динамика",
+            "text": "Threshold, Ratio, Range, Attack, Release, Knee на каждую полосу."
+          },
+          {
+            "block": "Глобально",
+            "text": "Dynamic Phase, Sidechain, Mix, Auto Gain, Oversampling."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Band editor / Crossovers",
+            "role": "Деление спектра",
+            "hear": "Меняет, какие области обрабатываются",
+            "start": "Начать с 2–3 полос",
+            "tooFar": "Много узких полос",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Threshold",
+            "role": "Порог полосы",
+            "hear": "Ниже — чаще",
+            "start": "1–3 дБ GR",
+            "tooFar": "Полный зажим",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень",
+            "hear": "Выше — плотнее",
+            "start": "1,5:1–3:1",
+            "tooFar": "8:1+",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Range",
+            "role": "Предел сжатия",
+            "hear": "Меньше — прозрачнее",
+            "start": "3–6 дБ",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack / Release",
+            "role": "Время",
+            "hear": "Медленная атака сохраняет удар",
+            "start": "По полосе",
+            "tooFar": "0,01 мс",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Knee",
+            "role": "Плавность",
+            "hear": "Soft незаметнее",
+            "start": "Soft",
+            "tooFar": "Hard",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Dynamic Phase",
+            "role": "Фаза при динамике",
+            "hear": "Меньше артефактов",
+            "start": "Вкл",
+            "tooFar": "Выкл на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain",
+            "role": "Триггер",
+            "hear": "Дакинг полосы",
+            "start": "По задаче",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix / Auto Gain",
+            "role": "Параллель и компенсация",
+            "hear": "Честное сравнение",
+            "start": "Auto Gain вкл",
+            "tooFar": "Сравнение без компенсации",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Разделить на 2–3 полосы по слышимым проблемам.",
+          "Threshold до 1–3 дБ GR, Ratio 2:1.",
+          "Range 4–6 дБ как предохранитель.",
+          "Attack медленнее, Release по материалу.",
+          "Включить Dynamic Phase.",
+          "Сверить с bypass по громкости."
+        ],
+        "quickStart": [
+          "Две полосы: низ и верх.",
+          "Threshold до 2 дБ GR, Ratio 2:1.",
+          "Range 4 дБ.",
+          "Авто-гейн и сравнение."
+        ],
+        "mistakes": [
+          {
+            "text": "Компрессировать весь спектр одной полосой.",
+            "fix": "Разделяйте по проблемам."
+          }
+        ]
+      }
+    },
+    "FabFilter Pro-L 2": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.fabfilter.com/help/pro-l/using/",
+        "controlNote": "Ручки сверены со справкой FabFilter Pro-L 2.",
+        "flow": "Вход → Gain → лимитер (Attack, Release, Style) → True Peak/Ceiling → выход.",
+        "structure": [
+          {
+            "block": "Уровень",
+            "text": "Gain, Output/Ceiling, True Peak."
+          },
+          {
+            "block": "Поведение",
+            "text": "Attack, Release, Style, Channel Link, Lookahead."
+          },
+          {
+            "block": "Качество",
+            "text": "Oversampling, Dither, Meter."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Gain",
+            "role": "Сколько вгоняем в лимитер",
+            "hear": "Больше — громче",
+            "start": "1–3 дБ GR",
+            "tooFar": "6+ дБ GR",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Скорость",
+            "hear": "Быстрее — плотнее",
+            "start": "Средне",
+            "tooFar": "Минимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Возврат",
+            "hear": "Длиннее — прозрачнее",
+            "start": "Auto/средний",
+            "tooFar": "Очень короткий",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Style",
+            "role": "Характер лимитирования",
+            "hear": "Transparent/Punchy/Allround и др.",
+            "start": "Allround",
+            "tooFar": "Aggressive на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Channel Link",
+            "role": "Связь каналов",
+            "hear": "Меньше — шире, но риск",
+            "start": "100% для стерео",
+            "tooFar": "0% на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "True Peak / Ceiling",
+            "role": "Потолок",
+            "hear": "Безопасность для кодеков",
+            "start": "−1 dBTP",
+            "tooFar": "0 dBTP",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Oversampling",
+            "role": "Качество",
+            "hear": "Чище пики",
+            "start": "4x–8x",
+            "tooFar": "1x на мастере",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Dither",
+            "role": "Шум при снижении разрядности",
+            "hear": "Только для 16 бит",
+            "start": "16 бит — вкл",
+            "tooFar": "На 24 бит — выкл",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Gain до 1–3 дБ GR.",
+          "Style Allround, Attack/Release средние.",
+          "Ceiling −1 dBTP, True Peak вкл.",
+          "Oversampling 4x.",
+          "Проверить на тихой громкости.",
+          "Уменьшить Gain, если дышит."
+        ],
+        "quickStart": [
+          "Gain 1–2 дБ GR.",
+          "Allround, Auto Release.",
+          "−1 dBTP.",
+          "Сравните до/после по громкости."
+        ],
+        "mistakes": [
+          {
+            "text": "Гнать 6 дБ GR «для громкости».",
+            "fix": "Громкость — в миксе, не в лимитере."
+          }
+        ]
+      }
+    },
+    "FabFilter Pro-G": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.fabfilter.com/help/pro-g/using/",
+        "controlNote": "Ручки сверены со справкой FabFilter Pro-G.",
+        "flow": "Вход → детектор (Sidechain) → порог и кривая → гейт/экспандер → выход.",
+        "structure": [
+          {
+            "block": "Порог и диапазон",
+            "text": "Threshold, Range, Ratio — когда и насколько открывается."
+          },
+          {
+            "block": "Время",
+            "text": "Attack, Hold, Release, Lookahead."
+          },
+          {
+            "block": "Детектор",
+            "text": "Sidechain, HPF, Stereo link, Hysteresis."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "Ниже — гейт открыт чаще",
+            "start": "По тихим ударам",
+            "tooFar": "Слишком высоко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Range",
+            "role": "Глубина закрытия",
+            "hear": "Больше — тише в паузах",
+            "start": "6–15 дБ",
+            "tooFar": "Полный mute",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Жёсткость",
+            "hear": "Выше — резче",
+            "start": "2:1–∞",
+            "tooFar": "∞ на вокале",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Скорость открытия",
+            "hear": "Медленно срезает атаку",
+            "start": "0–5 мс для барабанов",
+            "tooFar": "Слишком медленно",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Hold",
+            "role": "Минимальное открытие",
+            "hear": "Сохраняет тело",
+            "start": "По длине удара",
+            "tooFar": "Слишком долго",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Закрытие",
+            "hear": "Длиннее — естественнее",
+            "start": "По хвосту",
+            "tooFar": "Коротко — «дёргает»",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain / HPF",
+            "role": "Что детектируется",
+            "hear": "Изолирует нужный инструмент",
+            "start": "HPF по источнику",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Stereo Link",
+            "role": "Связь каналов",
+            "hear": "Меньше — шире",
+            "start": "100% для центра",
+            "tooFar": "0% на стерео-басе",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Поставить Threshold по тихим ударам.",
+          "Range 10 дБ, Ratio 4:1.",
+          "Attack 0–2 мс, Hold по длине удара.",
+          "Release по хвосту.",
+          "Sidechain HPF по источнику.",
+          "Проверить в контексте, не в соло."
+        ],
+        "quickStart": [
+          "Threshold по тихим ударам.",
+          "Range 10 дБ.",
+          "Attack 1 мс, Hold 50 мс.",
+          "Release 150 мс.",
+          "Проверьте, не режет ли тело."
+        ],
+        "mistakes": [
+          {
+            "text": "Гейтить в соло.",
+            "fix": "Проверять в миксе."
+          }
+        ]
+      }
+    },
+    "FabFilter Pro-DS": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.fabfilter.com/help/pro-ds/using/",
+        "controlNote": "Ручки сверены со справкой FabFilter Pro-DS.",
+        "flow": "Вход → детектор сибилянтов → динамический срез в выбранном диапазоне → выход.",
+        "structure": [
+          {
+            "block": "Режим",
+            "text": "Allround / Vocal / Single Vocal — логика детектора."
+          },
+          {
+            "block": "Подавление",
+            "text": "Threshold, Range, Attack, Release, Lookahead."
+          },
+          {
+            "block": "Диапазон",
+            "text": "Frequency range, Split/Wide, Stereo/M-S."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Mode",
+            "role": "Allround/Vocal/Single",
+            "hear": "Меняет чувствительность",
+            "start": "Vocal для вокала",
+            "tooFar": "Allround на вокале",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "Ниже — чаще",
+            "start": "2–4 дБ reduction",
+            "tooFar": "Постоянная работа",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Range",
+            "role": "Максимум подавления",
+            "hear": "Больше — мягче S",
+            "start": "3–6 дБ",
+            "tooFar": "10+ дБ",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Frequency range",
+            "role": "Область",
+            "hear": "Где искать сибилянты",
+            "start": "5–9 кГц для старта",
+            "tooFar": "Весь верх",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Split / Wide",
+            "role": "Раздельная или общая обработка",
+            "hear": "Split прозрачнее",
+            "start": "Split",
+            "tooFar": "Wide на стерео",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack / Release",
+            "role": "Время",
+            "hear": "Быстро — незаметнее",
+            "start": "Быстрый Attack",
+            "tooFar": "Медленный",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Lookahead",
+            "role": "Предсказание",
+            "hear": "Точнее ловит S",
+            "start": "1–2 мс",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Stereo / M-S",
+            "role": "Каналы",
+            "hear": "Правка только центра",
+            "start": "Stereo",
+            "tooFar": "M/S без нужды",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Mode Vocal, диапазон 5–9 кГц.",
+          "Threshold до 2–4 дБ reduction на S.",
+          "Range 3–6 дБ.",
+          "Attack быстрый, Release средний.",
+          "Split вкл.",
+          "Проверить на слух и в соло."
+        ],
+        "quickStart": [
+          "Vocal, 6–8 кГц.",
+          "Threshold до 3 дБ reduction.",
+          "Range 4 дБ.",
+          "Split вкл.",
+          "Сравните с bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Подавлять 10 дБ «чтобы чисто».",
+            "fix": "3–6 дБ и правка вокала."
+          }
+        ]
+      }
+    },
+    "SPL Transient Designer Plus": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.plugin-alliance.com/products/spl-transient-designer-plus",
+        "controlNote": "Ручки сверены со страницей продукта SPL Transient Designer Plus.",
+        "flow": "Вход → детектор атаки/сустейна → усиление или ослабление огибающей → выход.",
+        "structure": [
+          {
+            "block": "Форма",
+            "text": "Attack и Sustain — усиление или ослабление фронта и хвоста."
+          },
+          {
+            "block": "Сервис",
+            "text": "Output, Link, метр."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Attack",
+            "role": "Усиление/ослабление атаки",
+            "hear": "Больше — панч и клик",
+            "start": "+10–20%",
+            "tooFar": "+50% — щелчки",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sustain",
+            "role": "Длина хвоста",
+            "hear": "Больше — тело и рум",
+            "start": "+10–20%",
+            "tooFar": "+50% — гул",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Output",
+            "role": "Компенсация",
+            "hear": "Громкость",
+            "start": "Ровнять с bypass",
+            "tooFar": "Громче = лучше",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Link",
+            "role": "Связь каналов",
+            "hear": "Стерео",
+            "start": "Вкл",
+            "tooFar": "Выкл",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Attack +10–20% — проверить удар.",
+          "Sustain +10–20% — проверить тело.",
+          "Output ровно с bypass.",
+          "Проверить на бочке, малом и басу.",
+          "Уменьшить, если появились щелчки.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Attack +15%, Sustain +10%.",
+          "Output ровно.",
+          "Слушайте бочку и малый.",
+          "Сравните с bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Выкручивать Attack в максимум.",
+            "fix": "Небольшие движения дают больше."
+          }
+        ]
+      }
+    },
+    "Unfiltered Audio G8": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://unfilteredaudio.com/products/g8",
+        "controlNote": "Ручки сверены со страницей продукта Unfiltered Audio G8.",
+        "flow": "Вход → детектор → гейт/экспандер (Threshold, Range) → огибающая → выход.",
+        "structure": [
+          {
+            "block": "Порог и диапазон",
+            "text": "Threshold, Range, Ratio."
+          },
+          {
+            "block": "Время",
+            "text": "Attack, Hold, Release, Hysteresis."
+          },
+          {
+            "block": "Сервис",
+            "text": "Sidechain, режим Ducking, Mix."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "Ниже — открыт чаще",
+            "start": "По тихим ударам",
+            "tooFar": "Слишком высоко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Range",
+            "role": "Глубина",
+            "hear": "Больше — тише",
+            "start": "10–20 дБ",
+            "tooFar": "Полный mute",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Attack",
+            "role": "Открытие",
+            "hear": "Медленно срезает атаку",
+            "start": "0–2 мс",
+            "tooFar": "Слишком медленно",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Hold",
+            "role": "Удержание",
+            "hear": "Сохраняет тело",
+            "start": "30–80 мс",
+            "tooFar": "Слишком долго",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Release",
+            "role": "Закрытие",
+            "hear": "Длиннее — естественнее",
+            "start": "100–250 мс",
+            "tooFar": "Коротко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Hysteresis",
+            "role": "Гистерезис",
+            "hear": "Меньше «дребезга»",
+            "start": "Средне",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Sidechain / Ducking",
+            "role": "Триггер и режим",
+            "hear": "Дакинг под источник",
+            "start": "По задаче",
+            "tooFar": "Без HPF",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллель",
+            "hear": "Возвращает натуральность",
+            "start": "100%",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Threshold по тихим ударам.",
+          "Range 15 дБ.",
+          "Attack 1 мс, Hold 50 мс.",
+          "Release 150 мс.",
+          "Sidechain HPF.",
+          "Проверить в миксе."
+        ],
+        "quickStart": [
+          "Threshold, Range 15 дБ.",
+          "Attack 1 мс, Hold 50 мс.",
+          "Release 150 мс.",
+          "Hysteresis средне.",
+          "Слушайте тело удара."
+        ],
+        "mistakes": [
+          {
+            "text": "Гейтить всё подряд.",
+            "fix": "Только проблемные источники."
+          }
+        ]
+      }
+    },
+    "Soundtoys EchoBoy": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.soundtoys.com/product/echoboy/",
+        "controlNote": "Ручки сверены со страницей продукта Soundtoys EchoBoy.",
+        "flow": "Вход → модель эха (Style) → линия задержки (Time, Feedback) → окрас (Saturation, Wobble) → фильтры → Mix.",
+        "structure": [
+          {
+            "block": "Модель",
+            "text": "Style — тип эха: лента, аналог, цифра, пинг-понг и др."
+          },
+          {
+            "block": "Задержка",
+            "text": "Delay Time, Feedback, Ping-Pong."
+          },
+          {
+            "block": "Окрас",
+            "text": "Saturation, Wobble, Low/High Cut, Mix."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Style",
+            "role": "Тип эха",
+            "hear": "Меняет характер повторов",
+            "start": "Tape или Analog",
+            "tooFar": "Экзотика на всём",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Delay Time",
+            "role": "Время",
+            "hear": "Ритм повторов",
+            "start": "Sync 1/4 или 1/8",
+            "tooFar": "Слишком долго",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Feedback",
+            "role": "Количество повторов",
+            "hear": "Больше — длиннее",
+            "start": "20–35%",
+            "tooFar": "60%+",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Wobble",
+            "role": "Нестабильность",
+            "hear": "Живое движение",
+            "start": "Мало",
+            "tooFar": "Много",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Saturation",
+            "role": "Окрас повторов",
+            "hear": "Плотнее и темнее",
+            "start": "Немного",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Low/High Cut",
+            "role": "Тон повторов",
+            "hear": "Освобождает место",
+            "start": "HPF 200–400 Гц",
+            "tooFar": "Широко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ping-Pong",
+            "role": "Разнос повторов",
+            "hear": "Шире",
+            "start": "По задаче",
+            "tooFar": "На моно-центре",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Dry/Wet",
+            "hear": "Баланс",
+            "start": "На сенде 100%",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Выбрать Style под темп и жанр.",
+          "Delay Time в sync 1/4 или 1/8.",
+          "Feedback 20–35%.",
+          "Low/High Cut, чтобы освободить место.",
+          "Saturation и Wobble по вкусу.",
+          "Проверить в mono."
+        ],
+        "quickStart": [
+          "Style Analog, 1/8 sync.",
+          "Feedback 25%.",
+          "HPF 250 Гц, LPF 5 кГц.",
+          "Mix 25% на инсерте.",
+          "Проверьте mono."
+        ],
+        "mistakes": [
+          {
+            "text": "Ставить Feedback 60%+.",
+            "fix": "25–35% и фильтры."
+          }
+        ]
+      }
+    },
+    "Pro-R 2": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.fabfilter.com/help/pro-r/using/",
+        "controlNote": "Ручки сверены со справкой FabFilter Pro-R 2.",
+        "flow": "Вход → pre-delay → алгоритм реверба (Decay, Character, Space) → фильтры и стерео → Mix.",
+        "structure": [
+          {
+            "block": "Пространство",
+            "text": "Decay, Space, Distance, Character."
+          },
+          {
+            "block": "Тон",
+            "text": "Brightness, Low/High Cut, Decay Rate LF/HF."
+          },
+          {
+            "block": "Сервис",
+            "text": "Pre-delay, Ducking, Stereo Width, Mix."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Decay",
+            "role": "Длина хвоста",
+            "hear": "Дольше — больше пространства",
+            "start": "1,5–2,5 с",
+            "tooFar": "6 с на всём",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Brightness",
+            "role": "Тёмный/яркий хвост",
+            "hear": "Меняет материал",
+            "start": "Средне",
+            "tooFar": "Крайности",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Space",
+            "role": "Размер пространства",
+            "hear": "Меняет плотность",
+            "start": "Средне",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Distance",
+            "role": "Удалённость источника",
+            "hear": "Дальше — глуше",
+            "start": "0–30%",
+            "tooFar": "100%",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Character",
+            "role": "Тип алгоритма",
+            "hear": "Меняет окраску",
+            "start": "По источнику",
+            "tooFar": "Случайно",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Pre-delay",
+            "role": "Пауза до хвоста",
+            "hear": "Сохраняет разборчивость",
+            "start": "20–60 мс вокал",
+            "tooFar": "0 мс на вокале",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ducking",
+            "role": "Приглушение под dry",
+            "hear": "Не мешает источнику",
+            "start": "1–6 дБ",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Dry/Wet",
+            "hear": "Баланс",
+            "start": "На сенде 100%",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Выбрать Decay под темп.",
+          "Pre-delay 20–60 мс для вокала.",
+          "Brightness и Space под источник.",
+          "Ducking 2–4 дБ.",
+          "Low Cut 150–300 Гц.",
+          "Проверить в mono и на малой громкости."
+        ],
+        "quickStart": [
+          "Decay 2 с, Pre-delay 30 мс.",
+          "Brightness чуть темнее центра.",
+          "Ducking 3 дБ.",
+          "Mix 20% на инсерте.",
+          "Проверьте mono."
+        ],
+        "mistakes": [
+          {
+            "text": "Длинный хвост на всём.",
+            "fix": "Decay под темп и аранжировку."
+          }
+        ]
+      }
+    },
+    "ValhallaDelay": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://valhalladsp.com/shop/delay/valhalladelay/",
+        "controlNote": "Ручки сверены со страницей продукта ValhallaDelay.",
+        "flow": "Вход → линия задержки (Mode, Time, Feedback) → модуляция и диффузия → фильтры → Mix.",
+        "structure": [
+          {
+            "block": "Режим",
+            "text": "Mode и Era — тип задержки (лента, BBD, цифра, HiFi)."
+          },
+          {
+            "block": "Линия",
+            "text": "Delay, Feedback, Ratio, Mod, Diffusion."
+          },
+          {
+            "block": "Тон",
+            "text": "Bass/High Cut, Mix."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Mode",
+            "role": "Тип задержки",
+            "hear": "Меняет характер",
+            "start": "Tape или Digital",
+            "tooFar": "Экзотика",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Delay",
+            "role": "Время",
+            "hear": "Ритм",
+            "start": "Sync 1/4",
+            "tooFar": "Слишком долго",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Feedback",
+            "role": "Повторы",
+            "hear": "Дольше хвост",
+            "start": "20–35%",
+            "tooFar": "60%+",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Ratio",
+            "role": "Соотношение L/R",
+            "hear": "Пинг-понг и ширина",
+            "start": "По задаче",
+            "tooFar": "Слишком широко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mod",
+            "role": "Модуляция",
+            "hear": "Живое движение",
+            "start": "Мало",
+            "tooFar": "Много",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Diffusion",
+            "role": "Размытие повторов",
+            "hear": "Мягче, ближе к ревербу",
+            "start": "0–20%",
+            "tooFar": "Максимум",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Bass/High Cut",
+            "role": "Тон",
+            "hear": "Освобождает место",
+            "start": "HPF 200 Гц",
+            "tooFar": "Широко",
+            "evidence": "Проверено по мануалу"
+          },
+          {
+            "name": "Mix",
+            "role": "Dry/Wet",
+            "hear": "Баланс",
+            "start": "На сенде 100%",
+            "tooFar": "Малый Mix",
+            "evidence": "Проверено по мануалу"
+          }
+        ],
+        "workflow": [
+          "Выбрать Mode и Era.",
+          "Delay в sync, Feedback 25%.",
+          "Bass/High Cut.",
+          "Mod и Diffusion по вкусу.",
+          "Проверить mono.",
+          "Убрать лишний верх."
+        ],
+        "quickStart": [
+          "Tape, 1/8, Feedback 25%.",
+          "HPF 200 Гц, LPF 6 кГц.",
+          "Mod мало.",
+          "Mix 20%.",
+          "Проверьте mono."
+        ],
+        "mistakes": [
+          {
+            "text": "Feedback 60%+.",
+            "fix": "25–35%."
+          }
+        ]
+      }
     }
   }
 }
