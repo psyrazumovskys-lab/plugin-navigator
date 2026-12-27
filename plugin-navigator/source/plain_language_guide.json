@@ -6757,64 +6757,48 @@
       ]
     },
     "Abbey Road TG Mastering Chain": {
-      "what": "Модульный мастеринг-чейн по EMI TG12410 (Waves). Модули: Input, TG12412 Tone, TG12413 Comp, TG12414 Filter (HP/Presence/LP) и Output — порядок переставляется. У Tone четыре полосы: 32–128 Гц / 181–724 Гц / 1,02–3,25 кГц / 4,1–16 кГц, формы Shelf/BL/MED/SH. Есть режимы ST/DUO/MS, Spreader и Meter Bridge.",
-      "why": "Музыкальный «клей» и элегантный тон под мастеринг: selective use для окраса и ширины. 70-е Abbey Road в одном стрипе.",
-      "hear": "Тёплая окраска TG: полки оживляют тёмные миксы, Presence-полирующий верх; Spreader — самый естественный расширитель (1–2) по отзывам.",
+      "what": "Модульный мастеринг-тракт по консоли EMI TG12410 от Waves. Input, четырёхполосный Tone, компрессор TG12413, фильтры и выход собираются в цепь, порядок модулей можно менять.",
+      "why": "Собрать мастеринг-цепь с характером Abbey Road.",
+      "hear": "Плотнее, ровнее и чуть темнее, верх мягкий.",
+      "diff": "Против одиночного компрессора: полная цепь с перестановкой модулей.",
       "sources": [
-        "Sweetwater: Waves Abbey Road TG Mastering Chain (отзывы)",
-        "audiopluginguy.com: The TG Mastering Chain Review",
-        "Medium: Abbey Road TG Mastering Chain (разбор)"
+        "https://www.waves.com/plugins/abbey-road-tg-mastering-chain"
       ],
-      "diff": "Против bx_masterdesk: masterdesk — «мастеринг в 3 шага» без глубокого контроля, TG — модульный и гибкий. Против Dangerous BAX EQ: BAX — только полки мастера, TG — полный чейн с компом и Spreader.",
       "controls": [
         {
-          "name": "Input / Preamp",
-          "plain": "Входной модуль: подача в цепь (задаёт работу компрессора).",
-          "turn": "Больше — глубже компрессия.",
-          "start": "Умеренная.",
-          "tooFar": "Клип на входе или перегрев характером — снизить до рабочего запаса."
+          "name": "Input (Tape EQ + Transpose)",
+          "plain": "Входной модуль",
+          "turn": "Больше — сильнее грузит",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — перегруз"
         },
         {
-          "name": "HPF / LPF",
-          "plain": "TG12414 Filter: HP 40–63 Гц «дышать», Presence ≤ +1 dB полировка, LP 12–15 кГц против резкости.",
-          "turn": "LP мягко убирает жёсткость.",
-          "start": "HP 40 Гц, LP по необходимости.",
-          "tooFar": "LP низко — глухо."
+          "name": "EQ (4 полосы)",
+          "plain": "32–128 Гц, 181–724 Гц, 1–3,25 кГц, 4,1–16 кГц",
+          "turn": "Больше — сильнее окрас",
+          "start": "±1,5 дБ",
+          "tooFar": "±6 дБ — резко"
         },
         {
-          "name": "EQ",
-          "plain": "TG12412 Tone: 4 полосы с шагом 0,05 dB; Shelf/BL (широко)/MED/SH (узко).",
-          "turn": "Полки — вес и воздух; BL — музыкально широко.",
-          "start": "±1–3 dB.",
-          "tooFar": "Быстро уходит в жёсткость — малыми шагами."
+          "name": "Compressor",
+          "plain": "TG12413",
+          "turn": "Больше — плотнее",
+          "start": "GR 2–3 дБ",
+          "tooFar": "GR 8 дБ — слышно"
         },
         {
-          "name": "Dynamics",
-          "plain": "TG12413 Comp + лимитер (не brickwall — после лучше настоящий лимитер).",
-          "turn": "Комп — клей.",
-          "start": "1–3 dB GR.",
-          "tooFar": "Пики проскакивают — следить."
-        },
-        {
-          "name": "Saturation / Character",
-          "plain": "Характер TG-цепи; Meter Bridge PPM/VU/Phase.",
-          "turn": "—",
-          "start": "Контроль фазы на MS.",
-          "tooFar": "Гармоники слышны как грязь — убавить характер вдвое и сравнить."
-        },
-        {
-          "name": "Mix / Modules",
-          "plain": "Порядок средних модулей переставляется; режимы ST (связано) / DUO (L/R) / MS (середина/края); Spreader 1–2.",
-          "turn": "MS + Spreader — элегантная ширина.",
-          "start": "ST для начала.",
-          "tooFar": "Лишние стадии и полная обработка — вернуть только работающие модули и долю, где исходник читается."
+          "name": "Filter (HP / Presence / LP)",
+          "plain": "Фильтры перед выходом",
+          "turn": "Сужают диапазон",
+          "start": "HP 30 Гц, LP 18 кГц",
+          "tooFar": "Узко — телефон"
         },
         {
           "name": "Output",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение на одной громкости.",
-          "turn": "Выровнять.",
-          "start": "Всегда.",
-          "tooFar": "Клип или «громче значит лучше» — вернуть запас и сравнить на одной громкости."
+          "plain": "Выходной модуль",
+          "turn": "Компенсация",
+          "start": "Выровнять с bypass",
+          "tooFar": "Громче bypass"
         }
       ]
     },
@@ -17403,56 +17387,48 @@
       ]
     },
     "Abbey Road Studio 3": {
-      "what": "Мониторинг студии Abbey Road Studio 3 в наушниках (технология Nx): три комплекта мониторов (near/mid/far + surround), моделирование головы и трекинг движений головы. Sweet spot снят импульсными характеристиками реальной комнаты.",
-      "why": "Сведение в наушниках с «выносом» звука из головы и перспективой комнаты; проверка микса на трёх комплектах мониторов без физической студии.",
-      "hear": "Звук вне головы, в стабильной комнате; near-fields с характерным средним подъёмом, mid-fields — ровные. Обязательно выключайте плагин при экспорте!",
-      "diff": "Waves NS1 — шумоподавитель (не мониторинг). Аналогов Nx-подходу в каталоге нет: это единственный «комната-в-наушниках» инструмент.",
+      "what": "Виртуальная контрольная комната Abbey Road Studio 3 от Waves для работы в наушниках. Плагин моделирует три комплекта мониторов и акустику комнаты, калибрует наушники и отслеживает движения головы.",
+      "why": "Слышать комнату и мониторы без студии.",
+      "hear": "Звук выходит из головы, слышны комната и расстояние до мониторов.",
+      "diff": "Против обычного кроссфида: настоящая модель комнаты и три комплекта мониторов.",
       "sources": [
-        "https://www.musicradar.com/reviews/waves-abbey-road-studio-3",
-        "https://assets.wavescdn.com/pdf/plugins/abbey-road-studio-3.pdf"
+        "https://www.waves.com/plugins/abbey-road-studio-3"
       ],
       "controls": [
         {
-          "name": "Reference Level / Gain Match",
-          "plain": "Опорный уровень прослушивания.",
-          "turn": "Выравнивание громкости критично для суждений о балансе.",
-          "start": "Умеренная громкость",
-          "tooFar": "Громко — ложные решения по низу."
+          "name": "Monitor Sets (near / mid / far)",
+          "plain": "Выбор комплекта мониторов",
+          "turn": "Near ближе и суше, far дальше",
+          "start": "Near на старт",
+          "tooFar": "Far на всём — далеко"
         },
         {
-          "name": "Mode / View",
-          "plain": "Выбор комплекта мониторов (near/mid/far) и surround-конфигурации.",
-          "turn": "Переключайтесь, чтобы выявить проблемы в разных зонах спектра.",
-          "start": "Mid-field",
-          "tooFar": "—"
+          "name": "Headphone EQ",
+          "plain": "Калибровка под модель наушников",
+          "turn": "Ровнее АЧХ",
+          "start": "Своя модель",
+          "tooFar": "Не та модель — окрас"
         },
         {
-          "name": "Integration / Time",
-          "plain": "Head Tracking: webcam или Waves Head Tracker.",
-          "turn": "Трекинг делает сцену стабильной при поворотах головы.",
-          "start": "Трекинг вкл (или off для экономии CPU)",
-          "tooFar": "—"
+          "name": "Head Tracking",
+          "plain": "Трекинг движений головы",
+          "turn": "Включён — комната стоит на месте",
+          "start": "Вкл.",
+          "tooFar": "Выкл. — комната едет с головой"
         },
         {
-          "name": "Target / Range",
-          "plain": "Head Modelling: обхват головы и расстояние ухо-до-уха.",
-          "turn": "Введите свои измерения — сцена точнее. Sweet spot фиксирован (IR-подход), позиции мониторов не двигаются.",
-          "start": "Измерьте себя",
-          "tooFar": "—"
+          "name": "Room / Ambience",
+          "plain": "Уровень комнаты",
+          "turn": "Больше — больше отражений",
+          "start": "Средний",
+          "tooFar": "Максимум — гул"
         },
         {
-          "name": "Mono / Speaker / Codec",
-          "plain": "Моно-контроль и профили наушников (EQ-коррекция).",
-          "turn": "Кривая EQ под вашу модель наушников.",
-          "start": "Профиль ваших наушников",
-          "tooFar": "—"
-        },
-        {
-          "name": "Bypass",
-          "plain": "Выключение — обязательно перед bounce.",
-          "turn": "Nx может клиппировать выход (особенно после лимитера) — держите output gain с запасом.",
-          "start": "Off при экспорте",
-          "tooFar": "—"
+          "name": "Output Level",
+          "plain": "Выходной уровень",
+          "turn": "Комфортная громкость",
+          "start": "По слуху",
+          "tooFar": "Слишком громко — усталость"
         }
       ]
     },
@@ -45830,648 +45806,703 @@
       ]
     },
     "Abbey Road Saturator Stereo": {
-      "what": "Стерео-версия сатуратора Abbey Road: компандер EMI TG12321 + лампа/транзистор сатурация, пре- и пост-EQ, Phase-ручка и Mix — на шины и мастера.",
-      "why": "Приятный sheen полных миксов: Production Expert — «сатурация очень отличительная; экономно — лестный блеск полным миксам; на отдельных треках отлично улучшил подачу барабанных амбиентов и басов».",
-      "hear": "Мастер и шины получают EMI-характер: от деликатного улучшения до осознанной дисторшн; Phase радикально меняет тембр грязи.",
-      "diff": "Против Abbey Road Saturator Mono: Mono — канал, Stereo — шины и M/S-работа. Против NEOLD BIG AL: BIG AL — пентод-монстр, Saturator — компандер-школа Abbey Road. Против Kiive Tape Face: лента против EMI-компандера.",
+      "what": "Стерео-версия сатуратора Abbey Road от Waves. Компандер EMI TG12321 возбуждает оба канала перед насыщением, дальше выбирается лампа или транзистор, а EQ до и после и фаза формируют стерео-результат.",
+      "why": "Плотная насыщенная текстура на группах и мастере.",
+      "hear": "Шина гуще и плотнее, стерео сохраняется.",
+      "diff": "Против моно-версии: работа с обоими каналами и фазой.",
       "sources": [
-        "Production Expert: Abbey Road Saturator",
-        "Thomann: Abbey Road Saturator отзывы"
+        "https://www.waves.com/plugins/abbey-road-saturator"
       ],
       "controls": [
         {
-          "name": "Compander Crossovers",
-          "plain": "Границы полос компандера.",
-          "turn": "Какая зона возбуждается.",
-          "start": "Средние частоты.",
-          "tooFar": "—"
+          "name": "Compander (TG12321)",
+          "plain": "Возбуждение перед сатурацией",
+          "turn": "Больше — плотнее",
+          "start": "25–35%",
+          "tooFar": "70%+ перегруз"
         },
         {
           "name": "Saturation Type + Amount",
-          "plain": "Лампа или транзистор, глубина.",
-          "turn": "От sheen к мощи.",
-          "start": "Малая доза.",
-          "tooFar": "Перегрев."
+          "plain": "Тип и количество сатурации",
+          "turn": "Лампа мягче, транзистор злее",
+          "start": "Valve, 40%",
+          "tooFar": "80%+ грязь"
+        },
+        {
+          "name": "Pre / Post EQ",
+          "plain": "Тон до и после насыщения",
+          "turn": "Меняет, что сатурируется",
+          "start": "±1–2 дБ",
+          "tooFar": "Крайние значения"
         },
         {
           "name": "Phase Knob",
-          "plain": "Драматически меняет звук дисторшн.",
-          "turn": "Ещё один характер.",
-          "start": "0.",
-          "tooFar": "—"
+          "plain": "Фаза каналов",
+          "turn": "Меняет сумму",
+          "start": "0°",
+          "tooFar": "180° — тонко"
         },
         {
-          "name": "Pre/Post EQ + Mix",
-          "plain": "Формировка до/после и параллель.",
-          "turn": "Точный тон-шейпинг.",
-          "start": "Mix 30–50 %.",
-          "tooFar": "—"
+          "name": "Mix",
+          "plain": "Смесь с сухим",
+          "turn": "Меньше — прозрачнее",
+          "start": "100%",
+          "tooFar": "50% — эффект слабее"
         }
       ]
     },
     "Abbey Road Studio 3 5.1/Stereo": {
-      "what": "Вариант Abbey Road Studio 3 для 5.1-мониторинга: акустика контрольной комнаты Studio 3 на наушниках через Nx, surround-сцена 5.1 плюс стерео-варианты мониторов.",
-      "why": "Суждения о панораме в 5.1 на наушниках: MusicRadar — «плотное нейтральное мониторинговое пространство; surround-мониторинг на наушниках — практичное и эффективное пространственное решение».",
-      "hear": "В наушниках слышите 5.1-зал Studio 3: корректные решения по панораме, глубине и ревербу surround-микса.",
-      "diff": "Против Abbey Road Studio 3 Stereo: Stereo — стерео-сцена, 5.1 — многоканальный формат. Против Abbey Road Studio 3 7.1/Stereo: 7.1 — больше каналов. Против CLA Nx Stereo: CLA Nx — комната Криса, Studio 3 — Abbey Road.",
+      "what": "Вариант виртуальной комнаты Abbey Road Studio 3 от Waves для surround-мониторинга 5.1 в наушниках. Стерео-комплекты мониторов, калибровка наушников и трекинг головы остаются на месте.",
+      "why": "Проверять 5.1-миксы в наушниках.",
+      "hear": "Слышны surround-каналы вокруг головы.",
+      "diff": "Против стерео-версии: сцена 5.1.",
       "sources": [
-        "MusicRadar: Abbey Road Studio 3 review",
-        "SuperHeroSamples: Studio 3 Review"
+        "https://www.waves.com/plugins/abbey-road-studio-3"
       ],
       "controls": [
         {
-          "name": "Room / Monitors",
-          "plain": "Акустика Studio 3 и наборы мониторов.",
-          "turn": "Перспектива прослушивания.",
-          "start": "Near-fields.",
-          "tooFar": "—"
+          "name": "5.1 Monitoring",
+          "plain": "Включение surround-сцены",
+          "turn": "Включено — слышны все каналы",
+          "start": "Вкл. для 5.1",
+          "tooFar": "Выкл. на стерео-проекте"
         },
         {
-          "name": "5.1 Monitoring",
-          "plain": "Surround-сцена на наушниках.",
-          "turn": "Проверка 5.1-микса.",
-          "start": "Включена.",
-          "tooFar": "—"
+          "name": "Room / Monitors",
+          "plain": "Комплект мониторов",
+          "turn": "Меняет дистанцию",
+          "start": "Near",
+          "tooFar": "Far"
         },
         {
           "name": "Headphone EQ",
-          "plain": "Калибровка под модель наушников.",
-          "turn": "Плоский отклик.",
-          "start": "Выберите свою модель.",
-          "tooFar": "—"
+          "plain": "Калибровка наушников",
+          "turn": "Ровнее АЧХ",
+          "start": "Своя модель",
+          "tooFar": "Не та модель"
         },
         {
           "name": "Head Tracking",
-          "plain": "Отслеживание поворотов головы.",
-          "turn": "Реализм сцены.",
-          "start": "По вкусу.",
-          "tooFar": "—"
+          "plain": "Трекинг головы",
+          "turn": "Комната фиксирована",
+          "start": "Вкл.",
+          "tooFar": "Выкл. — комната едет"
         }
       ]
     },
     "Abbey Road Studio 3 7.1/Stereo": {
-      "what": "Вариант Abbey Road Studio 3 для 7.1: полная surround-установка контрольной комнаты Studio 3 на наушниках (Nx) плюс стерео-мониторы — микширование 7.1 в банках.",
-      "why": "7.1 без 7.1-комнаты: MusicRadar — «миксируйте 7.1 и 5.1 на наушниках с полным surround-сетапом Studio 3; слик и надёжно».",
-      "hear": "Большая сцена Studio 3 вокруг головы: честные решения по тылам и глубине в 7.1-миксе.",
-      "diff": "Против Abbey Road Studio 3 5.1/Stereo: 5.1 — меньше каналов, 7.1 — полный сетап. Против CLA Nx Stereo: CLA Nx — Mix LA, Studio 3 — Abbey Road. Против SuperVision: SuperVision — метры, Studio 3 — пространство.",
+      "what": "Вариант виртуальной комнаты Abbey Road Studio 3 от Waves для surround 7.1. Полная установка вокруг головы, стерео-комплекты, калибровка наушников и трекинг движений.",
+      "why": "Работа с 7.1-миксами в наушниках.",
+      "hear": "Каналы окружают голову, комната устойчива.",
+      "diff": "Против 5.1-версии: полная установка 7.1.",
       "sources": [
-        "MusicRadar: Abbey Road Studio 3 review",
-        "Sweetwater: Studio 3 отзывы"
+        "https://www.waves.com/plugins/abbey-road-studio-3"
       ],
       "controls": [
         {
           "name": "7.1 Setup",
-          "plain": "Восемь каналов сцены на наушниках.",
-          "turn": "Полный surround.",
-          "start": "Включён.",
-          "tooFar": "—"
+          "plain": "Включение установки 7.1",
+          "turn": "Слышны все каналы",
+          "start": "Вкл. для 7.1",
+          "tooFar": "Выкл. на стерео"
         },
         {
           "name": "Speaker Sets",
-          "plain": "Три пары стерео-мониторов комнаты.",
-          "turn": "Перекрёстная проверка.",
-          "start": "Near + mid.",
-          "tooFar": "—"
+          "plain": "Комплекты мониторов",
+          "turn": "Меняют дистанцию",
+          "start": "Near",
+          "tooFar": "Far"
         },
         {
           "name": "Headphone EQ",
-          "plain": "Полоса тона: убрать мешающее, добавить нужное.",
-          "turn": "Точность баланса.",
-          "start": "Свой модель.",
-          "tooFar": "—"
+          "plain": "Калибровка",
+          "turn": "Ровнее АЧХ",
+          "start": "Своя модель",
+          "tooFar": "Не та модель"
         },
         {
           "name": "Head Tracking + Ambience",
-          "plain": "Движение головы и объём комнаты.",
-          "turn": "Реализм.",
-          "start": "Средний ambience.",
-          "tooFar": "—"
+          "plain": "Трекинг и комната",
+          "turn": "Комната фиксирована",
+          "start": "Вкл.",
+          "tooFar": "Выкл. — комната едет"
         }
       ]
     },
     "Abbey Road Studio 3 Stereo": {
-      "what": "Стерео-версия виртуальной комнаты: акустика контрольной Studio 3 (Kanye, Radiohead, Pink Floyd) на наушниках через Nx — три набора мониторов (near/mid/far) и калибровка наушников.",
-      "why": "Лучше решения в банках: SuperHeroSamples — «значительно меньше усталости, звук естественнее — не втыкается в барабанные перепонки. С headphone EQ миксы переводятся заметно лучше». Sweetwater — «с тех пор принимаю лучшие решения — миксы переводятся на все системы».",
-      "hear": "Наушники становятся комнатой: направленный near-field звук, сбалансированная mid-field картина, большой масштаб mains.",
-      "diff": "Против CLA Nx Stereo: CLA Nx — комната Лорд-Алджа, Studio 3 — Abbey Road. Против Abbey Road Studio 3 5.1/Stereo: стерео — два канала, 5.1 — surround. Против SuperVision: метры против комнаты.",
+      "what": "Стерео-версия виртуальной комнаты Abbey Road Studio 3 от Waves. Три набора мониторов, двенадцать моделей наушников для калибровки, трекинг головы и уровень комнаты помогают слышать стерео-микс вне головы.",
+      "why": "Стерео-мониторинг в наушниках.",
+      "hear": "Сцена шире, инструменты звучат из комнаты, а не в голове.",
+      "diff": "Против полной версии: только стерео-комплекты.",
       "sources": [
-        "MusicRadar: Abbey Road Studio 3 review",
-        "SuperHeroSamples: Studio 3 Review",
-        "Sweetwater: Studio 3 отзывы"
+        "https://www.waves.com/plugins/abbey-road-studio-3"
       ],
       "controls": [
         {
           "name": "Monitor Sets (near/mid/far)",
-          "plain": "Три пары мониторов комнаты.",
-          "turn": "Три перспективы.",
-          "start": "Near-fields для деталей.",
-          "tooFar": "—"
+          "plain": "Три комплекта",
+          "turn": "Меняют дистанцию",
+          "start": "Near",
+          "tooFar": "Far на всём"
         },
         {
           "name": "Headphone EQ (12 моделей)",
-          "plain": "Полоса тона: убрать мешающее, добавить нужное.",
-          "turn": "Плоский отклик.",
-          "start": "Выберите модель.",
-          "tooFar": "—"
+          "plain": "Калибровка наушников",
+          "turn": "Ровнее АЧХ",
+          "start": "Своя модель",
+          "tooFar": "Не та модель"
         },
         {
           "name": "Head Tracking",
-          "plain": "Камера следит за головой.",
-          "turn": "Стабильная сцена.",
-          "start": "Вкл, если не мешает.",
-          "tooFar": "Медленный трекинг."
+          "plain": "Трекинг головы",
+          "turn": "Комната фиксирована",
+          "start": "Вкл.",
+          "tooFar": "Выкл. — комната едет"
         },
         {
           "name": "Room / Ambience",
-          "plain": "Объём и характер комнаты.",
-          "turn": "Реализм пространства.",
-          "start": "Средний.",
-          "tooFar": "Гул."
+          "plain": "Уровень комнаты",
+          "turn": "Больше — больше отражений",
+          "start": "Средний",
+          "tooFar": "Максимум — гул"
         }
       ]
     },
     "Abbey Road TG Mastering Live Mono": {
-      "what": "Моно Live-версия мастеринг-цепи TG (TG12410): модули Input (Tape EQ, Transpose), EQ, компрессор, лимитер и Spreader; низкая латентность для сцены.",
-      "why": "Живой мастеринг-тракт Abbey Road: MusicRadar о Live-линейке — «очень низкие задержки: пониженный апсемплинг и нелинейно-фазовые IIR-сайдчейны вместо FIR».",
-      "hear": "Сцена получает винтажный TG-полиш: тон, клей и ограничение без задержки мониторинга.",
-      "diff": "Против Abbey Road TG Mastering Mono: обычная — студийная точность, Live — скорость. Против Abbey Road TG Mastering Live Stereo: Live Stereo — пара каналов. Против bx_masterdesk: masterdesk — стол Brainworx, TG — консоль EMI.",
+      "what": "Низколатентная моно-версия мастеринг-цепи TG12410 от Waves для концертов. Вход с ленточным EQ, эквалайзер, компрессор, лимитер и Spreader работают с малой задержкой.",
+      "why": "Мастеринг-характер на живом выступлении.",
+      "hear": "Плотнее и ровнее без заметной задержки.",
+      "diff": "Против студийной версии: ниже латентность и проще управление.",
       "sources": [
-        "MusicRadar: TG Mastering Chain review (Live)",
-        "Mixonline: TG Mastering Chain"
+        "https://www.waves.com/plugins/abbey-road-tg-mastering-chain"
       ],
       "controls": [
         {
           "name": "Input (Tape EQ + Transpose)",
-          "plain": "Гейн, ленточный EQ и смена каналов местами.",
-          "turn": "Входной характер.",
-          "start": "Малый Tape EQ.",
-          "tooFar": "—"
+          "plain": "Вход и ленточный EQ",
+          "turn": "Больше — сильнее окрас",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — перегруз"
         },
         {
           "name": "EQ Module",
-          "plain": "Полосы с хорошо выбранными частотами.",
-          "turn": "Тон.",
-          "start": "Малые ходы.",
-          "tooFar": "—"
+          "plain": "Эквалайзер консоли",
+          "turn": "Больше — сильнее окрас",
+          "start": "±1,5 дБ",
+          "tooFar": "±6 дБ — резко"
         },
         {
-          "name": "Compressor + Limiter",
-          "plain": "Компрессия и лимитер (Modern-алгоритм).",
-          "turn": "Контроль и громкость.",
-          "start": "Лёгкая компрессия.",
-          "tooFar": "Сплющено."
+          "name": "Compressor + Limiter (Modern)",
+          "plain": "Динамика",
+          "turn": "Больше — плотнее",
+          "start": "GR 2–3 дБ",
+          "tooFar": "GR 8 дБ — плоско"
         },
         {
           "name": "Spreader",
-          "plain": "M/S-расширение (в стерео).",
-          "turn": "Ширина.",
-          "start": "1–2.",
-          "tooFar": "—"
+          "plain": "Ширина",
+          "turn": "Больше — шире",
+          "start": "Небольшое расширение",
+          "tooFar": "Максимум — развал"
         }
       ]
     },
     "Abbey Road TG Mastering Live Stereo": {
-      "what": "Стерео Live-версия мастеринг-цепи TG12410: пять модулей (Input с Tape EQ, EQ, компрессор, лимитер, Spreader) с режимами Stereo/Duo/M-S — низколатентно для концертов.",
-      "why": "Ширина и разделение втб: indie-форум — «дал проекту чудесное разделение, более широкое поле и впечатляющий 3D-фил — только за это стоит цены в десять раз большей».",
-      "hear": "Живой стерео-тракт EMI: тёплый тон, музыкальная компрессия, деликатный Spreader и Modern-лимитер.",
-      "diff": "Против Abbey Road TG Mastering Stereo: студийная версия точнее, Live — быстрее. Против Abbey Road TG Mastering Live Mono: Mono — канал. Против Waves SSL G-Master Buss Compressor: G-Master — только компрессор, TG — цепь модулей.",
+      "what": "Низколатентная стерео-версия мастеринг-цепи TG12410 от Waves для концертов. Вход с ленточным EQ, эквалайзер, компрессор, лимитер и Spreader работают с малой задержкой.",
+      "why": "Мастеринг-характер на живом выступлении.",
+      "hear": "Плотнее и ровнее без заметной задержки.",
+      "diff": "Против студийной версии: ниже латентность и проще управление.",
       "sources": [
-        "MusicRadar: TG Mastering Chain review",
-        "Indie Recording Depot: TGMC отзывы"
-      ],
-      "controls": [
-        {
-          "name": "Module Order",
-          "plain": "Средние три модуля переставляются.",
-          "turn": "Цепь под задачу.",
-          "start": "Дефолт-порядок.",
-          "tooFar": "—"
-        },
-        {
-          "name": "Stereo / Duo / M-S",
-          "plain": "Пространственное положение и ширина.",
-          "turn": "Пространственный контроль.",
-          "start": "Stereo.",
-          "tooFar": "—"
-        },
-        {
-          "name": "Comp + Limiter (Modern)",
-          "plain": "Компрессия и лимитер с сайдчейн-фильтрами.",
-          "turn": "Громкость и клей.",
-          "start": "Лёгкие.",
-          "tooFar": "—"
-        },
-        {
-          "name": "Spreader",
-          "plain": "Самое естественное расширение по M/S.",
-          "turn": "Ширина мастера.",
-          "start": "1–2.",
-          "tooFar": "Развал."
-        }
-      ]
-    },
-    "Abbey Road TG Mastering Mono": {
-      "what": "Моно-версия мастеринг-цепи Abbey Road TG (TG12410): Input-модуль с Tape EQ и Transpose, EQ, компрессор, лимитер и Spreader — классика EMI для одиночного канала.",
-      "why": "Не только мастеринг: Mixonline — «отлично и на отдельных треках — кик, снейр, оверхэды, бас, акустика, вокал — всегда полезен для скульптурирования; мощный канал-стрип».",
-      "hear": "Канал получает винтажную цепь EMI: Tape EQ в Input добавляет вайб, компрессор мягко склеивает.",
-      "diff": "Против Abbey Road TG Mastering Stereo: Stereo — режимы Duo/M-S и Spreader, Mono — канал. Против Abbey Road EMI TG12345 Ch Mono: TG12345 — канальный стрип консоли, TG Mastering — мастеринг-цепь. Против bx_masterdesk: masterdesk — весь стол одним окном, TG — модульная классика.",
-      "sources": [
-        "Mixonline: TG Mastering Chain",
-        "Audiopluginguy: TG Mastering Chain review"
-      ],
-      "controls": [
-        {
-          "name": "Input Module",
-          "plain": "Гейн, Tape EQ, полярность и Transpose.",
-          "turn": "Вход и ленточный вайб.",
-          "start": "Tape EQ слегка.",
-          "tooFar": "—"
-        },
-        {
-          "name": "EQ Module",
-          "plain": "Полосы с фиксированными, но удачными частотами.",
-          "turn": "Тон.",
-          "start": "Малые бусты.",
-          "tooFar": "—"
-        },
-        {
-          "name": "Compressor",
-          "plain": "Программно-зависимая компрессия.",
-          "turn": "Клей.",
-          "start": "Лёгкая.",
-          "tooFar": "—"
-        },
-        {
-          "name": "Limiter + Spreader",
-          "plain": "Лимитер (Modern/Classic) и расширение.",
-          "turn": "Финал и ширина.",
-          "start": "Modern, потолок −1 дБ.",
-          "tooFar": "—"
-        }
-      ]
-    },
-    "Abbey Road TG Mastering Stereo": {
-      "what": "Стерео-версия мастеринг-цепи TG12410: пять модулей — Input (Tape EQ, полярность, Transpose), EQ, компрессор, лимитер и Spreader; режимы Stereo/Duo/M-S, переупорядочивание, соло полос.",
-      "why": "Вибе и винтаж: Mixonline — «впечатлён: гибкий порядок сигнала, режимы ST/Duo/MS, отличное метрирование с TG Meter Bridge. Spreader под рукой — отлично на стерео-контенте». Sweetwater — «spreader — самый естественный стерео-расширитель, что я слышал (1–2!)».",
-      "hear": "Мастер или шина через EMI-цепь: тёплый тон, M/S-ширина, Modern-лимитер к месту; семплы звучат естественнее.",
-      "diff": "Против Abbey Road TG Mastering Mono: Mono — канал, Stereo — Duo/M/S. Против Waves SSL G-Master Buss Compressor: G-Master — VCA-компрессор, TG — вся цепь. Против bx_masterdesk True Peak: masterdesk TP — TP-лимитер, TG — винтажная классика.",
-      "sources": [
-        "Mixonline: TG Mastering Chain",
-        "Sweetwater: TG Mastering Chain отзывы",
-        "MusicRadar: TG Mastering Chain review"
+        "https://www.waves.com/plugins/abbey-road-tg-mastering-chain"
       ],
       "controls": [
         {
           "name": "Input (Tape EQ + Transpose)",
-          "plain": "Ленточный EQ входа и смена каналов для оценки ширины.",
-          "turn": "Вайб и диагностика.",
-          "start": "15 ips влево — верх открывается.",
-          "tooFar": "Smeared верх."
+          "plain": "Вход и ленточный EQ",
+          "turn": "Больше — сильнее окрас",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — перегруз"
         },
         {
-          "name": "EQ (solo per band)",
-          "plain": "Полосы с мониторингом каждой.",
-          "turn": "Тон с проверкой.",
-          "start": "1–2 полосы.",
-          "tooFar": "—"
+          "name": "EQ Module",
+          "plain": "Эквалайзер консоли",
+          "turn": "Больше — сильнее окрас",
+          "start": "±1,5 дБ",
+          "tooFar": "±6 дБ — резко"
+        },
+        {
+          "name": "Compressor + Limiter (Modern)",
+          "plain": "Динамика",
+          "turn": "Больше — плотнее",
+          "start": "GR 2–3 дБ",
+          "tooFar": "GR 8 дБ — плоско"
+        },
+        {
+          "name": "Spreader",
+          "plain": "Ширина",
+          "turn": "Больше — шире",
+          "start": "Небольшое расширение",
+          "tooFar": "Максимум — развал"
+        }
+      ]
+    },
+    "Abbey Road TG Mastering Mono": {
+      "what": "Mono-версия мастеринг-цепи TG12410 от Waves. Вход с ленточным EQ и транспонированием, эквалайзер консоли, компрессор, лимитер и Spreader дают характер Abbey Road на мастере.",
+      "why": "Плотный мастеринг с британским характером.",
+      "hear": "Плотнее и шире, верх мягкий; при перекруте — плоско.",
+      "diff": "Против TG Mastering Chain: фиксированный порядок модулей.",
+      "sources": [
+        "https://www.waves.com/plugins/abbey-road-tg-mastering-chain"
+      ],
+      "controls": [
+        {
+          "name": "Input Module",
+          "plain": "Tape EQ и Transpose",
+          "turn": "Больше — сильнее окрас",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — перегруз"
+        },
+        {
+          "name": "EQ Module",
+          "plain": "Полосы EQ",
+          "turn": "Больше — сильнее окрас",
+          "start": "±1,5 дБ",
+          "tooFar": "±6 дБ — резко"
         },
         {
           "name": "Compressor + Limiter",
-          "plain": "Клей и лимитер Modern/Classic.",
-          "turn": "Динамика и громкость.",
-          "start": "Лёгкий клей.",
-          "tooFar": "Старая школа жёстко."
+          "plain": "Динамика",
+          "turn": "Больше — плотнее",
+          "start": "GR 2–3 дБ",
+          "tooFar": "GR 8 дБ — плоско"
         },
         {
-          "name": "Spreader (M/S)",
-          "plain": "Пространственное положение и ширина.",
-          "turn": "Ширина мастера.",
-          "start": "1–2.",
-          "tooFar": "Фазовые края."
+          "name": "Spreader",
+          "plain": "Ширина",
+          "turn": "Больше — шире",
+          "start": "Небольшое расширение",
+          "tooFar": "Максимум — развал"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход",
+          "turn": "Компенсация",
+          "start": "Выровнять с bypass",
+          "tooFar": "Громче bypass"
+        }
+      ]
+    },
+    "Abbey Road TG Mastering Stereo": {
+      "what": "Stereo-версия мастеринг-цепи TG12410 от Waves. Вход с ленточным EQ и транспонированием, эквалайзер консоли, компрессор, лимитер и Spreader дают характер Abbey Road на мастере.",
+      "why": "Плотный мастеринг с британским характером.",
+      "hear": "Плотнее и шире, верх мягкий; при перекруте — плоско.",
+      "diff": "Против TG Mastering Chain: фиксированный порядок модулей.",
+      "sources": [
+        "https://www.waves.com/plugins/abbey-road-tg-mastering-chain"
+      ],
+      "controls": [
+        {
+          "name": "Input Module",
+          "plain": "Tape EQ и Transpose",
+          "turn": "Больше — сильнее окрас",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — перегруз"
+        },
+        {
+          "name": "EQ Module",
+          "plain": "Полосы EQ",
+          "turn": "Больше — сильнее окрас",
+          "start": "±1,5 дБ",
+          "tooFar": "±6 дБ — резко"
+        },
+        {
+          "name": "Compressor + Limiter",
+          "plain": "Динамика",
+          "turn": "Больше — плотнее",
+          "start": "GR 2–3 дБ",
+          "tooFar": "GR 8 дБ — плоско"
+        },
+        {
+          "name": "Spreader",
+          "plain": "Ширина",
+          "turn": "Больше — шире",
+          "start": "Небольшое расширение",
+          "tooFar": "Максимум — развал"
+        },
+        {
+          "name": "Output",
+          "plain": "Выход",
+          "turn": "Компенсация",
+          "start": "Выровнять с bypass",
+          "tooFar": "Громче bypass"
         }
       ]
     },
     "Abbey Road TG Meter Bridge Mono": {
-      "what": "Моно-версия моста метров TG: три исторических метра TG12410 (вход, редукция усиления, выход) — одна инстанция обслуживает все TG Mastering Chain проекта через Track Menu.",
-      "why": "Те же метра, что у инженеров Abbey Road: MusicRadar — «TG Meter Bridge даёт те же три метра, которыми пользовались инженеры с реальным TG12410; достаточно одной инстанции на проект».",
-      "hear": "Аналоговая индикация винтажной цепи: стрелки VU живут и дышат вместе с TG-модулями.",
-      "diff": "Против Abbey Road TG Meter Bridge Stereo: Stereo — пара метров, Mono — один. Против bx_meter: bx_meter — peak/VU/loudness, TG Meter Bridge — исторические метры TG. Против SuperVision: SuperVision — мультитул, TG — винтажная верность.",
+      "what": "Мост метров TG12410 от Waves в моно-исполнении. Показывает вход, подавление усиления и выход выбранного экземпляра TG Mastering Chain, не обрабатывая звук.",
+      "why": "Видеть, что делает мастеринг-цепь.",
+      "hear": "Ничего не меняет — только показывает уровни.",
+      "diff": "Против встроенных метров DAW: исторические метры TG и прямая связь с цепью.",
       "sources": [
-        "MusicRadar: TG Mastering Chain review (Meter Bridge)",
-        "Audiopluginguy: TG Meter Bridge"
+        "https://www.waves.com/plugins/abbey-road-tg-meter-bridge"
       ],
       "controls": [
         {
-          "name": "Source Select (In/GR/Out)",
-          "plain": "Красная ручка: вход, редукция или выход.",
-          "turn": "Что меряем.",
-          "start": "Output.",
-          "tooFar": "—"
+          "name": "Source Select (In / GR / Out)",
+          "plain": "Источник метра",
+          "turn": "Показывает вход, подавление или выход",
+          "start": "Out",
+          "tooFar": "In на всём — не видно результата"
         },
         {
           "name": "Track Menu",
-          "plain": "Выбор инстанции TG Mastering для мониторинга.",
-          "turn": "Одна инстанция на проект.",
-          "start": "Укажите нужный TG.",
-          "tooFar": "—"
+          "plain": "Выбор экземпляра TG",
+          "turn": "Показывает нужную дорожку",
+          "start": "Своя дорожка",
+          "tooFar": "Чужая — ложные цифры"
         },
         {
           "name": "Meter Ballistics",
-          "plain": "Показывает состояние сигнала.",
-          "turn": "Скорость отклика.",
-          "start": "Дефолт.",
-          "tooFar": "—"
+          "plain": "Баллистика",
+          "turn": "VU мягче, пик точнее",
+          "start": "VU",
+          "tooFar": "Пик на всём — дёргается"
         },
         {
           "name": "Calibration",
-          "plain": "Динамика: где и насколько сильно работает обработка.",
-          "turn": "Точные показания.",
-          "start": "Дефолт.",
-          "tooFar": "—"
+          "plain": "Калибровка",
+          "turn": "Ставит 0 VU",
+          "start": "−18 дБFS",
+          "tooFar": "Не та калибровка — ложные цифры"
         }
       ]
     },
     "Abbey Road TG Meter Bridge Stereo": {
-      "what": "Стерео-версия моста метров TG12410: три пары исторических метров (вход, gain reduction, выход), обслуживающие любую инстанцию TG Mastering Chain в проекте.",
-      "why": "Идеальная пара к цепи: Audiopluginguy — «красивый старый-школьный метр показывает выход, вход, редукцию и фазу; умеет выбирать любую инстанцию TG на любом треке — люблю плагины, знающие, что происходит в других треках».",
-      "hear": "Пара стрелок TG следит за стерео-цепью: честная аналоговая телеметрия винтажного тракта.",
-      "diff": "Против Abbey Road TG Meter Bridge Mono: Mono — один метр, Stereo — пара. Против bx_meter: bx_meter — универсальный измеритель, TG — компаньон цепи. Против PAZ- Frequency Stereo: PAZ — спектр, TG — уровни и GR.",
+      "what": "Стерео-версия моста метров TG12410 от Waves. Три пары метров показывают вход, подавление и выход выбранной цепи TG Mastering Chain, помогая видеть перекос каналов.",
+      "why": "Контроль мастеринг-цепи в стерео.",
+      "hear": "Звук не меняется, видны уровни и подавление.",
+      "diff": "Против моно-версии: пары метров и контроль стерео.",
       "sources": [
-        "Audiopluginguy: TG Meter Bridge",
-        "MusicRadar: TG Mastering Chain review"
+        "https://www.waves.com/plugins/abbey-road-tg-meter-bridge"
       ],
       "controls": [
         {
           "name": "Monitoring Source",
-          "plain": "Вход / Gain Reduction / Выход.",
-          "turn": "Режим измерения.",
-          "start": "Output.",
-          "tooFar": "—"
+          "plain": "Источник",
+          "turn": "Вход, подавление или выход",
+          "start": "Out",
+          "tooFar": "In на всём"
         },
         {
           "name": "Instance Routing",
-          "plain": "Track Menu подключает любой TG проекта.",
-          "turn": "Одна инстанция — все метры.",
-          "start": "Главная шина.",
-          "tooFar": "—"
+          "plain": "Выбор экземпляра",
+          "turn": "Показывает нужную цепь",
+          "start": "Своя",
+          "tooFar": "Чужая — ложные цифры"
         },
         {
           "name": "Stereo Pair",
-          "plain": "Два метра — левый/правый.",
-          "turn": "Баланс каналов.",
-          "start": "Следите за расхождением.",
-          "tooFar": "—"
+          "plain": "Стереопара",
+          "turn": "Левый и правый каналы",
+          "start": "Оба",
+          "tooFar": "Один канал — не видно перекоса"
         },
         {
           "name": "Scale / Ballistics",
-          "plain": "Шкала и скорость реакции стрелки.",
-          "turn": "Традиции TG12410.",
-          "start": "Дефолт.",
-          "tooFar": "—"
+          "plain": "Шкала и баллистика",
+          "turn": "VU или пик",
+          "start": "VU",
+          "tooFar": "Пик на всём — дёргается"
         }
       ]
     },
     "Abbey Road The King's Microphones M": {
-      "what": "Моно-версия королевских микрофонов: три музейных EMI-микрофона 1920–30-х — Георга V, Георга VI и королевы Елизаветы — с тремя настройками близости каждый.",
-      "why": "Ретро-мгновенно: SPLNetwork — «любой из King's Microphones даёт мгновенный ретро-звук вокалу и особенно полезен для войсовер-эффектов; на ауксе мужского вокала добавил тела; внутри явно есть компрессия помимо тембральной смены».",
-      "hear": "Голос из 1930-х: золотая винтажная окраска трёх монарших микрофонов; сведение и VO-эффекты.",
-      "diff": "Против Abbey Road The King's Microphones S: S — стерео-версия, M — моно. Против Grungelizer: Grungelizer — винил-грязь, King's Mics — музейные микрофоны. Против Abbey Road Vinyl Mono: Vinyl — пластинка, King's — микрофоны.",
+      "what": "Моно-компонент плагина The King's Microphones от Waves. Три исторических микрофона королевской семьи из архива EMI и три позиции приближения дают характерный тембр без другой обработки.",
+      "why": "Исторический тембр голоса и инструментов.",
+      "hear": "Голос звучит иначе: ближе — больше низа и тела.",
+      "diff": "Против обычного эквалайзера: готовые тембры реальных микрофонов.",
       "sources": [
-        "Gearjunkies: The King's Microphones (история)",
-        "SPLNetwork: Abbey Road Collection Review",
-        "audiomovers: The King's Microphones"
+        "https://www.waves.com/plugins/abbey-road-the-kings-microphones"
       ],
       "controls": [
         {
-          "name": "Mic Select (3 короля)",
-          "plain": "Георг V, Георг VI, Елизавета — три характера.",
-          "turn": "Тембр эпохи.",
-          "start": "George VI.",
-          "tooFar": "—"
+          "name": "Mic Select",
+          "plain": "Выбор из трёх микрофонов",
+          "turn": "Меняет тембр",
+          "start": "Первый",
+          "tooFar": "Один на всём"
         },
         {
-          "name": "Proximity (3 позиции)",
-          "plain": "Близость к каждому микрофону.",
-          "turn": "Фокус НЧ-окраски.",
-          "start": "Средняя.",
-          "tooFar": "Бубнение."
+          "name": "Proximity",
+          "plain": "Позиция приближения",
+          "turn": "Ближе — больше низа",
+          "start": "Средняя",
+          "tooFar": "Вплотную — бубнёж"
         },
         {
           "name": "Input / Output",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение громкости.",
-          "turn": "Ровная доза ретро.",
-          "start": "По метрам.",
-          "tooFar": "—"
+          "plain": "Уровни",
+          "turn": "Компенсация",
+          "start": "Выровнять с bypass",
+          "tooFar": "Громче bypass"
         },
         {
           "name": "Bypass / Compare",
-          "plain": "Обход и сравнение до/после.",
-          "turn": "Честная проверка.",
-          "start": "Регулярно.",
-          "tooFar": "—"
+          "plain": "Сравнение",
+          "turn": "Мгновенно к сухому",
+          "start": "По кнопке",
+          "tooFar": "Забыть выключить"
         }
       ]
     },
     "Abbey Road The King's Microphones S": {
-      "what": "Стерео-версия королевских микрофонов: три исторических EMI-микрофона (Георг V, Георг VI, Елизавета) с тремя proximity-настройками — на синт-слои, гитары и барабаны.",
-      "why": "Уникальные слои: Abbey Road — «инженеры любят создавать уникальные синт- и гитарные слои, но и на барабанах звучат отлично»; Gearspace — «на басовом сенде в бленде — приятные эффекты».",
-      "hear": "Стерео-трек через королевский микрофон: мгновенный винтаж-лак, узнаваемая окраска радиоречи.",
-      "diff": "Против Abbey Road The King's Microphones M: M — моно, S — стерео-картина. Против Unfiltered Audio Needlepoint: Needlepoint — винил-симуляция, King's — микрофоны. Против Chorus: хорус — модуляция, King's — тембр эпохи.",
+      "what": "Стерео-компонент плагина The King's Microphones от Waves. Три исторических микрофона королевской семьи из архива EMI и три позиции приближения дают характерный тембр без другой обработки.",
+      "why": "Исторический тембр голоса и инструментов.",
+      "hear": "Голос звучит иначе: ближе — больше низа и тела.",
+      "diff": "Против обычного эквалайзера: готовые тембры реальных микрофонов.",
       "sources": [
-        "audiomovers: The King's Microphones (слои)",
-        "Gearspace: Waves Abbey Road (King's Mics)",
-        "Gearjunkies: The King's Microphones"
+        "https://www.waves.com/plugins/abbey-road-the-kings-microphones"
       ],
       "controls": [
         {
-          "name": "Mic Model (3)",
-          "plain": "Три королевских микрофона.",
-          "turn": "Характер окраски.",
-          "start": "По источнику.",
-          "tooFar": "—"
+          "name": "Mic Select",
+          "plain": "Выбор из трёх микрофонов",
+          "turn": "Меняет тембр",
+          "start": "Первый",
+          "tooFar": "Один на всём"
         },
         {
-          "name": "Proximity Settings",
-          "plain": "Три дистанции на модель: близко, средне и далеко.",
-          "turn": "НЧ-поведение.",
-          "start": "Средняя.",
-          "tooFar": "Гул."
+          "name": "Proximity",
+          "plain": "Позиция приближения",
+          "turn": "Ближе — больше низа",
+          "start": "Средняя",
+          "tooFar": "Вплотную — бубнёж"
         },
         {
-          "name": "Stereo Processing",
-          "plain": "Пространственное положение и ширина.",
-          "turn": "Ширина ретро-слоя.",
-          "start": "Умеренная.",
-          "tooFar": "—"
+          "name": "Input / Output",
+          "plain": "Уровни",
+          "turn": "Компенсация",
+          "start": "Выровнять с bypass",
+          "tooFar": "Громче bypass"
         },
         {
-          "name": "Mix / Output",
-          "plain": "Доля эффекта и итоговый уровень с запасом.",
-          "turn": "Вкусовая пропорция.",
-          "start": "Сверяйте до/после.",
-          "tooFar": "—"
+          "name": "Bypass / Compare",
+          "plain": "Сравнение",
+          "turn": "Мгновенно к сухому",
+          "start": "По кнопке",
+          "tooFar": "Забыть выключить"
         }
       ]
     },
     "Abbey Road Vinyl Light Mono": {
-      "what": "Облегчённая моно-версия винильного тракта Abbey Road: тонкий слой пластинки — лёгкий RIAA-тон, шум и механика — без тяжёлого CPU полной версии.",
-      "why": "Лёгкий прикосновение винтажа: младший брат полной версии для массовых инстанций — тот же характер, меньше груза.",
-      "hear": "Деликатная виниловая пыль на канале: чуть смягчённые цифровые края плюс лёгкий аналоговый фузз.",
-      "diff": "Против Abbey Road Vinyl Mono: полная версия — все инструменты станка, Light — экономная. Против Grungelizer: Grungelizer — грубая грязь, Vinyl Light — тонкий лак. Против Abbey Road J37 Tape Mono: J37 — лента, Vinyl Light — пластинка.",
+      "what": "Облегчённая моно-версия винильного тракта Abbey Road от Waves. Даёт основной окрас пластинки, шум, треск и механику при меньшей нагрузке на процессор, без полной цепи RIAA.",
+      "why": "Быстрый виниловый штрих на многих треках.",
+      "hear": "Теплее и грязнее, с лёгким треском.",
+      "diff": "Против полной Vinyl: меньше параметров и нагрузки.",
       "sources": [
-        "Sweetwater: Abbey Road Vinyl отзывы",
-        "Gearspace: Abbey Road Vinyl (характер)"
+        "https://www.waves.com/plugins/abbey-road-vinyl-light"
       ],
       "controls": [
         {
           "name": "Vinyl Character",
-          "plain": "Тонкий профиль пластинки.",
-          "turn": "Доза ретро.",
-          "start": "Минимальная.",
-          "tooFar": "—"
+          "plain": "Окрас винила",
+          "turn": "Больше — теплее",
+          "start": "30%",
+          "tooFar": "70%+ грязь"
         },
         {
-          "name": "Noise / Cracke",
-          "plain": "Шум и треск: деликатная подложка винила и щелчки.",
-          "turn": "Винтажная пыль.",
-          "start": "Мало.",
-          "tooFar": "Шумовое доминирование."
+          "name": "Noise / Crackle",
+          "plain": "Шум и треск",
+          "turn": "Больше — грязнее",
+          "start": "20%",
+          "tooFar": "60%+ треск"
         },
         {
           "name": "Mechanics",
-          "plain": "Механика проигрывателя: вращение, детонация и рывки.",
-          "turn": "Движение.",
-          "start": "Слегка.",
-          "tooFar": "—"
+          "plain": "Плавание и механика",
+          "turn": "Больше — плывёт",
+          "start": "15%",
+          "tooFar": "50%+ расстройка"
         },
         {
           "name": "Mix / Output",
-          "plain": "Доля эффекта и итоговый уровень с запасом.",
-          "turn": "Точная доза.",
-          "start": "Mix 20–40 %.",
-          "tooFar": "—"
+          "plain": "Смесь и выход",
+          "turn": "Меньше — прозрачнее",
+          "start": "100%",
+          "tooFar": "50% — слабее"
         }
       ]
     },
     "Abbey Road Vinyl Light Stereo": {
-      "what": "Облегчённая стерео-версия винила Abbey Road: тонкий виниловый профиль — RIAA-окраска, шум, механика — с меньшей нагрузкой на CPU.",
-      "why": "Для многих треков сразу: лёгкая версия сохраняет характер полной при экономии ресурсов на массовых инстанциях.",
-      "hear": "Стерео-шина слегка винтажится: мягкие края, лёгкий треск, деликатное сужение картинки — виниловая вуаль.",
-      "diff": "Против Abbey Road Vinyl Stereo: полная — весь станок, Light — экономный слой. Против Unfiltered Audio Needlepoint: Needlepoint — физмодель с компрессором, Vinyl Light — тонкий лак. Против Grungelizer: Grungelizer — грязь Cubase, Vinyl Light — прикосновение.",
+      "what": "Облегчённая стерео-версия винильного тракта Abbey Road от Waves. Основной окрас, шум, механика и поведение стерео при меньшей нагрузке, без полной цепи RIAA и фазовых искажений.",
+      "why": "Виниловый штрих на группах без тяжёлой нагрузки.",
+      "hear": "Шина теплее и шире, с лёгким треском.",
+      "diff": "Против полной Vinyl Stereo: меньше параметров.",
       "sources": [
-        "Sweetwater: Abbey Road Vinyl отзывы",
-        "KVR: Abbey Road Vinyl (тонкость)"
+        "https://www.waves.com/plugins/abbey-road-vinyl-light"
       ],
       "controls": [
         {
-          "name": "Profile / Character",
-          "plain": "Количество окраски и гармоник.",
-          "turn": "Направление тона.",
-          "start": "Мягкий.",
-          "tooFar": "—"
+          "name": "Vinyl Character",
+          "plain": "Окрас винила",
+          "turn": "Больше — теплее",
+          "start": "30%",
+          "tooFar": "70%+ грязь"
         },
         {
-          "name": "Noise + Mechanics",
-          "plain": "Шум и механика: виниловая подложка и вращение пластинки.",
-          "turn": "Живость станка.",
-          "start": "Минимум.",
-          "tooFar": "Треск-перебор."
+          "name": "Noise / Crackle",
+          "plain": "Шум и треск",
+          "turn": "Больше — грязнее",
+          "start": "20%",
+          "tooFar": "60%+ треск"
+        },
+        {
+          "name": "Mechanics",
+          "plain": "Плавание и механика",
+          "turn": "Больше — плывёт",
+          "start": "15%",
+          "tooFar": "50%+ расстройка"
+        },
+        {
+          "name": "Mix / Output",
+          "plain": "Смесь и выход",
+          "turn": "Меньше — прозрачнее",
+          "start": "100%",
+          "tooFar": "50% — слабее"
         },
         {
           "name": "Stereo Behavior",
-          "plain": "Виниловое поведение картинки.",
-          "turn": "Вуаль ширины.",
-          "start": "Естественное.",
-          "tooFar": "—"
-        },
-        {
-          "name": "Mix",
-          "plain": "Доля эффекта: 0 — только исходник, 100 % — только обработка.",
-          "turn": "Вкус.",
-          "start": "20–40 %.",
-          "tooFar": "—"
+          "plain": "Поведение стерео",
+          "turn": "Больше — шире",
+          "start": "Среднее",
+          "tooFar": "Максимум — развал"
         }
       ]
     },
     "Abbey Road Vinyl Mono": {
-      "what": "Моно-версия полного винильного тракта Abbey Road: моделирование всей цепочки master-лента → лак → пресс — RIAA, шум, треск, wow/flutter, фазовые искажения и механика.",
-      "why": "Больше, чем треск: Gearspace — «лучшая эмуляция винила из существующих: невероятные сатурационные характеристики и абсолютно безумные настройки фазовых искажений. Гауссово размытие и плёночное зерно — смягчить жёсткие цифровые края и вернуть аналоговую fuzzy».",
-      "hear": "Канал проходит полный путь пластинки: честный тяжёлый низ, рафинированная стерео-глубина, уникальные высокие — не только щелчки.",
-      "diff": "Против Abbey Road Vinyl Stereo: Stereo — полный стерео-путь, Mono — канал. Против Abbey Road Vinyl Light Mono: Light — экономный слой, полная — весь станок. Против Grungelizer: Grungelizer — поверхностная грязь, Vinyl — полный тракт пресса.",
+      "what": "Моно-версия полного винильного тракта Abbey Road от Waves. Моделируется путь от мастер-ленты через лак до пресса: драйв, скорость, плавание, шум, треск, кривая RIAA и фазовые искажения.",
+      "why": "Виниловый характер и грязь на одном треке.",
+      "hear": "Теплее и грязнее, с треском и плаванием; при перекруте — искажения.",
+      "diff": "Против простой сатурации: полная механическая цепь пластинки.",
       "sources": [
-        "Gearspace: Why is Abbey Road Vinyl so disliked (фанаты)",
-        "KVR: Abbey Road Vinyl recommended",
-        "Sweetwater: Abbey Road Vinyl отзывы"
+        "https://www.waves.com/plugins/abbey-road-vinyl"
       ],
       "controls": [
         {
-          "name": "Turntable / Mechanical",
-          "plain": "Механика: RPM, мотор, wow/flutter.",
-          "turn": "Движение станка.",
-          "start": "33⅓, лёгкий wow.",
-          "tooFar": "Истирание."
+          "name": "Drive",
+          "plain": "Драйв винильного тракта",
+          "turn": "Больше — грязнее",
+          "start": "30%",
+          "tooFar": "70%+ искажения"
+        },
+        {
+          "name": "Speed (33 / 45 / 78)",
+          "plain": "Скорость пластинки",
+          "turn": "Меняет характер и шум",
+          "start": "33",
+          "tooFar": "78 на всём — жестяно"
+        },
+        {
+          "name": "Wow & Flutter",
+          "plain": "Плавание скорости",
+          "turn": "Больше — плывёт",
+          "start": "15%",
+          "tooFar": "50%+ расстраивает"
         },
         {
           "name": "Noise / Crackle / Dust",
-          "plain": "Шум, треск, пыль пластинки.",
-          "turn": "Виниловый возраст.",
-          "start": "Деликатно.",
-          "tooFar": "Шумовая каша."
+          "plain": "Шум, треск и пыль",
+          "turn": "Больше — грязнее",
+          "start": "20%",
+          "tooFar": "60%+ треск поверх музыки"
         },
         {
-          "name": "RIAA + Phase Distortion",
-          "plain": "Тонкривая пресса и фазовые искажения.",
-          "turn": "Уникальный винтаж-характер.",
-          "start": "Умеренно.",
-          "tooFar": "Безумие фазы."
+          "name": "RIAA / Tone",
+          "plain": "Кривая RIAA и тон",
+          "turn": "Меняет баланс",
+          "start": "По умолчанию",
+          "tooFar": "Крайние значения"
         },
         {
-          "name": "EQ / Saturation",
-          "plain": "Полоса тона: убрать мешающее, добавить нужное.",
-          "turn": "Тепло и низ.",
-          "start": "Естественное.",
-          "tooFar": "—"
+          "name": "Phase Distortion",
+          "plain": "Фазовые искажения",
+          "turn": "Больше — уже стерео",
+          "start": "20%",
+          "tooFar": "70%+ моно"
+        },
+        {
+          "name": "Mix",
+          "plain": "Смесь с сухим",
+          "turn": "Меньше — прозрачнее",
+          "start": "100%",
+          "tooFar": "50% — эффект слабее"
         }
       ]
     },
     "Abbey Road Vinyl Stereo": {
-      "what": "Стерео-версия полного винильного тракта Abbey Road: master-лента → лак → пресс — RIAA-окраска, механика, шум, фазовые искажения и сатурация на стерео-микс.",
-      "why": "Красивейшие верхние: KVR — «единственный плагин, дающий винил-звук, который я искал: чуть тяжелее бас, чуть рафинированнее стерео-измерение, чуть больше верха — один из любимых саунд-энхансеров». Sweetwater — «просто прогон мастера через пресетную EQ-систему — приятный клей».",
-      "hear": "Мастер надевает виниловую кожу: мягкие края, клей, характерные высокие — и полный набор шумов по желанию.",
-      "diff": "Против Abbey Road Vinyl Mono: Mono — канал, Stereo — микс-шинский путь. Против Abbey Road Vinyl Light Stereo: Light — экономно, полная — весь тракт. Против Unfiltered Audio Needlepoint: Needlepoint — физмодель с Spindown, Vinyl — тракт производства.",
+      "what": "Стерео-версия полного винильного тракта Abbey Road от Waves. Оба канала проходят путь от мастер-ленты до пресса с драйвом, механикой, шумом, RIAA и управлением глубиной стерео.",
+      "why": "Виниловый характер на группах и мастере.",
+      "hear": "Шина теплее и грязнее, стерео глубже; при перекруте — искажения.",
+      "diff": "Против моно-версии: стерео-глубина и работа на шине.",
       "sources": [
-        "KVR: Abbey Road Vinyl recommended",
-        "Sweetwater: Abbey Road Vinyl отзывы",
-        "Gearspace: Abbey Road Vinyl"
+        "https://www.waves.com/plugins/abbey-road-vinyl"
       ],
       "controls": [
         {
-          "name": "Full Chain (tape→lacquer→press)",
-          "plain": "Весь производственный тракт пластинки.",
-          "turn": "Глубина винтажа.",
-          "start": "Середина цепочки.",
-          "tooFar": "Артефакт-город."
+          "name": "Drive",
+          "plain": "Драйв винильного тракта",
+          "turn": "Больше — грязнее",
+          "start": "30%",
+          "tooFar": "70%+ искажения"
+        },
+        {
+          "name": "Speed (33 / 45 / 78)",
+          "plain": "Скорость пластинки",
+          "turn": "Меняет характер и шум",
+          "start": "33",
+          "tooFar": "78 на всём — жестяно"
+        },
+        {
+          "name": "Wow & Flutter",
+          "plain": "Плавание скорости",
+          "turn": "Больше — плывёт",
+          "start": "15%",
+          "tooFar": "50%+ расстраивает"
         },
         {
           "name": "Noise / Crackle / Dust",
-          "plain": "Полный набор виниловых шумов.",
-          "turn": "Возраст пластинки.",
-          "start": "По вкусу.",
-          "tooFar": "Щелчки-доминанта."
+          "plain": "Шум, треск и пыль",
+          "turn": "Больше — грязнее",
+          "start": "20%",
+          "tooFar": "60%+ треск поверх музыки"
         },
         {
-          "name": "RIAA / Phase / Saturation",
-          "plain": "Тонкривая, фаза и сатурация лака.",
-          "turn": "Характерный винил-звук.",
-          "start": "Умеренные.",
-          "tooFar": "—"
+          "name": "RIAA / Tone",
+          "plain": "Кривая RIAA и тон",
+          "turn": "Меняет баланс",
+          "start": "По умолчанию",
+          "tooFar": "Крайние значения"
+        },
+        {
+          "name": "Phase Distortion",
+          "plain": "Фазовые искажения",
+          "turn": "Больше — уже стерео",
+          "start": "20%",
+          "tooFar": "70%+ моно"
+        },
+        {
+          "name": "Mix",
+          "plain": "Смесь с сухим",
+          "turn": "Меньше — прозрачнее",
+          "start": "100%",
+          "tooFar": "50% — эффект слабее"
         },
         {
           "name": "Stereo Depth",
-          "plain": "Виниловое поведение стерео-картины.",
-          "turn": "Рафинированная глубина.",
-          "start": "Естественная.",
-          "tooFar": "—"
+          "plain": "Глубина стерео",
+          "turn": "Больше — шире",
+          "start": "Средняя",
+          "tooFar": "Максимум — развал"
         }
       ]
     },
@@ -76750,42 +76781,76 @@
       ]
     },
     "AcouFiend": {
-      "what": "AcouFiend — симулятор акустического фидбэка и sustainer. Он создаёт обратную связь на длинных нотах и аккордах без громкого усилителя.",
-      "why": "Когда нужен контролируемый фидбэк на сцене или в наушниках, e-bow-подобные дроны и гармонии, которые следуют за игрой.",
-      "hear": "На длинной ноте появляется выбранная гармоника, плавно нарастает и исчезает. Harmonic меняет высоту, fade in/out — естественность, sensitivity — реакцию на атаку и бенды.",
-      "diff": "Это не sustainer-педаль и не reverb: плагин генерирует гармонику, а не просто удлиняет хвост. По сравнению с EBow даёт больше контроля и автоматизации.",
+      "what": "Плагин акустического фидбэка от Blue Cat Audio. Он слушает высоту и атаку ноты и генерирует выбранную гармонику, которая плавно появляется и уходит, имитируя обратную связь гитары с усилителем.",
+      "why": "Фидбэк без громкого усилителя и кабинета.",
+      "hear": "Гитара начинает «петь» на выбранной гармонике; при перекруте — свист.",
+      "diff": "Против реального фидбэка: управляемые фейды, порог и выбор обертона.",
       "sources": [
-        "Blue Cat Audio: AcouFiend product page",
-        "Blue Cat Audio: AcouFiend user manual"
+        "https://www.bluecataudio.com/Products/Product_AcouFiend/"
       ],
       "controls": [
         {
           "name": "DRY/WET",
-          "plain": "Баланс сухого и фидбэка.",
-          "turn": "Больше wet — сильнее эффект.",
-          "start": "50–70%.",
-          "tooFar": "100% wet звучит неестественно без reverb."
+          "plain": "Смесь фидбэка и гитары",
+          "turn": "Больше — сильнее фидбэк",
+          "start": "30–50%",
+          "tooFar": "90% — гитара тонет"
         },
         {
           "name": "HARMONIC",
-          "plain": "Выбор гармоники.",
-          "turn": "Меняет высоту фидбэка.",
-          "start": "1–3.",
-          "tooFar": "Высокие гармоники быстро становятся резкими."
+          "plain": "Выбор обертона",
+          "turn": "Меняет высоту фидбэка",
+          "start": "1-я гармоника",
+          "tooFar": "Высокие — свист"
         },
         {
-          "name": "FADE IN",
-          "plain": "Время появления.",
-          "turn": "Дольше — естественнее.",
-          "start": "200–500 ms.",
-          "tooFar": "Слишком быстро — эффект включается рывком."
+          "name": "TRIGGER",
+          "plain": "Условие запуска",
+          "turn": "Плавно или по атаке",
+          "start": "Авто",
+          "tooFar": "Жёсткий триггер — щелчки"
+        },
+        {
+          "name": "FADE IN / FADE OUT",
+          "plain": "Плавность появления и ухода",
+          "turn": "Больше — плавнее",
+          "start": "200–500 мс",
+          "tooFar": "Мгновенно — неестественно"
+        },
+        {
+          "name": "THRESHOLD",
+          "plain": "Порог запуска",
+          "turn": "Выше — реже",
+          "start": "По игре",
+          "tooFar": "Высоко — не срабатывает"
         },
         {
           "name": "ATTACK SENSITIVITY",
-          "plain": "Реакция на удар.",
-          "turn": "Выше — фидбэк быстрее пропадает при атаке.",
-          "start": "Средне.",
-          "tooFar": "Слишком высоко — фидбэк не держится."
+          "plain": "Чувствительность к атаке",
+          "turn": "Больше — резче",
+          "start": "Средняя",
+          "tooFar": "Максимум — ложные срабатывания"
+        },
+        {
+          "name": "PITCH SENSITIVITY",
+          "plain": "Чувствительность к высоте",
+          "turn": "Больше — точнее",
+          "start": "Средняя",
+          "tooFar": "Максимум — дёргается"
+        },
+        {
+          "name": "TRANSPOSE / FINE TUNE",
+          "plain": "Сдвиг высоты",
+          "turn": "Меняет интервал",
+          "start": "0, 0 центов",
+          "tooFar": "Крайние значения — фальшь"
+        },
+        {
+          "name": "RANGE",
+          "plain": "Диапазон работы",
+          "turn": "Ограничивает ноты",
+          "start": "Средний",
+          "tooFar": "Узко — не срабатывает"
         }
       ]
     },
@@ -85770,49 +85835,49 @@
       ]
     },
     "Ablaze Screamer": {
-      "what": "Ablaze Screamer — вокальный стрип с тремя секциями: Control (чистка и динамика), Thicken (плотность и сатурация) и Flavor (характер и воздух). Он сделан так, чтобы вокал сразу звучал собранно, без длинной цепи плагинов.",
-      "why": "Собирает вокал в одном окне.",
-      "hear": "Сравните с bypass.",
-      "diff": "Место в каталоге: Channel strips и macros → Vocal chains. Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости.",
+      "what": "Вокальная канальная линейка Ablaze Screamer из трёх секций. Control отвечает за чистку и динамику, Thicken добавляет плотность и сатурацию, Flavor — характер и воздух, а Mix и Output сводят результат.",
+      "why": "Собрать вокал одной вставкой без длинной цепи.",
+      "hear": "Вокал собраннее и плотнее, с воздухом; при перекруте — жёсткость.",
+      "diff": "Против обычного канального стрипа: три макро-секции под вокал.",
       "sources": [
-        "Ablaze",
-        "https://ablazeaudio.com/products/screamer"
+        "https://ablazeaudio.com/products/screamer",
+        "https://ablazeaudio.com/"
       ],
       "controls": [
         {
           "name": "Control",
-          "plain": "Чистка и динамика.",
-          "turn": "Больше — ровнее и плотнее.",
-          "start": "2–3 dB GR.",
-          "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+          "plain": "Чистка и динамика",
+          "turn": "Больше — собраннее",
+          "start": "30–40%",
+          "tooFar": "70%+ вокал становится сухим"
         },
         {
           "name": "Thicken",
-          "plain": "Плотность и сатурация.",
-          "turn": "Больше — жирнее.",
-          "start": "20–30%.",
-          "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+          "plain": "Плотность и сатурация",
+          "turn": "Больше — гуще",
+          "start": "25–35%",
+          "tooFar": "60%+ грязь"
         },
         {
           "name": "Flavor",
-          "plain": "Характер и воздух.",
-          "turn": "Больше — ярче и агрессивнее.",
-          "start": "10–20%.",
-          "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+          "plain": "Характер и воздух",
+          "turn": "Больше — ярче",
+          "start": "20–30%",
+          "tooFar": "60%+ резь"
         },
         {
           "name": "Mix",
-          "plain": "Баланс dry/wet.",
-          "turn": "Меньше — прозрачнее.",
-          "start": "100%.",
-          "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+          "plain": "Смесь с сухим",
+          "turn": "Меньше — прозрачнее",
+          "start": "100%",
+          "tooFar": "50% — эффект слабее"
         },
         {
           "name": "Output",
-          "plain": "Выходной уровень.",
-          "turn": "Компенсация.",
-          "start": "Level-match.",
-          "tooFar": "Control по GR 2–3 dB, Thicken 20–30%, Flavor по вкусу. Сравнить с bypass на равной громкости."
+          "plain": "Выход",
+          "turn": "Компенсация",
+          "start": "Выровнять с bypass",
+          "tooFar": "Громче bypass"
         }
       ]
     },

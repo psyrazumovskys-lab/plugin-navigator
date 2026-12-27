@@ -171,7 +171,7 @@ UNI_GUIDE_KEYS = {'plain', 'fullDescription', 'whyChoose', 'bestFor', 'notFor',
 # у каждой карточки (у универсальных инструментов нет привязки к источнику), но
 # других ключей быть не должно.
 UNI_EXTRA_KEYS = {'controls', 'workflow', 'evidence', 'checks', 'useCases', 'comparisons', 'simple', 'sound',
-                  'flow', 'structure', 'quickStart', 'mistakes', 'sourceUrl'}
+                  'flow', 'structure', 'quickStart', 'mistakes', 'sourceUrl', 'compact', 'compactNote'}
 for plugin in auto:
     _gk = set(plugin.get('guide', {}).keys())
     assert UNI_GUIDE_KEYS <= _gk <= (UNI_GUIDE_KEYS | UNI_EXTRA_KEYS), plugin['name']
