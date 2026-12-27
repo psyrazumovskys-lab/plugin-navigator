@@ -57,31 +57,30 @@ WAVES_GROUPS = {
 }
 
 
+def level_of(p: dict) -> str:
+    q = quality(p)
+    return {'FL': 'E · шаблон категории',
+            'PD': 'D · ручки по описанию',
+            'PI': 'C · ручки укрупнены',
+            'PS': 'B · ручки детальные'}[q]
+
+
 def wave_of(p: dict) -> str:
     dev = p.get('developer') or ''
     q = quality(p)
-    fam = p.get('family') or ''
     if q == 'FL':
-        return 'W1 · шаблон категории'
+        return 'S1 · шаблон категории'
     if dev == 'Steinberg Media Technologies':
-        return 'W2 · Steinberg (один хаб)'
-    if dev in ('Voxengo', 'Arturia', 'TBProAudio'):
-        return 'W3 · Voxengo / Arturia / TBProAudio'
-    if dev == 'iZotope':
-        return 'W4 · iZotope'
+        return 'S1 · Steinberg (один справочник)'
     if q == 'PD':
-        return 'W5 · ручки из описания'
-    if dev == 'Plugin Alliance':
-        return 'W6 · Plugin Alliance'
+        return 'S1 · ручки из описания'
     if dev == 'Waves':
-        for code, fams in WAVES_GROUPS.items():
-            if fam in fams:
-                return f'W7 · Waves {code}'
-        return 'W7 · Waves прочее'
-    if dev in ('Analog Obsession', 'Kilohearts', 'Acon Digital', 'Blue Cat Audio',
-               'Black Rooster Audio', 'Zynaptiq'):
-        return 'W8 · AO / Kilohearts / Acon / Blue Cat / BSA / Zynaptiq'
-    return 'W9 · остальные вендоры'
+        return 'S2 · Waves (укрупнённые ручки)'
+    if dev == 'Plugin Alliance':
+        return 'S2 · Plugin Alliance (укрупнённые ручки)'
+    if q == 'PI':
+        return 'S2 · прочие укрупнённые'
+    return 'S3 · детальные ручки, нет блоков'
 
 
 def main() -> None:
@@ -95,7 +94,7 @@ def main() -> None:
             'family': p.get('family') or '',
             'name': p['name'],
             'id': p['id'],
-            'quality': quality(p),
+            'quality': level_of(p),
             'controls': len((p.get('guide') or {}).get('controls') or []),
             'product': page(p),
         })
@@ -128,7 +127,7 @@ def main() -> None:
         prods = len({r['product'] for r in rows if r['wave'] == wv})
         print(f'  {wv}: {n} карточек / {prods} продуктов')
     q = Counter(r['quality'] for r in rows)
-    print('по качеству:', dict(q))
+    print('по уровням:', dict(q))
     print('csv:', out)
 
 
