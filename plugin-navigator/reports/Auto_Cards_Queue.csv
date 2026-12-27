@@ -1,7 +1,4 @@
 wave,batch,name,developer,family,quality,controls,product,id
-S1 · Steinberg (один справочник),0,Bitcrusher,Steinberg Media Technologies,Cassette и lo-fi,D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-bitcrusher
-S1 · Steinberg (один справочник),0,Black Valve,Steinberg Media Technologies,Vari-mu и tube compression,D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-black-valve
-S1 · Steinberg (один справочник),0,Brickwall Limiter,Steinberg Media Technologies,Brickwall limiters,D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-brickwall-limiter
 S1 · Steinberg (один справочник),0,Chopper,Steinberg Media Technologies,"Tremolo, autopan и rhythmic movement",D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-chopper
 S1 · Steinberg (один справочник),0,Chorus,Steinberg Media Technologies,"Chorus, flanger и phaser",D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-chorus
 S1 · Steinberg (один справочник),0,Cloner,Steinberg Media Technologies,Doubling и widening,D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-cloner
@@ -106,15 +103,12 @@ S1 · ручки из описания,1,ValhallaRoom,"Valhalla DSP, LLC",Algori
 S1 · ручки из описания,1,ValhallaShimmer,"Valhalla DSP, LLC",Creative и granular spaces,D · ручки по описанию,7,https://valhalladsp.com/shop/reverb/valhalla-shimmer/,auto-valhalla-dsp-llc-valhallashimmer
 S1 · ручки из описания,1,ValhallaSupermassive,"Valhalla DSP, LLC",Creative и granular spaces,D · ручки по описанию,9,https://valhalladsp.com/shop/reverb/valhalla-supermassive/,auto-valhalla-dsp-llc-valhallasupermassive
 S1 · ручки из описания,1,ValhallaVintageVerb,"Valhalla DSP, LLC",Algorithmic reverbs,D · ручки по описанию,7,https://valhalladsp.com/shop/reverb/valhalla-vintageverb/,auto-valhalla-dsp-llc-valhallavintageverb
-S1 · ручки из описания,1,Bus EXCITER-104,Arturia,Harmonic enhancers,D · ручки по описанию,5,https://www.arturia.com/products/software-effects/bus-exciter-104/,auto-arturia-bus-exciter-104
-S1 · ручки из описания,1,Bus FORCE,Arturia,Современные универсальные strips,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/bus-force/,auto-arturia-bus-force
-S1 · ручки из описания,1,Bus PEAK,Arturia,Brickwall limiters,D · ручки по описанию,5,https://www.arturia.com/products/software-effects/bus-peak/,auto-arturia-bus-peak
 S1 · ручки из описания,1,Bus TRANSIENT,Arturia,Broadband transient shaping,D · ручки по описанию,5,https://www.arturia.com/products/software-effects/bus-transient/,auto-arturia-bus-transient
 S1 · ручки из описания,1,Chorus DIMENSION-D,Arturia,"Chorus, flanger и phaser",D · ручки по описанию,7,https://www.arturia.com/products/software-effects/chorus-dimension-d/,auto-arturia-chorus-dimension-d
 S1 · ручки из описания,1,Chorus JUN-6,Arturia,"Chorus, flanger и phaser",D · ручки по описанию,4,https://www.arturia.com/products/software-effects/chorus-jun-6/,auto-arturia-chorus-jun-6
-S1 · ручки из описания,2,Comp DIODE-609,Arturia,Diode-bridge и vintage compression,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/comp-diode-609/,auto-arturia-comp-diode-609
-S1 · ручки из описания,2,Comp TUBE-STA,Arturia,Vari-mu и tube compression,D · ручки по описанию,6,https://www.arturia.com/products/software-effects/comp-tube-sta/,auto-arturia-comp-tube-sta
-S1 · ручки из описания,2,Delay BRIGADE,Arturia,Универсальные и character delays,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-brigade/,auto-arturia-delay-brigade
+S1 · ручки из описания,1,Comp DIODE-609,Arturia,Diode-bridge и vintage compression,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/comp-diode-609/,auto-arturia-comp-diode-609
+S1 · ручки из описания,1,Comp TUBE-STA,Arturia,Vari-mu и tube compression,D · ручки по описанию,6,https://www.arturia.com/products/software-effects/comp-tube-sta/,auto-arturia-comp-tube-sta
+S1 · ручки из описания,1,Delay BRIGADE,Arturia,Универсальные и character delays,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-brigade/,auto-arturia-delay-brigade
 S1 · ручки из описания,2,Delay ETERNITY,Arturia,Универсальные и character delays,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-eternity/,auto-arturia-delay-eternity
 S1 · ручки из описания,2,Delay TAPE-201,Arturia,"Pitch, granular и lo-fi delays",D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-tape-201/,auto-arturia-delay-tape-201
 S1 · ручки из описания,2,Dist COLDFIRE,Arturia,"Overdrive, distortion и fuzz",D · ручки по описанию,8,https://www.arturia.com/products/software-effects/dist-coldfire/,auto-arturia-dist-coldfire
@@ -137,9 +131,9 @@ S1 · ручки из описания,2,Pre TridA,Arturia,"Console, preamp и a
 S1 · ручки из описания,2,Pre V76,Arturia,"Console, preamp и analog path",D · ручки по описанию,6,https://www.arturia.com/products/software-effects/pre-v76/,auto-arturia-pre-v76
 S1 · ручки из описания,2,Rev INTENSITY,Arturia,Algorithmic reverbs,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/rev-intensity/,auto-arturia-rev-intensity
 S1 · ручки из описания,2,Rev LX-24,Arturia,Algorithmic reverbs,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/rev-lx-24/,auto-arturia-rev-lx-24
-S1 · ручки из описания,3,Rev PLATE-140,Arturia,Plate и chamber reverbs,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/rev-plate-140/,auto-arturia-rev-plate-140
-S1 · ручки из описания,3,Rev SPRING-636,Arturia,Spring reverbs,D · ручки по описанию,6,https://www.arturia.com/products/software-effects/rev-spring-636/,auto-arturia-rev-spring-636
-S1 · ручки из описания,3,Rotary CLS-222,Arturia,"Chorus, flanger и phaser",D · ручки по описанию,6,https://www.arturia.com/products/software-effects/rotary-cls-222/,auto-arturia-rotary-cls-222
+S1 · ручки из описания,2,Rev PLATE-140,Arturia,Plate и chamber reverbs,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/rev-plate-140/,auto-arturia-rev-plate-140
+S1 · ручки из описания,2,Rev SPRING-636,Arturia,Spring reverbs,D · ручки по описанию,6,https://www.arturia.com/products/software-effects/rev-spring-636/,auto-arturia-rev-spring-636
+S1 · ручки из описания,2,Rotary CLS-222,Arturia,"Chorus, flanger и phaser",D · ручки по описанию,6,https://www.arturia.com/products/software-effects/rotary-cls-222/,auto-arturia-rotary-cls-222
 S1 · ручки из описания,3,Tape J-37,Arturia,Tape machine,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/tape-j-37/,auto-arturia-tape-j-37
 S1 · ручки из описания,3,Tape MELLO-FI,Arturia,Cassette и lo-fi,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/tape-mello-fi/,auto-arturia-tape-mello-fi
 S1 · ручки из описания,3,Neutron 5,iZotope,Современные универсальные strips,D · ручки по описанию,5,https://www.izotope.com/products/neutron,auto-izotope-neutron-5
@@ -223,9 +217,8 @@ S1 · ручки из описания,5,TBPAMeter,TBProAudio,"Reference, loudne
 S1 · ручки из описания,5,TBPAMove,TBProAudio,"Tremolo, autopan и rhythmic movement",D · ручки по описанию,4,https://www.tbproaudio.de/products/tbpamove,auto-tbproaudio-tbpamove
 S1 · ручки из описания,5,TBPAVolume,TBProAudio,Workflow и session utilities,D · ручки по описанию,2,https://www.tbproaudio.de/products/tbpavolume,auto-tbproaudio-tbpavolume
 S1 · ручки из описания,5,Toontrack Audio Sender,Toontrack,Workflow и session utilities,D · ручки по описанию,4,https://www.toontrack.com/product/audio-sender/,auto-toontrack-toontrack-audio-sender
-S1 · ручки из описания,5,Boogex,Voxengo,"Clean, crunch и boutique guitar amps",D · ручки по описанию,4,https://www.voxengo.com/product/boogex/,auto-voxengo-boogex
 S1 · ручки из описания,5,Correlometer,Voxengo,"Reference, loudness и spectrum",D · ручки по описанию,3,https://www.voxengo.com/product/correlometer/,auto-voxengo-correlometer
-S1 · ручки из описания,6,CRTIV Tape Bus,Voxengo,Tape machine,D · ручки по описанию,4,https://www.voxengo.com/product/crtivtapebus/,auto-voxengo-crtiv-tape-bus
+S1 · ручки из описания,5,CRTIV Tape Bus,Voxengo,Tape machine,D · ручки по описанию,4,https://www.voxengo.com/product/crtivtapebus/,auto-voxengo-crtiv-tape-bus
 S1 · ручки из описания,6,Crunchessor,Voxengo,Чистые и универсальные компрессоры,D · ручки по описанию,5,https://www.voxengo.com/product/crunchessor/,auto-voxengo-crunchessor
 S1 · ручки из описания,6,CurveEQ,Voxengo,Linear-phase и mastering EQ,D · ручки по описанию,5,https://www.voxengo.com/product/curveeq/,auto-voxengo-curveeq
 S1 · ручки из описания,6,Deft Compressor,Voxengo,VCA и bus-компрессоры,D · ручки по описанию,5,https://www.voxengo.com/product/deftcompressor/,auto-voxengo-deft-compressor
@@ -250,7 +243,7 @@ S1 · ручки из описания,6,Shinechilla,Voxengo,Harmonic enhancers,
 S1 · ручки из описания,6,Shumovick,Voxengo,Cinematic и lo-fi transformations,D · ручки по описанию,4,https://www.voxengo.com/product/shumovick/,auto-voxengo-shumovick
 S1 · ручки из описания,6,Sobor,Voxengo,Algorithmic reverbs,D · ручки по описанию,4,https://www.voxengo.com/product/sobor/,auto-voxengo-sobor
 S1 · ручки из описания,6,Soniformer,Voxengo,Multiband и spectral dynamics,D · ручки по описанию,5,https://www.voxengo.com/product/soniformer/,auto-voxengo-soniformer
-S1 · ручки из описания,7,Sound Delay,Voxengo,Phase и time alignment,D · ручки по описанию,4,https://www.voxengo.com/product/sounddelay/,auto-voxengo-sound-delay
+S1 · ручки из описания,6,Sound Delay,Voxengo,Phase и time alignment,D · ручки по описанию,4,https://www.voxengo.com/product/sounddelay/,auto-voxengo-sound-delay
 S1 · ручки из описания,7,SPAN,Voxengo,"Reference, loudness и spectrum",D · ручки по описанию,6,https://www.voxengo.com/product/span/,auto-voxengo-span
 S1 · ручки из описания,7,SPAN Plus,Voxengo,"Reference, loudness и spectrum",D · ручки по описанию,5,https://www.voxengo.com/product/spanplus/,auto-voxengo-span-plus
 S1 · ручки из описания,7,Spatifier,Voxengo,Doubling и widening,D · ручки по описанию,5,https://www.voxengo.com/product/spatifier/,auto-voxengo-spatifier
@@ -345,14 +338,12 @@ S2 · Plugin Alliance (укрупнённые ручки),10,Maag EQ2,Plugin All
 S2 · Plugin Alliance (укрупнённые ручки),10,Maag EQ4 MS,Plugin Alliance,"Air, presence и high-frequency tone",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/eq4-ms,auto-plugin-alliance-maag-eq4-ms
 S2 · Plugin Alliance (укрупнённые ручки),10,SPL Free Ranger,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/free-ranger,auto-plugin-alliance-spl-free-ranger
 S2 · Plugin Alliance (укрупнённые ручки),10,Chandler GAV19T,Plugin Alliance,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/gav19t,auto-plugin-alliance-chandler-gav19t
-S2 · Plugin Alliance (укрупнённые ручки),10,Black Box Analog Design HG-2MS,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/hg-2ms,auto-plugin-alliance-black-box-analog-design-hg-2ms
-S2 · Plugin Alliance (укрупнённые ручки),10,Black Box Analog Design HG-Q,Plugin Alliance,Pultec и passive EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/hg-q,auto-plugin-alliance-black-box-analog-design-hg-q
 S2 · Plugin Alliance (укрупнённые ручки),10,Cut Classic High Flyer,Plugin Alliance,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/high-flyer,auto-plugin-alliance-cut-classic-high-flyer
 S2 · Plugin Alliance (укрупнённые ручки),10,Swivel Audio HitStrip,Plugin Alliance,Console channel strips,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/hitstrip,auto-plugin-alliance-swivel-audio-hitstrip
 S2 · Plugin Alliance (укрупнённые ручки),10,Unfiltered Audio Indent 2,Plugin Alliance,"Overdrive, distortion и fuzz",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/indent-2,auto-plugin-alliance-unfiltered-audio-indent-2
 S2 · Plugin Alliance (укрупнённые ручки),10,Unfiltered Audio Instant Delay,Plugin Alliance,Универсальные и character delays,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/instant-delay,auto-plugin-alliance-unfiltered-audio-instant-delay
-S2 · Plugin Alliance (укрупнённые ручки),11,elysia karacter master,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/karacter,auto-plugin-alliance-elysia-karacter-master
-S2 · Plugin Alliance (укрупнённые ручки),11,elysia karacter mix,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/karacter,auto-plugin-alliance-elysia-karacter-mix
+S2 · Plugin Alliance (укрупнённые ручки),10,elysia karacter master,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/karacter,auto-plugin-alliance-elysia-karacter-master
+S2 · Plugin Alliance (укрупнённые ручки),10,elysia karacter mix,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/karacter,auto-plugin-alliance-elysia-karacter-mix
 S2 · Plugin Alliance (укрупнённые ручки),11,Swivel Audio Knocktonal,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/knocktonal,auto-plugin-alliance-swivel-audio-knocktonal
 S2 · Plugin Alliance (укрупнённые ручки),11,HUM Audio Devices LAAL,Plugin Alliance,Brickwall limiters,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/laal,auto-plugin-alliance-hum-audio-devices-laal
 S2 · Plugin Alliance (укрупнённые ручки),11,Lindell EQ825,Plugin Alliance,Linear-phase и mastering EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/lindell-audio-eq825,auto-plugin-alliance-lindell-eq825
@@ -376,8 +367,8 @@ S2 · Plugin Alliance (укрупнённые ручки),11,elysia phils cascad
 S2 · Plugin Alliance (укрупнённые ручки),11,NEOLD RZ062,Plugin Alliance,Pultec и passive EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/rz062,auto-plugin-alliance-neold-rz062
 S2 · Plugin Alliance (укрупнённые ручки),11,Unfiltered Audio Sandman,Plugin Alliance,Multi-tap и layered delays,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/sandman,auto-plugin-alliance-unfiltered-audio-sandman
 S2 · Plugin Alliance (укрупнённые ручки),11,ENGL Savage 120,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/savage-120,auto-plugin-alliance-engl-savage-120
-S2 · Plugin Alliance (укрупнённые ручки),12,Suhr SE100,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/se100,auto-plugin-alliance-suhr-se100
-S2 · Plugin Alliance (укрупнённые ручки),12,LTL SILVER BULLET mk2,Plugin Alliance,Harmonic enhancers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/silver-bullet-mk2,auto-plugin-alliance-ltl-silver-bullet-mk2
+S2 · Plugin Alliance (укрупнённые ручки),11,Suhr SE100,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/se100,auto-plugin-alliance-suhr-se100
+S2 · Plugin Alliance (укрупнённые ручки),11,LTL SILVER BULLET mk2,Plugin Alliance,Harmonic enhancers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/silver-bullet-mk2,auto-plugin-alliance-ltl-silver-bullet-mk2
 S2 · Plugin Alliance (укрупнённые ручки),12,THX Spatial Creator,Plugin Alliance,"M/S, stereo matrix и mono control",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/spatial-creator,auto-plugin-alliance-thx-spatial-creator
 S2 · Plugin Alliance (укрупнённые ручки),12,SPL BiG,Plugin Alliance,Doubling и widening,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/spl-big,auto-plugin-alliance-spl-big
 S2 · Plugin Alliance (укрупнённые ручки),12,fiedler audio splat,Plugin Alliance,"M/S, stereo matrix и mono control",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/splat,auto-plugin-alliance-fiedler-audio-splat
@@ -402,8 +393,8 @@ S2 · Plugin Alliance (укрупнённые ручки),12,NEOLD WUNDERLICH,Pl
 S2 · Waves (укрупнённые ручки),12,UltraPump,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,8,,ultrapump
 S2 · Waves (укрупнённые ручки),12,Magma BB Tubes Mono,Waves,Tube и transformer saturation,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/bb-tubes.pdf,auto-waves-magma-bb-tubes-mono
 S2 · Waves (укрупнённые ручки),12,Magma BB Tubes Stereo,Waves,Tube и transformer saturation,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/bb-tubes.pdf,auto-waves-magma-bb-tubes-stereo
-S2 · Waves (укрупнённые ручки),13,C360 5.0,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/c360-surround-compressor.pdf,auto-waves-c360-5-0
-S2 · Waves (укрупнённые ручки),13,C360 5.1,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/c360-surround-compressor.pdf,auto-waves-c360-5-1
+S2 · Waves (укрупнённые ручки),12,C360 5.0,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/c360-surround-compressor.pdf,auto-waves-c360-5-0
+S2 · Waves (укрупнённые ручки),12,C360 5.1,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/c360-surround-compressor.pdf,auto-waves-c360-5-1
 S2 · Waves (укрупнённые ручки),13,Dorrough Mono,Waves,"Reference, loudness и spectrum",C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/dorrough-stereo.pdf,auto-waves-dorrough-mono
 S2 · Waves (укрупнённые ручки),13,Dorrough Stereo,Waves,"Reference, loudness и spectrum",C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/dorrough-stereo.pdf,auto-waves-dorrough-stereo
 S2 · Waves (укрупнённые ручки),13,Dorrough360 5.0,Waves,"Reference, loudness и spectrum",C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/dorrough-surround.pdf,auto-waves-dorrough360-5-0
@@ -455,10 +446,8 @@ S2 · Waves (укрупнённые ручки),14,UM226 Stereo/5.1,Waves,"M/S, 
 S2 · Waves (укрупнённые ручки),14,Waves Abbey Road Saturator,Waves,Tube и transformer saturation,C · ручки укрупнены,7,https://www.waves.com/plugins/abbey-road-saturator,waves-abbey-road-saturator
 S2 · Waves (укрупнённые ручки),14,Waves API 2500,Waves,VCA и bus-компрессоры,B · ручки детальные,5,https://www.waves.com/plugins/api-2500,waves-api-2500
 S2 · Waves (укрупнённые ручки),14,Waves Berzerk,Waves,Modular и multi-FX,C · ручки укрупнены,7,https://www.waves.com/plugins/berzerk-distortion,waves-berzerk
-S2 · Waves (укрупнённые ручки),14,Brauer Motion Mono/Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/brauer-motion,auto-waves-brauer-motion-mono-stereo
-S2 · Waves (укрупнённые ручки),14,Brauer Motion Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/brauer-motion,auto-waves-brauer-motion-stereo
-S2 · Waves (укрупнённые ручки),15,DPR-402 Mono,Waves,Diode-bridge и vintage compression,C · ручки укрупнены,4,https://www.waves.com/plugins/bss-dpr-402,auto-waves-dpr-402-mono
-S2 · Waves (укрупнённые ручки),15,DPR-402 Stereo,Waves,Diode-bridge и vintage compression,C · ручки укрупнены,4,https://www.waves.com/plugins/bss-dpr-402,auto-waves-dpr-402-stereo
+S2 · Waves (укрупнённые ручки),14,DPR-402 Mono,Waves,Diode-bridge и vintage compression,C · ручки укрупнены,4,https://www.waves.com/plugins/bss-dpr-402,auto-waves-dpr-402-mono
+S2 · Waves (укрупнённые ручки),14,DPR-402 Stereo,Waves,Diode-bridge и vintage compression,C · ручки укрупнены,4,https://www.waves.com/plugins/bss-dpr-402,auto-waves-dpr-402-stereo
 S2 · Waves (укрупнённые ручки),15,Butch Vig Drums,Waves,"Drum, kick и snare macros",C · ручки укрупнены,7,https://www.waves.com/plugins/butch-vig-drums,butch-vig-drums
 S2 · Waves (укрупнённые ручки),15,Butch Vig Vocals,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/butch-vig-vocals,butch-vig-vocals
 S2 · Waves (укрупнённые ручки),15,Butch Vig Vocals Mono,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/butch-vig-vocals,auto-waves-butch-vig-vocals-mono
@@ -483,9 +472,9 @@ S2 · Waves (укрупнённые ручки),15,C6-SideChain Stereo,Waves,Mul
 S2 · Waves (укрупнённые ручки),15,Waves C6,Waves,Multiband и spectral dynamics,B · ручки детальные,5,https://www.waves.com/plugins/c6-multiband-compressor,waves-c6
 S2 · Waves (укрупнённые ручки),15,Center Stereo,Waves,"M/S, stereo matrix и mono control",B · ручки детальные,4,https://www.waves.com/plugins/center,auto-waves-center-stereo
 S2 · Waves (укрупнённые ручки),15,Waves Center,Waves,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://www.waves.com/plugins/center,waves-center
-S2 · Waves (укрупнённые ручки),16,CLA-2A Mono,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,auto-waves-cla-2a-mono
-S2 · Waves (укрупнённые ручки),16,CLA-2A Stereo,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,auto-waves-cla-2a-stereo
-S2 · Waves (укрупнённые ручки),16,Waves CLA-2A,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,waves-cla-2a
+S2 · Waves (укрупнённые ручки),15,CLA-2A Mono,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,auto-waves-cla-2a-mono
+S2 · Waves (укрупнённые ручки),15,CLA-2A Stereo,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,auto-waves-cla-2a-stereo
+S2 · Waves (укрупнённые ручки),15,Waves CLA-2A,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,waves-cla-2a
 S2 · Waves (укрупнённые ручки),16,CLA-3A Mono,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-3a-compressor-limiter,auto-waves-cla-3a-mono
 S2 · Waves (укрупнённые ручки),16,CLA-3A Stereo,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-3a-compressor-limiter,auto-waves-cla-3a-stereo
 S2 · Waves (укрупнённые ручки),16,Waves CLA-3A,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-3a-compressor-limiter,waves-cla-3a
@@ -508,9 +497,9 @@ S2 · Waves (укрупнённые ручки),16,CLA Epic Stereo,Waves,Algorit
 S2 · Waves (укрупнённые ручки),16,CLA Guitar,Waves,Instrument-specific macros,B · ручки детальные,7,https://www.waves.com/plugins/cla-guitar,cla-guitar
 S2 · Waves (укрупнённые ручки),16,CLA Guitars Mono/Stereo,Waves,Instrument-specific macros,B · ручки детальные,4,https://www.waves.com/plugins/cla-guitar,auto-waves-cla-guitars-mono-stereo
 S2 · Waves (укрупнённые ручки),16,CLA Guitars Stereo,Waves,Instrument-specific macros,B · ручки детальные,4,https://www.waves.com/plugins/cla-guitar,auto-waves-cla-guitars-stereo
-S2 · Waves (укрупнённые ручки),17,CLA MixDown,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/cla-mixdown,cla-mixdown
-S2 · Waves (укрупнённые ручки),17,CLA MixDown Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixdown,auto-waves-cla-mixdown-mono
-S2 · Waves (укрупнённые ручки),17,CLA MixDown Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixdown,auto-waves-cla-mixdown-stereo
+S2 · Waves (укрупнённые ручки),16,CLA MixDown,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/cla-mixdown,cla-mixdown
+S2 · Waves (укрупнённые ручки),16,CLA MixDown Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixdown,auto-waves-cla-mixdown-mono
+S2 · Waves (укрупнённые ручки),16,CLA MixDown Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixdown,auto-waves-cla-mixdown-stereo
 S2 · Waves (укрупнённые ручки),17,CLA MixHub Lite Mono,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-lite-mono
 S2 · Waves (укрупнённые ручки),17,CLA MixHub Lite Stereo,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-lite-stereo
 S2 · Waves (укрупнённые ручки),17,CLA MixHub Mono,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-mono
@@ -534,10 +523,10 @@ S2 · Waves (укрупнённые ручки),17,Clarity Vx - DeReverb Stereo,
 S2 · Waves (укрупнённые ручки),17,Waves Clarity Vx DeReverb,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/clarity-vx-dereverb,waves-clarity-vx-dereverb
 S2 · Waves (укрупнённые ручки),17,Saphira Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-mono
 S2 · Waves (укрупнённые ручки),17,Saphira Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-stereo
-S2 · Waves (укрупнённые ручки),18,Curves AQ Live Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-mono
-S2 · Waves (укрупнённые ручки),18,Curves AQ Live Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-stereo
-S2 · Waves (укрупнённые ручки),18,Curves AQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-mono
-S2 · Waves (укрупнённые ручки),18,Curves AQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-stereo
+S2 · Waves (укрупнённые ручки),17,Curves AQ Live Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-mono
+S2 · Waves (укрупнённые ручки),17,Curves AQ Live Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-stereo
+S2 · Waves (укрупнённые ручки),17,Curves AQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-mono
+S2 · Waves (укрупнённые ручки),17,Curves AQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-stereo
 S2 · Waves (укрупнённые ручки),18,Curves Equator Live Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-live-mono
 S2 · Waves (укрупнённые ручки),18,Curves Equator Live Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-live-stereo
 S2 · Waves (укрупнённые ручки),18,Curves Equator Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-mono
@@ -1298,7 +1287,6 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",46,N492ME,Analog Obsession,Neve и British EQ,B · ручки детальные,6,https://analogobsession.com/product/n492me/,n492me
 "S3 · детальные ручки, нет блоков",46,NCAR,Analog Obsession,Console channel strips,B · ручки детальные,4,https://analogobsession.com/product/ncar/,ncar
 "S3 · детальные ручки, нет блоков",46,ROLLAMP,Analog Obsession,"Clean, crunch и boutique guitar amps",B · ручки детальные,5,https://analogobsession.com/product/rollamp/,rollamp
-"S3 · детальные ручки, нет блоков",46,Buenos,Audiopunks,Modular и multi-FX,B · ручки детальные,12,https://audiopunks.com/plugins/buenos-multi-fx/,buenos
 "S3 · детальные ручки, нет блоков",46,Ecoplate Reverb,Audiopunks,Plate и chamber reverbs,B · ручки детальные,13,https://audiopunks.com/plugins/ecoplate-reverb/,ecoplate-reverb
 "S3 · детальные ручки, нет блоков",46,Mongrel Rack,Audiopunks,Modular и multi-FX,B · ручки детальные,13,https://audiopunks.com/plugins/mongrel-rack/,mongrel-rack
 "S3 · детальные ручки, нет блоков",46,SansAmp Rack,Audiopunks,"Pedals, cabinets и IR",B · ручки детальные,18,https://audiopunks.com/plugins/sansamp-rack/,sansamp-rack
@@ -1306,9 +1294,7 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",46,Tape Eater,Audiopunks,Cassette и lo-fi,B · ручки детальные,16,https://audiopunks.com/plugins/tape-eater/,tape-eater
 "S3 · детальные ручки, нет блоков",46,Telefunken Echomixer,Audiopunks,"Console, preamp и analog path",B · ручки детальные,14,https://audiopunks.com/plugins/telefunken-echomixer/,telefunken-echomixer
 "S3 · детальные ручки, нет блоков",46,The Great British Spring,Audiopunks,Spring reverbs,B · ручки детальные,8,https://audiopunks.com/plugins/the-great-british-spring/,the-great-british-spring
-"S3 · детальные ручки, нет блоков",47,BlackAsh SC-5,Black Rooster Audio,VCA и bus-компрессоры,B · ручки детальные,6,https://blackroosteraudio.com/en/products/blackash-sc-5,br-blackash-sc-5
-"S3 · детальные ручки, нет блоков",47,BlueAsh SC-5,Black Rooster Audio,VCA и bus-компрессоры,B · ручки детальные,6,https://blackroosteraudio.com/en/products/blueash-sc-5,br-blueash-sc-5
-"S3 · детальные ручки, нет блоков",47,The Canary,Black Rooster Audio,Broadband transient shaping,B · ручки детальные,5,https://blackroosteraudio.com/en/products/canary,br-the-canary
+"S3 · детальные ручки, нет блоков",46,The Canary,Black Rooster Audio,Broadband transient shaping,B · ручки детальные,5,https://blackroosteraudio.com/en/products/canary,br-the-canary
 "S3 · детальные ручки, нет блоков",47,Cypress TT-15,Black Rooster Audio,"Clean, crunch и boutique guitar amps",B · ручки детальные,6,https://blackroosteraudio.com/en/products/cypress-tt-15,br-cypress-tt-15
 "S3 · детальные ручки, нет блоков",47,Edelweiss '72,Black Rooster Audio,Console channel strips,B · ручки детальные,5,https://blackroosteraudio.com/en/products/edelweiss72,br-edelweiss-72
 "S3 · детальные ручки, нет блоков",47,GA-GT2,Black Rooster Audio,"Clean, crunch и boutique guitar amps",B · ручки детальные,6,https://blackroosteraudio.com/en/products/ga-gt2,br-ga-gt2
@@ -1331,9 +1317,9 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",47,VLA-FET,Black Rooster Audio,FET-компрессоры,B · ручки детальные,8,https://blackroosteraudio.com/en/products/vla-fet,br-vla-fet
 "S3 · детальные ручки, нет блоков",47,VPRE-73,Black Rooster Audio,"Console, preamp и analog path",B · ручки детальные,5,https://blackroosteraudio.com/en/products/vpre-73,br-vpre-73
 "S3 · детальные ручки, нет блоков",47,VPRE-73 Halloween Edition,Black Rooster Audio,"Console, preamp и analog path",B · ручки детальные,5,https://blackroosteraudio.com/en/products/vpre-73,br-vpre-73-halloween-edition
-"S3 · детальные ручки, нет блоков",48,VTC-2,Black Rooster Audio,Vari-mu и tube compression,B · ручки детальные,8,https://blackroosteraudio.com/en/products/vtc-2,br-vtc-2
-"S3 · детальные ручки, нет блоков",48,VWB-1X,Black Rooster Audio,Современные универсальные strips,B · ручки детальные,5,https://blackroosteraudio.com/en/products/vwb-1x,br-vwb-1x
-"S3 · детальные ручки, нет блоков",48,CR-1,Black Salt Audio,Creative и extreme compression,B · ручки детальные,4,https://blacksaltaudio.com/cr-1,bsa-cr-1
+"S3 · детальные ручки, нет блоков",47,VTC-2,Black Rooster Audio,Vari-mu и tube compression,B · ручки детальные,8,https://blackroosteraudio.com/en/products/vtc-2,br-vtc-2
+"S3 · детальные ручки, нет блоков",47,VWB-1X,Black Rooster Audio,Современные универсальные strips,B · ручки детальные,5,https://blackroosteraudio.com/en/products/vwb-1x,br-vwb-1x
+"S3 · детальные ручки, нет блоков",47,CR-1,Black Salt Audio,Creative и extreme compression,B · ручки детальные,4,https://blacksaltaudio.com/cr-1,bsa-cr-1
 "S3 · детальные ручки, нет блоков",48,DSR,Black Salt Audio,De-essers,B · ручки детальные,4,https://blacksaltaudio.com/dsr,bsa-dsr
 "S3 · детальные ручки, нет блоков",48,Escalator,Black Salt Audio,Harmonic enhancers,B · ручки детальные,4,https://blacksaltaudio.com/escalator,bsa-escalator
 "S3 · детальные ручки, нет блоков",48,Low Control,Black Salt Audio,"Kick, bass и body processors",B · ручки детальные,7,https://blacksaltaudio.com/low-control,bsa-low-control
@@ -1356,9 +1342,9 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",48,iZotope RX Breath Control,iZotope,"Noise, breath и de-reverb",B · ручки детальные,5,https://docs.izotope.com/rx12/en/breath-control.html,izotope-rx-breath-control
 "S3 · детальные ручки, нет блоков",48,iZotope RX De-bleed,iZotope,"Noise, breath и de-reverb",B · ручки детальные,6,https://docs.izotope.com/rx12/en/de-bleed.html,izotope-rx-de-bleed
 "S3 · детальные ручки, нет блоков",48,iZotope RX De-click,iZotope,"Noise, breath и de-reverb",B · ручки детальные,4,https://docs.izotope.com/rx12/en/de-click.html,izotope-rx-de-click
-"S3 · детальные ручки, нет блоков",49,iZotope RX De-clip,iZotope,"Noise, breath и de-reverb",B · ручки детальные,6,https://docs.izotope.com/rx12/en/de-clip.html,izotope-rx-de-clip
-"S3 · детальные ручки, нет блоков",49,iZotope RX De-crackle,iZotope,"Noise, breath и de-reverb",B · ручки детальные,4,https://docs.izotope.com/rx12/en/de-crackle.html,izotope-rx-de-crackle
-"S3 · детальные ручки, нет блоков",49,iZotope RX De-ess,iZotope,De-essers,B · ручки детальные,6,https://docs.izotope.com/rx12/en/de-ess.html,izotope-rx-de-ess
+"S3 · детальные ручки, нет блоков",48,iZotope RX De-clip,iZotope,"Noise, breath и de-reverb",B · ручки детальные,6,https://docs.izotope.com/rx12/en/de-clip.html,izotope-rx-de-clip
+"S3 · детальные ручки, нет блоков",48,iZotope RX De-crackle,iZotope,"Noise, breath и de-reverb",B · ручки детальные,4,https://docs.izotope.com/rx12/en/de-crackle.html,izotope-rx-de-crackle
+"S3 · детальные ручки, нет блоков",48,iZotope RX De-ess,iZotope,De-essers,B · ручки детальные,6,https://docs.izotope.com/rx12/en/de-ess.html,izotope-rx-de-ess
 "S3 · детальные ручки, нет блоков",49,iZotope RX De-hum,iZotope,"Noise, breath и de-reverb",B · ручки детальные,7,https://docs.izotope.com/rx12/en/de-hum.html,izotope-rx-de-hum
 "S3 · детальные ручки, нет блоков",49,iZotope RX De-plosive,iZotope,"Noise, breath и de-reverb",B · ручки детальные,4,https://docs.izotope.com/rx12/en/de-plosive.html,izotope-rx-de-plosive
 "S3 · детальные ручки, нет блоков",49,iZotope RX De-reverb,iZotope,"Noise, breath и de-reverb",B · ручки детальные,7,https://docs.izotope.com/rx12/en/de-reverb.html,izotope-rx-de-reverb
@@ -1381,9 +1367,9 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",49,kHs Comb Filter,Kilohearts,Фильтры и resonators,B · ручки детальные,5,https://kilohearts.com/docs/comb_filter,khs-comb-filter
 "S3 · детальные ручки, нет блоков",49,kHs Compactor,Kilohearts,Чистые и универсальные компрессоры,B · ручки детальные,8,https://kilohearts.com/docs/compactor,khs-compactor
 "S3 · детальные ручки, нет блоков",49,kHs Compressor,Kilohearts,Чистые и универсальные компрессоры,B · ручки детальные,7,https://kilohearts.com/docs/compressor,khs-compressor
-"S3 · детальные ручки, нет блоков",50,kHs Convolver,Kilohearts,"Convolution, rooms и monitoring spaces",B · ручки детальные,6,https://kilohearts.com/docs/convolver,khs-convolver
-"S3 · детальные ручки, нет блоков",50,kHs Delay,Kilohearts,Универсальные и character delays,B · ручки детальные,7,https://kilohearts.com/docs/delay,khs-delay
-"S3 · детальные ручки, нет блоков",50,kHs Distortion,Kilohearts,"Overdrive, distortion и fuzz",B · ручки детальные,6,https://kilohearts.com/docs/distortion,khs-distortion
+"S3 · детальные ручки, нет блоков",49,kHs Convolver,Kilohearts,"Convolution, rooms и monitoring spaces",B · ручки детальные,6,https://kilohearts.com/docs/convolver,khs-convolver
+"S3 · детальные ручки, нет блоков",49,kHs Delay,Kilohearts,Универсальные и character delays,B · ручки детальные,7,https://kilohearts.com/docs/delay,khs-delay
+"S3 · детальные ручки, нет блоков",49,kHs Distortion,Kilohearts,"Overdrive, distortion и fuzz",B · ручки детальные,6,https://kilohearts.com/docs/distortion,khs-distortion
 "S3 · детальные ручки, нет блоков",50,kHs Dual Delay,Kilohearts,Универсальные и character delays,B · ручки детальные,8,https://kilohearts.com/docs/dual_delay,khs-dual-delay
 "S3 · детальные ручки, нет блоков",50,kHs Dynamics,Kilohearts,Чистые и универсальные компрессоры,B · ручки детальные,8,https://kilohearts.com/docs/dynamics,khs-dynamics
 "S3 · детальные ручки, нет блоков",50,kHs Ensemble,Kilohearts,"Chorus, flanger и phaser",B · ручки детальные,5,https://kilohearts.com/docs/ensemble,khs-ensemble
@@ -1406,9 +1392,9 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",50,kHs Reverser,Kilohearts,"Pitch, granular и lo-fi delays",B · ручки детальные,5,https://kilohearts.com/docs/reverser,khs-reverser
 "S3 · детальные ручки, нет блоков",50,kHs Ring Mod,Kilohearts,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://kilohearts.com/docs/ring_mod,khs-ring-mod
 "S3 · детальные ручки, нет блоков",50,kHs Shaper,Kilohearts,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://kilohearts.com/docs/shaper,khs-shaper
-"S3 · детальные ручки, нет блоков",51,kHs Shaper Table,Kilohearts,"Overdrive, distortion и fuzz",B · ручки детальные,6,https://kilohearts.com/docs/shaper_table,khs-shaper-table
-"S3 · детальные ручки, нет блоков",51,kHs Stereo,Kilohearts,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://kilohearts.com/docs/stereo,khs-stereo
-"S3 · детальные ручки, нет блоков",51,kHs Tape Stop,Kilohearts,"Pitch, granular и lo-fi delays",B · ручки детальные,5,https://kilohearts.com/docs/tape_stop,khs-tape-stop
+"S3 · детальные ручки, нет блоков",50,kHs Shaper Table,Kilohearts,"Overdrive, distortion и fuzz",B · ручки детальные,6,https://kilohearts.com/docs/shaper_table,khs-shaper-table
+"S3 · детальные ручки, нет блоков",50,kHs Stereo,Kilohearts,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://kilohearts.com/docs/stereo,khs-stereo
+"S3 · детальные ручки, нет блоков",50,kHs Tape Stop,Kilohearts,"Pitch, granular и lo-fi delays",B · ручки детальные,5,https://kilohearts.com/docs/tape_stop,khs-tape-stop
 "S3 · детальные ручки, нет блоков",51,kHs Trance Gate,Kilohearts,"Tremolo, autopan и rhythmic movement",B · ручки детальные,6,https://kilohearts.com/docs/trance_gate,khs-trance-gate
 "S3 · детальные ручки, нет блоков",51,kHs Transient Shaper,Kilohearts,Broadband transient shaping,B · ручки детальные,6,https://kilohearts.com/docs/transient_shaper,khs-transient-shaper
 "S3 · детальные ручки, нет блоков",51,Disperser,Kilohearts,Cinematic и lo-fi transformations,B · ручки детальные,5,https://kilohearts.com/products/disperser,disperser
@@ -1418,7 +1404,6 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",51,Dehumaniser Simple Monsters,Krotos,"Vocal pitch, formant и resynthesis",B · ручки детальные,5,https://krotos.studio/dehumaniser-simple-monsters,dehumaniser-simple-monsters
 "S3 · детальные ручки, нет блоков",51,UltraVox 2,Leapwing Audio,Vocal chains,B · ручки детальные,8,https://leapwingaudio.com/ultravox/,ultravox-2
 "S3 · детальные ручки, нет блоков",51,spiff,oeksound,Broadband transient shaping,B · ручки детальные,8,https://oeksound.com/plugins/spiff/,spiff
-"S3 · детальные ручки, нет блоков",51,Bleed Box,Maciel Audio,Gate и expander,B · ручки детальные,7,https://pluginalley.com/macielaudio/plugins/bleed-box/,bleed-box
 "S3 · детальные ручки, нет блоков",51,PREP AUTHORITY,ShaneRoss,Vocal chains,B · ручки детальные,8,https://shaneross.com/products/prep-authority,prep-authority
 "S3 · детальные ручки, нет блоков",51,Dagon,Mercurial Tones,Multiband и spectral dynamics,B · ручки детальные,5,https://shop.mercurialtones.com/products/dagon,dagon
 "S3 · детальные ручки, нет блоков",51,Manta,Mercurial Tones,Multi-tap и layered delays,B · ручки детальные,6,https://shop.mercurialtones.com/products/manta,manta
@@ -1431,10 +1416,10 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",51,Sweet And Low,Sonic Labs Audio,"Shelving, BAX и broad tone",B · ручки детальные,5,https://soniclabsaudio.com/products/sweet-and-low,sweet-and-low
 "S3 · детальные ручки, нет блоков",51,The Antagonist,Sonic Labs Audio,Harmonic enhancers,B · ручки детальные,7,https://soniclabsaudio.com/products/the-antagonist,the-antagonist
 "S3 · детальные ручки, нет блоков",51,The Reaper - Vocal Distortion,Sonic Labs Audio,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://soniclabsaudio.com/products/the-reaper-vocal-distortion,the-reaper-vocal-distortion
-"S3 · детальные ручки, нет блоков",52,Graillon 3,Auburn Sounds,"Vocal pitch, formant и resynthesis",B · ручки детальные,6,https://www.auburnsounds.com/products/Graillon.html,graillon-3
-"S3 · детальные ручки, нет блоков",52,DUEL XT,Audiorift,Cinematic и multi-stage dynamics,B · ручки детальные,19,https://www.audioloom.com/audiorift/duel-xt,duel-xt
-"S3 · детальные ручки, нет блоков",52,HarXciter,Audiotoolshed,Harmonic enhancers,B · ручки детальные,8,https://www.audioloom.com/audiotoolshed/harxciter,harxciter
-"S3 · детальные ручки, нет блоков",52,HarXciter XL,Audiotoolshed,Harmonic enhancers,B · ручки детальные,10,https://www.audioloom.com/audiotoolshed/harxciter-xl,harxciter-xl
+"S3 · детальные ручки, нет блоков",51,Graillon 3,Auburn Sounds,"Vocal pitch, formant и resynthesis",B · ручки детальные,6,https://www.auburnsounds.com/products/Graillon.html,graillon-3
+"S3 · детальные ручки, нет блоков",51,DUEL XT,Audiorift,Cinematic и multi-stage dynamics,B · ручки детальные,19,https://www.audioloom.com/audiorift/duel-xt,duel-xt
+"S3 · детальные ручки, нет блоков",51,HarXciter,Audiotoolshed,Harmonic enhancers,B · ручки детальные,8,https://www.audioloom.com/audiotoolshed/harxciter,harxciter
+"S3 · детальные ручки, нет блоков",51,HarXciter XL,Audiotoolshed,Harmonic enhancers,B · ручки детальные,10,https://www.audioloom.com/audiotoolshed/harxciter-xl,harxciter-xl
 "S3 · детальные ручки, нет блоков",52,Flint,Canvas Audio,Creative и extreme compression,B · ручки детальные,11,https://www.audioloom.com/canvas-audio/flint,flint
 "S3 · детальные ручки, нет блоков",52,Sweet Spot EQ,Canvas Audio,"Shelving, BAX и broad tone",B · ручки детальные,5,https://www.audioloom.com/canvas-audio/sweet-spot-eq,sweet-spot-eq
 "S3 · детальные ручки, нет блоков",52,Mixing Cheat Sheet,Carve Audio,Educational и diagnostic utilities,B · ручки детальные,5,https://www.audioloom.com/carve-audio/mixing-cheat-sheet,mixing-cheat-sheet
@@ -1456,10 +1441,10 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",52,Chakra,Styx Audio,Harmonic enhancers,B · ручки детальные,8,https://www.audioloom.com/styx-audio/chakra,chakra
 "S3 · детальные ручки, нет блоков",52,Hall of Fame,Styx Audio,Algorithmic reverbs,B · ручки детальные,6,https://www.audioloom.com/styx-audio/hall-of-fame,hall-of-fame
 "S3 · детальные ручки, нет блоков",52,Portable Mono Speaker Check,Styx Audio,Monitoring и translation,B · ручки детальные,4,https://www.audioloom.com/styx-audio/portable-mono-speaker-check,portable-mono-speaker-check
-"S3 · детальные ручки, нет блоков",53,Satori Channel,Styx Audio,Современные универсальные strips,B · ручки детальные,34,https://www.audioloom.com/styx-audio/satori-channel,satori-channel
-"S3 · детальные ручки, нет блоков",53,Slap Happy,Styx Audio,Универсальные и character delays,B · ручки детальные,8,https://www.audioloom.com/styx-audio/slap-happy,slap-happy
-"S3 · детальные ручки, нет блоков",53,Spring Time,Styx Audio,Spring reverbs,B · ручки детальные,7,https://www.audioloom.com/styx-audio/spring-time,spring-time
-"S3 · детальные ручки, нет блоков",53,Zen Stage,Styx Audio,Workflow и session utilities,B · ручки детальные,6,https://www.audioloom.com/styx-audio/zen-stage,zen-stage
+"S3 · детальные ручки, нет блоков",52,Satori Channel,Styx Audio,Современные универсальные strips,B · ручки детальные,34,https://www.audioloom.com/styx-audio/satori-channel,satori-channel
+"S3 · детальные ручки, нет блоков",52,Slap Happy,Styx Audio,Универсальные и character delays,B · ручки детальные,8,https://www.audioloom.com/styx-audio/slap-happy,slap-happy
+"S3 · детальные ручки, нет блоков",52,Spring Time,Styx Audio,Spring reverbs,B · ручки детальные,7,https://www.audioloom.com/styx-audio/spring-time,spring-time
+"S3 · детальные ручки, нет блоков",52,Zen Stage,Styx Audio,Workflow и session utilities,B · ручки детальные,6,https://www.audioloom.com/styx-audio/zen-stage,zen-stage
 "S3 · детальные ручки, нет блоков",53,Ultimate Cymbals And Rooms,The Ultimate Production,"Drum, kick и snare macros",B · ручки детальные,9,https://www.audioloom.com/the-ultimate-production/ultimate-cymbals-and-rooms,ultimate-cymbals-and-rooms
 "S3 · детальные ручки, нет блоков",53,Ultimate Kick,The Ultimate Production,"Drum, kick и snare macros",B · ручки детальные,7,https://www.audioloom.com/the-ultimate-production/ultimate-kick,ultimate-kick
 "S3 · детальные ручки, нет блоков",53,Ultimate Snare,The Ultimate Production,"Drum, kick и snare macros",B · ручки детальные,7,https://www.audioloom.com/the-ultimate-production/ultimate-snare,ultimate-snare
@@ -1482,9 +1467,9 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",53,PatchWork Synth,Blue Cat Audio,Bus и mastering finishers,B · ручки детальные,9,https://www.bluecataudio.com/Products/Product_PatchWork/,patchwork-synth
 "S3 · детальные ручки, нет блоков",53,Plug'n Script,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,8,https://www.bluecataudio.com/Products/Product_PlugNScript/,plug-n-script
 "S3 · детальные ручки, нет блоков",53,Plug'n Script Synth,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,8,https://www.bluecataudio.com/Products/Product_PlugNScript/,plug-n-script-synth
-"S3 · детальные ручки, нет блоков",54,PolyVibe,Blue Cat Audio,"Chorus, flanger и phaser",B · ручки детальные,12,https://www.bluecataudio.com/Products/Product_PolyVibe/,polyvibe
-"S3 · детальные ручки, нет блоков",54,Protector 2,Blue Cat Audio,Brickwall limiters,B · ручки детальные,10,https://www.bluecataudio.com/Products/Product_Protector/,protector-2
-"S3 · детальные ручки, нет блоков",54,Re-Guitar,Blue Cat Audio,"Pedals, cabinets и IR",B · ручки детальные,10,https://www.bluecataudio.com/Products/Product_ReGuitar/,re-guitar
+"S3 · детальные ручки, нет блоков",53,PolyVibe,Blue Cat Audio,"Chorus, flanger и phaser",B · ручки детальные,12,https://www.bluecataudio.com/Products/Product_PolyVibe/,polyvibe
+"S3 · детальные ручки, нет блоков",53,Protector 2,Blue Cat Audio,Brickwall limiters,B · ручки детальные,10,https://www.bluecataudio.com/Products/Product_Protector/,protector-2
+"S3 · детальные ручки, нет блоков",53,Re-Guitar,Blue Cat Audio,"Pedals, cabinets и IR",B · ручки детальные,10,https://www.bluecataudio.com/Products/Product_ReGuitar/,re-guitar
 "S3 · детальные ручки, нет блоков",54,Re-Head,Blue Cat Audio,Monitoring и translation,B · ручки детальные,11,https://www.bluecataudio.com/Products/Product_ReHead/,re-head
 "S3 · детальные ручки, нет блоков",54,Remote Control 3,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,8,https://www.bluecataudio.com/Products/Product_RemoteControl/,remote-control-3
 "S3 · детальные ручки, нет блоков",54,Spinal Vibe,Blue Cat Audio,"Chorus, flanger и phaser",B · ручки детальные,12,https://www.bluecataudio.com/Products/Product_SpinalVibe/,spinal-vibe
@@ -1507,49 +1492,44 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",54,FabFilter Timeless 3,FabFilter,Универсальные и character delays,B · ручки детальные,7,https://www.fabfilter.com/products/timeless-3-delay-plug-in,fabfilter-timeless-3
 "S3 · детальные ручки, нет блоков",54,FabFilter Twin 3,FabFilter,Synthesizers,B · ручки детальные,4,https://www.fabfilter.com/products/twin-3-synthesizer-plug-in,fabfilter-twin-3
 "S3 · детальные ручки, нет блоков",54,FabFilter Volcano 3,FabFilter,Фильтры и resonators,B · ручки детальные,4,https://www.fabfilter.com/products/volcano-3-filter-plug-in,fabfilter-volcano-3
-"S3 · детальные ручки, нет блоков",55,Ozone 12 suite,iZotope,Bus и mastering finishers,B · ручки детальные,4,https://www.izotope.com/en/products/ozone.html,ozone-12-suite
-"S3 · детальные ручки, нет блоков",55,Ozone Dynamics,iZotope,Multiband и spectral dynamics,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-dynamics
-"S3 · детальные ручки, нет блоков",55,Ozone Equalizer,iZotope,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-equalizer
-"S3 · детальные ручки, нет блоков",55,Ozone Exciter,iZotope,Harmonic enhancers,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-exciter
-"S3 · детальные ручки, нет блоков",55,Ozone Imager,iZotope,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-imager
-"S3 · детальные ручки, нет блоков",55,Ozone Low End Focus,iZotope,"Kick, bass и body processors",B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-low-end-focus
-"S3 · детальные ручки, нет блоков",55,Ozone Match EQ,iZotope,Linear-phase и mastering EQ,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-match-eq
-"S3 · детальные ручки, нет блоков",55,Ozone Maximizer,iZotope,Brickwall limiters,B · ручки детальные,6,https://www.izotope.com/en/products/ozone.html,ozone-maximizer
-"S3 · детальные ручки, нет блоков",55,Ozone Spectral Shaper,iZotope,De-harsh и spectral repair,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-spectral-shaper
-"S3 · детальные ручки, нет блоков",55,Ozone Stabilizer,iZotope,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-stabilizer
-"S3 · детальные ручки, нет блоков",55,Ozone Vintage Compressor,iZotope,Diode-bridge и vintage compression,B · ручки детальные,8,https://www.izotope.com/en/products/ozone.html,ozone-vintage-compressor
-"S3 · детальные ручки, нет блоков",55,Ozone Vintage EQ,iZotope,"Shelving, BAX и broad tone",B · ручки детальные,4,https://www.izotope.com/en/products/ozone.html,ozone-vintage-eq
-"S3 · детальные ручки, нет блоков",55,Ozone Vintage Limiter,iZotope,Brickwall limiters,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-vintage-limiter
+"S3 · детальные ручки, нет блоков",54,Ozone 12 suite,iZotope,Bus и mastering finishers,B · ручки детальные,4,https://www.izotope.com/en/products/ozone.html,ozone-12-suite
+"S3 · детальные ручки, нет блоков",54,Ozone Dynamics,iZotope,Multiband и spectral dynamics,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-dynamics
+"S3 · детальные ручки, нет блоков",54,Ozone Equalizer,iZotope,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-equalizer
+"S3 · детальные ручки, нет блоков",54,Ozone Exciter,iZotope,Harmonic enhancers,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-exciter
+"S3 · детальные ручки, нет блоков",54,Ozone Imager,iZotope,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-imager
+"S3 · детальные ручки, нет блоков",54,Ozone Low End Focus,iZotope,"Kick, bass и body processors",B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-low-end-focus
+"S3 · детальные ручки, нет блоков",54,Ozone Match EQ,iZotope,Linear-phase и mastering EQ,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-match-eq
+"S3 · детальные ручки, нет блоков",54,Ozone Maximizer,iZotope,Brickwall limiters,B · ручки детальные,6,https://www.izotope.com/en/products/ozone.html,ozone-maximizer
+"S3 · детальные ручки, нет блоков",54,Ozone Spectral Shaper,iZotope,De-harsh и spectral repair,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-spectral-shaper
+"S3 · детальные ручки, нет блоков",54,Ozone Stabilizer,iZotope,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-stabilizer
+"S3 · детальные ручки, нет блоков",54,Ozone Vintage Compressor,iZotope,Diode-bridge и vintage compression,B · ручки детальные,8,https://www.izotope.com/en/products/ozone.html,ozone-vintage-compressor
+"S3 · детальные ручки, нет блоков",54,Ozone Vintage EQ,iZotope,"Shelving, BAX и broad tone",B · ручки детальные,4,https://www.izotope.com/en/products/ozone.html,ozone-vintage-eq
+"S3 · детальные ручки, нет блоков",54,Ozone Vintage Limiter,iZotope,Brickwall limiters,B · ручки детальные,5,https://www.izotope.com/en/products/ozone.html,ozone-vintage-limiter
 "S3 · детальные ручки, нет блоков",55,iZotope RX Spectral De-noise,iZotope,"Noise, breath и de-reverb",B · ручки детальные,8,https://www.izotope.com/en/products/rx.html,izotope-rx-spectral-de-noise
 "S3 · детальные ручки, нет блоков",55,Ozone Tonal Balance Control,iZotope,"Reference, loudness и spectrum",B · ручки детальные,4,https://www.izotope.com/en/products/tonal-balance-control.html,ozone-tonal-balance-control
 "S3 · детальные ручки, нет блоков",55,Trash,iZotope,"Overdrive, distortion и fuzz",B · ручки детальные,6,https://www.izotope.com/en/products/trash.html,trash
 "S3 · детальные ручки, нет блоков",55,Vinyl,iZotope,Cassette и lo-fi,B · ручки детальные,5,https://www.izotope.com/en/products/vinyl.html,vinyl
 "S3 · детальные ручки, нет блоков",55,VocalSynth 2,iZotope,"Vocal pitch, formant и resynthesis",B · ручки детальные,6,https://www.izotope.com/en/products/vocalsynth.html,vocalsynth-2
-"S3 · детальные ручки, нет блоков",55,BlackShow,Analog Obsession,"Clean, crunch и boutique guitar amps",B · ручки детальные,6,https://www.kvraudio.com/product/blackshow-by-analog-obsession,blackshow
-"S3 · детальные ручки, нет блоков",55,BlackVibe,Analog Obsession,"Clean, crunch и boutique guitar amps",B · ручки детальные,6,https://www.kvraudio.com/product/blackvibe-by-analog-obsession,blackvibe
-"S3 · детальные ручки, нет блоков",55,BritChannel,Analog Obsession,Neve и British EQ,B · ручки детальные,7,https://www.kvraudio.com/product/britchannel-by-analog-obsession,britchannel
-"S3 · детальные ручки, нет блоков",55,BritPre,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,6,https://www.kvraudio.com/product/britpre-by-analogobsession,britpre
-"S3 · детальные ручки, нет блоков",55,Britpressor,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,9,https://www.kvraudio.com/product/britpressor-by-analog-obsession,britpressor
 "S3 · детальные ручки, нет блоков",55,CHANNEV,Analog Obsession,Современные универсальные strips,B · ручки детальные,7,https://www.kvraudio.com/product/channev-by-analog-obsession,channev
 "S3 · детальные ручки, нет блоков",55,Chopa,Analog Obsession,"Tremolo, autopan и rhythmic movement",B · ручки детальные,5,https://www.kvraudio.com/product/chopa-by-analog-obsession,chopa
-"S3 · детальные ручки, нет блоков",56,CITE,Analog Obsession,"Air, presence и high-frequency tone",B · ручки детальные,5,https://www.kvraudio.com/product/cite-by-analog-obsession,cite
-"S3 · детальные ручки, нет блоков",56,Distox,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/color-bundle-by-analog-obsession,distox
-"S3 · детальные ручки, нет блоков",56,COMBOX,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,6,https://www.kvraudio.com/product/combox-by-analog-obsession,combox
-"S3 · детальные ручки, нет блоков",56,COMPER,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,6,https://www.kvraudio.com/product/comper-by-analogobsession,comper
-"S3 · детальные ручки, нет блоков",56,dBComp,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,6,https://www.kvraudio.com/product/dbcomp-by-analog-obsession,dbcomp
-"S3 · детальные ручки, нет блоков",56,DrGate,Analog Obsession,Gate и expander,B · ручки детальные,5,https://www.kvraudio.com/product/drgate-by-analog-obsession,drgate
-"S3 · детальные ручки, нет блоков",56,DYNASAUR,Analog Obsession,Multiband и spectral dynamics,B · ручки детальные,7,https://www.kvraudio.com/product/dynasaur-by-analog-obsession,dynasaur
-"S3 · детальные ручки, нет блоков",56,EDComp,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,5,https://www.kvraudio.com/product/edcomp-by-analog-obsession,edcomp
-"S3 · детальные ручки, нет блоков",56,FetCB,Analog Obsession,FET-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/fetcb-by-analog-obsession,fetcb
-"S3 · детальные ручки, нет блоков",56,FetDrive,Analog Obsession,Tube и transformer saturation,B · ручки детальные,5,https://www.kvraudio.com/product/fetdrive-by-analog-obsession,fetdrive
-"S3 · детальные ручки, нет блоков",56,FETish,Analog Obsession,FET-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/fetish-by-analogobsession,fetish
-"S3 · детальные ручки, нет блоков",56,FetSnap,Analog Obsession,Frequency-dependent transient shaping,B · ручки детальные,5,https://www.kvraudio.com/product/fetsnap-by-analogobsession,fetsnap
-"S3 · детальные ручки, нет блоков",56,FIVER,Analog Obsession,Чистый parametric и dynamic EQ,B · ручки детальные,8,https://www.kvraudio.com/product/fiver-by-analog-obsession,fiver
-"S3 · детальные ручки, нет блоков",56,Frank,Analog Obsession,Pultec и passive EQ,B · ручки детальные,6,https://www.kvraudio.com/product/frank-by-analog-obsession,frank
-"S3 · детальные ручки, нет блоков",56,FrankCS,Analog Obsession,Современные универсальные strips,B · ручки детальные,7,https://www.kvraudio.com/product/frank-cs-by-analog-obsession,frankcs
-"S3 · детальные ручки, нет блоков",56,G395a,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,6,https://www.kvraudio.com/product/g395a-by-analog-obsession,g395a
-"S3 · детальные ручки, нет блоков",56,GrapHack,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,6,https://www.kvraudio.com/product/graphack-by-analog-obsession,graphack
-"S3 · детальные ручки, нет блоков",56,Harqules,Analog Obsession,Neve и British EQ,B · ручки детальные,7,https://www.kvraudio.com/product/harqules-by-analog-obsession,harqules
+"S3 · детальные ручки, нет блоков",55,CITE,Analog Obsession,"Air, presence и high-frequency tone",B · ручки детальные,5,https://www.kvraudio.com/product/cite-by-analog-obsession,cite
+"S3 · детальные ручки, нет блоков",55,Distox,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/color-bundle-by-analog-obsession,distox
+"S3 · детальные ручки, нет блоков",55,COMBOX,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,6,https://www.kvraudio.com/product/combox-by-analog-obsession,combox
+"S3 · детальные ручки, нет блоков",55,COMPER,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,6,https://www.kvraudio.com/product/comper-by-analogobsession,comper
+"S3 · детальные ручки, нет блоков",55,dBComp,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,6,https://www.kvraudio.com/product/dbcomp-by-analog-obsession,dbcomp
+"S3 · детальные ручки, нет блоков",55,DrGate,Analog Obsession,Gate и expander,B · ручки детальные,5,https://www.kvraudio.com/product/drgate-by-analog-obsession,drgate
+"S3 · детальные ручки, нет блоков",55,DYNASAUR,Analog Obsession,Multiband и spectral dynamics,B · ручки детальные,7,https://www.kvraudio.com/product/dynasaur-by-analog-obsession,dynasaur
+"S3 · детальные ручки, нет блоков",55,EDComp,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,5,https://www.kvraudio.com/product/edcomp-by-analog-obsession,edcomp
+"S3 · детальные ручки, нет блоков",55,FetCB,Analog Obsession,FET-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/fetcb-by-analog-obsession,fetcb
+"S3 · детальные ручки, нет блоков",55,FetDrive,Analog Obsession,Tube и transformer saturation,B · ручки детальные,5,https://www.kvraudio.com/product/fetdrive-by-analog-obsession,fetdrive
+"S3 · детальные ручки, нет блоков",55,FETish,Analog Obsession,FET-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/fetish-by-analogobsession,fetish
+"S3 · детальные ручки, нет блоков",55,FetSnap,Analog Obsession,Frequency-dependent transient shaping,B · ручки детальные,5,https://www.kvraudio.com/product/fetsnap-by-analogobsession,fetsnap
+"S3 · детальные ручки, нет блоков",55,FIVER,Analog Obsession,Чистый parametric и dynamic EQ,B · ручки детальные,8,https://www.kvraudio.com/product/fiver-by-analog-obsession,fiver
+"S3 · детальные ручки, нет блоков",55,Frank,Analog Obsession,Pultec и passive EQ,B · ручки детальные,6,https://www.kvraudio.com/product/frank-by-analog-obsession,frank
+"S3 · детальные ручки, нет блоков",55,FrankCS,Analog Obsession,Современные универсальные strips,B · ручки детальные,7,https://www.kvraudio.com/product/frank-cs-by-analog-obsession,frankcs
+"S3 · детальные ручки, нет блоков",55,G395a,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,6,https://www.kvraudio.com/product/g395a-by-analog-obsession,g395a
+"S3 · детальные ручки, нет блоков",55,GrapHack,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,6,https://www.kvraudio.com/product/graphack-by-analog-obsession,graphack
+"S3 · детальные ручки, нет блоков",55,Harqules,Analog Obsession,Neve и British EQ,B · ручки детальные,7,https://www.kvraudio.com/product/harqules-by-analog-obsession,harqules
 "S3 · детальные ручки, нет блоков",56,HLQSE,Analog Obsession,Pultec и passive EQ,B · ручки детальные,7,https://www.kvraudio.com/product/hlqse-by-analog-obsession,hlqse
 "S3 · детальные ручки, нет блоков",56,KABIN,Analog Obsession,"Pedals, cabinets и IR",B · ручки детальные,6,https://www.kvraudio.com/product/kabin-by-analog-obsession,kabin
 "S3 · детальные ручки, нет блоков",56,Kolin,Analog Obsession,Vari-mu и tube compression,B · ручки детальные,7,https://www.kvraudio.com/product/kolin-by-analog-obsession,kolin
@@ -1557,24 +1537,24 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",56,KONSOL,Analog Obsession,Console channel strips,B · ручки детальные,7,https://www.kvraudio.com/product/konsol-by-analog-obsession,konsol
 "S3 · детальные ручки, нет блоков",56,LALA,Analog Obsession,Opto-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/lala-by-analog-obsession,lala
 "S3 · детальные ручки, нет блоков",56,LOADES,Analog Obsession,De-essers,B · ручки детальные,6,https://www.kvraudio.com/product/loades-by-analog-obsession,loades
-"S3 · детальные ручки, нет блоков",57,LOVEND,Analog Obsession,Subharmonic и psychoacoustic bass,B · ручки детальные,5,https://www.kvraudio.com/product/lovend-by-analog-obsession,lovend
-"S3 · детальные ручки, нет блоков",57,MASBAX,Analog Obsession,"Shelving, BAX и broad tone",B · ручки детальные,5,https://www.kvraudio.com/product/maxbax-by-analog-obsession,masbax
-"S3 · детальные ручки, нет блоков",57,MAXBAX,Analog Obsession,"Shelving, BAX и broad tone",B · ручки детальные,6,https://www.kvraudio.com/product/maxbax-by-analog-obsession,maxbax
-"S3 · детальные ручки, нет блоков",57,MERICA,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,7,https://www.kvraudio.com/product/merica-by-analog-obsession,merica
-"S3 · детальные ручки, нет блоков",57,MoMa,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/moma-by-analog-obsession,moma
-"S3 · детальные ручки, нет блоков",57,MPReq,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/mpreq-by-analog-obsession,mpreq
-"S3 · детальные ручки, нет блоков",57,MythPre,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/mythpre-by-analog-obsession,mythpre
-"S3 · детальные ручки, нет блоков",57,NEQME,Analog Obsession,Neve и British EQ,B · ручки детальные,8,https://www.kvraudio.com/product/neqme-by-analog-obsession,neqme
-"S3 · детальные ручки, нет блоков",57,OAQ,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,8,https://www.kvraudio.com/product/oaq-by-analog-obsession,oaq
-"S3 · детальные ручки, нет блоков",57,OSS,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,9,https://www.kvraudio.com/product/oss-by-analog-obsession,oss
-"S3 · детальные ручки, нет блоков",57,DoDoD,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,dodod
-"S3 · детальные ручки, нет блоков",57,GUNNER,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,gunner
-"S3 · детальные ручки, нет блоков",57,OverDiver,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,overdiver
-"S3 · детальные ручки, нет блоков",57,PEDALz,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,pedalz
-"S3 · детальные ручки, нет блоков",57,PigPie,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,pigpie
-"S3 · детальные ручки, нет блоков",57,Zupaa,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,zupaa
-"S3 · детальные ручки, нет блоков",57,POORTEC,Analog Obsession,Pultec и passive EQ,B · ручки детальные,6,https://www.kvraudio.com/product/poortec-by-analog-obsession,poortec
-"S3 · детальные ручки, нет блоков",57,PreBOX,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,6,https://www.kvraudio.com/product/prebox-by-analog-obsession,prebox
+"S3 · детальные ручки, нет блоков",56,LOVEND,Analog Obsession,Subharmonic и psychoacoustic bass,B · ручки детальные,5,https://www.kvraudio.com/product/lovend-by-analog-obsession,lovend
+"S3 · детальные ручки, нет блоков",56,MASBAX,Analog Obsession,"Shelving, BAX и broad tone",B · ручки детальные,5,https://www.kvraudio.com/product/maxbax-by-analog-obsession,masbax
+"S3 · детальные ручки, нет блоков",56,MAXBAX,Analog Obsession,"Shelving, BAX и broad tone",B · ручки детальные,6,https://www.kvraudio.com/product/maxbax-by-analog-obsession,maxbax
+"S3 · детальные ручки, нет блоков",56,MERICA,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,7,https://www.kvraudio.com/product/merica-by-analog-obsession,merica
+"S3 · детальные ручки, нет блоков",56,MoMa,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/moma-by-analog-obsession,moma
+"S3 · детальные ручки, нет блоков",56,MPReq,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/mpreq-by-analog-obsession,mpreq
+"S3 · детальные ручки, нет блоков",56,MythPre,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/mythpre-by-analog-obsession,mythpre
+"S3 · детальные ручки, нет блоков",56,NEQME,Analog Obsession,Neve и British EQ,B · ручки детальные,8,https://www.kvraudio.com/product/neqme-by-analog-obsession,neqme
+"S3 · детальные ручки, нет блоков",56,OAQ,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,8,https://www.kvraudio.com/product/oaq-by-analog-obsession,oaq
+"S3 · детальные ручки, нет блоков",56,OSS,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,9,https://www.kvraudio.com/product/oss-by-analog-obsession,oss
+"S3 · детальные ручки, нет блоков",56,DoDoD,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,dodod
+"S3 · детальные ручки, нет блоков",56,GUNNER,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,gunner
+"S3 · детальные ручки, нет блоков",56,OverDiver,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,overdiver
+"S3 · детальные ручки, нет блоков",56,PEDALz,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,pedalz
+"S3 · детальные ручки, нет блоков",56,PigPie,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,pigpie
+"S3 · детальные ручки, нет блоков",56,Zupaa,Analog Obsession,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.kvraudio.com/product/pedalz-by-analog-obsession,zupaa
+"S3 · детальные ручки, нет блоков",56,POORTEC,Analog Obsession,Pultec и passive EQ,B · ручки детальные,6,https://www.kvraudio.com/product/poortec-by-analog-obsession,poortec
+"S3 · детальные ручки, нет блоков",56,PreBOX,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,6,https://www.kvraudio.com/product/prebox-by-analog-obsession,prebox
 "S3 · детальные ручки, нет блоков",57,PREDD,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/predd-by-analog-obsession,predd
 "S3 · детальные ручки, нет блоков",57,Rare,Analog Obsession,Pultec и passive EQ,B · ручки детальные,7,https://www.kvraudio.com/product/rare-by-analog-obsession,rare
 "S3 · детальные ручки, нет блоков",57,RareSE,Analog Obsession,Pultec и passive EQ,B · ручки детальные,7,https://www.kvraudio.com/product/rare-se-by-analog-obsession,rarese
@@ -1582,24 +1562,24 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",57,ReLife,Analog Obsession,Broadband transient shaping,B · ручки детальные,6,https://www.kvraudio.com/product/relife-by-analog-obsession,relife
 "S3 · детальные ручки, нет блоков",57,Room041,Analog Obsession,Algorithmic reverbs,B · ручки детальные,7,https://www.kvraudio.com/product/room041-by-analog-obsession,room041
 "S3 · детальные ручки, нет блоков",57,SPECOMP,Analog Obsession,VCA и bus-компрессоры,B · ручки детальные,6,https://www.kvraudio.com/product/specomp-by-analog-obsession,specomp
-"S3 · детальные ручки, нет блоков",58,SPre,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/spre-by-analog-obsession,spre
-"S3 · детальные ручки, нет блоков",58,SSQ,Analog Obsession,Чистый parametric и dynamic EQ,B · ручки детальные,7,https://www.kvraudio.com/product/ssq-by-analog-obsession,ssq
-"S3 · детальные ручки, нет блоков",58,STEQ,Analog Obsession,Console channel strips,B · ручки детальные,7,https://www.kvraudio.com/product/steq-by-analog-obsession,steq
-"S3 · детальные ручки, нет блоков",58,SweetDrums,Analog Obsession,"Drum, kick и snare macros",B · ручки детальные,5,https://www.kvraudio.com/product/sweet-drums-by-analog-obsession,sweetdrums
-"S3 · детальные ручки, нет блоков",58,SweetVox,Analog Obsession,Vocal chains,B · ручки детальные,5,https://www.kvraudio.com/product/sweetvox-by-analog-obsession,sweetvox
-"S3 · детальные ручки, нет блоков",58,TILTA,Analog Obsession,"Shelving, BAX и broad tone",B · ручки детальные,6,https://www.kvraudio.com/product/tilta-by-analog-obsession,tilta
-"S3 · детальные ручки, нет блоков",58,TRANSATURE,Analog Obsession,Tube и transformer saturation,B · ручки детальные,6,https://www.kvraudio.com/product/transature-by-analog-obsession,transature
-"S3 · детальные ручки, нет блоков",58,TRAX,Analog Obsession,Broadband transient shaping,B · ручки детальные,4,https://www.kvraudio.com/product/trax-by-analog-obsession,trax
-"S3 · детальные ручки, нет блоков",58,TREQ,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,7,https://www.kvraudio.com/product/treq-by-analog-obsession,treq
-"S3 · детальные ручки, нет блоков",58,TUBA,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,8,https://www.kvraudio.com/product/tuba-by-analogobsession,tuba
-"S3 · детальные ручки, нет блоков",58,TuPRE,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/tupre-by-analog-obsession,tupre
-"S3 · детальные ручки, нет блоков",58,UREQ,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,7,https://www.kvraudio.com/product/ureq-by-analog-obsession,ureq
-"S3 · детальные ручки, нет блоков",58,VariMoon,Analog Obsession,Vari-mu и tube compression,B · ручки детальные,7,https://www.kvraudio.com/product/varimoon-by-analog-obsession,varimoon
-"S3 · детальные ручки, нет блоков",58,YALA,Analog Obsession,Opto-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/yala-by-analog-obsession,yala
-"S3 · детальные ручки, нет блоков",58,Fifth Order,M Media Audio,"Console, preamp и analog path",B · ручки детальные,6,https://www.mmediaaudio.com/plugins/fifth-order/,fifth-order
-"S3 · детальные ручки, нет блоков",58,Iron Deck,M Media Audio,Tape machine,B · ручки детальные,5,https://www.mmediaaudio.com/plugins/iron-deck/,iron-deck
-"S3 · детальные ручки, нет блоков",58,Magic Buss,M Media Audio,VCA и bus-компрессоры,B · ручки детальные,7,https://www.mmediaaudio.com/plugins/magic-buss/,magic-buss
-"S3 · детальные ручки, нет блоков",58,Speaker Breaker,M Media Audio,"Kick, bass и body processors",B · ручки детальные,4,https://www.mmediaaudio.com/plugins/speaker-breaker/,speaker-breaker
+"S3 · детальные ручки, нет блоков",57,SPre,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/spre-by-analog-obsession,spre
+"S3 · детальные ручки, нет блоков",57,SSQ,Analog Obsession,Чистый parametric и dynamic EQ,B · ручки детальные,7,https://www.kvraudio.com/product/ssq-by-analog-obsession,ssq
+"S3 · детальные ручки, нет блоков",57,STEQ,Analog Obsession,Console channel strips,B · ручки детальные,7,https://www.kvraudio.com/product/steq-by-analog-obsession,steq
+"S3 · детальные ручки, нет блоков",57,SweetDrums,Analog Obsession,"Drum, kick и snare macros",B · ручки детальные,5,https://www.kvraudio.com/product/sweet-drums-by-analog-obsession,sweetdrums
+"S3 · детальные ручки, нет блоков",57,SweetVox,Analog Obsession,Vocal chains,B · ручки детальные,5,https://www.kvraudio.com/product/sweetvox-by-analog-obsession,sweetvox
+"S3 · детальные ручки, нет блоков",57,TILTA,Analog Obsession,"Shelving, BAX и broad tone",B · ручки детальные,6,https://www.kvraudio.com/product/tilta-by-analog-obsession,tilta
+"S3 · детальные ручки, нет блоков",57,TRANSATURE,Analog Obsession,Tube и transformer saturation,B · ручки детальные,6,https://www.kvraudio.com/product/transature-by-analog-obsession,transature
+"S3 · детальные ручки, нет блоков",57,TRAX,Analog Obsession,Broadband transient shaping,B · ручки детальные,4,https://www.kvraudio.com/product/trax-by-analog-obsession,trax
+"S3 · детальные ручки, нет блоков",57,TREQ,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,7,https://www.kvraudio.com/product/treq-by-analog-obsession,treq
+"S3 · детальные ручки, нет блоков",57,TUBA,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,8,https://www.kvraudio.com/product/tuba-by-analogobsession,tuba
+"S3 · детальные ручки, нет блоков",57,TuPRE,Analog Obsession,"Console, preamp и analog path",B · ручки детальные,5,https://www.kvraudio.com/product/tupre-by-analog-obsession,tupre
+"S3 · детальные ручки, нет блоков",57,UREQ,Analog Obsession,API и proportional-Q EQ,B · ручки детальные,7,https://www.kvraudio.com/product/ureq-by-analog-obsession,ureq
+"S3 · детальные ручки, нет блоков",57,VariMoon,Analog Obsession,Vari-mu и tube compression,B · ручки детальные,7,https://www.kvraudio.com/product/varimoon-by-analog-obsession,varimoon
+"S3 · детальные ручки, нет блоков",57,YALA,Analog Obsession,Opto-компрессоры,B · ручки детальные,7,https://www.kvraudio.com/product/yala-by-analog-obsession,yala
+"S3 · детальные ручки, нет блоков",57,Fifth Order,M Media Audio,"Console, preamp и analog path",B · ручки детальные,6,https://www.mmediaaudio.com/plugins/fifth-order/,fifth-order
+"S3 · детальные ручки, нет блоков",57,Iron Deck,M Media Audio,Tape machine,B · ручки детальные,5,https://www.mmediaaudio.com/plugins/iron-deck/,iron-deck
+"S3 · детальные ручки, нет блоков",57,Magic Buss,M Media Audio,VCA и bus-компрессоры,B · ручки детальные,7,https://www.mmediaaudio.com/plugins/magic-buss/,magic-buss
+"S3 · детальные ручки, нет блоков",57,Speaker Breaker,M Media Audio,"Kick, bass и body processors",B · ручки детальные,4,https://www.mmediaaudio.com/plugins/speaker-breaker/,speaker-breaker
 "S3 · детальные ручки, нет блоков",58,The Black Clamp,M Media Audio,FET-компрессоры,B · ручки детальные,6,https://www.mmediaaudio.com/plugins/the-black-clamp/,the-black-clamp
 "S3 · детальные ручки, нет блоков",58,The Mad Scientist,M Media Audio,Vari-mu и tube compression,B · ручки детальные,6,https://www.mmediaaudio.com/plugins/the-mad-scientist/,the-mad-scientist
 "S3 · детальные ручки, нет блоков",58,Thunderbuss Mix,M Media Audio,VCA и bus-компрессоры,B · ручки детальные,6,https://www.mmediaaudio.com/plugins/thunderbuss-mix/,thunderbuss-mix
@@ -1607,24 +1587,24 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",58,Violet Crown,M Media Audio,Современные универсальные strips,B · ручки детальные,6,https://www.mmediaaudio.com/plugins/violet-crown/,violet-crown
 "S3 · детальные ручки, нет блоков",58,Volume Dealer,M Media Audio,Brickwall limiters,B · ручки детальные,5,https://www.mmediaaudio.com/plugins/volume-dealer/,volume-dealer
 "S3 · детальные ручки, нет блоков",58,Warm Repeats,M Media Audio,Multi-tap и layered delays,B · ручки детальные,6,https://www.mmediaaudio.com/plugins/warm-repeats/,warm-repeats
-"S3 · детальные ручки, нет блоков",59,Newfangled Elevate,Newfangled Audio,Multiband maximizers,B · ручки детальные,4,https://www.newfangledaudio.com/elevate,newfangled-elevate
-"S3 · детальные ручки, нет блоков",59,Newfangled Punctuate,Newfangled Audio,Frequency-dependent transient shaping,B · ручки детальные,4,https://www.newfangledaudio.com/punctuate,newfangled-punctuate
-"S3 · детальные ручки, нет блоков",59,Newfangled Saturate,Newfangled Audio,Clippers,B · ручки детальные,4,https://www.newfangledaudio.com/saturate,newfangled-saturate
-"S3 · детальные ручки, нет блоков",59,Dangerous BAX EQ,Dangerous Music,"Shelving, BAX и broad tone",B · ручки детальные,4,https://www.plugin-alliance.com/products/bax-eq,dangerous-bax-eq
-"S3 · детальные ручки, нет блоков",59,bx_control V2,Brainworx,"M/S, stereo matrix и mono control",B · ручки детальные,7,https://www.plugin-alliance.com/products/bx_control-v2,bx-control-v2
-"S3 · детальные ручки, нет блоков",59,bx_digital V3,Brainworx,Linear-phase и mastering EQ,B · ручки детальные,5,https://www.plugin-alliance.com/products/bx_digital-v3,bx-digital-v3
-"S3 · детальные ручки, нет блоков",59,bx_opto,Brainworx,Opto-компрессоры,B · ручки детальные,4,https://www.plugin-alliance.com/products/bx_opto,bx-opto
-"S3 · детальные ручки, нет блоков",59,bx_solo,Brainworx,"M/S, stereo matrix и mono control",B · ручки детальные,4,https://www.plugin-alliance.com/products/bx_solo,bx-solo
-"S3 · детальные ручки, нет блоков",59,bx_townhouse Buss Compressor,Brainworx,VCA и bus-компрессоры,B · ручки детальные,4,https://www.plugin-alliance.com/products/bx_townhouse-buss-compressor,bx-townhouse-buss-compressor
-"S3 · детальные ручки, нет блоков",59,SPL HawkEye,SPL,"Reference, loudness и spectrum",B · ручки детальные,4,https://www.plugin-alliance.com/products/hawkeye,spl-hawkeye
-"S3 · детальные ручки, нет блоков",59,SPL Transient Designer,SPL,Broadband transient shaping,B · ручки детальные,4,https://www.plugin-alliance.com/products/transient-designer-plus,spl-transient-designer
-"S3 · детальные ручки, нет блоков",59,SPL Vitalizer,SPL,Harmonic enhancers,B · ручки детальные,4,https://www.plugin-alliance.com/products/vitalizer-mk3-t,spl-vitalizer
-"S3 · детальные ручки, нет блоков",59,smart:reverb 2,Sonible,Algorithmic reverbs,B · ручки детальные,7,https://www.sonible.com/smartreverb2/,smart-reverb-2
-"S3 · детальные ручки, нет блоков",59,true:balance,Sonible,"Reference, loudness и spectrum",B · ручки детальные,5,https://www.sonible.com/truebalance/,true-balance
-"S3 · детальные ручки, нет блоков",59,Soundtoys Crystallizer,Soundtoys,"Pitch, granular и lo-fi delays",B · ручки детальные,4,https://www.soundtoys.com/product/crystallizer/,soundtoys-crystallizer
-"S3 · детальные ручки, нет блоков",59,Soundtoys Devil-Loc,Soundtoys,Creative и extreme compression,B · ручки детальные,4,https://www.soundtoys.com/product/devil-loc/,soundtoys-devil-loc
-"S3 · детальные ручки, нет блоков",59,EchoBoy Jr,Soundtoys,Универсальные и character delays,B · ручки детальные,4,https://www.soundtoys.com/product/echoboy-jr/,echoboy-jr
-"S3 · детальные ручки, нет блоков",59,Soundtoys Effect Rack,Soundtoys,Modular и multi-FX,B · ручки детальные,4,https://www.soundtoys.com/product/effect-rack/,soundtoys-effect-rack
+"S3 · детальные ручки, нет блоков",58,Newfangled Elevate,Newfangled Audio,Multiband maximizers,B · ручки детальные,4,https://www.newfangledaudio.com/elevate,newfangled-elevate
+"S3 · детальные ручки, нет блоков",58,Newfangled Punctuate,Newfangled Audio,Frequency-dependent transient shaping,B · ручки детальные,4,https://www.newfangledaudio.com/punctuate,newfangled-punctuate
+"S3 · детальные ручки, нет блоков",58,Newfangled Saturate,Newfangled Audio,Clippers,B · ручки детальные,4,https://www.newfangledaudio.com/saturate,newfangled-saturate
+"S3 · детальные ручки, нет блоков",58,Dangerous BAX EQ,Dangerous Music,"Shelving, BAX и broad tone",B · ручки детальные,4,https://www.plugin-alliance.com/products/bax-eq,dangerous-bax-eq
+"S3 · детальные ручки, нет блоков",58,bx_control V2,Brainworx,"M/S, stereo matrix и mono control",B · ручки детальные,7,https://www.plugin-alliance.com/products/bx_control-v2,bx-control-v2
+"S3 · детальные ручки, нет блоков",58,bx_digital V3,Brainworx,Linear-phase и mastering EQ,B · ручки детальные,5,https://www.plugin-alliance.com/products/bx_digital-v3,bx-digital-v3
+"S3 · детальные ручки, нет блоков",58,bx_opto,Brainworx,Opto-компрессоры,B · ручки детальные,4,https://www.plugin-alliance.com/products/bx_opto,bx-opto
+"S3 · детальные ручки, нет блоков",58,bx_solo,Brainworx,"M/S, stereo matrix и mono control",B · ручки детальные,4,https://www.plugin-alliance.com/products/bx_solo,bx-solo
+"S3 · детальные ручки, нет блоков",58,bx_townhouse Buss Compressor,Brainworx,VCA и bus-компрессоры,B · ручки детальные,4,https://www.plugin-alliance.com/products/bx_townhouse-buss-compressor,bx-townhouse-buss-compressor
+"S3 · детальные ручки, нет блоков",58,SPL HawkEye,SPL,"Reference, loudness и spectrum",B · ручки детальные,4,https://www.plugin-alliance.com/products/hawkeye,spl-hawkeye
+"S3 · детальные ручки, нет блоков",58,SPL Transient Designer,SPL,Broadband transient shaping,B · ручки детальные,4,https://www.plugin-alliance.com/products/transient-designer-plus,spl-transient-designer
+"S3 · детальные ручки, нет блоков",58,SPL Vitalizer,SPL,Harmonic enhancers,B · ручки детальные,4,https://www.plugin-alliance.com/products/vitalizer-mk3-t,spl-vitalizer
+"S3 · детальные ручки, нет блоков",58,smart:reverb 2,Sonible,Algorithmic reverbs,B · ручки детальные,7,https://www.sonible.com/smartreverb2/,smart-reverb-2
+"S3 · детальные ручки, нет блоков",58,true:balance,Sonible,"Reference, loudness и spectrum",B · ручки детальные,5,https://www.sonible.com/truebalance/,true-balance
+"S3 · детальные ручки, нет блоков",58,Soundtoys Crystallizer,Soundtoys,"Pitch, granular и lo-fi delays",B · ручки детальные,4,https://www.soundtoys.com/product/crystallizer/,soundtoys-crystallizer
+"S3 · детальные ручки, нет блоков",58,Soundtoys Devil-Loc,Soundtoys,Creative и extreme compression,B · ручки детальные,4,https://www.soundtoys.com/product/devil-loc/,soundtoys-devil-loc
+"S3 · детальные ручки, нет блоков",58,EchoBoy Jr,Soundtoys,Универсальные и character delays,B · ручки детальные,4,https://www.soundtoys.com/product/echoboy-jr/,echoboy-jr
+"S3 · детальные ручки, нет блоков",58,Soundtoys Effect Rack,Soundtoys,Modular и multi-FX,B · ручки детальные,4,https://www.soundtoys.com/product/effect-rack/,soundtoys-effect-rack
 "S3 · детальные ручки, нет блоков",59,Soundtoys Little AlterBoy,Soundtoys,"Vocal pitch, formant и resynthesis",B · ручки детальные,5,https://www.soundtoys.com/product/little-alterboy/,soundtoys-little-alterboy
 "S3 · детальные ручки, нет блоков",59,Soundtoys PhaseMistress,Soundtoys,"Chorus, flanger и phaser",B · ручки детальные,4,https://www.soundtoys.com/product/phasemistress/,soundtoys-phasemistress
 "S3 · детальные ручки, нет блоков",59,Soundtoys Radiator,Soundtoys,"Overdrive, distortion и fuzz",B · ручки детальные,4,https://www.soundtoys.com/product/radiator/,soundtoys-radiator
@@ -1632,19 +1612,19 @@ S2 · прочие укрупнённые,45,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",59,Soundtoys Tremolator,Soundtoys,"Tremolo, autopan и rhythmic movement",B · ручки детальные,4,https://www.soundtoys.com/product/tremolator/,soundtoys-tremolator
 "S3 · детальные ручки, нет блоков",59,VocAlign,Synchro Arts,Phase и time alignment,B · ручки детальные,8,https://www.synchroarts.com/products/vocalign,vocalign
 "S3 · детальные ручки, нет блоков",59,TUVI Multiband Harmonic Enhancer,TUVI Audio,Harmonic enhancers,B · ручки детальные,8,https://www.tuviaudio.com/plugins/vst-multiband-enhancer,tuvi-multiband-harmonic-enhancer
-"S3 · детальные ручки, нет блоков",60,INTENSITY 2,Zynaptiq,Harmonic enhancers,B · ручки детальные,9,https://www.zynaptiq.com/intensity/,intensity-2
-"S3 · детальные ручки, нет блоков",60,LOUD,Zynaptiq,Multiband maximizers,B · ручки детальные,6,https://www.zynaptiq.com/loud/,loud
-"S3 · детальные ручки, нет блоков",60,MORPH 3 PRO,Zynaptiq,"Spectral, granular и glitch",B · ручки детальные,12,https://www.zynaptiq.com/morph/,morph-3-pro
-"S3 · детальные ручки, нет блоков",60,ORANGE VOCODER NANO,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,10,https://www.zynaptiq.com/orange-vocoder-nano/,orange-vocoder-nano
-"S3 · детальные ручки, нет блоков",60,ORANGE VOCODER IV,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,12,https://www.zynaptiq.com/orangevocoder/,orange-vocoder-iv
-"S3 · детальные ручки, нет блоков",60,PITCHMAP,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,12,https://www.zynaptiq.com/pitchmap/,pitchmap
-"S3 · детальные ручки, нет блоков",60,PITCHMAP::COLORS,Zynaptiq,"Spectral, granular и glitch",B · ручки детальные,10,https://www.zynaptiq.com/pitchmapcolors/,pitchmap-colors
-"S3 · детальные ручки, нет блоков",60,PITCHSHIFT PRO,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,12,https://www.zynaptiq.com/pitchshift/,pitchshift-pro
-"S3 · детальные ручки, нет блоков",60,PUNCH,Zynaptiq,Frequency-dependent transient shaping,B · ручки детальные,8,https://www.zynaptiq.com/punch/,punch
-"S3 · детальные ручки, нет блоков",60,SUBSPACE,Zynaptiq,Algorithmic reverbs,B · ручки детальные,6,https://www.zynaptiq.com/subspace/,subspace
-"S3 · детальные ручки, нет блоков",60,UNCHIRP,Zynaptiq,De-harsh и spectral repair,B · ручки детальные,12,https://www.zynaptiq.com/unchirp/,unchirp
-"S3 · детальные ручки, нет блоков",60,UNFILTER,Zynaptiq,Чистый parametric и dynamic EQ,B · ручки детальные,8,https://www.zynaptiq.com/unfilter/,unfilter
-"S3 · детальные ручки, нет блоков",60,UNMIX::DRUMS,Zynaptiq,Stem separation и drum production,B · ручки детальные,9,https://www.zynaptiq.com/unmixdrums/,unmix-drums
-"S3 · детальные ручки, нет блоков",60,UNVEIL,Zynaptiq,"Noise, breath и de-reverb",B · ручки детальные,9,https://www.zynaptiq.com/unveil/,unveil
-"S3 · детальные ручки, нет блоков",60,WIDE,Zynaptiq,Doubling и widening,B · ручки детальные,11,https://www.zynaptiq.com/wide/,wide
-"S3 · детальные ручки, нет блоков",60,WORMHOLE,Zynaptiq,"Spectral, granular и glitch",B · ручки детальные,12,https://www.zynaptiq.com/wormhole/,wormhole
+"S3 · детальные ручки, нет блоков",59,INTENSITY 2,Zynaptiq,Harmonic enhancers,B · ручки детальные,9,https://www.zynaptiq.com/intensity/,intensity-2
+"S3 · детальные ручки, нет блоков",59,LOUD,Zynaptiq,Multiband maximizers,B · ручки детальные,6,https://www.zynaptiq.com/loud/,loud
+"S3 · детальные ручки, нет блоков",59,MORPH 3 PRO,Zynaptiq,"Spectral, granular и glitch",B · ручки детальные,12,https://www.zynaptiq.com/morph/,morph-3-pro
+"S3 · детальные ручки, нет блоков",59,ORANGE VOCODER NANO,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,10,https://www.zynaptiq.com/orange-vocoder-nano/,orange-vocoder-nano
+"S3 · детальные ручки, нет блоков",59,ORANGE VOCODER IV,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,12,https://www.zynaptiq.com/orangevocoder/,orange-vocoder-iv
+"S3 · детальные ручки, нет блоков",59,PITCHMAP,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,12,https://www.zynaptiq.com/pitchmap/,pitchmap
+"S3 · детальные ручки, нет блоков",59,PITCHMAP::COLORS,Zynaptiq,"Spectral, granular и glitch",B · ручки детальные,10,https://www.zynaptiq.com/pitchmapcolors/,pitchmap-colors
+"S3 · детальные ручки, нет блоков",59,PITCHSHIFT PRO,Zynaptiq,"Vocal pitch, formant и resynthesis",B · ручки детальные,12,https://www.zynaptiq.com/pitchshift/,pitchshift-pro
+"S3 · детальные ручки, нет блоков",59,PUNCH,Zynaptiq,Frequency-dependent transient shaping,B · ручки детальные,8,https://www.zynaptiq.com/punch/,punch
+"S3 · детальные ручки, нет блоков",59,SUBSPACE,Zynaptiq,Algorithmic reverbs,B · ручки детальные,6,https://www.zynaptiq.com/subspace/,subspace
+"S3 · детальные ручки, нет блоков",59,UNCHIRP,Zynaptiq,De-harsh и spectral repair,B · ручки детальные,12,https://www.zynaptiq.com/unchirp/,unchirp
+"S3 · детальные ручки, нет блоков",59,UNFILTER,Zynaptiq,Чистый parametric и dynamic EQ,B · ручки детальные,8,https://www.zynaptiq.com/unfilter/,unfilter
+"S3 · детальные ручки, нет блоков",59,UNMIX::DRUMS,Zynaptiq,Stem separation и drum production,B · ручки детальные,9,https://www.zynaptiq.com/unmixdrums/,unmix-drums
+"S3 · детальные ручки, нет блоков",59,UNVEIL,Zynaptiq,"Noise, breath и de-reverb",B · ручки детальные,9,https://www.zynaptiq.com/unveil/,unveil
+"S3 · детальные ручки, нет блоков",59,WIDE,Zynaptiq,Doubling и widening,B · ручки детальные,11,https://www.zynaptiq.com/wide/,wide
+"S3 · детальные ручки, нет блоков",59,WORMHOLE,Zynaptiq,"Spectral, granular и glitch",B · ручки детальные,12,https://www.zynaptiq.com/wormhole/,wormhole
