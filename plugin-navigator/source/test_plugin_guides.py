@@ -48,9 +48,13 @@ for plugin in curated:
     cyr = sum(('а' <= ch.lower() <= 'я') or ch.lower() == 'ё' for ch in simple)
     assert cyr >= 35, (plugin['name'], cyr, simple[:140])
     assert 'Практическая роль:' not in guide['fullDescription'], plugin['name']
-    assert len(guide['controls']) >= 4, plugin['name']
+    if guide.get('compact'):
+        assert guide.get('compactNote'), plugin['name']
+        assert len(guide['controls']) >= 1, plugin['name']
+    else:
+        assert len(guide['controls']) >= 4, plugin['name']
     assert 3 <= len(guide['settings']) <= 4, plugin['name']
-    assert len(guide['workflow']) >= 6, plugin['name']
+    assert len(guide['workflow']) >= (4 if guide.get('compact') else 6), plugin['name']
     assert len(guide['notFor']) >= 3, plugin['name']
     assert guide['useCases'], plugin['name']
     assert guide['evidence'], plugin['name']

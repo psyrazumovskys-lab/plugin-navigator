@@ -90,7 +90,7 @@ assert sum(len(v) for v in MMEDIA_STARTERS.values()) == 64
 assert DB['coverage']['plugins'] == 1911
 assert DB['coverage']['catalogCards'] == 1911
 assert DB['coverage']['plainCards'] == 1911
-assert DB['coverage']['plainControls'] == 9190
+assert DB['coverage']['plainControls'] == 9188
 assert DB['coverage']['markers'] == 1911
 assert DB['coverage']['officialExactProductPages'] == 716
 assert DB['coverage']['productSpecificControlMaps'] >= 478

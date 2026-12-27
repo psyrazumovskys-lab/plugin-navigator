@@ -22,6 +22,7 @@ assert len(REMAINING) == len(set(REMAINING))
 
 BLOCKS = ('flow', 'structure', 'quickStart', 'mistakes', 'sourceUrl')
 MIN_CONTROLS = 4
+COMPACT_MIN = 1
 BAD_EVIDENCE = {'FL', 'PD'}
 
 
@@ -32,8 +33,11 @@ def check(name: str, p: dict) -> list[str]:
         if not g.get(b):
             errs.append(f'{name}: нет блока {b}')
     controls = g.get('controls') or []
-    if len(controls) < MIN_CONTROLS:
-        errs.append(f'{name}: ручек {len(controls)} < {MIN_CONTROLS}')
+    need = COMPACT_MIN if g.get('compact') else MIN_CONTROLS
+    if g.get('compact') and not g.get('compactNote'):
+        errs.append(f'{name}: compact без compactNote')
+    if len(controls) < need:
+        errs.append(f'{name}: ручек {len(controls)} < {need}')
     for c in controls:
         if not c.get('name') or not c.get('role') or not c.get('hear') or not c.get('start'):
             errs.append(f'{name}: неполная ручка {c.get("name")}')

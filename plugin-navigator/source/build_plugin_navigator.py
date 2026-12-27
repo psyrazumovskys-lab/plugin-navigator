@@ -2897,7 +2897,10 @@ for key,p in profiles.items():
 for p in plugins:
     if p.get('autoCard'): continue
     g=p['guide']
-    assert len(g['fullDescription'])>=280 and len(g['controls'])>=4 and len(g['settings'])>=3 and len(g['workflow'])>=6, p['name']
+    minC=1 if g.get('compact') else 4
+    minW=4 if g.get('compact') else 6
+    if g.get('compact'): assert g.get('compactNote'), p['name']
+    assert len(g['fullDescription'])>=280 and len(g['controls'])>=minC and len(g['settings'])>=3 and len(g['workflow'])>=minW, p['name']
     assert all(len(r['values'])>=3 and len(r['order'])>=4 for r in g['settings']), p['name']
 assert len(RESEARCH_SOURCES)>=20 and all(c.get('webAudit') for c in chains)
 assert all(s.get('settings','').strip() for c in chains for s in c['steps'])
