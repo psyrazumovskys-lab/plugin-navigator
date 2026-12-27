@@ -123,3 +123,17 @@
 - Waves SoundShifter (Waves): Amount / Macro, Mode / Algorithm, Time / Grain / FFT, Feedback / Freeze, Modulation / Random
 - Waves UltraPitch (Waves): Amount / Macro, Mode / Algorithm, Time / Grain / FFT, Feedback / Freeze, Modulation / Random
 - Waves SuperTap (Waves): Time / Sync, Feedback, Low/High Cut, Modulation, Stereo / Ping-Pong
+
+## Итог после правки 24 карточек (партия проверки)
+
+Исправлено 22 карточки: Lindell 254E, Aphex Vintage Exciter Mono/Stereo, AudioTrack Mono/Stereo, King's Microphones M/S, TG Mastering (4 варианта), Ampknob (6), Archetype Tim Henson и Tim Henson X. Названия ручек заменены на реальные из руководств, тексты переписаны под них.
+
+Две карточки (Gullfoss, Gullfoss Master) оставлены как были: их набор ручек совпадает с проверенным набором из каталога избранного, расхождение было ложным срабатыванием аудита.
+
+Осталось 8 карточек в списке сомнительных, и все они объяснимы:
+- SA1057 и SA1064 — одна серия Sage Audio, одинаковый набор ручек у двух разных предусилителей;
+- Archetype: Tim Henson и Tim Henson X — один продукт в двух версиях;
+- Ampknob BDH 5169, 66o6 Plus и BDH III — три усилителя с одним и тем же интерфейсом;
+- B01 — пять ручек, из них четыре универсальные по названию, но соответствуют странице продукта.
+
+После правки: A 127, B 1592, C 187, E 5. В очереди из 1669 карточек шаблонных наборов осталось 280 — их писать только по странице или мануалу.

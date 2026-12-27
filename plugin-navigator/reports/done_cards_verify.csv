@@ -1,25 +1,9 @@
-name,developer,pages,controls,page
+name,developer,peers,controls,page
 SA1057,Sage Audio,2,Input Gain | Drive | Low | Mid | High | Mono | Oversampling 2x | Output,https://www.audioloom.com/sage-audio/saonezerofiveseven
-Archetype: Tim Henson,Neural DSP,2,Amp Head + Gain | Bass / Mid / Treble | Presence / Master | Multivoicer | Cab / IR | Gate | Output,https://neuraldsp.com/plugins/archetype-tim-henson
+Archetype: Tim Henson,Neural DSP,2,Amp Select | Gain | Bass / Mid / Treble | Presence / Master / Blend | Boost / Comp / Drive | Multivoicer | Graphic EQ / Cab | Gate / Input / Output,https://neuraldsp.com/plugins/archetype-tim-henson
 SA1064,Sage Audio,2,Input Gain | Drive | Low | Mid | High | Mono | Oversampling 2x | Output,https://www.audioloom.com/sage-audio/saonezerosixfour
 B01,The Ultimate Production,1,Character | Gain | Split | Mix | Output,https://www.audioloom.com/the-ultimate-production/b01
-Gullfoss,Soundtheory,2,Recover | Tame | Bias | Brighten | Boost | Range Limiters | Output,https://www.soundtheory.com/gullfoss
-Gullfoss Master,Soundtheory,2,Recover | Tame | Bias | Brighten | Boost | Range Limiters | Output,https://www.soundtheory.com/gullfoss
-Ampknob - BDH 5169,Bogren Digital,3,Gain | PEDAL | Cab On/Off | Gate / Tuner / Metronome,https://bogrendigital.com/collections/ampknobs
-Ampknob - BDH 66o6 Plus,Bogren Digital,3,Gain | PEDAL | Cab On/Off | Gate / Tuner / Metronome,https://bogrendigital.com/collections/ampknobs
-Ampknob - BDH III,Bogren Digital,3,Gain | PEDAL | Cab On/Off | Gate / Tuner / Metronome,https://bogrendigital.com/collections/ampknobs
-Ampknob - BDM 410 JVH,Bogren Digital,3,Gain | Pre-FX Boost | Cab On/Off / IR (IRDX) | Gate / Tuner / Metronome / Recorder,https://bogrendigital.com/collections/ampknobs
-Ampknob - BDM 75,Bogren Digital,3,Gain | Pre-FX Boost | Cab On/Off / IR (IRDX) | Gate / Tuner / Metronome / Recorder,https://bogrendigital.com/collections/ampknobs
-Ampknob - BDM 800 Badboy,Bogren Digital,3,Gain | Pre-FX Boost | Cab On/Off / IR (IRDX) | Gate / Tuner / Metronome / Recorder,https://bogrendigital.com/collections/ampknobs
-Archetype Tim Henson X,Neural DSP,2,Amp Head + Gain | Bass / Mid / Treble | Presence / Master | Multivoicer | Cab / IR | Gate | Output,https://neuraldsp.com/plugins/archetype-tim-henson-x
-Lindell 254E,Plugin Alliance,1,Input | Threshold | Ratio | Attack | Release | Output | Comp / Limit,https://www.plugin-alliance.com/products/254e
-Abbey Road TG Mastering Live Mono,Waves,2,Input (Tape EQ + Transpose) | EQ Module | Compressor + Limiter (Modern) | Spreader,https://www.waves.com/plugins/abbey-road-tg-mastering-chain
-Abbey Road TG Mastering Live Stereo,Waves,2,Input (Tape EQ + Transpose) | EQ Module | Compressor + Limiter (Modern) | Spreader,https://www.waves.com/plugins/abbey-road-tg-mastering-chain
-Abbey Road TG Mastering Mono,Waves,2,Input Module | EQ Module | Compressor + Limiter | Spreader | Output,https://www.waves.com/plugins/abbey-road-tg-mastering-chain
-Abbey Road TG Mastering Stereo,Waves,2,Input Module | EQ Module | Compressor + Limiter | Spreader | Output,https://www.waves.com/plugins/abbey-road-tg-mastering-chain
-Aphex Vintage Exciter Mono,Waves,2,AX Mode | Mix | Tone / Drive | Analog Section,https://www.waves.com/plugins/aphex-vintage-aural-exciter
-Aphex Vintage Exciter Stereo,Waves,2,AX Mode | Mix | Tone / Drive | Analog Section,https://www.waves.com/plugins/aphex-vintage-aural-exciter
-AudioTrack Mono,Waves,2,4-Band EQ | Compressor (C1) | Gate (C1) | Input / Output Faders,https://www.waves.com/plugins/audiotrack
-AudioTrack Stereo,Waves,2,4-Band EQ | Compressor (C1) | Gate (C1) | Input / Output Faders,https://www.waves.com/plugins/audiotrack
-Abbey Road The King's Microphones M,Waves,2,Mic Select | Proximity | Input / Output | Bypass / Compare,https://www.waves.com/plugins/the-king-s-microphones
-Abbey Road The King's Microphones S,Waves,2,Mic Select | Proximity | Input / Output | Bypass / Compare,https://www.waves.com/plugins/the-king-s-microphones
+Ampknob - BDH 5169,Bogren Digital,3,Gain | Pedal | Cab / IR | Input / Output | Gate | Tuner / Metronome,https://bogrendigital.com/collections/ampknobs
+Ampknob - BDH 66o6 Plus,Bogren Digital,3,Gain | Pedal | Cab / IR | Input / Output | Gate | Tuner / Metronome,https://bogrendigital.com/collections/ampknobs
+Ampknob - BDH III,Bogren Digital,3,Gain | Pedal | Cab / IR | Input / Output | Gate | Tuner / Metronome,https://bogrendigital.com/collections/ampknobs
+Archetype Tim Henson X,Neural DSP,2,Amp Select | Gain | Bass / Mid / Treble | Presence / Master / Blend | Boost / Comp / Drive | Multivoicer | Graphic EQ / Cab | Gate / Input / Output,https://neuraldsp.com/plugins/archetype-tim-henson-x

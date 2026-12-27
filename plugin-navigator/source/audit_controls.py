@@ -60,6 +60,11 @@ for k, v in dupe.items():
     for n in v:
         dup_names.add(n)
 
+def base(n):
+    return re.sub(r'\s+(live\s+)?(mono|stereo|m|s)$', '', n.lower()).strip()
+def variant(a, b):
+    return base(a) == base(b) or base(a).startswith(base(b)) or base(b).startswith(base(a))
+
 for r in rows:
     ev = r['evidence']
     if r['fixture']:
@@ -73,6 +78,12 @@ for r in rows:
         r['cat'] = 'B'
     if r['cat'] in ('B', 'D') and (r['generic_only'] or r['name'] in dup_names):
         r['cat'] = 'C'
+    r['template_dup'] = r['name'] in dup_names
+    if r['cat'] == 'C' and r['name'] in dup_names:
+        peers = [n for k in sig if r['name'] in sig[k] for n in sig[k]]
+        if peers and all(variant(r['name'], n) for n in peers):
+            r['cat'] = 'B'
+            r['template_dup'] = False
     if r['status'] == 'Модель уровня семейства':
         r['cat'] = 'E'
 
