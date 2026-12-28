@@ -77215,98 +77215,143 @@
       ]
     },
     "Extract:Dialogue 2": {
-      "what": "AI-разделение речи на Voice, Noise и Reverb с отдельными уровнями и чувствительностью.",
-      "why": "Когда запись шумная и гулкая одновременно, а обычный шумодав не справляется с обоими проблемами.",
-      "hear": "Голос становится ближе и чище, комната и фон уходят. Если появились artifacts — вернуть немного noise/reverb.",
-      "diff": "Три компонента и отдельные sensitivity/EQ для каждого, а не один общий percentage очистки.",
+      "what": "Extract:Dialogue 2 — модуль Acon Digital, который раскладывает речевую запись на три компонента: голос, шум и реверберацию. Отдельные слайдеры и кнопки Solo / Mute позволяют править каждый компонент, Sensitivity Curve задаёт область поиска, EQ Toggle и полосы Low Shelf / Bell / High Shelf правят чувствительность по частоте, а Solo Noise даёт послушать удалённое.",
+      "why": "Убрать шум и зал из диалога, оставив голос.",
+      "hear": "Голос 0 дБ, шум и реверберация вниз дают чистую речь без металла.",
+      "diff": "Против шумодава: реверберация и шум разделены.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Extract:Dialogue 2"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/extract-dialogue2/"
       ],
       "controls": [
         {
           "name": "Voice / Noise / Reverb Sliders",
-          "plain": "Три отдельных уровня: голос, шум и реверб.",
-          "turn": "Позволяют убрать комнату и шум, сохранив естественность.",
-          "start": "Voice 0 dB; Reverb и Noise по задаче.",
-          "tooFar": "Слишком много удаления делает голос искусственным."
+          "plain": "Слайдеры компонентов",
+          "turn": "Уровни голоса, шума и реверберации",
+          "start": "Voice 0 дБ; шум и реверб по задаче",
+          "tooFar": "Голос вниз — провал"
+        },
+        {
+          "name": "Solo / Mute per Component",
+          "plain": "Соло и мьют",
+          "turn": "Проверка каждого компонента",
+          "start": "Проверять по очереди",
+          "tooFar": "—"
         },
         {
           "name": "Sensitivity Curve",
-          "plain": "Насколько агрессивно алгоритм ищет компонент.",
-          "turn": "Выше — больше удаления, выше риск artifacts.",
-          "start": "0% как старт.",
-          "tooFar": "Слишком высоко — «подводная» речь."
+          "plain": "Кривая чувствительности",
+          "turn": "0 % как старт",
+          "start": "0 %",
+          "tooFar": "Край — артефакты"
         },
         {
           "name": "EQ Toggle",
-          "plain": "Переключает кривую между Sensitivity и EQ.",
-          "turn": "Sensitivity управляет разделением, EQ — тембром выхода.",
-          "start": "Сначала Sensitivity, потом EQ.",
-          "tooFar": "EQ до разделения может запутать настройку."
+          "plain": "Включение EQ",
+          "turn": "Включает полосы чувствительности",
+          "start": "Выкл. на старте",
+          "tooFar": "—"
+        },
+        {
+          "name": "Filter Bands (Low Shelf / Bell / High Shelf)",
+          "plain": "Полосы чувствительности",
+          "turn": "Настройка по частоте",
+          "start": "По материалу",
+          "tooFar": "Край — перекос"
+        },
+        {
+          "name": "Solo Noise",
+          "plain": "Соло удалённого",
+          "turn": "Слушать шум и реверб",
+          "start": "Вкл. для проверки",
+          "tooFar": "—"
         }
       ]
     },
     "Remix": {
-      "what": "AI-разделение готового микса на Vocals, Piano, Bass, Drums и Other.",
-      "why": "Для ремикса, анализа или отдельной обработки слоёв, когда исходных дорожек нет.",
-      "hear": "Стемы можно перебалансировать. Проверяйте сумму: разделение может дать spill и фазовые потери.",
-      "diff": "Пять стемов с микшером и sensitivity; не просто «вырезать вокал».",
+      "what": "Remix — модуль Acon Digital, который разделяет микс на стемы и даёт править их уровни независимо. Каждый стем имеет Stem Gain, кнопки Solo и Mute, а Sensitivity (%) per Stem настраивает, насколько охотно плагин относит материал к этому стему. Stem Level Meters показывают уровень каждого стема, чтобы не загнать сумму в клип.",
+      "why": "Развести готовый микс на голос, барабаны и остальное.",
+      "hear": "Sensitivity 0 % и Stem Gain по нулям дают аккуратное разделение без артефактов.",
+      "diff": "Против обычного эквалайзера: работа со стемами, а не с полосами.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Remix"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/remix/"
       ],
       "controls": [
         {
           "name": "Stem Gain (dB)",
-          "plain": "Уровень каждого стема.",
-          "turn": "Позволяет перебалансировать микс.",
-          "start": "0 dB.",
-          "tooFar": "Слишком сильный сдвиг выдаёт артефакты разделения."
-        },
-        {
-          "name": "Sensitivity (%) per Stem",
-          "plain": "Сила разделения для стема.",
-          "turn": "0% — как обучена сеть; выше — больше сигнала и spill.",
-          "start": "0%.",
-          "tooFar": "Слишком высоко — чужие инструменты попадают в стем."
+          "plain": "Уровень стема",
+          "turn": "Громкость выбранного стема",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — стем вперёд"
         },
         {
           "name": "Solo (S) / Mute (M)",
-          "plain": "Изолирует или отключает стем.",
-          "turn": "Помогает услышать вклад и spill.",
-          "start": "Проверять каждый стем.",
-          "tooFar": "Забытый Solo/Mute ломает итоговый микс."
+          "plain": "Соло и мьют",
+          "turn": "Прослушивание и отключение стема",
+          "start": "Проверять каждый стем",
+          "tooFar": "—"
+        },
+        {
+          "name": "Sensitivity (%) per Stem",
+          "plain": "Чувствительность стема",
+          "turn": "Сколько материала относить к стему",
+          "start": "0 %",
+          "tooFar": "Край — артефакты"
+        },
+        {
+          "name": "Stem Level Meters",
+          "plain": "Метры стемов",
+          "turn": "Уровень каждого стема",
+          "start": "Оставить запас",
+          "tooFar": "—"
         }
       ]
     },
     "Remix:Drums": {
-      "what": "AI-разделение барабанной записи на Kick, Snare, Hi-Hat, Cymbals, Toms и Other.",
-      "why": "Когда нужно пересобрать kit, убрать один элемент или обработать стемы отдельно.",
-      "hear": "Барабаны можно перебалансировать и обработать по отдельности. Следите за ghost notes и bleed.",
-      "diff": "Шесть стемов и multi-channel outputs в AAX/VST3, а не только внутренние фейдеры.",
+      "what": "Remix:Drums — модуль Acon Digital для разделения барабанной записи на стемы. Каждый стем получает Stem Gain и Stem Pan, кнопки Solo и Mute дают проверить результат, Sensitivity (%) per Stem управляет тем, сколько сигнала относится к стему, а Multi-channel Outputs позволяют вывести стемы отдельными каналами для параллельной обработки.",
+      "why": "Развести барабаны на отдельные инструменты для обработки.",
+      "hear": "Stem Pan по оригинальной картине и Sensitivity 0 % сохраняют баланс.",
+      "diff": "Против обычного гейта: разделение на стемы вместо подавления.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Remix:Drums"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/remixdrums/"
       ],
       "controls": [
         {
           "name": "Stem Gain (dB)",
-          "plain": "Уровень и панорама каждого стема.",
-          "turn": "Позволяют собрать kit заново.",
-          "start": "0 dB; панорама по оригиналу.",
-          "tooFar": "Сильные сдвиги усиливают artifacts."
+          "plain": "Уровень стема",
+          "turn": "Громкость инструмента",
+          "start": "0 дБ",
+          "tooFar": "+6 дБ — вперёд"
+        },
+        {
+          "name": "Stem Pan (%)",
+          "plain": "Панорама стема",
+          "turn": "Положение инструмента",
+          "start": "По оригинальной картине",
+          "tooFar": "Край — перекос"
+        },
+        {
+          "name": "Solo (S) / Mute (M)",
+          "plain": "Соло и мьют",
+          "turn": "Проверка и отключение",
+          "start": "Проверять каждый стем",
+          "tooFar": "—"
         },
         {
           "name": "Sensitivity (%) per Stem",
-          "plain": "Сила разделения для каждого типа барабана.",
-          "turn": "0% — как обучена сеть; выше — больше spill.",
-          "start": "0%.",
-          "tooFar": "Слишком высоко — чужие удары в стеме."
+          "plain": "Чувствительность",
+          "turn": "Сколько сигнала в стем",
+          "start": "0 %",
+          "tooFar": "Край — артефакты"
         },
         {
           "name": "Multi-channel Outputs",
-          "plain": "Отдельные выходы шести стемов.",
-          "turn": "Позволяют обрабатывать стемы независимо.",
-          "start": "Для параллели.",
-          "tooFar": "Внутренние Gain/Solo/Mute не влияют на outputs."
+          "plain": "Многоканальный выход",
+          "turn": "Стемы отдельными каналами",
+          "start": "Для параллельной обработки",
+          "tooFar": "—"
         }
       ]
     },
@@ -77358,80 +77403,187 @@
       ]
     },
     "Equalize 2": {
-      "what": "EQ до 12 полос с настраиваемой крутизной и тремя фазовыми режимами.",
-      "why": "Для точной коррекции тона, резонансов и широких музыкальных подъёмов на треках, шинах и мастере.",
-      "hear": "Меняется баланс частот: уходит гул или резкость, добавляется ясность. В solo красиво — не значит хорошо в миксе.",
-      "diff": "Можно менять slope каждой полосы и выбрать minimum, linear или mixed phase; mixed позволяет управлять pre-ringing.",
+      "what": "Equalize 2 — параметрический эквалайзер Acon Digital до двенадцати полос. У каждой полосы своя Frequency, Band Gain, Bandwidth и Resonance, а Slope определяет крутизну среза. Filter Type переключает форму полосы, Channel Mode выбирает канал или mid/side, Phase Mode — минимальную или линейную фазу, Master Gain компенсирует уровень, а Gain to Bandwidth Link связывает усиление с шириной полосы.",
+      "why": "Точная коррекция тона с контролем фазы.",
+      "hear": "Пара полос ±2 дБ и минимальная фаза дают коррекцию без слышимых артефактов.",
+      "diff": "Против простого EQ: до 12 полос, mid/side и выбор фазы.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Equalize 2"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/equalize2/"
       ],
       "controls": [
         {
           "name": "Frequency (Hz)",
-          "plain": "Центр полосы и её подъём или спад.",
-          "turn": "Меняет, какая область и насколько двигается.",
-          "start": "±1–4 dB; cut чаще безопаснее.",
-          "tooFar": "Широкий подъём делает звук громче, а не лучше."
+          "plain": "Частота",
+          "turn": "Положение полосы",
+          "start": "По проблемной области",
+          "tooFar": "—"
+        },
+        {
+          "name": "Band Gain (dB)",
+          "plain": "Усиление полосы",
+          "turn": "Подъём или срез",
+          "start": "±1–4 дБ",
+          "tooFar": "±12 дБ — грубо"
+        },
+        {
+          "name": "Bandwidth (oct.)",
+          "plain": "Ширина",
+          "turn": "Сколько октав занимает полоса",
+          "start": "Середина",
+          "tooFar": "Узко — свист"
+        },
+        {
+          "name": "Resonance (dB)",
+          "plain": "Резонанс",
+          "turn": "Акцент на краю полосы",
+          "start": "0 дБ",
+          "tooFar": "Много — звенящий край"
         },
         {
           "name": "Slope (dB/oct.)",
-          "plain": "Крутизна фильтра от 3 до 120 dB/oct.",
-          "turn": "Круче — точнее, но больше pre-ringing.",
-          "start": "Начать мягко.",
-          "tooFar": "Слишком крутой срез на транзиентах слышен."
+          "plain": "Крутизна",
+          "turn": "Для срезов и полок",
+          "start": "По задаче",
+          "tooFar": "Максимум — резко"
         },
         {
-          "name": "Phase Mode",
-          "plain": "Minimum, linear или mixed phase.",
-          "turn": "Меняет задержку, фазу и pre-ringing.",
-          "start": "Minimum для треков; mixed 5–20 мс на мастере.",
-          "tooFar": "Linear на ударных может размазать атаку."
+          "name": "Gain to Bandwidth Link",
+          "plain": "Связка",
+          "turn": "Уже полоса при большем усилении",
+          "start": "Выкл.",
+          "tooFar": "Вкл. — предсказуемо"
+        },
+        {
+          "name": "Filter Type",
+          "plain": "Тип фильтра",
+          "turn": "Колокол, полка, срез",
+          "start": "По задаче",
+          "tooFar": "—"
         },
         {
           "name": "Channel Mode (L / R / M / S / both)",
-          "plain": "Полоса работает на L, R, Mid, Side или оба канала.",
-          "turn": "Позволяет править центр или края отдельно.",
-          "start": "M/S только по причине.",
-          "tooFar": "M/S без диагностики ломает stereo image."
+          "plain": "Канал",
+          "turn": "Левый, правый, mid, side или оба",
+          "start": "Both",
+          "tooFar": "M/S — точечно"
+        },
+        {
+          "name": "Master Gain / Auto Gain",
+          "plain": "Общий уровень",
+          "turn": "Компенсация после коррекции",
+          "start": "По уровню bypass",
+          "tooFar": "+6 дБ — клип"
+        },
+        {
+          "name": "Phase Mode",
+          "plain": "Фаза",
+          "turn": "Минимальная или линейная",
+          "start": "Minimum для трека",
+          "tooFar": "Linear — пре-звон"
+        },
+        {
+          "name": "Band Count (up to 12)",
+          "plain": "Число полос",
+          "turn": "Сколько полос активно",
+          "start": "1–3",
+          "tooFar": "12 — сложно"
         }
       ]
     },
     "Dynamics": {
-      "what": "Универсальный компрессор с auto-release, look-ahead, hold и parallel Mix.",
-      "why": "Для выравнивания вокала, баса, барабанов и шин; на мастере — для очень аккуратного glue.",
-      "hear": "Громкие места становятся тише, тихие — ровнее. Атака и хвост меняются в зависимости от Attack и Release.",
-      "diff": "Полный набор современного компрессора плюс auto-makeup и latency для чистого низа.",
+      "what": "Dynamics — универсальный компрессор Acon Digital с полным набором ручек и без скрытых автоматик. Threshold задаёт порог, Ratio — степень, Range ограничивает максимальное снижение, Soft Knee делает срабатывание плавным. Attack, Release, Auto-Release и Hold управляют временем, Make-up возвращает уровень, а Channel Linking и Mix позволяют работать с параллельной компрессией и стерео.",
+      "why": "Аккуратно управлять динамикой без окраски.",
+      "hear": "Threshold по 3 дБ снижения и Ratio 3:1 с Auto-Release дают ровный вокал.",
+      "diff": "Против простых компрессоров: Range, Hold и Soft Knee в одном приборе.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Dynamics"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/dynamics/"
       ],
       "controls": [
         {
           "name": "Threshold (dB)",
-          "plain": "Когда начинается сжатие и насколько сильно.",
-          "turn": "Ниже порог и выше ratio — плотнее и жёстче.",
-          "start": "2:1–4:1, GR по задаче.",
-          "tooFar": "Слишком много compression убивает динамику."
+          "plain": "Порог",
+          "turn": "Уровень начала сжатия",
+          "start": "По целевому снижению",
+          "tooFar": "Низко — постоянно сжимает"
+        },
+        {
+          "name": "Ratio",
+          "plain": "Степень",
+          "turn": "От мягкой до жёсткой",
+          "start": "2:1–4:1",
+          "tooFar": "10:1 — лимитирование"
+        },
+        {
+          "name": "Range (dB)",
+          "plain": "Предел",
+          "turn": "Максимум снижения",
+          "start": "По материалу",
+          "tooFar": "Мало — не хватает"
+        },
+        {
+          "name": "Soft Knee (dB)",
+          "plain": "Мягкое колено",
+          "turn": "Плавность перехода через порог",
+          "start": "Середина",
+          "tooFar": "0 — жёстко"
         },
         {
           "name": "Attack (ms)",
-          "plain": "Скорость реакции на удар.",
-          "turn": "Быстро режет атаку, медленно сохраняет punch.",
-          "start": "10–40 мс для мягкого контроля.",
-          "tooFar": "Слишком быстро — удар пропадает."
+          "plain": "Атака",
+          "turn": "Скорость начала",
+          "start": "10–40 мс",
+          "tooFar": "Много — пики проходят"
         },
         {
           "name": "Release (ms)",
-          "plain": "Скорость возврата громкости.",
-          "turn": "Быстро даёт движение, медленно — гладкость.",
-          "start": "150–300 мс; Auto для сложного материала.",
-          "tooFar": "Слишком быстро — pumping."
+          "plain": "Восстановление",
+          "turn": "Скорость возврата",
+          "start": "150–300 мс",
+          "tooFar": "Долго — качает"
+        },
+        {
+          "name": "Auto-Release",
+          "plain": "Автовосстановление",
+          "turn": "Программно-зависимый возврат",
+          "start": "Вкл.",
+          "tooFar": "—"
+        },
+        {
+          "name": "Hold (ms)",
+          "plain": "Удержание",
+          "turn": "Пауза перед возвратом",
+          "start": "Мало",
+          "tooFar": "Много — рвано"
         },
         {
           "name": "Make-up / Auto Make-up",
-          "plain": "Компенсация уровня и параллельная смесь.",
-          "turn": "Возвращает громкость и сохраняет transient.",
-          "start": "Auto make-up, Mix 100% для обычной работы.",
-          "tooFar": "Без level-match громкий вариант кажется лучше."
+          "plain": "Компенсация",
+          "turn": "Возврат уровня или авто",
+          "start": "По уровню bypass",
+          "tooFar": "+6 дБ — клип"
+        },
+        {
+          "name": "Latency (ms)",
+          "plain": "Задержка",
+          "turn": "Задержка обработки",
+          "start": "Минимум на записи",
+          "tooFar": "Максимум — не для live"
+        },
+        {
+          "name": "Channel Linking (%)",
+          "plain": "Связка каналов",
+          "turn": "100 % — каналы вместе",
+          "start": "100 %",
+          "tooFar": "0 % — разная глубина"
+        },
+        {
+          "name": "Mix (%)",
+          "plain": "Параллель",
+          "turn": "Сухой и сжатый",
+          "start": "100 %",
+          "tooFar": "50 % — параллельная компрессия"
         }
       ]
     },
@@ -77476,41 +77628,77 @@
       ]
     },
     "Limit": {
-      "what": "Двухступенчатый brickwall limiter: Pre-Compressor и Peak Suppression.",
-      "why": "Для финальной громкости без клиппинга и для контроля пиков на шинах.",
-      "hear": "Громкость растёт, пики не проходят выше потолка. Если удары стали плоскими — GR слишком большой.",
-      "diff": "Отдельные pre-compressor и peak limiter, look-ahead, channel linking и oversampling.",
+      "what": "Limit — мастер-лимитер Acon Digital. Input задаёт уровень, поступающий в лимитер, Output ограничивает выход, Attack и Release управляют скоростью, а Auto-Release делает возврат программно-зависимым. Look ahead заранее смотрит на сигнал, Pre-Compressor Channel Linking и Peak Suppression Channel Linking управляют стерео, а Oversampling снижает интермодуляционные искажения на финале.",
+      "why": "Поднять громкость и удержать пики.",
+      "hear": "Input до 2 дБ снижения и Oversampling 4x дают громкий мастер без грязи.",
+      "diff": "Против простого лимитера: отдельная связка каналов до и после компрессора.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Limit"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/limit/"
       ],
       "controls": [
         {
           "name": "Input (dB)",
-          "plain": "Сколько сигнала заходит в limiter и каким он выходит.",
-          "turn": "Input управляет громкостью и GR, Output — потолком.",
-          "start": "1–3 dB GR; Output level-match.",
-          "tooFar": "Слишком много Input — distortion и pumping."
+          "plain": "Вход",
+          "turn": "Сколько подаётся в лимитер",
+          "start": "До 1–3 дБ снижения",
+          "tooFar": "Много — стена"
+        },
+        {
+          "name": "Output (dB)",
+          "plain": "Выход",
+          "turn": "Потолок выхода",
+          "start": "−1 дБ",
+          "tooFar": "0 дБ — клип"
         },
         {
           "name": "Attack (ms)",
-          "plain": "Скорость pre-compressor.",
-          "turn": "Быстро прозрачнее, медленно громче и рискованнее.",
-          "start": "40 мс / 150 мс для мастеринга.",
-          "tooFar": "Слишком медленно — слышны искажения на ударах."
+          "plain": "Атака",
+          "turn": "Скорость захвата",
+          "start": "40 мс",
+          "tooFar": "Мало — щелчки"
         },
         {
-          "name": "Oversampling (off / 2x / 4x)",
-          "plain": "Внутренняя передискретизация.",
-          "turn": "Меньше inter-sample distortion.",
-          "start": "2x/4x на финале.",
-          "tooFar": "Без oversampling пики могут клипнуть после конвертации."
+          "name": "Release (ms)",
+          "plain": "Восстановление",
+          "turn": "Скорость возврата",
+          "start": "150 мс",
+          "tooFar": "Много — качает"
+        },
+        {
+          "name": "Auto-Release",
+          "plain": "Автовозврат",
+          "turn": "Программно-зависимый",
+          "start": "Вкл.",
+          "tooFar": "—"
         },
         {
           "name": "Pre-Compressor Channel Linking (%)",
-          "plain": "Связь каналов в pre-compressor и peak limiter.",
-          "turn": "Ниже 100% может сдвинуть image.",
-          "start": "70–100% на мастере.",
-          "tooFar": "Низкое linking разваливает центр."
+          "plain": "Связка до компрессора",
+          "turn": "Совместная работа каналов",
+          "start": "100 %",
+          "tooFar": "0 % — центр гуляет"
+        },
+        {
+          "name": "Look ahead (ms)",
+          "plain": "Упреждение",
+          "turn": "Заглядывание вперёд",
+          "start": "По умолчанию",
+          "tooFar": "Много — задержка"
+        },
+        {
+          "name": "Peak Suppression Channel Linking (%)",
+          "plain": "Связка подавления пиков",
+          "turn": "Совместное подавление",
+          "start": "100 %",
+          "tooFar": "0 % — образ плывёт"
+        },
+        {
+          "name": "Oversampling (off / 2x / 4x)",
+          "plain": "Передискретизация",
+          "turn": "Кратность обработки",
+          "start": "2x или 4x на финале",
+          "tooFar": "Off — больше искажений"
         }
       ]
     },
@@ -77562,73 +77750,222 @@
       ]
     },
     "Verberate 2": {
-      "what": "Алгоритмический реверб с Vivid Hall, Legacy Hall и раздельными early reflections/tail.",
-      "why": "Для глубины вокала, барабанов, фортепиано и струнных без загрузки импульсов.",
-      "hear": "Появляется пространство и хвост. Если слова смазались — больше pre-delay или меньше reverb time.",
-      "diff": "Vivid Hall без металлического звона, 15 ER-паттернов, decay editor и output EQ.",
+      "what": "Verberate 2 — алгоритмический реверб Acon Digital. Dry Level и Reverb Level задают баланс, ER Boost подчёркивает ранние отражения, Algorithm выбирает характер, Early Reflections Mode — рисунок отражений, Reverb Time и Room Size определяют размер и длину, Pre-Delay отодвигает хвост, Stereo Spread и Dispersion управляют шириной и плотностью, а Decay Editor и Output EQ правят хвост по частоте.",
+      "why": "Естественное помещение без сэмплов.",
+      "hear": "Vivid Hall, Pre-Delay 20 мс и Reverb Time 1,8 с дают глубокий зал.",
+      "diff": "Против конволюции: настраиваемое время и редактирование затухания.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Verberate 2"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/verberate2/"
       ],
       "controls": [
         {
+          "name": "Dry Level (dB)",
+          "plain": "Сухой",
+          "turn": "Уровень исходника",
+          "start": "−48 дБ на посыле",
+          "tooFar": "0 дБ на посыле — двойной сигнал"
+        },
+        {
+          "name": "Reverb Level (dB)",
+          "plain": "Реверберация",
+          "turn": "Уровень хвоста",
+          "start": "0 дБ на посыле",
+          "tooFar": "+6 дБ — мутно"
+        },
+        {
+          "name": "ER Boost (dB)",
+          "plain": "Ранние отражения",
+          "turn": "Подъём ранних отражений",
+          "start": "Мало",
+          "tooFar": "Много — «коробка»"
+        },
+        {
           "name": "Algorithm",
-          "plain": "Vivid Hall или Legacy Hall и тип ранних отражений.",
-          "turn": "Определяет характер и реализм пространства.",
-          "start": "Vivid Hall + ER под размер.",
-          "tooFar": "Несоответствие ER и room size звучит ненатурально."
+          "plain": "Алгоритм",
+          "turn": "Характер реверба",
+          "start": "Vivid Hall",
+          "tooFar": "—"
+        },
+        {
+          "name": "Early Reflections Mode",
+          "plain": "Режим отражений",
+          "turn": "Рисунок ранних отражений",
+          "start": "По материалу",
+          "tooFar": "—"
         },
         {
           "name": "Reverb Time (s)",
-          "plain": "Длина хвоста и размер помещения.",
-          "turn": "Больше — глубже и длиннее.",
-          "start": "По темпу и аранжировке.",
-          "tooFar": "Слишком длинно — маскирует следующую фразу."
+          "plain": "Время",
+          "turn": "Длина хвоста",
+          "start": "1,5–2,5 с",
+          "tooFar": "Много — каша"
+        },
+        {
+          "name": "Room Size (%)",
+          "plain": "Размер",
+          "turn": "Размер помещения",
+          "start": "Середина",
+          "tooFar": "Максимум — огромный зал"
         },
         {
           "name": "Pre-Delay (ms)",
-          "plain": "Пауза до реверба и ширина хвоста.",
-          "turn": "Pre-delay сохраняет разборчивость; spread расширяет.",
-          "start": "10–30 мс; spread 100%.",
-          "tooFar": "Слишком широко — провал в mono."
+          "plain": "Предзадержка",
+          "turn": "Отрыв хвоста от источника",
+          "start": "10–30 мс",
+          "tooFar": "Много — эхо"
+        },
+        {
+          "name": "Stereo Spread (%)",
+          "plain": "Ширина",
+          "turn": "Ширина хвоста",
+          "start": "Середина",
+          "tooFar": "100 % — фазовые проблемы"
+        },
+        {
+          "name": "Dispersion (%)",
+          "plain": "Дисперсия",
+          "turn": "Плотность хвоста",
+          "start": "Середина",
+          "tooFar": "Максимум — размыто"
+        },
+        {
+          "name": "Swirl (%) — Vivid",
+          "plain": "Завихрение",
+          "turn": "Модуляция в алгоритме Vivid",
+          "start": "Мало",
+          "tooFar": "Много — плавает"
+        },
+        {
+          "name": "Bloom (%) — Vivid",
+          "plain": "Расцвет",
+          "turn": "Мягкая атака хвоста в Vivid",
+          "start": "Мало",
+          "tooFar": "Много — хвост запаздывает"
         },
         {
           "name": "Decay Editor",
-          "plain": "Частотно-зависимое время и фильтрация хвоста.",
-          "turn": "Убирает гул низа и резкость верха.",
-          "start": "High cut на низе; HPF на send.",
-          "tooFar": "Без фильтрации реверб замутняет микс."
+          "plain": "Редактор затухания",
+          "turn": "Затухание по частоте",
+          "start": "По умолчанию",
+          "tooFar": "Край — перекос"
+        },
+        {
+          "name": "Output EQ",
+          "plain": "Выходной EQ",
+          "turn": "Коррекция хвоста",
+          "start": "По умолчанию",
+          "tooFar": "Край — глухо"
         }
       ]
     },
     "Verberate Immersive 2": {
-      "what": "Surround/3D-версия Verberate 2 с отдельными 3D-паннерами для dry, ER и reverb.",
-      "why": "Для Dolby Atmos, 7.1.6/9.1.6 и кинопоста, где нужно размещать источник и пространство по ширине и высоте.",
-      "hear": "Источник и хвост двигаются по immersive-сцене. Если центр развалился — слишком широкая панорама или низ.",
-      "diff": "3D-паннеры для трёх компонентов и поддержка до 9.1.6; в Ultimate заменяет Verberate 2.",
+      "what": "Verberate Immersive 2 — многоканальная версия алгоритмического реверба Acon Digital. Помимо обычных Dry Level, Reverb Level и ER Boost здесь есть Signal Panners для сухого сигнала, ранних отражений и хвоста по отдельности. Algorithm, Early Reflections Mode, Reverb Time и Room Size задают помещение, Pre-Delay, Stereo Spread и Dispersion — пространство, Decay Editor и Input / Output EQ правят хвост.",
+      "why": "Помещение для surround и immersive-миксов.",
+      "hear": "Vivid Hall, Dry в центр и Reverb по сторонам дают объём без потери центра.",
+      "diff": "Против стерео-версии: панорама отдельных компонентов.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Verberate Immersive 2"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/verberate-immersive2/"
       ],
       "controls": [
         {
+          "name": "Dry Level (dB)",
+          "plain": "Сухой",
+          "turn": "Уровень исходника",
+          "start": "−48 дБ на посыле",
+          "tooFar": "0 дБ на посыле"
+        },
+        {
+          "name": "Reverb Level (dB)",
+          "plain": "Реверберация",
+          "turn": "Уровень хвоста",
+          "start": "0 дБ на посыле",
+          "tooFar": "+6 дБ — мутно"
+        },
+        {
+          "name": "ER Boost (dB)",
+          "plain": "Ранние отражения",
+          "turn": "Подъём отражений",
+          "start": "Мало",
+          "tooFar": "Много — «коробка»"
+        },
+        {
           "name": "Signal Panners (Dry / ER / Reverb)",
-          "plain": "3D-панорама dry, ER и reverb.",
-          "turn": "Размещает компоненты по ширине и высоте.",
-          "start": "Dry в центр; ER и tail по сцене.",
-          "tooFar": "Слишком широко — центр и диалог теряют фокус."
+          "plain": "Панорама компонентов",
+          "turn": "Положение сухого, отражений и хвоста",
+          "start": "Dry в центр",
+          "tooFar": "Dry в сторону — образ гуляет"
         },
         {
           "name": "Algorithm",
-          "plain": "Vivid Hall или Legacy Hall и тип отражений.",
-          "turn": "Определяет характер пространства.",
-          "start": "Vivid Hall под размер сцены.",
-          "tooFar": "Несоответствие ER и room size звучит ненатурально."
+          "plain": "Алгоритм",
+          "turn": "Характер реверба",
+          "start": "Vivid Hall",
+          "tooFar": "—"
+        },
+        {
+          "name": "Early Reflections Mode",
+          "plain": "Режим отражений",
+          "turn": "Рисунок отражений",
+          "start": "По материалу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Reverb Time (s)",
+          "plain": "Время",
+          "turn": "Длина хвоста",
+          "start": "1,5–2,5 с",
+          "tooFar": "Много — каша"
+        },
+        {
+          "name": "Room Size (%)",
+          "plain": "Размер",
+          "turn": "Размер помещения",
+          "start": "Середина",
+          "tooFar": "Максимум — огромный зал"
         },
         {
           "name": "Pre-Delay (ms)",
-          "plain": "Пауза до реверба.",
-          "turn": "Сохраняет разборчивость диалога.",
-          "start": "10–40 мс.",
-          "tooFar": "Слишком много — отрыв от сцены."
+          "plain": "Предзадержка",
+          "turn": "Отрыв хвоста",
+          "start": "10–40 мс",
+          "tooFar": "Много — эхо"
+        },
+        {
+          "name": "Stereo Spread (%)",
+          "plain": "Ширина",
+          "turn": "Ширина хвоста",
+          "start": "Середина",
+          "tooFar": "100 % — фазовые проблемы"
+        },
+        {
+          "name": "Dispersion (%)",
+          "plain": "Дисперсия",
+          "turn": "Плотность хвоста",
+          "start": "Середина",
+          "tooFar": "Максимум — размыто"
+        },
+        {
+          "name": "Swirl / Bloom — Vivid",
+          "plain": "Модуляция Vivid",
+          "turn": "Завихрение и мягкая атака",
+          "start": "Мало",
+          "tooFar": "Много — плавает"
+        },
+        {
+          "name": "Decay Editor",
+          "plain": "Редактор затухания",
+          "turn": "Затухание по частоте",
+          "start": "По умолчанию",
+          "tooFar": "Край — перекос"
+        },
+        {
+          "name": "Input / Output EQ",
+          "plain": "Входной и выходной EQ",
+          "turn": "Коррекция до и после реверба",
+          "start": "По умолчанию",
+          "tooFar": "Край — глухо"
         }
       ]
     },
@@ -77680,98 +78017,164 @@
       ]
     },
     "Multiply 2": {
-      "what": "Хорус до шести голосов с phase-randomizing фильтром, AM/FM и EQ.",
-      "why": "Для ширины и движения вокала, бэк-вокала, гитар и пэдов без выраженного comb filtering.",
-      "hear": "Появляется движение и ширина. В mono центр не должен провалиться.",
-      "diff": "До шести голосов с независимой частотной и амплитудной модуляцией, а не один chorus.",
+      "what": "Multiply 2 — модуль Acon Digital, который размножает сигнал на несколько голосов. Dry Level и Effect Level задают баланс, частотная и амплитудная модуляции сдвигают каждый голос, Voice Count определяет их число, Stereo Spread разводит по панораме, Pre-Delay отодвигает копии, а Equalizer правит тембр размноженного сигнала.",
+      "why": "Сделать из одного дубля хор или толстый слой.",
+      "hear": "3 голоса, малая частотная модуляция и Spread 50 % дают естественный хор.",
+      "diff": "Против обычного хоруса: до нескольких голосов с независимой модуляцией.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Multiply 2"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/multiply2/"
       ],
       "controls": [
         {
-          "name": "Voice Count (#)",
-          "plain": "Сколько голосов и насколько широко.",
-          "turn": "Больше — плотнее и шире, но выше риск mono-провала.",
-          "start": "2–3 голоса; spread 30–70%.",
-          "tooFar": "Слишком много голосов звучит искусственно."
+          "name": "Dry Level (dB)",
+          "plain": "Сухой",
+          "turn": "Уровень исходного сигнала",
+          "start": "0 дБ",
+          "tooFar": "−48 дБ — только копии"
+        },
+        {
+          "name": "Effect Level (dB)",
+          "plain": "Обработанный",
+          "turn": "Уровень размноженного",
+          "start": "По задаче",
+          "tooFar": "+6 дБ — громче исходника"
         },
         {
           "name": "Frequency Modulation Rate (Hz)",
-          "plain": "Скорость и глубина расстройки и тремоло.",
-          "turn": "Добавляет движение и detune.",
-          "start": "Малая глубина.",
-          "tooFar": "Слишком глубоко — «морская болезнь»."
+          "plain": "Скорость частотной модуляции",
+          "turn": "Как быстро плывёт высота",
+          "start": "Мало",
+          "tooFar": "Много — детонация"
+        },
+        {
+          "name": "Frequency Modulation Depth (%)",
+          "plain": "Глубина частотной модуляции",
+          "turn": "Насколько сильно плывёт высота",
+          "start": "Малая",
+          "tooFar": "Большая — фальшь"
+        },
+        {
+          "name": "Amplitude Modulation Rate (Hz)",
+          "plain": "Скорость амплитудной модуляции",
+          "turn": "Пульсация громкости копий",
+          "start": "Мало",
+          "tooFar": "Много — тремоло"
+        },
+        {
+          "name": "Amplitude Modulation Depth (%)",
+          "plain": "Глубина амплитудной",
+          "turn": "Насколько пульсирует",
+          "start": "Малая",
+          "tooFar": "Большая — рвано"
+        },
+        {
+          "name": "Voice Count (#)",
+          "plain": "Число голосов",
+          "turn": "Сколько копий создаётся",
+          "start": "2–3",
+          "tooFar": "Много — каша"
+        },
+        {
+          "name": "Stereo Spread (%)",
+          "plain": "Ширина",
+          "turn": "Развод копий по панораме",
+          "start": "30–70 %",
+          "tooFar": "100 % — фазовые проблемы"
         },
         {
           "name": "Pre-Delay (ms)",
-          "plain": "Задержка эффекта и фильтрация только эффект-сигнала.",
-          "turn": "Создаёт doubling и убирает лишний низ/верх.",
-          "start": "Pre-delay 10–30 мс; HPF/LPF по задаче.",
-          "tooFar": "Без фильтрации эффект замутняет микс."
+          "plain": "Предзадержка",
+          "turn": "Задержка копий",
+          "start": "10–30 мс",
+          "tooFar": "Много — эхо"
+        },
+        {
+          "name": "Equalizer",
+          "plain": "Эквалайзер",
+          "turn": "Тембр копий",
+          "start": "По материалу",
+          "tooFar": "Край — перекос"
         }
       ]
     },
     "Vitalize": {
-      "what": "Гармонический enhancer: добавляет presence и sparkle синтезом гармоник, а не подъёмом EQ.",
-      "why": "Когда верх кажется закрытым, но обычный high shelf делает звук резким.",
-      "hear": "Источник становится ярче и ближе. Если появилась резкость — добавки слишком много.",
-      "diff": "Не усиливает существующий верх, а создаёт гармоники; поэтому меньше поднимает шум и сибилянты.",
+      "what": "Vitalize — модуль Acon Digital, который добавляет записи ясность и воздух. Dry Level и Vitalize Level задают баланс между исходником и обработанным сигналом, а Output EQ из двух секций — Low Cut / Low Shelf и High Shelf / High Cut — убирает лишний низ и аккуратно поднимает верх, чтобы эффект не превратился в шипение.",
+      "why": "Вернуть запись к жизни без эквалайзера.",
+      "hear": "Vitalize Level −6 дБ и Low Cut 120 Гц дают ясность без бубна.",
+      "diff": "Против эксайтера: работает мягче и с готовым EQ на выходе.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Vitalize"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/vitalize/"
       ],
       "controls": [
         {
-          "name": "Vitalize Level (dB)",
-          "plain": "Количество гармонической добавки.",
-          "turn": "Больше — ярче и заметнее.",
-          "start": "−6 dB при Dry 0 dB.",
-          "tooFar": "Слишком много — harshness."
+          "name": "Dry Level (dB)",
+          "plain": "Сухой",
+          "turn": "Уровень исходного сигнала",
+          "start": "0 дБ",
+          "tooFar": "−48 дБ — только эффект"
         },
         {
-          "name": "Dry Level (dB)",
-          "plain": "Уровень исходного сигнала.",
-          "turn": "Сохраняет тело и динамику.",
-          "start": "0 dB.",
-          "tooFar": "Слишком низко — источник теряет вес."
+          "name": "Vitalize Level (dB)",
+          "plain": "Уровень эффекта",
+          "turn": "Сколько ясности добавляется",
+          "start": "−6 дБ",
+          "tooFar": "0 дБ — слишком ярко"
         },
         {
           "name": "Output EQ — Low Cut / Low Shelf",
-          "plain": "Low cut, low shelf, high shelf и high cut для добавки.",
-          "turn": "Формирует, где именно появляется sparkle.",
-          "start": "Low cut 100–200 Hz; верх осторожно.",
-          "tooFar": "Высокий shelf без фильтра даёт сибилянты."
+          "plain": "Низ",
+          "turn": "Убирает бубнёж",
+          "start": "Low cut 100–200 Гц",
+          "tooFar": "Много — тонко"
+        },
+        {
+          "name": "Output EQ — High Shelf / High Cut",
+          "plain": "Верх",
+          "turn": "Аккуратный подъём верха",
+          "start": "Осторожно выше 10 кГц",
+          "tooFar": "Много — шипение"
         }
       ]
     },
     "Phono Filter": {
-      "what": "Phono-корректор: de-emphasis для винила и emphasis для LP-мастера, плюс PCM emphasis/de-emphasis.",
-      "why": "При оцифровке пластинки без корректора или подготовке материала для нарезки LP.",
-      "hear": "Меняется наклон всего спектра. Неверная кривая делает запись тонкой или глухой.",
-      "diff": "Точная аналоговая кривая с настройкой T1/T2/T3, а не обычный EQ.",
+      "what": "Phono Filter — модуль Acon Digital для проигрывания и оцифровки винила. Filter Mode выбирает de-emphasis или обратное преобразование, Standard задаёт кривую — RIAA или PCM, Time Constants T1 / T2 / T3 позволяют ввести нестандартные постоянные времени, а Output Level возвращает уровень после коррекции.",
+      "why": "Правильно оцифровать пластинку без внешнего фонокорректора.",
+      "hear": "RIAA de-emphasis и Output Level по уровню записи дают ровный тон.",
+      "diff": "Против обычного EQ: точная кривая RIAA по постоянным времени.",
       "sources": [
-        "Acon Digital Acoustica 8 User Guide — Phono Filter"
+        "https://acondigital.com/products/acoustica/",
+        "https://acondigital.com/help/acoustica8/phonofilter/"
       ],
       "controls": [
         {
           "name": "Filter Mode",
-          "plain": "De-emphasis, Emphasis или PCM de-/emphasis.",
-          "turn": "Определяет направление коррекции.",
-          "start": "De-emphasis для оцифровки винила.",
-          "tooFar": "Неверный режим удваивает или убирает кривую."
+          "plain": "Режим",
+          "turn": "De-emphasis или коррекция",
+          "start": "De-emphasis",
+          "tooFar": "Не тот режим — перекос"
         },
         {
           "name": "Standard (RIAA / PCM)",
-          "plain": "RIAA или PCM.",
-          "turn": "Выбирает семейство кривой.",
-          "start": "RIAA для винила.",
-          "tooFar": "PCM на виниле даст неверный тон."
+          "plain": "Стандарт",
+          "turn": "Кривая RIAA или PCM",
+          "start": "RIAA",
+          "tooFar": "PCM не для винила"
         },
         {
           "name": "Time Constants T1 / T2 / T3",
-          "plain": "Параметры vintage-кривой.",
-          "turn": "Меняют наклон и точки перегиба.",
-          "start": "RIAA по умолчанию; иначе по документации.",
-          "tooFar": "Случайные значения делают тон неузнаваемым."
+          "plain": "Постоянные времени",
+          "turn": "Точная настройка кривой",
+          "start": "RIAA или по документации",
+          "tooFar": "Свои значения — риск перекоса"
+        },
+        {
+          "name": "Output Level (dB)",
+          "plain": "Выход",
+          "turn": "Уровень после коррекции",
+          "start": "По уровню записи",
+          "tooFar": "+6 дБ — клип"
         }
       ]
     },
