@@ -39622,6 +39622,2165 @@
           }
         ]
       }
+    },
+    "Clarity Vx Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → нейросеть → баланс голоса и амбиенса → выход.",
+        "structure": [
+          {
+            "block": "Сеть",
+            "text": "Broad 1, Broad 2 или Broad ECO."
+          },
+          {
+            "block": "Баланс",
+            "text": "Голос против амбиенса."
+          },
+          {
+            "block": "Предел",
+            "text": "Полос и гейта нет."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Control",
+            "role": "Главная ручка",
+            "hear": "Вправо — больше голоса, влево — больше амбиенса",
+            "start": "60%",
+            "tooFar": "100% — артефакты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Neural Network",
+            "role": "Сеть",
+            "hear": "Broad 1, Broad 2 или Broad ECO",
+            "start": "Broad 2 для речи",
+            "tooFar": "ECO на пении — артефакты",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на голос.",
+          "Выбрать Broad 2.",
+          "Main Control 50%.",
+          "Слушать на 80% и 40%.",
+          "Остановиться на 60%.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Main 60%, Broad 2.",
+          "ECO только для речи."
+        ],
+        "mistakes": [
+          {
+            "text": "Main 100%",
+            "fix": "Появляются металлические артефакты."
+          },
+          {
+            "text": "Broad ECO на вокале",
+            "fix": "Сеть не рассчитана на пение."
+          }
+        ],
+        "compact": true,
+        "compactNote": "В моно-компоненте всего две ручки: баланс голоса и выбор сети. Анализ и ширина выхода есть только в стерео-версии, полосы и гейт — только в Pro."
+      }
+    },
+    "Clarity Vx Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → сеть → баланс → Width → выход.",
+        "structure": [
+          {
+            "block": "Сеть",
+            "text": "Broad 1, Broad 2, Broad ECO."
+          },
+          {
+            "block": "Анализ",
+            "text": "Single или Double."
+          },
+          {
+            "block": "Выход",
+            "text": "Width стерео или моно."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Control",
+            "role": "Главная ручка",
+            "hear": "Вправо — больше голоса",
+            "start": "60%",
+            "tooFar": "100% — артефакты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Neural Network",
+            "role": "Сеть",
+            "hear": "Broad 1, Broad 2 или ECO",
+            "start": "Broad 2",
+            "tooFar": "ECO на пении — артефакты",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analysis",
+            "role": "Анализ каналов",
+            "hear": "Single или Double",
+            "start": "Single",
+            "tooFar": "Double — больше CPU",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Width",
+            "role": "Ширина выхода",
+            "hear": "Стерео или моно",
+            "start": "Моно для диалога",
+            "tooFar": "Стерео — образ гуляет",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на стерео-дорожку.",
+          "Broad 2.",
+          "Analysis Single.",
+          "Main 60%.",
+          "Width в моно.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Single, моно, Main 60%.",
+          "Broad 2."
+        ],
+        "mistakes": [
+          {
+            "text": "Double на широком стерео",
+            "fix": "Вырастает нагрузка CPU."
+          },
+          {
+            "text": "Main 100%",
+            "fix": "Металлические артефакты."
+          }
+        ]
+      }
+    },
+    "Clarity Vx Pro Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → сеть → главная ручка → полосы → гейт → выход.",
+        "structure": [
+          {
+            "block": "Баланс",
+            "text": "Main Control и Process Amount."
+          },
+          {
+            "block": "Полосы",
+            "text": "Шесть фейдеров и кроссоверы."
+          },
+          {
+            "block": "Гейт",
+            "text": "Mix, порог открытия и закрытия."
+          },
+          {
+            "block": "Сервис",
+            "text": "Reflections и Delta."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Control",
+            "role": "Главная ручка",
+            "hear": "Потолок обработки 0–100",
+            "start": "100%",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Process Amount",
+            "role": "Общая доля",
+            "hear": "Связывает все полосы",
+            "start": "80%",
+            "tooFar": "20% — почти bypass",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Band Faders / Crossovers",
+            "role": "Полосы",
+            "hear": "Шесть полос, каждая только уменьшает обработку",
+            "start": "Все вверху",
+            "tooFar": "Полоса вниз — амбиенс вернулся",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Ambience Gate",
+            "role": "Гейт паузы",
+            "hear": "Mix и пороги открытия/закрытия",
+            "start": "Mix 40%",
+            "tooFar": "100% — паузы рвутся",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reflections",
+            "role": "Хвост",
+            "hear": "0–200 мс возврата отражений",
+            "start": "60 мс",
+            "tooFar": "Выше 150 мс — дымка",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Neural Network",
+            "role": "Сеть",
+            "hear": "Broad 1, Broad 1 HF, Broad 2, Broad ECO",
+            "start": "Broad 2",
+            "tooFar": "ECO только для речи",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delta / Solo",
+            "role": "Прослушивание",
+            "hear": "Слушать только вырезанное или полосу",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на речь.",
+          "Main 100%.",
+          "Process 80%.",
+          "Гейт Mix 40%.",
+          "Reflections 60 мс.",
+          "Проверить Delta."
+        ],
+        "quickStart": [
+          "Main 100, Process 80, Gate 40%.",
+          "Reflections 60 мс."
+        ],
+        "mistakes": [
+          {
+            "text": "Gate Mix 100%",
+            "fix": "Паузы рвутся рывками."
+          },
+          {
+            "text": "Reflections 250 мс",
+            "fix": "Возвращается гул комнаты."
+          }
+        ]
+      }
+    },
+    "Clarity Vx Pro Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → полосы → гейт → Width → выход.",
+        "structure": [
+          {
+            "block": "Анализ",
+            "text": "Single или Double."
+          },
+          {
+            "block": "Полосы",
+            "text": "Шесть фейдеров."
+          },
+          {
+            "block": "Гейт",
+            "text": "Ambience Gate."
+          },
+          {
+            "block": "Выход",
+            "text": "Width и Delta."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Control",
+            "role": "Главная ручка",
+            "hear": "Потолок обработки",
+            "start": "100%",
+            "tooFar": "20% — почти bypass",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Process Amount",
+            "role": "Общая доля",
+            "hear": "Связывает полосы",
+            "start": "80%",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Band Faders / Crossovers",
+            "role": "Полосы",
+            "hear": "Шесть полос и кроссоверы",
+            "start": "Все вверху",
+            "tooFar": "Полоса вниз — амбиенс вернулся",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analysis",
+            "role": "Анализ",
+            "hear": "Single или Double",
+            "start": "Single для диалога",
+            "tooFar": "Double — больше CPU",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Ambience Gate / Reflections",
+            "role": "Гейт и хвост",
+            "hear": "Mix, пороги и время отражений",
+            "start": "Gate 40%, 60 мс",
+            "tooFar": "Reflections 250 мс — гул",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Width",
+            "role": "Ширина",
+            "hear": "Стерео или моно",
+            "start": "Моно для диалога",
+            "tooFar": "Стерео — образ гуляет",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delta / Solo",
+            "role": "Прослушивание",
+            "hear": "Только вырезанное или полоса",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на стерео.",
+          "Analysis Single.",
+          "Main 100%.",
+          "Gate 40%.",
+          "Width в моно.",
+          "Проверить Delta."
+        ],
+        "quickStart": [
+          "Single, моно, Gate 40%.",
+          "Reflections 60 мс."
+        ],
+        "mistakes": [
+          {
+            "text": "Double без нужды",
+            "fix": "CPU растёт вдвое."
+          },
+          {
+            "text": "Band fader вниз на всех полосах",
+            "fix": "Шум возвращается."
+          }
+        ]
+      }
+    },
+    "Clarity Vx - DeReverb Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx-dereverb",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → сеть → главная ручка → Presence → выход.",
+        "structure": [
+          {
+            "block": "Сеть",
+            "text": "Диалог или пение."
+          },
+          {
+            "block": "Глубина",
+            "text": "Главная ручка."
+          },
+          {
+            "block": "Возврат",
+            "text": "Presence."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Knob",
+            "role": "Глубина",
+            "hear": "Сколько реверба убирать",
+            "start": "50%",
+            "tooFar": "100% — артефакты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Neural Network",
+            "role": "Сеть",
+            "hear": "Диалог или пение",
+            "start": "Dialogue для речи",
+            "tooFar": "Singing на речи — слабее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Presence",
+            "role": "Близость",
+            "hear": "0–100, выше — ближе и ярче",
+            "start": "50",
+            "tooFar": "80 — подъём верха",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на голос в комнате.",
+          "Сеть Dialogue.",
+          "Main 50%.",
+          "Presence 50.",
+          "Слушать на 70%.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Main 50%, Presence 50.",
+          "Сеть под материал."
+        ],
+        "mistakes": [
+          {
+            "text": "Main 100%",
+            "fix": "Голос звучит роботом."
+          },
+          {
+            "text": "Presence 90",
+            "fix": "Верх становится резким."
+          }
+        ],
+        "compact": true,
+        "compactNote": "В моно-компоненте три органа: глубина удаления реверба, выбор сети и Presence. Анализ каналов и ширина есть только в стерео-версии."
+      }
+    },
+    "Clarity Vx - DeReverb Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx-dereverb",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → сеть → глубина → Width → выход.",
+        "structure": [
+          {
+            "block": "Сеть",
+            "text": "Диалог или пение."
+          },
+          {
+            "block": "Анализ",
+            "text": "Single или Double."
+          },
+          {
+            "block": "Глубина",
+            "text": "Main и Presence."
+          },
+          {
+            "block": "Выход",
+            "text": "Width."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Knob",
+            "role": "Глубина",
+            "hear": "Сколько реверба убирать",
+            "start": "50%",
+            "tooFar": "100% — артефакты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Neural Network",
+            "role": "Сеть",
+            "hear": "Диалог или пение",
+            "start": "Dialogue",
+            "tooFar": "Singing на речи — слабее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analysis",
+            "role": "Анализ",
+            "hear": "Single или Double",
+            "start": "Single",
+            "tooFar": "Double — больше CPU",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Width",
+            "role": "Ширина",
+            "hear": "Стерео или моно",
+            "start": "Моно",
+            "tooFar": "Стерео — хвост гуляет",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Presence",
+            "role": "Близость",
+            "hear": "0–100",
+            "start": "50",
+            "tooFar": "80 — ярче",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на стерео.",
+          "Analysis Single.",
+          "Main 50%.",
+          "Width в моно.",
+          "Presence 50.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Single, моно, Main 50%.",
+          "Presence 50."
+        ],
+        "mistakes": [
+          {
+            "text": "Main 100%",
+            "fix": "Голос звучит роботом."
+          },
+          {
+            "text": "Width стерео",
+            "fix": "Хвост гуляет по сторонам."
+          }
+        ]
+      }
+    },
+    "Clarity Vx - DeReverb Pro Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx-dereverb",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → сеть → главная ручка и Strength → график → Presence и Tail → выход.",
+        "structure": [
+          {
+            "block": "Основное",
+            "text": "Main Knob и Strength Multiplier."
+          },
+          {
+            "block": "График",
+            "text": "Шесть узлов по частоте, Q и силе."
+          },
+          {
+            "block": "Возврат",
+            "text": "Presence и Tail Smoothing."
+          },
+          {
+            "block": "Сервис",
+            "text": "Difference и сброс сети."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Knob",
+            "role": "Глубина",
+            "hear": "Потолок удаления реверба",
+            "start": "60%",
+            "tooFar": "100% — артефакты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Strength Multiplier",
+            "role": "Множитель",
+            "hear": "Усиливает удаление по всему спектру",
+            "start": "100%",
+            "tooFar": "150% — металл",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Graph Nodes",
+            "role": "Полосы",
+            "hear": "Шесть узлов: частота, Q, сила 0–200%",
+            "start": "100%",
+            "tooFar": "200% — артефакты",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Presence",
+            "role": "Близость",
+            "hear": "0–100, выше — ближе",
+            "start": "50",
+            "tooFar": "80 — ярче",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tail Smoothing",
+            "role": "Хвост",
+            "hear": "Возвращает часть затухания",
+            "start": "40 мс",
+            "tooFar": "120 мс — дымка",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Neural Network / Reset",
+            "role": "Сеть",
+            "hear": "Диалог или пение, сброс кэша",
+            "start": "Dialogue",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Difference",
+            "role": "Разница",
+            "hear": "Слушать только удаляемое",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на голос.",
+          "Main 60%.",
+          "Strength 100%.",
+          "График ровно.",
+          "Tail 40 мс.",
+          "Проверить Difference."
+        ],
+        "quickStart": [
+          "Main 60%, Strength 100%, Tail 40 мс.",
+          "Presence 50."
+        ],
+        "mistakes": [
+          {
+            "text": "Strength 150%",
+            "fix": "Голос звучит металлически."
+          },
+          {
+            "text": "Полоса 200% на 3 кГц",
+            "fix": "Сибилянты рассыпаются."
+          }
+        ]
+      }
+    },
+    "Clarity Vx - DeReverb Pro Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/clarity-vx-dereverb",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → полосы → Tail и Presence → Width → лимитер → выход.",
+        "structure": [
+          {
+            "block": "График",
+            "text": "Шесть узлов и Strength."
+          },
+          {
+            "block": "Анализ",
+            "text": "Single или Double."
+          },
+          {
+            "block": "Выход",
+            "text": "Width, фейдеры, лимитер."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Main Knob",
+            "role": "Глубина",
+            "hear": "Потолок удаления",
+            "start": "60%",
+            "tooFar": "100% — артефакты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Strength Multiplier",
+            "role": "Множитель",
+            "hear": "Усиливает удаление",
+            "start": "100%",
+            "tooFar": "150% — металл",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Graph Nodes",
+            "role": "Полосы",
+            "hear": "Частота, Q и сила 0–200%",
+            "start": "100%",
+            "tooFar": "200% — артефакты",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analysis",
+            "role": "Анализ",
+            "hear": "Single или Double",
+            "start": "Single",
+            "tooFar": "Double — больше CPU",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tail Smoothing / Presence",
+            "role": "Хвост и близость",
+            "hear": "Возврат затухания и близости",
+            "start": "40 мс, 50",
+            "tooFar": "120 мс — дымка",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Width",
+            "role": "Ширина",
+            "hear": "Стерео или моно",
+            "start": "Моно",
+            "tooFar": "Стерео — образ гуляет",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output / Limiter",
+            "role": "Выход",
+            "hear": "Фейдеры L/R и лимитер",
+            "start": "−1 дБ",
+            "tooFar": "0 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на стерео-дубль.",
+          "Analysis Single.",
+          "Main 60%.",
+          "Tail 40 мс.",
+          "Width в моно.",
+          "Выровнять L/R."
+        ],
+        "quickStart": [
+          "Single, моно, Main 60%.",
+          "Лимитер включён."
+        ],
+        "mistakes": [
+          {
+            "text": "Strength 150%",
+            "fix": "Голос становится металлическим."
+          },
+          {
+            "text": "Width стерео на моно-голосе",
+            "fix": "Появляется мутность."
+          }
+        ]
+      }
+    },
+    "Cloner": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en/_shared/topics/plug_ref/cloner_r.html",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → голоса → Spatial → Mix → выход.",
+        "structure": [
+          {
+            "block": "Голоса",
+            "text": "От 1 до 4."
+          },
+          {
+            "block": "Расстройка",
+            "text": "Detune общий и по голосам."
+          },
+          {
+            "block": "Задержка",
+            "text": "Delay общий и по голосам."
+          },
+          {
+            "block": "Выход",
+            "text": "Spatial, Mix, Output."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Voices",
+            "role": "Голоса",
+            "hear": "От 1 до 4",
+            "start": "2",
+            "tooFar": "4 — уже хорус",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Detune (per voice)",
+            "role": "Расстройка голоса",
+            "hear": "Плюс и минус, в центах",
+            "start": "±5 центов",
+            "tooFar": "±20 — фальшь",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Detune",
+            "role": "Общая расстройка",
+            "hear": "Умножает значения голосов",
+            "start": "50%",
+            "tooFar": "100% — максимум",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay (per voice)",
+            "role": "Задержка голоса",
+            "hear": "0 — без задержки",
+            "start": "10 мс",
+            "tooFar": "40 мс — эхо",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Общая задержка",
+            "hear": "Глубина для всех голосов",
+            "start": "50%",
+            "tooFar": "100% — рассинхрон",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Static / Humanize",
+            "role": "Стабильность",
+            "hear": "Static фиксирует, Humanize двигает",
+            "start": "Static вкл.",
+            "tooFar": "Humanize 100% — плавание",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Spatial",
+            "role": "Панорама",
+            "hear": "Разводит голоса по сторонам",
+            "start": "60%",
+            "tooFar": "100% — широко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mix / Output",
+            "role": "Выход",
+            "hear": "Баланс и уровень −12…+12 дБ",
+            "start": "Mix 50%, 0 дБ",
+            "tooFar": "Mix 100% — без сухого",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на моно-дубль.",
+          "Voices 2.",
+          "Detune ±5.",
+          "Delay 10 мс.",
+          "Spatial 60%.",
+          "Mix 50%."
+        ],
+        "quickStart": [
+          "2 голоса, Detune ±5, Mix 50%.",
+          "Static включён."
+        ],
+        "mistakes": [
+          {
+            "text": "4 голоса, Detune ±20",
+            "fix": "Звук расстраивается и плывёт."
+          },
+          {
+            "text": "Humanize 100%",
+            "fix": "Появляется детонация."
+          }
+        ]
+      }
+    },
+    "Connector": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.bluecataudio.com/Products/Product_Connector/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Источник → отправка → сеть → приём → выход.",
+        "structure": [
+          {
+            "block": "Режим",
+            "text": "APP, LOCAL HOST или NETWORK."
+          },
+          {
+            "block": "Адрес",
+            "text": "Порт и хост."
+          },
+          {
+            "block": "Данные",
+            "text": "Аудио, MIDI, часы."
+          },
+          {
+            "block": "Буфер",
+            "text": "Пакет, сжатие, компенсация."
+          }
+        ],
+        "controls": [
+          {
+            "name": "MODE",
+            "role": "Режим",
+            "hear": "APP, LOCAL HOST, NETWORK",
+            "start": "APP внутри одной DAW",
+            "tooFar": "NETWORK на слабом Wi-Fi",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "PORT",
+            "role": "Порт",
+            "hear": "Должен совпадать у двух копий",
+            "start": "Уникальный номер",
+            "tooFar": "Занятый порт — нет связи",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HOSTNAME/IP",
+            "role": "Адрес",
+            "hear": "Для другой машины",
+            "start": "IP получателя",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SEND AUDIO",
+            "role": "Передача аудио",
+            "hear": "Без него идёт только MIDI",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — звук не идёт",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SEND MIDI",
+            "role": "Передача MIDI",
+            "hear": "Включается отдельно",
+            "start": "По необходимости",
+            "tooFar": "Вкл. без нужды — лишний трафик",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "PACKET SIZE",
+            "role": "Пакет",
+            "hear": "Auto или фиксированный в сэмплах",
+            "start": "Auto",
+            "tooFar": "Больше буфера хоста — срывы",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "AUDIO COMPRESSION",
+            "role": "Сжатие",
+            "hear": "Lossless или lossy",
+            "start": "Выкл. в локальной сети",
+            "tooFar": "Lossy на музыке — артефакты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SEND CLOCK",
+            "role": "Часы",
+            "hear": "Off, Unaltered, Ahead, Roundtrip",
+            "start": "Ahead для двух машин в комнате",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "LATENCY COMPENSATION",
+            "role": "Компенсация",
+            "hear": "Сообщает хосту задержку сети",
+            "start": "Вкл., если не включён Ahead",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить отправитель на дорожку.",
+          "MODE APP.",
+          "PORT 9000.",
+          "SEND AUDIO вкл.",
+          "Вставить приёмник, тот же порт.",
+          "Проверить уровень и задержку."
+        ],
+        "quickStart": [
+          "APP, один и тот же порт.",
+          "Packet size Auto."
+        ],
+        "mistakes": [
+          {
+            "text": "Разные порты",
+            "fix": "Соединение не устанавливается."
+          },
+          {
+            "text": "Пакет больше буфера",
+            "fix": "Появляются срывы."
+          }
+        ]
+      }
+    },
+    "Convolve": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/help/acoustica8/convolve/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → IR → pre-delay → баланс dry/reverb → выход.",
+        "structure": [
+          {
+            "block": "Импульс",
+            "text": "Файл IR."
+          },
+          {
+            "block": "Топология",
+            "text": "Mono, Parallel или Matrix."
+          },
+          {
+            "block": "Время",
+            "text": "Pre-delay 0–1000 мс."
+          },
+          {
+            "block": "Баланс",
+            "text": "Dry и Reverb level."
+          }
+        ],
+        "controls": [
+          {
+            "name": "IR File",
+            "role": "Импульс",
+            "hear": "Любой поддерживаемый аудиофайл",
+            "start": "Зал или комната",
+            "tooFar": "Длинный хвост — каша",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Topology",
+            "role": "Топология",
+            "hear": "Mono input, Parallel, Matrix",
+            "start": "Parallel",
+            "tooFar": "Matrix требует два IR",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay (ms)",
+            "role": "Предзадержка",
+            "hear": "0–1000 мс",
+            "start": "20 мс",
+            "tooFar": "200 мс — отрыв от источника",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Dry Level (dB)",
+            "role": "Сухой",
+            "hear": "−48…+12 дБ",
+            "start": "0 дБ",
+            "tooFar": "−48 — только реверб",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb Level (dB)",
+            "role": "Реверб",
+            "hear": "−48…+12 дБ",
+            "start": "−6 дБ",
+            "tooFar": "+6 дБ — мутно",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на посыл.",
+          "Загрузить IR зала.",
+          "Topology Parallel.",
+          "Pre-delay 20 мс.",
+          "Dry −48 дБ на посыле.",
+          "Reverb по вкусу."
+        ],
+        "quickStart": [
+          "Pre-delay 20 мс, Dry 0 дБ.",
+          "Reverb −6 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "Длинный IR на быстром миксе",
+            "fix": "Хвост забивает аранжировку."
+          },
+          {
+            "text": "Pre-delay 200 мс",
+            "fix": "Источник отрывается от помещения."
+          }
+        ]
+      }
+    },
+    "Correlometer": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.voxengo.com/product/correlometer/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → разбиение на полосы → корреляция → индикация.",
+        "structure": [
+          {
+            "block": "Источники",
+            "text": "Pri и Sec."
+          },
+          {
+            "block": "Полосы",
+            "text": "4–64 и ширина."
+          },
+          {
+            "block": "Показ",
+            "text": "Scale и Avg Time."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Bands",
+            "role": "Полосы",
+            "hear": "4–64",
+            "start": "24",
+            "tooFar": "64 — мелко",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "B/width",
+            "role": "Ширина полос",
+            "hear": "Wide…Minimal",
+            "start": "Wide",
+            "tooFar": "Minimal — узко и дёргано",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Avg Time",
+            "role": "Усреднение",
+            "hear": "Время окна",
+            "start": "100 мс",
+            "tooFar": "10 мс — дёргается",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Scale",
+            "role": "Шкала",
+            "hear": "Full, Pos, Neg, Null",
+            "start": "Full",
+            "tooFar": "Null — только около нуля",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pri / Sec",
+            "role": "Источники",
+            "hear": "Вход, канал или сайдчейн",
+            "start": "Pri L, Sec R",
+            "tooFar": "Один и тот же — всегда 1.0",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на шину.",
+          "Bands 24.",
+          "Avg Time 100 мс.",
+          "Scale Full.",
+          "Смотреть на низ и верх.",
+          "Проверить в моно."
+        ],
+        "quickStart": [
+          "Bands 24, Avg Time 100 мс.",
+          "Scale Full."
+        ],
+        "mistakes": [
+          {
+            "text": "Bands 64",
+            "fix": "Полосы слишком узкие и дёргаются."
+          },
+          {
+            "text": "Avg Time 10 мс",
+            "fix": "Показания скачут."
+          }
+        ]
+      }
+    },
+    "Crunchessor": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.voxengo.com/product/crunchessor/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → компрессия → окрас → выход.",
+        "structure": [
+          {
+            "block": "Глубина",
+            "text": "Drive вместо порога."
+          },
+          {
+            "block": "Время",
+            "text": "Attack и Release."
+          },
+          {
+            "block": "Характер",
+            "text": "Mode и Style."
+          },
+          {
+            "block": "Ключ",
+            "text": "Фильтр и внешний вход."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Drive",
+            "role": "Глубина",
+            "hear": "Растёт компрессия и Ratio одновременно",
+            "start": "30%",
+            "tooFar": "70% — раздавлено",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "Больше — пропускает транзиенты",
+            "start": "10 мс",
+            "tooFar": "50 мс — пики проскакивают",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Release",
+            "role": "Восстановление",
+            "hear": "Больше — длиннее",
+            "start": "150 мс",
+            "tooFar": "800 мс — качает",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mode",
+            "role": "Режим",
+            "hear": "Valve, Crisp, Clean с постфиксами F/S",
+            "start": "Valve F",
+            "tooFar": "Clean — нейтрально",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Style",
+            "role": "Окрас",
+            "hear": "Набор характеров, включая Neutral",
+            "start": "Neutral",
+            "tooFar": "Крайний — сильный окрас",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Key Filter / Ext",
+            "role": "Ключ",
+            "hear": "Фильтр ключа и внешний вход",
+            "start": "Выкл.",
+            "tooFar": "Без сигнала — стоит",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "M/S / Oversampling",
+            "role": "Сервис",
+            "hear": "Mid/side и до 8x",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Mode Valve F.",
+          "Drive 30%.",
+          "Attack 10 мс.",
+          "Release 150 мс.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Drive 30%, Valve F.",
+          "Attack 10, Release 150."
+        ],
+        "mistakes": [
+          {
+            "text": "Drive 70%",
+            "fix": "Звук раздавлен и мутнеет."
+          },
+          {
+            "text": "Release 800 мс",
+            "fix": "Появляется качание."
+          }
+        ]
+      }
+    },
+    "CurveEQ": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.voxengo.com/product/curveeq/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → сплайн-кривая → фильтрация → выход.",
+        "structure": [
+          {
+            "block": "Кривая",
+            "text": "Точки, Freeform, Underlay."
+          },
+          {
+            "block": "Фаза",
+            "text": "Linear или Min-Phase."
+          },
+          {
+            "block": "Подгонка",
+            "text": "Снимки спектра и Match."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Spline Points",
+            "role": "Точки",
+            "hear": "Сколько точек у кривой",
+            "start": "20",
+            "tooFar": "60 — кривая дёргается",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Min-Phase",
+            "role": "Фаза",
+            "hear": "Минимальная вместо линейной",
+            "start": "Выкл.",
+            "tooFar": "Вкл. на крутых срезах",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Freeform",
+            "role": "Свободное рисование",
+            "hear": "Кривая мышью",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Static & Match",
+            "role": "Редактор спектров",
+            "hear": "Take, Reference, Apply To, Match",
+            "start": "Avg-спектр",
+            "tooFar": "Real-time — неточная подгонка",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Points (match)",
+            "role": "Точки подгонки",
+            "hear": "Точность совпадения",
+            "start": "30",
+            "tooFar": "10 — слишком грубо",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Underlay",
+            "role": "Подложка",
+            "hear": "Показ другой кривой",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Снять снимок референса.",
+          "Снять снимок своего микса.",
+          "Пометить Reference и Apply To.",
+          "Match на 30 точках.",
+          "Поправить кривую вручную."
+        ],
+        "quickStart": [
+          "Match 30 точек, Min-Phase выкл.",
+          "Кривая плоская при снятии снимков."
+        ],
+        "mistakes": [
+          {
+            "text": "60 точек подгонки",
+            "fix": "Кривая становится неровной."
+          },
+          {
+            "text": "Снимок при активной кривой",
+            "fix": "Подгонка искажена."
+          }
+        ]
+      }
+    },
+    "Curves AQ Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/curves-aq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → целевая кривая → Static и Dynamic → выход.",
+        "structure": [
+          {
+            "block": "Анализ",
+            "text": "Learn и тип материала."
+          },
+          {
+            "block": "Цель",
+            "text": "Пять кривых, узлы, опоры."
+          },
+          {
+            "block": "Обработка",
+            "text": "Main, Cut, Boost."
+          },
+          {
+            "block": "Контекст",
+            "text": "MixSense и сайдчейн."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Learn / Analyze",
+            "role": "Обучение",
+            "hear": "Анализирует трек и строит целевые кривые",
+            "start": "Learn 10 секунд",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Instrument / Mix",
+            "role": "Тип материала",
+            "hear": "Инструмент или микс",
+            "start": "Instrument",
+            "tooFar": "Mix на отдельной дорожке — слабее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Target Curves",
+            "role": "Пять кривых",
+            "hear": "Выбор предложенной цели",
+            "start": "Первую",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Main Power Knob",
+            "role": "Сила",
+            "hear": "0–100% общей обработки",
+            "start": "50%",
+            "tooFar": "100% — слишком много",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Global Cut / Boost",
+            "role": "Cut и Boost",
+            "hear": "Раздельные пределы реза и подъёма",
+            "start": "Оба 100%",
+            "tooFar": "Boost 0 — только рез",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Static / Dynamic",
+            "role": "Баланс",
+            "hear": "50% — оба на 100%",
+            "start": "50%",
+            "tooFar": "100% Dynamic — нестабильно",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tilt / Offset",
+            "role": "Наклон и сдвиг",
+            "hear": "Наклон кривой и её сдвиг по частоте",
+            "start": "Tilt 0, Offset 0",
+            "tooFar": "Край — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Anchors",
+            "role": "Опоры",
+            "hear": "Low, Fundamental, Harmonics, Air",
+            "start": "По нулям",
+            "tooFar": "+6 дБ — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MixSense",
+            "role": "Спектральный дакинг",
+            "hear": "Убирает конфликтные частоты по сайдчейну",
+            "start": "0",
+            "tooFar": "70% — провал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Learn 10 секунд.",
+          "Выбрать из пяти кривых.",
+          "Main 50%.",
+          "Static/Dynamic 50%.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Main 50%, Static/Dynamic 50%.",
+          "MixSense 0 на старте."
+        ],
+        "mistakes": [
+          {
+            "text": "Main 100%",
+            "fix": "Обработка становится навязчивой."
+          },
+          {
+            "text": "Dynamic 100%",
+            "fix": "Звук «дышит» и нестабилен."
+          }
+        ]
+      }
+    },
+    "Curves AQ Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/curves-aq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → целевая кривая → Static и Dynamic → выход.",
+        "structure": [
+          {
+            "block": "Анализ",
+            "text": "Learn и тип материала."
+          },
+          {
+            "block": "Цель",
+            "text": "Пять кривых, узлы, опоры."
+          },
+          {
+            "block": "Обработка",
+            "text": "Main, Cut, Boost."
+          },
+          {
+            "block": "Контекст",
+            "text": "MixSense и сайдчейн."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Learn / Analyze",
+            "role": "Обучение",
+            "hear": "Анализирует трек и строит целевые кривые",
+            "start": "Learn 10 секунд",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Instrument / Mix",
+            "role": "Тип материала",
+            "hear": "Инструмент или микс",
+            "start": "Instrument",
+            "tooFar": "Mix на отдельной дорожке — слабее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Target Curves",
+            "role": "Пять кривых",
+            "hear": "Выбор предложенной цели",
+            "start": "Первую",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Main Power Knob",
+            "role": "Сила",
+            "hear": "0–100% общей обработки",
+            "start": "50%",
+            "tooFar": "100% — слишком много",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Global Cut / Boost",
+            "role": "Cut и Boost",
+            "hear": "Раздельные пределы реза и подъёма",
+            "start": "Оба 100%",
+            "tooFar": "Boost 0 — только рез",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Static / Dynamic",
+            "role": "Баланс",
+            "hear": "50% — оба на 100%",
+            "start": "50%",
+            "tooFar": "100% Dynamic — нестабильно",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tilt / Offset",
+            "role": "Наклон и сдвиг",
+            "hear": "Наклон кривой и её сдвиг по частоте",
+            "start": "Tilt 0, Offset 0",
+            "tooFar": "Край — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Anchors",
+            "role": "Опоры",
+            "hear": "Low, Fundamental, Harmonics, Air",
+            "start": "По нулям",
+            "tooFar": "+6 дБ — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MixSense",
+            "role": "Спектральный дакинг",
+            "hear": "Убирает конфликтные частоты по сайдчейну",
+            "start": "0",
+            "tooFar": "70% — провал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Learn 10 секунд.",
+          "Выбрать из пяти кривых.",
+          "Main 50%.",
+          "Static/Dynamic 50%.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Main 50%, Static/Dynamic 50%.",
+          "MixSense 0 на старте."
+        ],
+        "mistakes": [
+          {
+            "text": "Main 100%",
+            "fix": "Обработка становится навязчивой."
+          },
+          {
+            "text": "Dynamic 100%",
+            "fix": "Звук «дышит» и нестабилен."
+          }
+        ]
+      }
+    },
+    "Curves AQ Live Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/curves-aq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → ручная категория → кривая → выход.",
+        "structure": [
+          {
+            "block": "Анализ",
+            "text": "Learn и категория."
+          },
+          {
+            "block": "Кривая",
+            "text": "Main, Cut, Boost."
+          },
+          {
+            "block": "Стабильность",
+            "text": "Curve Freeze."
+          },
+          {
+            "block": "Контекст",
+            "text": "MixSense."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Learn / Analyze",
+            "role": "Обучение",
+            "hear": "Сканирует вход, но целей не предлагает",
+            "start": "Learn",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Category",
+            "role": "Категория",
+            "hear": "Ручной выбор инструмента или жанра",
+            "start": "По материалу",
+            "tooFar": "Неверная категория — неверная цель",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Main Power Knob",
+            "role": "Сила",
+            "hear": "0–100% обработки",
+            "start": "50%",
+            "tooFar": "100% — слишком много",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Global Cut / Boost",
+            "role": "Cut и Boost",
+            "hear": "Раздельные пределы",
+            "start": "Оба 100%",
+            "tooFar": "Boost 0 — только рез",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Static / Dynamic",
+            "role": "Баланс",
+            "hear": "Смесь постоянной и реагирующей кривой",
+            "start": "50%",
+            "tooFar": "100% Dynamic — нестабильно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tilt / Offset",
+            "role": "Наклон и сдвиг",
+            "hear": "Правит целевую кривую",
+            "start": "0 / 0",
+            "tooFar": "Край — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Curve Freeze",
+            "role": "Заморозка",
+            "hear": "Порог, ниже которого кривая не меняется",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — кривая гуляет между песнями",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Anchors / MixSense",
+            "role": "Опоры и дакинг",
+            "hear": "Четыре опоры и спектральный сайдчейн",
+            "start": "По нулям",
+            "tooFar": "70% MixSense — провал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на канал.",
+          "Выбрать категорию.",
+          "Learn.",
+          "Main 50%.",
+          "Curve Freeze вкл.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Main 50%, Freeze вкл.",
+          "Категория вручную."
+        ],
+        "mistakes": [
+          {
+            "text": "Freeze выкл. на концерте",
+            "fix": "Кривая меняется между песнями."
+          },
+          {
+            "text": "Main 100%",
+            "fix": "Звук становится навязчивым."
+          }
+        ]
+      }
+    },
+    "Curves AQ Live Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/curves-aq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → ручная категория → кривая → выход.",
+        "structure": [
+          {
+            "block": "Анализ",
+            "text": "Learn и категория."
+          },
+          {
+            "block": "Кривая",
+            "text": "Main, Cut, Boost."
+          },
+          {
+            "block": "Стабильность",
+            "text": "Curve Freeze."
+          },
+          {
+            "block": "Контекст",
+            "text": "MixSense."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Learn / Analyze",
+            "role": "Обучение",
+            "hear": "Сканирует вход, но целей не предлагает",
+            "start": "Learn",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Category",
+            "role": "Категория",
+            "hear": "Ручной выбор инструмента или жанра",
+            "start": "По материалу",
+            "tooFar": "Неверная категория — неверная цель",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Main Power Knob",
+            "role": "Сила",
+            "hear": "0–100% обработки",
+            "start": "50%",
+            "tooFar": "100% — слишком много",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Global Cut / Boost",
+            "role": "Cut и Boost",
+            "hear": "Раздельные пределы",
+            "start": "Оба 100%",
+            "tooFar": "Boost 0 — только рез",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Static / Dynamic",
+            "role": "Баланс",
+            "hear": "Смесь постоянной и реагирующей кривой",
+            "start": "50%",
+            "tooFar": "100% Dynamic — нестабильно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tilt / Offset",
+            "role": "Наклон и сдвиг",
+            "hear": "Правит целевую кривую",
+            "start": "0 / 0",
+            "tooFar": "Край — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Curve Freeze",
+            "role": "Заморозка",
+            "hear": "Порог, ниже которого кривая не меняется",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — кривая гуляет между песнями",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Anchors / MixSense",
+            "role": "Опоры и дакинг",
+            "hear": "Четыре опоры и спектральный сайдчейн",
+            "start": "По нулям",
+            "tooFar": "70% MixSense — провал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на канал.",
+          "Выбрать категорию.",
+          "Learn.",
+          "Main 50%.",
+          "Curve Freeze вкл.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Main 50%, Freeze вкл.",
+          "Категория вручную."
+        ],
+        "mistakes": [
+          {
+            "text": "Freeze выкл. на концерте",
+            "fix": "Кривая меняется между песнями."
+          },
+          {
+            "text": "Main 100%",
+            "fix": "Звук становится навязчивым."
+          }
+        ]
+      }
+    },
+    "Comp DIODE-609": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.arturia.com/products/software-effects/comp-diode-609/overview",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → компрессор → лимитер → Make-up → выход.",
+        "structure": [
+          {
+            "block": "Компрессор",
+            "text": "Threshold, Ratio, Attack, Recovery."
+          },
+          {
+            "block": "Лимитер",
+            "text": "Порог, атака, Recovery."
+          },
+          {
+            "block": "Уровни",
+            "text": "Make-up и Input Drive."
+          },
+          {
+            "block": "Сервис",
+            "text": "Сайдчейн, M/S, Link."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "−40…0 дБ",
+            "start": "−8 дБ",
+            "tooFar": "−40 дБ — всё сжато",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Ratio",
+            "role": "Степень",
+            "hear": "Компрессия до высоких значений",
+            "start": "2:1",
+            "tooFar": "10:1 — почти лимитер",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Attack",
+            "role": "Атака",
+            "hear": "5–75 мс, у оригинала ~5 мс",
+            "start": "5 мс",
+            "tooFar": "75 мс — пики проскакивают",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Recovery",
+            "role": "Восстановление",
+            "hear": "100, 400, 800, 1500 мс, a1, a2",
+            "start": "400 мс",
+            "tooFar": "1500 мс — качает",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Limiter Threshold / Attack",
+            "role": "Лимитер",
+            "hear": "Порог и атака Fast или Slow",
+            "start": "0 дБ, Slow",
+            "tooFar": "−6 дБ — постоянно лимитирует",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Limiter Recovery",
+            "role": "Возврат лимитера",
+            "hear": "50, 100, 200, 800 мс, a1, a2",
+            "start": "50 мс",
+            "tooFar": "800 мс — прострелы",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Make-up",
+            "role": "Компенсация",
+            "hear": "До +20 дБ для компрессора и лимитера",
+            "start": "По уровню bypass",
+            "tooFar": "+20 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Drive",
+            "role": "Драйв",
+            "hear": "0…+24 дБ сатурации",
+            "start": "0 дБ",
+            "tooFar": "+12 дБ — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на шину.",
+          "Threshold −8 дБ.",
+          "Ratio 2:1.",
+          "Attack 5 мс.",
+          "Recovery 400 мс.",
+          "Make-up по bypass."
+        ],
+        "quickStart": [
+          "Threshold −8, Ratio 2:1, Recovery 400 мс.",
+          "Лимитер на 0 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "Threshold −40",
+            "fix": "Шина раздавлена."
+          },
+          {
+            "text": "Input Drive +20",
+            "fix": "Появляется ощутимая грязь."
+          }
+        ]
+      }
+    },
+    "Comp TUBE-STA": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.arturia.com/products/software-effects/comp-tube-sta/overview",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → лампа → Output → Mix → выход.",
+        "structure": [
+          {
+            "block": "Уровни",
+            "text": "Input вместо порога и Output."
+          },
+          {
+            "block": "Режим",
+            "text": "Single, Double, Triple."
+          },
+          {
+            "block": "Время",
+            "text": "Recovery."
+          },
+          {
+            "block": "Сервис",
+            "text": "Сайдчейн и Mix."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Вход",
+            "hear": "Больше — сильнее компрессия, порог фиксирован",
+            "start": "+3 дБ",
+            "tooFar": "+12 дБ — раздавлено",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Компенсация уровня",
+            "start": "0 дБ",
+            "tooFar": "+12 дБ — клип",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Link",
+            "role": "Связка",
+            "hear": "Output идёт навстречу Input",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — ручная компенсация",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mode",
+            "role": "Режим",
+            "hear": "Single, Double, Triple",
+            "start": "Double",
+            "tooFar": "Triple — быстрее и плотнее",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Recovery",
+            "role": "Восстановление",
+            "hear": "От медленного к чуть менее медленному",
+            "start": "Середина",
+            "tooFar": "Край — до 8 с",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "50% — параллельная компрессия",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Sidechain",
+            "role": "Ключ",
+            "hear": "Источник, усиление, детектор, EQ, Listen",
+            "start": "Internal",
+            "tooFar": "Внешний без сигнала — стоит",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на вокал.",
+          "Input +3 дБ.",
+          "Mode Double.",
+          "Recovery в середину.",
+          "Output по bypass.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Input +3, Mode Double.",
+          "Mix 100%."
+        ],
+        "mistakes": [
+          {
+            "text": "Input +12",
+            "fix": "Атака и воздух пропадают."
+          },
+          {
+            "text": "Triple на басу",
+            "fix": "Низ начинает качать."
+          }
+        ]
+      }
     }
   }
 }

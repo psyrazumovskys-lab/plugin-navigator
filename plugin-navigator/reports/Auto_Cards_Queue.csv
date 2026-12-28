@@ -1,5 +1,4 @@
 wave,batch,name,developer,family,quality,controls,product,id
-S1 · Steinberg (один справочник),0,Cloner,Steinberg Media Technologies,Doubling и widening,D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-cloner
 S1 · Steinberg (один справочник),0,DJ-Eq,Steinberg Media Technologies,"Shelving, BAX и broad tone",D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-dj-eq
 S1 · Steinberg (один справочник),0,DaTube,Steinberg Media Technologies,Tube и transformer saturation,D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-datube
 S1 · Steinberg (один справочник),0,Distortion,Steinberg Media Technologies,"Overdrive, distortion и fuzz",D · ручки по описанию,4,https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en,auto-steinberg-media-technologies-distortion
@@ -101,14 +100,12 @@ S1 · ручки из описания,1,ValhallaRoom,"Valhalla DSP, LLC",Algori
 S1 · ручки из описания,1,ValhallaShimmer,"Valhalla DSP, LLC",Creative и granular spaces,D · ручки по описанию,7,https://valhalladsp.com/shop/reverb/valhalla-shimmer/,auto-valhalla-dsp-llc-valhallashimmer
 S1 · ручки из описания,1,ValhallaSupermassive,"Valhalla DSP, LLC",Creative и granular spaces,D · ручки по описанию,9,https://valhalladsp.com/shop/reverb/valhalla-supermassive/,auto-valhalla-dsp-llc-valhallasupermassive
 S1 · ручки из описания,1,ValhallaVintageVerb,"Valhalla DSP, LLC",Algorithmic reverbs,D · ручки по описанию,7,https://valhalladsp.com/shop/reverb/valhalla-vintageverb/,auto-valhalla-dsp-llc-valhallavintageverb
-S1 · ручки из описания,1,Comp DIODE-609,Arturia,Diode-bridge и vintage compression,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/comp-diode-609/,auto-arturia-comp-diode-609
-S1 · ручки из описания,1,Comp TUBE-STA,Arturia,Vari-mu и tube compression,D · ручки по описанию,6,https://www.arturia.com/products/software-effects/comp-tube-sta/,auto-arturia-comp-tube-sta
 S1 · ручки из описания,1,Delay BRIGADE,Arturia,Универсальные и character delays,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-brigade/,auto-arturia-delay-brigade
 S1 · ручки из описания,1,Delay ETERNITY,Arturia,Универсальные и character delays,D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-eternity/,auto-arturia-delay-eternity
 S1 · ручки из описания,1,Delay TAPE-201,Arturia,"Pitch, granular и lo-fi delays",D · ручки по описанию,8,https://www.arturia.com/products/software-effects/delay-tape-201/,auto-arturia-delay-tape-201
 S1 · ручки из описания,1,Dist COLDFIRE,Arturia,"Overdrive, distortion и fuzz",D · ручки по описанию,8,https://www.arturia.com/products/software-effects/dist-coldfire/,auto-arturia-dist-coldfire
-S1 · ручки из описания,2,Dist OPAMP-21,Arturia,"Overdrive, distortion и fuzz",D · ручки по описанию,7,https://www.arturia.com/products/software-effects/dist-opamp-21/,auto-arturia-dist-opamp-21
-S1 · ручки из описания,2,Dist TUBE-CULTURE,Arturia,"Overdrive, distortion и fuzz",D · ручки по описанию,7,https://www.arturia.com/products/software-effects/dist-tube-culture/,auto-arturia-dist-tube-culture
+S1 · ручки из описания,1,Dist OPAMP-21,Arturia,"Overdrive, distortion и fuzz",D · ручки по описанию,7,https://www.arturia.com/products/software-effects/dist-opamp-21/,auto-arturia-dist-opamp-21
+S1 · ручки из описания,1,Dist TUBE-CULTURE,Arturia,"Overdrive, distortion и fuzz",D · ручки по описанию,7,https://www.arturia.com/products/software-effects/dist-tube-culture/,auto-arturia-dist-tube-culture
 S1 · ручки из описания,2,Efx AMBIENT,Arturia,Creative и granular spaces,D · ручки по описанию,6,https://www.arturia.com/products/software-effects/efx-ambient/,auto-arturia-efx-ambient
 S1 · ручки из описания,2,Efx FRAGMENTS,Arturia,"Spectral, granular и glitch",D · ручки по описанию,7,https://www.arturia.com/products/software-effects/efx-fragments/,auto-arturia-efx-fragments
 S1 · ручки из описания,2,Efx MOTIONS,Arturia,Modular и multi-FX,D · ручки по описанию,7,https://www.arturia.com/products/software-effects/efx-motions/,auto-arturia-efx-motions
@@ -210,17 +207,14 @@ S1 · ручки из описания,5,TBPAMeter,TBProAudio,"Reference, loudne
 S1 · ручки из описания,5,TBPAMove,TBProAudio,"Tremolo, autopan и rhythmic movement",D · ручки по описанию,4,https://www.tbproaudio.de/products/tbpamove,auto-tbproaudio-tbpamove
 S1 · ручки из описания,5,TBPAVolume,TBProAudio,Workflow и session utilities,D · ручки по описанию,2,https://www.tbproaudio.de/products/tbpavolume,auto-tbproaudio-tbpavolume
 S1 · ручки из описания,5,Toontrack Audio Sender,Toontrack,Workflow и session utilities,D · ручки по описанию,4,https://www.toontrack.com/product/audio-sender/,auto-toontrack-toontrack-audio-sender
-S1 · ручки из описания,5,Correlometer,Voxengo,"Reference, loudness и spectrum",D · ручки по описанию,3,https://www.voxengo.com/product/correlometer/,auto-voxengo-correlometer
-S1 · ручки из описания,5,Crunchessor,Voxengo,Чистые и универсальные компрессоры,D · ручки по описанию,5,https://www.voxengo.com/product/crunchessor/,auto-voxengo-crunchessor
-S1 · ручки из описания,5,CurveEQ,Voxengo,Linear-phase и mastering EQ,D · ручки по описанию,5,https://www.voxengo.com/product/curveeq/,auto-voxengo-curveeq
 S1 · ручки из описания,5,Deft Compressor,Voxengo,VCA и bus-компрессоры,D · ручки по описанию,5,https://www.voxengo.com/product/deftcompressor/,auto-voxengo-deft-compressor
 S1 · ручки из описания,5,Drumformer,Voxengo,Multiband и spectral dynamics,D · ручки по описанию,5,https://www.voxengo.com/product/drumformer/,auto-voxengo-drumformer
 S1 · ручки из описания,5,EBusLim,Voxengo,Brickwall limiters,D · ручки по описанию,3,https://www.voxengo.com/product/ebuslim/,auto-voxengo-ebuslim
 S1 · ручки из описания,5,GlissEQ,Voxengo,Чистый parametric и dynamic EQ,D · ручки по описанию,5,https://www.voxengo.com/product/glisseq/,auto-voxengo-glisseq
 S1 · ручки из описания,5,HarmoniEQ,Voxengo,"Shelving, BAX и broad tone",D · ручки по описанию,5,https://www.voxengo.com/product/harmonieq/,auto-voxengo-harmonieq
-S1 · ручки из описания,6,Latency Delay,Voxengo,Phase и time alignment,D · ручки по описанию,4,https://www.voxengo.com/product/latencydelay/,auto-voxengo-latency-delay
-S1 · ручки из описания,6,LF Max Punch,Voxengo,"Kick, bass и body processors",D · ручки по описанию,4,https://www.voxengo.com/product/lfmaxpunch/,auto-voxengo-lf-max-punch
-S1 · ручки из описания,6,Marquis Compressor,Voxengo,Чистые и универсальные компрессоры,D · ручки по описанию,4,https://www.voxengo.com/product/marquiscompressor/,auto-voxengo-marquis-compressor
+S1 · ручки из описания,5,Latency Delay,Voxengo,Phase и time alignment,D · ручки по описанию,4,https://www.voxengo.com/product/latencydelay/,auto-voxengo-latency-delay
+S1 · ручки из описания,5,LF Max Punch,Voxengo,"Kick, bass и body processors",D · ручки по описанию,4,https://www.voxengo.com/product/lfmaxpunch/,auto-voxengo-lf-max-punch
+S1 · ручки из описания,5,Marquis Compressor,Voxengo,Чистые и универсальные компрессоры,D · ручки по описанию,4,https://www.voxengo.com/product/marquiscompressor/,auto-voxengo-marquis-compressor
 S1 · ручки из описания,6,Marvel GEQ,Voxengo,Чистый parametric и dynamic EQ,D · ручки по описанию,4,https://www.voxengo.com/product/marvelgeq/,auto-voxengo-marvel-geq
 S1 · ручки из описания,6,MSED,Voxengo,"M/S, stereo matrix и mono control",D · ручки по описанию,5,https://www.voxengo.com/product/msed/,auto-voxengo-msed
 S1 · ручки из описания,6,OldSkoolVerb,Voxengo,Algorithmic reverbs,D · ручки по описанию,4,https://www.voxengo.com/product/oldskoolverb/,auto-voxengo-oldskoolverb
@@ -243,9 +237,9 @@ S1 · ручки из описания,6,Stereo Touch,Voxengo,Doubling и wideni
 S1 · ручки из описания,6,Tempo Delay,Voxengo,Универсальные и character delays,D · ручки по описанию,5,https://www.voxengo.com/product/tempodelay/,auto-voxengo-tempo-delay
 S1 · ручки из описания,6,TEQ-421,Voxengo,"Shelving, BAX и broad tone",D · ручки по описанию,4,https://www.voxengo.com/product/teq421/,auto-voxengo-teq-421
 S1 · ручки из описания,6,TransGainer,Voxengo,Broadband transient shaping,D · ручки по описанию,5,https://www.voxengo.com/product/transgainer/,auto-voxengo-transgainer
-S1 · ручки из описания,7,Tube Amp,Voxengo,"Clean, crunch и boutique guitar amps",D · ручки по описанию,5,https://www.voxengo.com/product/tubeamp/,auto-voxengo-tube-amp
-S1 · ручки из описания,7,VariSaturator,Voxengo,"Overdrive, distortion и fuzz",D · ручки по описанию,4,https://www.voxengo.com/product/varisaturator/,auto-voxengo-varisaturator
-S1 · ручки из описания,7,Voxformer,Voxengo,Vocal chains,D · ручки по описанию,5,https://www.voxengo.com/product/voxformer/,auto-voxengo-voxformer
+S1 · ручки из описания,6,Tube Amp,Voxengo,"Clean, crunch и boutique guitar amps",D · ручки по описанию,5,https://www.voxengo.com/product/tubeamp/,auto-voxengo-tube-amp
+S1 · ручки из описания,6,VariSaturator,Voxengo,"Overdrive, distortion и fuzz",D · ручки по описанию,4,https://www.voxengo.com/product/varisaturator/,auto-voxengo-varisaturator
+S1 · ручки из описания,6,Voxformer,Voxengo,Vocal chains,D · ручки по описанию,5,https://www.voxengo.com/product/voxformer/,auto-voxengo-voxformer
 S1 · ручки из описания,7,Warmifier,Voxengo,Tube и transformer saturation,D · ручки по описанию,4,https://www.voxengo.com/product/warmifier/,auto-voxengo-warmifier
 S1 · ручки из описания,7,Water Chorus,Voxengo,"Chorus, flanger и phaser",D · ручки по описанию,5,https://www.voxengo.com/product/waterchorus/,auto-voxengo-water-chorus
 S1 · ручки из описания,7,Serum 2 FX,Xfer Records,Modular и multi-FX,D · ручки по описанию,6,https://xferrecords.com/products/serum-2,auto-xfer-records-serum-2-fx
@@ -268,9 +262,9 @@ S2 · Plugin Alliance (укрупнённые ручки),7,Lindell 902 De-esser
 S2 · Plugin Alliance (укрупнённые ручки),7,SPL Attacker Plus,Plugin Alliance,Broadband transient shaping,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/attacker-plus,auto-plugin-alliance-spl-attacker-plus
 S2 · Plugin Alliance (укрупнённые ручки),7,Unfiltered Audio Bass Mint,Plugin Alliance,Subharmonic и psychoacoustic bass,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bass-mint,auto-plugin-alliance-unfiltered-audio-bass-mint
 S2 · Plugin Alliance (укрупнённые ручки),7,Swivel Audio BDE,Plugin Alliance,"Overdrive, distortion и fuzz",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bde,auto-plugin-alliance-swivel-audio-bde
-S2 · Plugin Alliance (укрупнённые ручки),8,NEOLD BIG AL,Plugin Alliance,Harmonic enhancers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/big-al,auto-plugin-alliance-neold-big-al
-S2 · Plugin Alliance (укрупнённые ручки),8,bx_masterdesk Pro,Plugin Alliance,Bus и mastering finishers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/brainworx-bx_masterdesk-pro,auto-plugin-alliance-bx-masterdesk-pro
-S2 · Plugin Alliance (укрупнённые ручки),8,bx_pulsar,Plugin Alliance,Универсальные и character delays,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/brainworx-bx_pulsar,auto-plugin-alliance-bx-pulsar
+S2 · Plugin Alliance (укрупнённые ручки),7,NEOLD BIG AL,Plugin Alliance,Harmonic enhancers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/big-al,auto-plugin-alliance-neold-big-al
+S2 · Plugin Alliance (укрупнённые ручки),7,bx_masterdesk Pro,Plugin Alliance,Bus и mastering finishers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/brainworx-bx_masterdesk-pro,auto-plugin-alliance-bx-masterdesk-pro
+S2 · Plugin Alliance (укрупнённые ручки),7,bx_pulsar,Plugin Alliance,Универсальные и character delays,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/brainworx-bx_pulsar,auto-plugin-alliance-bx-pulsar
 S2 · Plugin Alliance (укрупнённые ручки),8,bx_2098 EQ,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_2098-eq,auto-plugin-alliance-bx-2098-eq
 S2 · Plugin Alliance (укрупнённые ручки),8,bx_aura,Plugin Alliance,Creative и granular spaces,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_aura,auto-plugin-alliance-bx-aura
 S2 · Plugin Alliance (укрупнённые ручки),8,bx_bassdude,Plugin Alliance,"Bass amps, DI и multiband rigs",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_bassdude,auto-plugin-alliance-bx-bassdude
@@ -293,9 +287,9 @@ S2 · Plugin Alliance (укрупнённые ручки),8,bx_glue,Plugin Allia
 S2 · Plugin Alliance (укрупнённые ручки),8,bx_hybrid V2,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_hybrid-v2,auto-plugin-alliance-bx-hybrid-v2
 S2 · Plugin Alliance (укрупнённые ручки),8,bx_hybrid V2 mix,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_hybrid-v2,auto-plugin-alliance-bx-hybrid-v2-mix
 S2 · Plugin Alliance (укрупнённые ручки),8,bx_limiter True Peak,Plugin Alliance,Brickwall limiters,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_limiter-true-peak,auto-plugin-alliance-bx-limiter-true-peak
-S2 · Plugin Alliance (укрупнённые ручки),9,bx_masterdesk,Plugin Alliance,Bus и mastering finishers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_masterdesk,auto-plugin-alliance-bx-masterdesk
-S2 · Plugin Alliance (укрупнённые ручки),9,bx_masterdesk True Peak,Plugin Alliance,Bus и mastering finishers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_masterdesk-true-peak,auto-plugin-alliance-bx-masterdesk-true-peak
-S2 · Plugin Alliance (укрупнённые ручки),9,bx_megadual,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_megadual,auto-plugin-alliance-bx-megadual
+S2 · Plugin Alliance (укрупнённые ручки),8,bx_masterdesk,Plugin Alliance,Bus и mastering finishers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_masterdesk,auto-plugin-alliance-bx-masterdesk
+S2 · Plugin Alliance (укрупнённые ручки),8,bx_masterdesk True Peak,Plugin Alliance,Bus и mastering finishers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_masterdesk-true-peak,auto-plugin-alliance-bx-masterdesk-true-peak
+S2 · Plugin Alliance (укрупнённые ручки),8,bx_megadual,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_megadual,auto-plugin-alliance-bx-megadual
 S2 · Plugin Alliance (укрупнённые ручки),9,bx_megasingle,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_megasingle,auto-plugin-alliance-bx-megasingle
 S2 · Plugin Alliance (укрупнённые ручки),9,bx_metal2,Plugin Alliance,"Overdrive, distortion и fuzz",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_metal2,auto-plugin-alliance-bx-metal2
 S2 · Plugin Alliance (укрупнённые ручки),9,bx_meter,Plugin Alliance,"Reference, loudness и spectrum",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/bx_meter,auto-plugin-alliance-bx-meter
@@ -318,9 +312,9 @@ S2 · Plugin Alliance (укрупнённые ручки),9,Swivel Audio Click B
 S2 · Plugin Alliance (укрупнённые ручки),9,SPL De-Esser Dual-Band,Plugin Alliance,De-essers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/de-esser-collection,auto-plugin-alliance-spl-de-esser-dual-band
 S2 · Plugin Alliance (укрупнённые ручки),9,SPL De-Verb Plus,Plugin Alliance,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/de-verb-plus,auto-plugin-alliance-spl-de-verb-plus
 S2 · Plugin Alliance (укрупнённые ручки),9,Unfiltered Audio Dent 2,Plugin Alliance,Modular и multi-FX,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/dent-2,auto-plugin-alliance-unfiltered-audio-dent-2
-S2 · Plugin Alliance (укрупнённые ручки),10,SPL DrumXchanger,Plugin Alliance,Workflow и session utilities,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/drumxchanger,auto-plugin-alliance-spl-drumxchanger
-S2 · Plugin Alliance (укрупнённые ручки),10,Friedman DS40,Plugin Alliance,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/ds-40,auto-plugin-alliance-friedman-ds40
-S2 · Plugin Alliance (укрупнённые ручки),10,Pro Audio DSP DSM V3,Plugin Alliance,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/dsm-v3,auto-plugin-alliance-pro-audio-dsp-dsm-v3
+S2 · Plugin Alliance (укрупнённые ручки),9,SPL DrumXchanger,Plugin Alliance,Workflow и session utilities,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/drumxchanger,auto-plugin-alliance-spl-drumxchanger
+S2 · Plugin Alliance (укрупнённые ручки),9,Friedman DS40,Plugin Alliance,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.plugin-alliance.com/products/ds-40,auto-plugin-alliance-friedman-ds40
+S2 · Plugin Alliance (укрупнённые ручки),9,Pro Audio DSP DSM V3,Plugin Alliance,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/dsm-v3,auto-plugin-alliance-pro-audio-dsp-dsm-v3
 S2 · Plugin Alliance (укрупнённые ручки),10,ENGL E765 RT,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/e765-rt,auto-plugin-alliance-engl-e765-rt
 S2 · Plugin Alliance (укрупнённые ручки),10,elysia alpha compressor V2,Plugin Alliance,VCA и bus-компрессоры,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/elysia-alpha-compressor-v2,auto-plugin-alliance-elysia-alpha-compressor-v2
 S2 · Plugin Alliance (укрупнённые ручки),10,elysia alpha master,Plugin Alliance,VCA и bus-компрессоры,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/elysia-alpha-compressor-v2,auto-plugin-alliance-elysia-alpha-master
@@ -343,9 +337,9 @@ S2 · Plugin Alliance (укрупнённые ручки),10,Unfiltered Audio lo
 S2 · Plugin Alliance (укрупнённые ручки),10,SPL Machine Head,Plugin Alliance,Tape machine,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/machine-head,auto-plugin-alliance-spl-machine-head
 S2 · Plugin Alliance (укрупнённые ручки),10,Maag MAGNUM-K,Plugin Alliance,Opto-компрессоры,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/magnum-k,auto-plugin-alliance-maag-magnum-k
 S2 · Plugin Alliance (укрупнённые ручки),10,Shadow Hills Class A Mastering Comp,Plugin Alliance,VCA и bus-компрессоры,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/mastering-compressor-class-a,auto-plugin-alliance-shadow-hills-class-a-mastering-comp
-S2 · Plugin Alliance (укрупнённые ручки),11,SPL Mo-Verb Plus,Plugin Alliance,Broadband transient shaping,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/mo-verb-plus,auto-plugin-alliance-spl-mo-verb-plus
-S2 · Plugin Alliance (укрупнённые ручки),11,elysia museq Master,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/museq,auto-plugin-alliance-elysia-museq-master
-S2 · Plugin Alliance (укрупнённые ручки),11,elysia museq Mix,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/museq,auto-plugin-alliance-elysia-museq-mix
+S2 · Plugin Alliance (укрупнённые ручки),10,SPL Mo-Verb Plus,Plugin Alliance,Broadband transient shaping,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/mo-verb-plus,auto-plugin-alliance-spl-mo-verb-plus
+S2 · Plugin Alliance (укрупнённые ручки),10,elysia museq Master,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/museq,auto-plugin-alliance-elysia-museq-master
+S2 · Plugin Alliance (укрупнённые ручки),10,elysia museq Mix,Plugin Alliance,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/museq,auto-plugin-alliance-elysia-museq-mix
 S2 · Plugin Alliance (укрупнённые ручки),11,Unfiltered Audio Needlepoint,Plugin Alliance,Harmonic enhancers,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/needlepoint,auto-plugin-alliance-unfiltered-audio-needlepoint
 S2 · Plugin Alliance (укрупнённые ручки),11,elysia niveau filter,Plugin Alliance,Фильтры и resonators,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/niveau-filter,auto-plugin-alliance-elysia-niveau-filter
 S2 · Plugin Alliance (укрупнённые ручки),11,NEOLD OLDTIMER,Plugin Alliance,Универсальные и character delays,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/oldtimer,auto-plugin-alliance-neold-oldtimer
@@ -368,9 +362,9 @@ S2 · Plugin Alliance (укрупнённые ручки),11,fiedler audio stage
 S2 · Plugin Alliance (укрупнённые ручки),11,Unfiltered Audio Tails,Plugin Alliance,Creative и granular spaces,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/tails,auto-plugin-alliance-unfiltered-audio-tails
 S2 · Plugin Alliance (укрупнённые ручки),11,DS Tantra 2,Plugin Alliance,Modular и multi-FX,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/tantra-2,auto-plugin-alliance-ds-tantra-2
 S2 · Plugin Alliance (укрупнённые ручки),11,Kiive Tape Face,Plugin Alliance,Tape machine,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/tape-face,auto-plugin-alliance-kiive-tape-face
-S2 · Plugin Alliance (укрупнённые ручки),12,Lindell TE-100,Plugin Alliance,Pultec и passive EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/te-100,auto-plugin-alliance-lindell-te-100
-S2 · Plugin Alliance (укрупнённые ручки),12,THE OVEN,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/the-oven,auto-plugin-alliance-the-oven
-S2 · Plugin Alliance (укрупнённые ручки),12,Fuchs Train II,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/train-ii,auto-plugin-alliance-fuchs-train-ii
+S2 · Plugin Alliance (укрупнённые ручки),11,Lindell TE-100,Plugin Alliance,Pultec и passive EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/te-100,auto-plugin-alliance-lindell-te-100
+S2 · Plugin Alliance (укрупнённые ручки),11,THE OVEN,Plugin Alliance,Tube и transformer saturation,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/the-oven,auto-plugin-alliance-the-oven
+S2 · Plugin Alliance (укрупнённые ручки),11,Fuchs Train II,Plugin Alliance,High-gain guitar amps и suites,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/train-ii,auto-plugin-alliance-fuchs-train-ii
 S2 · Plugin Alliance (укрупнённые ручки),12,TBTECH Trinity Shaper,Plugin Alliance,Frequency-dependent transient shaping,C · ручки укрупнены,6,https://www.plugin-alliance.com/products/trinity-shaper,auto-plugin-alliance-tbtech-trinity-shaper
 S2 · Plugin Alliance (укрупнённые ручки),12,NEOLD U17,Plugin Alliance,Diode-bridge и vintage compression,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/u17,auto-plugin-alliance-neold-u17
 S2 · Plugin Alliance (укрупнённые ручки),12,NEOLD V76U73,Plugin Alliance,Pultec и passive EQ,C · ручки укрупнены,4,https://www.plugin-alliance.com/products/v76u73,auto-plugin-alliance-neold-v76u73
@@ -394,8 +388,8 @@ S2 · Waves (укрупнённые ручки),12,IDR360 5.0,Waves,Workflow и 
 S2 · Waves (укрупнённые ручки),12,IDR360 5.1,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/idr360-bit-re-quantizer.pdf,auto-waves-idr360-5-1
 S2 · Waves (укрупнённые ручки),12,L360 5.0,Waves,Multiband maximizers,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/l360-surround-limiter.pdf,auto-waves-l360-5-0
 S2 · Waves (укрупнённые ручки),12,L360 5.1,Waves,Multiband maximizers,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/l360-surround-limiter.pdf,auto-waves-l360-5-1
-S2 · Waves (укрупнённые ручки),13,LFE360 5.1,Waves,Subharmonic и psychoacoustic bass,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/lfe360-low-pass-filter.pdf,auto-waves-lfe360-5-1
-S2 · Waves (укрупнённые ручки),13,LFE360 Mono,Waves,Subharmonic и psychoacoustic bass,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/lfe360-low-pass-filter.pdf,auto-waves-lfe360-mono
+S2 · Waves (укрупнённые ручки),12,LFE360 5.1,Waves,Subharmonic и psychoacoustic bass,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/lfe360-low-pass-filter.pdf,auto-waves-lfe360-5-1
+S2 · Waves (укрупнённые ручки),12,LFE360 Mono,Waves,Subharmonic и psychoacoustic bass,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/lfe360-low-pass-filter.pdf,auto-waves-lfe360-mono
 S2 · Waves (укрупнённые ручки),13,Magma Lil Tube Mono,Waves,Tube и transformer saturation,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/lil-tube.pdf,auto-waves-magma-lil-tube-mono
 S2 · Waves (укрупнённые ручки),13,Magma Lil Tube Stereo,Waves,Tube и transformer saturation,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/lil-tube.pdf,auto-waves-magma-lil-tube-stereo
 S2 · Waves (укрупнённые ручки),13,Magma Springs Mono,Waves,Spring reverbs,C · ручки укрупнены,4,https://assets.wavescdn.com/pdf/plugins/magma-springs.pdf,auto-waves-magma-springs-mono
@@ -444,22 +438,10 @@ S2 · Waves (укрупнённые ручки),14,Waves Center,Waves,"M/S, ster
 S2 · Waves (укрупнённые ручки),14,Waves CLA-2A,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,waves-cla-2a
 S2 · Waves (укрупнённые ручки),14,Waves CLA-3A,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-3a-compressor-limiter,waves-cla-3a
 S2 · Waves (укрупнённые ручки),14,Waves CLA-76 Black / Blue,Waves,FET-компрессоры,B · ручки детальные,6,https://www.waves.com/plugins/cla-76-compressor-limiter,waves-cla-76-black-blue
-S2 · Waves (укрупнённые ручки),14,Clarity Vx Mono,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-mono
-S2 · Waves (укрупнённые ручки),14,Clarity Vx Pro Mono,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-pro-mono
-S2 · Waves (укрупнённые ручки),14,Clarity Vx Pro Stereo,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-pro-stereo
-S2 · Waves (укрупнённые ручки),14,Clarity Vx Stereo,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-stereo
 S2 · Waves (укрупнённые ручки),14,Waves Clarity Vx,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,waves-clarity-vx
-S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-mono
-S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Pro Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-pro-mono
-S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Pro Stereo,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-pro-stereo
-S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Stereo,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-stereo
-S2 · Waves (укрупнённые ручки),15,Waves Clarity Vx DeReverb,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/clarity-vx-dereverb,waves-clarity-vx-dereverb
-S2 · Waves (укрупнённые ручки),15,Saphira Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-mono
-S2 · Waves (укрупнённые ручки),15,Saphira Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-stereo
-S2 · Waves (укрупнённые ручки),15,Curves AQ Live Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-mono
-S2 · Waves (укрупнённые ручки),15,Curves AQ Live Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-stereo
-S2 · Waves (укрупнённые ручки),15,Curves AQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-mono
-S2 · Waves (укрупнённые ручки),15,Curves AQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-stereo
+S2 · Waves (укрупнённые ручки),14,Waves Clarity Vx DeReverb,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/clarity-vx-dereverb,waves-clarity-vx-dereverb
+S2 · Waves (укрупнённые ручки),14,Saphira Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-mono
+S2 · Waves (укрупнённые ручки),14,Saphira Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-stereo
 S2 · Waves (укрупнённые ручки),15,Curves Equator Live Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-live-mono
 S2 · Waves (укрупнённые ручки),15,Curves Equator Live Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-live-stereo
 S2 · Waves (укрупнённые ручки),15,Curves Equator Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-mono
@@ -476,15 +458,15 @@ S2 · Waves (укрупнённые ручки),15,Waves DeBreath,Waves,"Noise, 
 S2 · Waves (укрупнённые ручки),15,DeEsser Mono,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,auto-waves-deesser-mono
 S2 · Waves (укрупнённые ручки),15,DeEsser Stereo,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,auto-waves-deesser-stereo
 S2 · Waves (укрупнённые ручки),15,Waves DeEsser,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,waves-deesser
-S2 · Waves (укрупнённые ручки),16,Doppler Mono/Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-mono-stereo
-S2 · Waves (укрупнённые ручки),16,Doppler Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-stereo
-S2 · Waves (укрупнённые ручки),16,Doubler2 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono
-S2 · Waves (укрупнённые ручки),16,Doubler2 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono-stereo
-S2 · Waves (укрупнённые ручки),16,Doubler2 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-stereo
-S2 · Waves (укрупнённые ручки),16,Doubler4 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono
-S2 · Waves (укрупнённые ручки),16,Doubler4 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono-stereo
-S2 · Waves (укрупнённые ручки),16,Doubler4 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-stereo
-S2 · Waves (укрупнённые ручки),16,Waves Doubler,Waves,Doubling и widening,C · ручки укрупнены,6,https://www.waves.com/plugins/doubler,waves-doubler
+S2 · Waves (укрупнённые ручки),15,Doppler Mono/Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-mono-stereo
+S2 · Waves (укрупнённые ручки),15,Doppler Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-stereo
+S2 · Waves (укрупнённые ручки),15,Doubler2 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono
+S2 · Waves (укрупнённые ручки),15,Doubler2 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono-stereo
+S2 · Waves (укрупнённые ручки),15,Doubler2 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-stereo
+S2 · Waves (укрупнённые ручки),15,Doubler4 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono
+S2 · Waves (укрупнённые ручки),15,Doubler4 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono-stereo
+S2 · Waves (укрупнённые ручки),15,Doubler4 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-stereo
+S2 · Waves (укрупнённые ручки),15,Waves Doubler,Waves,Doubling и widening,C · ручки укрупнены,6,https://www.waves.com/plugins/doubler,waves-doubler
 S2 · Waves (укрупнённые ручки),16,EKramer BA Mono,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-bass-channel,auto-waves-ekramer-ba-mono
 S2 · Waves (укрупнённые ручки),16,EKramer BA Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-bass-channel,auto-waves-ekramer-ba-stereo
 S2 · Waves (укрупнённые ручки),16,Eddie Kramer Bass Channel,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-bass-channel,eddie-kramer-bass-channel
@@ -502,14 +484,14 @@ S2 · Waves (укрупнённые ручки),16,Eddie Kramer Vocal Channel,Wa
 S2 · Waves (укрупнённые ручки),16,Waves Element 2.0,Waves,Synthesizers,C · ручки укрупнены,7,https://www.waves.com/plugins/element,waves-element-2-0
 S2 · Waves (укрупнённые ручки),16,EMO-D5 Mono,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-d5-dynamics,auto-waves-emo-d5-mono
 S2 · Waves (укрупнённые ручки),16,EMO-D5 Stereo,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-d5-dynamics,auto-waves-emo-d5-stereo
-S2 · Waves (укрупнённые ручки),17,EMO-F2 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-mono
-S2 · Waves (укрупнённые ручки),17,EMO-F2 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-stereo
-S2 · Waves (укрупнённые ручки),17,EMO-Generator Mono,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-mono
-S2 · Waves (укрупнённые ручки),17,EMO-Generator Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-stereo
-S2 · Waves (укрупнённые ручки),17,EMO-Q4 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-mono
-S2 · Waves (укрупнённые ручки),17,EMO-Q4 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-stereo
-S2 · Waves (укрупнённые ручки),17,Enigma Mono/Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-mono-stereo
-S2 · Waves (укрупнённые ручки),17,Enigma Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-stereo
+S2 · Waves (укрупнённые ручки),16,EMO-F2 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-mono
+S2 · Waves (укрупнённые ручки),16,EMO-F2 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-stereo
+S2 · Waves (укрупнённые ручки),16,EMO-Generator Mono,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-mono
+S2 · Waves (укрупнённые ручки),16,EMO-Generator Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-stereo
+S2 · Waves (укрупнённые ручки),16,EMO-Q4 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-mono
+S2 · Waves (укрупнённые ручки),16,EMO-Q4 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-stereo
+S2 · Waves (укрупнённые ручки),16,Enigma Mono/Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-mono-stereo
+S2 · Waves (укрупнённые ручки),16,Enigma Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-stereo
 S2 · Waves (укрупнённые ручки),17,F6 Mono,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,4,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,auto-waves-f6-mono
 S2 · Waves (укрупнённые ручки),17,F6 Stereo,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,4,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,auto-waves-f6-stereo
 S2 · Waves (укрупнённые ручки),17,F6-RTA Mono,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,4,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,auto-waves-f6-rta-mono
@@ -528,13 +510,13 @@ S2 · Waves (укрупнённые ручки),17,GW PianoCentric Mono,Waves,In
 S2 · Waves (укрупнённые ручки),17,GW PianoCentric Mono/Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-mono-stereo
 S2 · Waves (укрупнённые ручки),17,GW PianoCentric Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-stereo
 S2 · Waves (укрупнённые ручки),17,Greg Wells PianoCentric,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-pianocentric,greg-wells-pianocentric
-S2 · Waves (укрупнённые ручки),18,GW ToneCentric Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-mono
-S2 · Waves (укрупнённые ручки),18,GW ToneCentric Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-stereo
-S2 · Waves (укрупнённые ручки),18,Greg Wells ToneCentric,Waves,Harmonic enhancers,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-tonecentric,greg-wells-tonecentric
-S2 · Waves (укрупнённые ручки),18,GW VoiceCentric Mono,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono
-S2 · Waves (укрупнённые ручки),18,GW VoiceCentric Mono/Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono-stereo
-S2 · Waves (укрупнённые ручки),18,GW VoiceCentric Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-stereo
-S2 · Waves (укрупнённые ручки),18,Greg Wells VoiceCentric,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-voicecentric,greg-wells-voicecentric
+S2 · Waves (укрупнённые ручки),17,GW ToneCentric Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-mono
+S2 · Waves (укрупнённые ручки),17,GW ToneCentric Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-stereo
+S2 · Waves (укрупнённые ручки),17,Greg Wells ToneCentric,Waves,Harmonic enhancers,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-tonecentric,greg-wells-tonecentric
+S2 · Waves (укрупнённые ручки),17,GW VoiceCentric Mono,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono
+S2 · Waves (укрупнённые ручки),17,GW VoiceCentric Mono/Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono-stereo
+S2 · Waves (укрупнённые ручки),17,GW VoiceCentric Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-stereo
+S2 · Waves (укрупнённые ручки),17,Greg Wells VoiceCentric,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-voicecentric,greg-wells-voicecentric
 S2 · Waves (укрупнённые ручки),18,GTR Solo Tool Rack Mono/Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr-solo,auto-waves-gtr-solo-tool-rack-mono-stereo
 S2 · Waves (укрупнённые ручки),18,GTR Solo Tool Rack Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr-solo,auto-waves-gtr-solo-tool-rack-stereo
 S2 · Waves (укрупнённые ручки),18,GTR Amp 2Cab Mono,Waves,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-amps,auto-waves-gtr-amp-2cab-mono
@@ -553,13 +535,13 @@ S2 · Waves (укрупнённые ручки),18,GTR Stomp 6 Stereo,Waves,"Ped
 S2 · Waves (укрупнённые ручки),18,GTR Tool Rack Mono/Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-toolrack,auto-waves-gtr-tool-rack-mono-stereo
 S2 · Waves (укрупнённые ручки),18,GTR Tool Rack Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-toolrack,auto-waves-gtr-tool-rack-stereo
 S2 · Waves (укрупнённые ручки),18,GTR Tuner Mono,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-tuner,auto-waves-gtr-tuner-mono
-S2 · Waves (укрупнённые ручки),19,H-Comp Mono,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-mono
-S2 · Waves (укрупнённые ручки),19,H-Comp Stereo,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-stereo
-S2 · Waves (укрупнённые ручки),19,Waves H-Comp,Waves,Чистые и универсальные компрессоры,B · ручки детальные,5,https://www.waves.com/plugins/h-comp-hybrid-compressor,waves-h-comp
-S2 · Waves (укрупнённые ручки),19,H-Delay Mono,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono
-S2 · Waves (укрупнённые ручки),19,H-Delay Mono/Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono-stereo
-S2 · Waves (укрупнённые ручки),19,H-Delay Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-stereo
-S2 · Waves (укрупнённые ручки),19,Waves H-Delay,Waves,Универсальные и character delays,B · ручки детальные,6,https://www.waves.com/plugins/h-delay-hybrid-delay,waves-h-delay
+S2 · Waves (укрупнённые ручки),18,H-Comp Mono,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-mono
+S2 · Waves (укрупнённые ручки),18,H-Comp Stereo,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-stereo
+S2 · Waves (укрупнённые ручки),18,Waves H-Comp,Waves,Чистые и универсальные компрессоры,B · ручки детальные,5,https://www.waves.com/plugins/h-comp-hybrid-compressor,waves-h-comp
+S2 · Waves (укрупнённые ручки),18,H-Delay Mono,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono
+S2 · Waves (укрупнённые ручки),18,H-Delay Mono/Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono-stereo
+S2 · Waves (укрупнённые ручки),18,H-Delay Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-stereo
+S2 · Waves (укрупнённые ручки),18,Waves H-Delay,Waves,Универсальные и character delays,B · ручки детальные,6,https://www.waves.com/plugins/h-delay-hybrid-delay,waves-h-delay
 S2 · Waves (укрупнённые ручки),19,H-EQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/h-eq-hybrid-equalizer,auto-waves-h-eq-mono
 S2 · Waves (укрупнённые ручки),19,H-EQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/h-eq-hybrid-equalizer,auto-waves-h-eq-stereo
 S2 · Waves (укрупнённые ручки),19,H-EQ-Light Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/h-eq-hybrid-equalizer,auto-waves-h-eq-light-mono
@@ -583,10 +565,10 @@ S2 · Waves (укрупнённые ручки),19,H-Reverb long Stereo,Waves,Al
 S2 · Waves (укрупнённые ручки),19,H-Reverb long Stereo/5.0,Waves,Algorithmic reverbs,C · ручки укрупнены,4,https://www.waves.com/plugins/h-reverb-hybrid-reverb,auto-waves-h-reverb-long-stereo-5-0
 S2 · Waves (укрупнённые ручки),19,H-Reverb long Stereo/5.1,Waves,Algorithmic reverbs,C · ручки укрупнены,4,https://www.waves.com/plugins/h-reverb-hybrid-reverb,auto-waves-h-reverb-long-stereo-5-1
 S2 · Waves (укрупнённые ручки),19,Waves H-Reverb,Waves,Algorithmic reverbs,C · ручки укрупнены,8,https://www.waves.com/plugins/h-reverb-hybrid-reverb,waves-h-reverb
-S2 · Waves (укрупнённые ручки),20,IDX Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-mono
-S2 · Waves (укрупнённые ручки),20,IDX Intelligent Dynamics Stereo,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-stereo
-S2 · Waves (укрупнённые ручки),20,IDX LIVE Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-mono
-S2 · Waves (укрупнённые ручки),20,IDX LIVE Intelligent Dynamics Stere,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-stere
+S2 · Waves (укрупнённые ручки),19,IDX Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-mono
+S2 · Waves (укрупнённые ручки),19,IDX Intelligent Dynamics Stereo,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-stereo
+S2 · Waves (укрупнённые ручки),19,IDX LIVE Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-mono
+S2 · Waves (укрупнённые ручки),19,IDX LIVE Intelligent Dynamics Stere,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-stere
 S2 · Waves (укрупнённые ручки),20,Immersive Wrapper 5.0,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-5-0
 S2 · Waves (укрупнённые ручки),20,Immersive Wrapper 5.0.2,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-5-0-2
 S2 · Waves (укрупнённые ручки),20,Immersive Wrapper 5.0.4,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-5-0-4
@@ -611,8 +593,8 @@ S2 · Waves (укрупнённые ручки),20,Immersive Wrapper LCR,Waves,W
 S2 · Waves (укрупнённые ручки),20,Immersive Wrapper Mono,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-mono
 S2 · Waves (укрупнённые ручки),20,Immersive Wrapper Quad,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-quad
 S2 · Waves (укрупнённые ручки),20,Immersive Wrapper Stereo,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-stereo
-S2 · Waves (укрупнённые ручки),21,IMPusher Mono,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-mono
-S2 · Waves (укрупнённые ручки),21,IMPusher Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-stereo
+S2 · Waves (укрупнённые ручки),20,IMPusher Mono,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-mono
+S2 · Waves (укрупнённые ручки),20,IMPusher Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-stereo
 S2 · Waves (укрупнённые ручки),21,InPhase LT Live Mono,Waves,Phase и time alignment,B · ручки детальные,4,https://www.waves.com/plugins/inphase,auto-waves-inphase-lt-live-mono
 S2 · Waves (укрупнённые ручки),21,InPhase LT Live Stereo,Waves,Phase и time alignment,B · ручки детальные,4,https://www.waves.com/plugins/inphase,auto-waves-inphase-lt-live-stereo
 S2 · Waves (укрупнённые ручки),21,InPhase LT Mono,Waves,Phase и time alignment,B · ручки детальные,4,https://www.waves.com/plugins/inphase,auto-waves-inphase-lt-mono
@@ -1180,7 +1162,6 @@ S2 · прочие укрупнённые,41,Soundtoys PanMan,Soundtoys,"Tremolo
 S2 · прочие укрупнённые,41,Soundtoys PrimalTap,Soundtoys,"Pitch, granular и lo-fi delays",C · ручки укрупнены,7,https://www.soundtoys.com/product/primaltap/,soundtoys-primaltap
 S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plate и chamber reverbs,C · ручки укрупнены,8,https://www.soundtoys.com/product/superplate/,soundtoys-superplate
 "S3 · детальные ручки, нет блоков",42,Dangerous Compressor,Dangerous Music,VCA и bus-компрессоры,B · ручки детальные,4,,dangerous-compressor
-"S3 · детальные ручки, нет блоков",42,Convolve,Acon Digital,"Convolution, rooms и monitoring spaces",B · ручки детальные,5,https://acondigital.com/help/acoustica8/convolve/,convolve
 "S3 · детальные ручки, нет блоков",42,DeBird,Acon Digital,"Noise, breath и de-reverb",B · ручки детальные,4,https://acondigital.com/help/acoustica8/debird/,debird
 "S3 · детальные ручки, нет блоков",42,DeBleed:Drums,Acon Digital,"Noise, breath и de-reverb",B · ручки детальные,5,https://acondigital.com/help/acoustica8/debleeddrums/,debleed-drums
 "S3 · детальные ручки, нет блоков",42,DeBuzz:Dialogue,Acon Digital,"Noise, breath и de-reverb",B · ручки детальные,4,https://acondigital.com/help/acoustica8/debuzzdialogue/,debuzz-dialogue
@@ -1203,7 +1184,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",42,Multiply 2,Acon Digital,"Chorus, flanger и phaser",B · ручки детальные,10,https://acondigital.com/help/acoustica8/multiply2/,multiply-2
 "S3 · детальные ручки, нет блоков",42,Phono Filter,Acon Digital,Фильтры и resonators,B · ручки детальные,4,https://acondigital.com/help/acoustica8/phonofilter/,phono-filter
 "S3 · детальные ручки, нет блоков",42,Remix,Acon Digital,Stem separation и drum production,B · ручки детальные,4,https://acondigital.com/help/acoustica8/remix/,remix
-"S3 · детальные ручки, нет блоков",43,Remix:Drums,Acon Digital,Stem separation и drum production,B · ручки детальные,5,https://acondigital.com/help/acoustica8/remixdrums/,remix-drums
+"S3 · детальные ручки, нет блоков",42,Remix:Drums,Acon Digital,Stem separation и drum production,B · ручки детальные,5,https://acondigital.com/help/acoustica8/remixdrums/,remix-drums
 "S3 · детальные ручки, нет блоков",43,Link,Acon Digital,Workflow и session utilities,B · ручки детальные,6,https://acondigital.com/help/acoustica8/the-pro-tools-link-tool/,link
 "S3 · детальные ручки, нет блоков",43,Verberate Immersive 2,Acon Digital,Algorithmic reverbs,B · ручки детальные,14,https://acondigital.com/help/acoustica8/verberate2-immersive/,verberate-immersive-2
 "S3 · детальные ручки, нет блоков",43,Verberate 2,Acon Digital,Algorithmic reverbs,B · ручки детальные,14,https://acondigital.com/help/acoustica8/verberate2/,verberate-2
@@ -1228,7 +1209,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",43,Edelweiss '72,Black Rooster Audio,Console channel strips,B · ручки детальные,5,https://blackroosteraudio.com/en/products/edelweiss72,br-edelweiss-72
 "S3 · детальные ручки, нет блоков",43,GA-GT2,Black Rooster Audio,"Clean, crunch и boutique guitar amps",B · ручки детальные,6,https://blackroosteraudio.com/en/products/ga-gt2,br-ga-gt2
 "S3 · детальные ручки, нет блоков",43,KH-COMP1,Black Rooster Audio,Чистые и универсальные компрессоры,B · ручки детальные,7,https://blackroosteraudio.com/en/products/kh-comp1,br-kh-comp1
-"S3 · детальные ручки, нет блоков",44,KH-EQ1,Black Rooster Audio,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://blackroosteraudio.com/en/products/kh-eq1,br-kh-eq1
+"S3 · детальные ручки, нет блоков",43,KH-EQ1,Black Rooster Audio,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://blackroosteraudio.com/en/products/kh-eq1,br-kh-eq1
 "S3 · детальные ручки, нет блоков",44,Magnetite,Black Rooster Audio,Tape machine,B · ручки детальные,6,https://blackroosteraudio.com/en/products/magnetite,br-magnetite
 "S3 · детальные ручки, нет блоков",44,OmniTec-436C,Black Rooster Audio,Vari-mu и tube compression,B · ручки детальные,5,https://blackroosteraudio.com/en/products/omnitec-436c,br-omnitec-436c
 "S3 · детальные ручки, нет блоков",44,OmniTec-67A,Black Rooster Audio,"Console, preamp и analog path",B · ручки детальные,4,https://blackroosteraudio.com/en/products/omnitec-67a,br-omnitec-67a
@@ -1253,7 +1234,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",44,Low Control,Black Salt Audio,"Kick, bass и body processors",B · ручки детальные,7,https://blacksaltaudio.com/low-control,bsa-low-control
 "S3 · детальные ручки, нет блоков",44,Oxygen,Black Salt Audio,"Air, presence и high-frequency tone",B · ручки детальные,6,https://blacksaltaudio.com/oxygen,bsa-oxygen
 "S3 · детальные ручки, нет блоков",44,Reviver,Black Salt Audio,Frequency-dependent transient shaping,B · ручки детальные,7,https://blacksaltaudio.com/reviver,bsa-reviver
-"S3 · детальные ручки, нет блоков",45,Silencer,Black Salt Audio,Gate и expander,B · ручки детальные,8,https://blacksaltaudio.com/silencer,bsa-silencer
+"S3 · детальные ручки, нет блоков",44,Silencer,Black Salt Audio,Gate и expander,B · ручки детальные,8,https://blacksaltaudio.com/silencer,bsa-silencer
 "S3 · детальные ручки, нет блоков",45,TeloFi,Black Salt Audio,Cassette и lo-fi,B · ручки детальные,5,https://blacksaltaudio.com/telofi,bsa-telofi
 "S3 · детальные ручки, нет блоков",45,Telos - Bass,Black Salt Audio,Instrument-specific macros,B · ручки детальные,9,https://blacksaltaudio.com/telos-bass,bsa-telos-bass
 "S3 · детальные ручки, нет блоков",45,Telos - Drums,Black Salt Audio,"Drum, kick и snare macros",B · ручки детальные,11,https://blacksaltaudio.com/telos-drums,bsa-telos-drums
@@ -1278,7 +1259,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",45,iZotope RX De-reverb,iZotope,"Noise, breath и de-reverb",B · ручки детальные,7,https://docs.izotope.com/rx12/en/de-reverb.html,izotope-rx-de-reverb
 "S3 · детальные ручки, нет блоков",45,iZotope RX Dialogue Isolate,iZotope,"Noise, breath и de-reverb",B · ручки детальные,6,https://docs.izotope.com/rx12/en/dialogue-isolate.html,izotope-rx-dialogue-isolate
 "S3 · детальные ручки, нет блоков",45,iZotope RX Guitar De-noise,iZotope,"Noise, breath и de-reverb",B · ручки детальные,7,https://docs.izotope.com/rx12/en/guitar-de-noise.html,izotope-rx-guitar-de-noise
-"S3 · детальные ручки, нет блоков",46,iZotope RX Mouth De-click,iZotope,"Noise, breath и de-reverb",B · ручки детальные,4,https://docs.izotope.com/rx12/en/mouth-de-click.html,izotope-rx-mouth-de-click
+"S3 · детальные ручки, нет блоков",45,iZotope RX Mouth De-click,iZotope,"Noise, breath и de-reverb",B · ручки детальные,4,https://docs.izotope.com/rx12/en/mouth-de-click.html,izotope-rx-mouth-de-click
 "S3 · детальные ручки, нет блоков",46,iZotope RX Music Rebalance,iZotope,Stem separation и drum production,B · ручки детальные,6,https://docs.izotope.com/rx12/en/music-rebalance.html,izotope-rx-music-rebalance
 "S3 · детальные ручки, нет блоков",46,iZotope RX Repair Assistant,iZotope,"Noise, breath и de-reverb",B · ручки детальные,7,https://docs.izotope.com/rx12/en/repair-assistant.html,izotope-rx-repair-assistant
 "S3 · детальные ручки, нет блоков",46,iZotope RX Voice De-noise,iZotope,"Noise, breath и de-reverb",B · ручки детальные,6,https://docs.izotope.com/rx12/en/voice-de-noise.html,izotope-rx-voice-de-noise
@@ -1303,7 +1284,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",46,kHs Ensemble,Kilohearts,"Chorus, flanger и phaser",B · ручки детальные,5,https://kilohearts.com/docs/ensemble,khs-ensemble
 "S3 · детальные ручки, нет блоков",46,kHs Filter,Kilohearts,Фильтры и resonators,B · ручки детальные,5,https://kilohearts.com/docs/filter,khs-filter
 "S3 · детальные ручки, нет блоков",46,kHs Filter Table,Kilohearts,Фильтры и resonators,B · ручки детальные,5,https://kilohearts.com/docs/filter_table,khs-filter-table
-"S3 · детальные ручки, нет блоков",47,kHs Flanger,Kilohearts,"Chorus, flanger и phaser",B · ручки детальные,7,https://kilohearts.com/docs/flanger,khs-flanger
+"S3 · детальные ручки, нет блоков",46,kHs Flanger,Kilohearts,"Chorus, flanger и phaser",B · ручки детальные,7,https://kilohearts.com/docs/flanger,khs-flanger
 "S3 · детальные ручки, нет блоков",47,kHs Formant Filter,Kilohearts,Фильтры и resonators,B · ручки детальные,5,https://kilohearts.com/docs/formant_filter,khs-formant-filter
 "S3 · детальные ручки, нет блоков",47,kHs Frequency Shifter,Kilohearts,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://kilohearts.com/docs/frequency_shifter,khs-frequency-shifter
 "S3 · детальные ручки, нет блоков",47,kHs Gain,Kilohearts,Workflow и session utilities,B · ручки детальные,5,https://kilohearts.com/docs/gain,khs-gain
@@ -1328,7 +1309,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",47,Disperser,Kilohearts,Cinematic и lo-fi transformations,B · ручки детальные,5,https://kilohearts.com/products/disperser,disperser
 "S3 · детальные ручки, нет блоков",47,Faturator,Kilohearts,Tube и transformer saturation,B · ручки детальные,6,https://kilohearts.com/products/faturator,faturator
 "S3 · детальные ручки, нет блоков",47,Slice EQ,Kilohearts,Linear-phase и mastering EQ,B · ручки детальные,6,https://kilohearts.com/products/slice_eq,slice-eq
-"S3 · детальные ручки, нет блоков",48,Snap Heap,Kilohearts,Modular и multi-FX,B · ручки детальные,6,https://kilohearts.com/products/snap_heap,snap-heap
+"S3 · детальные ручки, нет блоков",47,Snap Heap,Kilohearts,Modular и multi-FX,B · ручки детальные,6,https://kilohearts.com/products/snap_heap,snap-heap
 "S3 · детальные ручки, нет блоков",48,Dehumaniser Simple Monsters,Krotos,"Vocal pitch, formant и resynthesis",B · ручки детальные,5,https://krotos.studio/dehumaniser-simple-monsters,dehumaniser-simple-monsters
 "S3 · детальные ручки, нет блоков",48,UltraVox 2,Leapwing Audio,Vocal chains,B · ручки детальные,8,https://leapwingaudio.com/ultravox/,ultravox-2
 "S3 · детальные ручки, нет блоков",48,spiff,oeksound,Broadband transient shaping,B · ручки детальные,8,https://oeksound.com/plugins/spiff/,spiff
@@ -1353,7 +1334,7 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",48,Thaumaturge,Cold Iron Circuitworks,VCA и bus-компрессоры,B · ручки детальные,7,https://www.audioloom.com/cold-iron-circuitworks/thaumaturge,thaumaturge
 "S3 · детальные ручки, нет блоков",48,Thaumaturge Imager,Cold Iron Circuitworks,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://www.audioloom.com/cold-iron-circuitworks/thaumaturge-imager,thaumaturge-imager
 "S3 · детальные ручки, нет блоков",48,The Util,Cr8ive Audio,"M/S, stereo matrix и mono control",B · ручки детальные,6,https://www.audioloom.com/cr8ive-audio/the-util,the-util
-"S3 · детальные ручки, нет блоков",49,Diodrive,DSPTone,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.audioloom.com/dsptone/diodrive,diodrive
+"S3 · детальные ручки, нет блоков",48,Diodrive,DSPTone,"Overdrive, distortion и fuzz",B · ручки детальные,5,https://www.audioloom.com/dsptone/diodrive,diodrive
 "S3 · детальные ручки, нет блоков",49,Super Awesome Drum Gate,Gelbertone Audio,Gate и expander,B · ручки детальные,9,https://www.audioloom.com/gelbertone-audio/super-awesome-drum-gate,super-awesome-drum-gate
 "S3 · детальные ручки, нет блоков",49,GilderVerb,Gilder Audio,Plate и chamber reverbs,B · ручки детальные,6,https://www.audioloom.com/gilder-audio/gilderverb,gilderverb
 "S3 · детальные ручки, нет блоков",49,Genesis,JG Audio,Bus и mastering finishers,B · ручки детальные,4,https://www.audioloom.com/jg-audio/genesis,genesis-jg
@@ -1375,11 +1356,10 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",49,Ultimate Kick,The Ultimate Production,"Drum, kick и snare macros",B · ручки детальные,7,https://www.audioloom.com/the-ultimate-production/ultimate-kick,ultimate-kick
 "S3 · детальные ручки, нет блоков",49,Ultimate Snare,The Ultimate Production,"Drum, kick и snare macros",B · ручки детальные,7,https://www.audioloom.com/the-ultimate-production/ultimate-snare,ultimate-snare
 "S3 · детальные ручки, нет блоков",49,Ultimate Toms,The Ultimate Production,"Drum, kick и snare macros",B · ручки детальные,8,https://www.audioloom.com/the-ultimate-production/ultimate-toms,ultimate-toms
-"S3 · детальные ручки, нет блоков",49,Connector,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,10,https://www.bluecataudio.com/Products/Product_Connector/,connector
 "S3 · детальные ручки, нет блоков",49,DP Meter Pro 4,Blue Cat Audio,"Reference, loudness и spectrum",B · ручки детальные,11,https://www.bluecataudio.com/Products/Product_DPeakMeterPro/,dp-meter-pro-4
 "S3 · детальные ручки, нет блоков",49,Destructor,Blue Cat Audio,"Overdrive, distortion и fuzz",B · ручки детальные,16,https://www.bluecataudio.com/Products/Product_Destructor/,destructor
-"S3 · детальные ручки, нет блоков",50,Dynamics 4,Blue Cat Audio,Чистые и универсальные компрессоры,B · ручки детальные,13,https://www.bluecataudio.com/Products/Product_Dynamics/,dynamics-4
-"S3 · детальные ручки, нет блоков",50,Fader Hub,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,12,https://www.bluecataudio.com/Products/Product_FaderHub/,fader-hub
+"S3 · детальные ручки, нет блоков",49,Dynamics 4,Blue Cat Audio,Чистые и универсальные компрессоры,B · ручки детальные,13,https://www.bluecataudio.com/Products/Product_Dynamics/,dynamics-4
+"S3 · детальные ручки, нет блоков",49,Fader Hub,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,12,https://www.bluecataudio.com/Products/Product_FaderHub/,fader-hub
 "S3 · детальные ручки, нет блоков",50,FreqAnalyst Multi 2,Blue Cat Audio,"Reference, loudness и spectrum",B · ручки детальные,8,https://www.bluecataudio.com/Products/Product_FreqAnalystMulti/,freqanalyst-multi-2
 "S3 · детальные ручки, нет блоков",50,FreqAnalyst Pro 2,Blue Cat Audio,"Reference, loudness и spectrum",B · ручки детальные,9,https://www.bluecataudio.com/Products/Product_FreqAnalystPro/,freqanalyst-pro-2
 "S3 · детальные ручки, нет блоков",50,Hot Tuna,Blue Cat Audio,Workflow и session utilities,B · ручки детальные,6,https://www.bluecataudio.com/Products/Product_HotTuna/,hot-tuna
@@ -1403,8 +1383,8 @@ S2 · прочие укрупнённые,42,Soundtoys SuperPlate,Soundtoys,Plat
 "S3 · детальные ручки, нет блоков",50,StereoScope Pro 2,Blue Cat Audio,Monitoring и translation,B · ручки детальные,7,https://www.bluecataudio.com/Products/Product_StereoScopePro/,stereoscope-pro-2
 "S3 · детальные ручки, нет блоков",50,VX-64 Vocal Strip,Cakewalk,Vocal chains,B · ручки детальные,5,https://www.cakewalk.com/products/vx-64-vocal-strip,vx-64-vocal-strip
 "S3 · детальные ручки, нет блоков",50,elysia alpha compressor,elysia,Precision mastering compression,B · ручки детальные,4,https://www.elysia.com/software/alpha-compressor-plugin/,elysia-alpha-compressor
-"S3 · детальные ручки, нет блоков",51,elysia karacter,elysia,Tube и transformer saturation,B · ручки детальные,4,https://www.elysia.com/software/karacter-plugin/,elysia-karacter
-"S3 · детальные ручки, нет блоков",51,elysia mpressor,elysia,Creative и extreme compression,B · ручки детальные,5,https://www.elysia.com/software/mpressor-plugin/,elysia-mpressor
+"S3 · детальные ручки, нет блоков",50,elysia karacter,elysia,Tube и transformer saturation,B · ручки детальные,4,https://www.elysia.com/software/karacter-plugin/,elysia-karacter
+"S3 · детальные ручки, нет блоков",50,elysia mpressor,elysia,Creative и extreme compression,B · ручки детальные,5,https://www.elysia.com/software/mpressor-plugin/,elysia-mpressor
 "S3 · детальные ручки, нет блоков",51,elysia museq,elysia,Linear-phase и mastering EQ,B · ручки детальные,4,https://www.elysia.com/software/museq-plugin/,elysia-museq
 "S3 · детальные ручки, нет блоков",51,elysia nvelope,elysia,Frequency-dependent transient shaping,B · ручки детальные,5,https://www.elysia.com/software/nvelope-plugin/,elysia-nvelope
 "S3 · детальные ручки, нет блоков",51,FabFilter Micro,FabFilter,Фильтры и resonators,B · ручки детальные,6,https://www.fabfilter.com/products/micro-mini-filter-plug-in,fabfilter-micro
