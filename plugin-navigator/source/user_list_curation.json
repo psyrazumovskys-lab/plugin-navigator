@@ -43667,6 +43667,666 @@
           }
         ]
       }
+    },
+    "DSR": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.blacksaltaudio.com/dsr/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → сайдчейн → снятие по Range → выход.",
+        "structure": [
+          {
+            "block": "Порог",
+            "text": "Threshold."
+          },
+          {
+            "block": "Глубина",
+            "text": "Range."
+          },
+          {
+            "block": "Контроль",
+            "text": "Волна и метр снижения."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Threshold",
+            "role": "Порог",
+            "hear": "Срабатывание по сайдчейну",
+            "start": "До первых «с»",
+            "tooFar": "Слишком низко — режет всё",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Range",
+            "role": "Глубина",
+            "hear": "Предел снятия",
+            "start": "3–6 дБ",
+            "tooFar": "12 дБ — шепелявость",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Waveform Visualizer",
+            "role": "Волна",
+            "hear": "Подсвечивает шипящие",
+            "start": "—",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain Reduction Meter",
+            "role": "Метр",
+            "hear": "Показывает фактическое снижение",
+            "start": "До −6 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на вокал.",
+          "Range 4 дБ.",
+          "Опускать Threshold до первых «с».",
+          "Смотреть метр.",
+          "Проверить на «ш».",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Range 4 дБ, Threshold по шипящим.",
+          "Метр до −6 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "Range 12 дБ",
+            "fix": "Голос шепелявит."
+          },
+          {
+            "text": "Threshold слишком низко",
+            "fix": "Пропадает воздух."
+          }
+        ]
+      }
+    },
+    "Cypress TT-15": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://blackroosteraudio.com/en/products/cypress_tt-15",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Гитара → Gain → Tone → оконечник → Cabinet → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Gain и Tone."
+          },
+          {
+            "block": "Мощность",
+            "text": "Output 7 или 15 Вт."
+          },
+          {
+            "block": "Кабинет",
+            "text": "Cabinet 2x12."
+          },
+          {
+            "block": "Выход",
+            "text": "Volume."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Power",
+            "role": "Питание",
+            "hear": "Включает и обходит обработку",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — сухой сигнал",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Мощность",
+            "hear": "7 ватт (Low) или 15 ватт (High)",
+            "start": "High",
+            "tooFar": "Low — раньше срывается",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Cabinet",
+            "role": "Кабинет",
+            "hear": "Кабинет 2x12 включён или обойдён",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — резкий верх",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "Количество искажения",
+            "start": "10 часов",
+            "tooFar": "Максимум — тяжёлый дисторшн",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tone",
+            "role": "Тон",
+            "hear": "Срез верха",
+            "start": "12 часов",
+            "tooFar": "Минимум — глухо",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Volume",
+            "role": "Громкость",
+            "hear": "Выходной уровень",
+            "start": "По уровню bypass",
+            "tooFar": "Максимум — перегруз оконечника",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на гитарную дорожку.",
+          "Power вкл.",
+          "Cabinet вкл.",
+          "Gain 10 часов.",
+          "Tone 12 часов.",
+          "Volume по уровню bypass."
+        ],
+        "quickStart": [
+          "Gain 10 часов, Tone 12 часов.",
+          "Cabinet вкл."
+        ],
+        "mistakes": [
+          {
+            "text": "Gain на максимум",
+            "fix": "Тон становится рыхлым и шумным."
+          },
+          {
+            "text": "Cabinet выкл.",
+            "fix": "Верх становится резким."
+          }
+        ]
+      }
+    },
+    "DP Meter Pro 4": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.bluecataudio.com/Products/Product_DP_Meter_Pro/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → измерение → индикация → огибающая → MIDI.",
+        "structure": [
+          {
+            "block": "Метры",
+            "text": "Peak, RMS, crest."
+          },
+          {
+            "block": "История",
+            "text": "Гистограмма и окно."
+          },
+          {
+            "block": "Шкалы",
+            "text": "K-System и режим канала."
+          },
+          {
+            "block": "Выход",
+            "text": "Огибающая и MIDI CC."
+          }
+        ],
+        "controls": [
+          {
+            "name": "PEAK METER",
+            "role": "Пик",
+            "hear": "Мгновенный и максимальный уровень",
+            "start": "Смотреть max",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "RMS METER",
+            "role": "RMS",
+            "hear": "Среднеквадратичный уровень",
+            "start": "Сравнивать с пиком",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "CREST FACTOR",
+            "role": "Крест-фактор",
+            "hear": "Разница между пиком и RMS",
+            "start": "6–15 дБ",
+            "tooFar": "Меньше 6 — переспрессовано",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HISTOGRAM TIME",
+            "role": "Окно истории",
+            "hear": "До 1000 с",
+            "start": "30–120 с",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "K-SYSTEM",
+            "role": "Шкала K",
+            "hear": "K-12, K-14 или K-20",
+            "start": "K-14",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "CHANNEL MODE",
+            "role": "Режим канала",
+            "hear": "Mono, stereo, mid/side, surround",
+            "start": "Stereo",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "ENVELOPE SOURCE",
+            "role": "Источник огибающей",
+            "hear": "Peak, RMS или crest",
+            "start": "Peak для бочки",
+            "tooFar": "Crest — рвано",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "ENVELOPE ATTACK",
+            "role": "Атака огибающей",
+            "hear": "Скорость нарастания",
+            "start": "5–20 мс",
+            "tooFar": "Медленно — запаздывает",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "ENVELOPE RELEASE",
+            "role": "Восстановление",
+            "hear": "Скорость возврата",
+            "start": "50–200 мс",
+            "tooFar": "Долго — «липнет»",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MIDI CC OUTPUT",
+            "role": "MIDI-выход",
+            "hear": "Отправка значений как CC",
+            "start": "Назначить CC",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на мастер.",
+          "CHANNEL MODE Stereo.",
+          "K-SYSTEM K-14.",
+          "HISTOGRAM TIME 60 с.",
+          "Смотреть crest factor.",
+          "Сравнить с референсом."
+        ],
+        "quickStart": [
+          "K-14, гистограмма 60 с.",
+          "Crest 6–15 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "ENVELOPE ATTACK 100 мс",
+            "fix": "Огибающая отстаёт от бочки."
+          },
+          {
+            "text": "K-20 на поп-миксе",
+            "fix": "Ориентир не соответствует жанру."
+          }
+        ]
+      }
+    },
+    "DARK AUTHORITY": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.shane-ross.com/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → CORRUPT → MALFORM → DOMINION → ABYSS → POSSESS → выход.",
+        "structure": [
+          {
+            "block": "Разрушение",
+            "text": "CORRUPT и MALFORM."
+          },
+          {
+            "block": "Плотность",
+            "text": "DOMINION."
+          },
+          {
+            "block": "Пространство",
+            "text": "ABYSS и POSSESS."
+          },
+          {
+            "block": "Выход",
+            "text": "MIX и OUTPUT."
+          }
+        ],
+        "controls": [
+          {
+            "name": "CORRUPT",
+            "role": "Разрушение",
+            "hear": "Гармоники и агрессия",
+            "start": "15–25 %",
+            "tooFar": "70 % — каша",
+            "place": "слева",
+            "evidence": "PS"
+          },
+          {
+            "name": "MALFORM",
+            "role": "Деформация",
+            "hear": "Спектральное движение и модуляция",
+            "start": "20–30 %",
+            "tooFar": "70 % — звук разваливается",
+            "place": "слева",
+            "evidence": "PS"
+          },
+          {
+            "name": "DOMINION",
+            "role": "Доминирование",
+            "hear": "Сжатие и жёсткость",
+            "start": "20–35 %",
+            "tooFar": "70 % — раздавлено",
+            "place": "центр",
+            "evidence": "PS"
+          },
+          {
+            "name": "ABYSS",
+            "role": "Пространство",
+            "hear": "Тёмная глубина",
+            "start": "10–25 %",
+            "tooFar": "70 % — гул",
+            "place": "центр",
+            "evidence": "PS"
+          },
+          {
+            "name": "POSSESS",
+            "role": "Подтон",
+            "hear": "Низкая питч-тень",
+            "start": "0–15 %",
+            "tooFar": "50 % — нестройно",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "MIX",
+            "role": "Параллель",
+            "hear": "Сухой и обработанный",
+            "start": "50–100 %",
+            "tooFar": "0 % — без эффекта",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "OUTPUT",
+            "role": "Выход",
+            "hear": "Компенсация уровня",
+            "start": "По bypass",
+            "tooFar": "+12 дБ — клип",
+            "place": "справа",
+            "evidence": "PS"
+          }
+        ],
+        "workflow": [
+          "Вставить на посыл.",
+          "CORRUPT 20 %.",
+          "MALFORM 20 %.",
+          "DOMINION 25 %.",
+          "ABYSS 15 %.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "CORRUPT 20 %, DOMINION 25 %.",
+          "MIX 70 %."
+        ],
+        "mistakes": [
+          {
+            "text": "ABYSS 70 %",
+            "fix": "Звук тонет в гуле."
+          },
+          {
+            "text": "POSSESS 50 %",
+            "fix": "Появляется фальшь."
+          }
+        ]
+      }
+    },
+    "DUEL XT": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.audiorift.com/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → CHARGE → ENERGY → LOW/MID/HIGH → выход.",
+        "structure": [
+          {
+            "block": "Сила",
+            "text": "AMOUNT."
+          },
+          {
+            "block": "Динамика",
+            "text": "CHARGE и ENERGY."
+          },
+          {
+            "block": "Тембр",
+            "text": "LOW, MID, HIGH."
+          },
+          {
+            "block": "Сравнение",
+            "text": "GAIN MATCH и AUTO GAIN."
+          }
+        ],
+        "controls": [
+          {
+            "name": "AMOUNT",
+            "role": "Сила",
+            "hear": "Общий макрос эффекта",
+            "start": "20–40 %",
+            "tooFar": "80 % — стена",
+            "place": "слева",
+            "evidence": "PS"
+          },
+          {
+            "name": "CHARGE",
+            "role": "Компрессия",
+            "hear": "Основное движение удара",
+            "start": "25–40 %",
+            "tooFar": "70 % — атака пропадает",
+            "place": "слева",
+            "evidence": "PS"
+          },
+          {
+            "name": "ENERGY",
+            "role": "Тихие детали",
+            "hear": "Подъём скрытого снизу",
+            "start": "15–25 %",
+            "tooFar": "60 % — шум",
+            "place": "центр",
+            "evidence": "PS"
+          },
+          {
+            "name": "LOW",
+            "role": "Низ",
+            "hear": "Калибровка низа",
+            "start": "0…+1 дБ",
+            "tooFar": "+3 дБ — бубнёж",
+            "place": "центр",
+            "evidence": "PS"
+          },
+          {
+            "name": "MID",
+            "role": "Середина",
+            "hear": "Тело и презенс",
+            "start": "0",
+            "tooFar": "+2 дБ — крикливо",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "HIGH",
+            "role": "Верх",
+            "hear": "Открытость",
+            "start": "0…+1 дБ",
+            "tooFar": "+3 дБ — шипение",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "INPUT GAIN LINK",
+            "role": "Связка входа",
+            "hear": "Вход связан с компенсацией",
+            "start": "Вкл. при сравнении",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "AUTO GAIN",
+            "role": "Автогейн",
+            "hear": "Уравнивает громкость после эффекта",
+            "start": "Вкл. для настройки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "GAIN MATCH",
+            "role": "Согласование",
+            "hear": "Честный A/B",
+            "start": "Вкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "SATURATION MODE",
+            "role": "Сатурация",
+            "hear": "Один из шести характеров",
+            "start": "По материалу",
+            "tooFar": "Крайний — грязь",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "DRIVE",
+            "role": "Драйв",
+            "hear": "Количество сатурации",
+            "start": "Середина",
+            "tooFar": "Максимум — грязь",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "PRE-SAT HPF",
+            "role": "Фильтр до сатурации",
+            "hear": "Срез низа перед перегрузом",
+            "start": "80–120 Гц",
+            "tooFar": "Выкл. — низ мутнеет",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "PRE-SAT LPF",
+            "role": "Фильтр до сатурации",
+            "hear": "Срез верха перед перегрузом",
+            "start": "Открыт",
+            "tooFar": "Низко — глухо",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "LIMITER MODE",
+            "role": "Режим лимитера",
+            "hear": "Вариант работы лимитера",
+            "start": "По материалу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "LIMITER GAIN",
+            "role": "Усиление лимитера",
+            "hear": "Сколько подаётся в лимитер",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — стена",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "CEILING",
+            "role": "Потолок",
+            "hear": "Предел выхода лимитера",
+            "start": "−1 дБ",
+            "tooFar": "0 дБ — клип",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "RELEASE",
+            "role": "Восстановление",
+            "hear": "Возврат лимитера",
+            "start": "Быстро",
+            "tooFar": "Долго — качает",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "OVERSAMPLING",
+            "role": "Передискретизация",
+            "hear": "Кратная частота обработки",
+            "start": "Выкл.",
+            "tooFar": "Максимум — CPU",
+            "place": "справа",
+            "evidence": "PS"
+          },
+          {
+            "name": "OUTPUT",
+            "role": "Выход",
+            "hear": "Уровень на выходе",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "PS"
+          }
+        ],
+        "workflow": [
+          "Вставить на удар.",
+          "AMOUNT 30 %.",
+          "CHARGE 30 %.",
+          "ENERGY 20 %.",
+          "GAIN MATCH вкл.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "AMOUNT 30 %, CHARGE 30 %.",
+          "GAIN MATCH вкл."
+        ],
+        "mistakes": [
+          {
+            "text": "AMOUNT 80 %",
+            "fix": "Удар теряет форму."
+          },
+          {
+            "text": "ENERGY 60 %",
+            "fix": "Поднимается шум хвоста."
+          }
+        ]
+      }
     }
   }
 }
