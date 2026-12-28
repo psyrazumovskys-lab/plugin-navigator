@@ -44875,6 +44875,1261 @@
           }
         ]
       }
+    },
+    "DeBleed:Drums": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → модель типа барабана → детекция удара → подавление bleed → выход.",
+        "structure": [
+          {
+            "block": "Инструмент",
+            "text": "Drum Type."
+          },
+          {
+            "block": "Детекция",
+            "text": "Trigger Threshold."
+          },
+          {
+            "block": "Глубина",
+            "text": "Floor и Sensitivity."
+          },
+          {
+            "block": "Контроль",
+            "text": "Визуализация."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Drum Type",
+            "role": "Тип барабана",
+            "hear": "Kick Drum, Snare, Hi-Hat, Cymbals, Toms",
+            "start": "По микрофону",
+            "tooFar": "Неверный тип — чужая модель",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trigger Threshold (dB)",
+            "role": "Порог удара",
+            "hear": "Ниже — больше ударов и меньше подавления",
+            "start": "По самым тихим ударам",
+            "tooFar": "Высоко — режет нужные удары",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Floor (dB)",
+            "role": "Предел",
+            "hear": "Максимум подавления, по умолчанию −60 дБ",
+            "start": "−60 дБ",
+            "tooFar": "Ближе к 0 — bleed остаётся",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Sensitivity (%)",
+            "role": "Чувствительность",
+            "hear": "Плюс — натуральнее, минус — чище",
+            "start": "0 %",
+            "tooFar": "−40 % — артефакты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Visualization (grey / red peaks)",
+            "role": "Визуализация",
+            "hear": "Серые пики — найденные удары, красные — снятый bleed",
+            "start": "—",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на микрофон малого.",
+          "Drum Type Snare.",
+          "Trigger Threshold по тихим ударам.",
+          "Floor −60 дБ.",
+          "Sensitivity 0 %.",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Snare, Floor −60 дБ, Sensitivity 0 %.",
+          "Trigger по тихим ударам."
+        ],
+        "mistakes": [
+          {
+            "text": "Trigger Threshold слишком высоко",
+            "fix": "Пропадают тихие удары."
+          },
+          {
+            "text": "Sensitivity −40 %",
+            "fix": "Появляются артефакты."
+          }
+        ]
+      }
+    },
+    "DeBuzz:Dialogue": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция → кривая → подавление → выход.",
+        "structure": [
+          {
+            "block": "Детекция",
+            "text": "Sensitivity Curve."
+          },
+          {
+            "block": "Предел",
+            "text": "Noise Floor."
+          },
+          {
+            "block": "Контроль",
+            "text": "Solo Noise."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Sensitivity Curve",
+            "role": "Кривая чувствительности",
+            "hear": "Полка низа, колокол и полка верха",
+            "start": "Вокруг buzz",
+            "tooFar": "Узко — недодавит",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Floor (dB)",
+            "role": "Предел ослабления",
+            "hear": "Сколько максимум можно убрать",
+            "start": "−18 дБ",
+            "tooFar": "Минимум — полый голос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Noise",
+            "role": "Соло удалённого",
+            "hear": "Слушать только buzz",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Default / Automatic",
+            "role": "Автоматический режим",
+            "hear": "Обработка без настройки",
+            "start": "Вкл. на первом проходе",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на диалог.",
+          "Оставить автопод.",
+          "Solo Noise проверить.",
+          "Поднять Noise Floor.",
+          "Поправить кривую.",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Авторежим, Noise Floor −18 дБ.",
+          "При полом голосе поднять Noise Floor."
+        ],
+        "mistakes": [
+          {
+            "text": "Noise Floor на минимуме",
+            "fix": "Голос становится полым."
+          },
+          {
+            "text": "Кривая узко на 50 Гц",
+            "fix": "Гул остаётся."
+          }
+        ]
+      }
+    },
+    "DeClick:Dialogue": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → фильтр области → детекция → подавление → выход.",
+        "structure": [
+          {
+            "block": "Область",
+            "text": "Frequency Range и Detection Frequency."
+          },
+          {
+            "block": "Детекция",
+            "text": "Sensitivity и Click Expand."
+          },
+          {
+            "block": "Контроль",
+            "text": "Solo Noise."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Sensitivity (%)",
+            "role": "Чувствительность",
+            "hear": "Сколько событий считать щелчками",
+            "start": "Средняя",
+            "tooFar": "Высоко — режет согласные",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Click Expand (ms)",
+            "role": "Расширение",
+            "hear": "Длина зоны вокруг щелчка",
+            "start": "Минимум",
+            "tooFar": "Много — вырезает лишнее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency Range",
+            "role": "Диапазон",
+            "hear": "Границы области поиска",
+            "start": "Речевой диапазон",
+            "tooFar": "Узко — пропуски",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Detection Frequency",
+            "role": "Частота детекции",
+            "hear": "Выше области «п» и «т»",
+            "start": "Выше 2 кГц",
+            "tooFar": "Низко — трогает взрывные",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Noise",
+            "role": "Соло",
+            "hear": "Слушать только щелчки",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на диалог.",
+          "Sensitivity 50 %.",
+          "Detection Frequency выше 2 кГц.",
+          "Solo Noise проверить.",
+          "Click Expand минимум.",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Sensitivity 50 %, Detection выше 2 кГц.",
+          "Click Expand минимум."
+        ],
+        "mistakes": [
+          {
+            "text": "Sensitivity 90 %",
+            "fix": "Пропадают согласные."
+          },
+          {
+            "text": "Detection Frequency 500 Гц",
+            "fix": "Режутся «п» и «т»."
+          }
+        ]
+      }
+    },
+    "DeEss:Dialogue": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → фильтр области → детекция → снижение → выход.",
+        "structure": [
+          {
+            "block": "Область",
+            "text": "Frequency Range."
+          },
+          {
+            "block": "Срабатывание",
+            "text": "Threshold и Reduction."
+          },
+          {
+            "block": "Характер",
+            "text": "Tame и Channel Linking."
+          },
+          {
+            "block": "Контроль",
+            "text": "Audition."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Threshold (dB)",
+            "role": "Порог",
+            "hear": "Уровень, выше которого срабатывает",
+            "start": "По самым резким «с»",
+            "tooFar": "Низко — давит всё",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reduction (dB)",
+            "role": "Глубина",
+            "hear": "Сколько максимум снимается",
+            "start": "2–4 дБ",
+            "tooFar": "10 дБ — шепелявость",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Tame (dB)",
+            "role": "Мягкость",
+            "hear": "Сглаживает срабатывание",
+            "start": "Мало",
+            "tooFar": "Много — эффект теряется",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Channel Linking (%)",
+            "role": "Связка каналов",
+            "hear": "100 % — каналы работают вместе",
+            "start": "100 %",
+            "tooFar": "0 % — разная глубина",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Audition",
+            "role": "Прослушивание",
+            "hear": "Слышать работу де-эссера",
+            "start": "Вкл. при настройке",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency Range",
+            "role": "Диапазон",
+            "hear": "Область шипящих",
+            "start": "5–9 кГц",
+            "tooFar": "Широко — глухой верх",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на диалог.",
+          "Frequency Range 5–9 кГц.",
+          "Threshold по «с».",
+          "Reduction 3 дБ.",
+          "Audition проверить.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Reduction 3 дБ, Threshold по «с».",
+          "Channel Linking 100 %."
+        ],
+        "mistakes": [
+          {
+            "text": "Reduction 10 дБ",
+            "fix": "Речь шепелявит."
+          },
+          {
+            "text": "Frequency Range 2–16 кГц",
+            "fix": "Пропадает воздух."
+          }
+        ]
+      }
+    },
+    "DePlosive:Dialogue": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция → кривая → подавление → выход.",
+        "structure": [
+          {
+            "block": "Детекция",
+            "text": "Sensitivity Curve."
+          },
+          {
+            "block": "Предел",
+            "text": "Noise Floor."
+          },
+          {
+            "block": "Контроль",
+            "text": "Solo Noise."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Sensitivity Curve",
+            "role": "Кривая чувствительности",
+            "hear": "Полосы, где ищутся плевки",
+            "start": "Default",
+            "tooFar": "Край — режет низ голоса",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Floor (dB)",
+            "role": "Предел ослабления",
+            "hear": "Максимум снятия",
+            "start": "Поднимать, если голос тонкий",
+            "tooFar": "Минимум — голос пустой",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Noise",
+            "role": "Соло",
+            "hear": "Слушать только хлопки",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Default / Automatic",
+            "role": "Авторежим",
+            "hear": "Обработка без настройки",
+            "start": "Вкл.",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на диалог.",
+          "Авторежим вкл.",
+          "Проверить Solo Noise.",
+          "Поднять Noise Floor.",
+          "Прослушать «п» и «б».",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Авторежим, Noise Floor −18 дБ.",
+          "Кривую не трогать."
+        ],
+        "mistakes": [
+          {
+            "text": "Noise Floor на минимуме",
+            "fix": "Голос становится тонким."
+          },
+          {
+            "text": "Кривая шире речевого низа",
+            "fix": "Пропадает грудной регистр."
+          }
+        ]
+      }
+    },
+    "DeRustle:Dialogue": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция → кривая → подавление → выход.",
+        "structure": [
+          {
+            "block": "Детекция",
+            "text": "Sensitivity Curve."
+          },
+          {
+            "block": "Предел",
+            "text": "Noise Floor."
+          },
+          {
+            "block": "Контроль",
+            "text": "Solo Noise."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Sensitivity Curve",
+            "role": "Кривая чувствительности",
+            "hear": "Полосы поиска шелеста",
+            "start": "Default",
+            "tooFar": "Край — режет согласные",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Floor (dB)",
+            "role": "Предел ослабления",
+            "hear": "Сколько максимум убрать",
+            "start": "Оставить немного шелеста",
+            "tooFar": "Минимум — сухо и неестественно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Noise",
+            "role": "Соло",
+            "hear": "Слушать только шелест",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Default / Automatic",
+            "role": "Авторежим",
+            "hear": "Работа без настройки",
+            "start": "Вкл.",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на петличку.",
+          "Авторежим вкл.",
+          "Solo Noise проверить.",
+          "Поднять Noise Floor.",
+          "Проверить дыхание.",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Авторежим, Noise Floor −15 дБ.",
+          "Проверка на дыхании."
+        ],
+        "mistakes": [
+          {
+            "text": "Noise Floor на минимуме",
+            "fix": "Пропадает дыхание и мягкие согласные."
+          },
+          {
+            "text": "Кривая на речевом диапазоне",
+            "fix": "Голос становится глухим."
+          }
+        ]
+      }
+    },
+    "DeWind:Dialogue": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция → кривая → подавление → выход.",
+        "structure": [
+          {
+            "block": "Детекция",
+            "text": "Sensitivity Curve."
+          },
+          {
+            "block": "Предел",
+            "text": "Noise Floor."
+          },
+          {
+            "block": "Контроль",
+            "text": "Solo Noise."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Sensitivity Curve",
+            "role": "Кривая чувствительности",
+            "hear": "Область поиска ветра",
+            "start": "Сузить при потере голоса",
+            "tooFar": "Широко — уходит низ голоса",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Floor (dB)",
+            "role": "Предел ослабления",
+            "hear": "Глубина снятия",
+            "start": "Поднимать при артефактах",
+            "tooFar": "Минимум — голос тонкий",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Noise",
+            "role": "Соло",
+            "hear": "Слушать только ветер",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Default / Automatic",
+            "role": "Авторежим",
+            "hear": "Работа без настройки",
+            "start": "Вкл.",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на запись.",
+          "Авторежим вкл.",
+          "Solo Noise проверить.",
+          "Сузить кривую.",
+          "Поднять Noise Floor.",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Авторежим, кривая сужена.",
+          "Noise Floor −18 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "Кривая на всю полосу",
+            "fix": "Пропадает низ голоса."
+          },
+          {
+            "text": "Noise Floor на минимуме",
+            "fix": "Речь становится тонкой."
+          }
+        ]
+      }
+    },
+    "DeVerberate 3": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → оценка реверберации → разделение → баланс dry/reverb → выход.",
+        "structure": [
+          {
+            "block": "Режим",
+            "text": "Voice или Other."
+          },
+          {
+            "block": "Оценка",
+            "text": "Sensitivity, Reverb Time, Learn."
+          },
+          {
+            "block": "Баланс",
+            "text": "Dry Level и Reverb Level."
+          },
+          {
+            "block": "Контроль",
+            "text": "Smoothing и Difference."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Mode: Voice / Other",
+            "role": "Режим",
+            "hear": "Voice для речи, Other для музыки",
+            "start": "Voice",
+            "tooFar": "Other на речи — грубее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Sensitivity (%) — Voice",
+            "role": "Чувствительность",
+            "hear": "0 — по умолчанию, плюс — активнее",
+            "start": "0 %",
+            "tooFar": "Край — артефакты",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb Time (s) — Other",
+            "role": "Время реверберации",
+            "hear": "Оценка хвоста для Other",
+            "start": "По записи",
+            "tooFar": "Неточно — грязь",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Reverb Level (dB) — Other",
+            "role": "Уровень реверба на входе",
+            "hear": "Сколько реверба в исходнике",
+            "start": "Ниже и поднимать",
+            "tooFar": "Высоко — переоценка",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Learn — Early Reflections",
+            "role": "Обучение отражений",
+            "hear": "Анализ ранних отражений",
+            "start": "5–10 секунд",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Early Reflections Amount",
+            "role": "Ранние отражения",
+            "hear": "Сколько их оставить",
+            "start": "Мало",
+            "tooFar": "Много — комната слышна",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Dry Level (dB)",
+            "role": "Сухой сигнал",
+            "hear": "Уровень прямого звука",
+            "start": "0 дБ",
+            "tooFar": "−48 дБ — только реверб",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb Level (dB)",
+            "role": "Реверберация",
+            "hear": "Уровень хвоста",
+            "start": "−12 дБ",
+            "tooFar": "0 дБ — зал остался",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Spectral Smoothing",
+            "role": "Спектральное сглаживание",
+            "hear": "Убирает артефакты разделения",
+            "start": "30 %",
+            "tooFar": "Много — металлический призвук",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Difference Monitoring",
+            "role": "Мониторинг разницы",
+            "hear": "Слушать только реверберацию",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Emphasis Filter",
+            "role": "Акцентный фильтр",
+            "hear": "Вес частот в оценке реверба",
+            "start": "Ровно",
+            "tooFar": "Край — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на запись.",
+          "Mode Voice.",
+          "Sensitivity 0 %.",
+          "Reverb Level −12 дБ.",
+          "Smoothing 30 %.",
+          "Сравнить с исходником."
+        ],
+        "quickStart": [
+          "Voice, Reverb −12 дБ, Smoothing 30 %.",
+          "Dry Level 0 дБ."
+        ],
+        "mistakes": [
+          {
+            "text": "Reverb Level 0 дБ",
+            "fix": "Зал остаётся как был."
+          },
+          {
+            "text": "Spectral Smoothing 100 %",
+            "fix": "Появляется металлический призвук."
+          }
+        ]
+      }
+    },
+    "DeHum 3": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → анализ → набор гармоник → режекция → выход.",
+        "structure": [
+          {
+            "block": "Режим",
+            "text": "Automatic, Precision, Notch."
+          },
+          {
+            "block": "Частота",
+            "text": "Frequency и Adaptivity."
+          },
+          {
+            "block": "Гармоники",
+            "text": "Harmonics и Odd Harmonics."
+          },
+          {
+            "block": "Контроль",
+            "text": "Noise Floor, M/S, Solo Hum."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Mode: Automatic / Precision / Notch",
+            "role": "Режим",
+            "hear": "Авто, ручная частота или узкий ноч",
+            "start": "Automatic",
+            "tooFar": "Notch — только одна частота",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency (Hz)",
+            "role": "Частота",
+            "hear": "Основная частота сети",
+            "start": "50 или 60 Гц",
+            "tooFar": "Мимо — гула не слышно",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Sensitivity (%) — Precision",
+            "role": "Чувствительность",
+            "hear": "Точность поиска в Precision",
+            "start": "Середина",
+            "tooFar": "Край — пропуски",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Adaptivity (Hz/s)",
+            "role": "Адаптивность",
+            "hear": "Слежение за уплывающей частотой",
+            "start": "Середина",
+            "tooFar": "Максимум — «плавает»",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Harmonics",
+            "role": "Гармоники",
+            "hear": "Сколько гармоник давить",
+            "start": "По видимому спектру",
+            "tooFar": "Много — сухой звук",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Odd Harmonics",
+            "role": "Нечётные гармоники",
+            "hear": "Добавляет 3-ю, 5-ю и далее",
+            "start": "По спектру",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Floor (dB)",
+            "role": "Предел",
+            "hear": "Глубина режекции",
+            "start": "Поднимать при артефактах",
+            "tooFar": "Минимум — провал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "M/S Mode",
+            "role": "Mid/Side",
+            "hear": "Обработка в mid/side",
+            "start": "Выкл.",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Hum",
+            "role": "Соло гула",
+            "hear": "Слушать только гул",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyze / Scan",
+            "role": "Анализ",
+            "hear": "Автопоиск частоты",
+            "start": "Нажать",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на запись.",
+          "Mode Automatic.",
+          "Analyze.",
+          "Проверить Frequency.",
+          "Noise Floor −18 дБ.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Automatic, Analyze, Noise Floor −18 дБ.",
+          "Solo Hum для проверки."
+        ],
+        "mistakes": [
+          {
+            "text": "Frequency 60 Гц при сети 50 Гц",
+            "fix": "Гул остаётся."
+          },
+          {
+            "text": "Harmonics по максимуму",
+            "fix": "Звук становится сухим."
+          }
+        ]
+      }
+    },
+    "DeNoise 3": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция шума → кривая → ослабление → выход.",
+        "structure": [
+          {
+            "block": "Режим",
+            "text": "Automatic или Manual."
+          },
+          {
+            "block": "Предел",
+            "text": "Noise Floor."
+          },
+          {
+            "block": "Кривая",
+            "text": "Reduction Curve."
+          },
+          {
+            "block": "Ручное",
+            "text": "Soft Knee, Reaction Time, Noise Profile."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Mode: Automatic / Manual",
+            "role": "Режим",
+            "hear": "Авто по обучению или по профилю",
+            "start": "Automatic",
+            "tooFar": "Manual без профиля — плохо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Floor (dB)",
+            "role": "Предел ослабления",
+            "hear": "Поднимать до исчезновения артефактов",
+            "start": "−20 дБ",
+            "tooFar": "Минимум — металлический призвук",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reduction Curve",
+            "role": "Кривая ослабления",
+            "hear": "Полка низа, колокол и полка верха",
+            "start": "По умолчанию",
+            "tooFar": "Край — перекос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "M/S Mode",
+            "role": "Mid/Side",
+            "hear": "Обработка в mid/side",
+            "start": "Вкл. для стерео",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Solo Noise",
+            "role": "Соло шума",
+            "hear": "Слушать только удалённое",
+            "start": "Вкл. для проверки",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Soft Knee (%) — Manual",
+            "role": "Мягкое колено",
+            "hear": "Плавность срабатывания",
+            "start": "50 %",
+            "tooFar": "0 % — резко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reaction Time (ms) — Manual",
+            "role": "Время реакции",
+            "hear": "Скорость подстройки",
+            "start": "Середина",
+            "tooFar": "Долго — шум проскакивает",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Noise Profile — Manual",
+            "role": "Профиль шума",
+            "hear": "Снимок шума для Manual",
+            "start": "С участка без речи",
+            "tooFar": "Плохой профиль — артефакты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyze",
+            "role": "Анализ",
+            "hear": "Снять профиль шума",
+            "start": "Нажать",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на запись.",
+          "Mode Automatic.",
+          "Noise Floor −20 дБ.",
+          "Solo Noise проверить.",
+          "Поднять Noise Floor при артефактах.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Automatic, Noise Floor −20 дБ.",
+          "Solo Noise для проверки."
+        ],
+        "mistakes": [
+          {
+            "text": "Noise Floor на минимуме",
+            "fix": "Появляется металлический призвук."
+          },
+          {
+            "text": "Manual без профиля",
+            "fix": "Шум убирается плохо."
+          }
+        ]
+      }
+    },
+    "DeFilter": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → обучение → фильтр → усиление → выход.",
+        "structure": [
+          {
+            "block": "Обучение",
+            "text": "Learn и Save / Load Reference."
+          },
+          {
+            "block": "Цель",
+            "text": "Target EQ Profile."
+          },
+          {
+            "block": "Фильтр",
+            "text": "Filter Length и Signal Level Threshold."
+          },
+          {
+            "block": "Тон",
+            "text": "Emphasis Curve и Master Gain."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Learn",
+            "role": "Обучение",
+            "hear": "Анализ материала для профиля",
+            "start": "15–30 секунд активного материала",
+            "tooFar": "Мало данных — неточный фильтр",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Filter Length (ms)",
+            "role": "Длина фильтра",
+            "hear": "Точность и задержка",
+            "start": "Середина",
+            "tooFar": "Максимум — больше задержка",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Signal Level Threshold (dB)",
+            "role": "Порог уровня",
+            "hear": "Отсекает тишину при обучении",
+            "start": "Ниже речи",
+            "tooFar": "Высоко — мало данных",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Target EQ Profile",
+            "role": "Целевой профиль",
+            "hear": "Speech, Music или Automatic",
+            "start": "Speech",
+            "tooFar": "Music на речи — перекос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Emphasis Curve",
+            "role": "Акцентная кривая",
+            "hear": "0–100 % по области",
+            "start": "По области",
+            "tooFar": "Максимум — перекос",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Spectrum Analyzer",
+            "role": "Спектроанализатор",
+            "hear": "Показ до и после",
+            "start": "—",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Master Gain (dB)",
+            "role": "Общий уровень",
+            "hear": "Компенсация после фильтра",
+            "start": "По уровню bypass",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Save / Load Reference",
+            "role": "Эталон",
+            "hear": "Сохранение и загрузка профиля",
+            "start": "Один эталон на микрофон",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Learn 20 секунд.",
+          "Target Speech.",
+          "Master Gain по уровню.",
+          "Проверить на другом фрагменте.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Learn 20 с, Target Speech.",
+          "Master Gain по уровню bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Learn по тишине",
+            "fix": "Фильтр строится неверно."
+          },
+          {
+            "text": "Target Music на речи",
+            "fix": "Тон перекашивается."
+          }
+        ]
+      }
+    },
+    "Dither": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → шейпинг → добавление шума → целевая разрядность → выход.",
+        "structure": [
+          {
+            "block": "Разрядность",
+            "text": "Target Resolution."
+          },
+          {
+            "block": "Шум",
+            "text": "Dither Level."
+          },
+          {
+            "block": "Шейпинг",
+            "text": "Enable и Max. Noise Shaping."
+          },
+          {
+            "block": "Фильтр",
+            "text": "Filter Length."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Target Resolution",
+            "role": "Целевая разрядность",
+            "hear": "16 или 24 бита",
+            "start": "16 бит для CD",
+            "tooFar": "Неверная — шум не нужен",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Enable Noise Shaping",
+            "role": "Шейпинг шума",
+            "hear": "Смещает шум в неслышимую область",
+            "start": "Вкл. для 16 бит",
+            "tooFar": "Выкл. — шум ровнее и слышнее",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Dither Level (%)",
+            "role": "Уровень шума",
+            "hear": "Сколько шума добавляется",
+            "start": "100 %",
+            "tooFar": "Мало — искажения округления",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Filter Length (ms)",
+            "role": "Длина фильтра",
+            "hear": "Точность шейпинга",
+            "start": "Середина",
+            "tooFar": "Максимум — дольше обработка",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Max. Noise Shaping (dB)",
+            "role": "Предел шейпинга",
+            "hear": "Насколько сильно смещать шум",
+            "start": "Умеренно",
+            "tooFar": "Максимум — шум слышен на верхах",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить последним на мастер.",
+          "Target Resolution 16 бит.",
+          "Enable Noise Shaping вкл.",
+          "Dither Level 100 %.",
+          "Проверить на тихом фрагменте.",
+          "Экспортировать."
+        ],
+        "quickStart": [
+          "16 бит, шейпинг вкл., 100 %.",
+          "Последний плагин в цепочке."
+        ],
+        "mistakes": [
+          {
+            "text": "Dither дважды",
+            "fix": "Шум складывается."
+          },
+          {
+            "text": "Target 24 бита в 16-битном экспорте",
+            "fix": "Шум не попадёт в файл."
+          }
+        ]
+      }
     }
   }
 }
