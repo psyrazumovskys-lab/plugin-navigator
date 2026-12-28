@@ -450,8 +450,6 @@ S2 · Waves (укрупнённые ручки),15,Waves C4,Waves,Multiband и s
 S2 · Waves (укрупнённые ручки),15,Waves C6,Waves,Multiband и spectral dynamics,B · ручки детальные,5,https://www.waves.com/plugins/c6-multiband-compressor,waves-c6
 S2 · Waves (укрупнённые ручки),15,Center Stereo,Waves,"M/S, stereo matrix и mono control",B · ручки детальные,4,https://www.waves.com/plugins/center,auto-waves-center-stereo
 S2 · Waves (укрупнённые ручки),15,Waves Center,Waves,"M/S, stereo matrix и mono control",B · ручки детальные,5,https://www.waves.com/plugins/center,waves-center
-S2 · Waves (укрупнённые ручки),15,CLA-2A Mono,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,auto-waves-cla-2a-mono
-S2 · Waves (укрупнённые ручки),15,CLA-2A Stereo,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,auto-waves-cla-2a-stereo
 S2 · Waves (укрупнённые ручки),15,Waves CLA-2A,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-2a-compressor-limiter,waves-cla-2a
 S2 · Waves (укрупнённые ручки),15,CLA-3A Mono,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-3a-compressor-limiter,auto-waves-cla-3a-mono
 S2 · Waves (укрупнённые ручки),15,CLA-3A Stereo,Waves,Opto-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-3a-compressor-limiter,auto-waves-cla-3a-stereo
@@ -459,90 +457,72 @@ S2 · Waves (укрупнённые ручки),15,Waves CLA-3A,Waves,Opto-ко�
 S2 · Waves (укрупнённые ручки),15,CLA-76 Mono,Waves,FET-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-76-compressor-limiter,auto-waves-cla-76-mono
 S2 · Waves (укрупнённые ручки),15,CLA-76 Stereo,Waves,FET-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/cla-76-compressor-limiter,auto-waves-cla-76-stereo
 S2 · Waves (укрупнённые ручки),15,Waves CLA-76 Black / Blue,Waves,FET-компрессоры,B · ручки детальные,6,https://www.waves.com/plugins/cla-76-compressor-limiter,waves-cla-76-black-blue
-S2 · Waves (укрупнённые ручки),15,CLA Epic Stereo,Waves,Algorithmic reverbs,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-epic,auto-waves-cla-epic-stereo
-S2 · Waves (укрупнённые ручки),15,CLA Guitar,Waves,Instrument-specific macros,B · ручки детальные,7,https://www.waves.com/plugins/cla-guitar,cla-guitar
-S2 · Waves (укрупнённые ручки),15,CLA Guitars Mono/Stereo,Waves,Instrument-specific macros,B · ручки детальные,4,https://www.waves.com/plugins/cla-guitar,auto-waves-cla-guitars-mono-stereo
-S2 · Waves (укрупнённые ручки),15,CLA Guitars Stereo,Waves,Instrument-specific macros,B · ручки детальные,4,https://www.waves.com/plugins/cla-guitar,auto-waves-cla-guitars-stereo
-S2 · Waves (укрупнённые ручки),15,CLA MixDown,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/cla-mixdown,cla-mixdown
-S2 · Waves (укрупнённые ручки),15,CLA MixDown Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixdown,auto-waves-cla-mixdown-mono
-S2 · Waves (укрупнённые ручки),15,CLA MixDown Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixdown,auto-waves-cla-mixdown-stereo
-S2 · Waves (укрупнённые ручки),15,CLA MixHub Lite Mono,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-lite-mono
-S2 · Waves (укрупнённые ручки),15,CLA MixHub Lite Stereo,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-lite-stereo
-S2 · Waves (укрупнённые ручки),15,CLA MixHub Mono,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-mono
-S2 · Waves (укрупнённые ручки),15,CLA MixHub Stereo,Waves,Console channel strips,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-mixhub,auto-waves-cla-mixhub-stereo
-S2 · Waves (укрупнённые ручки),16,CLA Nx Stereo,Waves,Monitoring и translation,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-nx,auto-waves-cla-nx-stereo
-S2 · Waves (укрупнённые ручки),16,CLA Unplugged,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/cla-unplugged,cla-unplugged
-S2 · Waves (укрупнённые ручки),16,CLA Unplugged Mono/Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-unplugged,auto-waves-cla-unplugged-mono-stereo
-S2 · Waves (укрупнённые ручки),16,CLA Unplugged Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/cla-unplugged,auto-waves-cla-unplugged-stereo
-S2 · Waves (укрупнённые ручки),16,CLA Vocals,Waves,Vocal chains,B · ручки детальные,7,https://www.waves.com/plugins/cla-vocals,cla-vocals
-S2 · Waves (укрупнённые ручки),16,CLA Vocals Mono/Stereo,Waves,Vocal chains,B · ручки детальные,4,https://www.waves.com/plugins/cla-vocals,auto-waves-cla-vocals-mono-stereo
-S2 · Waves (укрупнённые ручки),16,CLA Vocals Stereo,Waves,Vocal chains,B · ручки детальные,4,https://www.waves.com/plugins/cla-vocals,auto-waves-cla-vocals-stereo
-S2 · Waves (укрупнённые ручки),16,Clarity Vx Mono,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-mono
-S2 · Waves (укрупнённые ручки),16,Clarity Vx Pro Mono,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-pro-mono
-S2 · Waves (укрупнённые ручки),16,Clarity Vx Pro Stereo,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-pro-stereo
-S2 · Waves (укрупнённые ручки),16,Clarity Vx Stereo,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-stereo
-S2 · Waves (укрупнённые ручки),16,Waves Clarity Vx,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,waves-clarity-vx
-S2 · Waves (укрупнённые ручки),16,Clarity Vx - DeReverb Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-mono
-S2 · Waves (укрупнённые ручки),16,Clarity Vx - DeReverb Pro Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-pro-mono
-S2 · Waves (укрупнённые ручки),16,Clarity Vx - DeReverb Pro Stereo,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-pro-stereo
-S2 · Waves (укрупнённые ручки),16,Clarity Vx - DeReverb Stereo,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-stereo
-S2 · Waves (укрупнённые ручки),16,Waves Clarity Vx DeReverb,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/clarity-vx-dereverb,waves-clarity-vx-dereverb
-S2 · Waves (укрупнённые ручки),16,Saphira Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-mono
-S2 · Waves (укрупнённые ручки),16,Saphira Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-stereo
-S2 · Waves (укрупнённые ручки),16,Curves AQ Live Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-mono
-S2 · Waves (укрупнённые ручки),16,Curves AQ Live Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-stereo
-S2 · Waves (укрупнённые ручки),16,Curves AQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-mono
-S2 · Waves (укрупнённые ручки),16,Curves AQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-stereo
+S2 · Waves (укрупнённые ручки),15,Clarity Vx Mono,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-mono
+S2 · Waves (укрупнённые ручки),15,Clarity Vx Pro Mono,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-pro-mono
+S2 · Waves (укрупнённые ручки),15,Clarity Vx Pro Stereo,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-pro-stereo
+S2 · Waves (укрупнённые ручки),15,Clarity Vx Stereo,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,auto-waves-clarity-vx-stereo
+S2 · Waves (укрупнённые ручки),15,Waves Clarity Vx,Waves,"Noise, breath и de-reverb",B · ручки детальные,4,https://www.waves.com/plugins/clarity-vx,waves-clarity-vx
+S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-mono
+S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Pro Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-pro-mono
+S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Pro Stereo,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-pro-stereo
+S2 · Waves (укрупнённые ручки),15,Clarity Vx - DeReverb Stereo,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/clarity-vx-dereverb,auto-waves-clarity-vx-dereverb-stereo
+S2 · Waves (укрупнённые ручки),15,Waves Clarity Vx DeReverb,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/clarity-vx-dereverb,waves-clarity-vx-dereverb
+S2 · Waves (укрупнённые ручки),15,Saphira Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-mono
+S2 · Waves (укрупнённые ручки),15,Saphira Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/cobalt-saphira,auto-waves-saphira-stereo
+S2 · Waves (укрупнённые ручки),15,Curves AQ Live Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-mono
+S2 · Waves (укрупнённые ручки),15,Curves AQ Live Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-live-stereo
+S2 · Waves (укрупнённые ручки),15,Curves AQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-mono
+S2 · Waves (укрупнённые ручки),15,Curves AQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-aq,auto-waves-curves-aq-stereo
 S2 · Waves (укрупнённые ручки),16,Curves Equator Live Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-live-mono
 S2 · Waves (укрупнённые ручки),16,Curves Equator Live Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-live-stereo
 S2 · Waves (укрупнённые ручки),16,Curves Equator Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-mono
 S2 · Waves (укрупнённые ручки),16,Curves Equator Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-equator,auto-waves-curves-equator-stereo
-S2 · Waves (укрупнённые ручки),17,Curves Resolve Live Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-live-mono
-S2 · Waves (укрупнённые ручки),17,Curves Resolve Live Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-live-stereo
-S2 · Waves (укрупнённые ручки),17,Curves Resolve Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-mono
-S2 · Waves (укрупнённые ручки),17,Curves Resolve Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-stereo
-S2 · Waves (укрупнённые ручки),17,dbx 160,Waves,VCA и bus-компрессоры,B · ручки детальные,8,https://www.waves.com/plugins/dbx-160-compressor-limiter,dbx-160
-S2 · Waves (укрупнённые ручки),17,dbx-160 Mono,Waves,VCA и bus-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/dbx-160-compressor-limiter,auto-waves-dbx-160-mono
-S2 · Waves (укрупнённые ручки),17,dbx-160 Stereo,Waves,VCA и bus-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/dbx-160-compressor-limiter,auto-waves-dbx-160-stereo
-S2 · Waves (укрупнённые ручки),17,DeBreath Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/debreath,auto-waves-debreath-mono
-S2 · Waves (укрупнённые ручки),17,Waves DeBreath,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/debreath,waves-debreath
-S2 · Waves (укрупнённые ручки),17,DeEsser Mono,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,auto-waves-deesser-mono
-S2 · Waves (укрупнённые ручки),17,DeEsser Stereo,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,auto-waves-deesser-stereo
-S2 · Waves (укрупнённые ручки),17,Waves DeEsser,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,waves-deesser
-S2 · Waves (укрупнённые ручки),17,Doppler Mono/Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-mono-stereo
-S2 · Waves (укрупнённые ручки),17,Doppler Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-stereo
-S2 · Waves (укрупнённые ручки),17,Doubler2 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono
-S2 · Waves (укрупнённые ручки),17,Doubler2 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono-stereo
-S2 · Waves (укрупнённые ручки),17,Doubler2 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-stereo
-S2 · Waves (укрупнённые ручки),17,Doubler4 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono
-S2 · Waves (укрупнённые ручки),17,Doubler4 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono-stereo
-S2 · Waves (укрупнённые ручки),17,Doubler4 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-stereo
-S2 · Waves (укрупнённые ручки),17,Waves Doubler,Waves,Doubling и widening,C · ручки укрупнены,6,https://www.waves.com/plugins/doubler,waves-doubler
+S2 · Waves (укрупнённые ручки),16,Curves Resolve Live Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-live-mono
+S2 · Waves (укрупнённые ручки),16,Curves Resolve Live Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-live-stereo
+S2 · Waves (укрупнённые ручки),16,Curves Resolve Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-mono
+S2 · Waves (укрупнённые ручки),16,Curves Resolve Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/curves-resolve,auto-waves-curves-resolve-stereo
+S2 · Waves (укрупнённые ручки),16,dbx 160,Waves,VCA и bus-компрессоры,B · ручки детальные,8,https://www.waves.com/plugins/dbx-160-compressor-limiter,dbx-160
+S2 · Waves (укрупнённые ручки),16,dbx-160 Mono,Waves,VCA и bus-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/dbx-160-compressor-limiter,auto-waves-dbx-160-mono
+S2 · Waves (укрупнённые ручки),16,dbx-160 Stereo,Waves,VCA и bus-компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/dbx-160-compressor-limiter,auto-waves-dbx-160-stereo
+S2 · Waves (укрупнённые ручки),16,DeBreath Mono,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,4,https://www.waves.com/plugins/debreath,auto-waves-debreath-mono
+S2 · Waves (укрупнённые ручки),16,Waves DeBreath,Waves,"Noise, breath и de-reverb",C · ручки укрупнены,5,https://www.waves.com/plugins/debreath,waves-debreath
+S2 · Waves (укрупнённые ручки),16,DeEsser Mono,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,auto-waves-deesser-mono
+S2 · Waves (укрупнённые ручки),16,DeEsser Stereo,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,auto-waves-deesser-stereo
+S2 · Waves (укрупнённые ручки),16,Waves DeEsser,Waves,De-essers,B · ручки детальные,4,https://www.waves.com/plugins/deesser,waves-deesser
+S2 · Waves (укрупнённые ручки),16,Doppler Mono/Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-mono-stereo
+S2 · Waves (укрупнённые ручки),16,Doppler Stereo,Waves,"Tremolo, autopan и rhythmic movement",C · ручки укрупнены,4,https://www.waves.com/plugins/doppler,auto-waves-doppler-stereo
+S2 · Waves (укрупнённые ручки),16,Doubler2 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono
+S2 · Waves (укрупнённые ручки),16,Doubler2 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-mono-stereo
+S2 · Waves (укрупнённые ручки),16,Doubler2 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler2-stereo
+S2 · Waves (укрупнённые ручки),16,Doubler4 Mono,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono
+S2 · Waves (укрупнённые ручки),16,Doubler4 Mono/Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-mono-stereo
+S2 · Waves (укрупнённые ручки),16,Doubler4 Stereo,Waves,Doubling и widening,C · ручки укрупнены,4,https://www.waves.com/plugins/doubler,auto-waves-doubler4-stereo
+S2 · Waves (укрупнённые ручки),16,Waves Doubler,Waves,Doubling и widening,C · ручки укрупнены,6,https://www.waves.com/plugins/doubler,waves-doubler
 S2 · Waves (укрупнённые ручки),17,EKramer BA Mono,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-bass-channel,auto-waves-ekramer-ba-mono
 S2 · Waves (укрупнённые ручки),17,EKramer BA Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-bass-channel,auto-waves-ekramer-ba-stereo
 S2 · Waves (укрупнённые ручки),17,Eddie Kramer Bass Channel,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-bass-channel,eddie-kramer-bass-channel
 S2 · Waves (укрупнённые ручки),17,EKramer DR Mono,Waves,"Drum, kick и snare macros",C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-drum-channel,auto-waves-ekramer-dr-mono
 S2 · Waves (укрупнённые ручки),17,EKramer DR Stereo,Waves,"Drum, kick и snare macros",C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-drum-channel,auto-waves-ekramer-dr-stereo
 S2 · Waves (укрупнённые ручки),17,Eddie Kramer Drum Channel,Waves,"Drum, kick и snare macros",C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-drum-channel,eddie-kramer-drum-channel
-S2 · Waves (укрупнённые ручки),18,EKramer FX Mono/Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-effects-channel,auto-waves-ekramer-fx-mono-stereo
-S2 · Waves (укрупнённые ручки),18,EKramer FX Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-effects-channel,auto-waves-ekramer-fx-stereo
-S2 · Waves (укрупнённые ручки),18,EKramer GT Mono/Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-guitar-channel,auto-waves-ekramer-gt-mono-stereo
-S2 · Waves (укрупнённые ручки),18,EKramer GT Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-guitar-channel,auto-waves-ekramer-gt-stereo
-S2 · Waves (укрупнённые ручки),18,Eddie Kramer Guitar Channel,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-guitar-channel,eddie-kramer-guitar-channel
-S2 · Waves (укрупнённые ручки),18,EKramer VC Mono/Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-vocal-channel,auto-waves-ekramer-vc-mono-stereo
-S2 · Waves (укрупнённые ручки),18,EKramer VC Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-vocal-channel,auto-waves-ekramer-vc-stereo
-S2 · Waves (укрупнённые ручки),18,Eddie Kramer Vocal Channel,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-vocal-channel,eddie-kramer-vocal-channel
-S2 · Waves (укрупнённые ручки),18,Waves Element 2.0,Waves,Synthesizers,C · ручки укрупнены,7,https://www.waves.com/plugins/element,waves-element-2-0
-S2 · Waves (укрупнённые ручки),18,EMO-D5 Mono,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-d5-dynamics,auto-waves-emo-d5-mono
-S2 · Waves (укрупнённые ручки),18,EMO-D5 Stereo,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-d5-dynamics,auto-waves-emo-d5-stereo
-S2 · Waves (укрупнённые ручки),18,EMO-F2 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-mono
-S2 · Waves (укрупнённые ручки),18,EMO-F2 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-stereo
-S2 · Waves (укрупнённые ручки),18,EMO-Generator Mono,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-mono
-S2 · Waves (укрупнённые ручки),18,EMO-Generator Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-stereo
-S2 · Waves (укрупнённые ручки),18,EMO-Q4 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-mono
-S2 · Waves (укрупнённые ручки),18,EMO-Q4 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-stereo
-S2 · Waves (укрупнённые ручки),18,Enigma Mono/Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-mono-stereo
-S2 · Waves (укрупнённые ручки),18,Enigma Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-stereo
+S2 · Waves (укрупнённые ручки),17,EKramer FX Mono/Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-effects-channel,auto-waves-ekramer-fx-mono-stereo
+S2 · Waves (укрупнённые ручки),17,EKramer FX Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-effects-channel,auto-waves-ekramer-fx-stereo
+S2 · Waves (укрупнённые ручки),17,EKramer GT Mono/Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-guitar-channel,auto-waves-ekramer-gt-mono-stereo
+S2 · Waves (укрупнённые ручки),17,EKramer GT Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-guitar-channel,auto-waves-ekramer-gt-stereo
+S2 · Waves (укрупнённые ручки),17,Eddie Kramer Guitar Channel,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-guitar-channel,eddie-kramer-guitar-channel
+S2 · Waves (укрупнённые ручки),17,EKramer VC Mono/Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-vocal-channel,auto-waves-ekramer-vc-mono-stereo
+S2 · Waves (укрупнённые ручки),17,EKramer VC Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/eddie-kramer-vocal-channel,auto-waves-ekramer-vc-stereo
+S2 · Waves (укрупнённые ручки),17,Eddie Kramer Vocal Channel,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/eddie-kramer-vocal-channel,eddie-kramer-vocal-channel
+S2 · Waves (укрупнённые ручки),17,Waves Element 2.0,Waves,Synthesizers,C · ручки укрупнены,7,https://www.waves.com/plugins/element,waves-element-2-0
+S2 · Waves (укрупнённые ручки),17,EMO-D5 Mono,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-d5-dynamics,auto-waves-emo-d5-mono
+S2 · Waves (укрупнённые ручки),17,EMO-D5 Stereo,Waves,Чистые и универсальные компрессоры,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-d5-dynamics,auto-waves-emo-d5-stereo
+S2 · Waves (укрупнённые ручки),17,EMO-F2 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-mono
+S2 · Waves (укрупнённые ручки),17,EMO-F2 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-f2-filter,auto-waves-emo-f2-stereo
+S2 · Waves (укрупнённые ручки),17,EMO-Generator Mono,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-mono
+S2 · Waves (укрупнённые ручки),17,EMO-Generator Stereo,Waves,Modular и multi-FX,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-generator,auto-waves-emo-generator-stereo
+S2 · Waves (укрупнённые ручки),17,EMO-Q4 Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-mono
+S2 · Waves (укрупнённые ручки),17,EMO-Q4 Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/emo-q4-equalizer,auto-waves-emo-q4-stereo
+S2 · Waves (укрупнённые ручки),17,Enigma Mono/Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-mono-stereo
+S2 · Waves (укрупнённые ручки),17,Enigma Stereo,Waves,"Chorus, flanger и phaser",C · ручки укрупнены,4,https://www.waves.com/plugins/enigma,auto-waves-enigma-stereo
 S2 · Waves (укрупнённые ручки),18,F6 Mono,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,4,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,auto-waves-f6-mono
 S2 · Waves (укрупнённые ручки),18,F6 Stereo,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,4,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,auto-waves-f6-stereo
 S2 · Waves (укрупнённые ручки),18,F6-RTA Mono,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,4,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,auto-waves-f6-rta-mono
@@ -550,24 +530,24 @@ S2 · Waves (укрупнённые ручки),18,F6-RTA Stereo,Waves,Чист�
 S2 · Waves (укрупнённые ручки),18,Waves F6 Dynamic EQ,Waves,Чистый parametric и dynamic EQ,B · ручки детальные,5,https://www.waves.com/plugins/f6-floating-band-dynamic-eq,waves-f6-dynamic-eq
 S2 · Waves (укрупнённые ручки),18,Waves Gemstones Mono/Stereo,Waves,"Vocal pitch, formant и resynthesis",C · ручки укрупнены,4,https://www.waves.com/plugins/gemstones,auto-waves-waves-gemstones-mono-stereo
 S2 · Waves (укрупнённые ручки),18,Waves Gemstones Stereo,Waves,"Vocal pitch, formant и resynthesis",C · ручки укрупнены,4,https://www.waves.com/plugins/gemstones,auto-waves-waves-gemstones-stereo
-S2 · Waves (укрупнённые ручки),19,GEQ Classic Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-classic-mono
-S2 · Waves (укрупнённые ручки),19,GEQ Classic Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-classic-stereo
-S2 · Waves (укрупнённые ручки),19,GEQ Modern Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-modern-mono
-S2 · Waves (укрупнённые ручки),19,GEQ Modern Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-modern-stereo
-S2 · Waves (укрупнённые ручки),19,GW MixCentric Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-mixcentric,auto-waves-gw-mixcentric-mono
-S2 · Waves (укрупнённые ручки),19,GW MixCentric Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-mixcentric,auto-waves-gw-mixcentric-stereo
-S2 · Waves (укрупнённые ручки),19,Greg Wells MixCentric,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-mixcentric,greg-wells-mixcentric
-S2 · Waves (укрупнённые ручки),19,GW PianoCentric Mono,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-mono
-S2 · Waves (укрупнённые ручки),19,GW PianoCentric Mono/Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-mono-stereo
-S2 · Waves (укрупнённые ручки),19,GW PianoCentric Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-stereo
-S2 · Waves (укрупнённые ручки),19,Greg Wells PianoCentric,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-pianocentric,greg-wells-pianocentric
-S2 · Waves (укрупнённые ручки),19,GW ToneCentric Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-mono
-S2 · Waves (укрупнённые ручки),19,GW ToneCentric Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-stereo
-S2 · Waves (укрупнённые ручки),19,Greg Wells ToneCentric,Waves,Harmonic enhancers,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-tonecentric,greg-wells-tonecentric
-S2 · Waves (укрупнённые ручки),19,GW VoiceCentric Mono,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono
-S2 · Waves (укрупнённые ручки),19,GW VoiceCentric Mono/Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono-stereo
-S2 · Waves (укрупнённые ручки),19,GW VoiceCentric Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-stereo
-S2 · Waves (укрупнённые ручки),19,Greg Wells VoiceCentric,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-voicecentric,greg-wells-voicecentric
+S2 · Waves (укрупнённые ручки),18,GEQ Classic Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-classic-mono
+S2 · Waves (укрупнённые ручки),18,GEQ Classic Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-classic-stereo
+S2 · Waves (укрупнённые ручки),18,GEQ Modern Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-modern-mono
+S2 · Waves (укрупнённые ручки),18,GEQ Modern Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/geq-graphic-equalizer,auto-waves-geq-modern-stereo
+S2 · Waves (укрупнённые ручки),18,GW MixCentric Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-mixcentric,auto-waves-gw-mixcentric-mono
+S2 · Waves (укрупнённые ручки),18,GW MixCentric Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-mixcentric,auto-waves-gw-mixcentric-stereo
+S2 · Waves (укрупнённые ручки),18,Greg Wells MixCentric,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-mixcentric,greg-wells-mixcentric
+S2 · Waves (укрупнённые ручки),18,GW PianoCentric Mono,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-mono
+S2 · Waves (укрупнённые ручки),18,GW PianoCentric Mono/Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-mono-stereo
+S2 · Waves (укрупнённые ручки),18,GW PianoCentric Stereo,Waves,Instrument-specific macros,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-pianocentric,auto-waves-gw-pianocentric-stereo
+S2 · Waves (укрупнённые ручки),18,Greg Wells PianoCentric,Waves,Instrument-specific macros,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-pianocentric,greg-wells-pianocentric
+S2 · Waves (укрупнённые ручки),18,GW ToneCentric Mono,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-mono
+S2 · Waves (укрупнённые ручки),18,GW ToneCentric Stereo,Waves,Harmonic enhancers,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-tonecentric,auto-waves-gw-tonecentric-stereo
+S2 · Waves (укрупнённые ручки),18,Greg Wells ToneCentric,Waves,Harmonic enhancers,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-tonecentric,greg-wells-tonecentric
+S2 · Waves (укрупнённые ручки),18,GW VoiceCentric Mono,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono
+S2 · Waves (укрупнённые ручки),18,GW VoiceCentric Mono/Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-mono-stereo
+S2 · Waves (укрупнённые ручки),18,GW VoiceCentric Stereo,Waves,Vocal chains,C · ручки укрупнены,4,https://www.waves.com/plugins/greg-wells-voicecentric,auto-waves-gw-voicecentric-stereo
+S2 · Waves (укрупнённые ручки),18,Greg Wells VoiceCentric,Waves,Vocal chains,C · ручки укрупнены,7,https://www.waves.com/plugins/greg-wells-voicecentric,greg-wells-voicecentric
 S2 · Waves (укрупнённые ручки),19,GTR Solo Tool Rack Mono/Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr-solo,auto-waves-gtr-solo-tool-rack-mono-stereo
 S2 · Waves (укрупнённые ручки),19,GTR Solo Tool Rack Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr-solo,auto-waves-gtr-solo-tool-rack-stereo
 S2 · Waves (укрупнённые ручки),19,GTR Amp 2Cab Mono,Waves,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-amps,auto-waves-gtr-amp-2cab-mono
@@ -583,16 +563,16 @@ S2 · Waves (укрупнённые ручки),19,GTR Stomp 4 Stereo,Waves,"Ped
 S2 · Waves (укрупнённые ручки),19,GTR Stomp 6 Mono,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-stomps,auto-waves-gtr-stomp-6-mono
 S2 · Waves (укрупнённые ручки),19,GTR Stomp 6 Mono/Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-stomps,auto-waves-gtr-stomp-6-mono-stereo
 S2 · Waves (укрупнённые ручки),19,GTR Stomp 6 Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-stomps,auto-waves-gtr-stomp-6-stereo
-S2 · Waves (укрупнённые ручки),20,GTR Tool Rack Mono/Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-toolrack,auto-waves-gtr-tool-rack-mono-stereo
-S2 · Waves (укрупнённые ручки),20,GTR Tool Rack Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-toolrack,auto-waves-gtr-tool-rack-stereo
-S2 · Waves (укрупнённые ручки),20,GTR Tuner Mono,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-tuner,auto-waves-gtr-tuner-mono
-S2 · Waves (укрупнённые ручки),20,H-Comp Mono,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-mono
-S2 · Waves (укрупнённые ручки),20,H-Comp Stereo,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-stereo
-S2 · Waves (укрупнённые ручки),20,Waves H-Comp,Waves,Чистые и универсальные компрессоры,B · ручки детальные,5,https://www.waves.com/plugins/h-comp-hybrid-compressor,waves-h-comp
-S2 · Waves (укрупнённые ручки),20,H-Delay Mono,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono
-S2 · Waves (укрупнённые ручки),20,H-Delay Mono/Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono-stereo
-S2 · Waves (укрупнённые ручки),20,H-Delay Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-stereo
-S2 · Waves (укрупнённые ручки),20,Waves H-Delay,Waves,Универсальные и character delays,B · ручки детальные,6,https://www.waves.com/plugins/h-delay-hybrid-delay,waves-h-delay
+S2 · Waves (укрупнённые ручки),19,GTR Tool Rack Mono/Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-toolrack,auto-waves-gtr-tool-rack-mono-stereo
+S2 · Waves (укрупнённые ручки),19,GTR Tool Rack Stereo,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-toolrack,auto-waves-gtr-tool-rack-stereo
+S2 · Waves (укрупнённые ручки),19,GTR Tuner Mono,Waves,"Pedals, cabinets и IR",C · ручки укрупнены,4,https://www.waves.com/plugins/gtr3-tuner,auto-waves-gtr-tuner-mono
+S2 · Waves (укрупнённые ручки),19,H-Comp Mono,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-mono
+S2 · Waves (укрупнённые ручки),19,H-Comp Stereo,Waves,Чистые и универсальные компрессоры,B · ручки детальные,4,https://www.waves.com/plugins/h-comp-hybrid-compressor,auto-waves-h-comp-stereo
+S2 · Waves (укрупнённые ручки),19,Waves H-Comp,Waves,Чистые и универсальные компрессоры,B · ручки детальные,5,https://www.waves.com/plugins/h-comp-hybrid-compressor,waves-h-comp
+S2 · Waves (укрупнённые ручки),19,H-Delay Mono,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono
+S2 · Waves (укрупнённые ручки),19,H-Delay Mono/Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-mono-stereo
+S2 · Waves (укрупнённые ручки),19,H-Delay Stereo,Waves,Универсальные и character delays,B · ручки детальные,4,https://www.waves.com/plugins/h-delay-hybrid-delay,auto-waves-h-delay-stereo
+S2 · Waves (укрупнённые ручки),19,Waves H-Delay,Waves,Универсальные и character delays,B · ручки детальные,6,https://www.waves.com/plugins/h-delay-hybrid-delay,waves-h-delay
 S2 · Waves (укрупнённые ручки),20,H-EQ Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/h-eq-hybrid-equalizer,auto-waves-h-eq-mono
 S2 · Waves (укрупнённые ручки),20,H-EQ Stereo,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/h-eq-hybrid-equalizer,auto-waves-h-eq-stereo
 S2 · Waves (укрупнённые ручки),20,H-EQ-Light Mono,Waves,Чистый parametric и dynamic EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/h-eq-hybrid-equalizer,auto-waves-h-eq-light-mono
@@ -616,10 +596,10 @@ S2 · Waves (укрупнённые ручки),20,H-Reverb long Stereo,Waves,Al
 S2 · Waves (укрупнённые ручки),20,H-Reverb long Stereo/5.0,Waves,Algorithmic reverbs,C · ручки укрупнены,4,https://www.waves.com/plugins/h-reverb-hybrid-reverb,auto-waves-h-reverb-long-stereo-5-0
 S2 · Waves (укрупнённые ручки),20,H-Reverb long Stereo/5.1,Waves,Algorithmic reverbs,C · ручки укрупнены,4,https://www.waves.com/plugins/h-reverb-hybrid-reverb,auto-waves-h-reverb-long-stereo-5-1
 S2 · Waves (укрупнённые ручки),20,Waves H-Reverb,Waves,Algorithmic reverbs,C · ручки укрупнены,8,https://www.waves.com/plugins/h-reverb-hybrid-reverb,waves-h-reverb
-S2 · Waves (укрупнённые ручки),21,IDX Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-mono
-S2 · Waves (укрупнённые ручки),21,IDX Intelligent Dynamics Stereo,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-stereo
-S2 · Waves (укрупнённые ручки),21,IDX LIVE Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-mono
-S2 · Waves (укрупнённые ручки),21,IDX LIVE Intelligent Dynamics Stere,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-stere
+S2 · Waves (укрупнённые ручки),20,IDX Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-mono
+S2 · Waves (укрупнённые ручки),20,IDX Intelligent Dynamics Stereo,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-intelligent-dynamics-stereo
+S2 · Waves (укрупнённые ручки),20,IDX LIVE Intelligent Dynamics Mono,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-mono
+S2 · Waves (укрупнённые ручки),20,IDX LIVE Intelligent Dynamics Stere,Waves,"Leveling, riders и upward compression",C · ручки укрупнены,4,https://www.waves.com/plugins/idx-intelligent-dynamics,auto-waves-idx-live-intelligent-dynamics-stere
 S2 · Waves (укрупнённые ручки),21,Immersive Wrapper 5.0,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-5-0
 S2 · Waves (укрупнённые ручки),21,Immersive Wrapper 5.0.2,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-5-0-2
 S2 · Waves (укрупнённые ручки),21,Immersive Wrapper 5.0.4,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-5-0-4
@@ -644,8 +624,8 @@ S2 · Waves (укрупнённые ручки),21,Immersive Wrapper LCR,Waves,W
 S2 · Waves (укрупнённые ручки),21,Immersive Wrapper Mono,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-mono
 S2 · Waves (укрупнённые ручки),21,Immersive Wrapper Quad,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-quad
 S2 · Waves (укрупнённые ручки),21,Immersive Wrapper Stereo,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/immersive-wrapper,auto-waves-immersive-wrapper-stereo
-S2 · Waves (укрупнённые ручки),22,IMPusher Mono,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-mono
-S2 · Waves (укрупнённые ручки),22,IMPusher Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-stereo
+S2 · Waves (укрупнённые ручки),21,IMPusher Mono,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-mono
+S2 · Waves (укрупнённые ручки),21,IMPusher Stereo,Waves,Современные универсальные strips,C · ручки укрупнены,4,https://www.waves.com/plugins/infected-mushroom-pusher,auto-waves-impusher-stereo
 S2 · Waves (укрупнённые ручки),22,InPhase LT Live Mono,Waves,Phase и time alignment,B · ручки детальные,4,https://www.waves.com/plugins/inphase,auto-waves-inphase-lt-live-mono
 S2 · Waves (укрупнённые ручки),22,InPhase LT Live Stereo,Waves,Phase и time alignment,B · ручки детальные,4,https://www.waves.com/plugins/inphase,auto-waves-inphase-lt-live-stereo
 S2 · Waves (укрупнённые ручки),22,InPhase LT Mono,Waves,Phase и time alignment,B · ручки детальные,4,https://www.waves.com/plugins/inphase,auto-waves-inphase-lt-mono

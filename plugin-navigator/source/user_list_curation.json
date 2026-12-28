@@ -34748,6 +34748,2643 @@
           }
         ]
       }
+    },
+    "CLA Epic Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-epic",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → четыре дилея → матрица A–D/Out → четыре реверба → выход.",
+        "structure": [
+          {
+            "block": "Дилеи",
+            "text": "Tape, Throw, Slap, Crowd."
+          },
+          {
+            "block": "Ревербы",
+            "text": "Plate A, Room B, Hall C, Space D."
+          },
+          {
+            "block": "Маршрут",
+            "text": "Кнопки A–D и Out."
+          },
+          {
+            "block": "Модулятор",
+            "text": "Глубина и скорость."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Tape / Throw / Slap / Crowd",
+            "role": "Дилеи",
+            "hear": "Четыре характера задержки",
+            "start": "Tape 20%",
+            "tooFar": "Все четыре сразу — каша",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay Time / Sync",
+            "role": "Время",
+            "hear": "Вручную 1–5000 мс или по сетке",
+            "start": "1/8",
+            "tooFar": "Слишком долго — разрыв",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "VSO / Feedback",
+            "role": "Скорость и повторы",
+            "hear": "7,5/15/30 ips и обратная связь",
+            "start": "25%",
+            "tooFar": "60% — самовозбуждение",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Offset",
+            "role": "Смещение",
+            "hear": "Сдвиг между двумя тапами",
+            "start": "0",
+            "tooFar": "Край — ритмический сбой",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Routing A–D / Out",
+            "role": "Маршрут",
+            "hear": "Куда идёт каждый дилей",
+            "start": "Slap → Out",
+            "tooFar": "Всё в реверб — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb A–D Level",
+            "role": "Уровень ревербов",
+            "hear": "Plate, Room, Hall, Space",
+            "start": "Plate 20%",
+            "tooFar": "Hall 60% — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Modulator",
+            "role": "Модуляция",
+            "hear": "Глубина и скорость",
+            "start": "20%",
+            "tooFar": "70% — детонация",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input / Output",
+            "role": "Вход и выход",
+            "hear": "Уровни",
+            "start": "0 / 0 дБ",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на посыл.",
+          "Tape 20%.",
+          "Feedback 25%.",
+          "Slap → Out.",
+          "Plate 20%.",
+          "Mix по вкусу."
+        ],
+        "quickStart": [
+          "Tape 20%, Plate 20%.",
+          "Slap → Out."
+        ],
+        "mistakes": [
+          {
+            "text": "Все дилеи в Hall",
+            "fix": "Хвост превращается в кашу."
+          },
+          {
+            "text": "Modulator 70%",
+            "fix": "Появляется детонация."
+          }
+        ]
+      }
+    },
+    "CLA Guitar": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-guitars",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → режим и усилитель → EQ → компрессия → эффекты → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Guitar Mode и Re-Amplify."
+          },
+          {
+            "block": "Тон",
+            "text": "Bass и Treble с цветами."
+          },
+          {
+            "block": "Динамика",
+            "text": "Compress."
+          },
+          {
+            "block": "Эффекты",
+            "text": "Reverb, Delay, Pitch."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Guitar Mode",
+            "role": "Режим гитары",
+            "hear": "Clean, Crunch, Heavy или Bypass",
+            "start": "Clean",
+            "tooFar": "Heavy на чистом — грязь",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Re-Amplify",
+            "role": "Усилитель",
+            "hear": "Включает смоделированный кабинет под режим",
+            "start": "Выкл.",
+            "tooFar": "Вкл. — растёт нагрузка CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка с характерами Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb",
+            "role": "Реверб",
+            "hear": "Club, Hall или Arena",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "1/8, пунктирная 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pitch",
+            "role": "Модуляция",
+            "hear": "Stereo, Wide или Spreader",
+            "start": "0",
+            "tooFar": "+4 — расстроено",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на гитару.",
+          "Режим Clean.",
+          "Re-Amplify выкл.",
+          "Sensitivity по LED.",
+          "Bass и Treble по 0.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Режим Crunch, Compress 2 в Push.",
+          "Sensitivity по жёлтому LED."
+        ],
+        "mistakes": [
+          {
+            "text": "Treble +6",
+            "fix": "Появляется резкость и шипение."
+          },
+          {
+            "text": "Reverb Arena +4",
+            "fix": "Гитара уходит вдаль."
+          }
+        ]
+      }
+    },
+    "CLA Guitars Mono/Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-guitars",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Моно-вход → режим → EQ → компрессия → стереоэффекты → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Guitar Mode и Re-Amplify."
+          },
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Стерео",
+            "text": "Pitch и реверб."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Guitar Mode",
+            "role": "Режим гитары",
+            "hear": "Clean, Crunch, Heavy или Bypass",
+            "start": "Clean",
+            "tooFar": "Heavy на чистом — грязь",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Re-Amplify",
+            "role": "Усилитель",
+            "hear": "Включает смоделированный кабинет под режим",
+            "start": "Выкл.",
+            "tooFar": "Вкл. — растёт нагрузка CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка с характерами Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb",
+            "role": "Реверб",
+            "hear": "Club, Hall или Arena",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "1/8, пунктирная 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pitch",
+            "role": "Модуляция",
+            "hear": "Stereo, Wide или Spreader",
+            "start": "0",
+            "tooFar": "+4 — расстроено",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на моно-гитару.",
+          "Режим Crunch.",
+          "Pitch 2 в Wide.",
+          "Compress 2.",
+          "Bass и Treble по 0.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Crunch, Pitch Wide 2.",
+          "Compress Push 2."
+        ],
+        "mistakes": [
+          {
+            "text": "Pitch +6",
+            "fix": "Появляется расстройка."
+          },
+          {
+            "text": "Delay +4",
+            "fix": "Риф замыливается."
+          }
+        ]
+      }
+    },
+    "CLA Guitars Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-guitars",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → режим → EQ → компрессия → эффекты → Balance → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Режим и Re-Amplify."
+          },
+          {
+            "block": "Стерео",
+            "text": "Balance ±6 дБ."
+          },
+          {
+            "block": "Эффекты",
+            "text": "Реверб, дилей, Pitch."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Guitar Mode",
+            "role": "Режим гитары",
+            "hear": "Clean, Crunch, Heavy или Bypass",
+            "start": "Clean",
+            "tooFar": "Heavy на чистом — грязь",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Re-Amplify",
+            "role": "Усилитель",
+            "hear": "Включает смоделированный кабинет под режим",
+            "start": "Выкл.",
+            "tooFar": "Вкл. — растёт нагрузка CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Balance",
+            "role": "Баланс",
+            "hear": "Сдвиг между левым и правым",
+            "start": "0 дБ",
+            "tooFar": "±6 дБ — перекос",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка с характерами Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb",
+            "role": "Реверб",
+            "hear": "Club, Hall или Arena",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "1/8, пунктирная 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pitch",
+            "role": "Модуляция",
+            "hear": "Stereo, Wide или Spreader",
+            "start": "0",
+            "tooFar": "+4 — расстроено",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на шину гитар.",
+          "Режим Heavy для ритма.",
+          "Balance 0.",
+          "Compress 2.",
+          "Treble 1.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Heavy, Compress 2.",
+          "Balance по центру."
+        ],
+        "mistakes": [
+          {
+            "text": "Balance ±6",
+            "fix": "Образ уезжает в сторону."
+          },
+          {
+            "text": "Compress Wall +6",
+            "fix": "Ритм теряет атаку."
+          }
+        ]
+      }
+    },
+    "CLA MixDown": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixdown",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → Bass → Treble → Glue → Drive → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Input и индикатор чувствительности."
+          },
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Динамика",
+            "text": "Glue с типом 1 или 2."
+          },
+          {
+            "block": "Финиш",
+            "text": "Drive и Output."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Вход",
+            "hear": "Больше — сильнее в компрессор",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Низкая полка, шире и теплее",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Колокол на верху",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Glue",
+            "role": "Компрессия",
+            "hear": "Склейка микса",
+            "start": "2",
+            "tooFar": "+6 — микс зажат",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type 1/2",
+            "role": "Тип компрессора",
+            "hear": "1 — панч, 2 — длинная постоянная",
+            "start": "1",
+            "tooFar": "2 на быстром миксе — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Drive",
+            "role": "Сатурация",
+            "hear": "Гармоники консоли SSL",
+            "start": "1",
+            "tooFar": "+6 — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Link In/Out",
+            "role": "Связка",
+            "hear": "Вход и выход двигаются навстречу",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — ручная компенсация",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень на мастере",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на мастер.",
+          "Input до жёлтого LED.",
+          "Bass 0.",
+          "Treble 0.",
+          "Glue 1.",
+          "Drive 1."
+        ],
+        "quickStart": [
+          "Glue 2 на 1–2 дБ.",
+          "Drive 1, Input до жёлтого."
+        ],
+        "mistakes": [
+          {
+            "text": "Glue +6",
+            "fix": "Микс теряет воздух."
+          },
+          {
+            "text": "Input до красного",
+            "fix": "Компрессор захлёбывается."
+          }
+        ]
+      }
+    },
+    "CLA MixDown Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixdown",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → Bass → Treble → Glue → Drive → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Input и LED."
+          },
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Динамика",
+            "text": "Glue 1 или 2."
+          },
+          {
+            "block": "Финиш",
+            "text": "Drive, Output."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Вход",
+            "hear": "Больше — сильнее в компрессор",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Низкая полка, шире и теплее",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Колокол на верху",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Glue",
+            "role": "Компрессия",
+            "hear": "Склейка микса",
+            "start": "2",
+            "tooFar": "+6 — микс зажат",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type 1/2",
+            "role": "Тип компрессора",
+            "hear": "1 — панч, 2 — длинная постоянная",
+            "start": "1",
+            "tooFar": "2 на быстром миксе — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Drive",
+            "role": "Сатурация",
+            "hear": "Гармоники консоли SSL",
+            "start": "1",
+            "tooFar": "+6 — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Link In/Out",
+            "role": "Связка",
+            "hear": "Вход и выход двигаются навстречу",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — ручная компенсация",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень на мастере",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на моно-мастер.",
+          "Input до жёлтого.",
+          "Glue 1.",
+          "Drive 0.",
+          "Output 0.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Glue 2 на 1 дБ.",
+          "Drive 1."
+        ],
+        "mistakes": [
+          {
+            "text": "Drive +6",
+            "fix": "Моно-микс становится грязным."
+          },
+          {
+            "text": "Bass +6",
+            "fix": "Низ забивает середину."
+          }
+        ]
+      }
+    },
+    "CLA MixDown Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixdown",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → Bass → Treble → Glue → Drive → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Input и LED."
+          },
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Динамика",
+            "text": "Glue 1 или 2."
+          },
+          {
+            "block": "Финиш",
+            "text": "Drive, Link, Output."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input",
+            "role": "Вход",
+            "hear": "Больше — сильнее в компрессор",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Низкая полка, шире и теплее",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Колокол на верху",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Glue",
+            "role": "Компрессия",
+            "hear": "Склейка микса",
+            "start": "2",
+            "tooFar": "+6 — микс зажат",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type 1/2",
+            "role": "Тип компрессора",
+            "hear": "1 — панч, 2 — длинная постоянная",
+            "start": "1",
+            "tooFar": "2 на быстром миксе — мутно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Drive",
+            "role": "Сатурация",
+            "hear": "Гармоники консоли SSL",
+            "start": "1",
+            "tooFar": "+6 — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Link In/Out",
+            "role": "Связка",
+            "hear": "Вход и выход двигаются навстречу",
+            "start": "Вкл.",
+            "tooFar": "Выкл. — ручная компенсация",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень на мастере",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на мастер.",
+          "Input до жёлтого.",
+          "Glue 2.",
+          "Bass 1.",
+          "Treble 1.",
+          "Drive 1."
+        ],
+        "quickStart": [
+          "Glue 2, Drive 1.",
+          "Bass +1, Treble +1."
+        ],
+        "mistakes": [
+          {
+            "text": "Treble +5",
+            "fix": "Тарелки становятся резкими."
+          },
+          {
+            "text": "Glue +6 с типом 2",
+            "fix": "Микс мутнеет."
+          }
+        ]
+      }
+    },
+    "CLA MixHub Lite Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixhub",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → фильтры → EQ → динамика → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Line, Mic, Analog, фильтры."
+          },
+          {
+            "block": "EQ",
+            "text": "Четыре полосы."
+          },
+          {
+            "block": "Динамика",
+            "text": "Компрессор и гейт."
+          },
+          {
+            "block": "Выход",
+            "text": "Фейдер, ширина, метры."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Line / Mic",
+            "role": "Вход",
+            "hear": "Line — чисто, Mic до +50 дБ",
+            "start": "0 дБ",
+            "tooFar": "Mic +50 — внутренний перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analog / Noise",
+            "role": "Характер",
+            "hear": "Гармоники и шум консоли",
+            "start": "Analog вкл.",
+            "tooFar": "Выкл. — чище и легче CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HP / LP / Phase / -20 dB Pad",
+            "role": "Фильтры",
+            "hear": "Срезы, фаза и пад",
+            "start": "HP 80 Гц",
+            "tooFar": "Пад без нужды — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HF / HMF / LMF / LF",
+            "role": "Эквалайзер",
+            "hear": "4 полосы, ±15 дБ, Q у середины",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перекос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type",
+            "role": "Компрессор",
+            "hear": "Desk или Bluey",
+            "start": "Desk",
+            "tooFar": "Bluey — грязнее",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Threshold / Ratio",
+            "role": "Порог и степень",
+            "hear": "Компрессия или расширение",
+            "start": "Ratio 4:1",
+            "tooFar": "Ratio inf — лимитер",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "30% — мало компрессии",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gate / Expander / Ducker",
+            "role": "Гейт",
+            "hear": "Порог, Range, Hold, Release",
+            "start": "Gate, Hold 50 мс",
+            "tooFar": "Range −60 дБ — рвёт хвосты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SC EQ / EXT SC",
+            "role": "Боковая цепь",
+            "hear": "Фильтр ключа и внешний вход",
+            "start": "Выкл.",
+            "tooFar": "Без сигнала — не работает",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output / Width",
+            "role": "Выход",
+            "hear": "Фейдер и стерео-ширина",
+            "start": "0 дБ, ширина 0",
+            "tooFar": "Ширина в край — фаза",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить в каждый канал.",
+          "Line 0 дБ.",
+          "EQ по нулям.",
+          "Comp Desk, Ratio 4:1.",
+          "Gate выкл.",
+          "Собрать Bucket из 8 дорожек."
+        ],
+        "quickStart": [
+          "Desk, Ratio 4:1, Mix 100%.",
+          "Mic +6 для плотности."
+        ],
+        "mistakes": [
+          {
+            "text": "Mic +50",
+            "fix": "Внутренний перегруз и THD."
+          },
+          {
+            "text": "Ducker вместо Gate",
+            "fix": "Тихие части приглушаются, а не режутся."
+          }
+        ]
+      }
+    },
+    "CLA MixHub Lite Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixhub",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → фильтры → EQ → динамика → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Line, Mic, Analog, фильтры."
+          },
+          {
+            "block": "EQ",
+            "text": "Четыре полосы."
+          },
+          {
+            "block": "Динамика",
+            "text": "Компрессор и гейт."
+          },
+          {
+            "block": "Выход",
+            "text": "Фейдер, ширина, метры."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Line / Mic",
+            "role": "Вход",
+            "hear": "Line — чисто, Mic до +50 дБ",
+            "start": "0 дБ",
+            "tooFar": "Mic +50 — внутренний перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analog / Noise",
+            "role": "Характер",
+            "hear": "Гармоники и шум консоли",
+            "start": "Analog вкл.",
+            "tooFar": "Выкл. — чище и легче CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HP / LP / Phase / -20 dB Pad",
+            "role": "Фильтры",
+            "hear": "Срезы, фаза и пад",
+            "start": "HP 80 Гц",
+            "tooFar": "Пад без нужды — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HF / HMF / LMF / LF",
+            "role": "Эквалайзер",
+            "hear": "4 полосы, ±15 дБ, Q у середины",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перекос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type",
+            "role": "Компрессор",
+            "hear": "Desk или Bluey",
+            "start": "Desk",
+            "tooFar": "Bluey — грязнее",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Threshold / Ratio",
+            "role": "Порог и степень",
+            "hear": "Компрессия или расширение",
+            "start": "Ratio 4:1",
+            "tooFar": "Ratio inf — лимитер",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "30% — мало компрессии",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gate / Expander / Ducker",
+            "role": "Гейт",
+            "hear": "Порог, Range, Hold, Release",
+            "start": "Gate, Hold 50 мс",
+            "tooFar": "Range −60 дБ — рвёт хвосты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SC EQ / EXT SC",
+            "role": "Боковая цепь",
+            "hear": "Фильтр ключа и внешний вход",
+            "start": "Выкл.",
+            "tooFar": "Без сигнала — не работает",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output / Width",
+            "role": "Выход",
+            "hear": "Фейдер и стерео-ширина",
+            "start": "0 дБ, ширина 0",
+            "tooFar": "Ширина в край — фаза",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить в каждый канал.",
+          "Line 0 дБ.",
+          "EQ по нулям.",
+          "Comp Desk, Ratio 4:1.",
+          "Gate выкл.",
+          "Собрать Bucket из 8 дорожек."
+        ],
+        "quickStart": [
+          "Desk, Ratio 4:1, Mix 100%.",
+          "Mic +6 для плотности."
+        ],
+        "mistakes": [
+          {
+            "text": "Mic +50",
+            "fix": "Внутренний перегруз и THD."
+          },
+          {
+            "text": "Ducker вместо Gate",
+            "fix": "Тихие части приглушаются, а не режутся."
+          }
+        ]
+      }
+    },
+    "CLA MixHub Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixhub",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → фильтры → EQ → динамика → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Line, Mic, Analog, фильтры."
+          },
+          {
+            "block": "EQ",
+            "text": "Четыре полосы."
+          },
+          {
+            "block": "Динамика",
+            "text": "Компрессор и гейт."
+          },
+          {
+            "block": "Выход",
+            "text": "Фейдер, ширина, метры."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Line / Mic",
+            "role": "Вход",
+            "hear": "Line — чисто, Mic до +50 дБ",
+            "start": "0 дБ",
+            "tooFar": "Mic +50 — внутренний перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analog / Noise",
+            "role": "Характер",
+            "hear": "Гармоники и шум консоли",
+            "start": "Analog вкл.",
+            "tooFar": "Выкл. — чище и легче CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HP / LP / Phase / -20 dB Pad",
+            "role": "Фильтры",
+            "hear": "Срезы, фаза и пад",
+            "start": "HP 80 Гц",
+            "tooFar": "Пад без нужды — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HF / HMF / LMF / LF",
+            "role": "Эквалайзер",
+            "hear": "4 полосы, ±15 дБ, Q у середины",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перекос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type",
+            "role": "Компрессор",
+            "hear": "Desk или Bluey",
+            "start": "Desk",
+            "tooFar": "Bluey — грязнее",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Threshold / Ratio",
+            "role": "Порог и степень",
+            "hear": "Компрессия или расширение",
+            "start": "Ratio 4:1",
+            "tooFar": "Ratio inf — лимитер",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "30% — мало компрессии",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gate / Expander / Ducker",
+            "role": "Гейт",
+            "hear": "Порог, Range, Hold, Release",
+            "start": "Gate, Hold 50 мс",
+            "tooFar": "Range −60 дБ — рвёт хвосты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SC EQ / EXT SC",
+            "role": "Боковая цепь",
+            "hear": "Фильтр ключа и внешний вход",
+            "start": "Выкл.",
+            "tooFar": "Без сигнала — не работает",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output / Width",
+            "role": "Выход",
+            "hear": "Фейдер и стерео-ширина",
+            "start": "0 дБ, ширина 0",
+            "tooFar": "Ширина в край — фаза",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить в каждый канал.",
+          "Line 0 дБ.",
+          "EQ по нулям.",
+          "Comp Desk, Ratio 4:1.",
+          "Gate выкл.",
+          "Собрать Bucket из 8 дорожек."
+        ],
+        "quickStart": [
+          "Desk, Ratio 4:1, Mix 100%.",
+          "Mic +6 для плотности."
+        ],
+        "mistakes": [
+          {
+            "text": "Mic +50",
+            "fix": "Внутренний перегруз и THD."
+          },
+          {
+            "text": "Ducker вместо Gate",
+            "fix": "Тихие части приглушаются, а не режутся."
+          }
+        ]
+      }
+    },
+    "CLA MixHub Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-mixhub",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → фильтры → EQ → динамика → выход.",
+        "structure": [
+          {
+            "block": "Вход",
+            "text": "Line, Mic, Analog, фильтры."
+          },
+          {
+            "block": "EQ",
+            "text": "Четыре полосы."
+          },
+          {
+            "block": "Динамика",
+            "text": "Компрессор и гейт."
+          },
+          {
+            "block": "Выход",
+            "text": "Фейдер, ширина, метры."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Line / Mic",
+            "role": "Вход",
+            "hear": "Line — чисто, Mic до +50 дБ",
+            "start": "0 дБ",
+            "tooFar": "Mic +50 — внутренний перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analog / Noise",
+            "role": "Характер",
+            "hear": "Гармоники и шум консоли",
+            "start": "Analog вкл.",
+            "tooFar": "Выкл. — чище и легче CPU",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HP / LP / Phase / -20 dB Pad",
+            "role": "Фильтры",
+            "hear": "Срезы, фаза и пад",
+            "start": "HP 80 Гц",
+            "tooFar": "Пад без нужды — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HF / HMF / LMF / LF",
+            "role": "Эквалайзер",
+            "hear": "4 полосы, ±15 дБ, Q у середины",
+            "start": "0 дБ",
+            "tooFar": "+6 дБ — перекос",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Type",
+            "role": "Компрессор",
+            "hear": "Desk или Bluey",
+            "start": "Desk",
+            "tooFar": "Bluey — грязнее",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Threshold / Ratio",
+            "role": "Порог и степень",
+            "hear": "Компрессия или расширение",
+            "start": "Ratio 4:1",
+            "tooFar": "Ratio inf — лимитер",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "30% — мало компрессии",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gate / Expander / Ducker",
+            "role": "Гейт",
+            "hear": "Порог, Range, Hold, Release",
+            "start": "Gate, Hold 50 мс",
+            "tooFar": "Range −60 дБ — рвёт хвосты",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "SC EQ / EXT SC",
+            "role": "Боковая цепь",
+            "hear": "Фильтр ключа и внешний вход",
+            "start": "Выкл.",
+            "tooFar": "Без сигнала — не работает",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output / Width",
+            "role": "Выход",
+            "hear": "Фейдер и стерео-ширина",
+            "start": "0 дБ, ширина 0",
+            "tooFar": "Ширина в край — фаза",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить в каждый канал.",
+          "Line 0 дБ.",
+          "EQ по нулям.",
+          "Comp Desk, Ratio 4:1.",
+          "Gate выкл.",
+          "Собрать Bucket из 8 дорожек."
+        ],
+        "quickStart": [
+          "Desk, Ratio 4:1, Mix 100%.",
+          "Mic +6 для плотности."
+        ],
+        "mistakes": [
+          {
+            "text": "Mic +50",
+            "fix": "Внутренний перегруз и THD."
+          },
+          {
+            "text": "Ducker вместо Gate",
+            "fix": "Тихие части приглушаются, а не режутся."
+          }
+        ]
+      }
+    },
+    "CLA Nx Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-nx",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → выбор мониторов и наушников → комната и Ambience → уровень → наушники.",
+        "structure": [
+          {
+            "block": "Мониторы",
+            "text": "CLA-10 + саб, Ocean Way HR1, бумбокс."
+          },
+          {
+            "block": "Комната",
+            "text": "Rotate Studio и Ambience 60–160%."
+          },
+          {
+            "block": "Наушники",
+            "text": "Кривая под модель."
+          },
+          {
+            "block": "Сервис",
+            "text": "Head Tracking и уровни."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Studio Monitors",
+            "role": "Мониторы",
+            "hear": "Три комплекта комнаты",
+            "start": "CLA-10 + Sub",
+            "tooFar": "Бумбокс — мало низа",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Rotate Studio",
+            "role": "Поворот комнаты",
+            "hear": "0° по умолчанию",
+            "start": "0°",
+            "tooFar": "180° — образ сзади",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Ambience",
+            "role": "Амбиенс",
+            "hear": "60–160% от замера",
+            "start": "100%",
+            "tooFar": "160% — больше комнаты",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Headphone EQ",
+            "role": "Кривая наушников",
+            "hear": "Выбор модели",
+            "start": "Своя модель",
+            "tooFar": "Без кривой — окрас",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Head Tracking",
+            "role": "Трекинг головы",
+            "hear": "Камера или трекер",
+            "start": "Выкл.",
+            "tooFar": "Вкл. — комната стоит",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Monitor Level",
+            "role": "Уровень",
+            "hear": "Громкость наушников",
+            "start": "−6 дБ",
+            "tooFar": "+6 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на мастер.",
+          "Выбрать CLA-10 + Sub.",
+          "Указать модель наушников.",
+          "Ambience 100%.",
+          "Output по уровню.",
+          "Перед экспортом выключить."
+        ],
+        "quickStart": [
+          "CLA-10 + Sub, Ambience 100%.",
+          "Перед рендером bypass."
+        ],
+        "mistakes": [
+          {
+            "text": "Оставить плагин включённым при экспорте",
+            "fix": "В микс попадёт акустика комнаты."
+          },
+          {
+            "text": "Ambience 160%",
+            "fix": "Оценка реверба становится неверной."
+          }
+        ]
+      }
+    },
+    "CLA Unplugged": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-unplugged",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → EQ → компрессия → два реверба и дилей → Direct → выход.",
+        "structure": [
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Динамика",
+            "text": "Compress."
+          },
+          {
+            "block": "Пространство",
+            "text": "Reverb 1 и 2 с предзадержками."
+          },
+          {
+            "block": "Маршрут",
+            "text": "Direct и Output."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — звонко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb 1",
+            "role": "Первый реверб",
+            "hear": "Room, Hall или Chamber",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay 1",
+            "role": "Предзадержка 1",
+            "hear": "1/64T…1/4, по темпу",
+            "start": "1/16, выкл.",
+            "tooFar": "Долго — отрыв от источника",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb 2",
+            "role": "Второй реверб",
+            "hear": "Tight, Large или Canyon",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay 2",
+            "role": "Предзадержка 2",
+            "hear": "1/64T…1/4, по темпу",
+            "start": "1/16, выкл.",
+            "tooFar": "Долго — отрыв",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "Slap, 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Direct",
+            "role": "Прямой сигнал",
+            "hear": "Вкл. для вставки, выкл. для посыла",
+            "start": "Вкл.",
+            "tooFar": "Выкл. на вставке — пропал сухой",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на акустику.",
+          "Sensitivity по LED.",
+          "Bass и Treble по 0.",
+          "Reverb 1 Room 2.",
+          "Pre-Delay 1 1/16.",
+          "Direct вкл."
+        ],
+        "quickStart": [
+          "Room 2, Pre-Delay 1/16.",
+          "Compress Push 2."
+        ],
+        "mistakes": [
+          {
+            "text": "Direct выкл. на вставке",
+            "fix": "Пропадает сухой сигнал."
+          },
+          {
+            "text": "Оба реверба по +5",
+            "fix": "Инструмент тонет в хвосте."
+          }
+        ]
+      }
+    },
+    "CLA Unplugged Mono/Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-unplugged",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Моно-вход → EQ → компрессия → стереоэффекты → Direct → выход.",
+        "structure": [
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Пространство",
+            "text": "Два реверба и дилей."
+          },
+          {
+            "block": "Стерео",
+            "text": "Ширина хвоста."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — звонко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb 1",
+            "role": "Первый реверб",
+            "hear": "Room, Hall или Chamber",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay 1",
+            "role": "Предзадержка 1",
+            "hear": "1/64T…1/4, по темпу",
+            "start": "1/16, выкл.",
+            "tooFar": "Долго — отрыв от источника",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb 2",
+            "role": "Второй реверб",
+            "hear": "Tight, Large или Canyon",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay 2",
+            "role": "Предзадержка 2",
+            "hear": "1/64T…1/4, по темпу",
+            "start": "1/16, выкл.",
+            "tooFar": "Долго — отрыв",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "Slap, 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Direct",
+            "role": "Прямой сигнал",
+            "hear": "Вкл. для вставки, выкл. для посыла",
+            "start": "Вкл.",
+            "tooFar": "Выкл. на вставке — пропал сухой",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на моно-гитару.",
+          "Sensitivity по LED.",
+          "Reverb 1 Room 2.",
+          "Reverb 2 Tight 1.",
+          "Direct вкл.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Room 2 + Tight 1.",
+          "Direct вкл."
+        ],
+        "mistakes": [
+          {
+            "text": "Delay +4",
+            "fix": "Бой превращается в кашу."
+          },
+          {
+            "text": "Pre-Delay 1 на 1/4",
+            "fix": "Инструмент отрывается от хвоста."
+          }
+        ]
+      }
+    },
+    "CLA Unplugged Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-unplugged",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → EQ → компрессия → ревербы и дилей → Balance → выход.",
+        "structure": [
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Стерео",
+            "text": "Balance и два реверба."
+          },
+          {
+            "block": "Маршрут",
+            "text": "Direct и Output."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Balance",
+            "role": "Баланс",
+            "hear": "Сдвиг между левым и правым",
+            "start": "0 дБ",
+            "tooFar": "±6 дБ — перекос",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — звонко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb 1",
+            "role": "Первый реверб",
+            "hear": "Room, Hall или Chamber",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay 1",
+            "role": "Предзадержка 1",
+            "hear": "1/64T…1/4, по темпу",
+            "start": "1/16, выкл.",
+            "tooFar": "Долго — отрыв от источника",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb 2",
+            "role": "Второй реверб",
+            "hear": "Tight, Large или Canyon",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pre-Delay 2",
+            "role": "Предзадержка 2",
+            "hear": "1/64T…1/4, по темпу",
+            "start": "1/16, выкл.",
+            "tooFar": "Долго — отрыв",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "Slap, 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — грязь",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Direct",
+            "role": "Прямой сигнал",
+            "hear": "Вкл. для вставки, выкл. для посыла",
+            "start": "Вкл.",
+            "tooFar": "Выкл. на вставке — пропал сухой",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на стерео-пиано.",
+          "Sensitivity по LED.",
+          "Reverb 1 Hall 2.",
+          "Pre-Delay 1 1/16.",
+          "Balance 0.",
+          "Direct вкл."
+        ],
+        "quickStart": [
+          "Hall 2, Pre-Delay 1/16.",
+          "Balance по центру."
+        ],
+        "mistakes": [
+          {
+            "text": "Balance ±6",
+            "fix": "Образ уезжает в сторону."
+          },
+          {
+            "text": "Reverb 2 Canyon +5",
+            "fix": "Звук уходит вдаль."
+          }
+        ]
+      }
+    },
+    "CLA Vocals": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-vocals",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → EQ → компрессия → реверб и дилей → даблинг → выход.",
+        "structure": [
+          {
+            "block": "Тон",
+            "text": "Bass и Treble с цветами."
+          },
+          {
+            "block": "Динамика",
+            "text": "Compress Push/Spank/Wall."
+          },
+          {
+            "block": "Пространство",
+            "text": "Reverb и Delay."
+          },
+          {
+            "block": "Ширина",
+            "text": "Pitch."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb",
+            "role": "Реверб",
+            "hear": "Tight, Large или Chamber",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "Slap 1/16, 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pitch",
+            "role": "Даблинг",
+            "hear": "Stereo, Wide или Spreader",
+            "start": "0",
+            "tooFar": "+4 — расстроено",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на вокал.",
+          "Sensitivity по жёлтому LED.",
+          "Bass и Treble по 0.",
+          "Compress 2 в Spank.",
+          "Reverb 1 Tight.",
+          "Pitch 1 Stereo."
+        ],
+        "quickStart": [
+          "Compress 2 в Spank, Tight 1.",
+          "Pitch 1, Output 0."
+        ],
+        "mistakes": [
+          {
+            "text": "Compress Wall +6",
+            "fix": "Вокал становится плоским."
+          },
+          {
+            "text": "Reverb +5",
+            "fix": "Слова теряются в хвосте."
+          }
+        ]
+      }
+    },
+    "CLA Vocals Mono/Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-vocals",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Моно-вход → EQ → компрессия → стереоэффекты → выход.",
+        "structure": [
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Динамика",
+            "text": "Compress."
+          },
+          {
+            "block": "Стерео",
+            "text": "Pitch и реверб."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb",
+            "role": "Реверб",
+            "hear": "Tight, Large или Chamber",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "Slap 1/16, 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pitch",
+            "role": "Даблинг",
+            "hear": "Stereo, Wide или Spreader",
+            "start": "0",
+            "tooFar": "+4 — расстроено",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на моно-вокал.",
+          "Sensitivity по LED.",
+          "Compress 2.",
+          "Pitch 2 в Wide.",
+          "Reverb 1 Tight.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Compress 2, Pitch Wide 2.",
+          "Tight 1."
+        ],
+        "mistakes": [
+          {
+            "text": "Pitch +5",
+            "fix": "Голос звучит расстроенно."
+          },
+          {
+            "text": "Delay 1/4 +4",
+            "fix": "Слова наезжают друг на друга."
+          }
+        ]
+      }
+    },
+    "CLA Vocals Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-vocals",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → EQ → компрессия → реверб и дилей → Balance → выход.",
+        "structure": [
+          {
+            "block": "Тон",
+            "text": "Bass и Treble."
+          },
+          {
+            "block": "Стерео",
+            "text": "Balance и Pitch."
+          },
+          {
+            "block": "Пространство",
+            "text": "Реверб и дилей."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Input Sensitivity",
+            "role": "Вход",
+            "hear": "Подгонка уровня под шкалу",
+            "start": "0",
+            "tooFar": "+10 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Balance",
+            "role": "Баланс",
+            "hear": "Сдвиг между левым и правым",
+            "start": "0 дБ",
+            "tooFar": "±6 дБ — перекос",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Bass",
+            "role": "Низ",
+            "hear": "Полка Sub/Lower/Upper",
+            "start": "0",
+            "tooFar": "+4 — бубнит",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Treble",
+            "role": "Верх",
+            "hear": "Bite, Top или Roof",
+            "start": "0",
+            "tooFar": "+4 — резко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Compress",
+            "role": "Компрессия",
+            "hear": "Push, Spank или Wall",
+            "start": "0",
+            "tooFar": "+6 — раздавлено",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reverb",
+            "role": "Реверб",
+            "hear": "Tight, Large или Chamber",
+            "start": "0",
+            "tooFar": "+4 — далеко",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Delay",
+            "role": "Дилей",
+            "hear": "Slap 1/16, 1/8 или 1/4",
+            "start": "0",
+            "tooFar": "+4 — каша",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Pitch",
+            "role": "Даблинг",
+            "hear": "Stereo, Wide или Spreader",
+            "start": "0",
+            "tooFar": "+4 — расстроено",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output",
+            "role": "Выход",
+            "hear": "Уровень",
+            "start": "0",
+            "tooFar": "+4 — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на шину бэков.",
+          "Sensitivity по LED.",
+          "Compress 2 в Push.",
+          "Reverb 1 Large 2.",
+          "Balance 0.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Push 2, Large 2.",
+          "Balance по центру."
+        ],
+        "mistakes": [
+          {
+            "text": "Reverb Large +5",
+            "fix": "Бэки уходят вдаль."
+          },
+          {
+            "text": "Balance ±6",
+            "fix": "Хор съезжает в сторону."
+          }
+        ]
+      }
+    },
+    "CLA-2A Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-2a",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → T4 → Gain → Trim → выход.",
+        "structure": [
+          {
+            "block": "Компрессия",
+            "text": "Peak Reduction и режим."
+          },
+          {
+            "block": "Ключ",
+            "text": "HiFreq."
+          },
+          {
+            "block": "Выход",
+            "text": "Gain, Mix, Trim."
+          },
+          {
+            "block": "Сервис",
+            "text": "Analog и VU."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Peak Reduction",
+            "role": "Компрессия",
+            "hear": "0–100, рабочая зона 30–50",
+            "start": "35",
+            "tooFar": "70 — раздавлено",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "Компенсация после компрессии",
+            "start": "32,3 (unity)",
+            "tooFar": "60 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp / Limiter",
+            "role": "Режим",
+            "hear": "Около 3:1 или около 100:1",
+            "start": "Comp",
+            "tooFar": "Limiter на вокале — жёстко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HiFreq",
+            "role": "Ключ по верху",
+            "hear": "Меньше 100 — сильнее реагирует на верх",
+            "start": "100 (Flat)",
+            "tooFar": "30 — де-эссер",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analog",
+            "role": "Аналог",
+            "hear": "Шум и фон 50 или 60 Гц",
+            "start": "Off",
+            "tooFar": "60 Гц — слышен фон",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "50% — половина",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trim",
+            "role": "Выход",
+            "hear": "Точная подстройка уровня",
+            "start": "0 дБ",
+            "tooFar": "+18 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "VU Display",
+            "role": "Индикатор",
+            "hear": "Input, Gain Reduction или Output",
+            "start": "GR",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Auto Makeup",
+            "role": "Автокомпенсация",
+            "hear": "Gain следует за Peak Reduction",
+            "start": "Выкл.",
+            "tooFar": "Вкл. — потеря контроля",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на вокал.",
+          "Comp.",
+          "Peak Reduction 35.",
+          "Gain до unity (32,3).",
+          "VU в GR.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Peak Reduction 40, Gain 32,3.",
+          "HiFreq Flat."
+        ],
+        "mistakes": [
+          {
+            "text": "Peak Reduction 70",
+            "fix": "Вокал теряет атаку и воздух."
+          },
+          {
+            "text": "Analog 60 Гц",
+            "fix": "В тихих местах слышен фон."
+          }
+        ]
+      }
+    },
+    "CLA-2A Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/cla-2a",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → T4 → Gain → Mix → Trim → выход.",
+        "structure": [
+          {
+            "block": "Компрессия",
+            "text": "Peak Reduction и режим."
+          },
+          {
+            "block": "Стерео",
+            "text": "Один детектор на оба канала."
+          },
+          {
+            "block": "Выход",
+            "text": "Gain, Mix, Trim."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Peak Reduction",
+            "role": "Компрессия",
+            "hear": "0–100, рабочая зона 30–50",
+            "start": "35",
+            "tooFar": "70 — раздавлено",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "Компенсация после компрессии",
+            "start": "32,3 (unity)",
+            "tooFar": "60 — перегруз",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Comp / Limiter",
+            "role": "Режим",
+            "hear": "Около 3:1 или около 100:1",
+            "start": "Comp",
+            "tooFar": "Limiter на вокале — жёстко",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "HiFreq",
+            "role": "Ключ по верху",
+            "hear": "Меньше 100 — сильнее реагирует на верх",
+            "start": "100 (Flat)",
+            "tooFar": "30 — де-эссер",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analog",
+            "role": "Аналог",
+            "hear": "Шум и фон 50 или 60 Гц",
+            "start": "Off",
+            "tooFar": "60 Гц — слышен фон",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mix",
+            "role": "Параллель",
+            "hear": "Сухой и сжатый",
+            "start": "100%",
+            "tooFar": "50% — половина",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trim",
+            "role": "Выход",
+            "hear": "Точная подстройка уровня",
+            "start": "0 дБ",
+            "tooFar": "+18 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "VU Display",
+            "role": "Индикатор",
+            "hear": "Input, Gain Reduction или Output",
+            "start": "GR",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Auto Makeup",
+            "role": "Автокомпенсация",
+            "hear": "Gain следует за Peak Reduction",
+            "start": "Выкл.",
+            "tooFar": "Вкл. — потеря контроля",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить на шину.",
+          "Comp.",
+          "Peak Reduction 30.",
+          "Gain до unity.",
+          "Mix 100%.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Peak Reduction 30 на шине.",
+          "Mix 100%."
+        ],
+        "mistakes": [
+          {
+            "text": "Peak Reduction 60",
+            "fix": "Шина теряет динамику."
+          },
+          {
+            "text": "Mix 50% без нужды",
+            "fix": "Пропадает плотность."
+          }
+        ]
+      }
     }
   }
 }
