@@ -74,7 +74,7 @@ for src in VENDOR_PLUGINS:
     assert len(g['plain']['sources']) >= 2, name
     assert name in HTML and src['link'] in HTML, name
 
-assert controls == 760, controls
+assert controls == 762, controls
 assert settings == 500, settings
 assert sum(len(v) for v in VENDOR_STARTERS.values()) == 500
 assert DB['coverage']['plugins'] == 1911
@@ -85,7 +85,7 @@ assert DB['coverage']['officialExactProductPages'] == 716
 assert DB['coverage']['officialVendorManualHubs'] == 16
 assert DB['coverage']['families'] == 70
 assert DB['coverage']['productSpecificControlMaps'] >= 478
-assert DB['coverage']['plainControls'] == 9650
+assert DB['coverage']['plainControls'] == 9685
 print(json.dumps({
     'status': 'PASS',
     'products': 125,
