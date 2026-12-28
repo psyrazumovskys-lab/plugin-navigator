@@ -23,6 +23,8 @@ assert len(REMAINING) == len(set(REMAINING))
 BLOCKS = ('flow', 'structure', 'quickStart', 'mistakes', 'sourceUrl')
 MIN_CONTROLS = 4
 COMPACT_MIN = 1
+# Плагины, у которых на панели физически меньше четырёх органов.
+FEW_CONTROLS = {'DaTube': 3}
 BAD_EVIDENCE = {'FL', 'PD'}
 
 
@@ -33,7 +35,7 @@ def check(name: str, p: dict) -> list[str]:
         if not g.get(b):
             errs.append(f'{name}: нет блока {b}')
     controls = g.get('controls') or []
-    need = COMPACT_MIN if g.get('compact') else MIN_CONTROLS
+    need = FEW_CONTROLS.get(name, COMPACT_MIN if g.get('compact') else MIN_CONTROLS)
     if g.get('compact') and not g.get('compactNote'):
         errs.append(f'{name}: compact без compactNote')
     if len(controls) < need:
