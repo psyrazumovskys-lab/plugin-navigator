@@ -47509,6 +47509,336 @@
           }
         ]
       }
+    },
+    "Link": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://acondigital.com/products/acoustica/",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Клип → Send to Acoustica → правка → Send Back → Render.",
+        "structure": [
+          {
+            "block": "Передача",
+            "text": "Send to Acoustica."
+          },
+          {
+            "block": "Правка",
+            "text": "Edit in Acoustica."
+          },
+          {
+            "block": "Возврат",
+            "text": "Send Back и Render."
+          },
+          {
+            "block": "Тайминг",
+            "text": "Duration / Reverse."
+          }
+        ],
+        "controls": [
+          {
+            "name": "AudioSuite > Other > Acoustica 8 Link",
+            "role": "Пункт меню",
+            "hear": "Откуда запускается мост",
+            "start": "Other > Acoustica 8 Link",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Send to Acoustica",
+            "role": "Передать клип",
+            "hear": "Отправляет выделение в редактор",
+            "start": "Передать клип",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Edit in Acoustica",
+            "role": "Правка в Acoustica",
+            "hear": "Открывает клип в редакторе",
+            "start": "Правка в Acoustica",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Send Back",
+            "role": "Вернуть",
+            "hear": "Возвращает материал из редактора",
+            "start": "—",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Render",
+            "role": "Рендер",
+            "hear": "Применяет результат к клипу",
+            "start": "Вернуть в Pro Tools",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Duration / Reverse",
+            "role": "Длина и реверс",
+            "hear": "Подгоняет длину и разворачивает материал",
+            "start": "По таймингу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Выделить клип в Pro Tools.",
+          "Открыть AudioSuite > Other > Acoustica 8 Link.",
+          "Send to Acoustica.",
+          "Править в редакторе.",
+          "Send Back.",
+          "Render."
+        ],
+        "quickStart": [
+          "Send to Acoustica, затем Render.",
+          "Проверить позицию на таймлайне."
+        ],
+        "mistakes": [
+          {
+            "text": "Render без Send Back",
+            "fix": "В клип вернётся старая версия."
+          },
+          {
+            "text": "Reverse без проверки длины",
+            "fix": "Клип не совпадёт по таймингу."
+          }
+        ]
+      }
+    },
+    "DeBreath Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/debreath",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция вдохов → снижение → фейды → выход.",
+        "structure": [
+          {
+            "block": "Детекция",
+            "text": "Breath и Energy Threshold."
+          },
+          {
+            "block": "Глубина",
+            "text": "Reduction."
+          },
+          {
+            "block": "Края",
+            "text": "Fade In и Fade Out."
+          },
+          {
+            "block": "Фон",
+            "text": "Room Tone."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Breath Threshold",
+            "role": "Порог вдоха",
+            "hear": "Похожесть фрагмента на шаблон вдоха",
+            "start": "60",
+            "tooFar": "Высоко — вдохи остаются",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Energy Threshold",
+            "role": "Порог энергии",
+            "hear": "Ниже него фрагмент считается вдохом",
+            "start": "40",
+            "tooFar": "Низко — режет тихие слова",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reduction",
+            "role": "Глубина",
+            "hear": "Насколько снижается вдох",
+            "start": "−12 дБ",
+            "tooFar": "−48 дБ — вдохов нет",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Fade In",
+            "role": "Фейд входа",
+            "hear": "Скорость появления вдоха, 0,1–200 мс",
+            "start": "20 мс",
+            "tooFar": "200 мс — размазано",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Fade Out",
+            "role": "Фейд выхода",
+            "hear": "Скорость ухода вдоха",
+            "start": "20 мс",
+            "tooFar": "200 мс — размазано",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Room Tone",
+            "role": "Тон комнаты",
+            "hear": "Тихий фон в месте вдоха",
+            "start": "20 %",
+            "tooFar": "Много — шипит",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Breath",
+            "role": "Мониторинг",
+            "hear": "Слушать только вдохи",
+            "start": "Вкл. при настройке",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на вокал.",
+          "Breath 60.",
+          "Energy 40.",
+          "Reduction −12 дБ.",
+          "Room Tone 20 %.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Breath 60, Energy 40, Reduction −12 дБ.",
+          "Room Tone 20 %."
+        ],
+        "mistakes": [
+          {
+            "text": "Energy слишком низко",
+            "fix": "Режутся тихие слова."
+          },
+          {
+            "text": "Reduction −48 дБ",
+            "fix": "Вдохи исчезают полностью, звук неестественный."
+          }
+        ]
+      }
+    },
+    "Waves DeBreath": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/debreath",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": "Вход → детекция → снижение → фейды → выход.",
+        "structure": [
+          {
+            "block": "Детекция",
+            "text": "Breath и Energy Threshold."
+          },
+          {
+            "block": "Глубина",
+            "text": "Reduction."
+          },
+          {
+            "block": "Края",
+            "text": "Fade In и Fade Out."
+          },
+          {
+            "block": "Фон",
+            "text": "Room Tone."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Breath Threshold",
+            "role": "Порог вдоха",
+            "hear": "Похожесть на шаблон вдоха",
+            "start": "60",
+            "tooFar": "Высоко — вдохи остаются",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Energy Threshold",
+            "role": "Порог энергии",
+            "hear": "Ниже него — вдох",
+            "start": "40",
+            "tooFar": "Низко — режет тихие слова",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Reduction",
+            "role": "Глубина",
+            "hear": "Сколько снимается",
+            "start": "−10 дБ",
+            "tooFar": "−48 дБ — полное удаление",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Fade In",
+            "role": "Фейд входа",
+            "hear": "0,1–200 мс",
+            "start": "20 мс",
+            "tooFar": "200 мс — размазано",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Fade Out",
+            "role": "Фейд выхода",
+            "hear": "0,1–200 мс",
+            "start": "20 мс",
+            "tooFar": "200 мс — размазано",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Room Tone",
+            "role": "Тон комнаты",
+            "hear": "Фон на месте вдоха",
+            "start": "20 %",
+            "tooFar": "Много — шипит",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Breath",
+            "role": "Мониторинг",
+            "hear": "Слушать только вдохи",
+            "start": "Вкл. при настройке",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на шину.",
+          "Breath 60.",
+          "Energy 40.",
+          "Reduction −10 дБ.",
+          "Room Tone 20 %.",
+          "Сравнить с bypass."
+        ],
+        "quickStart": [
+          "Breath 60, Energy 40.",
+          "Room Tone 20 %."
+        ],
+        "mistakes": [
+          {
+            "text": "Breath 90",
+            "fix": "Вдохи не находятся."
+          },
+          {
+            "text": "Fade 200 мс",
+            "fix": "Переходы размазаны."
+          }
+        ]
+      }
     }
   }
 }
