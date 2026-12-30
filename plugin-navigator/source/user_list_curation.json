@@ -51006,6 +51006,571 @@
           }
         ]
       }
+    },
+    "Q10 Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/q10",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "десяти полос с Frequency, Gain, Q."
+          },
+          {
+            "block": "Тип",
+            "text": "Filter Type и Band On/Off."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Gain и Output Gain."
+          },
+          {
+            "block": "Каналы",
+            "text": "Control Mode и Input Phase Invert."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Frequency",
+            "role": "Частота полосы",
+            "hear": "16 Гц–21 357 Гц: центр колокола или точка среза",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление полосы",
+            "hear": "От −18 до +18 дБ с шагом 0,1 дБ",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "От 0,5 до 100: выше Q — уже полоса",
+            "start": "1,0–2,0",
+            "tooFar": "100 — хирургическая зачистка",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Filter Type",
+            "role": "Тип фильтра",
+            "hear": "Parametric, Low shelf, High shelf, Low pass, High pass",
+            "start": "Parametric",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Отключает полосу целиком",
+            "start": "On у рабочей полосы",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Gain",
+            "role": "Вход",
+            "hear": "От −24 до 0 дБ",
+            "start": "0 дБ",
+            "tooFar": "−24 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Phase Invert",
+            "role": "Инверсия фазы",
+            "hear": "Переворачивает полярность входа",
+            "start": "+/− по проблеме",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Gain",
+            "role": "Выход",
+            "hear": "От −24 до +12 дБ",
+            "start": "0 дБ",
+            "tooFar": "+12 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trim",
+            "role": "Точная подстройка",
+            "hear": "Компенсация уровня после EQ",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Control Mode",
+            "role": "Режим каналов",
+            "hear": "Link left + right, left only, right only",
+            "start": "Link на стерео",
+            "tooFar": "Разные каналы без нужды — развал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Найти проблемную частоту.",
+          "Frequency и Gain ±3 дБ.",
+          "Q по ширине проблемы.",
+          "Filter Type по задаче.",
+          "Output Gain по уровню."
+        ],
+        "quickStart": [
+          "Frequency 2,5 кГц, Gain −3 дБ, Q 8.",
+          "Output Gain по уровню."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широкой проблеме",
+            "fix": "Вырезается узкая дырка, а гул остаётся."
+          },
+          {
+            "text": "Gain +18 дБ",
+            "fix": "Клип и резонанс."
+          }
+        ]
+      }
+    },
+    "Q10 Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/q10",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "десяти полос с Frequency, Gain, Q."
+          },
+          {
+            "block": "Тип",
+            "text": "Filter Type и Band On/Off."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Gain и Output Gain."
+          },
+          {
+            "block": "Каналы",
+            "text": "Control Mode и Input Phase Invert."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Frequency",
+            "role": "Частота полосы",
+            "hear": "16 Гц–21 357 Гц: центр колокола или точка среза",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление полосы",
+            "hear": "От −18 до +18 дБ с шагом 0,1 дБ",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "От 0,5 до 100: выше Q — уже полоса",
+            "start": "1,0–2,0",
+            "tooFar": "100 — хирургическая зачистка",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Filter Type",
+            "role": "Тип фильтра",
+            "hear": "Parametric, Low shelf, High shelf, Low pass, High pass",
+            "start": "Parametric",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Отключает полосу целиком",
+            "start": "On у рабочей полосы",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Gain",
+            "role": "Вход",
+            "hear": "От −24 до 0 дБ",
+            "start": "0 дБ",
+            "tooFar": "−24 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Phase Invert",
+            "role": "Инверсия фазы",
+            "hear": "Переворачивает полярность входа",
+            "start": "+/− по проблеме",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Gain",
+            "role": "Выход",
+            "hear": "От −24 до +12 дБ",
+            "start": "0 дБ",
+            "tooFar": "+12 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trim",
+            "role": "Точная подстройка",
+            "hear": "Компенсация уровня после EQ",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Control Mode",
+            "role": "Режим каналов",
+            "hear": "Link left + right, left only, right only",
+            "start": "Link на стерео",
+            "tooFar": "Разные каналы без нужды — развал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Найти проблемную частоту.",
+          "Frequency и Gain ±3 дБ.",
+          "Q по ширине проблемы.",
+          "Filter Type по задаче.",
+          "Output Gain по уровню."
+        ],
+        "quickStart": [
+          "Control Mode Link на стерео.",
+          "Frequency 2,5 кГц, Gain −3 дБ, Q 8."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широкой проблеме",
+            "fix": "Вырезается узкая дырка, а гул остаётся."
+          },
+          {
+            "text": "Gain +18 дБ",
+            "fix": "Клип и резонанс."
+          }
+        ]
+      }
+    },
+    "Q4 Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/q10",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "четырёх полос с Frequency, Gain, Q."
+          },
+          {
+            "block": "Тип",
+            "text": "Filter Type и Band On/Off."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Gain и Output Gain."
+          },
+          {
+            "block": "Каналы",
+            "text": "Control Mode и Input Phase Invert."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Frequency",
+            "role": "Частота полосы",
+            "hear": "16 Гц–21 357 Гц: центр колокола или точка среза",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление полосы",
+            "hear": "От −18 до +18 дБ с шагом 0,1 дБ",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "От 0,5 до 100: выше Q — уже полоса",
+            "start": "1,0–2,0",
+            "tooFar": "100 — хирургическая зачистка",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Filter Type",
+            "role": "Тип фильтра",
+            "hear": "Parametric, Low shelf, High shelf, Low pass, High pass",
+            "start": "Parametric",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Отключает полосу целиком",
+            "start": "On у рабочей полосы",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Gain",
+            "role": "Вход",
+            "hear": "От −24 до 0 дБ",
+            "start": "0 дБ",
+            "tooFar": "−24 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Phase Invert",
+            "role": "Инверсия фазы",
+            "hear": "Переворачивает полярность входа",
+            "start": "+/− по проблеме",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Gain",
+            "role": "Выход",
+            "hear": "От −24 до +12 дБ",
+            "start": "0 дБ",
+            "tooFar": "+12 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trim",
+            "role": "Точная подстройка",
+            "hear": "Компенсация уровня после EQ",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Control Mode",
+            "role": "Режим каналов",
+            "hear": "Link left + right, left only, right only",
+            "start": "Link на стерео",
+            "tooFar": "Разные каналы без нужды — развал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Найти проблемную частоту.",
+          "Frequency и Gain ±3 дБ.",
+          "Q по ширине проблемы.",
+          "Filter Type по задаче.",
+          "Output Gain по уровню."
+        ],
+        "quickStart": "Четыре полосы: 80 Гц, 400 Гц, 2,5 кГц, 8 кГц.",
+        "mistakes": [
+          {
+            "text": "Q 100 на широкой проблеме",
+            "fix": "Вырезается узкая дырка, а гул остаётся."
+          },
+          {
+            "text": "Gain +18 дБ",
+            "fix": "Клип и резонанс."
+          }
+        ]
+      }
+    },
+    "Q4 Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/q10",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "четырёх полос с Frequency, Gain, Q."
+          },
+          {
+            "block": "Тип",
+            "text": "Filter Type и Band On/Off."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Gain и Output Gain."
+          },
+          {
+            "block": "Каналы",
+            "text": "Control Mode и Input Phase Invert."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Frequency",
+            "role": "Частота полосы",
+            "hear": "16 Гц–21 357 Гц: центр колокола или точка среза",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление полосы",
+            "hear": "От −18 до +18 дБ с шагом 0,1 дБ",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "От 0,5 до 100: выше Q — уже полоса",
+            "start": "1,0–2,0",
+            "tooFar": "100 — хирургическая зачистка",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Filter Type",
+            "role": "Тип фильтра",
+            "hear": "Parametric, Low shelf, High shelf, Low pass, High pass",
+            "start": "Parametric",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Отключает полосу целиком",
+            "start": "On у рабочей полосы",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Gain",
+            "role": "Вход",
+            "hear": "От −24 до 0 дБ",
+            "start": "0 дБ",
+            "tooFar": "−24 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Phase Invert",
+            "role": "Инверсия фазы",
+            "hear": "Переворачивает полярность входа",
+            "start": "+/− по проблеме",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Gain",
+            "role": "Выход",
+            "hear": "От −24 до +12 дБ",
+            "start": "0 дБ",
+            "tooFar": "+12 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Trim",
+            "role": "Точная подстройка",
+            "hear": "Компенсация уровня после EQ",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Control Mode",
+            "role": "Режим каналов",
+            "hear": "Link left + right, left only, right only",
+            "start": "Link на стерео",
+            "tooFar": "Разные каналы без нужды — развал",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Вставить на дорожку.",
+          "Найти проблемную частоту.",
+          "Frequency и Gain ±3 дБ.",
+          "Q по ширине проблемы.",
+          "Filter Type по задаче.",
+          "Output Gain по уровню."
+        ],
+        "quickStart": [
+          "Control Mode Link.",
+          "Четыре полосы: 80 Гц, 400 Гц, 2,5 кГц, 8 кГц."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широкой проблеме",
+            "fix": "Вырезается узкая дырка, а гул остаётся."
+          },
+          {
+            "text": "Gain +18 дБ",
+            "fix": "Клип и резонанс."
+          }
+        ]
+      }
     }
   }
 }
