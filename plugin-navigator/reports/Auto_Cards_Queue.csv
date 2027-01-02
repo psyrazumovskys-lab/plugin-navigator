@@ -654,10 +654,6 @@ S2 · Waves (укрупнённые ручки),22,L3 UltraMaximizer Stereo,Wave
 S2 · Waves (укрупнённые ручки),22,Waves L3,Waves,Multiband maximizers,C · ручки укрупнены,7,https://www.waves.com/plugins/l3-multimaximizer,waves-l3
 S2 · Waves (укрупнённые ручки),22,L4 Ultramaximizer Mono,Waves,Multiband maximizers,C · ручки укрупнены,4,https://www.waves.com/plugins/l4-ultramaximizer,auto-waves-l4-ultramaximizer-mono
 S2 · Waves (укрупнённые ручки),22,L4 Ultramaximizer Stereo,Waves,Multiband maximizers,C · ручки укрупнены,4,https://www.waves.com/plugins/l4-ultramaximizer,auto-waves-l4-ultramaximizer-stereo
-S2 · Waves (укрупнённые ручки),22,LinEQ Broadband Mono,Waves,Linear-phase и mastering EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/linear-phase-equalizer,auto-waves-lineq-broadband-mono
-S2 · Waves (укрупнённые ручки),22,LinEQ Broadband Stereo,Waves,Linear-phase и mastering EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/linear-phase-equalizer,auto-waves-lineq-broadband-stereo
-S2 · Waves (укрупнённые ручки),22,LinEQ Lowband Mono,Waves,Linear-phase и mastering EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/linear-phase-equalizer,auto-waves-lineq-lowband-mono
-S2 · Waves (укрупнённые ручки),22,LinEQ Lowband Stereo,Waves,Linear-phase и mastering EQ,C · ручки укрупнены,4,https://www.waves.com/plugins/linear-phase-equalizer,auto-waves-lineq-lowband-stereo
 S2 · Waves (укрупнённые ручки),22,Waves Linear Phase EQ,Waves,Linear-phase и mastering EQ,C · ручки укрупнены,7,https://www.waves.com/plugins/linear-phase-equalizer,waves-linear-phase-eq
 S2 · Waves (укрупнённые ручки),22,LinMB Mono,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/linear-phase-multiband,auto-waves-linmb-mono
 S2 · Waves (укрупнённые ручки),22,LinMB Stereo,Waves,Multiband и spectral dynamics,C · ручки укрупнены,4,https://www.waves.com/plugins/linear-phase-multiband,auto-waves-linmb-stereo
@@ -675,9 +671,9 @@ S2 · Waves (укрупнённые ручки),22,M360 Manager 5.0/5.1,Waves,Wo
 S2 · Waves (укрупнённые ручки),22,M360 Manager 5.1,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/m360-surround-manager-mixdown,auto-waves-m360-manager-5-1
 S2 · Waves (укрупнённые ручки),22,M360 Mixdown 5.0,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/m360-surround-manager-mixdown,auto-waves-m360-mixdown-5-0
 S2 · Waves (укрупнённые ручки),22,M360 Mixdown 5.1,Waves,Workflow и session utilities,C · ручки укрупнены,4,https://www.waves.com/plugins/m360-surround-manager-mixdown,auto-waves-m360-mixdown-5-1
-S2 · Waves (укрупнённые ручки),23,Manny Marroquin Delay,Waves,Универсальные и character delays,C · ручки укрупнены,7,https://www.waves.com/plugins/manny-marroquin-delay,manny-marroquin-delay
-S2 · Waves (укрупнённые ручки),23,MannyM Delay Mono/Stereo,Waves,Универсальные и character delays,C · ручки укрупнены,4,https://www.waves.com/plugins/manny-marroquin-delay,auto-waves-mannym-delay-mono-stereo
-S2 · Waves (укрупнённые ручки),23,MannyM Delay Stereo,Waves,Универсальные и character delays,C · ручки укрупнены,4,https://www.waves.com/plugins/manny-marroquin-delay,auto-waves-mannym-delay-stereo
+S2 · Waves (укрупнённые ручки),22,Manny Marroquin Delay,Waves,Универсальные и character delays,C · ручки укрупнены,7,https://www.waves.com/plugins/manny-marroquin-delay,manny-marroquin-delay
+S2 · Waves (укрупнённые ручки),22,MannyM Delay Mono/Stereo,Waves,Универсальные и character delays,C · ручки укрупнены,4,https://www.waves.com/plugins/manny-marroquin-delay,auto-waves-mannym-delay-mono-stereo
+S2 · Waves (укрупнённые ручки),22,MannyM Delay Stereo,Waves,Универсальные и character delays,C · ручки укрупнены,4,https://www.waves.com/plugins/manny-marroquin-delay,auto-waves-mannym-delay-stereo
 S2 · Waves (укрупнённые ручки),23,Manny Marroquin Distortion,Waves,"Overdrive, distortion и fuzz",C · ручки укрупнены,7,https://www.waves.com/plugins/manny-marroquin-distortion,manny-marroquin-distortion
 S2 · Waves (укрупнённые ручки),23,MannyM Distortion Mono,Waves,"Overdrive, distortion и fuzz",C · ручки укрупнены,4,https://www.waves.com/plugins/manny-marroquin-distortion,auto-waves-mannym-distortion-mono
 S2 · Waves (укрупнённые ручки),23,MannyM Distortion Stereo,Waves,"Overdrive, distortion и fuzz",C · ручки укрупнены,4,https://www.waves.com/plugins/manny-marroquin-distortion,auto-waves-mannym-distortion-stereo
@@ -700,9 +696,9 @@ S2 · Waves (укрупнённые ручки),23,Maserati B72 Stereo,Waves,Ins
 S2 · Waves (укрупнённые ручки),23,Maserati DRM,Waves,"Drum, kick и snare macros",C · ручки укрупнены,7,https://www.waves.com/plugins/maserati-drm,maserati-drm
 S2 · Waves (укрупнённые ручки),23,Maserati DRM Mono,Waves,"Drum, kick и snare macros",C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-drm,auto-waves-maserati-drm-mono
 S2 · Waves (укрупнённые ручки),23,Maserati DRM Stereo,Waves,"Drum, kick и snare macros",C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-drm,auto-waves-maserati-drm-stereo
-S2 · Waves (укрупнённые ручки),24,Maserati GRP,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/maserati-grp,maserati-grp
-S2 · Waves (укрупнённые ручки),24,Maserati GRP Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-grp,auto-waves-maserati-grp-mono
-S2 · Waves (укрупнённые ручки),24,Maserati GRP Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-grp,auto-waves-maserati-grp-stereo
+S2 · Waves (укрупнённые ручки),23,Maserati GRP,Waves,Bus и mastering finishers,C · ручки укрупнены,7,https://www.waves.com/plugins/maserati-grp,maserati-grp
+S2 · Waves (укрупнённые ручки),23,Maserati GRP Mono,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-grp,auto-waves-maserati-grp-mono
+S2 · Waves (укрупнённые ручки),23,Maserati GRP Stereo,Waves,Bus и mastering finishers,C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-grp,auto-waves-maserati-grp-stereo
 S2 · Waves (укрупнённые ручки),24,Maserati GTi Mono/Stereo,Waves,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-gti,auto-waves-maserati-gti-mono-stereo
 S2 · Waves (укрупнённые ручки),24,Maserati GTi Stereo,Waves,"Clean, crunch и boutique guitar amps",C · ручки укрупнены,4,https://www.waves.com/plugins/maserati-gti,auto-waves-maserati-gti-stereo
 S2 · Waves (укрупнённые ручки),24,Maserati HMX,Waves,Harmonic enhancers,C · ручки укрупнены,7,https://www.waves.com/plugins/maserati-hmx,maserati-hmx
