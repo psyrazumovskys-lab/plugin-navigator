@@ -17316,43 +17316,91 @@
       ]
     },
     "PuigTec EQP-1A": {
-      "what": "Waves-модель Pultec EQP-1A (коллекция Jack Joseph Puig): раздельные Low Boost / Low Attenuate, High Boost с Bandwidth, High Attenuation; тумблер Mains добавляет сетевой фон 50/60 Гц и лёгкий шум ламп.",
-      "why": "Винтажные широкие кривые и знаменитый Pultec-приём низа (boost + cut одновременно) для кики, баса, мастера.",
-      "hear": "Подъём и срез одной частоты не отменяются: получается резонансная полка — низ плотный и собранный, верх — шёлковый. Resonant-кривые звучат музыкально даже на экстримах.",
-      "diff": "Gem EQP-1A — та же идея с непрерывными частотами; PuigTec — фикс-ступени как в железе и Mains-шум для верности. bx_pultec / bx_pultec Pro — альтернативные Pultec-модели.",
+      "what": "PuigTec EQP-1A — компонент Waves PuigTec EQs, пассивный ламповый эквалайзер EQP-1A на моно и стерео: низ и верх с отдельными подъёмом и срезом. Low Band Boost и Low Band Atten работают на одной из четырёх частот (20, 30, 60, 100 Гц) и дают тот самый резонансный низ при одновременном подъёме и срезе. Hi Bell Boost с шириной и частотой отвечает за верх, High Shelf Atten с выбором 5, 10 или 20 кГц — за срез, In выключает обработку, Mains добавляет фон питания, Gain правит выход.",
+      "why": "Тёплый низ и гладкий верх в стиле лампового пассивного эквалайзера.",
+      "hear": "Low Band Boost 3 и Low Band Atten 3 на 60 Гц дают плотный низ без гула, Hi Bell Boost 2 на 8 кГц — воздух.",
+      "diff": "Против обычного EQ: подъём и срез одной частоты работают одновременно, давая резонансную полку.",
       "sources": [
-        "https://weraveyou.com/2024/07/eq-tips-tricks-with-waves-puigtec-eq/",
-        "https://audiospectra.net/pultec-eq/",
-        "https://penny.cool/go-ahead-boost-and-attenuate-the-pultec-eqp-1a/"
+        "https://www.waves.com/plugins/puigtec-eqs",
+        "https://midimanuals.com/manuals/waves_audio/puigtec_eqp-1a/user_manual/puigtec-eqp-1a.pdf"
       ],
       "controls": [
         {
-          "name": "Low Boost / Attenuate",
-          "plain": "Подъём низа (20/30/60/100 Гц) и срез низа — раздельные ручки.",
-          "turn": "Приём: частота 60 Гц, Boost по вкусу, Attenuate 2–3 — низ усиливается и подтягивается. Для 808: 30 Гц boost 3–4 + atten.",
-          "start": "Boost +2…4, atten 2–3",
-          "tooFar": "Перекос низа на мастере — кумулятивно."
+          "name": "Low Band Boost",
+          "plain": "Подъём низа",
+          "turn": "0–11, до 18 дБ подъёма",
+          "start": "2",
+          "tooFar": "11 — предел"
         },
         {
-          "name": "High Boost / Attenuate / Bandwidth",
-          "plain": "Подъём верха (3–16 кГц) с шириной Bandwidth и отдельный срез верха.",
-          "turn": "Узкая полоса — акцент (5 кГц для снейра), широкая — воздух. 8 кГц — «сладкая» и вперёд, 16 — открыто.",
-          "start": "Boost +1…3, ширина широкая",
+          "name": "Low Band Atten",
+          "plain": "Срез низа",
+          "turn": "0–11, до 18 дБ ослабления",
+          "start": "0",
+          "tooFar": "11 — низ убран"
+        },
+        {
+          "name": "Low Band Frequency",
+          "plain": "Частота низа",
+          "turn": "20, 30, 60 или 100 Гц",
+          "start": "30 Гц",
+          "tooFar": "100 Гц — трогает низ середины"
+        },
+        {
+          "name": "Hi Bell Boost",
+          "plain": "Подъём верха",
+          "turn": "0–11, до 20 дБ",
+          "start": "2",
+          "tooFar": "11 — предел"
+        },
+        {
+          "name": "Hi Bell Bandwidth (Q)",
+          "plain": "Ширина верха",
+          "turn": "0 — остро, 11 — широко",
+          "start": "0",
+          "tooFar": "11 — широко, размазано"
+        },
+        {
+          "name": "Hi Bell Frequency",
+          "plain": "Частота верха",
+          "turn": "3, 4, 5, 8, 10, 12 или 16 кГц",
+          "start": "8 кГц",
+          "tooFar": "16 кГц — только воздух"
+        },
+        {
+          "name": "High Shelf Atten",
+          "plain": "Срез верха",
+          "turn": "0–11, до 18 дБ",
+          "start": "0",
+          "tooFar": "11 — верх убран"
+        },
+        {
+          "name": "High Shelf Frequency (Atten Sel)",
+          "plain": "Частота среза верха",
+          "turn": "5, 10 или 20 кГц",
+          "start": "20 кГц",
+          "tooFar": "5 кГц — глухо"
+        },
+        {
+          "name": "In",
+          "plain": "Включение",
+          "turn": "Выключает эквалайзер, оставляя аналоговое моделирование",
+          "start": "On",
           "tooFar": "—"
         },
         {
-          "name": "Frequency selectors",
-          "plain": "Ступенчатые селекторы частот низа/верха.",
-          "turn": "Смена частоты меняет характер даже при том же усилении.",
-          "start": "—",
-          "tooFar": "—"
+          "name": "Mains",
+          "plain": "Питание",
+          "turn": "Шум и фон блока питания: Off, 50 или 60 Гц",
+          "start": "60 Гц",
+          "tooFar": "Off — чисто"
         },
         {
-          "name": "Output",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение на одной громкости.",
-          "turn": "Выравнивайте уровень после правок.",
-          "start": "По bypass",
-          "tooFar": "—"
+          "name": "Gain",
+          "plain": "Выход",
+          "turn": "От −18 до +18 дБ",
+          "start": "0 дБ",
+          "tooFar": "+18 дБ — клип"
         }
       ]
     },
@@ -58588,164 +58636,316 @@
       ]
     },
     "H-EQ Mono": {
-      "what": "Моно-версия H-EQ — гибридного эквалайзера: пять параметрических полос, каждая из семи характеристик (винтажные US/UK консоли и цифра), HP/LP, аналоговая окраска и анализатор.",
-      "why": "Геймчейнджер кривых: Sweetwater — «выбор кривой на каждую полосу — Pultec, API, Neve 1081, 1073, SSL и две цифровые — переворачивает игру; плавнее и музыкальнее RenEQ».",
-      "hear": "Каждая полоса со своим характером: винтажные колокола для музыки, цифровые лезвия для хирургии.",
-      "diff": "Против H-EQ Stereo: Stereo — пара и M/S, Mono — канал. Против H-EQ-Light Mono: Light — облегчённая. Против Frequency: Frequency — нейтральный EQ, H-EQ — характеры на полосу.",
+      "what": "H-EQ Mono — компонент Waves H-EQ, гибридный эквалайзер на семь полос: моно. У каждой полосы свои Type, Frequency, Gain, Q и кнопка включения; типы фильтра — US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2. Частоты от 16 Гц до 21 096 Гц, усиление ±18 дБ, Q от 1 до 100, причём в Digital 1 Q меняет наклон, а не ширину. Input Fader и Output Fader правят уровни, MS Mode переключает стерео на Mid/Side.",
+      "why": "Гибридная окраска: несколько характеров фильтра в одном эквалайзере.",
+      "hear": "UK Vintage 2 на 2,5 кГц с Q 1 и срезом −3 дБ убирает резкость, оставляя характер.",
+      "diff": "Против обычного EQ: семь типов фильтра на выбор в каждой полосе.",
       "sources": [
-        "Sweetwater: H-EQ Hybrid Equalizer отзывы",
-        "PluginMax: Waves H-EQ (описание)",
-        "MusicRadar: H-EQ review"
+        "https://www.waves.com/plugins/h-eq",
+        "https://assets.wavescdn.com/pdf/plugins/h-eq-hybrid-equalizer.pdf"
       ],
       "controls": [
         {
-          "name": "7 Curves per Band",
-          "plain": "Семь характеристик полосы.",
-          "turn": "Характер каждой полосы.",
-          "start": "Винтажный белл.",
+          "name": "Band On/Off",
+          "plain": "Включение полосы",
+          "turn": "Семь полос, каждая включается отдельно",
+          "start": "On у рабочей",
           "tooFar": "—"
         },
         {
-          "name": "5 Bands + HP/LP",
-          "plain": "Пять полос и крайние фильтры.",
-          "turn": "Карта правок.",
-          "start": "1–2 полосы.",
+          "name": "Type",
+          "plain": "Тип фильтра",
+          "turn": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+          "start": "US Vintage",
           "tooFar": "—"
         },
         {
-          "name": "Analog Colors (THD)",
-          "plain": "Количество окраски и гармоник.",
-          "turn": "Гармонический лак.",
-          "start": "Слегка.",
-          "tooFar": "Грязь."
+          "name": "Frequency",
+          "plain": "Частота",
+          "turn": "16 Гц–21 096 Гц",
+          "start": "По проблеме",
+          "tooFar": "—"
         },
         {
-          "name": "Analyzer (freeze)",
-          "plain": "Показывает состояние сигнала.",
-          "turn": "Видимость.",
-          "start": "Вкл.",
+          "name": "Gain",
+          "plain": "Усиление",
+          "turn": "±18 дБ на полосу",
+          "start": "±3 дБ",
+          "tooFar": "±18 дБ — край"
+        },
+        {
+          "name": "Q",
+          "plain": "Ширина",
+          "turn": "1–100; в Digital 1 меняет наклон, а не ширину",
+          "start": "1–2",
+          "tooFar": "100 — точечно"
+        },
+        {
+          "name": "Input Fader",
+          "plain": "Вход",
+          "turn": "От +12 до −30 дБ",
+          "start": "0 дБ",
+          "tooFar": "−30 дБ — тихо"
+        },
+        {
+          "name": "Output Fader",
+          "plain": "Выход",
+          "turn": "Уровень после эквалайзера",
+          "start": "0 дБ",
           "tooFar": "—"
+        },
+        {
+          "name": "MS Mode",
+          "plain": "Режим Mid/Side",
+          "turn": "В MS левый фейдер правит Mid, правый — Sides",
+          "start": "Stereo",
+          "tooFar": "MS без нужды — сложнее"
         }
       ]
     },
     "H-EQ Stereo": {
-      "what": "Стерео-версия H-EQ: гибридный EQ — семь кривых на полосу (консоли US/UK + цифра), M/S-обработка, аналоговые цвета THD, анализатор с фризом и клавиатура нот-частот.",
-      "why": "Мощь и интуиция: MusicRadar — «ярко выделяется на насыщенном рынке: гибкие типы фильтров, интуитивный интерфейс, клавиатура, связывающая ноты и частоты; сильный соперник в sound-shaping».",
-      "hear": "Мастер и шины: винтажная музыкальность полос плюс M/S-прицел на середину или края.",
-      "diff": "Против H-EQ Mono: Mono — канал, Stereo — M/S. Против H-EQ-Light Stereo: Light — экономный. Против Pro-Q 4: Pro-Q — стерильная точность, H-EQ — характеры и окраска.",
+      "what": "H-EQ Stereo — компонент Waves H-EQ, гибридный эквалайзер на семь полос: стерео. У каждой полосы свои Type, Frequency, Gain, Q и кнопка включения; типы фильтра — US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2. Частоты от 16 Гц до 21 096 Гц, усиление ±18 дБ, Q от 1 до 100, причём в Digital 1 Q меняет наклон, а не ширину. Input Fader и Output Fader правят уровни, MS Mode переключает стерео на Mid/Side , анализатор показывает вход, выход и каналы.",
+      "why": "Гибридная окраска: несколько характеров фильтра в одном эквалайзере.",
+      "hear": "UK Vintage 2 на 2,5 кГц с Q 1 и срезом −3 дБ убирает резкость, оставляя характер.",
+      "diff": "Против обычного EQ: семь типов фильтра на выбор в каждой полосе.",
       "sources": [
-        "MusicRadar: H-EQ Hybrid Equalizer review",
-        "PluginMax: H-EQ описание",
-        "Sweetwater: H-EQ отзывы"
+        "https://www.waves.com/plugins/h-eq",
+        "https://assets.wavescdn.com/pdf/plugins/h-eq-hybrid-equalizer.pdf"
       ],
       "controls": [
         {
-          "name": "Curve Types (7)",
-          "plain": "Характеристики от Pultec до цифры.",
-          "turn": "Вкус полосы.",
-          "start": "API-подобная для панча.",
+          "name": "Band On/Off",
+          "plain": "Включение полосы",
+          "turn": "Семь полос, каждая включается отдельно",
+          "start": "On у рабочей",
           "tooFar": "—"
         },
         {
-          "name": "L/R или M/S",
-          "plain": "Раздельная обработка каналов или мид/сайд.",
-          "turn": "Пространственный прицел.",
-          "start": "Стерео.",
-          "tooFar": "Перекос."
+          "name": "Type",
+          "plain": "Тип фильтра",
+          "turn": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+          "start": "US Vintage",
+          "tooFar": "—"
         },
         {
-          "name": "THD / Analog",
-          "plain": "Гармоническая окраска и аналоговый шум: сколько добавить.",
-          "turn": "Лак.",
-          "start": "Малая доза.",
-          "tooFar": "Перегрев."
+          "name": "Frequency",
+          "plain": "Частота",
+          "turn": "16 Гц–21 096 Гц",
+          "start": "По проблеме",
+          "tooFar": "—"
         },
         {
-          "name": "Piano Keyboard Display",
-          "plain": "Показывает состояние сигнала.",
-          "turn": "Музыкальная навигация.",
-          "start": "Для тональных правок.",
+          "name": "Gain",
+          "plain": "Усиление",
+          "turn": "±18 дБ на полосу",
+          "start": "±3 дБ",
+          "tooFar": "±18 дБ — край"
+        },
+        {
+          "name": "Q",
+          "plain": "Ширина",
+          "turn": "1–100; в Digital 1 меняет наклон, а не ширину",
+          "start": "1–2",
+          "tooFar": "100 — точечно"
+        },
+        {
+          "name": "Input Fader",
+          "plain": "Вход",
+          "turn": "От +12 до −30 дБ",
+          "start": "0 дБ",
+          "tooFar": "−30 дБ — тихо"
+        },
+        {
+          "name": "Output Fader",
+          "plain": "Выход",
+          "turn": "Уровень после эквалайзера",
+          "start": "0 дБ",
+          "tooFar": "—"
+        },
+        {
+          "name": "MS Mode",
+          "plain": "Режим Mid/Side",
+          "turn": "В MS левый фейдер правит Mid, правый — Sides",
+          "start": "Stereo",
+          "tooFar": "MS без нужды — сложнее"
+        },
+        {
+          "name": "Analyzer Show",
+          "plain": "Анализатор",
+          "turn": "Включает спектр",
+          "start": "Вкл. при настройке",
+          "tooFar": "—"
+        },
+        {
+          "name": "Analyzer In",
+          "plain": "Вход анализатора",
+          "turn": "Жёлтый график входа",
+          "start": "По вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Analyzer Out",
+          "plain": "Выход анализатора",
+          "turn": "Синий график выхода",
+          "start": "По вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Analyzer L/M",
+          "plain": "Левый или Mid",
+          "turn": "Левый канал в стерео, Mid в M/S",
+          "start": "По вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Analyzer R/S",
+          "plain": "Правый или Sides",
+          "turn": "Правый канал в стерео, Sides в M/S",
+          "start": "По вкусу",
+          "tooFar": "—"
+        },
+        {
+          "name": "Freeze",
+          "plain": "Стоп-кадр",
+          "turn": "Останавливает график",
+          "start": "По вкусу",
           "tooFar": "—"
         }
       ]
     },
     "H-EQ-Light Mono": {
-      "what": "Моно-версия H-EQ-Light: экономичная версия гибридного EQ — те же семь характеристик полос, но без тяжёлого анализатора; для массовых инстанций.",
-      "why": "Лёгкий H-EQ: та же полосная палитра кривых, меньше груза — канал за каналом без CPU-боли.",
-      "hear": "Быстрые тональные правки с характером консольных кривых.",
-      "diff": "Против H-EQ-Light Stereo: Stereo — пара, Mono — канал. Против H-EQ Mono: полный — с анализатором и THD. Против EMO-Q4 Mono: eMo — live-минимализм, H-EQ-Light — характеры кривых.",
+      "what": "H-EQ-Light Mono — компонент Waves H-EQ, гибридный эквалайзер на семь полос: моно без анализатора и аналоговой секции. У каждой полосы свои Type, Frequency, Gain, Q и кнопка включения; типы фильтра — US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2. Частоты от 16 Гц до 21 096 Гц, усиление ±18 дБ, Q от 1 до 100, причём в Digital 1 Q меняет наклон, а не ширину. Input Fader и Output Fader правят уровни, MS Mode переключает стерео на Mid/Side.",
+      "why": "Гибридная окраска: несколько характеров фильтра в одном эквалайзере.",
+      "hear": "UK Vintage 2 на 2,5 кГц с Q 1 и срезом −3 дБ убирает резкость, оставляя характер.",
+      "diff": "Против обычного EQ: семь типов фильтра на выбор в каждой полосе.",
       "sources": [
-        "PluginMax: Waves H-EQ (линейка)",
-        "Sweetwater: H-EQ отзывы"
+        "https://www.waves.com/plugins/h-eq",
+        "https://assets.wavescdn.com/pdf/plugins/h-eq-hybrid-equalizer.pdf"
       ],
       "controls": [
         {
-          "name": "Curve per Band",
-          "plain": "Своя кривая у каждой полосы: форма и характер подъёма.",
-          "turn": "Вкус.",
-          "start": "Винтажный белл.",
+          "name": "Band On/Off",
+          "plain": "Включение полосы",
+          "turn": "Семь полос, каждая включается отдельно",
+          "start": "On у рабочей",
           "tooFar": "—"
         },
         {
-          "name": "5 Bands",
-          "plain": "Пять параметрических полос.",
-          "turn": "Правки.",
-          "start": "Малые ходы.",
+          "name": "Type",
+          "plain": "Тип фильтра",
+          "turn": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+          "start": "US Vintage",
           "tooFar": "—"
         },
         {
-          "name": "HP/LP",
-          "plain": "Обрезные фильтры сверху и снизу: убирают лишний спектр.",
-          "turn": "Окно спектра.",
-          "start": "По материалу.",
+          "name": "Frequency",
+          "plain": "Частота",
+          "turn": "16 Гц–21 096 Гц",
+          "start": "По проблеме",
           "tooFar": "—"
         },
         {
-          "name": "Output Trim",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение громкости.",
-          "turn": "Ровно.",
-          "start": "По метрам.",
+          "name": "Gain",
+          "plain": "Усиление",
+          "turn": "±18 дБ на полосу",
+          "start": "±3 дБ",
+          "tooFar": "±18 дБ — край"
+        },
+        {
+          "name": "Q",
+          "plain": "Ширина",
+          "turn": "1–100; в Digital 1 меняет наклон, а не ширину",
+          "start": "1–2",
+          "tooFar": "100 — точечно"
+        },
+        {
+          "name": "Input Fader",
+          "plain": "Вход",
+          "turn": "От +12 до −30 дБ",
+          "start": "0 дБ",
+          "tooFar": "−30 дБ — тихо"
+        },
+        {
+          "name": "Output Fader",
+          "plain": "Выход",
+          "turn": "Уровень после эквалайзера",
+          "start": "0 дБ",
           "tooFar": "—"
+        },
+        {
+          "name": "MS Mode",
+          "plain": "Режим Mid/Side",
+          "turn": "В MS левый фейдер правит Mid, правый — Sides",
+          "start": "Stereo",
+          "tooFar": "MS без нужды — сложнее"
         }
       ]
     },
     "H-EQ-Light Stereo": {
-      "what": "Стерео-версия H-EQ-Light: облегчённый гибридный EQ — семь кривых на полосу без анализатора; стерео-шины без лишней нагрузки.",
-      "why": "Экономия без потери вкуса: та же школа кривых H-EQ (Sweetwater: «игра-чейнджер — разные кривые на полосу») в лёгком корпусе.",
-      "hear": "Шины ровняются характерными полосами: винтажная музыкальность без анализаторного груза.",
-      "diff": "Против H-EQ-Light Mono: Mono — канал, Stereo — пара. Против H-EQ Stereo: полный — с анализатором, THD и клавиатурой. Против GEQ Modern Stereo: GEQ — графический, Light — параметрический.",
+      "what": "H-EQ-Light Stereo — компонент Waves H-EQ, гибридный эквалайзер на семь полос: стерео без анализатора и аналоговой секции. У каждой полосы свои Type, Frequency, Gain, Q и кнопка включения; типы фильтра — US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2. Частоты от 16 Гц до 21 096 Гц, усиление ±18 дБ, Q от 1 до 100, причём в Digital 1 Q меняет наклон, а не ширину. Input Fader и Output Fader правят уровни, MS Mode переключает стерео на Mid/Side.",
+      "why": "Гибридная окраска: несколько характеров фильтра в одном эквалайзере.",
+      "hear": "UK Vintage 2 на 2,5 кГц с Q 1 и срезом −3 дБ убирает резкость, оставляя характер.",
+      "diff": "Против обычного EQ: семь типов фильтра на выбор в каждой полосе.",
       "sources": [
-        "Sweetwater: H-EQ отзывы",
-        "PluginMax: H-EQ"
+        "https://www.waves.com/plugins/h-eq",
+        "https://assets.wavescdn.com/pdf/plugins/h-eq-hybrid-equalizer.pdf"
       ],
       "controls": [
         {
-          "name": "Band Curves",
-          "plain": "Выбор кривых: готовые формы коррекции.",
-          "turn": "Характер правок.",
-          "start": "По задаче.",
+          "name": "Band On/Off",
+          "plain": "Включение полосы",
+          "turn": "Семь полос, каждая включается отдельно",
+          "start": "On у рабочей",
           "tooFar": "—"
         },
         {
-          "name": "Stereo Work",
-          "plain": "Пространственное положение и ширина.",
-          "turn": "Согласие.",
-          "start": "Linked.",
+          "name": "Type",
+          "plain": "Тип фильтра",
+          "turn": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+          "start": "US Vintage",
           "tooFar": "—"
         },
         {
-          "name": "Filters",
-          "plain": "Обрезка неработающих краёв спектра.",
-          "turn": "Окно.",
-          "start": "HP при гуле.",
+          "name": "Frequency",
+          "plain": "Частота",
+          "turn": "16 Гц–21 096 Гц",
+          "start": "По проблеме",
           "tooFar": "—"
         },
         {
-          "name": "Output",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение на одной громкости.",
-          "turn": "Ровно.",
-          "start": "0 дБ.",
+          "name": "Gain",
+          "plain": "Усиление",
+          "turn": "±18 дБ на полосу",
+          "start": "±3 дБ",
+          "tooFar": "±18 дБ — край"
+        },
+        {
+          "name": "Q",
+          "plain": "Ширина",
+          "turn": "1–100; в Digital 1 меняет наклон, а не ширину",
+          "start": "1–2",
+          "tooFar": "100 — точечно"
+        },
+        {
+          "name": "Input Fader",
+          "plain": "Вход",
+          "turn": "От +12 до −30 дБ",
+          "start": "0 дБ",
+          "tooFar": "−30 дБ — тихо"
+        },
+        {
+          "name": "Output Fader",
+          "plain": "Выход",
+          "turn": "Уровень после эквалайзера",
+          "start": "0 дБ",
           "tooFar": "—"
+        },
+        {
+          "name": "MS Mode",
+          "plain": "Режим Mid/Side",
+          "turn": "В MS левый фейдер правит Mid, правый — Sides",
+          "start": "Stereo",
+          "tooFar": "MS без нужды — сложнее"
         }
       ]
     },
@@ -70036,82 +70236,180 @@
       ]
     },
     "PuigTec EQP1A Mono": {
-      "what": "Моно-версия PuigTec EQP1A: модель лампового пассивного EQ Pultec EQP-1A — возможность бустить и резать одну частоту одновременно: знаменитые резонансные кривые.",
-      "why": "Секретный соус низа: Audiofanzine — «уникальная функция ослабления и подъёма одной полосы создаёт роскошные обертоны в нижней части и даёт воздух без агрессии сверху». Barry Rudolph: «великолепный touch-up EQ — гладче и больше даже с большими бустами. Звучит отлично даже на нуле».",
-      "hear": "Бас наливается Pultec-магией: 60-Гц буст с одновременным срезом — классика.",
-      "diff": "Против PuigTec EQP1A Stereo: Stereo — пара. Против PuigTec MEQ5 Mono: MEQ5 — середина. Против Scheps 73 Mono: Scheps — Neve-школа.",
+      "what": "PuigTec EQP1A Mono — компонент Waves PuigTec EQs, пассивный ламповый эквалайзер EQP-1A на моно: низ и верх с отдельными подъёмом и срезом. Low Band Boost и Low Band Atten работают на одной из четырёх частот (20, 30, 60, 100 Гц) и дают тот самый резонансный низ при одновременном подъёме и срезе. Hi Bell Boost с шириной и частотой отвечает за верх, High Shelf Atten с выбором 5, 10 или 20 кГц — за срез, In выключает обработку, Mains добавляет фон питания, Gain правит выход.",
+      "why": "Тёплый низ и гладкий верх в стиле лампового пассивного эквалайзера.",
+      "hear": "Low Band Boost 3 и Low Band Atten 3 на 60 Гц дают плотный низ без гула, Hi Bell Boost 2 на 8 кГц — воздух.",
+      "diff": "Против обычного EQ: подъём и срез одной частоты работают одновременно, давая резонансную полку.",
       "sources": [
-        "Audiofanzine: PuigTec EQP-1A reviews",
-        "Barry Rudolph: JJP Collection"
+        "https://www.waves.com/plugins/puigtec-eqs",
+        "https://midimanuals.com/manuals/waves_audio/puigtec_eqp-1a/user_manual/puigtec-eqp-1a.pdf"
       ],
       "controls": [
         {
-          "name": "Low Boost / Attenuate",
-          "plain": "Подъём и ослабление низа.",
-          "turn": "Резонансная магия.",
-          "start": "Буст 60 Гц + лёгкий кат.",
-          "tooFar": "Гудение."
+          "name": "Low Band Boost",
+          "plain": "Подъём низа",
+          "turn": "0–11, до 18 дБ подъёма",
+          "start": "2",
+          "tooFar": "11 — предел"
         },
         {
-          "name": "High Boost + Bandwidth",
-          "plain": "Пространственное положение и ширина.",
-          "turn": "Воздух.",
-          "start": "10 кГц, широкая.",
-          "tooFar": "Свист."
+          "name": "Low Band Atten",
+          "plain": "Срез низа",
+          "turn": "0–11, до 18 дБ ослабления",
+          "start": "0",
+          "tooFar": "11 — низ убран"
         },
         {
-          "name": "Mains (50/60 Hz)",
-          "plain": "Частота сети 50 или 60 Гц: от неё зависит горб наводки.",
-          "turn": "Винтаж.",
-          "start": "Выкл.",
-          "tooFar": "Гул."
+          "name": "Low Band Frequency",
+          "plain": "Частота низа",
+          "turn": "20, 30, 60 или 100 Гц",
+          "start": "30 Гц",
+          "tooFar": "100 Гц — трогает низ середины"
         },
         {
-          "name": "Output Gain + VU",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение громкости.",
-          "turn": "Контроль.",
-          "start": "0 дБ.",
-          "tooFar": "Пик-LED."
+          "name": "Hi Bell Boost",
+          "plain": "Подъём верха",
+          "turn": "0–11, до 20 дБ",
+          "start": "2",
+          "tooFar": "11 — предел"
+        },
+        {
+          "name": "Hi Bell Bandwidth (Q)",
+          "plain": "Ширина верха",
+          "turn": "0 — остро, 11 — широко",
+          "start": "0",
+          "tooFar": "11 — широко, размазано"
+        },
+        {
+          "name": "Hi Bell Frequency",
+          "plain": "Частота верха",
+          "turn": "3, 4, 5, 8, 10, 12 или 16 кГц",
+          "start": "8 кГц",
+          "tooFar": "16 кГц — только воздух"
+        },
+        {
+          "name": "High Shelf Atten",
+          "plain": "Срез верха",
+          "turn": "0–11, до 18 дБ",
+          "start": "0",
+          "tooFar": "11 — верх убран"
+        },
+        {
+          "name": "High Shelf Frequency (Atten Sel)",
+          "plain": "Частота среза верха",
+          "turn": "5, 10 или 20 кГц",
+          "start": "20 кГц",
+          "tooFar": "5 кГц — глухо"
+        },
+        {
+          "name": "In",
+          "plain": "Включение",
+          "turn": "Выключает эквалайзер, оставляя аналоговое моделирование",
+          "start": "On",
+          "tooFar": "—"
+        },
+        {
+          "name": "Mains",
+          "plain": "Питание",
+          "turn": "Шум и фон блока питания: Off, 50 или 60 Гц",
+          "start": "60 Гц",
+          "tooFar": "Off — чисто"
+        },
+        {
+          "name": "Gain",
+          "plain": "Выход",
+          "turn": "От −18 до +18 дБ",
+          "start": "0 дБ",
+          "tooFar": "+18 дБ — клип"
         }
       ]
     },
     "PuigTec EQP1A Stereo": {
-      "what": "Стерео-версия PuigTec EQP1A: Pultec-эквалайзер Пьюига на паре — винтажные полки и резонансные кривые для шин.",
-      "why": "Любимая версия классики: Audiofanzine — «одна из моих любимых версий EQP-1A — солидная и очень полезная для сведения в боксе».",
-      "hear": "Мастер и шины: гладкий низ и дорогой воздух.",
-      "diff": "Против PuigTec EQP1A Mono: Mono — канал. Против PuigTec MEQ5 Stereo: MEQ5 — середина. Против Kramer HLS Stereo: HLS — Helios.",
+      "what": "PuigTec EQP1A Stereo — компонент Waves PuigTec EQs, пассивный ламповый эквалайзер EQP-1A на стерео: низ и верх с отдельными подъёмом и срезом. Low Band Boost и Low Band Atten работают на одной из четырёх частот (20, 30, 60, 100 Гц) и дают тот самый резонансный низ при одновременном подъёме и срезе. Hi Bell Boost с шириной и частотой отвечает за верх, High Shelf Atten с выбором 5, 10 или 20 кГц — за срез, In выключает обработку, Mains добавляет фон питания, Gain правит выход.",
+      "why": "Тёплый низ и гладкий верх в стиле лампового пассивного эквалайзера.",
+      "hear": "Low Band Boost 3 и Low Band Atten 3 на 60 Гц дают плотный низ без гула, Hi Bell Boost 2 на 8 кГц — воздух.",
+      "diff": "Против обычного EQ: подъём и срез одной частоты работают одновременно, давая резонансную полку.",
       "sources": [
-        "Audiofanzine: PuigTec EQP-1A",
-        "Barry Rudolph: JJP review"
+        "https://www.waves.com/plugins/puigtec-eqs",
+        "https://midimanuals.com/manuals/waves_audio/puigtec_eqp-1a/user_manual/puigtec-eqp-1a.pdf"
       ],
       "controls": [
         {
-          "name": "Boost + Cut (Low)",
-          "plain": "Обрезка неработающих краёв спектра.",
-          "turn": "Pultec-приём.",
-          "start": "Умеренные.",
-          "tooFar": "Басовая карикатура."
+          "name": "Low Band Boost",
+          "plain": "Подъём низа",
+          "turn": "0–11, до 18 дБ подъёма",
+          "start": "2",
+          "tooFar": "11 — предел"
         },
         {
-          "name": "High Section",
-          "plain": "Верхняя полка Pultec: подъём и срез одновременно.",
-          "turn": "Воздух.",
-          "start": "3–5 дБ.",
-          "tooFar": "Сибилянтность."
+          "name": "Low Band Atten",
+          "plain": "Срез низа",
+          "turn": "0–11, до 18 дБ ослабления",
+          "start": "0",
+          "tooFar": "11 — низ убран"
         },
         {
-          "name": "Link",
-          "plain": "Связка параметров в паре: каналы или полосы.",
-          "turn": "Согласие.",
-          "start": "Linked.",
+          "name": "Low Band Frequency",
+          "plain": "Частота низа",
+          "turn": "20, 30, 60 или 100 Гц",
+          "start": "30 Гц",
+          "tooFar": "100 Гц — трогает низ середины"
+        },
+        {
+          "name": "Hi Bell Boost",
+          "plain": "Подъём верха",
+          "turn": "0–11, до 20 дБ",
+          "start": "2",
+          "tooFar": "11 — предел"
+        },
+        {
+          "name": "Hi Bell Bandwidth (Q)",
+          "plain": "Ширина верха",
+          "turn": "0 — остро, 11 — широко",
+          "start": "0",
+          "tooFar": "11 — широко, размазано"
+        },
+        {
+          "name": "Hi Bell Frequency",
+          "plain": "Частота верха",
+          "turn": "3, 4, 5, 8, 10, 12 или 16 кГц",
+          "start": "8 кГц",
+          "tooFar": "16 кГц — только воздух"
+        },
+        {
+          "name": "High Shelf Atten",
+          "plain": "Срез верха",
+          "turn": "0–11, до 18 дБ",
+          "start": "0",
+          "tooFar": "11 — верх убран"
+        },
+        {
+          "name": "High Shelf Frequency (Atten Sel)",
+          "plain": "Частота среза верха",
+          "turn": "5, 10 или 20 кГц",
+          "start": "20 кГц",
+          "tooFar": "5 кГц — глухо"
+        },
+        {
+          "name": "In",
+          "plain": "Включение",
+          "turn": "Выключает эквалайзер, оставляя аналоговое моделирование",
+          "start": "On",
           "tooFar": "—"
         },
         {
-          "name": "Output",
-          "plain": "Итоговый уровень: запас до потолка и честное сравнение на одной громкости.",
-          "turn": "Ровно.",
-          "start": "0 дБ.",
-          "tooFar": "—"
+          "name": "Mains",
+          "plain": "Питание",
+          "turn": "Шум и фон блока питания: Off, 50 или 60 Гц",
+          "start": "60 Гц",
+          "tooFar": "Off — чисто"
+        },
+        {
+          "name": "Gain",
+          "plain": "Выход",
+          "turn": "От −18 до +18 дБ",
+          "start": "0 дБ",
+          "tooFar": "+18 дБ — клип"
         }
       ]
     },

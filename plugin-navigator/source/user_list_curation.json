@@ -53243,6 +53243,1009 @@
           }
         ]
       }
+    },
+    "PuigTec EQP-1A": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/puigtec-eqs",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → низ → верх → выход."
+        ],
+        "structure": [
+          {
+            "block": "Низ",
+            "text": "Low Band Boost, Atten, Frequency."
+          },
+          {
+            "block": "Верх",
+            "text": "Hi Bell Boost, Bandwidth, Frequency."
+          },
+          {
+            "block": "Срез",
+            "text": "High Shelf Atten и Frequency."
+          },
+          {
+            "block": "Прочее",
+            "text": "In, Mains, Gain."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Low Band Boost",
+            "role": "Подъём низа",
+            "hear": "0–11, до 18 дБ подъёма",
+            "start": "2",
+            "tooFar": "11 — предел",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Low Band Atten",
+            "role": "Срез низа",
+            "hear": "0–11, до 18 дБ ослабления",
+            "start": "0",
+            "tooFar": "11 — низ убран",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Low Band Frequency",
+            "role": "Частота низа",
+            "hear": "20, 30, 60 или 100 Гц",
+            "start": "30 Гц",
+            "tooFar": "100 Гц — трогает низ середины",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Boost",
+            "role": "Подъём верха",
+            "hear": "0–11, до 20 дБ",
+            "start": "2",
+            "tooFar": "11 — предел",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Bandwidth (Q)",
+            "role": "Ширина верха",
+            "hear": "0 — остро, 11 — широко",
+            "start": "0",
+            "tooFar": "11 — широко, размазано",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Frequency",
+            "role": "Частота верха",
+            "hear": "3, 4, 5, 8, 10, 12 или 16 кГц",
+            "start": "8 кГц",
+            "tooFar": "16 кГц — только воздух",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "High Shelf Atten",
+            "role": "Срез верха",
+            "hear": "0–11, до 18 дБ",
+            "start": "0",
+            "tooFar": "11 — верх убран",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "High Shelf Frequency (Atten Sel)",
+            "role": "Частота среза верха",
+            "hear": "5, 10 или 20 кГц",
+            "start": "20 кГц",
+            "tooFar": "5 кГц — глухо",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "In",
+            "role": "Включение",
+            "hear": "Выключает эквалайзер, оставляя аналоговое моделирование",
+            "start": "On",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mains",
+            "role": "Питание",
+            "hear": "Шум и фон блока питания: Off, 50 или 60 Гц",
+            "start": "60 Гц",
+            "tooFar": "Off — чисто",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Выход",
+            "hear": "От −18 до +18 дБ",
+            "start": "0 дБ",
+            "tooFar": "+18 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить In On.",
+          "Low Band Frequency 60 Гц.",
+          "Low Band Boost 3.",
+          "Low Band Atten 3.",
+          "Hi Bell Frequency 8 кГц.",
+          "Gain по уровню."
+        ],
+        "quickStart": [
+          "Low Band Boost и Atten по 3 на 60 Гц.",
+          "Hi Bell Boost 2 на 8 кГц."
+        ],
+        "mistakes": [
+          {
+            "text": "Подъём без среза на низе",
+            "fix": "Низ гудит вместо плотности."
+          },
+          {
+            "text": "Mains 60 Гц в чистом миксе",
+            "fix": "Появляется фон."
+          }
+        ]
+      }
+    },
+    "PuigTec EQP1A Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/puigtec-eqs",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → низ → верх → выход."
+        ],
+        "structure": [
+          {
+            "block": "Низ",
+            "text": "Low Band Boost, Atten, Frequency."
+          },
+          {
+            "block": "Верх",
+            "text": "Hi Bell Boost, Bandwidth, Frequency."
+          },
+          {
+            "block": "Срез",
+            "text": "High Shelf Atten и Frequency."
+          },
+          {
+            "block": "Прочее",
+            "text": "In, Mains, Gain."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Low Band Boost",
+            "role": "Подъём низа",
+            "hear": "0–11, до 18 дБ подъёма",
+            "start": "2",
+            "tooFar": "11 — предел",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Low Band Atten",
+            "role": "Срез низа",
+            "hear": "0–11, до 18 дБ ослабления",
+            "start": "0",
+            "tooFar": "11 — низ убран",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Low Band Frequency",
+            "role": "Частота низа",
+            "hear": "20, 30, 60 или 100 Гц",
+            "start": "30 Гц",
+            "tooFar": "100 Гц — трогает низ середины",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Boost",
+            "role": "Подъём верха",
+            "hear": "0–11, до 20 дБ",
+            "start": "2",
+            "tooFar": "11 — предел",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Bandwidth (Q)",
+            "role": "Ширина верха",
+            "hear": "0 — остро, 11 — широко",
+            "start": "0",
+            "tooFar": "11 — широко, размазано",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Frequency",
+            "role": "Частота верха",
+            "hear": "3, 4, 5, 8, 10, 12 или 16 кГц",
+            "start": "8 кГц",
+            "tooFar": "16 кГц — только воздух",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "High Shelf Atten",
+            "role": "Срез верха",
+            "hear": "0–11, до 18 дБ",
+            "start": "0",
+            "tooFar": "11 — верх убран",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "High Shelf Frequency (Atten Sel)",
+            "role": "Частота среза верха",
+            "hear": "5, 10 или 20 кГц",
+            "start": "20 кГц",
+            "tooFar": "5 кГц — глухо",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "In",
+            "role": "Включение",
+            "hear": "Выключает эквалайзер, оставляя аналоговое моделирование",
+            "start": "On",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mains",
+            "role": "Питание",
+            "hear": "Шум и фон блока питания: Off, 50 или 60 Гц",
+            "start": "60 Гц",
+            "tooFar": "Off — чисто",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Выход",
+            "hear": "От −18 до +18 дБ",
+            "start": "0 дБ",
+            "tooFar": "+18 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить In On.",
+          "Low Band Frequency 60 Гц.",
+          "Low Band Boost 3.",
+          "Low Band Atten 3.",
+          "Hi Bell Frequency 8 кГц.",
+          "Gain по уровню."
+        ],
+        "quickStart": [
+          "Low Band Boost и Atten по 3 на 60 Гц.",
+          "Hi Bell Boost 2 на 8 кГц."
+        ],
+        "mistakes": [
+          {
+            "text": "Подъём без среза на низе",
+            "fix": "Низ гудит вместо плотности."
+          },
+          {
+            "text": "Mains 60 Гц в чистом миксе",
+            "fix": "Появляется фон."
+          }
+        ]
+      }
+    },
+    "PuigTec EQP1A Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/puigtec-eqs",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → низ → верх → выход."
+        ],
+        "structure": [
+          {
+            "block": "Низ",
+            "text": "Low Band Boost, Atten, Frequency."
+          },
+          {
+            "block": "Верх",
+            "text": "Hi Bell Boost, Bandwidth, Frequency."
+          },
+          {
+            "block": "Срез",
+            "text": "High Shelf Atten и Frequency."
+          },
+          {
+            "block": "Прочее",
+            "text": "In, Mains, Gain."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Low Band Boost",
+            "role": "Подъём низа",
+            "hear": "0–11, до 18 дБ подъёма",
+            "start": "2",
+            "tooFar": "11 — предел",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Low Band Atten",
+            "role": "Срез низа",
+            "hear": "0–11, до 18 дБ ослабления",
+            "start": "0",
+            "tooFar": "11 — низ убран",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Low Band Frequency",
+            "role": "Частота низа",
+            "hear": "20, 30, 60 или 100 Гц",
+            "start": "30 Гц",
+            "tooFar": "100 Гц — трогает низ середины",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Boost",
+            "role": "Подъём верха",
+            "hear": "0–11, до 20 дБ",
+            "start": "2",
+            "tooFar": "11 — предел",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Bandwidth (Q)",
+            "role": "Ширина верха",
+            "hear": "0 — остро, 11 — широко",
+            "start": "0",
+            "tooFar": "11 — широко, размазано",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Hi Bell Frequency",
+            "role": "Частота верха",
+            "hear": "3, 4, 5, 8, 10, 12 или 16 кГц",
+            "start": "8 кГц",
+            "tooFar": "16 кГц — только воздух",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "High Shelf Atten",
+            "role": "Срез верха",
+            "hear": "0–11, до 18 дБ",
+            "start": "0",
+            "tooFar": "11 — верх убран",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "High Shelf Frequency (Atten Sel)",
+            "role": "Частота среза верха",
+            "hear": "5, 10 или 20 кГц",
+            "start": "20 кГц",
+            "tooFar": "5 кГц — глухо",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "In",
+            "role": "Включение",
+            "hear": "Выключает эквалайзер, оставляя аналоговое моделирование",
+            "start": "On",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Mains",
+            "role": "Питание",
+            "hear": "Шум и фон блока питания: Off, 50 или 60 Гц",
+            "start": "60 Гц",
+            "tooFar": "Off — чисто",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Выход",
+            "hear": "От −18 до +18 дБ",
+            "start": "0 дБ",
+            "tooFar": "+18 дБ — клип",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Поставить In On.",
+          "Low Band Frequency 60 Гц.",
+          "Low Band Boost 3.",
+          "Low Band Atten 3.",
+          "Hi Bell Frequency 8 кГц.",
+          "Gain по уровню."
+        ],
+        "quickStart": [
+          "Low Band Boost и Atten по 3 на 60 Гц.",
+          "Hi Bell Boost 2 на 8 кГц."
+        ],
+        "mistakes": [
+          {
+            "text": "Подъём без среза на низе",
+            "fix": "Низ гудит вместо плотности."
+          },
+          {
+            "text": "Mains 60 Гц в чистом миксе",
+            "fix": "Появляется фон."
+          }
+        ]
+      }
+    },
+    "H-EQ Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/h-eq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "Type, Frequency, Gain, Q."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Fader и Output Fader."
+          },
+          {
+            "block": "Каналы",
+            "text": "MS Mode."
+          },
+          {
+            "block": "Анализ",
+            "text": "Анализатора нет."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Семь полос, каждая включается отдельно",
+            "start": "On у рабочей",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Type",
+            "role": "Тип фильтра",
+            "hear": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+            "start": "US Vintage",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency",
+            "role": "Частота",
+            "hear": "16 Гц–21 096 Гц",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "±18 дБ на полосу",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "1–100; в Digital 1 меняет наклон, а не ширину",
+            "start": "1–2",
+            "tooFar": "100 — точечно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Fader",
+            "role": "Вход",
+            "hear": "От +12 до −30 дБ",
+            "start": "0 дБ",
+            "tooFar": "−30 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Fader",
+            "role": "Выход",
+            "hear": "Уровень после эквалайзера",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MS Mode",
+            "role": "Режим Mid/Side",
+            "hear": "В MS левый фейдер правит Mid, правый — Sides",
+            "start": "Stereo",
+            "tooFar": "MS без нужды — сложнее",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Выбрать тип фильтра.",
+          "Frequency по проблеме.",
+          "Gain ±3 дБ.",
+          "Q 1–2.",
+          "Input Fader 0 дБ.",
+          "Output Fader по уровню."
+        ],
+        "quickStart": [
+          "Type UK Vintage 2, Frequency 2,5 кГц, Gain −3 дБ.",
+          "Q 1 на широкой проблеме."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широком гуле",
+            "fix": "Узкая дырка вместо коррекции."
+          },
+          {
+            "text": "Digital 1 с ожиданием узкой полосы",
+            "fix": "Q меняет наклон, а не ширину."
+          }
+        ]
+      }
+    },
+    "H-EQ Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/h-eq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "Type, Frequency, Gain, Q."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Fader и Output Fader."
+          },
+          {
+            "block": "Каналы",
+            "text": "MS Mode."
+          },
+          {
+            "block": "Анализ",
+            "text": "Analyzer Show и графики."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Семь полос, каждая включается отдельно",
+            "start": "On у рабочей",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Type",
+            "role": "Тип фильтра",
+            "hear": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+            "start": "US Vintage",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency",
+            "role": "Частота",
+            "hear": "16 Гц–21 096 Гц",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "±18 дБ на полосу",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "1–100; в Digital 1 меняет наклон, а не ширину",
+            "start": "1–2",
+            "tooFar": "100 — точечно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Fader",
+            "role": "Вход",
+            "hear": "От +12 до −30 дБ",
+            "start": "0 дБ",
+            "tooFar": "−30 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Fader",
+            "role": "Выход",
+            "hear": "Уровень после эквалайзера",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MS Mode",
+            "role": "Режим Mid/Side",
+            "hear": "В MS левый фейдер правит Mid, правый — Sides",
+            "start": "Stereo",
+            "tooFar": "MS без нужды — сложнее",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyzer Show",
+            "role": "Анализатор",
+            "hear": "Включает спектр",
+            "start": "Вкл. при настройке",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyzer In",
+            "role": "Вход анализатора",
+            "hear": "Жёлтый график входа",
+            "start": "По вкусу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyzer Out",
+            "role": "Выход анализатора",
+            "hear": "Синий график выхода",
+            "start": "По вкусу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyzer L/M",
+            "role": "Левый или Mid",
+            "hear": "Левый канал в стерео, Mid в M/S",
+            "start": "По вкусу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Analyzer R/S",
+            "role": "Правый или Sides",
+            "hear": "Правый канал в стерео, Sides в M/S",
+            "start": "По вкусу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Freeze",
+            "role": "Стоп-кадр",
+            "hear": "Останавливает график",
+            "start": "По вкусу",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Выбрать тип фильтра.",
+          "Frequency по проблеме.",
+          "Gain ±3 дБ.",
+          "Q 1–2.",
+          "Input Fader 0 дБ.",
+          "Output Fader по уровню."
+        ],
+        "quickStart": [
+          "Type UK Vintage 2, Frequency 2,5 кГц, Gain −3 дБ.",
+          "Q 1 на широкой проблеме."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широком гуле",
+            "fix": "Узкая дырка вместо коррекции."
+          },
+          {
+            "text": "Digital 1 с ожиданием узкой полосы",
+            "fix": "Q меняет наклон, а не ширину."
+          }
+        ]
+      }
+    },
+    "H-EQ-Light Mono": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/h-eq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "Type, Frequency, Gain, Q."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Fader и Output Fader."
+          },
+          {
+            "block": "Каналы",
+            "text": "MS Mode."
+          },
+          {
+            "block": "Анализ",
+            "text": "Анализатора нет."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Семь полос, каждая включается отдельно",
+            "start": "On у рабочей",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Type",
+            "role": "Тип фильтра",
+            "hear": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+            "start": "US Vintage",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency",
+            "role": "Частота",
+            "hear": "16 Гц–21 096 Гц",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "±18 дБ на полосу",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "1–100; в Digital 1 меняет наклон, а не ширину",
+            "start": "1–2",
+            "tooFar": "100 — точечно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Fader",
+            "role": "Вход",
+            "hear": "От +12 до −30 дБ",
+            "start": "0 дБ",
+            "tooFar": "−30 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Fader",
+            "role": "Выход",
+            "hear": "Уровень после эквалайзера",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MS Mode",
+            "role": "Режим Mid/Side",
+            "hear": "В MS левый фейдер правит Mid, правый — Sides",
+            "start": "Stereo",
+            "tooFar": "MS без нужды — сложнее",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Выбрать тип фильтра.",
+          "Frequency по проблеме.",
+          "Gain ±3 дБ.",
+          "Q 1–2.",
+          "Input Fader 0 дБ.",
+          "Output Fader по уровню."
+        ],
+        "quickStart": [
+          "Type UK Vintage 2, Frequency 2,5 кГц, Gain −3 дБ.",
+          "Q 1 на широкой проблеме."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широком гуле",
+            "fix": "Узкая дырка вместо коррекции."
+          },
+          {
+            "text": "Digital 1 с ожиданием узкой полосы",
+            "fix": "Q меняет наклон, а не ширину."
+          }
+        ]
+      }
+    },
+    "H-EQ-Light Stereo": {
+      "guide": {
+        "controlStatus": "Карта по конкретному продукту",
+        "sourceUrl": "https://www.waves.com/plugins/h-eq",
+        "controlNote": "Названия ручек сверены с официальным руководством; в карточке только реальные элементы интерфейса.",
+        "flow": [
+          "Вход → полосы → выход."
+        ],
+        "structure": [
+          {
+            "block": "Полосы",
+            "text": "Type, Frequency, Gain, Q."
+          },
+          {
+            "block": "Уровни",
+            "text": "Input Fader и Output Fader."
+          },
+          {
+            "block": "Каналы",
+            "text": "MS Mode."
+          },
+          {
+            "block": "Анализ",
+            "text": "Анализатора нет."
+          }
+        ],
+        "controls": [
+          {
+            "name": "Band On/Off",
+            "role": "Включение полосы",
+            "hear": "Семь полос, каждая включается отдельно",
+            "start": "On у рабочей",
+            "tooFar": "—",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Type",
+            "role": "Тип фильтра",
+            "hear": "US Vintage, UK Vintage 1 и 2, US Modern, UK Modern, Digital 1 и 2",
+            "start": "US Vintage",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Frequency",
+            "role": "Частота",
+            "hear": "16 Гц–21 096 Гц",
+            "start": "По проблеме",
+            "tooFar": "—",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Gain",
+            "role": "Усиление",
+            "hear": "±18 дБ на полосу",
+            "start": "±3 дБ",
+            "tooFar": "±18 дБ — край",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Q",
+            "role": "Ширина",
+            "hear": "1–100; в Digital 1 меняет наклон, а не ширину",
+            "start": "1–2",
+            "tooFar": "100 — точечно",
+            "place": "центр",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Input Fader",
+            "role": "Вход",
+            "hear": "От +12 до −30 дБ",
+            "start": "0 дБ",
+            "tooFar": "−30 дБ — тихо",
+            "place": "слева",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "Output Fader",
+            "role": "Выход",
+            "hear": "Уровень после эквалайзера",
+            "start": "0 дБ",
+            "tooFar": "—",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          },
+          {
+            "name": "MS Mode",
+            "role": "Режим Mid/Side",
+            "hear": "В MS левый фейдер правит Mid, правый — Sides",
+            "start": "Stereo",
+            "tooFar": "MS без нужды — сложнее",
+            "place": "справа",
+            "evidence": "Сверено с официальным руководством"
+          }
+        ],
+        "workflow": [
+          "Выбрать тип фильтра.",
+          "Frequency по проблеме.",
+          "Gain ±3 дБ.",
+          "Q 1–2.",
+          "Input Fader 0 дБ.",
+          "Output Fader по уровню."
+        ],
+        "quickStart": [
+          "Type UK Vintage 2, Frequency 2,5 кГц, Gain −3 дБ.",
+          "Q 1 на широкой проблеме."
+        ],
+        "mistakes": [
+          {
+            "text": "Q 100 на широком гуле",
+            "fix": "Узкая дырка вместо коррекции."
+          },
+          {
+            "text": "Digital 1 с ожиданием узкой полосы",
+            "fix": "Q меняет наклон, а не ширину."
+          }
+        ]
+      }
     }
   }
 }
